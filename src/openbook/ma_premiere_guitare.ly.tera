@@ -1,0 +1,128 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Ma première guitare"
+style = "Jazz"
+composer = "Sacha Distel"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "4b6ec6f8-94a5-5fac-bf0e-a76f99d5e7bd"
+location = "Fakebook_Django:132"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Sacha Distel - Ma premiere Guitare.mxl.
+	- source revision: http://wikifonia.org/node/10911/revisions/21741/view.
+	- book index reference: Fakebook_Django:132 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- the archived part is marked as sounding an octave below its written pitch; the written pitch is kept.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a1:m6 |
+	s1 |
+	s1 |
+	b1:maj7.5- | \myEndLine
+	e1:7 |
+	s1 |
+	f2:dim e2:7 |
+	a2:m6 d4:dim f4:dim | \myEndLine
+	a1:m6 |
+	s1 |
+	s1 |
+	b1:maj7.5- | \myEndLine
+	e1:7 |
+	s1 |
+	e2:7 f2:dim |
+	a1:m6 | \myEndLine
+	a1:7 |
+	s1 |
+	s1 |
+	b1:m7.5- | \myEndLine
+	b1:7 |
+	s1 |
+	e1:7 |
+	s1 | \myEndLine
+	a1:m6 |
+	s1 |
+	s1 |
+	b1:maj7.5- | \myEndLine
+	e1:7 |
+	s1 |
+	d2:dim f2:dim |
+	a2:m6 e2:7 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \minor
+
+	e''8 f''8 e''8 f''8 ~ f''2 |
+	e''8 f''8 e''8 f''8 ~ f''2 |
+	r8 e''8 c'''8 b''8 a''4. e''8 |
+	g''4 fis''8 f''8 ~ f''4 r4 |
+	d''8 e''8 d''8 e''8 ~ e''2 |
+	d''8 e''8 d''8 e''8 ~ e''2 |
+	r8 d''8 b''8 a''8 gis''4 d''4 |
+	d''4 c''8 e''8 ~ e''4 r4 |
+	e''8 f''8 e''8 f''8 ~ f''2 |
+	e''8 f''8 e''8 f''8 ~ f''2 |
+	r8 e''8 c'''8 b''8 a''4. e''8 |
+	g''4 fis''8 f''8 ~ f''4 r4 |
+	d''8 e''8 d''8 e''8 ~ e''2 |
+	d''8 e''8 d''8 e''8 ~ e''2 |
+	r8 d''8 b''8 a''8 gis''4 b''4 |
+	b''8 a''8 a''4 r2 |
+	a''4 gis''4 a''4 gis''4 |
+	a''4 gis''8 a''8 ~ a''2 |
+	a''4 bes''4 a''4 e''4 |
+	g''4 fis''8 fis''8 ~ fis''2 |
+	c'''4 b''4 c'''4 b''4 |
+	c'''4 b''4 c'''4 d'''4 |
+	b''8 b''8 r8 b''4. r8 r8 |
+	c'''4 b''8 b''8 r8 b''4 r8 |
+	e''8 f''8 e''8 f''8 ~ f''2 |
+	e''8 f''8 e''8 f''8 ~ f''2 |
+	r8 e''8 c'''8 b''8 a''4. e''8 |
+	g''4 fis''8 f''8 ~ f''4 r4 |
+	d''8 e''8 d''8 e''8 ~ e''2 |
+	d''8 e''8 d''8 e''8 ~ e''2 |
+	r8 d''8 b''8 a''8 gis''4 b''4 |
+	b''8 a''8 a''4 r2 |
+	\endBar
+}
+{% endif %}

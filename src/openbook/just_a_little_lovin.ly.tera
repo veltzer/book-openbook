@@ -1,0 +1,143 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Just a Little Lovin'"
+style = "Jazz"
+composer = "Zeke"
+poet = "Zeke"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f1f8e8df-ed86-5db7-bb2a-cd77d3cfd572"
+location = "Ultimate-Fake-Book-C:357"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Zeke  - Just a little lovin'.mxl.
+	- source revision: http://wikifonia.org/node/6263/revisions/8680/view.
+	- book index reference: Ultimate-Fake-Book-C:357 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f1 |
+	c1:7 |
+	f1 |
+	s1 | \myEndLine
+	c1:7 |
+	s1 |
+	f1 |
+	s1 | \myEndLine
+	s1 |
+	c1:7 |
+	f1 |
+	d1:7 | \myEndLine
+	c1 |
+	g1:7 |
+	c1:7 |
+	s1 | \myEndLine
+	d1:7 |
+	s1 |
+	g1:7 |
+	s1 | \myEndLine
+	c1:7 |
+	s1 |
+	f1 |
+	s1 | \myEndLine
+	d1:7 |
+	s1 |
+	g1:7 |
+	s1 | \myEndLine
+	f1 |
+	c1:7 |
+	f1 |
+	c1:7 | \myEndLine
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	a'4 gis'4 a'4 f'4 |
+	g'4 a'4 g'2 |
+	f'4 f'4 g'4 gis'4 |
+	a'1 |
+	e'4 dis'4 e'4 f'4 |
+	g'4 a'4 g'4 c'4 |
+	f'4 f'4 g'4 gis'4 |
+	a'1 |
+	a'4 gis'4 a'4 f'4 |
+	g'4 a'4 g'4 e'4 |
+	f'4 f'4 g'4 gis'4 |
+	a'1 |
+	g'4 g'4 g'4 a'4 |
+	b'4 b'4 a'4 b'4 |
+	c''1 ~ |
+	c''2 a'8 bes'8 c''8 cis''8 |
+	d''4 d''2. ~ |
+	d''4 a'4 a'8 gis'8 a'4 |
+	d'1 ~ |
+	d'4 d'4 d'8 d'8 e'8 g'8 |
+	c''4 c''2. ~ |
+	c''4 e''4 d''8 d''8 c''4 |
+	a'1 ~ |
+	a'2 c''8 b'8 c''8 cis''8 |
+	d''4 d''2. ~ |
+	d''4 a'4 a'8 gis'8 a'4 |
+	d'1 ~ |
+	d'4 d''4 d''8 cis''8 d''8 d''8 |
+	c''4 c''2. ~ |
+	c''4 f'4 a'8 f'8 a'4 |
+	f'1 |
+	R1 |
+	}
+	R1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Ev -- er since that time be gan love has ruled the world Ev -- en A -- dam set the pace
+	and star -- ted it a -- whirl I met you and now I know that you're the one for me come on
+	back and you will plain -- ly see just a lit -- tle lov -- in will go a long way and you
+	will make me hap -- py the rest of my days put your arms a -- round me then I'll be your
+	slave cause just a lit -- tle lov -- in will go a long way.
+}
+{% endif %}

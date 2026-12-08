@@ -1,0 +1,112 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "St James Infirmary Blues"
+style = "Jazz"
+composer = "Traditional"
+poet = "Traditional"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "04e1816e-10e4-53a0-aee4-5b74fa645b6d"
+location = "557_Standards:346"
+copyright = "Creative Commons BY-NC-SA"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional - St James Infirmary Blues.mxl.
+	- source revision: http://wikifonia.org/node/982/revisions/19220/view.
+	- book index reference: 557_Standards:346 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	\repeat volta 2 {
+	d2:m a2:7/e |
+	d2:m/f a2:7/e |
+	d2:m e2:m7.5- | \myEndLine
+	a4:7 b4:m7.5- c4:dim a4:7/cis |
+	d2:m a2:7/cis |
+	d2:m/c g2/b |
+	bes2:7 a2:7 | \myEndLine
+	d2:m a2:7 |
+	}
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\partial 2 r8 d'4 f'8 |
+	\repeat volta 2 {
+	a'4 a'8 a'8 g'2 |
+	a'8 f'8 d'4 ~ d'4 d'8 f'8 |
+	a'4. a'8 d''4. c''8 |
+	a'4 ~ a'4 r4 d'8 f'8 |
+	a'4 a'8 a'8 g'2 |
+	a'8 f'8 d'4 ~ d'4 r8 d'8 |
+	f'4. f'8 a'4. f'8 |
+	d'2 r4 d'8 f'8 |
+	}
+	r2 r8 d'4 f'8 |
+	a'4 a'8 a'8 g'2 |
+	a'8 f'8 d'2 d'8 f'8 |
+	a'4. a'8 d''4. c''8 |
+	a'2 r4 d'8 f'8 |
+	a'4 a'8 a'8 g'2 |
+	a'8 f'8 d'2 r8 d'8 |
+	f'4 ~ f'8 f'8 a'4 ~ a'8 f'8 |
+	d'4 ~ d'4 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I went down to Saint James In -- firm -- ary, and I saw my ba -- by there. She was
+	stretched on a long white ta -- ble, so sweet, so cold, so fair. _ _ It was down in old
+	Joe's Bar -- _ room On the cor -- ner by the square The _ drinks were served as us -- u --
+	al and the usual crowd __ was there __
+}
+{% endif %}

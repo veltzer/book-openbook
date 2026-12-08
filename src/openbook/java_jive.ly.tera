@@ -1,0 +1,140 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Java Jive"
+style = "Jazz"
+composer = "Ben Oakland"
+poet = "Milton Drake"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "16fe7636-b025-5b9d-afb5-6e268d886694"
+location = "Ultimate-Fake-Book-C:349"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Ben Oakland, Milton Drake - Java Jive.mxl.
+	- source revision: http://wikifonia.org/node/3988/revisions/13966/view.
+	- book index reference: Ultimate-Fake-Book-C:349 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- check source measure 22: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+	- check source measure 23: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f1 |
+	c1:7 |
+	g2:m7 c2:7 |
+	f1 | \myEndLine
+	s4. ees1*5/8 |
+	bes1 |
+	s1 |
+	} \alternative {
+	{
+	s4 c2.:7 | \myEndLineVoltaNotLast
+	}
+	{
+	s4 f2. | \myEndLineVoltaLast
+	}
+	}
+	bes1:7 |
+	f2:m bes2 |
+	bes1:7 |
+	f1 | \myEndLine
+	s1 |
+	des4 c2.:7 |
+	des4. c1*5/8:7 |
+	s1 | \myEndLine
+	f2 aes2 |
+	c1:7 |
+	g2:m7 c2:7 |
+	f1 | \myEndLine
+	s4. ees1*5/8 |
+	bes4. des1*5/8 |
+	s1 |
+	f1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	c'4 f'4 d'4 f'4 |
+	c'4 e'4 e'4 ~ e'4 |
+	c''4 c''8 b'8 bes'8 a'8 g'8 gis'8 |
+	a'8 f'4 f'4 ~ f'4. |
+	c''8 c''8 c''8 c''8 ~ c''8 c''8 c''4 |
+	c''8 c''8 c''8 c''8 ~ c''4. c''8 |
+	c''8 a'8 bes'8 g'8 a'8 f'8 g'8 e'8 |
+	} \alternative {
+	{
+	f'4 r4 c''4 ~ c''4 |
+	}
+	{
+	f'4 r4 f'8 f'8 f'4 |
+	}
+	}
+	as'8 f'8 g'8 as'8 ~ as'8 f'8 g'8 as'8 |
+	a'8 f'8 g'8 as'8 ~ as'8 f'8 g'8 a'8 ~ |
+	a'8 f'8 g'8 a'8 as'8 g'8 f'8 d''8 ~ |
+	d''8 f'8 f'8 f'8 ~ f'4. f'8 |
+	c''4 bes'4 a'8 g'8 es'8 c'8 |
+	es'4 ces'4 ~ ces'4 r4 |
+	bes'4. c''8 ~ c''4 r4 |
+	c''8 c''8 c''8 c''8 c''8 c''8 c''8 c''8 |
+	c'4 f'4 d'4 f'4 |
+	c'4 e'4 e'4 ~ e'4 |
+	c''4 c''8 b'8 bes'8 a'8 g'8 gis'8 |
+	a'8 f'8 f'8 ~ f'2 r8 |
+	c''8 c''8 c''8 c''8 c''4. b'8 |
+	c''8 c''8 c''8 c''4. r8 bes'8 |
+	c''8 a'8 bes'8 g'8 a'8 f'8 g'8 e'8 |
+	f'4 r4 f''4 f''4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I love cof -- fee I love tea I love the Ja -- va Jive and it loves me Cof -- fee and tea
+	and the jiv -- "in'" and me A cup, a cup, a cup, a cup, a cup! _ cup! _ _ so slip me a
+	slug from the won _ der -- ful mug and I'll cut cut a rug _ till I'm snug in the jug a
+	slice of on -- ion on a raw one draw one wait -- er wait -- er per -- co -- la -- tor! I
+	love cof -- fee I love tea I love the Ja -- va Jive and it loves me Cof -- fee and tea and
+	the jiv -- in and me a cup, a cup, a cup, a cup, a cup!
+}
+{% endif %}

@@ -1,0 +1,157 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "If (They Made Me A King)"
+style = "Jazz"
+composer = "Tolchard Evans"
+poet = "Robert Hargreaves, Stanley J. Damerell"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c00da282-4829-5ede-8904-e9fdc66662c5"
+location = "Ultimate-Fake-Book-C:311"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Tolchard Evans, Robert Hargreaves, Stanley J. Damerell - If (They Made Me A King).mxl.
+	- source revision: http://wikifonia.org/node/11122/revisions/15029/view.
+	- book index reference: Ultimate-Fake-Book-C:311 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 16, 31, 32, 33; the archive places successive symbols at the same offset.
+	- check the first ending at source measure 31: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g2. |
+	e2.:m |
+	a2.:m |
+	g2. | \myEndLine
+	a2:m a4:dim |
+	g2 g4:dim |
+	f2. |
+	e2.:7 | \myEndLine
+	e2:m7.5- a4:7 |
+	d2.:m |
+	b2.:7 |
+	e2.:m | \myEndLine
+	a2:m a4:m7 |
+	d2.:7 |
+	d2.:m7 |
+	g4:7 d4:m7 g4:7 | \myEndLine
+	g2. |
+	e2.:m |
+	a2.:m |
+	g2. | \myEndLine
+	a2:m a4:dim |
+	g2 g4:dim |
+	f2. |
+	e2.:7 | \myEndLine
+	e2:m7.5- a4:7 |
+	d2.:m |
+	b2.:7 |
+	e2.:m | \myEndLine
+	a2.:m |
+	d2:m7 g4:7 |
+	} \alternative {
+	{
+	c4 aes4:7 des4:7 |
+	a4:7 ees4:dim g4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c4 f4 f4:m | \myEndLineVoltaLast
+	}
+	}
+	c2. | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	\repeat volta 2 {
+	c''4. d''8 \times 2/3 { c''8 b'8 a'8 } |
+	b'4. c''8 \times 2/3 { b'8 a'8 g'8 } |
+	a'2 e'4 |
+	g'2. |
+	a'4. b'8 \times 2/3 { a'8 g'8 fis'8 } |
+	g'4. a'8 \times 2/3 { g'8 f'8 e'8 } |
+	f'2 c'4 |
+	e'2. |
+	e'4. f'8 g'8 a'8 |
+	f'2. |
+	fis'4. g'8 a'8 b'8 |
+	g'2. |
+	a'4. b'8 c''8 cis''8 |
+	d''2 a'4 |
+	d''2. ~ |
+	d''2 r4 |
+	c''4. d''8 \times 2/3 { c''8 b'8 a'8 } |
+	b'4. c''8 \times 2/3 { b'8 a'8 g'8 } |
+	a'2 e'4 |
+	g'2. |
+	a'4. b'8 \times 2/3 { a'8 g'8 fis'8 } |
+	g'4. a'8 \times 2/3 { g'8 f'8 e'8 } |
+	f'2 c'4 |
+	e'2. |
+	e'4. f'8 g'8 a'8 |
+	f'2. |
+	fis'4. g'8 a'8 b'8 |
+	g'2 r4 |
+	c''4. d''8 \times 2/3 { c''8 b'8 a'8 } |
+	c''2 d''4 |
+	} \alternative {
+	{
+	c''2 r4 |
+	R2. |
+	}
+	{
+	c''2. ~ |
+	}
+	}
+	c''2. |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	If they made me a king, I'd be but a slave to you. If I had ev -- "'ry" -- thing, I'd
+	still be a slave to you. If I ruled the night, stars and moon so bright, Still I'd turn
+	for light to you. __ If the world to me bow'd, yet humb -- ly I'd plead to you. If my
+	friends were a crowd, I'd turn in my need to you. If I ruled the earth, what would life be
+	worth If I had -- n't the right to you? you? __
+}
+{% endif %}

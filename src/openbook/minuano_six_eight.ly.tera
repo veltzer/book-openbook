@@ -1,0 +1,158 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Minuano (Six Eight)"
+style = "Jazz"
+composer = "at Metheny / Lyle Mays"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f5b5552b-787d-596e-b3c5-4ce86f95dcb7"
+location = "patmethenysongbook:214"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Paul Metheny, Lyle Mays - Minuano (six eight).mxl.
+	- source revision: http://wikifonia.org/node/9337/revisions/12789/view.
+	- book index reference: patmethenysongbook:214 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	b2.:m9 |
+	fis2.:m9 |
+	b2.:m9 |
+	fis2.:m9 | \myEndLine
+	b2.:m9 |
+	fis2.:m9 |
+	f2.:maj9 |
+	g2.:6 | \myEndLine
+	s2. |
+	s2. |
+	}
+	\repeat volta 2 {
+	d2.:m9 |
+	e2.:m7 | \myEndLine
+	s2. |
+	a2.:7 |
+	d2.:m9 |
+	e2.:m7 | \myEndLine
+	a2.:m9 |
+	s2. |
+	d2.:m9 |
+	e2.:m7 | \myEndLine
+	a2.:m9 |
+	f2.:maj7 |
+	s2. |
+	s2. | \myEndLine
+	a2.:7sus4 |
+	s2. |
+	}
+	fis2.:m7 |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	f2.:maj7 |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	d2.:6 |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	bes2.:maj7 |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 80
+	\time 6/8
+	\key d \major
+
+	\repeat volta 2 {
+	cis''8 e''8 e''8 e''8 ~ e''8 fis''8 |
+	\times 3/4 { e''4 cis''4 a'4 b'4 } |
+	cis''2. ~ |
+	cis''2. |
+	cis''8 e''8 e''8 e''8 ~ e''8 fis''8 |
+	e''4 cis''8 a'8 b'8 c''8 ~ |
+	c''2 c''8 a'8 |
+	d''4 b'4. c''16 b'16 |
+	a'2. ~ |
+	a'2. |
+	}
+	\repeat volta 2 {
+	e''8 g''8 g''8 g''8. a''8. |
+	\times 3/4 { g''4 e''4 e''4 g''4 } |
+	a''2. ~ |
+	a''2. |
+	e''8 g''8 g''8 g''8. a''8. |
+	\times 3/4 { g''4 e''4 b'4 d''4 } |
+	e''2. ~ |
+	e''2. |
+	e''8 g''8 g''8 g''8. e''8. |
+	g''2 e''8 g''8 |
+	a''8 b''8 \times 2/3 { a''4 c''4 d''4 } |
+	e''2. |
+	e''8 g''8 g''8 g''8 ~ g''8 e''8 |
+	g''16 a''8. g''4 e''8 g''8 |
+	a''2. ~ _\markup{ \bold\tiny {To Coda} } |
+	a''2. |
+	}
+	\textMark \markup { \musicglyph "scripts.coda" } a''2. |
+	a''2. |
+	a''2. |
+	a''2 e''8 g''8 |
+	a''2. |
+	a''2. |
+	a''2. |
+	a''2 e''8 g''8 |
+	a''2. |
+	a''2. |
+	a''2. |
+	a''2 e''8 g''8 |
+	a''2. |
+	a''2. |
+	a''2. |
+	a''2 e''8 g''8 |
+	a''4 r2 |
+	\endBar
+}
+{% endif %}

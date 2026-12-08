@@ -1,0 +1,159 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "You Won't See Me"
+style = "Jazz"
+composer = "John Lennon, Paul McCartney"
+poet = "John Lennon, Paul McCartney"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d9d05586-a09f-5c6d-af69-7a0720a71c59"
+location = "Ultimate-Fake-Book-C:763"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Lennon, Paul McCartney - You Won't See Me.mxl.
+	- source revision: http://wikifonia.org/node/3975/revisions/5277/view.
+	- book index reference: Ultimate-Fake-Book-C:763 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check source measure 27: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. c4 |
+	\repeat volta 2 {
+	f1 |
+	g1 |
+	bes1 | \myEndLine
+	f2. c4 |
+	f1 |
+	g1 |
+	bes1 | \myEndLine
+	f2. g4:m |
+	f1:7 |
+	bes1 |
+	bes1:m | \myEndLine
+	f1 |
+	s1 |
+	g1 |
+	bes2 f2 | \myEndLine
+	c1:7 |
+	f8 bes4. f2 |
+	} \alternative {
+	{
+	c2:7 d4 c4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c1:7 | \myEndLineVoltaLast
+	}
+	}
+	g1:m | \myEndLine
+	bes1 |
+	s1 |
+	f1 |
+	g1:7 | \myEndLine
+	s1 |
+	c1:7 |
+	g2:m7 c2:7 |
+	c1:7 | \myEndLine
+	\repeat volta 2 {
+	f1 |
+	g1:7 |
+	bes1 |
+	f1 | \myEndLine
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r2 r8 f'8 g'8 a'8 ~ |
+	\repeat volta 2 {
+	a'2 r4 c''8 g'8 ~ |
+	g'4 r4 r4 f'8 d''8 ~ |
+	d''2. c''8 c''8 ~ |
+	c''2 r8 f'8 g'8 a'8 ~ |
+	a'2 r4 c''8 g'8 ~ |
+	g'4 r4 r4 f'8 d''8 ~ |
+	d''2. c''8 c''8 ~ |
+	c''2 r8 a'8 bes'8 c''8 ~ |
+	c''2 r4 c''8 bes'8 ~ |
+	bes'2 r4 r8 g'8 |
+	bes'8 bes'4 \times 2/3 { bes'8 c''8 bes'8 } a'8 bes'8 a'8 ~ |
+	a'2 r8 c'8 f'8 g'8 |
+	a'2 r4 c''8 g'8 ~ |
+	g'2 r4 r8 f'8 |
+	g'4. f'8 ~ f'4 a'8 f'8 ~ |
+	f'1 |
+	r8 g'4 f'8 ~ f'8 a'8 f'4 ~ |
+	} \alternative {
+	{
+	f'2 r8 f'8 g'8 a'8 |
+	}
+	{
+	f'1 |
+	}
+	}
+	g'2 bes'8 a'4 g'8 ~ |
+	g'2 bes'8 a'4 g'8 ~ |
+	g'4. g'8 f'8 e'4 g'8 ~ |
+	g'8 f'4. r2 |
+	b'2 b'8 b'4 b'8 ~ |
+	b'2 b'8 b'4. |
+	c''4 c''8 c''8 ~ c''4 c''8 d''8 ~ |
+	d''8 e''4. r8 f'8 g'8 a'8 _\markup{ \bold\tiny {D.C. al Coda} } |
+	\textMark \markup { \musicglyph "scripts.coda" } f'1 |
+	\repeat volta 2 {
+	f''1 ~ |
+	f''4 f''4 f''8 f''4. |
+	f''1 ~ |
+	f''4 f''4 f''8 f''4. |
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	When I call you up your line's en -- gaged I have had e -- nough so act your age we have
+	lost thetime _ that was so hard _ _ _ to find and I will lose my mind if you wont see me
+	you wont see me I dont know _ Time af -- ter time you re -- fuse to e -- ven lis ten I
+	would -- n't mine if I knew what I was miss "in'" though the days _ Oo la la la Oo la la
+	la
+}
+{% endif %}

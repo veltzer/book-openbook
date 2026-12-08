@@ -1,0 +1,155 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Silhouettes"
+style = "Jazz"
+composer = "Frank C. Slay, Bob Crewe"
+poet = "Frank C. Slay, Bob Crewe"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d64dee8e-223b-5223-9c32-335d0554106f"
+location = "Ultimate-Fake-Book-C:585"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Frank C. Slay, Bob Crewe - Silhouettes.mxl.
+	- source revision: http://www.wikifonia.org/node/2834/revisions/3574/view.
+	- book index reference: Ultimate-Fake-Book-C:585 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f2 d2:m |
+	g2:m c2:7 |
+	f2 d2:m |
+	g2:m c2:7 | \myEndLine
+	f2 d2:m |
+	g2:m c2:7 |
+	f2 d2:m |
+	g2:m c2:7 | \myEndLine
+	f2 d2:m |
+	g2:m c2:7 |
+	f2 d2:m |
+	g2:m c2:7 | \myEndLine
+	f2 d2:m |
+	g2:m c2:7 |
+	f2 d2:m |
+	} \alternative {
+	{
+	g4:m c4:7 f2 | \myEndLine
+	s2 d2:m |
+	g2:m c2:7 |
+	f2 d2:7 |
+	g4:m c4:7 f2 | \myEndLineVoltaNotLast
+	}
+	{
+	g4:m c4:7 f2 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s4 f4 d2:m |
+	g2:m c2:7 |
+	f2 d2:7 |
+	} \alternative {
+	{
+	g2:m c2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	g4:m c4:7 f2 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	r4 f'8. g'16 a'8. f'16 g'8. a'16 |
+	g'2 a'4 a'4 |
+	f'4 f'8. g'16 a'8. f'16 g'8. a'16 |
+	g'2 a'4 a'4 |
+	f'4 f'8. g'16 a'8. f'16 g'8. a'16 |
+	g'4. a'8 \times 2/3 { g'8 g'8 f'8 } e'8. g'16 |
+	f'4 \times 2/3 { f'8 f'8 e'8 } d'4. f'8 |
+	g'8 g'4 f'8 a'4 g'4 |
+	r4 f'8. g'16 a'8. f'16 g'8. a'16 |
+	g'2 a'4 a'4 |
+	f'4 f'8. g'16 a'8. f'16 g'8. a'16 |
+	g'2 a'4 a'4 |
+	f'4 f'8. g'16 a'8. f'16 g'8. a'16 |
+	g'4. a'8 \times 2/3 { g'8 g'8 f'8 } e'8. f'16 |
+	f'4 \times 2/3 { f'8 f'8 e'8 } d'4. f'8 |
+	} \alternative {
+	{
+	g'4 a'8 g'8 f'4 r4 |
+	r4 f'8. g'16 a'8. f'16 g'8. a'16 |
+	bes'4 bes'8. a'16 g'8. a'16 bes'8. g'16 |
+	a'4 a'8. bes'16 c''8. a'16 bes'8. c''16 |
+	d''4 e'4 f'4 r4 |
+	}
+	{
+	\times 2/3 { g'8 g'8 g'8 } a'8. g'16 f'4 r4 |
+	}
+	}
+	\repeat volta 2 {
+	r4 f'8. g'16 a'8. f'16 g'8. a'16 |
+	bes'4 bes'8. a'16 g'8. a'16 bes'8. g'16 |
+	a'4 a'8. bes'16 c''8. a'16 bes'8. c''16 |
+	} \alternative {
+	{
+	bes'4 c''4 a'4 g'4 |
+	}
+	{
+	bes'4 e'4 f'4 r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Took a walk and passed your house late last night, All the shades were pulled and drawn
+	"'way" down "tight;" From with -- in a dim light cast two Sil -- hou -- ettes on the
+	shade, Oh, what a love -- ly cou -- ple they "made.." __ _ Put his arms a -- round your
+	waist, held you tight, Kiss -- es I could al -- most taste in the night, Won -- der'd why
+	I'm not the guy whose sil -- hou -- ettes on the shade I could -- n't hide the tears in my
+	eyes. Ah, __ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ Sil -- hou -- ettes on the shade.
+	Ah __
+}
+{% endif %}

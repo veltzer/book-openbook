@@ -1,0 +1,165 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Here There and Everywhere"
+style = "Jazz"
+composer = "Paul McCartney"
+poet = "John Lennon"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "64999891-5e93-5d13-9002-47f6f9fd4921"
+location = "Ultimate-Fake-Book-C:249"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Paul McCartney, John Lennon - Here There and Everywhere.mxl.
+	- source revision: http://wikifonia.org/node/7222/revisions/10223/view.
+	- book index reference: Ultimate-Fake-Book-C:249 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 4, 6, 19; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2 b2:m |
+	bes1 |
+	a2:m d2:7 |
+	\repeat volta 2 {
+	g2 a2:m | \myEndLine
+	g2 c2 |
+	g2 a2:m |
+	g2 c2 |
+	fis2:m b2 | \myEndLine
+	fis2:m b2 |
+	e2:m a2:m |
+	} \alternative {
+	{
+	s2. d4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	d1*5/8:7 f4.:7 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	bes4 g2.:m | \myEndLine
+	c2:m d2:7 |
+	g1:m |
+	c2:m d2:7 |
+	g2 a2:m | \myEndLine
+	g2 c2 |
+	g2 a2:m |
+	g2 c2 |
+	fis2:m b2 | \myEndLine
+	fis2:m b2 |
+	e2:m a2:m |
+	} \alternative {
+	{
+	s2 f2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	s2 d2:7 | \myEndLineVoltaLast
+	}
+	}
+	g2 a2:m | \myEndLine
+	g2 c2 |
+	g2 a2:m |
+	g2 c2 |
+	g1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r8 d'8 g'8 b'8 d''8 d''8 d''4 |
+	r8 f'8 bes'8 d''8 f''8 es''8 d''8 d''8 ~ |
+	d''2 r2 |
+	\repeat volta 2 {
+	g'1 |
+	b'8 d''8 a''8 g''8 ~ g''8 c''8 e''8 d''8 ~ |
+	d''1 |
+	b'8 c''8 d''8 e''8 ~ e''8 g'8 a'8 b'8 ~ |
+	b'8 b'8 b'8 b'8 ~ b'4 r4 |
+	b'8 c''8 b'8 b'8 ~ b'4 a'8 g'8 ~ |
+	g'8 a'8 b'8 fis''8 ~ fis''8 e''4 a'8 ~ |
+	} \alternative {
+	{
+	a'2. r4 |
+	}
+	{
+	a'2 r8 a'8 bes'8 c''8 |
+	}
+	}
+	\repeat volta 2 {
+	d''8 f''8 d''2 c''8 bes'8 |
+	c''8 d''8 es''8 c''8 a'8 a'8 bes'8 c''8 |
+	d''8 bes'8 g'2. |
+	c''8 d''8 es''8 c''8 a'8 a'8 b'8 c''8 |
+	d''8 b'4 g'8 ~ g'2 |
+	b'8 d''8 a''8 g''8 ~ g''8 c''8 e''8 d''8 ~ |
+	d''1 |
+	b'8 c''8 d''8 e''8 ~ e''8 g'8 a'8 b'8 ~ |
+	b'8 b'8 b'8 b'8 ~ b'4 r4 |
+	b'8 c''8 b'8 b'8 ~ b'4 a'8 g'8 ~ |
+	g'8 a'8 b'8 fis''8 ~ fis''8 e''4 a'8 ~ |
+	} \alternative {
+	{
+	a'2 r8 a'8 bes'8 c''8 |
+	}
+	{
+	a'2 r8 d'8 g'8 g'8 |
+	}
+	}
+	g'2 r4 r8 b'8 |
+	d''4 b'16 a'16 g'8 ~ g'2 |
+	g'2 g'4. b'8 |
+	d''4 fis''8 g''8 ~ g''2 ~ |
+	g''1 \fermata |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	To lead a bet -- ter life, I need my love to be here. __ Here, mak -- ing each day __ of
+	the year, __ chang -- ing my live __ with a wave __ of her hand. __ No -- bod -- y can __
+	de -- ny __ that there's some -- thing there. __ _ I want her ev -- "'ry" -- where, and if
+	she's be -- side me I know I need nev -- er care. But to love her is to meet her ev --
+	"'ry" -- where. __ Know -- ing that love __ is to "share;" __ Each one be -- liev -- ing
+	that love __ nev -- er dies. __ Watch -- ing her eyes __ and hop -- ping I'm al -- ways
+	there. __ I want her __ _ I will be there and ev -- "'ry" -- _ where. Here there and ev --
+	"'ry" -- where. __
+}
+{% endif %}

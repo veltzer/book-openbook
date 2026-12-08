@@ -1,0 +1,128 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "If I Had A Hammer"
+style = "Jazz"
+composer = "Lee Hays, Pete Seeger"
+poet = "Lee Hay, Pete Seeger"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2382c9b9-d74f-5f21-a5af-3157ddabbadc"
+location = "Ultimate-Fake-Book-C:313"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Lee Hays, Pete Seeger, Lee Hay - If I Had A Hammer.mxl.
+	- source revision: http://wikifonia.org/node/6353/revisions/8815/view.
+	- book index reference: Ultimate-Fake-Book-C:313 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	c1 |
+	f1 |
+	c1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	g1 | \myEndLine
+	g1:7 |
+	c1 |
+	s1 |
+	a1:m | \myEndLine
+	s1 |
+	f2 c2 |
+	f2 c2 |
+	s2 f2 | \myEndLine
+	g1:7 |
+	s1 |
+	} \alternative {
+	{
+	a4:m f4 g2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c1 |
+	f4 c2. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r4 c'4 e'8 g'8 e'4 |
+	\repeat volta 2 {
+	g'2 g'2 |
+	r4 a'4 a'8 g'8 e'8 c'8 |
+	e'2 c'2 |
+	r4 c'4 e'8 g'8 g'8 e'8 |
+	g'2 g'2 |
+	r4 a'4 a'8 g'8 a'4 |
+	g'1 |
+	r4 g'4 a'8 g'8 a'4 |
+	c''4. a'8 c''2 |
+	r4 a'4 a'8 g'8 e'8 c'8 |
+	e'2 e'2 |
+	r4 a'4 a'8 a'8 g'4 |
+	a'4. a'8 g'4. g'8 |
+	a'8 a'8 a'8 a'8 g'4 g'4 |
+	r4 a'4 g'2 ~ |
+	g'2 g'8 g'8 g'4 |
+	e'1 |
+	} \alternative {
+	{
+	r4 c'4 e'8 g'8 e'4 |
+	}
+	{
+	c''1 ~ |
+	c''4 r4 r2 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	If I had a ham, -- mer I'd ham -- mer in the morn -- ing I'd ham -- mer in the eve -- ning
+	all ov -- er this land I'd ham -- mer out dan _ ger I'd ham -- mer out a warn -- ing I'd
+	ham -- mer out love be -- tween my broth -- ers and my sis -- ters all _ o -- ver this _
+	If I had a
+}
+{% endif %}

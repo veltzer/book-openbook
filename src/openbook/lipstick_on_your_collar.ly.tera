@@ -1,0 +1,170 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Lipstick On Your Collar"
+style = "Jazz"
+composer = "George Goehring"
+poet = "Edna Lewis"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "64d1aadf-0804-506e-b1c8-12e100ab5b96"
+location = "Ultimate-Fake-Book-C:385"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/George Goehring, Edna Lewis - Lipstick On Your Collar.mxl.
+	- source revision: http://wikifonia.org/node/15905/revisions/21159/view.
+	- book index reference: Ultimate-Fake-Book-C:385 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes1 |
+	d1:7 |
+	g2:m g2:m7 |
+	c2:7 f2:7 | \myEndLine
+	\repeat volta 2 {
+	bes1 |
+	g1:m |
+	c1:m7 |
+	f4:7 c4:m7 f2:7 | \myEndLine
+	bes1 |
+	g1:m |
+	c1:m7 |
+	f4:7 c4:m7 f2:7 | \myEndLine
+	bes1 |
+	bes1:7 |
+	ees1 |
+	s1 | \myEndLine
+	c1:7 |
+	s1 |
+	f1:7 |
+	s1 | \myEndLine
+	bes1 |
+	s1 |
+	ees1 |
+	s1 | \myEndLine
+	bes1 |
+	s1 |
+	ees1 |
+	s1 | \myEndLine
+	bes1 |
+	d1:7 |
+	g1:m |
+	d1:m | \myEndLine
+	ees1 |
+	bes1 |
+	f2:7 c4:m7 f4:7 |
+	} \alternative {
+	{
+	bes1 | \myEndLineVoltaNotLast
+	}
+	{
+	bes1 | \myEndLineVoltaLast
+	}
+	}
+	f2:7 c4:m7 f4:7 |
+	bes1 |
+	f2:7 c4:m7 f4:7 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	d''4 d''4 d''4 d''4 |
+	c''4. c''8 ~ c''2 |
+	bes'4 bes'4 bes'4 bes'4 |
+	a'4 g'8 f'8 ~ f'2 |
+	\repeat volta 2 {
+	f'4 f'4 d'4 f'4 |
+	g'4 a'8 g'8 ~ g'2 |
+	g'4 g'4 es'4 g'4 |
+	a'4 g'8 f'8 ~ f'4 r4 |
+	f'4 f'4 d'4 f'4 |
+	g'4 a'8 g'8 ~ g'2 |
+	g'4 g'4 es'4 g'4 |
+	a'4 g'8 f'8 ~ f'4 r4 |
+	bes'4 bes'4 bes'4 bes'4 |
+	c''4 bes'4 bes'2 |
+	bes'4 bes'4 bes'4 bes'4 |
+	c''2 bes'2 |
+	c''4 c''4 c''4 c''4 |
+	d''4 c''4 c''2 |
+	c''4 c''4 c''4 c''4 |
+	d''2 c''4 r4 |
+	d'4 f'4 f'4 f'4 |
+	g'4. f'8 ~ f'2 |
+	g'4 bes'4 bes'4 bes'4 |
+	c''4. bes'8 ~ bes'2 |
+	d'4 f'4 f'4 f'4 |
+	g'4. f'8 ~ f'2 |
+	g'4 bes'4 bes'4 bes'4 |
+	c''4. bes'8 ~ bes'2 |
+	d''4 d''4 d''4 d''4 |
+	c''4. c''8 ~ c''2 |
+	bes'4 bes'4 bes'4 bes'4 |
+	a'2. a'4 |
+	g'4 g'4 g'4 g'4 |
+	f'4. bes'8 ~ bes'2 |
+	a'4 a'4 bes'4 c''4 |
+	} \alternative {
+	{
+	bes'2. r4 |
+	}
+	{
+	bes'2. r4 |
+	}
+	}
+	a'4 a'4 bes'4 c''4 |
+	bes'2. r4 |
+	a'4 a'4 bes'4 c''4 |
+	bes'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	_ _ _ _ _ _ _ _ _ _ _ _ _ When you left me all a -- lone at the rec -- ord hop _ _ Told me
+	you were go -- "in'" out for a so -- da pop _ _ You were gone for quite a while, half an
+	hour or more _ You came back and man, Oh man this is what I saw _ Lip -- stick on your
+	col -- lar told a tale on you _ lip -- stick on your col -- lar said you were un -- true _
+	Bet your bot -- tom dol -- lar you and I are through "'cause" Lip -- stick on your col --
+	lar told a tale on you you told a tale on you told a tale on you.
+}
+{% endif %}

@@ -1,0 +1,159 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "One Dozen Roses"
+style = "Jazz"
+composer = "Dick Jurgens, Walter Donovan"
+poet = "Roger Lewis, Country Washburn"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e6c7261f-19dd-5792-bec1-36a74f448b99"
+location = "Ultimate-Fake-Book-C:493"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Dick Jurgens, Walter Donovan, Roger Lewis, Country Washburn - ONE DOZEN ROSES.mxl.
+	- source revision: http://wikifonia.org/node/16832/revisions/22345/view.
+	- book index reference: Ultimate-Fake-Book-C:493 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- check the first ending at source measure 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 f2 |
+	\repeat volta 2 {
+	s1 |
+	s2 d2:m |
+	g1:7 | \myEndLine
+	s1 |
+	f1 |
+	c1:7 |
+	f2 d2:m7 | \myEndLine
+	g2:m7 c2:7 |
+	f1 |
+	s2 d2:m |
+	g1:7 | \myEndLine
+	s1 |
+	f1 |
+	c1:7 |
+	f1 | \myEndLine
+	f1:7 |
+	bes1 |
+	s1 |
+	f1 | \myEndLine
+	s1 |
+	d2:m d2:m7 |
+	g1:7 |
+	c4:7 g4:m7 c4:dim c4:7 | \myEndLine
+	s1 |
+	f1 |
+	s2 d2:m |
+	g1:7 | \myEndLine
+	s1 |
+	f1 |
+	c1:7 |
+	} \alternative {
+	{
+	f2 f2:dim | \myEndLine
+	c1:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key f \major
+
+	r2 c'4 d'4 |
+	\repeat volta 2 {
+	f'2 f'4 f'4 |
+	d'4 c'4 d'4 f'4 |
+	a'2 g'4 a'4 |
+	g'4 f'2 g'4 |
+	a'4 c''4 a'4 c''4 |
+	c'2 d'2 |
+	a'1 ~ |
+	a'2 c'4 d'4 |
+	f'2 f'4 f'4 |
+	d'4 c'4 d'4 f'4 |
+	a'2 g'4 a'4 |
+	g'4 f'2 g'4 |
+	a'4 c''4 a'4 c''4 |
+	c'2 d'2 |
+	f'1 ~ |
+	f'4 f'4 g'4 a'4 |
+	bes'4 a'4 bes'4 a'4 |
+	bes'4 d''2 c''8 bes'8 |
+	a'4 c''4 a'4 c''4 ~ |
+	c''2. c'4 |
+	f'4 e'4 f'4 e'4 |
+	f'4 a'2 g'8 f'8 |
+	e'4 f'4 fis'4 g'4 ~ |
+	g'2 c'4 d'4 |
+	f'2 f'4 f'4 |
+	d'4 c'4 d'4 f'4 |
+	a'2 g'4 a'4 |
+	g'4 f'2 g'4 |
+	a'4 c''4 a'4 c''4 |
+	c'2 a'2 |
+	} \alternative {
+	{
+	f'2 d'8. f'16 as'8. d''16 |
+	c''2 c'4 d'4 |
+	}
+	{
+	f'1 ~ |
+	}
+	}
+	f'2 ~ f'8 r8 r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Give me one doz -- en ros -- es, Put my heart in be -- side them, And send them to the one
+	I love. She'll be glad to re -- ceive them, And L know she'll be -- lieve "them;" That's
+	some -- thing we've been talk -- ing of. There may be or -- ange blos -- soms la -- "ter;"
+	Kind of think that there will, "'Cause" she's done some -- thing to me, And my heart won't
+	keep still. Give me one doz -- en ros -- es, Put my heart in be -- side them, And send
+	them to the one I love _ _ _ _ _ Give me love
+}
+{% endif %}

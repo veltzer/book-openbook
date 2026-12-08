@@ -1,0 +1,159 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Teddy Bear"
+style = "Jazz"
+composer = "Kal Mann, Bernie Lowe"
+poet = "Kal Mann, Bernie Lowe"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c7c27c97-3594-53b5-9e82-d09ed772cc91"
+location = "Ultimate-Fake-Book-C:645"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Kal Mann, Bernie Lowe - Teddy Bear.mxl.
+	- source revision: http://wikifonia.org/node/3301/revisions/4203/view.
+	- book index reference: Ultimate-Fake-Book-C:645 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 34, 35; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1 |
+	s1 |
+	f1 |
+	c1 | \myEndLine
+	f1 |
+	s1 |
+	s1 |
+	c1 | \myEndLine
+	g1:7 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	f1 |
+	g1:7 |
+	f1 |
+	g1:7 | \myEndLine
+	f1 |
+	g1:7 |
+	f1 |
+	g1:7 | \myEndLine
+	c1 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	f1 |
+	s1 | \myEndLine
+	s1 |
+	c1 |
+	g1:7 |
+	s1 | \myEndLine
+	} \alternative {
+	{
+	c1 | \myEndLineVoltaNotLast
+	}
+	{
+	g2:7 c2 |
+	f2:7 c2 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	e'4 f'4 g'4 a'4 |
+	g'2. g'4 |
+	a'4 b'4 c''4 a'4 |
+	g'1 |
+	a'4 b'4 c''4 a'4 |
+	c''4 d''8 c''8 ~ c''4. a'8 |
+	c''4 d''4 c''4 a'4 |
+	g'4 g'4 a'4 g'4 |
+	b'1 ~ |
+	b'4 g'2 a'8 c''8 |
+	c''1 ~ |
+	c''2 r4 g'4 |
+	a'4 a'8 a'8 a'4 c''4 |
+	b'4 g'2 g'4 |
+	a'4 a'4 a'4 c''4 |
+	b'2. g'4 |
+	a'4 a'8 a'8 a'4 c''4 |
+	b'4 g'2 g'4 |
+	a'4 a'4 a'4 c''4 |
+	b'4 b'2 b'8 b'8 |
+	c''1 |
+	r4 c'4 e'4 a'4 |
+	g'1 ~ |
+	g'4 a'4 c''4 a'4 |
+	g'1 ~ |
+	g'1 |
+	a'4 b'4 c''4 a'4 |
+	c''4 d''8 c''8 ~ c''4. a'8 |
+	c''4 d''4 c''4 a'4 |
+	g'4 g'4 a'4 g'4 |
+	b'1 ~ |
+	b'4 g'2 a'8 c''8 |
+	} \alternative {
+	{
+	c''1 |
+	}
+	{
+	c''1 ~ |
+	c''2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Ba -- by let me be your lov -- in ted -- dy bear put a chain a -- round my neck __ and
+	lead me an -- y -- where oh let me be __ your ted -- dy bear __ I dont want to be your
+	ti -- ger cause ti -- gers play too rough I dont want to be your li -- on cause li -- ons
+	aint the kind upi love e -- nough Just wan -- na be __ your ted -- dy bear __ put a chain
+	a -- round my neck __ and lead me an -- y -- where oh let me be __ your ted -- dy bear
+	bear __
+}
+{% endif %}

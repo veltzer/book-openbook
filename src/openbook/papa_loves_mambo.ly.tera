@@ -1,0 +1,139 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Papa Loves Mambo"
+style = "Jazz"
+composer = "Al Hoffman, Dick Manning, Bix Reichner"
+poet = "Al Hoffman, Dick Manning, Bix Reichner"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "5d49f132-30fa-5dab-973d-2555f1db7778"
+location = "Ultimate-Fake-Book-C:507"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Al Hoffman, Dick Manning, Bix Reichner - Papa loves Mambo.mxl.
+	- source revision: http://wikifonia.org/node/9171/revisions/12589/view.
+	- book index reference: Ultimate-Fake-Book-C:507 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d1*5/8:m7 g4.:7 |
+	d1:m7 |
+	c1 |
+	s1 | \myEndLine
+	d1:m7 |
+	c1 |
+	g1:7 |
+	c1 | \myEndLine
+	d1*5/8:m7 g4.:7 |
+	d1:m7 |
+	c1 |
+	s1 | \myEndLine
+	d1:m7 |
+	c1 |
+	g1:7 |
+	c1 | \myEndLine
+	g2:7 d2:m7 |
+	g2.:7 g4:7 |
+	c1 |
+	s1 | \myEndLine
+	d1:m7 |
+	g2.:7 g4:7 |
+	c1 |
+	s1 | \myEndLine
+	g4:7 g2.:m7 |
+	g2.:7 g4:7 |
+	c1 |
+	s2. c4:m | \myEndLine
+	g1 |
+	d1:7 |
+	g1:7 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	a'8 a'8 a'8 a'8 ~ a'8 g'4. |
+	R1 |
+	a'8 a'8 a'8 a'8 ~ a'8 g'4. |
+	R1 |
+	d'8 f'8 a'8 c''8 ~ c''8 a'8 f'4 |
+	c'8 e'8 g'8 b'8 ~ b'8 g'8 e'4 |
+	b8 d'8 f'8 a'8 ~ a'8 f'8 d'4 |
+	g'4 r4 r2 |
+	a'8 a'8 a'8 a'8 ~ a'8 g'4. |
+	R1 |
+	a'8 a'8 a'8 a'8 ~ a'8 g'4. |
+	R1 |
+	d'8 f'8 a'8 c''8 ~ c''8 a'8 f'4 |
+	c'8 e'8 g'8 b'8 ~ b'8 g'8 e'4 |
+	b8 d'8 f'8 a'8 ~ a'8 f'8 b'4 |
+	c''4 r4 g'4 c''8 b'8 ~ |
+	b'4 r4 r2 |
+	r2 f'4 a'8 g'8 ~ |
+	g'8 r8 r4 r2 |
+	r2 e'4 g'8 f'8 ~ |
+	f'8 r8 r4 r2 |
+	r2 d'4 a'8 g'8 ~ |
+	g'8 r8 r4 r2 |
+	r2 g'4 c''8 b'8 ~ |
+	b'8 r8 r4 r2 |
+	r2 f'4 a'8 g'8 ~ |
+	g'8 r8 r4 r2 |
+	r2 g'4 a'4 |
+	b'8 b'8 b'8 b'8 ~ b'8 b'8 b'4 |
+	a'8 a'8 a'8 a'8 ~ a'8 c''8 c''4 |
+	d''4 r4 r2 |
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Pa -- pa loves Mam bo Ma -- ma loves mam bo look at "'em" sway with it get -- "tin'" so
+	gay with it shout -- "in'" O -- lay with it wow! Pa -- pa loves mam bo Ma -- ma loves mam
+	bo Pa -- pa does great with it swings like a gate with it he los -- es weight with it now
+	he goes to she goes fro he goes fast she goes slow he goes left she goes right Pa -- pas
+	look -- "in'" for Ma ma but Ma -- ma is no where in sight
+}
+{% endif %}

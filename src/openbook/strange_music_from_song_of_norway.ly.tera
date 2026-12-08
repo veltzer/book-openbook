@@ -1,0 +1,147 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Strange Music (from Song Of Norway)"
+style = "Jazz"
+composer = "Edvarg Grieg,Wright,Forrest."
+poet = "Adaptation by Robert Wright, George Forrest"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6695a26f-e91a-54ff-921b-1d5cde191bee"
+location = "Ultimate-Fake-Book-C:622"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Edvarg Grieg, Wright, Forrest., Adaptation by Robert Wright and George Forrest - Strange Music (from Song Of Norway).mxl.
+	- source revision: http://wikifonia.org/node/15181/revisions/20252/view.
+	- book index reference: Ultimate-Fake-Book-C:622 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- the archived part is marked as sounding an octave below its written pitch; the written pitch is kept.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- check source measure 21: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	f1/a |
+	aes1:dim |
+	g1:m7 |
+	c1:7 | \myEndLine
+	bes1 |
+	s1 |
+	g1:m7 |
+	s1 | \myEndLine
+	bes2/c bes2 |
+	g2:m7 c2:7 |
+	f1 |
+	s1 | \myEndLine
+	c2:m6/a d2:7 |
+	d1:7/fis |
+	g1:m |
+	s1 | \myEndLine
+	e1:7 |
+	e1:7/gis |
+	a1:m |
+	g2.:m7 c4:7 | \myEndLine
+	f1 |
+	s1 |
+	d1:7/fis |
+	s1 | \myEndLine
+	bes1/g |
+	c1:7 |
+	f2 f2:7/ees |
+	des1:7 | \myEndLine
+	g1:m7 |
+	c1:7 |
+	f1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key f \major
+
+	a'1 |
+	g'4 f'4 a4 c'4 |
+	d'1 ~ |
+	d'2 e'4 f'4 |
+	d'2 e'4 f'4 |
+	d'2 e'4 f'4 |
+	c''1 ~ |
+	c''1 |
+	d''1 |
+	c''4 bes'4 d'4 f'4 |
+	a'1 ~ |
+	a'2 d'4 e'4 |
+	f'4 g'4 d'4 e'4 |
+	f'4 g'4 d'4 e'4 |
+	f'1 ~ |
+	f'1 |
+	es'4. cis'8 d'2 ~ |
+	d'4 d'4 fis'4 a'4 |
+	a'4. g'8 bes'2 ~ |
+	bes'1 |
+	a'4. gis'8 b'2 |
+	bes'4 dis'4 \times 2/3 { e'4 gis'4 b'4 } |
+	c''1 ~ |
+	c''2. c'4 |
+	a'1 |
+	g'4 f'4 a4 c'4 |
+	d'1 ~ |
+	d'2 d'4 e'4 |
+	f'4 g'4 d'4 e'4 |
+	f'4 g'4 d'4 e'4 |
+	f'4 g'4 a'4 c''4 |
+	des''2. des''4 |
+	d''2 d'2 |
+	bes'4 bes'2 a'4 |
+	c''1 ~ |
+	c''1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Stange mu -- sic in my ears on -- ly now as you spoke did it start Strange mu -- sic of
+	the spheres Could its love -- ly hum be com -- ing from my heart You ap -- pear and I hear
+	song sub -- lime Song that I'm -- _ in -- cap -- a -- ble of So dear let me hold you near
+	While we trea -- sure "ev'" -- ry mea -- sure so that time can nev -- er change The
+	strange new mu -- sic of love
+}
+{% endif %}

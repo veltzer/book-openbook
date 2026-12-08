@@ -1,0 +1,128 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "See You Later, Alligator"
+style = "Jazz"
+composer = "Robert Guidry"
+poet = "Robert Guidry"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "56cfc2cc-df9f-5d9b-8bc8-74f03191e2e0"
+location = "Ultimate-Fake-Book-C:574"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Robert Guidry - See You Later, Alligator.mxl.
+	- source revision: http://wikifonia.org/node/3690/revisions/4785/view.
+	- book index reference: Ultimate-Fake-Book-C:574 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	c1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	f1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	f1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r4 a'8 g'8 c''8 g'8 a'8 e'8 |
+	\repeat volta 2 {
+	g'8 e'8 r4 r2 |
+	r4 a'8 g'8 c''8 g'8 a'8 e'8 |
+	g'8 e'8 r4 r2 |
+	r4 d''8 c''8 es''8 c''8 d''8 a'8 |
+	c''8 a'8 r4 r2 |
+	r4 a'8 g'8 c''8 g'8 a'8 e'8 |
+	g'8 e'8 r4 r2 |
+	r4 a'8 g'8 c''8 g'8 a'8 e'8 |
+	g'8 f'8 r4 r2 |
+	r4 a'8 c''8 c''8 g'8 a'8 c''8 |
+	c''4 r4 r2 |
+	r4 a'8 g'8 c''8 g'8 a'8 e'8 |
+	g'8 e'8 r4 r2 |
+	r4 a'8 g'8 c''4 a'8 e'8 |
+	g'8 e'8 r4 r2 |
+	r4 d''8 c''8 es''8 c''8 d''8 a'8 |
+	c''8 a'8 r4 r2 |
+	r4 a'8 g'8 c''4 a'8 e'8 |
+	g'8 e'8 r4 r2 |
+	r4 a'8 g'8 c''8 g'8 a'8 e'8 |
+	g'8 f'8 r4 r2 |
+	r4 a'8 c''8 c''8 g'8 a'8 c''8 |
+	c''4 r4 r2 |
+	r4 a'8 g'8 c''8 g'8 a'8 e'8 |
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Well I saw my ba -- by walk -- ing with an -- oth -- er man to -- day _ well, I saw my
+	ba -- by walk -- ing with an oth -- er man to -- day _ When I asked her what's the mat --
+	ter this is what I heard her "say:" See you lat -- er al -- li -- ga -- tor af -- ter
+	while croc -- o -- dile _ see you lat -- er al -- li -- ga -- tor af -- ter while croc --
+	o -- dile _ can't you see you're in my way now don't you know you cramp my style when I
+	thought of what she
+}
+{% endif %}

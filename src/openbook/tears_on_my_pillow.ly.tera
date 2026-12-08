@@ -1,0 +1,133 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Tears on My Pillow"
+style = "Jazz"
+composer = "Sylvester Bradford, Al Lewis"
+poet = "Sylvester Bradford, Al Lewis"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "28697a19-1353-58be-b98b-6c64a7fff2af"
+location = "Ultimate-Fake-Book-C:642"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Sylvester Bradford, Al Lewis - Tears on my Pillow.mxl.
+	- source revision: http://wikifonia.org/node/11807/revisions/15843/view.
+	- book index reference: Ultimate-Fake-Book-C:642 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 7, 8, 10; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c2. a2.:m |
+	d1*5/8:m g2..:7 |
+	c1*5/8 a2..:m |
+	d2.:m g2.:7 | \myEndLine
+	f2. g2.:7 |
+	f2. g2.:7 |
+	} \alternative {
+	{
+	c2. a2.:m |
+	d2.:m g2.:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c2. f4. g4.:7 | \myEndLineVoltaLast
+	}
+	}
+	c2 f2 c2 | \myEndLine
+	f4. g4.:7 c2. |
+	f4. g4.:7 c2. |
+	fis2.:7 g2.:7 |
+	fis2.:7 g2.:7 | \myEndLine
+	c2. a2.:m |
+	d2.:m g2.:7 |
+	c1*5/8 a2..:m |
+	d2.:m g2.:7 | \myEndLine
+	f2. g2.:7 |
+	f2.. g1*5/8:7 |
+	c2. f4. g4.:7 |
+	c1. | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 80
+	\time 12/8
+	\key c \major
+
+	\repeat volta 2 {
+	r4 g'8 e''4 d''8 c''8 d''8 e''8 ~ e''4. |
+	r8 r8 a'8 d''4 c''8 b'8 d''8 g'8 ~ g'4. |
+	r8 r8 g'8 e''4 d''8 c''8 d''8 e''8 ~ e''4. |
+	r8 r8 a'8 d''4 c''8 b'8 d''8 g'8 ~ g'4. |
+	r8 f'4 ~ f'8 a'8 c''8 b'8 g'4 ~ g'4. |
+	f'4. ~ f'8 a'8 c''8 b'8 g'4 b'8 c''8 d''8 |
+	} \alternative {
+	{
+	e''1. ~ |
+	e''1. |
+	}
+	{
+	e''4. ~ e''8 e''8 d''8 c''4. d''4. |
+	}
+	}
+	c''1. |
+	a'4 a'8 b'4 d''8 c''8 c''4 ~ c''4. |
+	a'4 a'8 b'4 d''8 c''2. |
+	cis''4 cis''8 cis''4 cis''8 d''4 d''8 d''4 d''8 |
+	cis''4 cis''8 cis''8 b'8 cis''8 d''2. |
+	r8 r8 g'8 e''4 d''8 c''8 d''8 e''8 ~ e''4. |
+	r8 r8 a'8 d''4 c''8 b'8 d''8 g'8 ~ g'4. |
+	r8 r8 g'8 e''4 d''8 c''8 d''8 e''8 ~ e''4. |
+	r8 r8 a'8 d''4 c''8 b'8 d''8 g'8 ~ g'4. |
+	r8 f'4 ~ f'8 a'8 c''8 b'8 g'4 ~ g'4. |
+	f'4. ~ f'8 a'8 c''8 b'8 g'4 b'8 c''8 d''8 |
+	e''4. ~ e''8 e''8 d''8 c''4. d''4. |
+	c''1. \fermata |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	You don't re -- mem -- ber me, but I re -- mem -- ber you. "'Twas" not so long a -- go You
+	broke my heart in two. Tears on my pil -- low, pain in my heart _ caused _ by you. _ hoo
+	hoo hoo hoo _ Love is not a gad -- get, love is not a toy. When you find the one you love
+	he'll fill your heart _ with joy. Be -- fore you go a -- way, my dar -- ling think of me.
+	There may be still a chance to end my mis -- er -- y Tears on my pil -- low pain in my
+	heart _ caused _ by _ hoo hoo hoo hoo hoo.
+}
+{% endif %}

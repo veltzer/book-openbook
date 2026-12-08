@@ -1,0 +1,106 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "America The Beautiful"
+style = "Jazz"
+composer = "Samuel Ward"
+poet = "Katherine Lee Bates"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2532cb9b-ea1e-5395-8f34-47adbea2087d"
+location = "Ultimate-Fake-Book-C:42"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Samuel Ward, Katherine Lee Bates - America The Beautiful.mxl.
+	- source revision: http://wikifonia.org/node/20454/revisions/27027/view.
+	- book index reference: Ultimate-Fake-Book-C:42 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	bes2 b2:dim7 |
+	f2.:7 bes4 |
+	c2:m7 f2:7 | \myEndLine
+	bes4 b4:dim7 f2:7 |
+	bes2. b4:dim/a |
+	f1 |
+	f4:dim f4 g4:m c4:7 | \myEndLine
+	f4 c4:7 f2:7 |
+	bes2 d4:m7 des4:dim7 |
+	c2:m7 f4:7 c4:m7 |
+	f2:7 ees4/g f4/a | \myEndLine
+	bes4 c4:m bes2:7 |
+	ees2. cis4:dim |
+	bes2/d bes4 bes4:7/aes |
+	c2:m7 f2:7 | \myEndLine
+	bes1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\partial 4 f'4 |
+	f'4. d'8 d'4 f'4 |
+	f'4. c'8 c'4 d'4 |
+	es'4 f'4 g'4 a'4 |
+	f'2. f'4 |
+	f'4. d'8 d'4 f'4 |
+	f'4. c'8 c'4 c''4 |
+	b'4 c''4 d''4 g'4 |
+	c''2. f'4 |
+	d''4. d''8 c''4 bes'4 |
+	bes'4. a'8 a'4 bes'4 |
+	c''4 a'4 g'4 f'4 |
+	bes'2. bes'4 |
+	bes'4. g'8 g'4 bes'4 |
+	bes'4. f'8 f'4 f'4 |
+	g'4 bes'4 f'4 c''4 |
+	bes'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	O beau -- til -- ful for spac -- ious skies For am -- ber waves of grain. For pur -- ple
+	moun -- tain maj -- es -- ties A -- bove the frui -- ted plains. A -- mer -- i -- ca! A --
+	mer -- i -- ca! God shed his grace on thee, And crown thy good with bro -- ther -- hood,
+	From sea to shin -- ing sea!
+}
+{% endif %}

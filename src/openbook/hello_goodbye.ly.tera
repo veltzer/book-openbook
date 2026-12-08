@@ -1,0 +1,103 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Hello, Goodbye"
+style = "Jazz"
+composer = "John Lennon, Paul McCartney"
+poet = "John Lennon, Paul McCartney"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "84fdc5fb-dfc9-524f-bf64-10753fcf28a2"
+location = "Ultimate-Fake-Book-C:245"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Lennon, Paul McCartney - Hello, Goodbye.mxl.
+	- source revision: http://wikifonia.org/node/7807/revisions/12983/view.
+	- book index reference: Ultimate-Fake-Book-C:245 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1 |
+	c1 |
+	g1:7 |
+	a1:m | \myEndLine
+	g1 |
+	a1:m |
+	g1:7 |
+	c2 g2:7 | \myEndLine
+	f1 |
+	c1 |
+	s1 |
+	f2 f2:m | \myEndLine
+	c1 |
+	s1 |
+	f2 f2:m |
+	c1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	d''8 f''4 f''8 ~ f''4 r4 |
+	c''8 e''4 e''8 ~ e''4 r4 |
+	b'8 d''4 d''8 ~ d''4 g'4 |
+	a'8 c''4 c''8 ~ c''4 e''4 |
+	g''1 |
+	r2 a''4 e''4 |
+	g''2. r4 |
+	g''4 e''8 c''8 d''4 r8 g'8 |
+	c''2. c''8 a'8 |
+	c''2 r8 g'8 c''8 e''8 |
+	g''2 r8 g'8 c''8 e''8 |
+	f''8 f''8 e''8 d''8 c''8 c''8 c''8 bes'8 |
+	c''2 r8 g'8 c''8 e''8 |
+	g''2 r8 g'8 c''8 e''8 |
+	f''8 f''8 e''8 d''8 c''8 c'''8 c'''8 bes''8 |
+	c'''1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	You say yes I say no You say stop and I say go go go oh _ no you say good -- bye and I say
+	hel -- lo hel -- lo, hel -- lo, I don't know why you say good -- bye I say hel -- lo
+	hel -- lo hel -- lo I don't know why you say good -- bye I say hel -- lo.
+}
+{% endif %}

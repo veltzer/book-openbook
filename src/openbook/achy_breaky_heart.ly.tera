@@ -1,0 +1,170 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Achy Breaky Heart"
+style = "Jazz"
+composer = "Don von Tress"
+poet = "Don von Tress"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "75b752be-1d8d-591e-82ce-3d7caf5de7b1"
+location = "Ultimate-Fake-Book-C:19"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Don von Tress - Achy Breaky Heart.mxl.
+	- source revision: http://wikifonia.org/node/22343/revisions/29440/view.
+	- book index reference: Ultimate-Fake-Book-C:19 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a1 |
+	s1 |
+	s1 |
+	e1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	a1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	e1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	a1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	e1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	a1 | \myEndLine
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	a1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	e1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	a1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\repeat volta 2 {
+	cis''8 cis''8 cis''8 b'8 a'4 r8 e'8 |
+	cis''8 a'8 cis''8 cis''8 a'8 e'8 r4 |
+	cis''8 a'8 cis''8 cis''8 cis''4 a'16 b'8. |
+	b'4 r4 r4 r8 b'8 |
+	b'8 gis'8 b'8 b'8 gis'8 fis'8 r8 e'8 |
+	b'8 b'8 b'8 b'8 gis'4 r8 b'8 |
+	b'8 a'8 b'8 a'8 cis''8 cis''8 b'8 a'8 |
+	a'8 cis''8 r4 r2 |
+	cis''8 cis''8 cis''8 b'8 a'4 r8 e'8 |
+	cis''8 a'8 cis''8 cis''8 a'16 fis'16 e'8 r4 |
+	cis''8 a'8 cis''8 cis''8 cis''8 e'8 a'8 cis''8 |
+	b'4 r4 r4 r8 b'8 |
+	b'8 gis'8 b'8 b'8 gis'4 r8 e'8 |
+	b'8 b'8 b'8 b'8 gis'4 r8 b'8 |
+	b'8 a'8 b'8 a'8 cis''8 cis''8 b'8 a'8 |
+	a'8 cis''8 r4 r2 |
+	\textMark \markup { \musicglyph "scripts.segno" } cis''4 cis''8 b'8 a'4 r8 e'8 |
+	cis''8 a'8 cis''8 cis''8 a'8 e'8 r8 e'8 |
+	cis''4 cis''4 a'8 e'8 a'8 b'8 |
+	b'4 r4 r4 r8 b'8 |
+	b'8 b'8 b'8 b'8 gis'4 r8 b'8 |
+	b'8 gis'8 b'8 cis''8 gis'8 e'8 r8 b'8 |
+	b'4 b'8 a'8 cis''8 cis''8 cis''8 a'8 _\markup{ \bold\tiny {to Coda} } |
+	a'4 r8 cis''8 ~ cis''2 ~ |
+	} \alternative {
+	{
+	cis''2. r4 |
+	}
+	{
+	R1 _\markup{ \bold\tiny {D.S. al Coda} } |
+	}
+	}
+	\textMark \markup { \musicglyph "scripts.coda" } a'4 r4 r2 |
+	cis''4 cis''8 b'8 a'4 r8 e'8 |
+	cis''8 a'8 cis''8 cis''8 a'8 e'8 r8 e'8 |
+	cis''4 cis''4 a'8 e'8 a'8 b'8 |
+	b'4 r4 r4 r8 b'8 |
+	b'8 b'8 b'8 b'8 gis'4 r8 b'8 |
+	b'8 gis'8 b'8 cis''8 gis'8 e'8 r8 b'8 |
+	b'4 b'8 a'8 cis''8 cis''8 b'8 a'8 |
+	a'4 r8 cis''8 ~ cis''2 ~ |
+	cis''2. a'8 e''8 ~ |
+	e''4 r4 r2 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	You can tell the world, you ne -- ver was my girl. __ _ You can burn my clothes when I'm
+	gone. Or you can tell your friends __ _ just what a fool I've been and laugh and joke a --
+	bout me on the phone. _ You can tell my arms go back __ _ to the _ farm. _ You can tell my
+	feet to hit the floor. Or you can tell my lips to tell my fin -- ger -- tips they won't be
+	rea -- ching out for you no more. _ Don't tell my heart, my ac -- hy brea -- ky heart __ _
+	I just don't think he'd un -- der -- stand. And if you tell my heart, my Ac -- hy Brea --
+	ky heart, __ _ he might blow __ _ up and kill this man. Ooh. __ man. Don't tell my heart,
+	my Ac -- hy Brea -- ky heart __ _ I just don't think he'd un -- der stand. And if you tell
+	my heart my Ac -- hy Brea -- ky heart, _ he might blow __ _ up and kill this man. Ooh. __
+}
+{% endif %}

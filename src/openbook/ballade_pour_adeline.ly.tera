@@ -1,0 +1,137 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Ballade Pour Adeline"
+style = "Jazz"
+composer = "Paul de Senn"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "7e74fefb-8ec3-50b9-924c-61217980ec48"
+location = "Ultimate-Fake-Book-C:62"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Paul de Senneville, Olivier Toussaint - Ballade Pour Adeline.mxl.
+	- source revision: http://wikifonia.org/node/3183/revisions/4027/view.
+	- book index reference: Ultimate-Fake-Book-C:62 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	d1:m |
+	g1 |
+	c1 | \myEndLine
+	s1 |
+	d1:m |
+	g1 |
+	c1 | \myEndLine
+	\repeat volta 2 {
+	a2:m e2:m |
+	f2 c2 |
+	a2:m e2:m |
+	f2 g2:7 | \myEndLine
+	s1 |
+	s1 |
+	c1 |
+	d1:m | \myEndLine
+	g1 |
+	c2 g2:7 |
+	c1 |
+	d1:m | \myEndLine
+	g1 |
+	} \alternative {
+	{
+	c2 g2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c2 g2:7 | \myEndLineVoltaLast
+	}
+	}
+	c1 |
+	d1:m | \myEndLine
+	g1 |
+	c2 g2:7 |
+	c2 g2:7 |
+	c1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	e'4 e'2 e'8 f'8 |
+	f'4 f'2. |
+	g'4 g'2 g'8 a'8 |
+	e'1 |
+	e'4 e'2. |
+	f'4 f'2. |
+	g'4 g'2 g'8 a'8 |
+	e'2. r4 |
+	\repeat volta 2 {
+	e'8 c''8 b'8 a'8 b8 b'8 a'8 g'8 |
+	a'4 g'8 f'8 e'8 d'8 c'8 b8 |
+	e'8 c''8 b'8 a'8 b8 b'8 a'8 g'8 |
+	a'4 g'8 f'8 g'8 c'8 d'8 f'8 |
+	g8 c'8 d'8 g'8 d'8 f'8 g'8 d''8 |
+	g'8 b'8 d''8 c''8 b'8 a'8 g'8 f'8 |
+	e'4 e'2 e'8 f'8 |
+	f'4 f'2. |
+	g'4 g'2 g'8 a'8 |
+	e'4 g'4 f'4 d'4 |
+	e'4 e'2. |
+	f'4 f'2. |
+	g'4 g'2 g'8 a'8 |
+	} \alternative {
+	{
+	e'4 d'4 e'4 g'4 |
+	}
+	{
+	e'4 c'4 f'4 g'4 |
+	}
+	}
+	e'4 e'2. |
+	f'4 f'2. |
+	g'4 g'2 g'8 a'8 |
+	e'2 f'4 g'8 a'8 |
+	e'2 f'4 g'8 a'8 |
+	c''1 |
+	R1 |
+	\endBar
+}
+{% endif %}

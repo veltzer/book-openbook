@@ -1,0 +1,121 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Love Me Tender"
+style = "Jazz"
+composer = "Elvis Presley"
+poet = "Elvis Presley"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "317523dc-337c-5996-bc0b-334397325090"
+location = "Fakebook_Django:126"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Elvis Presley - Love me tender.mxl.
+	- source revision: http://wikifonia.org/node/217/revisions/20179/view.
+	- book index reference: Fakebook_Django:126 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g1 |
+	a1:7 |
+	d4:7sus4 d2.:7 |
+	g1 | \myEndLine
+	g1 |
+	a1:7 |
+	d4:7sus4 d2.:7 |
+	g1 | \myEndLine
+	g2 b2:7 |
+	e2:m g2:7 |
+	c2:maj7 c2:m |
+	g1 | \myEndLine
+	g4 d4:m6 e4 e4:7 |
+	a1:7 |
+	} \alternative {
+	{
+	d4:7sus4 d2.:7 |
+	g1 | \myEndLineVoltaNotLast
+	}
+	{
+	d4:7sus4 d2.:7 | \myEndLineVoltaLast
+	}
+	}
+	g1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	d'4 g'4 fis'4 g'4 |
+	a'4 e'4 a'2 |
+	g'4 fis'4 e'4 fis'4 |
+	g'1 |
+	d'4 g'4 fis'4 g'4 |
+	a'4 e'4 a'2 |
+	g'4 fis'4 e'4 fis'4 |
+	g'1 |
+	b'4 b'4 b'8 b'4. |
+	b'4 b'4 b'2 |
+	b'4 a'4 g'4 a'4 |
+	b'1 |
+	b'4 b'4 c''4 b'4 |
+	a'4 e'4 a'2 |
+	} \alternative {
+	{
+	g'4 fis'4 e'4 fis'4 |
+	g'1 |
+	}
+	{
+	g'4 fis'4 b'4. a'8 |
+	}
+	}
+	g'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Love me ten -- der love me sweet, ne -- ver let me go. You have made my life com -- plete,
+	and I love you so. Love me ten -- der, love me true, all my dreams ful -- filled. For my
+	dar -- ling, I love you, and I al -- ways will. "'till" the end of time.
+}
+{% endif %}

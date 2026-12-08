@@ -1,0 +1,154 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Jingle Bells"
+style = "Jazz"
+composer = "James Lord Pierpont"
+poet = "James Lord Pierpont"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d643cdb0-2fc8-51d3-9fd2-e7e886fe3bae"
+location = "Colorado:263"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/James Lord Pierpont - Jingle Bells.mxl.
+	- source revision: http://wikifonia.org/node/926/revisions/25657/view.
+	- book index reference: Colorado:263 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 3 {
+	g1 |
+	s1 |
+	s1 |
+	c1 | \myEndLine
+	s2 a2:m |
+	d1 |
+	s2 d2:7 |
+	g1 | \myEndLine
+	g1 |
+	s1 |
+	s1 |
+	c1 | \myEndLine
+	s2 a2:m |
+	g1/d |
+	s2 d2:7 |
+	g2 d2:7 | \myEndLine
+	g1 |
+	s1 |
+	s1 |
+	s2 g2:7 | \myEndLine
+	c1 |
+	g1 |
+	a1:7 |
+	d1:7 | \myEndLine
+	g1 |
+	s1 |
+	s1 |
+	s2 g2:7 | \myEndLine
+	c1 |
+	g1 |
+	d2 d2:7 |
+	} \alternative {
+	{
+	g1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 3 {
+	d'4 b'4 a'4 g'4 |
+	d'2 r4 d'8 d'8 |
+	d'4 b'4 a'4 g'4 |
+	e'2 r4 e'4 |
+	e'4 c''4 b'4 a'4 |
+	fis'2 r4 fis'4 |
+	d''4 d''4 c''4 a'4 |
+	b'2 r4 d'4 |
+	d'4 b'4 a'4 g'4 |
+	d'2 r4 d'4 |
+	d'4 b'4 a'4 g'4 |
+	e'2 r4 e'4 |
+	e'4 c''4 b'4 a'4 |
+	d''4 d''4 d''4. d''8 |
+	e''4 d''4 c''4 a'4 |
+	g'2 d''2 |
+	b'4 b'4 b'2 |
+	b'4 b'4 b'2 |
+	b'4 d''4 g'4. a'8 |
+	b'2 ~ b'4 r4 |
+	c''4 c''4 c''4. c''8 |
+	c''4 b'4 b'4 b'8 b'8 |
+	b'4 a'4 a'4 b'4 |
+	a'2 d''2 |
+	b'4 b'4 b'2 |
+	b'4 b'4 b'2 |
+	b'4 d''4 g'4. a'8 |
+	b'2 ~ b'2 |
+	c''4 c''4 c''4. c''8 |
+	c''4 b'4 b'4 b'8 b'8 |
+	d''4 d''4 c''4 a'4 |
+	} \alternative {
+	{
+	g'2. d'4 |
+	}
+	{
+	g'1 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Dash -- ing through the snow. In a one -- horse o -- pen sleigh. _ O'er the fields we go.
+	_ Laugh -- ing all the way. _ Bells on bob tail ring. _ Mak -- ing spir -- its bright.
+	What fun it is to laugh and sing, a sleigh -- ing song to -- night. Oh! Jin -- gle bells,
+	jin -- gle bells, jin -- gle all the way. Oh! What fun it is to ride in a one -- horse
+	o -- pen sleigh! Hey! Jing -- le bells, jing -- le bells, jin -- gle all the way. Oh, what
+	fun it is to ride in a one -- horse o -- pen sleigh! _ sleigh!
+}
+{% endif %}

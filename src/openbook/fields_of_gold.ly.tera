@@ -1,0 +1,229 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Fields of Gold"
+style = "Jazz"
+composer = "Sting"
+poet = "Sting"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d0ef4ede-256f-598f-9423-f76ca207e67a"
+location = "Ultimate-Fake-Book-C:189"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Sting - Fields of Gold.mxl.
+	- source revision: http://wikifonia.org/node/7925/revisions/10898/view.
+	- book index reference: Ultimate-Fake-Book-C:189 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 40, 41, 55, 56, 57, 58; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	b1:sus2 |
+	g1 |
+	s1 | \myEndLine
+	d1 |
+	b1:sus2 |
+	g4. d1*5/8 |
+	g4./b a1*5/8 | \myEndLine
+	b1:m7 |
+	g1 |
+	d1 |
+	s1 | \myEndLine
+	b1:sus4 |
+	g1 |
+	s1 |
+	d1 | \myEndLine
+	b1:sus2 |
+	g4. d1*5/8 |
+	g4./b a1*5/8 |
+	} \alternative {
+	{
+	d1 | \myEndLineVoltaNotLast
+	}
+	{
+	d1 | \myEndLineVoltaLast
+	}
+	}
+	g1 |
+	d1 |
+	g1 |
+	d1 | \myEndLine
+	g1 |
+	d1 |
+	g2/b a2 |
+	d1 | \myEndLine
+	g4./b a1*5/8 |
+	d1 |
+	g4./b a1*5/8 |
+	d1 | \myEndLine
+	s1 |
+	b1:sus2 |
+	g1 |
+	s1 | \myEndLine
+	d1 |
+	b1:sus2 |
+	g2 d2 |
+	g2/b a2 | \myEndLine
+	d1 |
+	\repeat volta 2 {
+	b1:sus2 |
+	g1 |
+	s1 | \myEndLine
+	d1 |
+	b1:sus2 |
+	g4. d1*5/8 |
+	g4./b a1*5/8 | \myEndLine
+	} \alternative {
+	{
+	d1 | \myEndLineVoltaNotLast
+	}
+	{
+	d1 | \myEndLineVoltaLast
+	}
+	}
+	g4./b a1*5/8 |
+	d1 |
+	s4. a1*5/8 | \myEndLine
+	\repeat volta 2 {
+	d1*1/3 g1*1/3/d g1*1/3 |
+	g2/d d2 |
+	g2/d d2 |
+	g2/d d2 | \myEndLine
+	}
+	d1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	r2 r4 d''8 cis''8 |
+	\repeat volta 2 {
+	b'8 a'4 a'8 r4 d''8 cis''8 |
+	b'8 a'4 b'8 ~ b'4 r8 d'8 |
+	b'4 a'8 a'8 ~ a'4 d'8 fis'8 ~ |
+	fis'8 a'8 r4 r4 d''8 cis''8 |
+	b'8 a'4 a'8 r4 d''8 cis''8 |
+	b'8 a'4 a'8 r4 e'8 fis'8 |
+	g'8 fis'4 fis'8 ~ fis'8 e'8 d'4 |
+	R1 |
+	R1 |
+	R1 |
+	r2 r4 d''8 cis''8 |
+	b'8 a'4 a'8 r4 d''8 cis''8 |
+	b'4 a'8 b'8 ~ b'4 r8 d'8 |
+	b'4 a'8 a'8 ~ a'4 d'8 fis'8 ~ |
+	fis'8 a'8 r4 r4 d''8 cis''8 |
+	b'4 a'8 a'8 r4 d''8 cis''8 |
+	b'8 a'4 a'8 r4 fis'8 g'8 ~ |
+	g'4 fis'8 fis'8 ~ fis'8 e'8 d'4 |
+	} \alternative {
+	{
+	r2 r4 d''8 cis''8 |
+	}
+	{
+	R1 |
+	}
+	}
+	r4 r8 a'8 a'8 a'8 a'4 |
+	b'8 a'8 a'4 a'4 d'4 |
+	r4 r8 a'8 a'8 a'8 a'4 |
+	b'8 a'8 a'4 a'4 d'4 |
+	r8 e'8 a'8 a'8 ~ a'4 a'8 a'8 |
+	b'4 a'4 a'4 fis'8 g'8 ~ |
+	g'4 fis'8 fis'8 ~ fis'8 e'8 d'4 |
+	r2 r4 \times 2/3 { d'8 e'8 fis'8 } |
+	g'4 fis'8 fis'8 ~ fis'8 e'8 d'4 |
+	r2 r4 \times 2/3 { d'8 e'8 fis'8 } |
+	g'4 fis'8 fis'8 ~ fis'8 e'8 d'4 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	r2 r4 d''8 cis''8 |
+	\repeat volta 2 {
+	b'8 a'4 a'8 r4 d''8 cis''8 ~ |
+	cis''8 b'16 a'16 b'2 r8 d'8 |
+	b'4 a'8 a'8 ~ a'4 d'8 fis'8 ~ |
+	fis'8 a'8 r4 r4 d''8 cis''8 |
+	b'4 a'8 a'8 r4 d''8 cis''8 |
+	b'8 a'4 a'8 r4 fis'8 g'8 ~ |
+	g'4 fis'8 fis'8 ~ fis'8 e'8 d'4 |
+	} \alternative {
+	{
+	r2 r4 d''8 cis''8 |
+	}
+	{
+	r2 r4 \times 2/3 { d'8 e'8 fis'8 } |
+	}
+	}
+	g'4 fis'8 fis'8 ~ fis'4 e'8 d'8 |
+	r2 r4 \times 2/3 { d'8 e'8 fis'8 } |
+	g'4 fis'8 fis'8 ~ fis'8 e'8 d'4 ~ |
+	\repeat volta 2 {
+	d'1 |
+	d'1 |
+	d'1 |
+	d'1 |
+	}
+	d'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	You'll re -- mem -- ber me when the west -- wind moves __ up -- on the fields of bar --
+	ley. You'll for -- get the sun in his jeal -- ous sky as we walk in fields of gold. So she
+	took her love for to gaze a -- while up -- on the fields of bar -- ley. In his arms she
+	fell as her hair came down a -- mong the fields of gold Will you I nev -- er made pro --
+	mis -- es light -- ly, and there have been some that I've brok -- en, but I swear in the
+	days still left we'll walk in fields of gold. We'll _ _ walk in fields of gold. We'll _ _
+	walk in fields of gold. Man -- y years have passed since those sum -- mer days a -- mong
+	the fields of bar -- ley. See the child -- ren run as the sun goes down a -- mong the
+	fields of gold. You'll re -- when _ we walked in fields of gold, when _ we walked in
+	fields of gold.
+}
+{% endif %}

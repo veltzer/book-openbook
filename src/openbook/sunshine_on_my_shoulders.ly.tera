@@ -1,0 +1,161 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Sunshine on My Shoulders"
+style = "Jazz"
+composer = "John Denver, Mike Taylor, Dick Kniss"
+poet = "John Denver"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "32766f60-3f43-5c24-a59c-78af8403ec93"
+location = "Ultimate-Fake-Book-C:627"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Denver, Mike Taylor, Dick Kniss - Sunshine on my shoulders.mxl.
+	- source revision: http://wikifonia.org/node/5593/revisions/7671/view.
+	- book index reference: Ultimate-Fake-Book-C:627 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c2. f4 |
+	c2. f4 |
+	c4 f2. |
+	c1 | \myEndLine
+	s2. f4 |
+	c4 f2. |
+	d1:m |
+	g1:7 | \myEndLine
+	c2. f4 |
+	c4 f2. |
+	c4 f2. |
+	c1 | \myEndLine
+	s2. f4 |
+	c2. f4 |
+	c1 |
+	f1 | \myEndLine
+	c2 d2:m |
+	e2:m f2 |
+	c4 d2.:m |
+	e2.:m f4 | \myEndLine
+	c4 d2.:m |
+	e2:m f2 |
+	d1:m |
+	g1:7 | \myEndLine
+	c2 d2:m7 |
+	e2:m f2 |
+	c2 d2:m |
+	e2:m f2 | \myEndLine
+	c4 d2.:m |
+	e2:m f2 |
+	c1 |
+	d1:m | \myEndLine
+	}
+	e1:m |
+	c2. f4 |
+	c4 f2. |
+	c1 | \myEndLine
+	e1:m |
+	c2. f4 |
+	c1 |
+	c1 | \myEndLine
+	e1:m |
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	e'4 g'2 a'8 c''8 |
+	f''4 e''2 d''8 c''8 |
+	d''4 e''2. |
+	R1 |
+	e'4 g'2 a'8 c''8 |
+	f''4 r4 e''4 d''8 c''8 |
+	d''1 ~ |
+	d''1 |
+	e'4 g'2 a'8 c''8 |
+	f''4 e''2 d''8 c''8 |
+	d''4 e''2. |
+	r1 |
+	e'4 g'2 a'8 c''8 |
+	f''4 e''2 c''8 d''8 |
+	c''1 ~ |
+	c''1 |
+	e'4 g'4 a'4. g'8 |
+	c''2 g'4 c''8 d''8 |
+	f''4 e''2. ~ |
+	e''2. e'4 |
+	e'8 g'8 c''2 g'4 |
+	f''2 e''4 d''8 c''8 |
+	d''1 ~ |
+	d''1 |
+	e'4 g'4 a'4. g'8 |
+	c''2 g'4 c''8 d''8 |
+	f''4 e''4 c''2 |
+	r2 r4 e'4 |
+	e'8 g'8 c''2 g'4 |
+	f''4 e''4 c''4. d''8 |
+	c''1 ~ |
+	c''1 |
+	}
+	c''1 |
+	e'4 g'2 a'8 c''8 |
+	f''8 e''8 c''2 d''8 e''8 |
+	c''1 ~ |
+	c''1 |
+	e'4 g'2 a'8 c''8 |
+	f''4 e''2. ~ |
+	e''1 ~ |
+	e''1 ~ |
+	e''1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Sun -- shine on my shoul -- ders make me hap -- py sun -- shine in my eyes can make me cry
+	sun -- shine on the wa -- ter looks so love -- ly sun -- shine al -- most al -- ways makes
+	me high If I had a day that I could give you I'd give to you a day just like to -- day If
+	I had a song that I could sing for you I'd sing a song to make you feel this way _ sun --
+	shine al -- most all the time makes me high sun -- shine al -- most al -- ways
+}
+{% endif %}

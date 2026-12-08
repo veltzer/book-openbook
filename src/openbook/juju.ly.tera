@@ -1,0 +1,154 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "JuJu"
+style = "Jazz"
+composer = "Wayne Shorter"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "988c683d-c64d-5fbf-bedb-35b20a8ceb0d"
+location = "Great_Gig_Book:391"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Wayne Shorter - JuJu.mxl.
+	- source revision: http://wikifonia.org/node/10160/revisions/22547/view.
+	- book index reference: Great_Gig_Book:391 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- the archived part has no key signature; it is set without one.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	b2.:aug7 |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	b2.:aug7 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	b2.:aug7 |
+	s2. |
+	a2.:7 |
+	s2. | \myEndLine
+	aes2.:maj7 |
+	s2. |
+	e2.:m7 |
+	s2. | \myEndLine
+	f2.:maj7 |
+	s2. |
+	b2.:m7 |
+	s2. | \myEndLine
+	f2.:maj7 |
+	s2. |
+	} \alternative {
+	{
+	b2.:m7 |
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	b2.:m7 |
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	\repeat volta 2 {
+	b'4 b'4 b'4 |
+	b'4 b'4 b'4 |
+	b'4 b'4 b'4 |
+	} \alternative {
+	{
+	b'4 b'4 b'4 |
+	}
+	{
+	r4 r8 b''4 a''8 |
+	}
+	}
+	\repeat volta 2 {
+	b''4 a''8 a''8 ~ a''8 g''8 |
+	a''4 g''8 g''8 ~ g''8 dis''8 |
+	g''2. |
+	r4 r8 b''4 a''8 |
+	b''4 a''8 a''8 ~ a''8 g''8 |
+	a''4 g''8 g''8 ~ g''8 dis''8 |
+	g''2. |
+	r2. |
+	bes''2 bes''4 |
+	bes''4 c'''4 d'''4 |
+	cis'''4 e'''8 g''8 ~ g''4 |
+	r4 r4 g'16 as'16 c''16 es''16 |
+	g''2 g''4 |
+	g''4 as''4 c'''4 |
+	b''4 d'''8 e''8 ~ e''4 |
+	r2. |
+	g''2 g''4 |
+	g''4 e''4 a''4 |
+	d''2. |
+	r2. |
+	g''2 g''4 |
+	g''4 e''4 a''4 |
+	} \alternative {
+	{
+	d'''2. |
+	r4 r8 b''4 a''8 |
+	}
+	{
+	d''2. ~ |
+	d''2. |
+	}
+	}
+	\endBar
+}
+{% endif %}

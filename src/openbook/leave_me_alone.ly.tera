@@ -1,0 +1,125 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Leave Me Alone"
+style = "Jazz"
+composer = "Linda Laurie"
+poet = "Linda Laurie"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "ed6884f2-6b89-5960-8358-9efac2e451bb"
+location = "Ultimate-Fake-Book-C:373"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Linda Laurie - Leave Me Alone.mxl.
+	- source revision: http://wikifonia.org/node/5399/revisions/7345/view.
+	- book index reference: Ultimate-Fake-Book-C:373 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:7 |
+	f1:7 |
+	g1:7 |
+	f1:7 | \myEndLine
+	g1:7 |
+	f1:7 |
+	g1:7 |
+	f1:7 | \myEndLine
+	g1:7 |
+	f1:7 |
+	g1:7 |
+	f1:7 | \myEndLine
+	g1:7 |
+	f1:7 |
+	g1:7 |
+	s1 | \myEndLine
+	s1 |
+	\repeat volta 2 {
+	c1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	g1:7 | \myEndLine
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	b'4 b'4 b'4 b'4 |
+	a'4 f'2. |
+	r4 b'8 b'8 b'4 b'4 |
+	a'1 |
+	r4 b'8 b'8 b'4 b'4 |
+	a'4 f'2. |
+	r4 b'4 b'4 b'8 b'8 |
+	a'1 |
+	r4 d''8 d''8 d''4 d''4 |
+	c''4 a'2. |
+	r4 d''8 d''8 d''4 d''4 |
+	c''1 |
+	r4 d''8 d''8 d''4 d''4 |
+	c''4 a'2. |
+	d''4 d''8 d''8 d''4 d''4 |
+	d''1 ~ |
+	d''4 e''8 d''8 c''8 a'8 g'4 |
+	\repeat volta 2 {
+	e'8 e'8 e'4 e'4 e'8 e'8 |
+	g'8 g'8 g'4 g'4 g'4 |
+	c''8 c''8 c''4 c''4 c''4 |
+	e''8 e''8 e''4 e''2 |
+	e''8 c''8 c''4 c''4 g'4 |
+	g'8 e'8 e'4 e'4 g'4 |
+	e'4 d'2. |
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Big ole Ru -- by red dress wan -- ders round the town talk -- in to her -- self now
+	some -- times set -- tin down dont you get too close now Ru -- by runs a -- way poor old
+	Ru -- by red dress born on a sor -- ry day I can hear her say Leave me a -- lone won't you
+	leave me a -- lone please leave me a -- lone now leave me a -- lone leave me a -- lone
+	please leave me a -- lone yes leave me.
+}
+{% endif %}

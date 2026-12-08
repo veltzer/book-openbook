@@ -1,0 +1,143 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Stripper"
+style = "Jazz"
+composer = "David Rose"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "feb7d545-b72f-5e24-abf1-27c3edc1b505"
+location = "Great_Gig_Book:289"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/David Rose - The Stripper.mxl.
+	- source revision: http://wikifonia.org/node/10975/revisions/14828/view.
+	- book index reference: Great_Gig_Book:289 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 30; the archive places successive symbols at the same offset.
+	- check the first ending at source measure 29: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f1 |
+	bes1:m6 |
+	f1 |
+	f8:7 e4:7 ees4.:7 d4:7 | \myEndLine
+	g1:9 |
+	c1:9 |
+	f4.:7 des1*5/8:7 |
+	g4.:m7 g4:9.5- c4.:7 | \myEndLine
+	f1 |
+	bes1:m6 |
+	f1 |
+	f8:7 e4:7 ees4.:7 d4:7 | \myEndLine
+	g1:9 |
+	c1:9 |
+	f4 f4:7 f4:dim bes4:m |
+	f1 | \myEndLine
+	f1:7 |
+	s1 |
+	f1:7 |
+	s1 | \myEndLine
+	g1:7 |
+	c4:7 g4:m7 c4:dim c4:7 |
+	f1 |
+	bes1:m6 | \myEndLine
+	f1 |
+	f8:7 e4:7 ees4.:7 d4:7 |
+	g1:9 |
+	c1:9 | \myEndLine
+	} \alternative {
+	{
+	f1 |
+	c2:7 g4:m7 c4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f2 des2:7 | \myEndLineVoltaLast
+	}
+	}
+	g4:m7 c8:7.5- f1*5/8 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	c'8 d'4 f'8 ~ f'4. a'8 |
+	g'8 f'4 des'8 ~ des'2 |
+	c'8 d'4 f'8 ~ f'4. a'8 |
+	c''8 b'4 bes'8 ~ bes'4 fis'4 |
+	a'4 r8 a'8 a'4 r8 a'8 |
+	a'4 r8 a'8 a'4 r8 a'8 |
+	c''8 b'8 c''8 des''8 ~ des''4. des''8 |
+	d''4 bes'8 a'8 ~ a'8 g'4. |
+	c'8 d'4 f'8 ~ f'4. a'8 |
+	g'8 f'4 des'8 ~ des'2 |
+	c'8 d'4 f'8 ~ f'4. a'8 |
+	c''8 b'4 bes'8 ~ bes'4 fis'4 |
+	a'4 r8 a'8 a'4 r8 a'8 |
+	a'4 r8 a'8 a'4 r8 a'8 |
+	f'4 c''8. c''16 b'8. b'16 bes'8. bes'16 |
+	a'8. bes'16 b'8. c''16 ~ c''4 f'4 |
+	es''2 ~ es''8. d''16 des''8. c''16 |
+	bes'4 bes'8. bes'16 bes'4 bes'8. bes'16 |
+	es''2 ~ es''8. d''16 des''8. c''16 |
+	bes'4 bes'8. bes'16 bes'4 bes'8. bes'16 |
+	d''8. des''16 c''8. b'16 d''8. des''16 c''8. b'16 |
+	c''4 d''4 es''4 e''4 |
+	c'8 d'4 f'8 ~ f'4. a'8 |
+	g'8 f'4 des'8 ~ des'2 |
+	c'8 d'4 f'8 ~ f'4. a'8 |
+	c''8 b'4 bes'8 ~ bes'4 fis'4 |
+	a'4 r8 a'8 a'4 r8 a'8 |
+	a'4 r8 a'8 a'4 r8 a'8 |
+	} \alternative {
+	{
+	f'4 f''2 d''4 |
+	e''8. dis''16 e''8 c''8 ~ c''2 |
+	}
+	{
+	c''4 r4 des''4 r8 des''8 |
+	}
+	}
+	d''8 es''8 e''8 f''8 ~ f''4 r4 |
+	\endBar
+}
+{% endif %}

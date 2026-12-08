@@ -1,0 +1,156 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Mess Of Blues"
+style = "Jazz"
+composer = "Doc Pomus, Mort Shuman"
+poet = "Doc Pomus, Mort Shuman"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "ad6acbb9-95af-5d89-b11b-9995ae9dca2f"
+location = "The_Real_Book_Of_Blues:4"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Doc Pomus & Mort Shuman - A Mess Of Blues.mxl.
+	- source revision: http://wikifonia.org/node/669/revisions/875/view.
+	- book index reference: The_Real_Book_Of_Blues:4 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 1*5/16 s1*5/16 |
+	\repeat volta 2 {
+	c1:7 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	f1:7 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	g1:7 |
+	f1:7 |
+	c1 | \myEndLine
+	} \alternative {
+	{
+	g1:7 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	f1:7 |
+	s1 |
+	c2.:7 b4:7 | \myEndLine
+	c1:7 |
+	f1:7 |
+	s1 |
+	g1:7 | \myEndLine
+	s1 |
+	c1:7 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	f1:7 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	g1:7 |
+	f1:7 |
+	c2:7 f2:7 | \myEndLine
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 1*5/16 g'16 a'8. g'16 |
+	\repeat volta 2 {
+	bes'4 bes'4 bes'4 a'4 |
+	g'8 g'4. r8. g'16 a'8. g'16 |
+	bes'4 bes'4 bes'4 a'8 g'8 ~ |
+	g'2 r8. c''16 d''8. c''16 |
+	es''4 es''4 es''4 d''4 |
+	c''8 c''4. r2 |
+	es''8. es''16 es''4 es''4 d''8 c''8 ~ |
+	c''2 g'4 a'4 |
+	b'4 d''4 b'4 g'4 |
+	f'4 g'4 es''4 d''8 c''8 ~ |
+	c''1 |
+	} \alternative {
+	{
+	r2 r8. g'16 a'8. g'16 |
+	}
+	{
+	r1 |
+	}
+	}
+	a'4 c''4 c''4 a'4 |
+	c''2 e''2 |
+	bes'4 a'4 g'4 dis'4 |
+	e'2. r4 |
+	a'4 c''4 c''4 d''4 |
+	es''4 d''8 c''8 ~ c''4. c''8 |
+	b'4 d''4 b'4 g'8 g'8 ~ |
+	g'2 r8. g'16 a'8. g'16 |
+	bes'4 bes'4 bes'4 a'4 |
+	g'8 g'4. r4 a'4 |
+	bes'4 bes'4 bes'4 a'4 |
+	g'2 r8. c''16 d''8. c''16 |
+	es''4 es''4 es''4 d''4 |
+	c''8 c''4. r8. c''16 d''8. c''16 |
+	es''4 es''4 es''4 d''8 c''8 ~ |
+	c''2 g'4 a'4 |
+	b'4 d''4 b'4 g'4 |
+	f'4 g'4 es''4 d''8 c''8 ~ |
+	c''2 ~ c''2 |
+	c''2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I just _ got your "let-" ter, "ba-" "by;" "a-" too _ bad you can't come home. I _ _ swear
+	I'm "go-" "in'" "cra-" zy, "sit-" "tin'" here all "a-" lone. Since you're gone _ _ I got a
+	mess of blues. I ain't _ Whoops, there goes a "tear-" drop, "roll-" "in'" down my face. If
+	you cry when you're in love, it sure ain't no "dis-" grace. I "got-" ta get "my-" self
+	"to-" "geth-" er, "be-" fore I lose my mind. I'm "gon-" na catch the next train "go-"
+	"in'," and _ _ leave my blues "be-" hind. Since you're gone _ _ I got a mess of blues.
+}
+{% endif %}

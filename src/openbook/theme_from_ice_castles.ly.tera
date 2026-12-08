@@ -1,0 +1,167 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Theme from Ice Castles"
+style = "Jazz"
+composer = "Marvin Hamlisch"
+poet = "Nikka Costa"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "001ec0c3-cea6-525a-b30d-77717791585d"
+location = "TheBook:125"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Marvin Hamlisch, Nikka Costa - Theme from Ice Castles.mxl.
+	- source revision: http://wikifonia.org/node/13986/revisions/18757/view.
+	- book index reference: TheBook:125 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 8, 9, 10, 11, 13, 19, 20, 22, 23, 29, 30, 31, 32, 34, 36, 38, 41; the archive places successive symbols at the same offset.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the first ending at source measure 12: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	bes1:9 |
+	c1:7/bes |
+	bes1:9 |
+	c1:m7/f | \myEndLine
+	bes1 |
+	f1/bes |
+	f1:m7/bes |
+	ees2.:maj7 ees32 ees32 d16.:m d16.:m | \myEndLine
+	c2:m7 f8 f8 f8:7/ees f8:7/ees |
+	d2:m7 g8:m g8:m g32:m g32:m f16. f16. |
+	ees2 f8 f8 f8:7/ees f8:7/ees |
+	} \alternative {
+	{
+	d2:m g2:m7 | \myEndLine
+	ees2:maj7 ees16:6 d16:sus4 ees16:6 d16:sus4 d4:7 |
+	g4:m g4:m7/f c2:7/e |
+	c1:m7 |
+	c1:m7/f | \myEndLineVoltaNotLast
+	}
+	{
+	bes1 | \myEndLineVoltaLast
+	}
+	}
+	g1:m |
+	d2:m g4:m g4:m |
+	d2:m c8:m c8:m f8 f8 |
+	bes1 | \myEndLine
+	c2:m d4:m d4:m |
+	ees4 d4:m c4:7 c4:7 |
+	c1:m7/f |
+	c1:m7/f | \myEndLine
+	bes1:maj7 |
+	f1/bes |
+	f1:m7/bes |
+	ees2.:maj7 ees32 ees32 d16.:m d16.:m | \myEndLine
+	c2:m7 f8 f8 f8:7/ees f8:7/ees |
+	d2:m7 g8:m g8:m g32:m g32:m f16. f16. |
+	ees2 f8 f8 f8:7/ees f8:7/ees |
+	d2:m g2:m7 | \myEndLine
+	ees2:maj7 ees16:6 d16:sus4 ees16:6 d16:sus4 d4:7 |
+	g4:m g4:m7/f c2:7/e |
+	c2:m7 f4 f4 |
+	bes1 | \myEndLine
+	c2:m7 f4 f4 |
+	bes1:9 |
+	c1:7/bes |
+	s8 c8.:m c8.:m ees4:m ees4:m | \myEndLine
+	bes1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+	f''8 f'8 f''8 f'8 f''8 f'8 f''8 f'8 |
+	e''8 e'8 e''8 e'8 e''8 e'8 e''16 f''16 g''8 |
+	f''8 f'8 f''8 f'8 f''8 f'8 f''8 f'8 |
+	es'8 f'8 g'8 a'8 bes'8 c''8 d''8 es''8 |
+	f''4. f''8 es''8 d''8 c''8 bes'8 |
+	f''4. f''8 es''8 d''8 c''8 bes'8 |
+	f''2 es''8 d''8 es''8 f''8 |
+	f''4. bes'8 bes'4 bes'16 a'8. |
+	r4 es''8 d''8 c''4 g''4 |
+	f''2 bes'4 bes'16 a'8. |
+	r4 es''8 d''8 c''4 a''4 |
+	} \alternative {
+	{
+	f''2. r8 bes'8 |
+	g''2 a''2 |
+	bes''2. d''8 bes'8 |
+	es''4. f''8 d''16 c''16 bes'4 bes'8 |
+	c''1 |
+	}
+	{
+	bes'2. r8 d'8 |
+	}
+	}
+	\textMark \markup { \musicglyph "scripts.segno" } g'2. r8 bes'8 |
+	a'4. f'8 g'4. bes'8 |
+	a'8 g'8 a'8 f'8 g'8 f'8 es'8 g'8 |
+	f'1 |
+	c'4. es'8 d'4. f'8 |
+	es'4. g'8 bes'4. f'8 |
+	g'8 f'8 ~ f'2. |
+	es'8 f'8 g'8 a'8 bes'8 c''8 d''8 es''8 |
+	f''4. f''8 es''8 d''8 c''8 bes'8 |
+	f''4. f''8 es''8 d''8 c''8 bes'8 |
+	f''2 es''8 d''8 es''8 f''8 |
+	f''4. bes'8 bes'4 bes'16 a'8. |
+	r4 es''8 d''8 c''4 g''4 |
+	f''2 bes'4 bes'16 a'8. |
+	r4 es''8 d''8 c''4 a''4 |
+	f''2. r8 bes'8 |
+	g''2 a''2 |
+	bes''2. d''8 bes'8 |
+	es''4. f''8 d''16 c''16 bes'4 bes'8 |
+	bes'2. r8 d'8 |
+	es''4. f''8 d''16 c''16 bes'4 bes'8 |
+	f''8 f'8 f''8 f'8 f''8 f'8 f''8 f'8 |
+	e''8 e'8 e''8 e'8 e''8 e'8 e''16 f''16 g''8 |
+	r8 c''8 es''8 c''8 ges''8 es''8 ges''8 a''8 |
+	bes''1 ~ |
+	bes''1 |
+	\endBar
+}
+{% endif %}

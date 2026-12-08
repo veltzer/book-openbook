@@ -1,0 +1,149 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Alley Cat Song"
+style = "Jazz"
+composer = "Frank Bjorn"
+poet = "Jack Harlen"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6ecb5dc6-6d4b-5f8f-a4c4-986c7f3e005b"
+location = "Great_Gig_Book:228"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Frank Bjorn, Jack Harlen - ALLEY CAT SONG.mxl.
+	- source revision: http://wikifonia.org/node/16829/revisions/22342/view.
+	- book index reference: Great_Gig_Book:228 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- check the first ending at source measure 7: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1 |
+	s1 |
+	s1 |
+	g1:7 | \myEndLine
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 |
+	c1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	c1 | \myEndLine
+	f1 |
+	s1 |
+	c1/e |
+	s1 | \myEndLine
+	d1:7/fis |
+	s1 |
+	d1:m7 |
+	g1:7 | \myEndLine
+	c1 |
+	s1 |
+	s1 |
+	g1:7 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	c2 c2:7 | \myEndLine
+	f1 |
+	c2 a2:7 |
+	d2:7 g2:7 |
+	c1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	c''4 b'4 a'4 as'4 |
+	g'4 gis'4 a'4 r4 |
+	g'4 gis'4 a'4 ais'4 |
+	b'4 r4 r2 |
+	c''4 b'4 a'4 as'4 |
+	g'4 gis'4 a'4 r4 |
+	} \alternative {
+	{
+	g'4 gis'4 a'4 f'4 |
+	e'4 r4 r2 |
+	}
+	{
+	g'4 gis'4 a'4 b'4 |
+	}
+	}
+	c''4 r4 r4 c''4 |
+	d''4 d''2 cis''4 |
+	d''2. c''4 |
+	d''4 d''2 cis''4 |
+	d''2. c''4 |
+	d''4 d''2 cis''4 |
+	d''1 |
+	d''4 c''4 b'4 a'4 |
+	g'4 ges'4 f'4 r4 |
+	c''4 b'4 a'4 as'4 |
+	g'4 gis'4 a'4 r4 |
+	g'4 gis'4 a'4 ais'4 |
+	b'4 r4 r2 |
+	c''4 b'4 a'4 as'4 |
+	g'4 gis'4 a'4 r4 |
+	g'4 gis'4 a'4 b'4 |
+	c''4 r4 r8 e''8 e''8. c''16 |
+	d''8 c''8 d''8 c''8 d''8 es''8 d''8 c''8 |
+	e''8 dis''8 e''8 a'8 ~ a'2 |
+	r8 a'4 ais'8 b'4 g'8 c''8 ~ |
+	c''1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	He goes on the prowl each night like an al -- ley cat, Look -- in for some new de -- light
+	like an al -- ley cat. like an al -- ley cat. He meets "'em" "(Mee" -- "ow)" and loves
+	"'em" "(Mee" -- "ow)" and leaves "'em" "(Mee" -- "ow)" that's what Cat -- sa -- no -- va
+	does. It's no way to treat a pal, She should tell him, scat! Aren't you sor -- ry for that
+	gal with her al -- ley cat? And that's the sad, _ sad _ tale _ of a lone _ some frail, and
+	her al -- ley cat.
+}
+{% endif %}

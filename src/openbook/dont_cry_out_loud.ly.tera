@@ -1,0 +1,136 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Don't Cry Out Loud"
+style = "Jazz"
+composer = "Carole Bayer Sager, Peter Allen"
+poet = "Carole Bayer Sager, Peter Allen"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1b9adffb-7f36-5934-9f2a-41994f379969"
+location = "Ultimate-Fake-Book-C:165"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Carole Bayer Sager, Peter Allen - Don't Cry Out Loud.mxl.
+	- source revision: http://wikifonia.org/node/6224/revisions/8665/view.
+	- book index reference: Ultimate-Fake-Book-C:165 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1 |
+	e1:m |
+	d2:m g2:7 |
+	c1 | \myEndLine
+	s1 |
+	e1:m |
+	s1 |
+	c1 | \myEndLine
+	a1:m |
+	e1:m |
+	d1:7 |
+	g1:7 | \myEndLine
+	c1 |
+	a1:m |
+	d1:m |
+	g1:7 | \myEndLine
+	c2 g2 |
+	a1:m |
+	d1:m |
+	} \alternative {
+	{
+	g1:7 | \myEndLine
+	c1 |
+	g1:7 | \myEndLineVoltaNotLast
+	}
+	{
+	g1:7 | \myEndLine
+	c1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	c''16 b'16 c''16 b'16 c''8 b'8 c''8 b'8 c''8 d''8 |
+	b'2. g'8 g'8 |
+	f''8 e''8 f''8 e''8 f''8 e''8 c''8 d''8 |
+	d''4 e''2 g'8 g'8 |
+	c''16 b'16 c''16 b'16 c''8 b'8 c''8 b'8 c''8 d''8 |
+	b'2. g'8 g'8 |
+	f''8 e''8 f''8 e''8 f''8 e''8 c''8 d''8 |
+	d''4 e''2 e''4 |
+	a''8 e''8 e''8 d''8 e''8 e''8 e''8 f''8 |
+	g''2. r4 |
+	e''8 d''8 c''8 a'8 e''8 d''8 c''8 a'8 |
+	d''2 r4 g'4 |
+	g'2 d''4 b'4 |
+	c''2 ~ c''8 g'8 \times 2/3 { g'8 f'8 e'8 } |
+	f'2 ~ f'8 g'8 f'8 e'8 |
+	f'4 e'4 c'4 d'4 |
+	r4 g'4 d''4 b'4 |
+	c''2 e'4 \times 2/3 { g'8 f'8 e'8 } |
+	f'2 a'4 \times 2/3 { g'8 f'8 e'8 } |
+	} \alternative {
+	{
+	f'4 e'4 c'4 d'4 |
+	e'1 |
+	R1 |
+	}
+	{
+	f'4 g'4 a'4 b'4 |
+	c''1 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Ba -- by cried the day the cir -- cus came to town cause she did -- n't like pa -- rades
+	just pass -- in by her so she paint -- ed on a smile and took up with some clown and she
+	danced with -- out a net up -- on the wire _ I know a lot a -- bout her cause you see
+	Ba -- by is an aw -- ful lot like me we don't cry out loud we keep it in -- side learn how
+	to hide our feel -- ings fly high and proud and if you should fall re -- mem -- ber you
+	al -- most had it all al -- most had it all.
+}
+{% endif %}

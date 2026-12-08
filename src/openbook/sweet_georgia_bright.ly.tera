@@ -1,0 +1,125 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Sweet Georgia Bright"
+style = "Jazz"
+composer = "Charles Lloyd"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d215843f-87bf-542f-b8c0-2bea7214fd4d"
+location = "Real_Book_1:430"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Charles Lloyd - Sweet Georgia Bright.mxl.
+	- source revision: http://wikifonia.org/node/8075/revisions/11114/view.
+	- book index reference: Real_Book_1:430 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- the archived part has no key signature; it is set without one.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1:7 |
+	s1 |
+	bes1:7 |
+	s1 | \myEndLine
+	c1:7 |
+	s1 |
+	bes1:7 |
+	s1 | \myEndLine
+	ees1:7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	d1:7 |
+	des1:7 |
+	} \alternative {
+	{
+	c1:7 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	c1:7 | \myEndLineVoltaLast
+	}
+	}
+	s1 | \myEndLine
+	c1:7 |
+	s1 |
+	d1:7 |
+	des1:7 | \myEndLine
+	c1:7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	r2 r8 g'8 c''8 e''8 ~ |
+	e''8 e''4 d''8 c''4 g'4 |
+	r2 r8 f'8 bes'8 d''8 ~ |
+	d''8 d''4 c''16 bes'16 as'2 |
+	r2 r8 g'8 c''8 e''8 ~ |
+	e''8 e''4 d''8 c''4 g'4 |
+	r2 r8 f'8 bes'8 d''8 ~ |
+	d''8 d''4 c''16 bes'16 as'4 \times 2/3 { bes'8 des''8 es''8 } |
+	des''4 r8 g'8 ~ g'4 r8 des'8 |
+	r2 r4 r8 ges'8 |
+	g'8 bes'8 des''8 es''8 es''4 des''8 bes'8 |
+	des''4 es''8 bes'8 des''4 bes'8 g'8 |
+	fis''8 fis''4 fis''8 ~ fis''4. b'8 |
+	f''8 f''4 f''8 ~ f''2 _\markup{ \bold\tiny {D.C. al Coda} } |
+	} \alternative {
+	{
+	e''4. d''8 g''8 f''8 d''8 g'8 |
+	e''4 c''8 g'8 bes'4 g'4 |
+	}
+	{
+	e''4 r4 r2 |
+	}
+	}
+	R1 _\markup{ \bold\tiny {Repeat head in/out After solos, D.C. al coda} } |
+	\textMark \markup { \musicglyph "scripts.coda" } e''1 |
+	r2 r4 \times 2/3 { fis'16 g'16 a'16 d''16 e''16 f''16 } |
+	fis''8 fis''4 fis''8 ~ fis''4. b'8 |
+	f''8 f''4 f''8 ~ f''2 |
+	e''4 bes'4 e'4 r4 |
+	\endBar
+}
+{% endif %}

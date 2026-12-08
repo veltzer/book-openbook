@@ -1,0 +1,141 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Thank God I'm A Country Boy"
+style = "Jazz"
+composer = "John Martin Sommers"
+poet = "John Martin Sommers"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "8676a613-9b37-5066-a89a-8829640520ff"
+location = "Ultimate-Fake-Book-C:647"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Martin Sommers - Thank God I'm A Country Boy.mxl.
+	- source revision: http://wikifonia.org/node/6064/revisions/8393/view.
+	- book index reference: Ultimate-Fake-Book-C:647 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	g1 |
+	s2 c2 |
+	g1 | \myEndLine
+	c2 d2:7 |
+	g1 |
+	s2 c2 |
+	g2 d2:7 | \myEndLine
+	g1 |
+	s1 |
+	s2 c2 |
+	g1 | \myEndLine
+	f2 d2:7 |
+	g1 |
+	s2 c2 |
+	g2 d2:7 | \myEndLine
+	g1 |
+	d1 |
+	g1 |
+	d1 | \myEndLine
+	g1 |
+	s1 |
+	s2 c2 |
+	g2 d2:7 | \myEndLine
+	} \alternative {
+	{
+	g1 | \myEndLineVoltaNotLast
+	}
+	{
+	g1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4 b'4 |
+	\repeat volta 2 {
+	b'4 g'8 g'8 g'4 g'4 |
+	b'8 b'8 d''4 e''4 d''4 |
+	d''8 b'8 b'4 b'8 a'8 g'8 e'8 |
+	g'4 g'4 e'4 d'4 |
+	g'8 g'8 g'4 b'2 |
+	b'8 b'8 d''8 d''8 e''4. d''8 |
+	d''4 b'8 g'8 a'8 fis'8 g'4 ~ |
+	g'2 r4 bes'4 |
+	b'8 g'8 g'8 g'8 g'4 g'8 g'8 |
+	b'8 b'8 d''4 e''2 |
+	d''8 b'8 b'8 a'8 b'8 a'8 g'8 e'8 |
+	g'8 g'8 g'8 g'8 e'4 d'4 |
+	g'8 g'8 g'4 b'4 b'8 b'8 |
+	d''8 d''8 d''8 d''8 e''4. d''8 |
+	d''4 b'8 g'8 a'8 fis'8 g'4 ~ |
+	g'2 r4 b'8 b'8 |
+	a'4 a'8 a'8 a'4 d'8 d'8 |
+	b'8 b'8 b'4 a'8 g'8 g'8 g'8 |
+	a'4 a'8 a'8 a'8 d'8 d'4 |
+	b'4 b'8 b'8 a'8 g'8 d'4 |
+	g'4 g'4 b'8 b'8 b'8 b'8 |
+	d''8 d''8 d''8 d''8 e''8 e''8 d''4 |
+	d''4 b'8 g'8 a'8 fis'8 g'4 ~ |
+	} \alternative {
+	{
+	g'2 r4 b'8 b'8 |
+	}
+	{
+	g'2 r2 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Well, life on a farm is kind -- a laid back aint much an old coun -- try boy like me cant
+	hack its ear -- ly to rise ear -- ly in the sack thank God I'm a coun -- try boy a sim --
+	ple kins -- a life nev -- er did me no hard rais -- in me a fam -- i -- ly and work -- in
+	on a farm My days are all filled with an eas -- y coun -- try charm Thank God I'm a
+	coun -- try boy well I got me a fine wife I got me old fid -- dle when the suns com -- in
+	up I got cakes on the grid -- dle and life aint noth -- in but a fun -- ny fun -- ny
+	rid -- dle thank God I'm a coun -- try -- boy when the
+}
+{% endif %}

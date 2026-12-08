@@ -1,0 +1,140 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Massachusetts (The Lights Went Out)"
+style = "Jazz"
+composer = "Barry Gibb,Maurice Gibb, Robin Gibb"
+poet = "Barry Gibb,Maurice Gibb, Robin Gibb"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1045266a-fe3e-5b5d-a200-8e69e75f496f"
+location = "Ultimate-Fake-Book-C:429"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Barry Gibb, Maurice Gibb & Robin Gibb - Massachusetts (The Lights Went Out).mxl.
+	- source revision: http://wikifonia.org/node/21122/revisions/27890/view.
+	- book index reference: Ultimate-Fake-Book-C:429 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\repeat volta 2 {
+	g1 |
+	a2:m c2 |
+	g1 |
+	s1 | \myEndLine
+	s1 |
+	a2:m c2 |
+	g1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	g1 |
+	d1 |
+	g1 |
+	} \alternative {
+	{
+	d1 | \myEndLineVoltaNotLast
+	}
+	{
+	a2:m c2 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	g1 |
+	a2:m c2 |
+	g1 |
+	a2:m c2 | \myEndLine
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	d'2 e'4 g'4 |
+	a'8 b'4 a'8 b'2 |
+	d''2 e''4 g''4 |
+	a''8 b''4 a''8 b''2 |
+	\repeat volta 2 {
+	d'4. d'8 e'8 g'4 a'8 ~ |
+	a'4. e'8 g'4. g'8 |
+	e'4 d'4 e'4 g'4 |
+	a'8 b'4 a'8 b'2 |
+	d'4. d'8 e'8 g'4 a'8 ~ |
+	a'4. e'8 g'4. g'8 |
+	e'4 d'4 e'4 g'4 |
+	a'8 b'4. b'4 c''4 |
+	d''2 b'4 d''4 |
+	g''4. g''8 g''8 fis''4 fis''8 |
+	fis''4 e''4 c''8 b'8 a'8 g'8 |
+	e'4 g'4 fis'4 e'4 |
+	d'4 d'2 b'4 |
+	c''4 c''4 b'4. a'8 |
+	g'2 e'4 g'4 |
+	} \alternative {
+	{
+	a'8 b'4 a'8 b'2 |
+	}
+	{
+	a'2 g'2 |
+	}
+	}
+	\repeat volta 2 {
+	d'2 e'4 g'4 |
+	a'4. e'8 g'4. g'8 |
+	e'4 d'2. |
+	a'2 g'2 |
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	_ _ _ _ _ _ _ _ _ _ _ _ _ _ Feel I'm go -- ing back to Mas -- sa chu -- "setts;" _ _ _ _ _
+	_ some -- thing's tell -- ing me I must go home. _ _ _ _ _ And the lights all went out in
+	Mas -- _ sa -- chu -- setts _ _ _ _ _ the day I left _ her stand -- ing on her own. _ _ _
+	_ _ _ _ _ I will re -- mem -- ber Mas -- sa chu -- setts.
+}
+{% endif %}

@@ -1,0 +1,127 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Kisses Sweeter Than Wine"
+style = "Jazz"
+composer = "Joel Newman"
+poet = "Paul Campbell"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "dbe2af83-63b6-59dc-9f88-43d76fe065f4"
+location = "Ultimate-Fake-Book-C:363"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Joel Newman, Paul Campbell - Kisses Sweeter Than Wine.mxl.
+	- source revision: http://wikifonia.org/node/8425/revisions/11669/view.
+	- book index reference: Ultimate-Fake-Book-C:363 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- check the first ending at source measure 18: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	bes4. f1*5/8 |
+	g4.:m d1*5/8:m |
+	f2 d2:m | \myEndLine
+	g1 |
+	bes2 f2 |
+	g4.:m d1*5/8:m |
+	f2 d2:m | \myEndLine
+	g1 |
+	bes1 |
+	d2:m |
+	g2.:m7 d4:7 | \myEndLine
+	g1 |
+	s1 |
+	bes1 |
+	d2:m | \myEndLine
+	g2.:m7 d4:7 |
+	} \alternative {
+	{
+	g1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	g1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4 f'4 |
+	\repeat volta 2 {
+	d''8 d''8 d''8 c''8 ~ c''8 c''4 c''8 |
+	bes'8 a'8 g'8 f'8 ~ f'8 g'8 a'8 bes'8 |
+	c''4 c''4 a'4 f'4 |
+	g'8 a'8 f'8 g'8 ~ g'4. f'8 |
+	d''8 d''8 d''8 c''8 ~ c''4. c''8 |
+	bes'8 a'8 g'8 f'8 ~ f'8 g'8 a'4 |
+	r4 c''4 a'4. f'8 |
+	g'8 a'8 f'8 g'8 ~ g'2 |
+	bes'1 |
+	\time 2/4 a'2 |
+	\time 4/4 g'8 f'4 d'8 ~ d'8 e'8 fis'4 |
+	g'1 ~ |
+	g'1 |
+	bes'1 |
+	\time 2/4 a'2 |
+	\time 4/4 g'8 f'4 d'8 ~ d'8 e'8 fis'4 |
+	} \alternative {
+	{
+	g'1 ~ |
+	g'2 r4 f'4 |
+	}
+	{
+	g'1 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	When I was a young __ man and nev -- er been kissed __ I got to think -- "in'" o -- ver
+	what I had missed. __ I got me a girl __ I kissed her and then __ _ _ Oh, Lord, I kissed
+	her a -- gain. __ Oh __ _ Kiss -- es sweet -- ter than wine. __ Oh, __ _ kiss -- es
+	sweet -- ter than wine __ He, wine.
+}
+{% endif %}

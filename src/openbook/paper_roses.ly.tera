@@ -1,0 +1,160 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Paper Roses"
+style = "Jazz"
+composer = "Fred Spielman"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f455b1d4-6e95-535d-af0c-2a9d4f57ffb0"
+location = "Ultimate-Fake-Book-C:509"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Fred Spielman - PAPER ROSES.mxl.
+	- source revision: http://wikifonia.org/node/8766/revisions/15965/view.
+	- book index reference: Ultimate-Fake-Book-C:509 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	d1 |
+	s2 gis2:7 |
+	cis1:m | \myEndLine
+	s2 fis2:7 |
+	b1:m |
+	e1:7 |
+	a1 | \myEndLine
+	s1 |
+	\repeat volta 2 {
+	a1 |
+	s1 |
+	e1:7 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	a1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	e1:7 |
+	s1 |
+	a1 | \myEndLine
+	s2 a2:7 |
+	d1 |
+	s2 e2:aug |
+	a1 | \myEndLine
+	s2 fis2:7 |
+	b1:m |
+	e1:7 |
+	a1 | \myEndLine
+	s2 a2:7 |
+	d1 |
+	s2 gis2:7 |
+	cis1:m | \myEndLine
+	s2 fis2:7 |
+	b1:m |
+	e1:7 |
+	a1 | \myEndLine
+	s1 |
+	}
+	b1:7 |
+	e1:7 |
+	a1 | \myEndLine
+	s1 |
+	s4 e4:7 a2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\partial 2 a'4. gis'8 |
+	gis'2 fis'2 ~ |
+	fis'2 gis'4. fis'8 |
+	fis'2 e'2 ~ |
+	e'2 fis'4. e'8 |
+	e'4 d'4 cis'4 d'4 |
+	fis'4 ~ fis'4. gis8 gis8 gis8 |
+	a1 ~ |
+	a2 r4 e'4 |
+	\repeat volta 2 {
+	a'4 gis'4 a'4 gis'4 |
+	a'4 e'4 cis'4 a4 |
+	gis2 b2 ~ |
+	b2 r4 e'4 |
+	gis'4 e'4 d'4 e'4 |
+	gis'4 e'4 d'4 e'4 |
+	cis'1 ~ |
+	cis'2 r4 e'4 |
+	a'4 gis'4 a'4 gis'4 |
+	a'4 e'4 cis'4 a4 |
+	d'2 fis'2 ~ |
+	fis'2. a'4 |
+	gis'4 e'4 d'4 e'4 |
+	gis'4 e'4 gis'4 b'4 |
+	a'1 ~ |
+	a'4 r4 a'4. gis'8 |
+	gis'2 fis'2 ~ |
+	fis'2 gis'4. fis'8 |
+	fis'2 e'2 ~ |
+	e'2 fis'4. e'8 |
+	e'4 d'4 cis'4 d'4 |
+	fis'2. e'4 |
+	cis'1 ~ |
+	cis'4 r4 a'4. gis'8 |
+	gis'2 fis'2 ~ |
+	fis'2 gis'4. fis'8 |
+	fis'2 e'2 ~ |
+	e'2 fis'4. e'8 |
+	e'4 d'4 \textMark \markup { \musicglyph "scripts.coda" } cis'4 d'4 |
+	fis'2 gis2 |
+	a1 ~ |
+	a2 r4 e'4 |
+	}
+	fis'1 |
+	gis'1 |
+	a'1 ~ |
+	a'1 ~ |
+	a'4 e'4 a'4 r4 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,147 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Can't Get Used To Losing You"
+style = "Jazz"
+composer = "Doc Pomus, Mort Shuman"
+poet = "Doc Pomus, Mort Shuman"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "71bc6f0e-f216-51b3-82bb-4f8629a4b2de"
+location = "Ultimate-Fake-Book-C:107"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Doc Pomus & Mort Shuman - Can't Get Used To Losing You.mxl.
+	- source revision: http://wikifonia.org/node/18477/revisions/24466/view.
+	- book index reference: Ultimate-Fake-Book-C:107 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- check the first ending at source measure 17: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2 f4 d4 |
+	g2 d4 f4 |
+	c2 f4 d4 |
+	g2 d4 f4 | \myEndLine
+	\repeat volta 2 {
+	c2 f4 d4 |
+	g2 d4 f4 |
+	c2 f4 d4 |
+	g2 d4 f4 | \myEndLine
+	e2:m f4 a4:7 |
+	d2:m a2:7 |
+	d1:7 |
+	g1:7 | \myEndLine
+	f1 |
+	e1:m |
+	d1:m |
+	g2:7 | \myEndLine
+	} \alternative {
+	{
+	s1 |
+	c2 f4 d4 |
+	g2 d4 f4 | \myEndLineVoltaNotLast
+	}
+	{
+	g1:7 | \myEndLineVoltaLast
+	}
+	}
+	c2 f4 d4 |
+	g2. ges4 |
+	f1 | \myEndLine
+	e1:m |
+	d1:m |
+	g2:7 |
+	s1 | \myEndLine
+	c2 ees4 f4 |
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r4 g'4 r8 a'8 r8 a'8 |
+	r4 b'4 r8 a'8 r8 a'8 |
+	r4 g'4 r8 a'8 r8 a'8 |
+	r4 b'4 r8 a'8 r8 a'8 |
+	\repeat volta 2 {
+	r8 c'8 e'8 c'8 f'8 d'8 fis'8 d'8 |
+	g'4 b'4 r8 a'8 r8 a'8 |
+	r8 c'8 e'8 c'8 f'8 d'8 fis'8 d'8 |
+	g'4 b'4 r8 a'8 r8 a'8 |
+	e'8 e'8 g'8 e'8 a'8 f'8 e'8 g'8 |
+	f'4 a'4 r8 g'8 r8 g'8 |
+	fis'8 a'8 c''8 a'8 e''8 d''8 c''8 e''8 |
+	d''2. cis''4 |
+	c''8 c''8 c''8 d''8 c''8 b'8 a'8 bes'8 |
+	b'8 b'8 b'8 c''8 b'8 a'8 g'4 |
+	a'8 a'8 a'8 b'8 a'8 b'8 c''4 |
+	\time 2/4 b'4 b'4 |
+	} \alternative {
+	{
+	\time 4/4 b'8 c''8 d''4 r8 g8 a8 b8 |
+	c'4 e'4 r8 a'8 r8 a'8 |
+	r4 b'4 r8 a'8 r8 a'8 |
+	}
+	{
+	b'8 c''8 d''4 r8 g8 a8 b8 |
+	}
+	}
+	c'4 g'4 r8 a'8 r8 a'8 |
+	r4 b'4 r8 b'8 r8 bes'8 |
+	c''8 c''8 c''8 d''8 c''8 b'8 a'8 bes'8 |
+	b'8 b'8 b'8 c''8 b'8 a'8 g'4 |
+	a'8 a'8 a'8 b'8 a'8 b'8 c''4 |
+	\time 2/4 b'4 b'4 |
+	\time 4/4 b'8 c''8 d''4 r8 g8 a8 b8 |
+	c'4 g'4 r8 bes'8 r8 a'8 |
+	c''4 g'8 g'8 c''4 r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	_ _ _ _ _ _ _ _ _ _ _ _ Guess there's no use in hang -- "in'" "'round." _ _ _ Guess I'll
+	get dressed and do the town. _ _ _ _ I'll find some crowd -- ed av -- e -- nue. _ _ _
+	Though it will be emp -- ty with -- out you. _ Can't get used to los -- ing you, no mat --
+	ter what I try to do. Gon -- na live my whole life through _ _ lov -- ing you. _ _ _ _ _ _
+	_ _ _ _ lov -- ing you. _ _ _ _ _ _ _ _ _ _ Can't get used to los -- ing you, no mat --
+	ter what I try to do. Gon -- na live my whole life through _ _ lov -- ing you.
+}
+{% endif %}

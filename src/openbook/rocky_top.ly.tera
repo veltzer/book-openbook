@@ -1,0 +1,129 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Rocky Top"
+style = "Jazz"
+composer = "Felice, Boudleaux Bryant"
+poet = "Felice, Boudleaux Bryant"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d92bc65e-87ba-5b4d-bba4-d671b6848c8d"
+location = "Ultimate-Fake-Book-C:554"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Felice and Boudleaux Bryant - Rocky Top.mxl.
+	- source revision: http://www.wikifonia.org/node/2520/revisions/3154/view.
+	- book index reference: Ultimate-Fake-Book-C:554 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d1 |
+	g2 d2 |
+	b2:m a2:7 |
+	d1 | \myEndLine
+	d1 |
+	g2 d2 |
+	b2:m a2:7 |
+	d1 | \myEndLine
+	d1 |
+	g2 d2 |
+	b2:m a2:7 |
+	d1 | \myEndLine
+	d1 |
+	g2 d2 |
+	b2:m a2:7 |
+	d1 | \myEndLine
+	b1:m |
+	a1 |
+	c1 |
+	g1 | \myEndLine
+	g1 |
+	d1 |
+	s2 c2 |
+	d1 | \myEndLine
+	s2 c2 |
+	d1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+	a'4 a'4 a'4 a'4 |
+	b'4 b'4 a'8 fis'8 d'4 |
+	d'4 d'8 d'8 e'8 d'8 e'4 |
+	fis'1 |
+	a'4 a'4 a'4 a'4 |
+	b'4 b'4 a'8 fis'8 d'4 |
+	d'4 d'4 e'8 fis'8 e'4 |
+	d'1 |
+	a'4 a'4 a'4 a'4 |
+	b'4 b'4 a'8 fis'8 d'4 |
+	d'4 d'8 d'8 e'8 d'8 e'4 |
+	fis'1 |
+	a'4 a'8 a'8 a'4 a'4 |
+	b'4 b'4 a'8 fis'8 d'4 |
+	d'4 d'4 e'8 fis'8 e'4 |
+	d'1 |
+	b'8 b'8 b'2 b'4 |
+	a'4 a'4 a'2 |
+	c''4 c''4 c''8 b'4 a'8 |
+	b'1 |
+	b'2 b'2 |
+	a'8 fis'8 d'2. |
+	d'8 d'8 d'4 e'4 e'4 |
+	fis'1 |
+	d'8 d'8 d'4 e'4 e'4 |
+	d'1 |
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Wish that I was on ole Roc -- ky Top down in the Ten -- nes -- se hills Ain't no smog --
+	gy smoke on Roc -- ky Top ain't no te -- le -- phone bills. Once I had a girl on Roc -- ky
+	Top half bear the oth -- er half cat Wild as a mink but sweet as so -- da pop I still
+	dream a -- bout that Roc -- ky Top you'll al -- ways be home sweet ho -- me to me good ole
+	Roc -- ky Top Roc -- ky Top Ten -- nes -- see Roc -- ky Top Ten -- nes -- see
+}
+{% endif %}

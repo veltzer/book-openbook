@@ -1,0 +1,150 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Blue Suede Shoes"
+style = "Jazz"
+composer = "Carl Lee Perkins"
+poet = "Carl Lee Perkins"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "5f2811c1-26e1-54d7-b358-ed22d501d8a6"
+location = "Ultimate-Fake-Book-C:84"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Carl Lee Perkins - Blue Suede Shoes.mxl.
+	- source revision: http://wikifonia.org/node/5002/revisions/13484/view.
+	- book index reference: Ultimate-Fake-Book-C:84 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	f1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	bes1 |
+	s1 |
+	f1 | \myEndLine
+	s1 |
+	c1:7 |
+	bes1 |
+	f1 | \myEndLine
+	s1 |
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	bes1 |
+	s1 |
+	f1 | \myEndLine
+	s1 |
+	c1:7 |
+	bes1 |
+	} \alternative {
+	{
+	f1 | \myEndLine
+	bes2 f2 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLine
+	bes2 f2 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 c'4 d'4 |
+	f'4 f'8 f'8 a'8 a'8 r4 |
+	f'4 f'8 f'8 a'4 r4 |
+	f'8 f'8 f'4 a'8 a'8 c''4 |
+	es''4 c''4 a'4 f'4 |
+	as'4 as'2. |
+	c''4 c''8 c''8 as'4 f'4 |
+	f'1 ~ |
+	f'2 r4 c''8 c''8 |
+	c''8 c''8 c''4 c''8 c'8 f'4 |
+	d'8 d'8 f'4 a'4 f'4 |
+	f'1 ~ |
+	f'2 c'4 d'8 c'8 |
+	\repeat volta 2 {
+	f'4 f'4 a'4 r4 |
+	f'8 f'8 f'4 a'4 r4 |
+	f'8 f'8 f'4 a'4 f'4 |
+	f'8 f'8 f'4 d'4 r4 |
+	f'4 f'8 f'8 a'4 d'8 c'8 |
+	f'4 f'4 a'4. d'8 |
+	f'4 f'4 a'8 a'8 c''4 |
+	es''8 c''8 bes'4 a'4 r4 |
+	as'4 as'2. |
+	c''4 c''8 bes'8 as'4 f'4 |
+	f'1 ~ |
+	f'2 r4 c''8 c''8 |
+	c''8 c''8 c''4 c''8 c'8 c'4 |
+	d'8 d'8 f'4 a'4 f'4 |
+	} \alternative {
+	{
+	f'1 ~ |
+	f'2 c'4 d'4 |
+	}
+	{
+	f'1 ~ |
+	f'2 r2 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Well it's one for the mon -- ey two for the show three to get read -- y now go cat go but
+	don't you step on my blue suede shoes __ You can do an -- y -- thing by lay off of my blue
+	suede shoes __ Well you can knock me down step in my face slan -- der my name all o -- ver
+	the place Do an -- y -- thing that you want to do but uh -- uh hon -- ey lay off of my
+	shoes don't you step on my blue suede shoes __ You can do an -- y -- thing but lay off of
+	my blue suede shoes. __ You can shoes __
+}
+{% endif %}

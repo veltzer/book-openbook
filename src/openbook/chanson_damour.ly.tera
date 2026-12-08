@@ -1,0 +1,132 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Chanson D'Amour"
+style = "Jazz"
+composer = "Wayne Shanklin"
+poet = "Wayne Shanklin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "36d2a9d8-21d7-5887-b06a-2a055f079b90"
+location = "Ultimate-Fake-Book-C:116"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Wayne Shanklin - Chanson D'Amour.mxl.
+	- source revision: http://wikifonia.org/node/2957/revisions/20612/view.
+	- book index reference: Ultimate-Fake-Book-C:116 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 17; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	d1:7 |
+	d1:m |
+	s1 | \myEndLine
+	g1:7 |
+	s1 |
+	s4 c4 e2:7 |
+	a1:7 | \myEndLine
+	g1:m |
+	d1:m |
+	s1 |
+	g1:7 | \myEndLine
+	s1 |
+	c1 |
+	g1:7 |
+	c1 | \myEndLine
+	d2:7 d2:m |
+	s1 |
+	g1:7 |
+	s1 | \myEndLine
+	c1 |
+	e1:7 |
+	a1:7 |
+	g2:m a2:7 | \myEndLine
+	d1:m |
+	s1 |
+	g1:7 |
+	s2.. c8 | \myEndLine
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r4 e''2. |
+	e''2. c''4 |
+	e''4 c''8 d''8 ~ d''2 ~ |
+	d''4 r4 d''8. c''16 b'8. a'16 |
+	g'1 |
+	r4 g''2 dis''8 e''8 ~ |
+	e''8 r8 r4 r2 |
+	a''1 |
+	bes''2 a''4 r4 |
+	d''1 ~ |
+	d''4 r4 d''8 c''8 b'8 a'8 |
+	g'1 |
+	r4 g''2 dis''8 e''8 ~ |
+	e''2 r2 |
+	e''1 |
+	e''2. c''4 |
+	e''4 c''8 d''8 ~ d''2 ~ |
+	d''4 r4 d''8 c''8 b'8 a'8 |
+	g'1 |
+	r4 g''2 dis''8 e''8 ~ |
+	e''1 ~ |
+	e''1 |
+	a''1 |
+	bes''2 r4 a''4 |
+	d''1 ~ |
+	d''4 r4 d''8 c''8 b'8 a'8 |
+	g'2. a''8 g''8 ~ |
+	g''2 r8 r8 b'8 c''8 ~ |
+	c''1 ~ |
+	c''2 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Chan -- son -- d'a mour _ _ Ra -- da -- da -- da -- da Play en -- core Here in my heart
+	Ra -- da -- da -- da -- da More and more Chan -- son d'a mour _ _ Ra -- da -- da -- da --
+	da I a -- dore Each time I hear Ra -- da -- da -- da -- da Chan -- son -- d'a -- mour
+}
+{% endif %}

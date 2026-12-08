@@ -1,0 +1,177 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Call Me"
+style = "Jazz"
+composer = "Tony Hatch"
+poet = "Tony Hatch"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "204afe5d-71f3-571b-8be2-4cd6844236c2"
+location = "Great_Gig_Book:314"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Tony Hatch - Call Me.mxl.
+	- source revision: http://wikifonia.org/node/11767/revisions/15797/view.
+	- book index reference: Great_Gig_Book:314 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- the archived part has no key signature; it is set without one.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1 |
+	s1 |
+	c1:m7 |
+	s4. f1*5/8:7 | \myEndLine
+	bes1 |
+	s1 |
+	bes1:m7 |
+	s2. ees4:7 | \myEndLine
+	aes4.:maj7 aes1*5/8:6 |
+	f1:m7 |
+	aes4.:maj7 aes1*5/8:6 |
+	f1:m | \myEndLine
+	aes4.:maj7 aes1*5/8:6 |
+	f1:m |
+	} \alternative {
+	{
+	c1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	s1 | \myEndLine
+	d4.:m7 g1*5/8:7 |
+	d4.:m7 g1*5/8:7 |
+	c1 |
+	s1 | \myEndLine
+	d4.:m7 g1*5/8:7 |
+	d4.:m7 g1*5/8:7 |
+	c1 |
+	d1:m7 | \myEndLine
+	g1:7 |
+	c1 |
+	s1 |
+	c1:m7 | \myEndLine
+	s4. f1*5/8:7 |
+	bes1 |
+	s1 |
+	bes1:m7 | \myEndLine
+	s2. ees4:7 |
+	aes1 |
+	f1:m |
+	aes1 | \myEndLine
+	f1:m |
+	aes1 |
+	f1:m |
+	c1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	g'4 a'4 b'4 c''4 |
+	d''4 c''8 b'8 ~ b'8 a'4. |
+	r4 g'8 a'8 bes'8 c''4 d''8 ~ |
+	d''4 c''8 bes'8 ~ bes'8 a'4. |
+	r4 f'8 g'8 a'8 bes'4 c''8 ~ |
+	c''4 bes'8 a'8 ~ a'8 g'4. |
+	r4 f'8 g'8 as'8 bes'4 c''8 ~ |
+	c''4 bes'4 as'4 bes'4 |
+	bes'4. es'8 ~ es'2 |
+	bes'8 c''8 bes'8 as'8 ~ as'8 g'8 as'4 |
+	bes'4. es'8 ~ es'2 |
+	bes'8 c''8 bes'8 as'8 ~ as'8 g'8 as'4 |
+	bes'4. es'8 ~ es'2 |
+	bes'8 c''8 bes'8 as'8 ~ as'8 bes'8 as'4 |
+	} \alternative {
+	{
+	g'1 ~ |
+	g'2. r4 |
+	}
+	{
+	g'1 ~ |
+	}
+	}
+	g'2 r8 g'8 g'8 g'8 |
+	d''4. e''8 ~ e''8 g'8 g'8 g'8 |
+	d''4. e''8 ~ e''2 |
+	r4 c''8 c''8 b'8 b'8 a'8 a'8 |
+	g'2 r8 g'8 g'8 g'8 |
+	d''4. e''8 e''8 g'8 g'8 g'8 |
+	d''4. e''8 ~ e''2 |
+	r4 c''8 c''8 b'8 b'8 a'8 a'8 |
+	d''1 ~ |
+	d''2 r2 |
+	g'4 a'4 b'4 c''4 |
+	d''4 c''8 b'8 ~ b'8 a'4. |
+	r4 g'8 a'8 bes'8 c''4 d''8 ~ |
+	d''4 c''8 bes'8 ~ bes'8 a'4. |
+	r4 f'8 g'8 a'8 bes'4 c''8 ~ |
+	c''4 bes'8 a'8 ~ a'8 g'4. |
+	r4 f'8 g'8 as'8 bes'4 c''8 ~ |
+	c''4 bes'4 as'4 bes'4 |
+	bes'4. es'8 ~ es'2 |
+	bes'8 c''8 bes'8 as'8 ~ as'8 g'8 as'4 |
+	bes'4. es'8 ~ es'2 |
+	bes'8 c''8 bes'8 as'8 ~ as'8 g'8 as'4 |
+	bes'4. es'8 ~ es'2 |
+	bes'8 c''8 bes'8 as'8 ~ as'8 bes'8 as'4 |
+	a'1 ~ |
+	a'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	If you're feel -- ing sad and lone ly, there's a ser -- vice I can ren -- der. Tell the
+	one who loves you on ly, I can be so warm and ten -- der. Call me! Don't be a -- fraid you
+	can Call me! May -- be it's late, but just Call me! Tell me and I'll be a -- round. round.
+	Now don't for -- get me, "'cause" if you let me I will al -- ways stay by you. You got --
+	ta trust me, _ that's how it must be. There's so much that I can do. If you call, I'll be
+	right with you. You and I should be to -- geth er Take this love I long to give you. I'll
+	be at your side for -- e -- ver. Call me! Don't be a -- fraid you can Call me! May -- be
+	it's late, but just Call me! Tell me and I'll be a -- round.
+}
+{% endif %}

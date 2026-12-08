@@ -1,0 +1,161 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Singing The Blues"
+style = "Jazz"
+composer = "Melvin Endsley"
+poet = "Melvin Endsley"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "df582ba9-e5a4-5bb5-a76f-4dddac349658"
+location = "The_Real_Book_Of_Blues:224"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Melvin Endsley - Singing The Blues.mxl.
+	- source revision: http://wikifonia.org/node/4979/revisions/6792/view.
+	- book index reference: The_Real_Book_Of_Blues:224 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- check source measure 29: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1 |
+	f1 |
+	bes1 |
+	f1 | \myEndLine
+	c1:7 |
+	bes1 |
+	c1:7 |
+	f1 | \myEndLine
+	bes2. c4:7 |
+	f1 |
+	bes1 |
+	f1 | \myEndLine
+	c1:7 |
+	bes1 |
+	c1:7 |
+	f1 | \myEndLine
+	f1:7 |
+	bes1 |
+	f1 |
+	bes1 | \myEndLine
+	f1 |
+	bes1 |
+	f1 |
+	s1 | \myEndLine
+	s2 c2:7 |
+	f1 |
+	bes1 |
+	f1 | \myEndLine
+	c1:7 |
+	bes1 |
+	c1:7 |
+	} \alternative {
+	{
+	f1 | \myEndLine
+	bes2.. c8:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLine
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	r2 r4 c''8 c''8 |
+	c''8 c''8 c''4 c''4 c''4 |
+	d''8 d''8 d''8 d''8 ~ d''4. d''8 |
+	c''8 c''8 c''8 c''8 ~ c''4. a'8 |
+	bes'8 bes'8 b'8 c''8 ~ c''4 a'4 |
+	f'2 d'2 |
+	r8 c''4 c''8 bes'8 e'8 g'4 |
+	f'1 ~ |
+	f'2. c''8 c''8 |
+	c''8 c''8 c''4 c''4 c''4 |
+	d''8 d''8 d''8 d''8 ~ d''4. d''8 |
+	c''8 c''8 c''8 c''8 ~ c''4. a'8 |
+	bes'8 bes'8 b'8 c''8 ~ c''4 a'4 |
+	f'2 d'2 |
+	r8 c''8 b'8 c''8 bes'8 e'8 g'4 |
+	f'1 ~ |
+	f'4 r2 c''4 |
+	d''4 d''4 e''4 d''4 |
+	c''4 c''4 a'4. c''8 |
+	d''4 d''4 e''4 d''4 |
+	c''4 c''4 a'4. c''8 |
+	d''4 d''4 e''4 d''4 |
+	c''4 c''4 a'4. gis'8 |
+	a'8 f''4 c''8 c''8 f''8 c''4 |
+	a'4 f'8 g'8 ~ g'4 c''8 c''8 |
+	c''8 c''8 c''4 c''4 c''4 |
+	d''8 d''8 d''8 d''8 ~ d''4. d''8 |
+	c''8 c''8 c''8 c''8 ~ c''4. a'8 |
+	bes'8 bes'8 b'8 c''8 c''4 a'4 |
+	f'2 d'2 |
+	r8 c''8 b'8 c''8 bes'8 e'8 g'4 |
+	} \alternative {
+	{
+	f'1 ~ |
+	f'2. c''8 c''8 |
+	}
+	{
+	f'1 ~ |
+	f'2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Well I nev -- er felt more like sing -- ing the blues __ cause I nev -- er thought __ that
+	I'd ev -- er lose __ your love dear Why'd you do me this way? __ Well I nev -- er felt
+	more like cry -- ing all night __ cause ev -- ry -- things wrong __ and noth -- ing is
+	right __ with -- out you You got me sing -- ing the blues __ The moon and stars no long --
+	er shine the dream is gone I thought was mine there's noth -- ing left for me to do but
+	cry __ _ _ _ _ _ o -- ver you __ well, I nev -- er felt more like run -- ning a -- way __
+	but why should I go __ cause I could -- n't stay with -- out you __ _ You got me sing --
+	ing the blues. __ Well I blues. __
+}
+{% endif %}

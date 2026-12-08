@@ -1,0 +1,208 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Take My Breath Away"
+style = "Jazz"
+composer = "Giorgio Moroder, Tom Whitlock"
+poet = "Giorgio Moroder, Tom Whitlock"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d96a914a-940d-517f-b168-b50bda55c853"
+location = "Ultimate-Fake-Book-C:639"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Giorgio Moroder, Tom Whitlock - Take my Breath Away.mxl.
+	- source revision: http://wikifonia.org/node/21180/revisions/27968/view.
+	- book index reference: Ultimate-Fake-Book-C:639 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- invisible gaps in the archived part (MusicXML forward) are kept as spacer rests.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	aes1 |
+	c1:m/g |
+	f1:m | \myEndLine
+	c1:m/g |
+	\repeat volta 2 {
+	aes1 |
+	c1:m/g |
+	f1:m | \myEndLine
+	c1:m/g |
+	aes1 |
+	c1:m/g |
+	f1:m | \myEndLine
+	c1:m/g |
+	bes1:m |
+	des1/aes |
+	ees1 | \myEndLine
+	s1 |
+	aes1 |
+	c1:m/g |
+	des1 | \myEndLine
+	ees1 |
+	aes1 |
+	c1:m/g |
+	} \alternative {
+	{
+	des1 | \myEndLine
+	ees1 |
+	aes1 |
+	c1:m/g |
+	des1 | \myEndLine
+	ees1 | \myEndLineVoltaNotLast
+	}
+	{
+	f1:m | \myEndLineVoltaLast
+	}
+	}
+	c2:m/g aes2 |
+	bes1 |
+	ees1/g |
+	des1 | \myEndLine
+	aes1 |
+	bes1 |
+	ees1/g |
+	des1 | \myEndLine
+	aes1 |
+	bes1 |
+	s1 |
+	ees1 | \myEndLine
+	s1 |
+	aes1 |
+	c1:m/g |
+	f1:m | \myEndLine
+	c1:m/g |
+	aes1 |
+	c1:m/g |
+	f1:m | \myEndLine
+	c1:m/g |
+	\repeat volta 2 {
+	des1 |
+	ees1 |
+	aes1 | \myEndLine
+	c1:m/g |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key as \major
+
+	s2 es'8 f'8 as'8 bes'8 |
+	as'2 ~ as'8 es'8 as'8 g'8 ~ |
+	g'2 r8 es'8 g'8 f'8 ~ |
+	f'2 r8 c'8 f'8 g'8 ~ |
+	g'2 es'8 f'8 as'8 bes'8 |
+	\repeat volta 2 {
+	\textMark \markup { \musicglyph "scripts.segno" } as'8 as'8 as'8 as'8 as'4 es'8 g'8 ~ |
+	g'8 g'8 g'8 g'8 g'4 es'8 f'8 ~ |
+	f'1 |
+	r2 es'8 f'8 as'8 bes'8 |
+	as'8 as'8 as'8 as'8 as'4 es'8 g'8 ~ |
+	g'8 g'8 g'8 g'8 g'4 es'8 f'8 ~ |
+	f'8 es'16 c'16 ~ c'2. |
+	r2 es'8 f'8 as'8 bes'8 |
+	bes'8 bes'8 bes'8 bes'8 bes'4 f'8 as'8 ~ |
+	as'8 as'8 as'8 f'8 as'4 bes'8 g'8 ~ |
+	g'8 f'16 es'16 ~ es'2. |
+	r2 es'8 f'8 as'8 bes'8 |
+	as'8 as'8 as'8 as'8 as'4 es'8 g'8 ~ |
+	g'8 g'8 g'8 g'8 g'4. es'8 |
+	f'8. es'16 des'2. |
+	r2 es'8 f'8 as'8 bes'8 |
+	as'2 r8 es'8 as'8 g'8 ~ |
+	g'2 r8 es'8 g'8 f'8 ~ _\markup{ \bold\tiny {To Coda} } |
+	} \alternative {
+	{
+	f'2 r8 des'8 f'8 g'8 ~ |
+	g'2 es'8 f'8 as'8 bes'8 |
+	as'2 r8 es'8 as'8 g'8 ~ |
+	g'2 r8 es'8 g'8 f'8 ~ |
+	f'2 r8 des'8 f'8 g'8 ~ |
+	g'2 es'8 f'8 as'8 bes'8 |
+	}
+	{
+	r2 r8 c'8 f'8 g'8 ~ |
+	}
+	}
+	g'2 as'2 |
+	bes'8 bes'8 bes'8 bes'8 bes'8 bes'4 bes'8 ~ |
+	bes'8 bes'4. r4 bes'8 bes'8 ~ |
+	bes'8 as'4 g'8 ~ g'8 f'8 es'8 es'8 ~ |
+	es'1 |
+	bes'8 bes'8 bes'8 bes'8 bes'8 bes'4 bes'8 ~ |
+	bes'8 bes'4. r4 bes'8 bes'8 ~ |
+	bes'8 as'4 g'8 ~ g'8 f'4 es'8 ~ |
+	es'4. bes8 es'8 f'8 g'8 as'8 |
+	f'1 |
+	r4. f'8 ~ f'8 f'4 es'16 c'16 |
+	es'8 c'16 bes16 ~ bes2. |
+	r2 es'8 f'8 as'8 bes'8 |
+	as'2 r8 es'8 as'8 g'8 ~ |
+	g'2 r8 es'8 g'8 f'8 ~ |
+	f'2 r8 c'8 f'8 g'8 ~ |
+	g'2 es'8 f'8 as'8 bes'8 |
+	as'2 r8 es'8 as'8 g'8 ~ |
+	g'2 r8 es'8 g'8 f'8 ~ |
+	f'2 r8 c'8 f'8 g'8 ~ |
+	g'2 es'8 f'8 as'8 bes'8 _\markup{ \bold\tiny {D.S. al Coda} } |
+	\repeat volta 2 {
+	r2 _\markup{ \bold\tiny {Coda} } r8 f'4 es'8 ~ |
+	es'2 es'8 f'8 as'8 bes'8 |
+	as'2 r8 es'8 as'8 g'8 ~ |
+	g'2 r8 es'8 g'8 f'8 |
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ Watch -- ing ev -- "'ry" mo -- __ tion in my fool --
+	ish lo -- __ ver's game. _ _ _ _ On this end -- less o -- cean, fi -- n'lly lov -- ers
+	know no shame. _ _ _ _ _ _ Tur -- ning and re -- tur -- __ ning to some sec -- __ ret
+	place in -- side. _ _ _ _ _ _ Watch ing in slow mo -- tion as you turn a -- round and say
+	_ _ "\"Take" my breath a -- "way\"." _ _ _ _ _ _ _ _ _ "\"Take" my breath a -- "way\"." _
+	_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ Trough the ho -- ur glass I saw you in time you slipped
+	a -- __ _ way When the mir -- ror crashed, I called you and turned to hear you "say:" If
+	on -- ly for to -- day I am un a -- fraid _ _ "\"Take" my breath a -- "way\"." _ _ _ _ _ _
+	_ _ _ "\"Take" my breath a -- "way\"." _ _ _ _ _ _ _ _ _ _ _ _ _ "\"My" love, take my
+	breath a -- "way\"."
+}
+{% endif %}
