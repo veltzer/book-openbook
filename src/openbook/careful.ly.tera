@@ -1,0 +1,88 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Careful"
+style = "Jazz"
+composer = "Jim Hall"
+piece = "Medium Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cd26a86b-009b-575e-bbb0-c15f48c8b1c6"
+location = "rbk3:45"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 50, printed page 45.
+	- tempo is an editorial practice suggestion.
+	- the meter changes as printed: 4/4, one bar of 5/4 (measure 4), one bar of 3/4 (measure 10).
+	- accent marks in the book are not transcribed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- many chromatic accidentals (sharps, flats and naturals) were read one by one; check each against the scan.
+	- measure 13: the second sixteenth is read as F sharp (the sharp stands between the first two notes).
+	- measure 6: the dotted figure after the tied C is read as F eighth, F sharp quarter, A eighth.
+	- the double bar after the pickup is not transcribed.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	a1:7.11+ | a1:7.11+ | a1:7.11+ | a1*5/4:7.11+ | \myEndLine
+	d1:7.11+ | d1:7.11+ | d1:7.11+ | d1:7.11+ | \myEndLine
+	a1:7.11+ | a2.:7.11+ | a1:7.11+ | a1:7.11+ | \myEndLine
+	f1:7 | e1:7.9+ | a1:7.11+ | a1:7.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Rock" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 8 bes'8 |
+
+	cis''4 a'4 bes'8 gis'8 a'8 dis'8 ~ |
+	dis'8 e'8 \times 2/3 { fis'8 gis'8 a'8 } bes'8 g'8 cis''4 |
+	a'4 bes'4 dis'8 e'4 g'8 ~ |
+	\time 5/4
+	g'1 c''8 d''8 |
+	\time 4/4
+	fis''4 d''4 ees''4 gis'8 a'8 ~ |
+	a'8 c''8 ~ c''4 f'8 fis'4 a'8 |
+	d'4 dis'8 d''8 ~ d''2 ~ |
+	d''2 r8 d'8 dis'8 a'8 ~ |
+	a'4 bes'8 gis'8 a'8 dis'4 e'8 |
+	\time 3/4
+	\times 2/3 { fis'8 gis'8 a'8 } bes'8 g'8 cis''4 |
+	\time 4/4
+	a'4 bes'8 a'8 cis''8 dis''4 e''8 ~ |
+	e''8 fis''4 g''8 ~ g''2 |
+	r4 f''16 fis''16 dis''8 ~ dis''8 d''8 cis''8 b'8 |
+	ais'16 b'16 gis'16 a'16 g'16 aes'16 d''8 ~ d''4 g''4 |
+	cis''4 a'4 fis'8 g'8 ~ g'4 ~ |
+	g'1 |
+}
+{% endif %}

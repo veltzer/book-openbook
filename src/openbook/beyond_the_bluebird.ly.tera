@@ -1,0 +1,147 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Beyond The Bluebird"
+style = "Jazz"
+composer = "Tommy Flanagan"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cdb5fc03-665b-5aaa-8a41-5d0172198d1a"
+location = "rbk3:27"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 32, printed page 27.
+	- tempo is an editorial practice suggestion.
+	- the book writes the first twelve bars once (ending on Dm7 G7), a bridge of eight bars, and a last sixteen-bar section that repeats the first eleven bars and ends differently.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the chord changes inside the quarter-note triplets (bars 3, 15, 16) are placed by the position of the symbols over the notes.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:7 |
+	g2:7.9+ des2:7.11+ |
+	\times 2/3 { c2:7 f4:7 } \times 2/3 { bes4:m7 ees4:7 a4:7 } |
+	aes2:maj7 g2:9sus4 | \myEndLine
+	c2:m aes2/c |
+	c2:m6 aes2/c |
+	c2:m7 bes2:m7 |
+	a2:m7.5- d2:7.5+.9+ | \myEndLine
+	g2:7 f2:dim7 |
+	e2:dim7 ees2:dim7 |
+	g2:7 f2:dim7 |
+	e2:dim7 d4:m7 g4:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c2:maj7 b2:7.9- |
+	e2:m7.5- a2:7 |
+	d2:maj7 \times 2/3 { aes4:m7 des2:7 } |
+	ges2:maj7 \times 2/3 { f4:m7 bes2:7 } | \myEndLine
+	ees2:maj7 d2:7.9- |
+	g2:m7.5- c2:7 |
+	f1:maj7 |
+	d2:9sus4 d2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1:7 |
+	g2:7.9+ des2:7.11+ |
+	\times 2/3 { c2:7 f4:7 } \times 2/3 { bes4:m7 ees4:7 a4:7 } |
+	aes2:maj7 g2:9sus4 | \myEndLine
+	c2:m aes2/c |
+	c2:m6 aes2/c |
+	c2:m7 bes2:m7 |
+	a2:m7.5- d2:7.5+.9+ | \myEndLine
+	g2:7 f2:dim7 |
+	e2:dim7 ees2:dim7 |
+	g2:7 f2:dim7 |
+	e2:dim7 ees2 | \myEndLine
+	g2:7 f2:dim7 |
+	e2:dim7 ees2:dim7 |
+	g2:7 f2:dim7 |
+	e2:dim7 ees2:dim7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Swing" 4 = 130
+	\time 4/4
+	\key g \major
+
+	r8 d'8 g'8 b'8 r8 d'8 g'8 bes'8~ |
+	bes'4. g'8~ g'2 |
+	\times 2/3 { r4 d''4 c''4 } \times 2/3 { bes'4 g'4 f'4 } |
+	es'4 r8 c'8~ c'2 |
+
+	\times 2/3 { r4 es''4 d''4 } \times 2/3 { c''4 bes'4 g'4 } |
+	f'4. es'8~ es'2 |
+	\times 2/3 { r4 c''4 bes'4 } \times 2/3 { g'4 f'4 c'4 } |
+	es'4 r8 f'8~ f'8 d'8 f'8 g'8~ |
+
+	g'2~ g'8 g'8 bes'8 c''8~ |
+	c''2 r8 des''8 c''8 g'8 |
+	bes'4. g'8~ g'2~ |
+	g'2 r4 g'4 |
+
+
+	e'4. g'8 fis'4 b4 |
+	g'2 a'4 e'4 |
+	fis'2 \times 2/3 { as'4 f'4 des'4 } |
+	bes'2 \times 2/3 { f'4 d''4 f'4 } |
+
+	g'2 \times 2/3 { a'4 fis'4 d'4 } |
+	bes'2 \times 2/3 { c''4 g'4 b'4 } |
+	a'2 a'8 g'8 f'8 e'8~ |
+	e'1 |
+
+
+	r8 d'8 g'8 b'8 r8 d'8 g'8 bes'8~ |
+	bes'4. g'8~ g'2 |
+	\times 2/3 { r4 d''4 c''4 } \times 2/3 { bes'4 g'4 f'4 } |
+	es'4 r8 c'8~ c'2 |
+
+	\times 2/3 { r4 es''4 d''4 } \times 2/3 { c''4 bes'4 g'4 } |
+	f'4. es'8~ es'2 |
+	\times 2/3 { r4 c''4 bes'4 } \times 2/3 { g'4 f'4 c'4 } |
+	es'4 r8 f'8~ f'8 d'8 f'8 g'8~ |
+
+	g'2~ g'8 g'8 bes'8 c''8~ |
+	c''2 r8 des''8 c''8 g'8 |
+	bes'4. g'8~ g'2~ |
+	g'2 r8 d''8 f''8 g''8~ |
+
+	g''2 r8 g''8 bes''8 c'''8~ |
+	c'''2 r8 cis'''8 c'''8 g''8 |
+	bes''4. g''8~ g''2~ |
+	g''1 |
+
+}
+{% endif %}

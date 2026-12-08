@@ -1,0 +1,101 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Bop Boy"
+style = "Jazz"
+composer = "Bob Mintzer"
+piece = "Medium Up Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f91c09a8-f77c-52f7-8490-75f87b64addd"
+location = "rbk3:34"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 39, printed page 34.
+	- tempo is an editorial practice suggestion.
+	- two 12-bar blues choruses written out; the book prints a faint end repeat sign after the last bar, written here as a repeat of the whole 24 bars.
+	- the book writes "D7#9", "F7#9", "B flat 7#11", written here as D7#9, F7#9, Bb7#11.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 24: the first four eighth notes (C, B flat, G flat, D flat) and the chord split Gm7 C7 F7 are read by eye; the end repeat sign is faint in the scan.
+	- measure 23: the book writes the second and third eighth of the second half as C then C flat (same sound as B natural) then B flat.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		f1:7 | s1 | c:m7 | f:7.9- | \myEndLine
+		bes:7 | s1 | f:7 | d:7.9+ | \myEndLine
+		g:m7 | c:7 | f:7 | g2:m7 c2:7 | \myEndLine
+		\endPart
+
+		\myMark "A"
+		\startPart
+		f1:7.9+ | s1 | c:m7 | f:7 | \myEndLine
+		bes:7.11+ | s1 | f:7 | d:7.9+ | \myEndLine
+		g:m7 | c:7 | f2:7 d2:7 | g2:m7 c4.:7 f8:7 | \myEndLine
+		\endPart
+
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium up" 4 = 160
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+
+	r8 c''8 g'8 d'8 e'8 c'8 f'8 des'8 |
+	bes'8 f'8 aes'8 ees''8 bes'4. a'8 ~ |
+	a'4. f'8 g'8 ees'8 d'8 c'8 |
+	f'8 fis'8 a'8 cis''8 e''8 gis''8 fis''8 e''8 |
+	f''8 d''8 c''8 bes'8 ees''8 c''8 bes'8 aes'8 |
+	ges'8 des''8 bes'8 aes'8 g'8 f'8 ees'8 g'8 |
+	ees'8 des'8 c'8 bes8 a4 c'8 f'8 ~ |
+	f'1 |
+	r8 a'8 f'8 d'8 g'2 |
+	r8 bes'8 ges'8 ees'8 aes'4. des''8 |
+	bes'8 fis'8 b'8 d''8 ees''8 c''8 e''8 cis''8 |
+	f''8 d''8 bes'8 g'8 r2 |
+
+	c'2 aes'4. b8 ~ |
+	b1 |
+	r2 g'2 |
+	a4. f'8 ~ f'2 |
+	r2 des''4. e'8 ~ |
+	e'1 |
+	r2 e''8 f''8 g''8 a''8 |
+	f''4. f'8 ~ f'2 |
+	r8 fis'8 g'8 a'8 bes'8 c''8 d''8 e''8 |
+	f''8 d''8 fis''8 d''8 b'8 gis'8 f''8 d''8 |
+	bes'8 g'8 e''8 d''8 c''8 ces''8 bes'8 des''8 |
+	c''8 bes'8 ges'8 des'8 c'8 a'4 f'8 |
+
+	}
+}
+{% endif %}

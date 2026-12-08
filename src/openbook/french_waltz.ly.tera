@@ -1,0 +1,179 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "French Waltz"
+style = "Jazz"
+composer = "Dudley Moore"
+piece = "Easy 3"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "884f5475-11fa-5ecb-a1eb-9d38485fbcb7"
+location = "rbk3:89"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 94, printed page 89.
+	- the book prints the subtitle "(Waltz for Suzy)" under the title.
+	- tempo is an editorial practice suggestion.
+	- the book writes "Em(maj7)", "F#+7" and "B7b9/D#"; written here as Em(maj7), F#7#5 and B7b9/D#.
+	- form as printed: repeat with first ending (bar 16) and second ending (bar 17), then a second strain of 20 bars ending "D.C. al Coda"; the coda sign is at bar 15 and at the coda.
+	- the grace-note figures (two sixteenths before a dotted quarter) are written as grace notes; the second ending starts with the tied note from bar 15, as in the first ending.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 4, 12, 29, 39, 41, 43: pitches of the small grace notes are read from tiny noteheads and may be off by a step.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	e2.:m7 |
+	e2.:m7+ |
+	e2.:m7 |
+	s2. | \myEndLine
+	a2.:m |
+	a2.:m/gis |
+	a2.:m/g |
+	a2.:m/fis | \myEndLine
+	b2.:7.9-/dis |
+	b2.:7 |
+	e2.:m7 |
+	c2.:maj7 | \myEndLine
+	d2. |
+	g2./b |
+	c2.:maj7 |
+	} \alternative {
+	{
+	a2.:m | \myEndLineVoltaNotLast
+	}
+	{
+	c2./b | \myEndLineVoltaLast
+	}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	fis2./ais |
+	d2.:7/a |
+	e2./gis |
+	g2.:maj7 | \myEndLine
+	fis2.:7.5+ |
+	b2.:m |
+	g2.:m7 |
+	c2.:m7 | \myEndLine
+	f2.:m7 |
+	bes2.:7.9- |
+	d2.:m7.5-/aes |
+	g2.:7 | \myEndLine
+	ges2. |
+	f2.:7 |
+	aes2.:maj7/ees |
+	d2.:m7.5- | \myEndLine
+	f2.:7 |
+	ges2.:7 |
+	c2.:m/g |
+	aes2.:7 | \myEndLine
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	c2.:maj7 |
+	a2.:m |
+	g2./b |
+	e2./gis | \myEndLine
+	a2.:m |
+	d2./c |
+	b2.:7 |
+	c2.:7 | \myEndLine
+	fis2.:7.5+ |
+	b2.:7.9- |
+	a2.:13 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Easy Waltz" 4 = 132
+	\time 3/4
+	\key g \major
+
+	\repeat volta 2 {
+	b'2 e''4 ~ |
+	e''4 fis''4. g''8 |
+	a''2 g''4 ~ |
+	g''4 \grace { fis''16 g''16 } fis''4. e''8 |
+	d''2 c''4 |
+	c''4 d''4. e''8 |
+	b'2. ~ |
+	b'2 r8 a'16 b'16 |
+	a'2 c''4 ~ |
+	c''4 b'4. fis'8 |
+	g'2 b'4 ~ |
+	b'4 \grace { a'16 b'16 } a'4. e'8 |
+	fis'2 a'4 ~ |
+	a'4 g'4. d'8 |
+	\textMark \markup { \musicglyph "scripts.coda" } e'2. ~ |
+	} \alternative {
+	{
+	e'2 r4 |
+	}
+	{
+	e'2 r4 |
+	}
+	}
+	r4 fis''8 g''8 fis''8 g''8 |
+	fis''2 r8 d''8 |
+	e''2. ~ |
+	e''4 e''4. cis''8 |
+	d''4 e''4 cis''4 |
+	d''4 e''4 fis''4 |
+	r4 a''8 bes''8 a''8 bes''8 |
+	a''2 r8 f''8 |
+	g''2 aes''4 ~ |
+	aes''4 g''4. e''8 |
+	f''2 g''4 ~ |
+	g''4 \grace { fis''16 g''16 } f''4. d''8 |
+	es''4 d''4 es''4 |
+	c''4 d''4 es''4 |
+	g''2. |
+	f''2 c''8 d''8 |
+	es''2 r8 d''8 |
+	es''2 d''4 |
+	es''2. |
+	c''2. _\markup{ \bold\tiny {D.C. al Coda} } |
+	\textMark \markup { \musicglyph "scripts.coda" } e'2 g'4 ~ |
+	g'4 \grace { fis'16 g'16 } fis'4. c'8 |
+	d'2 fis'4 ~ |
+	fis'4 \grace { e'16 fis'16 } e'4. b8 |
+	c'2 e'4 ~ |
+	e'4 \grace { d'16 e'16 } d'4 c'4 |
+	b2. |
+	e'2. |
+	e'2. |
+	dis'2. |
+	e'2. |
+	\endBar
+}
+{% endif %}

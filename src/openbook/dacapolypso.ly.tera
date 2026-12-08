@@ -1,0 +1,110 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Dacapolypso"
+style = "Jazz"
+composer = "Chuck Israels"
+piece = "Latin-Calypso"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d2a46231-9ba3-5a30-8a5d-a01c7acd01f1"
+location = "rbk3:60"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 65, printed page 60.
+	- tempo is an editorial practice suggestion.
+	- accents and dynamics of the scan are left out.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the three eighths at the start (marked INTRO on the scan) are written as a pickup into section A.
+	- the title and the last bar (a pickup back into section A) suggest a Da Capo, but the scan has no D.C. marking.
+	- measure 19: the scan splits this bar by a barline into three beats and one beat; written here as one bar. The first two notes may be a sixteenth and a dotted eighth.
+	- chord changes are placed by their position above the notes; some (E7 in measure 6, C7 in measure 23, D7 in measure 15) may be on beat 3 instead of the off-beat before it, and B7 in measure 21 may be on the last eighth.
+	- measure 11 and 14 of the repeated pattern: check repeated D and B notes.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\partial 4.
+	s4. |
+	\endPart
+
+	\myMark "A"
+	\startPart
+	a2:m7 ais2:dim7 | b2:m7 e2:m7 | a2:m7 d2:7 | g1:maj7 | \myEndLine
+	c2 cis2:dim7 | g4./d e2:7 s8 | a4.:m7 d4.:7 g4:6.9 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a2:m7 d2:7 | g2:6.9 e2:m7 | a2:m7 d2:7 | \myEndLine
+	g2:maj7 e2:m7 | a2:m7 d2:7 | g2:maj7 e2:7 | \myEndLine
+	a4.:m7 d4.:7 g4:6.9 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g2:maj7 f2:7 | e1:7 | c2:m7 f2:7 | bes1:6.9 | \myEndLine
+	d2:maj7 c4:7 b4:7 | s1 | g4.:m7 c2:7 s8 | f1:6.9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Latin-Calypso" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4.
+	a8 bes8 b8 |
+
+	c'8 b8 c'4 cis'8 bis8 cis'8 e'8 |
+	d'8 c''8 ais'8 b'8~ b'8 g'8 d'8 des'8 |
+	c'8 e'8 a'8 g'8 fis'8 a'8 e''8 ees''8 |
+	d''2 r8 gis'8 a'8 b'8 |
+	c''8 dis'8 e'8 fis'8 g'8 bes'8 fis''8 e''8 |
+	d''8 c''8 r8 b'8 r8 g'8 d'8 des'8 |
+	c'4 a'8 e'8 r8 fis'8 g'4 |
+	r4 d'4 g'4 b'4 |
+
+	a'8 c''8 r8 fis'8 r8 a'8 g'4~ |
+	g'4 r8 d''8 d''8 d''8 r8 d''8~ |
+	d''8 d''8 r8 c''8 r8 e''8 d''4~ |
+	d''4 d'4 g'4 b'4 |
+	c''8 c''8 r8 a'8 r8 fis''8 e''8 d''8~ |
+	d''4 r8 b'8 b'8 b'8 r8 d''8~ |
+	d''8 c''8 r8 a'8 r8 fis'8 g'4 |
+	r1 |
+
+	b'2 c''4. d''8 |
+	r4 r8 d''8 d''8 d''8 r8 ees''8~ |
+	ees''8 c''8 r8 a'8 r8 f'8 bes'4~ |
+	bes'1 |
+	r4 fis'4 r8 g'8 r8 a'8 |
+	r2 r8 a'8 a'8 a'8 |
+	bes'8 g'8 r8 e'8 r8 c'8 f'4 |
+	r4 d'4 g'4 b'4 |
+}
+{% endif %}

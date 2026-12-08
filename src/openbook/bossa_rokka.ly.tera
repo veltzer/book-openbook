@@ -1,0 +1,135 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Bossa Rokka"
+style = "Jazz"
+composer = "George Benson"
+piece = "Bossa Nova"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "dff272c7-3aaf-5d8a-aa18-45d99e07b579"
+location = "rbk3:36"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 41, printed page 36.
+	- tempo is an editorial practice suggestion.
+	- the intro and the final vamp are slash (rhythm) bars in the book, written here as whole-bar rests.
+	- the book ends with "VAMP OUT ON INTRO": the last four bars (G add9 held, then slashes) repeat.
+	- the book writes "G ADD9", written here as G add9.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 12 of the first ending: the last note could be read as A sharp (sharp sign on a ledger line below the staff).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		g1:3.5.9 | f1:3.5.9 | g1:3.5.9 | f1:3.5.9 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1:3.5.9 | ees1:maj7 | g1:3.5.9 | ees1:maj7 | \myEndLine
+		g1:3.5.9 | e1:7.9- | a1:m7 | fis1:m7.5- | \myEndLine
+	} \alternative {
+		{
+			b1:m7 | e1:7.9+ | a1:7 | d1:7 | \myEndLineVoltaNotLast
+		}
+		{
+			b1:m7 | s1 | e1:7 | s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a1:m7 | c1:m7 | b1:m7.5- | e1:7.9- | \myEndLine
+	a1:7 | e1:7.9- | a1:7 | d1:7.9- | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		g1:3.5.9 | f1:3.5.9 | g1:3.5.9 | f1:3.5.9 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bossa Nova" 4 = 130
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	}
+
+	\repeat volta 2 {
+		r4 b8 c'8 d'8 g8 r8 d'8 ~ |
+		d'2. r4 |
+		r4 b8 c'8 d'8 g'8 r8 d'8 ~ |
+		d'2. r4 |
+		r4 b8 c'8 d'8 e'8 r8 f'8 ~ |
+		f'2 r8 e'8 dis'8 e'8 |
+		r4 e'8 d'8 e'8 fis'8 r8 g'8 ~ |
+		g'2 r8 fis'8 eis'8 fis'8 |
+	} \alternative {
+		{
+			r4 fis'8 e'8 fis'8 g'8 r8 a'8 ~ |
+			a'8 b'4 c''8 ~ c''4. gis'8 |
+			\times 2/3 { b'4 ais'4 a'4 } r8 a8 gis8 a8 |
+			\times 2/3 { e'4 dis'4 d'4 } r8 ais4. |
+		}
+		{
+			r4 d'8 e'8 fis'8 g'8 r8 a'8 ~ |
+			a'8 b'4 c''4 d''4 e''8 ~ |
+			e''1 ~ |
+			e''1 |
+		}
+	}
+
+	e''4. g''8 e''4 dis'8 e'8 |
+	d''4 des''8 c''8 ~ c''2 |
+	r4 b'8 c''8 cis''8 d''8 r8 f'8 ~ |
+	f'2 r8 e'8 dis'8 e'8 |
+	r4 a'8 ais'8 b'8 c''8 r8 f'8 ~ |
+	f'2 r8 e'8 dis'8 e'8 |
+	r4 a'8 ais'8 b'8 c''8 r8 ees'8 ~ |
+	ees'2.. fis'8 |
+
+	\repeat volta 2 {
+		g'1 |
+		r1 |
+		r1 |
+		r1 |
+	}
+}
+{% endif %}

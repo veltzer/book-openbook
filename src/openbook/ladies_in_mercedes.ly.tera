@@ -1,0 +1,141 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Ladies in Mercedes"
+style = "Jazz"
+composer = "Steve Swallow"
+piece = "Salsa"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3216bda3-bb69-5732-989f-961984056299"
+location = "rbk3:164"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 169, printed page 164.
+	- tempo is an editorial practice suggestion.
+	- the whole 32-bar form is repeated; the coda sign at the end of the last bar leads to the coda, a four-bar vamp that is repeated and ends on a fermata. The scan has no rehearsal letters, so the form is one section plus the coda.
+	- every chord lasts two bars; the same two-bar figure is played on each, only the pitch changes.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the scan shows how many times the repeat is played only by the signs; check the order of repeat and coda by ear.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g1:maj7 |
+	s1 |
+	c1:7 |
+	s1 | \myEndLine
+	b1:m7 |
+	s1 |
+	e1:7 |
+	s1 | \myEndLine
+	des1:7 |
+	s1 |
+	ges1:m7 |
+	s1 | \myEndLine
+	ees1:m7.5- |
+	s1 |
+	aes1:7.9- |
+	s1 | \myEndLine
+	des1:maj7 |
+	s1 |
+	ges1:7 |
+	s1 | \myEndLine
+	f1:m7 |
+	s1 |
+	bes1:7 |
+	s1 | \myEndLine
+	g1:aug7 |
+	s1 |
+	c1:m7 |
+	s1 | \myEndLine
+	a1:m7.5- |
+	s1 |
+	d1:7.9- |
+	s1 | \myEndLine	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+	g1:maj7 |
+	s1 |
+	c1:7 |
+	s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Salsa" 4 = 176
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	e'4. fis'8~ fis'4. e'8~ |
+	e'4. fis'8~ fis'2 |
+	e'4. fis'8~ fis'4. e'8~ |
+	e'4. fis'8~ fis'2 |
+	e'4. fis'8~ fis'4. e'8~ |
+	e'4. fis'8~ fis'2 |
+	e'4. fis'8~ fis'4. e'8~ |
+	e'4. fis'8~ fis'2 |
+	gis'4. a'8~ a'4. gis'8~ |
+	gis'4. a'8~ a'2 |
+	gis'4. a'8~ a'4. gis'8~ |
+	gis'4. a'8~ a'2 |
+	gis'4. a'8~ a'4. gis'8~ |
+	gis'4. a'8~ a'2 |
+	gis'4. a'8~ a'4. gis'8~ |
+	gis'4. a'8~ a'2 |
+	bes'4. c''8~ c''4. bes'8~ |
+	bes'4. c''8~ c''2 |
+	bes'4. c''8~ c''4. bes'8~ |
+	bes'4. c''8~ c''2 |
+	bes'4. c''8~ c''4. bes'8~ |
+	bes'4. c''8~ c''2 |
+	bes'4. c''8~ c''4. bes'8~ |
+	bes'4. c''8~ c''2 |
+	d''4. es''8~ es''4. d''8~ |
+	d''4. es''8~ es''2 |
+	d''4. es''8~ es''4. d''8~ |
+	d''4. es''8~ es''2 |
+	d''4. es''8~ es''4. d''8~ |
+	d''4. es''8~ es''2 |
+	d''4. es''8~ es''4. d''8~ |
+	d''4. es''8~ es''2 ^\markup { \musicglyph "scripts.coda" } |
+	}
+	\textMark \markup { \musicglyph "scripts.coda" }
+	\repeat volta 2 {
+	e''4. fis''8~ fis''4. e''8~ |
+	e''4. fis''8~ fis''2 |
+	e''4. fis''8~ fis''4. e''8~ |
+	e''4. fis''8->~ fis''2\fermata |
+	}
+}
+{% endif %}

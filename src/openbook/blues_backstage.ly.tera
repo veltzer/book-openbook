@@ -1,0 +1,83 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Blues Backstage"
+style = "Jazz"
+composer = "Frank Foster"
+piece = "Easy Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5c544fa4-b7cd-553c-9091-2bd4ac9855d6"
+location = "rbk3:30"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 35, printed page 30.
+	- tempo is an editorial practice suggestion.
+	- the wavy line in the book from the long note down to the E natural is written as a glissando.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:7 |
+		ees1:7 |
+		bes1:7 |
+		s1 | \myEndLine
+		ees1:7 |
+		s1 |
+		bes1:7 |
+		s1 | \myEndLine
+		c1:m7 |
+		f1:7 |
+		bes2:7 g2:7 |
+		c2:m7 f2:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Swing" 4 = 110
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+		bes'2.\glissando e'!8 es'8~ |
+		es'2. des'8 bes8~ |
+		bes1 |
+		R1 |
+		bes'2.\glissando e'!8 es'8~ |
+		es'2. des'8 bes8~ |
+		bes1 |
+		R1 |
+		bes'2.\glissando e'!8 es'8~ |
+		es'2. des'8 bes8~ |
+		bes1 |
+		R1 |
+	}
+}
+{% endif %}

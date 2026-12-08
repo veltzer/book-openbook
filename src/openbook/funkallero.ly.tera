@@ -1,0 +1,113 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Funkallero"
+style = "Jazz"
+composer = "Bill Evans"
+piece = "Medium-Up Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e8019df6-9bc7-5ace-b7dd-050aa6c1860f"
+location = "rbk3:96"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 101, printed page 96.
+	- tempo is an editorial practice suggestion.
+	- the book prints "CHORDS IN PARENTHESIS FOR SOLOS ONLY": the parenthesised (A+7) and (Bm7) are left out, so Cm6/9 is held through bars 4 and 16 and bar 8 is held from the previous bar.
+	- bar 9 is written in two-note chords in the book; only the top note is written.
+	- bar 15: the last eighth is a four-note cluster in the book (G A B D with naturals); only its top note is written.
+	- the three-note-plus-rest pickup is repeated in the last bar of the repeat, in parentheses in the book; it is written as ordinary notes in both places.
+	- the book prints a coda sign before bar 14 and at the coda (bar 17); it gives no wording, so only the signs are written.
+	- the book writes "G+7" and "F13#11"; written here as G7#5 and F13#11.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the chord symbols in bars 10, 11 and 12 sit away from the barlines in the book; their exact beats (Eb7 at beat 3 of bar 10, Db7 at beat 3 of bar 11, Cm7 and Fm7 in bar 12) are a best reading.
+	- bars 9 and 15: only one voice of the written chords is kept.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2. s2. |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d1:7 |
+	g1:7.5+ |
+	c1:m6.9 |
+	s1 | \myEndLine
+	d1:7 |
+	g1:7.5+ |
+	c1:m6.9 |
+	s1 | \myEndLine
+	bes1:m9 |
+	bes2:m9 ees2:7 |
+	aes2:maj7 des2:7 |
+	c2:m7 f2:m7 | \myEndLine
+	d1:7 |
+	g1:7.5+ |
+	c1:m6.9 |
+	s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	g1:7.5+ |
+	c2:m6.9 ges4:7 f4:13.11+ |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium-Up Swing" 4 = 168
+	\time 4/4
+	\key ees \major
+
+	\partial 2. r8 c'8 ~ c'8 ees'8 f'8 ees'8 |
+	\repeat volta 2 {
+	fis'4. fis'8 ~ fis'4. fis'8 |
+	r4 r8 fis'8 ~ fis'8 g'8 ees'8 g8 |
+	b4. b8 ~ b4. b8 |
+	r8 c'16 cis'16 d'8 b8 c'8 d'8 ees'8 g'8 |
+	fis'4. fis'8 ~ fis'4. fis'8 |
+	r4 r8 fis'8 ~ fis'8 g'8 ees'8 g8 |
+	b4. b8 ~ b4. b8 |
+	r8 c'16 cis'16 d'8 b8 c'8 d'8 ees'8 g'8 |
+	c''4. c''8 ~ c''4. c''8 |
+	r8 bes'8 c''8 ees''8 r8 c''8 bes'8 aes'8 |
+	g'8 ees'8 e'8 f'8 ~ f'4. f'8 |
+	r8 f'8 r4 c'8 ees'8 f'8 ees'8 |
+	fis'4. fis'8 ~ fis'4. fis'8 |
+	\textMark \markup { \musicglyph "scripts.coda" } r4 r8 fis'8 ~ fis'8 g'8 ees'8 g8 |
+	d'8 b8 c'8 d'8 ees'8 d''8 r4 |
+	r4 r8 c'8 ~ c'8 ees'8 f'8 ees'8 |
+	}
+	\textMark \markup { \musicglyph "scripts.coda" } r4 r8 fis'8 ~ fis'8 g'8 ees'8 g8 |
+	d'8 b8 c'8 d'8 ees'4 d''4 ~ |
+	d''1 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,140 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Monster and the Flower"
+style = "Jazz"
+composer = "Claudio Roditi"
+piece = "Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "53925aa3-1c43-5e2c-b4dc-39d62ff561e0"
+location = "rbk3:200"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book pages: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF pages 205-206, printed pages 200-201.
+	- tempo is an editorial practice suggestion.
+	- the intro is four bars of slashes (rests here) with a repeat; the scan says "SOLOS: A A B B" after the Eb major seventh / Bb7sus4 ending, and shows a coda sign there and on the Coda (marked UNISON in the last four bars); the words are not written out on the scan.
+	- the "+7" chords of the book (G+7, C+7) are written here as G7#5 and C7#5.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the scan has no "D.C./D.S. al Coda" text, only the two coda signs; check the intended route.
+	- the first ending of section B ends on an es'' eighth that the scan ties over the repeat sign to the whole note at the start of B; the tie is left out here because LilyPond cannot tie across a repeat start.
+	- bars with ces'' and c'' (B section, bars 10-13): the natural sign appears only once before the c'' eighth; the other C notes are read as C flat or C natural by the accidental rules.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		ees1:6.9 | s1 | bes1:7sus4 | bes1:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees1:6.9 | s1 | bes1:7sus4 | bes1:7 | \myEndLine
+		ees1:6.9 | s1 | bes1:m7 | ees1:7 | \myEndLine
+		g1:7.5+ | g1:7.9- | c1:7 | c1:7.5+ | \myEndLine
+	} \alternative {
+		{
+			c1:m7 | f1:7 | f1:m7 | bes1:7 | \myEndLineVoltaNotLast
+		}
+		{
+			f1:m7 | bes1:7 | g1:m7 | c1:7 | \myEndLine
+			f1:m7 | bes1:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		aes1:m7/des | s1 | ges1:maj7/des | s1 | \myEndLine
+		aes1:m7/des | s1 | ges1:maj7/des | s1 | \myEndLine
+		bes1:m7.5- | ees1:7.9- | aes1:m7 | aes1:m7/ges | \myEndLine
+		f1:m7 | bes1:7 | g1:m7 | c1:7 | \myEndLine
+		f1:m7 | \myEndLine
+	} \alternative {
+		{
+			bes1:7 | \myEndLineVoltaNotLast
+		}
+		{
+			bes1:7 | \myEndLineVoltaLast
+		}
+	}
+	ees1:maj7 | bes1:7sus4 | \myEndLine
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	aes1:m7.5- | aes1:m6.9 | g1:m7 | ges1:dim7 | \myEndLine
+	f1:m7 | bes1:7 | s1 | ees1:6.9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba" 4 = 120
+	\time 4/4
+	\key es \major
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+
+	\repeat volta 2 {
+		g'1 ~ | g'4 bes'8 f'8 ~ f'8 es'4 f'8 ~ | f'1 ~ | f'2 r2 |
+		g'1 ~ | g'4. bes'8 ~ bes'8 es''4 es''8 ~ | es''1 ~ | es''2 r2 |
+		es''2 f''2 | d''2 ~ d''8 c''4 d''8 ~ | d''1 ~ | d''2 r8 bes'4 c''8 ~ |
+	} \alternative {
+		{
+			c''8 c''4 bes'8 c''8 ~ c''4 bes'8 | c''4 bes'8 c''8 ~ c''8 d''4 bes'8 ~ | bes'1 ~ | bes'2. r4 |
+		}
+		{
+			c''8 c''4 bes'8 c''8 c''4 bes'8 | c''4 r4 r8 bes'4 c''8 ~ | c''8 c''4 bes'8 c''8 c''4 bes'8 | c''4 r4 r8 bes'4 c''8 ~ |
+			c''8 c''4 bes'8 c''8 c''4 bes'8 | c''4 bes'8 c''8 ~ c''8 d''4 es''8 ~ |
+		}
+	}
+
+	\repeat volta 2 {
+		es''1 | f''4. des''8 ~ des''8 ces''4 des''8 ~ | des''1 ~ | des''2. r4 |
+		es''1 ~ | es''4 f''8 aes''8 ~ aes''8 es''4 des''8 ~ | des''1 ~ | des''2. r4 |
+		des''1 | es''4. ces''8 ~ ces''8 bes'4 ces''8 ~ | ces''1 ~ | ces''2 r8 ces''4 c''8 ~ |
+		c''8 c''4 bes'8 c''8 c''4 bes'8 | c''4 r4 r8 bes'4 c''8 ~ | c''8 c''4 bes'8 c''8 c''4 bes'8 | c''4 r4 r8 bes'4 c''8 ~ |
+		c''8 c''4 bes'8 c''8 c''4 bes'8 |
+	} \alternative {
+		{
+			c''4 bes'8 c''8 ~ c''8 d''4 es''8 |
+		}
+		{
+			c''4 bes'8 g'8 ~ g'8 f'4 g'8 ~ |
+		}
+	}
+	\textMark \markup { \musicglyph "scripts.coda" } g'1 ~ | g'1 |
+
+	\textMark \markup { \musicglyph "scripts.coda" } g'8 g'4 f'8 g'8 g'4 f'8 | bes'4 r4 r8 aes'4 g'8 ~ | g'8 g'4 f'8 g'8 g'4 f'8 | d''4 r4 r8 c''4 bes'8 ~ |
+	bes'8 bes'4 aes'8 bes'8 bes'4 aes'8 | g'4 f'8 es'8 ~ es'8 d'4 f'8 ~ | f'8 es'4 es'8 d'4 es'4 | r4 es''4 -^ r2 |
+}
+{% endif %}

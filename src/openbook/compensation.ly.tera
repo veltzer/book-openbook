@@ -1,0 +1,112 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Compensation"
+style = "Jazz"
+composer = "Kenny Werner"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "6b004d84-f795-5cc2-8782-8beb73c01fb2"
+location = "rbk3:55"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 60, printed page 55.
+	- tempo is an editorial practice suggestion.
+	- the last two lines of the page are written as slashes in the book (whole note, then three bars of slashes); here the voice has rests for the slash bars.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 16: below the half rest the book has a second voice of low notes and rests; only the melody voice is written here.
+	- measures 25 and 29: the whole note is tied into the slash bar on the scan; written here as a plain whole note.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2:m7 a2:7 | ees2:m7 aes2:7 | des2:maj7 e2:7 | a1:maj7 | \myEndLine
+	aes2:m7 des2:7 | g2:m7 c2:7 | fis2:m7 b2:7 | e1:maj7.11+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1:7sus4 | aes1:maj7/ees | ees1:7sus4 | aes1:maj7/ees | \myEndLine
+	f1/+g | c1:maj7/g | a1:m7 | aes2:m7 des2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g2:m7 a2:7 | ees2:m7 aes2:7 | des2:maj7 e2:7 | a1:maj7 | \myEndLine
+	aes2:m7 des2:7 | fis2:m7 b2:7sus4 | e1:7sus4 | aes1:7.9+/+e | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	ees1:7sus4 | s1 | s1 | s1 | \myEndLine
+	d1:7.11+ | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 120
+	\time 4/4
+	\key c \major
+
+	c''4 bes'8 a'8~ a'4 g'8 f'8~ |
+	f'2 bes'4 f'8 es'8~ |
+	es'2 gis'4 e'8 cis'8~ |
+	cis'1 |
+	e'4 d'8 cis'8~ cis'4 b8 a8~ |
+	a4. e'8~ e'4. b'8~ |
+	b'4. fis'8~ fis'4. gis'8~ |
+	gis'1 |
+
+	aes'2 f'8 g'8 a'8 bes'8~ |
+	bes'4 g'8 es'8 r4 r8 bes'8 |
+	c''2 aes'8 bes'8 c''8 des''8 |
+	bes'2 \times 2/3 { g'4 aes'4 bes'4 } |
+	c''2 b'2 |
+	b'2 a'2 |
+	b'8 c''8~ \times 2/3 { c''8 b'8 g'8 } e'4 r4 |
+	r2 r8 gis'8 a'8 c''8~ |
+
+	c''4 bes'8 a'8~ a'4 g'8 f'8~ |
+	f'2 bes'4 f'8 es'8~ |
+	es'2 gis'4 e'8 cis'8~ |
+	cis'1 |
+	e'4 d'8 cis'8~ cis'4 b8 a8~ |
+	a4. e'8~ e'2 |
+	fis'1 |
+	b'1 |
+
+	c''1 |
+	r1 |
+	r1 |
+	r1 |
+	d''1 |
+	r1 |
+	r1 |
+	r1 |
+}
+{% endif %}

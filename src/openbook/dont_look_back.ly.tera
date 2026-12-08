@@ -1,0 +1,153 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Don't Look Back"
+style = "Jazz"
+composer = "Johnny Mandel"
+piece = "Easy 3"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c642a6bf-a071-575a-870e-4d7bb2d2322c"
+location = "rbk3:68"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF pages 73 and 74, printed pages 68 and 69.
+	- tempo is an editorial practice suggestion.
+	- the book writes "E7#9", written here as E7#9; "Eb dim7 /Bb" is written as Ebdim7 and Ebdim7/Bb.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the coda sign printed before the first ending and the coda after the second ending are kept in written order; check the intended road map (the scan has no D.C. or D.S. text).
+	- measure 28 (as'' f'' es''): the middle note could be F or G.
+	- measures 21-25: the dotted-quarter pitches were read from a crop; check them against the chords.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	ees2.:maj7 | s2. | ees2.:9sus4 | s2. | aes2./ees | \myEndLine
+	s2. | bes2./ees | s2. | ees2.:maj7 | s2. | \myEndLine
+	ees2.:9sus4 | s2. | aes2./ees | s2. | d2.:m7.5- | \myEndLine
+	g2.:7.9- | c2.:maj7 | s2. | f2.:7 | s2. | \myEndLine
+	bes4.:7 a4.:7 | aes4.:7 g4.:7 | ges4.:7 f4.:m7 | e4.:7.9+ ees4.:7 | aes2.:maj7 | \myEndLine
+	c2.:7 | des2.:7 | s2. | ees2./bes | ees2:dim7 ees4:dim7/bes | \myEndLine
+	aes2./bes | d2./bes |
+	} \alternative {
+	{
+	ees2.:maj7/bes | d2./bes | aes2./bes | d2./bes | \myEndLineVoltaNotLast
+	}
+	{
+	ees2.:maj7 | s2. | aes2./bes | d2./bes | \myEndLineVoltaLast
+	}
+	}
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	\repeat volta 2 {
+	ees2.:maj7/bes | d2./bes | aes2./bes | d2./bes | \myEndLine
+	}
+	g2.:maj7 | c2./d | g2.:maj7 | c2./d | \myEndLine
+	g2.:maj7 | c2./d | g2.:maj7 | c2./d | \myEndLine
+	g2.:maj7 | c2./d | g2.:maj7 | c2./d | g2.:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Easy waltz" 4 = 132
+	\time 3/4
+	\key ees \major
+
+	\repeat volta 2 {
+	bes'2.~ |
+	bes'2 es'4 |
+	es''2.~ |
+	es''2 bes'4 |
+	as''2.~ |
+	as''4 g''4 es''4 |
+	f''4 g''4 es''4~ |
+	es''2 c''4 |
+	bes'2.~ |
+	bes'2 es'4 |
+	es''2.~ |
+	es''2 bes'4 |
+	as''2.~ |
+	as''4 g''4 es''4 |
+	f''2.~ |
+	f''2 r4 |
+	g''2. |
+	c''2. |
+	c'''2.~ |
+	c'''4 bes''4 a''4 |
+	bes''4. c'''4. |
+	as''4. g''4. |
+	as''4. bes''4. |
+	g''4. f''4. |
+	g''2.~ |
+	g''4 r4 r4 |
+	r4 g''4 as''4~ |
+	as''4 f''4 es''4 |
+	r4 f''4 g''4 |
+	es''2 d''4 |
+	es''4. f''4. |
+	d''4. c''4. |
+	} \alternative {
+	{
+	\textMark \markup { \musicglyph "scripts.coda" }
+	d''2.~ |
+	d''2 r4 |
+	r4 es''4 f''4 |
+	d''2 c''4 |
+	}
+	{
+	d''2.~ |
+	d''2.~ |
+	d''2.~ |
+	d''4 r4 r4 |
+	}
+	}
+
+	\repeat volta 2 {
+	\textMark \markup { \musicglyph "scripts.coda" }
+	d''2.~ |
+	d''2. |
+	r4 es''4 f''4 |
+	d''4. c''4. |
+	}
+	d''2.~ |
+	d''2.~ |
+	d''2.~ |
+	d''2 r4 |
+	g''2.~ |
+	g''2. |
+	d''2.~ |
+	d''2. |
+	d'''2.~ |
+	d'''2.~ |
+	d'''2.~ |
+	d'''2.~ |
+	d'''2. |
+}
+{% endif %}

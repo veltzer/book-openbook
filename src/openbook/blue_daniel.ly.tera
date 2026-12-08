@@ -1,0 +1,108 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Blue Daniel"
+style = "Jazz"
+composer = "Frank Rosolino"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c145ff0a-5d64-5ce6-bfde-c3547d7f563e"
+location = "rbk3:28"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 33, printed page 28.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the book prints a coda sign over the repeat bar line before the single bar of D6/9 and another coda sign at the start of the last four bars; no D.C. or D.S. is printed. The signs are kept as printed and the playing order is not verified.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+		d2.:6.9 |
+		c2.:7 |
+		b2.:m7 |
+		e2.:7 | \myEndLine
+		b2.:m7 |
+		e2.:7 |
+		b2.:m7 |
+		e2.:7 | \myEndLine
+		g2.:m7 |
+		c2.:7 |
+		d2.:maj7 |
+		c2.:7 | \myEndLine
+		e2.:m7 |
+		a2.:7 | \myEndLine
+	}
+	d2.:6.9 | \myEndLine
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	d2.:maj7 |
+	c2.:7 |
+	b2.:m7 |
+	e2:7 a4:7 | \myEndLine
+	d2.:6.9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Swing" 4 = 130
+	\time 3/4
+	\key d \major
+
+	\partial 4 d'8 e'8 |
+	\repeat volta 2 {
+		fis'8 d'8 r4 d'8 e'8 |
+		fis'8 e'8 r4 d'8 e'8 |
+		fis'8 r16 b'16 fis'8 r16 e'16 d'8 e'8 |
+		fis'8 e'8 r4 r4 |
+		cis'16 cis'16 r16 b16 cis'4 d'16 d'16 r8 |
+		e'16 e'16 r16 fis'16 b'8 r16 fis'16 e'8 d'8 |
+		e'2~ e'8 d'16 e'16 |
+		cis'8 b8~ b4 r8 a8 |
+		bes8 a'8 a'8 a'8 r8 g'8 |
+		a'8 g'8~ g'4 \times 2/3 { r8 d'8 e'8 } |
+		\times 2/3 { fis'8 g'8 a'8 } \times 2/3 { fis'8 g'8 a'8 } \times 2/3 { fis'8 g'8 a'8 } |
+		g'8 e'8~ e'4 r8 d'16 e'16 |
+		fis'16 d'16 r8 d'8 r16 e'16 fis'8 r16 b'16 |
+		fis'8 r16 e'16 d'4 e'4 |
+	}
+	\textMark \markup { \musicglyph "scripts.coda" }
+	d'2. |
+
+	\textMark \markup { \musicglyph "scripts.coda" }
+	fis'16 d'16 r8 d'8 r16 e'16 fis'8 r16 b'16 |
+	fis'8 r16 e'16 d'4 e'4 |
+	fis'16 d'16 r8 d'8 r16 e'16 fis'8 r16 b'16 |
+	fis'8 r16 e'16 d'4 e'4 |
+	d'2. |
+}
+{% endif %}

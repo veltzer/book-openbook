@@ -1,0 +1,127 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Hot House"
+style = "Jazz"
+composer = "Tadd Dameron"
+piece = "Med. Up Bop"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7c5cce53-6da9-5e28-bb00-b2cafcfafc81"
+location = "rbk3:113"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 118, printed page 113.
+	- tempo is an editorial practice suggestion.
+	- the book writes "G+7", "C+7" and similar for dominant chords with raised fifth, written here as G7#5 etc.; the shake signs over some notes are not transcribed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measures 5, 11, 29: the quarter or eighth A written without accidental after an A-flat in the same measure is read as A-flat (accidental carried through the bar); it may be meant as A natural.
+	- measure 18: the G after the G-flat quarter in the same measure is read as G-flat (carried); it may be meant as G natural.
+	- measures 21 and 23: the last G of measure 21 is read as G-flat and the third beamed note of measure 23 as A-flat, for the same reason.
+	- measure 24: the first note (E natural) is read as a quarter note so that the measure adds up; check against the scan.
+	- measure 20: the first note is read as E-flat (no natural sign printed); it may be E natural.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	g1:m7.5- |
+	c1:7.5+ |
+	f1:m7.5- | \myEndLine
+	bes1:7.5+ |
+	d1:m7.5- |
+	g1:7.5+ |
+	c1:maj7 | \myEndLine
+	s1 |
+	g1:m7.5- |
+	c1:7.5+ |
+	f1:m7.5- | \myEndLine
+	bes1:7.5+ |
+	d1:m7.5- |
+	g1:7.5+ |
+	c1:maj7 | \myEndLine
+	s1 |
+	c1:m7 |
+	f1:7 |
+	bes1:maj7 | \myEndLine
+	bes1:maj7 |
+	aes1:7 |
+	s1 |
+	g1:7 | \myEndLine
+	g1:7 |
+	g1:m7.5- |
+	c1:7.5+ |
+	f1:m7.5- | \myEndLine
+	bes1:7.5+ |
+	d1:m7.5- |
+	g1:7.5+ |
+	c1:maj7 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bop" 4 = 180
+	\time 4/4
+	\key bes \major
+
+	\partial 8 bes'8 ~ |
+	bes'8 bes'8 a'8 as'8 g'4 ges'8 f'8 |
+	e'8 f'8 fis'8 bes'8 f'4 r8 as'8 ~ |
+	as'8 as'8 g'8 ges'8 f'4 e'8 es'8 |
+	d'8 es'8 e'8 as'8 es'4 r4 |
+	r8 g'8 as'8 bes'8 as'4 g'8 b'8 ~ |
+	b'8 bes'4 as'8 g'8 f'8 es'8 des'8 |
+	c'8 ges'8 f'4 ~ f'4. e'8 ~ |
+	e'8 c'8 r4 r2 |
+	r8 g'8 as'8 bes'8 c''8 bes'8 fis'8 g'8 |
+	\times 2/3 { bes'8 des''8 a''8 } fis''8 d''8 r2 |
+	r8 f'8 g'8 as'8 bes'8 as'8 e'8 f'8 |
+	\times 2/3 { as'8 c''8 g''8 } e''8 c''8 r2 |
+	g'8 g'8 f'8 g'8 bes'8 as'8 g'8 f'8 |
+	b'8 b'8 a'8 b'8 d''8 c''8 bes'8 as'8 |
+	g'4 d''8 b'8 c''4 a''8 fis''8 |
+	g''4 r4 r4 r8 f'8 ~ |
+	f'8 c'4 d'8 es'8 f'8 \times 2/3 { ges'8 as'8 bes'8 } |
+	d''8 b'8 ges'4 d''8 b'8 ges'8 d'8 |
+	a'8 fis'8 g'8 a'8 c''8 a'8 bes'8 c''8 |
+	es''8 cis''8 d''8 g''8 f''4 r4 |
+	r8 ges'4 bes'8 f''8 d''8 bes'8 ges'8 |
+	f''4 d''8 a'8 r2 |
+	r8 f'4 as'8 e''8 cis''8 as'8 f'8 |
+	e''4 cis''8 as'8 r4 r8 bes'8 ~ |
+	bes'8 bes'8 a'8 as'8 g'4 ges'8 f'8 |
+	e'8 f'8 fis'8 bes'8 f'4 r8 as'8 ~ |
+	as'8 as'8 g'8 ges'8 f'4 e'8 es'8 |
+	d'8 es'8 e'8 as'8 es'4 r4 |
+	r8 g'8 as'8 bes'8 as'4 g'8 b'8 ~ |
+	b'8 bes'4 as'8 g'8 f'8 es'8 des'8 |
+	c'8 ges'8 f'4 ~ f'4. e'8 ~ |
+	e'8 c'8 r4 r2 |
+}
+{% endif %}

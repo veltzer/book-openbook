@@ -1,0 +1,140 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Chariots"
+style = "Jazz"
+composer = "John Scofield"
+piece = "Medium Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "36fe9ba6-69dc-58e2-a7c5-215a4bb2e91b"
+location = "rbk3:49"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 54, printed page 49.
+	- tempo is an editorial practice suggestion.
+	- the intro and the solo changes are written as slashes in the book; here the voice has rests for them.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the scan has a closing repeat sign after the third eight bars (C) whose opening sign is unclear, and a coda sign before its last bar; here C is written without a repeat and the coda sign is only marked.
+	- the solo changes (two bars repeated) and the coda (two bars repeated) are written as separate sections; the exact jump order is not stated on the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "Intro"
+		\startPart
+		e2:7 e2:7/gis | a2:7 a2:7/cis | e2:7 e2:7/gis | a2:7 a2:7/cis | \myEndLine
+		\endPart
+	}
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		e1:7 | a1:7 | e1:7 | a1:7 | \myEndLine
+		e1:7 | fis2:m7 fis8:m7/+g g8/+gis a8 b8:7 | e1:7 | a1:7 | \myEndLine
+		\endPart
+	}
+
+	\myMark "B"
+	\startPart
+	s8 e4/+bes a4:m cis4:7.9+ d8:7sus4 | s2 e2:7.9+ | bes1:7.11+ | e1:7 | \myEndLine
+	s8 a4 e4:m11/b cis4:7.9+ d8:7sus4 | s2 e2:7.9+ | cis1:7.9+ | c1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	e1:7 | a1:7 | e1:7 | a1:7 | \myEndLine
+	e1:7 | fis2:m7 fis8:m7/+g g8/+gis a8 b8:7 | e1:7 | a1:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "Instr"
+		\startPart
+		e1:7 | a1:7 | \myEndLine
+		\endPart
+	}
+
+	\repeat volta 2 {
+
+		\myMark "Coda"
+		\startPart
+		fis2:m7 fis8:m7/+g g8/+gis a8 b8:7 | e1:7 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Rock" 4 = 100
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+
+	\repeat volta 2 {
+		b'4. gis'8~ gis'4 r4 |
+		r4 r8 e'8 a'8 b'8 cis''8 a'8 |
+		b'4. gis'8~ gis'4 r4 |
+		r1 |
+		b'4. gis'8~ gis'4 r4 |
+		r8 a'4. a'8 g'8 e'8 fis'8 |
+		e'2 r2 |
+		r1 |
+	}
+
+	r8 e'4 g'4 a'4 b'8~ |
+	b'4 e'8 e'8 g'8 g'8 a'8 a'8 |
+	e'1 |
+	r1 |
+	r8 e'4 g'4 a'4 b'8~ |
+	b'4 e'8 e'8 g'8 g'8 a'4 |
+	a'2 r8 g'8 r8 g'8~ |
+	g'4 r4 r2 |
+
+	b'4. gis'8~ gis'4 r4 |
+	r4 r8 e'8 a'8 b'8 cis''8 a'8 |
+	b'4. gis'8~ gis'4 r4 |
+	r1 |
+	b'4. gis'8~ gis'4 r4 |
+	r8 a'4. a'8 g'8 e'8 fis'8 |
+	e'2 r2 |
+	\textMark \markup { \musicglyph "scripts.coda" }
+	r1 |
+
+	\repeat volta 2 {
+		r1 | r1 |
+	}
+
+	\repeat volta 2 {
+		r8 a'4. a'8 g'8 e'8 fis'8 |
+		e'2 r2 |
+	}
+}
+{% endif %}

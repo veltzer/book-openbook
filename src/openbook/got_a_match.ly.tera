@@ -1,0 +1,92 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Got a Match?"
+style = "Jazz"
+composer = "Chick Corea"
+piece = "Bright Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "54ec66a6-9a4a-57f1-8073-190cc0b5de89"
+location = "rbk3:103"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 108, printed page 103.
+	- tempo is an editorial practice suggestion.
+	- the staccato and accent marks of the original are not written.
+	- the last three bars are two-note chords in the book; only the top note is written.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 12: last two notes (A then G) are hard to tell apart on the scan.
+	- measures 14-16: lower notes of the two-note chords are not transcribed.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	d1:m7 |
+	a1:7/cis |
+	d1:m7/c |
+	g1/b | \myEndLine
+	g1:m7 |
+	d1:7/fis |
+	g1:m7/f |
+	g1:m7/e | \myEndLine
+	e2:m7 a2:7 |
+	f2:m7 bes2:7 |
+	ees1:maj7 |
+	e2:m7 a2:7 | \myEndLine
+	d1:m7 |
+	e2:m7 a2:7 |
+	d1:m7 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright Swing" 4 = 160
+	\time 4/4
+	\key f \major
+
+	\partial 8 a8 ~ |
+	a4 d'8 f'8 a'4 r8 a8 ~ |
+	a4 cis'8 e'8 a'4 r8 a8 ~ |
+	a4 d'8 f'8 a'8 g'8 f'8 a'8 |
+	g'8 f'8 e'8 g'8 f'8 e'8 es'8 d'8 ~ |
+	d'4 g'8 bes'8 d''4 r8 d'8 ~ |
+	d'4 fis'8 a'8 d''4 r8 d'8 ~ |
+	d'4 g'8 bes'8 d''8 c''8 bes'8 d''8 |
+	c''8 bes'8 a'8 c''8 bes'8 a'8 g'8 a'8 |
+	r8 b8 d'8 b8 cis'8 e'8 a'8 c'8 |
+	es'8 c'8 d'8 f'8 c''8 as'8 g'8 f'8 |
+	g'4 g8 as8 bes8 c'8 d'8 f'8 |
+	e'8 es'8 d'8 c'8 cis'8 e'8 a'8 g'8 |
+	f'8 a8 d'8 f'8 g'8 f'8 d'8 a8 |
+	g'2 f'4. d'8 ~ |
+	d'2 c'4 d'4 ~ |
+	d'2. r4 |
+}
+{% endif %}

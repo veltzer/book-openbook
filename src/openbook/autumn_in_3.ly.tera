@@ -1,0 +1,96 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Autumn in 3"
+style = "Jazz"
+composer = "Kenny Werner"
+piece = "Medium 3"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3eb5ebd2-2023-58f6-88ea-e1c2620011cb"
+location = "rbk3:12"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 17, printed page 12.
+	- tempo is an editorial practice suggestion.
+	- the book writes "E triad / F△7" in the second to last line, written here as F△7 only.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 4: the chord change B7sus4 to B is placed on beat 3 by its position above the notes; it could be beat 2.
+	- measures 17 and 21: accidentals are not repeated on the page, so a later note in the same bar is read as carrying the sharp (G sharp in the E△7 bar, C sharp in the A△7 bar).
+	- check the form: segno at the start of the first full bar, "to Coda" sign at the end of measure 14 (read from the coda sign printed there), D.S. al Coda after the last bar of the last line.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+		g2.:maj7 | a2.:m/c | d2./fis | b2:7sus4 b4 | \myEndLine
+		c2.:maj7 | cis2.:dim7 | c2.:m7 | f2.:7 | c2.:7sus4 | \myEndLine
+		a2./cis | d2.:7sus4 | b2./dis | e2.:m | g2.:7sus4 | \myEndLine
+	} \alternative {
+		{
+			aes2.:m7 | fis2.:7sus4 | \myEndLineVoltaNotLast
+		}
+		{
+			c2.:maj7 | b2.:7sus4 | \myEndLineVoltaLast
+		}
+	}
+	e2.:maj7 | \myEndLine
+	a2./e | e2.:maj7 | bes2.:7.5+ | a2.:maj7 | aes2.:7 | \myEndLine
+	c2.:maj7 | d2.:m7/c | c2.:7.11+ | fis2.:7 | \myEndLine
+	f2.:maj7.11+ | e2.:7.9- | a2.:maj7 | b2./a | \myEndLine
+	g2.:7sus4 | c2.:maj7 | f2.:maj7 | s2. | \myEndLine
+	f2.:maj7 | e2.:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key e \minor
+
+	\partial 4 d'4 |
+	\repeat volta 2 {
+		\textMark \markup { \musicglyph "scripts.segno" } b'2. | c''2 a'4 | fis'2 a'8 d''8 | b'2 c''8 d''8 |
+		e''2 e''8 g''8 | fis''4 e''4. fis''8 | d''2.~ | d''2 c''4 | f'2 g'4 |
+		a'4 e''2~ | e''4 d''4 c''4 | b'2 g''4~ | g''4 fis''4 b'4 | f''4 e''4 g'4 _\markup{ \bold\tiny {to Coda} } |
+	} \alternative {
+		{
+			e''4 dis''4 fis'4 | gis'4 b'4 cis''4 |
+		}
+		{
+			e''2 dis''8 e''8 | fis''2 e''8 fis''8 |
+		}
+	}
+	gis''2 gis''4 |
+	fis''4 cis''4 fis''4 | gis''2 ais''8 b''8 | bes''2 aes''4 | gis''2 gis''8 a''8 | gis''2 fis''4 |
+	e''2 e''4 | d''4 a'4 d''4 | e''2 fis''8 g''8 | fis''2 e''4 |
+	d''2 e''8 f''8 | e''2 d''4 | cis''2 cis''4 | b'4 fis'4 b'4 |
+	a'2 a'4 | g'4 d'4 g'4 | b'2.~ | b'2 d'4 _\markup{ \bold\tiny {D.S. al Coda} } |
+	\textMark \markup { \musicglyph "scripts.coda" } a'4 c''4 d''4 | e''2.\fermata |
+}
+{% endif %}

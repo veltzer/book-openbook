@@ -1,0 +1,127 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Now He Beats The Drum-Now He Stops"
+style = "Jazz"
+composer = "Chick Corea"
+piece = "Med. Up Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0905f1d8-5963-5363-95a4-f70b8d0da862"
+location = "rbk3:215"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 220, printed page 215.
+	- tempo is an editorial practice suggestion.
+	- bars 27-32 are a solo section written as slashes on the page; here they are rests with the chord changes.
+	- the book writes "G+7", written here as G7#5.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 13: the chords B/C, A/B and B/C# sit above the 1st beat, the second half of beat 2 and the 4th beat; the split used here (1.5, 1.5, 1 beats) is a reading of the chord symbol positions.
+	- measure 17: the dotted-half double stop is marked 8vb on the page; check the octave.
+	- measure 18: G+7 is written here from the first beat of the bar, the symbol sits near the barline and could belong to the last beat of measure 17.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees2.:m6.9 c4:m7 |
+	g1:7 |
+	c1:m6.9 | \myEndLine
+	g2/a d2:7.9+ |
+	e1:m7 |
+	c2:m7 bes2:m7 | \myEndLine
+	g2:m7 ges2:m7 |
+	f2:m7 bes2:7 |
+	ees2/f des2/ees | \myEndLine
+	ees2/f des2/ees |
+	des2/ees b2/des |
+	des2/ees b2/des | \myEndLine
+	b4./c a4./b b4/cis |
+	a1/b |
+	ees1:m7.5- | \myEndLine
+	g1:7 |
+	c1:m |
+	g1:7.5+ | \myEndLine
+	c1:m6.9 |
+	g2/a d2:7.9+ |
+	b1:m7 |
+	c2:m7 bes2:m7 | \myEndLine
+	g2:m7 ges2:m7 |
+	f2:m7 bes2:7.9- |
+	ees2:7.9+ d2:7.9+ |
+	des2:7.9+ c2:7.9+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	aes1:6.9 |
+	des1:7sus4 |
+	ees1:6.9 | \myEndLine
+	f1:7 |
+	f2:m7 bes2:7 |
+	aes2:7 g2:7.5+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Up Swing" 4 = 160
+	\time 4/4
+	\key ees \major
+
+	g''2. \times 2/3 { ees''8 d'' c'' } |
+	b'4 b'2. |
+	r4 r8 g'8 ~ g'8 c''8 ees''8 d''8 ~ |
+	d''8 g''8 b''8 a''8 ~ a''8 c'''4. |
+	r4 r8 a'8 fis'4 a'4 |
+	bes'4 g'4 c''4 aes'4 |
+	d''4 bes'4 ees''4 ces''4 |
+	f''8 d''8 r8 g''8 ~ g''2 |
+	r8 g''8 bes''8 f''8 ~ f''4. bes''8 |
+	g''8 bes''8 r8 f''8 ~ f''2 |
+	r8 f''8 aes''4 ees''4 aes''4 |
+	f''8 aes''8 r8 ees''8 ~ ees''2 |
+	dis''4 fis''8 cis''8 ~ cis''4 dis''4 |
+	fis''8 cis''4. ~ cis''4. ges''8 ~ |
+	ges''1 |
+	\times 2/3 { r4 ees''8 } \times 2/3 { des''8 b'8 a'8 } \times 2/3 { g'8 f'8 ees'8 } \times 2/3 { des'8 b8 a8 } |
+	\ottava #-1 <c g>2. \ottava #0 r8 ees''8 |
+	<b' g''>8 ees''8 <b' g''>2. |
+	r2 ees''4 d''4 |
+	b'4 d''8 a'8 ~ a'2 |
+	r8 a'4. ges'4 a'4 |
+	bes'4 g'4 c''4 aes'4 |
+	d''4 bes'4 ees''4 b'4 |
+	f''8 d''8 r8 g''8 ~ g''2 |
+	r4 r8 bes'8 ees''4 a'4 |
+	aes'4 bes'8 g'8 ~ g'2 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+}
+{% endif %}

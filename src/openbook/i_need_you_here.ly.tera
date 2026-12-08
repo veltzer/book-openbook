@@ -1,0 +1,110 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I Need You Here"
+style = "Jazz"
+composer = "Makoto Ozone"
+piece = "Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1edc6283-a1a5-57a0-81f6-06f9065f03e1"
+location = "rbk3:122"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 127, printed page 122.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 13: the first note carries a stray dot on the scan that would not fit the bar; it is read as a plain quarter note.
+	- measure 14: the last eighth note has no accidental after the F sharp earlier in the measure and is read as F sharp (carried through the bar).
+	- measures 16, 21 and 25: chord change positions inside the measure are estimated from the horizontal placement of the symbols.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2 s2 |
+
+	\myMark "A"
+	\startPart
+	des2:maj7 des2:maj7/c |
+	bes2:m7 bes2:m7/aes |
+	ges1:m7 | \myEndLine
+	ges2/aes ges2:dim7/aes |
+	des1/f |
+	fes1:maj7.11+ |
+	d1:maj7.11+/a | \myEndLine
+	bes2:m7.5- des2:m/ees |
+	aes1:maj7 |
+	g2:m7.5- c2:7.9+ |
+	aes2:m aes2:m7+ | \myEndLine
+	aes2:m7.5- des2:7.9- |
+	ges2:maj7 f2:7.9- |
+	bes2:m fis2:m7 | \myEndLine
+	des2.:maj7.5+ des4:maj7 |
+	g2:m7 c4:7 c4:7/bes |
+	a2:m7 d2:7.9+ |
+	g2:m7 c2:7 | \myEndLine
+	f2:maj7 b2:7.9- |
+	bes2:maj7 ges2/aes |
+	des2/aes g2:7.11+ | \myEndLine
+	ges1:maj7 |
+	f1:7.9- |
+	bes2:m7 f4:7.5+ bes4:m |
+	ees2:7 e2:dim7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Ballad" 4 = 60
+	\time 4/4
+	\key des \major
+
+	\partial 2 f'4 ges'4 |
+	as'2. r8 as'8 |
+	c''2. r8 bes'8 |
+	as'2. r8 ges'8 |
+	f'2. \times 2/3 { r8 f'8 ges'8 } |
+	as'2. r8 as'8 |
+	es''2. r8 des''8 |
+	b'2. r8 a'8 |
+	as'2 as'4 bes'4 |
+	c''2. \times 2/3 { r8 bes'8 c''8 } |
+	\times 2/3 { des''4 a'4 bes'4 } \times 2/3 { es''4 des''4 c''4 } |
+	ces''1 |
+	\times 2/3 { ces''4 g'4 as'4 } \times 2/3 { des''4 ces''4 bes'4 } |
+	as'4 \times 2/3 { r8 des''8 es''8 } f''4. es''8 |
+	des''4. e''16 fis''16 gis''4. fis''8 |
+	f''2. f''4 |
+	f''2 r8 g''8 e''8 d''8 |
+	c''2 r8 f''8 d''8 c''8 |
+	bes'2 \times 2/3 { r4 d''4 e''4 } |
+	c''2 r4 bes'8 a'8 |
+	f'4 ~ \times 2/3 { f'8 g'8 a'8 } bes'4 ~ \times 2/3 { bes'8 a'8 bes'8 } |
+	c''4 ~ \times 2/3 { c''8 bes'8 c''8 } des''4. es''8 |
+	f''2. des''8 es''8 |
+	f''2 \times 2/3 { r4 des''4 es''4 } |
+	f''2 es''4 des''4 |
+	c''2 des''4 bes'4 |
+}
+{% endif %}

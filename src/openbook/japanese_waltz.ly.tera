@@ -1,0 +1,110 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "A Japanese Waltz"
+style = "Jazz"
+composer = "Chick Corea"
+piece = "Medium"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "93556fe4-384d-5472-9d8e-ef60187ade24"
+location = "rbk3:155"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 160, printed page 155.
+	- tempo is an editorial practice suggestion.
+	- the scan has double bars after bars 16, 24 and 36 but no rehearsal letters, so there is one section.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measures 3 and 24: the scan prints an extra vertical line inside the bar; the bar is read as one full measure of 3/4.
+	- measure 24: the first note is printed as E without an accidental (no tie visible from the previous Eb), written as E natural.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	fis2.:m7 | d:m7 | bes:m7 | f:maj7 | \myEndLine
+	fis:dim7 | g:m7 | fis:dim7/g | g:m7 | \myEndLine
+	c:7 | a:7 | fis:7 | b:m7 | \myEndLine
+	b:m7/e | e:7 | bes:7 | a:7 | \myEndLine
+	g:m7 | ees:m7 | b:m7 | fis:maj7 | \myEndLine
+	g:dim7 | aes:m7 | g:dim7/b | aes:m7 | \myEndLine
+	ges/des | ees:dim7/des | aes:m7/des | bes:7/d | \myEndLine
+	ees:m7 | a:dim7 | bes:m7 | ees:7 | \myEndLine
+	aes:m7 | bes:m7 | ces:7 | des:7 | \myEndLine
+	d:maj7 | e:m7 | fis:m7 | g:m7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium" 4 = 132
+	\time 3/4
+	\key c \major
+
+	\partial 8 a''8 |
+	gis''8 a''8~ a''4. f''8 |
+	e''8 f''8~ f''4. d''8 |
+	c''8 des''8~ des''4. bes'8 |
+	a'4 c''4. f'8 |
+	ees'2. |
+	d'2.~ |
+	d'2.~ |
+	d'2 \times 2/3 { r8 g''8 f''8 } |
+	e''8 g''8~ g''4. d''8 |
+	cis''8 e''8~ e''4. b'8 |
+	\times 3/4 { ais'4 fis'4 g'4 bes'4 } |
+	cis''4 e''4 d''8 fis'8~ |
+	fis'2. |
+	\times 3/4 { f'2 e'4 fis'4 } |
+	e'2.~ |
+	e'2. |
+	d'8 a'8~ a'4. g'8 |
+	f'8 bes8~ bes4. c'8 |
+	cis'4 gis'4 fis'8 ais'8~ |
+	ais'4 cis''4 dis''8 e''8~ |
+	e''2~ e''8 es''8~ |
+	es''2.~ |
+	es''2. |
+	e''4. des''8 bes'8 as'8 |
+	ges'2. |
+	f'4 as'4 ges'8 ees'8~ |
+	ees'2~ ees'8 f'8~ |
+	f'2. |
+	ges'2. |
+	f'4 as'4 ges'8 ees'8~ |
+	ees'2~ ees'8 f'8~ |
+	f'2. |
+	r8 ges'8~ ges'2 |
+	f'4 as'4 ges'8 ees'8~ |
+	ees'2. |
+	f'2~ f'8 des'8 |
+	fis'8 a'8~ a'2~ |
+	a'2.~ |
+	a'2.~ |
+	a'2. |
+}
+{% endif %}

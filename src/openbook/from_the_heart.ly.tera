@@ -1,0 +1,189 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "From the Heart"
+style = "Jazz"
+composer = "Gary Aprile"
+piece = "Bossa Nova"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7a8d9a30-e048-5730-81c0-420b0a7325aa"
+location = "rbk3:92"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book pages: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF pages 97 and 98 (index pages 97 and 98), printed pages 92 and 93.
+	- tempo is an editorial practice suggestion.
+	- melody only: the second page of the book also prints a bass staff, which is not transcribed.
+	- the second page prints no melody staff for six bars (the bass section under Gmaj7, F#7b9, Gmaj7, Am7 Ab7); they are written here as whole-bar rests.
+	- in the vamp and in the last bars the book places the second chord symbol near the end of the bar (an anticipation); one chord per bar is written (Db7#11, C7b9, F7, Bb7 and A7, Ab7).
+	- the book writes "E+7", "B7#11" and "G△7#11" (last bar); written here as E7#5, B7#11 and Gmaj7#11.
+	- the book prints a coda sign before the F#7b9 bar and again before the vamp; no wording is printed, so only the signs are written.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- how the two coda signs and the vamp (repeat sign, "ON CUE") are meant to be played is not spelled out in the book.
+	- measure 6: last note read as C (middle C) where measure 2 has E; measures 31-32: tied F natural.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:maj7 |
+	e1:m7 |
+	a1:m7 |
+	d1:7 | \myEndLine
+	g1:maj7 |
+	e1:m7 |
+	a1:m7 |
+	c2:m7 f2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:maj7 |
+	des1:7sus4 |
+	ges1:maj7 |
+	b1:7.11+ | \myEndLine
+	bes1:maj7 |
+	des1:7sus4 |
+	c1:m7 |
+	f2:7 d2:7/fis | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g1:maj7 |
+	e1:m7 |
+	a1:m7 |
+	d1:7 | \myEndLine
+	g1:maj7 |
+	e1:m7 |
+	d1:m7 |
+	g1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	cis1:m7.5- |
+	c1:m6 |
+	b1:m7 |
+	e1:7.5+ | \myEndLine
+	a1:m7 |
+	d1:7 |
+	b1:m7.5- |
+	e1:7.9- | \myEndLine
+	a1:m7 |
+	d1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	fis1:7.9- |
+	s1 |
+	g1:maj7 |
+	s1 | \myEndLine
+	fis1:7.9- |
+	s1 |
+	g1:maj7 |
+	a2:m7 aes2:7 | \myEndLine
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	\repeat volta 2 {
+	des1:7.11+ |
+	c1:7.9- |
+	f1:7 |
+	bes1:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	a1:7 |
+	aes1:7 |
+	g1:maj7.11+ |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bossa Nova" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r2 \times 2/3 { d'4 e'4 fis'4 } |
+	a'4. g'8 b4 e'4 |
+	d'4 cis'8 d'8 ~ d'2 ~ |
+	d'1 |
+	r2 \times 2/3 { d'4 e'4 fis'4 } |
+	a'4. g'8 b4 c'4 |
+	d'1 ~ |
+	d'1 |
+	r2 \times 2/3 { f'4 g'4 a'4 } |
+	bes'4. aes'8 des'4 ees'4 |
+	f'1 |
+	r4 r8 f'8 \times 2/3 { aes'4 g'4 ges'4 } |
+	f'1 |
+	r4 r8 f'8 \times 2/3 { bes'4 aes'4 des'4 } |
+	f'1 |
+	r4 r8 d'8 \times 2/3 { f'4 e'4 ees'4 } |
+	d'2 ~ \times 2/3 { d'4 e'4 fis'4 } |
+	a'4. g'8 b4 e'4 |
+	d'4. a'8 ~ a'4 d'8 d'8 ~ |
+	d'1 |
+	r2 \times 2/3 { b'4 a'4 g'4 } |
+	fis'4. g'8 b'4 e''4 |
+	d''1 ~ |
+	d''1 |
+	r2 \times 2/3 { e'4 fis'4 g'4 } |
+	b'4. a'8 b'4 a'4 |
+	d'4. d'8 ~ d'2 |
+	r2 c''4 b'4 |
+	d'4. d'8 ~ d'2 |
+	r2 \times 2/3 { e'4 fis'4 a'4 } |
+	d''2 r8 e'8 r8 f'8 ~ |
+	f'2 c''4 b'4 |
+	g'2 r8 des'8 r8 c'8 ~ |
+	c'2. bes4 |
+	\textMark \markup { \musicglyph "scripts.coda" } g'2 r2 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	\repeat volta 2 {
+	\textMark \markup { \musicglyph "scripts.coda" } g'2 r2 |
+	r2 r4 bes4 |
+	g'1 |
+	r2 r4 bes4 |
+	}
+	g'2 r2 |
+	r2 r4 d''4 |
+	cis''1 \fermata |
+	\endBar
+}
+{% endif %}

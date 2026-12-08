@@ -1,0 +1,139 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "From Now On"
+style = "Jazz"
+composer = "Tom Harrell"
+piece = "Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "66220a04-f79f-5e2d-95f1-f409db1b5c4f"
+location = "rbk3:91"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 96, printed page 91.
+	- tempo is an editorial practice suggestion.
+	- form as printed: the 8-bar A strain with repeat, the 8-bar B strain, the A strain written out again, and the "LATIN INTERLUDE" (eight bars of Bb/C) printed below the tune.
+	- the book writes "C7#9", "C△7", "Gb7" and similar; written here as C7#9, Cmaj7, Gb7 and so on.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the book does not say where the Latin interlude is played (intro, between choruses or after the solos); it is written after the tune.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1:7.9+ |
+	f1:m7 |
+	ees2:m7 aes2:7 |
+	des1:maj7 | \myEndLine
+	d2:m7.5- g2:7.9- |
+	c2:maj7 ges2:7 |
+	f2:maj7 e2:7 |
+	a1:maj7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	b2:m7 e2:7 |
+	a2:m7 d2:7 |
+	g2:m7 c2:7 |
+	f1:maj7 | \myEndLine
+	fis2:m7.5- b2:7.9+ |
+	e2:maj7 a2:maj7 |
+	e2:m7 a2:7.9- |
+	aes2:maj7 des2:maj7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	c1:7.9+ |
+	f1:m7 |
+	ees2:m7 aes2:7 |
+	des1:maj7 | \myEndLine
+	d2:m7.5- g2:7.9- |
+	c2:maj7 ges2:7 |
+	f2:maj7 e2:7 |
+	a1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	bes1/c |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Swing" 4 = 132
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	c''2 bes'2 |
+	g'2. aes'4 |
+	bes'2 aes'2 |
+	f'2. g'4 |
+	aes'4 bes'4 g'4. f'8 |
+	e'2 e'4. f'8 |
+	e'2 e'4. d'8 |
+	e'1 |
+	}
+	e''2 d''2 |
+	b'2 c''2 |
+	d''2 e''2 |
+	c''1 |
+	r4 c''4 b'4 a'4 |
+	gis'1 |
+	a'2 g'2 |
+	g'2 f'4. c'8 |
+	c''2 bes'2 |
+	g'2. aes'4 |
+	bes'2 aes'2 |
+	f'2. g'4 |
+	aes'4 bes'4 g'4. f'8 |
+	e'2 e'4. f'8 |
+	e'2 e'4. d'8 |
+	e'1 |
+	f'1 ~ |
+	f'2 g'2 |
+	f'1 ~ |
+	f'2 d'2 |
+	f'1 ~ |
+	f'2 g'2 |
+	f'1 ~ |
+	f'2. r4 |
+	\endBar
+}
+{% endif %}

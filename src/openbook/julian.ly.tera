@@ -1,0 +1,125 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Julian"
+style = "Jazz"
+composer = "Pepper Adams, George Mraz"
+piece = "Ballad (Not Too Slow)"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "45bb66c2-68eb-5331-b990-102102205e36"
+location = "rbk3:162"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 167, printed page 162.
+	- tempo is an editorial practice suggestion.
+	- the scan has no rehearsal letters, so there is one section; the repeat has a first ending and a two-bar second ending, then the second half and the written-out return of the head follow.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- chord changes inside a bar are placed from the horizontal position of the chord symbols above the notes; check them, especially the split of Fm7 and Bb7 in measure 4 (written as Fm7 for three beats, Bb7 on the last beat) and in the matching bar of the return of the head.
+	- measure 8 of the return (G minor 7 to E flat 6/9 turnaround): the printed flats before C and D (C flat, D flat) and the A flat in the sixteenth pair are read from the scan; the chord symbols above them seem odd.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	\repeat volta 2 {
+	ees2:maj7.11+ d2:7 |
+	f2:m7 bes2:7 |
+	ees2:m7 b2:7.11+ |
+	f2.:m7 bes4:7 | \myEndLine
+	a1:m7.5- |
+	aes2:m7 des2:7 | \myEndLine
+	} \alternative {
+	{
+	g2:m7 des2:7 |
+	c2:7 bes2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	g2:m7 des2:7 |
+	g2:m7 des2:7 | \myEndLineVoltaLast
+	}
+	}
+	ges1:maj7 |
+	g1:7 |
+	aes1:maj7 |
+	a2:maj7 d2:7.11+ | \myEndLine
+	ges1:maj7 |
+	g1:7 |
+	aes1:maj7 |
+	f2:m7.5- bes2:7 | \myEndLine
+	ees2:maj7.11+ d2:7 |
+	f2:m7 bes2:7 |
+	ees2:m7 b2:7.11+ |
+	f2.:m7 bes4:7 | \myEndLine
+	a1:m7.5- |
+	aes2:m7 des2:7 |
+	g4:m7 c4:7 f4:m7 bes4:7.9- |
+	ees1:6.9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Ballad" 4 = 60
+	\time 4/4
+	\key ees \major
+
+	\partial 2 r16 bes16 c'16 d'16 es'16 f'16 g'16 bes'16 |
+	\repeat volta 2 {
+	b'4. b'16 c''16 fis'4. c'8 |
+	f'4. g'16 bes16 c'4. r8 |
+	ges'4. as'16 ges'16 b8 f'4 es'8 |
+	bes'2. r8 g'16 f'16 |
+	c'2. r8 d'16 es'16 |
+	f'16 ges'16 es'8~ es'2 \times 2/3 { f'8 es'8 ces'8 } |
+	} \alternative {
+	{
+	bes2 r8 g'8 f'8 ces'8 |
+	bes2 r16 bes16 c'16 d'16 es'16 f'16 g'16 bes'16 |
+	}
+	{
+	bes2 r8 g'8 f'8 ces'8 |
+	bes2 r8 g'8 f'8 ces'8 |
+	}
+	}
+	f'2~ f'8 ges'8 as'8 bes'8 |
+	f'2~ f'8 g'8 a'8 b'8 |
+	f'2~ f'8 es'8 f'8 ges'8 |
+	gis'2 r8 gis'4 fis'16 gis'16 |
+	f'2~ f'8 ges'8 as'8 bes'8 |
+	f'2~ f'8 g'8 a'8 b'8 |
+	c''2 r8 es''8 c''8 as'8 |
+	b'2 r16 bes16 c'16 d'16 es'16 f'16 g'16 bes'16 |
+	b'4. b'16 c''16 fis'4. c'8 |
+	f'4. g'16 bes16 c'4. r8 |
+	ges'4. as'16 ges'16 b8 f'4 es'8 |
+	bes'2. r8 g'16 f'16 |
+	c'2. r8 d'16 es'16 |
+	f'16 ges'16 es'8~ es'2 \times 2/3 { f'8 es'8 ces'8 } |
+	bes2 r8 bes16 as16 ces'8 des'8 |
+	es'2. r4 |
+}
+{% endif %}

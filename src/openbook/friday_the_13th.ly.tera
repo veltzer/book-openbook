@@ -1,0 +1,80 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Friday the 13th"
+style = "Jazz"
+composer = "Thelonious Monk"
+piece = "Med. Bright"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4a44d1a6-a07f-50ff-b072-6022860633ee"
+location = "rbk3:90"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 95, printed page 90.
+	- the book prints the style marking as "Ned Bright", written here as "Med. Bright" (obvious misprint).
+	- tempo is an editorial practice suggestion.
+	- the three-note pickup in the last bar is in parentheses and marked "1st X" in the book; it is written as ordinary notes with that text.
+	- a small accent or breath mark above the first pickup bar of the book is omitted.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4. s4. |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g2:7 f2:7 |
+	ees2:7 d2:7 |
+	g2:7 f2:7 |
+	ees2:7 d2:7 | \myEndLine
+	g2:7 f2:7 |
+	ees2:7 d2:7 |
+	g2:7 f2:7 |
+	ees2:7 d2:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright" 4 = 176
+	\time 4/4
+	\key g \major
+
+	\partial 4. d'8 e'8 fis'8 |
+	\repeat volta 2 {
+	g'8 fis'8 g'8 b'8 r8 d'8 e'8 fis'8 |
+	g'16 g'16 r16 fis'16 g'8 a'8 b'8 g'8 fis'16 f'16 e'16 d'16 |
+	g'8 fis'8 g'8 b'8 ~ b'2 |
+	b'2 r8 d'8 e'8 fis'8 |
+	g'8 fis'8 g'8 b'8 r8 d'8 e'8 fis'8 |
+	g'16 g'16 r16 fis'16 g'8 a'8 b'8 g'8 fis'16 f'16 e'16 d'16 |
+	g'8 fis'8 g'8 b'8 ~ b'2 |
+	b'2 r8 d'8_\markup{ \bold\tiny {1st X} } e'8 fis'8 |
+	}
+}
+{% endif %}

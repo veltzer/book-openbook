@@ -1,0 +1,107 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Freight Trane"
+style = "Jazz"
+composer = "Tommy Flanagan"
+piece = "Bright Bop"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c6b6f7e7-8564-5546-82ef-754149804f5e"
+location = "rbk3:88"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 93, printed page 88.
+	- tempo is an editorial practice suggestion.
+	- the book writes "E+7", written here as E7#5; "Ab7#11" is as printed.
+	- the three-note pickup also appears at the end of bar 12 of the book, before the repeat sign; it is written in both places.
+	- the book prints a coda sign before bar 11 and again at the coda ("NO CHORD" tag); it gives no wording, so only the signs are written. Articulation dashes and dots in the coda are omitted.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 12 and the coda: how the coda sign (no wording) is meant to be played is unclear: probably repeat, then jump to the coda at bar 11.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4. s4. |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	aes1:maj7 |
+	g2:m7.5- c2:7 |
+	f2:m7 e2:7.5+ |
+	ees2:m7 aes2:7 | \myEndLine
+	des1:maj7 |
+	des2:m7 ges2:7 |
+	c2:m7 f2:7 |
+	b2:m7 e2:7 | \myEndLine
+	bes1:m7 |
+	ees1:7 |
+	aes2:7.9+ f2:7.9+ |
+	bes2:m7 ees2:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	r1 |
+	ees2:7.9+ aes2:7 |
+	r1 |
+	ees2:7.9+ aes2:7 | \myEndLine
+	r1 |
+	ees2:7.9+ aes2:7.11+ |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright Bop" 4 = 208
+	\time 4/4
+	\key aes \major
+
+	\partial 4. ees'8 f'8 g'8 |
+	\repeat volta 2 {
+	aes'8 ees'8 r4 r4 r8 g'8 |
+	bes'8 aes'8 g'8 f'8 e'8 des''8 bes'8 b'8 |
+	c''8 b'8 c''8 bes'8 c''8 aes'8 r4 |
+	r8 b'8 c''8 aes'8 bes'8 aes'8 ges'8 aes'8 |
+	f'4 ~ \times 2/3 { f'8 aes'8 c''8 } es''8 des''8 r4 |
+	r4 ces''8 bes'8 ~ bes'4 fes'8 ees'8 |
+	r8 bes'8 bes'8 bes'8 ~ bes'8 aes'8 ees'8 d'8 |
+	r8 bes'8 bes'8 bes'8 ~ bes'8 aes'8 d'8 des'8 |
+	r2 r4 des''8 aes'8 |
+	d''8 es''8 r8 a'8 ~ a'4 aes'4 |
+	\textMark \markup { \musicglyph "scripts.coda" } ces''4 aes'4 ges'4 ees'4 |
+	ges'4 g'8 aes'8 r8 ees'8 f'8 g'8 |
+	}
+	\textMark \markup { \musicglyph "scripts.coda" } ces''4 aes'4 ges'4 ees'4 |
+	ges'4 g'8 aes'8 r4 aes'4 |
+	ces''4 aes'4 ges'4 ees'4 |
+	ges'4 g'8 aes'8 r4 aes'4 |
+	ces''4 aes'4 ges'4 ees'4 |
+	ges'4 g'8 aes'8 ~ aes'2 \fermata |
+	\endBar
+}
+{% endif %}

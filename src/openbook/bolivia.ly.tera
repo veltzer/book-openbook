@@ -1,0 +1,90 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Bolivia"
+style = "Jazz"
+composer = "Cedar Walton"
+piece = "Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "632d1cab-a78d-5ff6-87d6-04000908c58b"
+location = "rbk3:31"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 36, printed page 31.
+	- tempo is an editorial practice suggestion.
+	- the book marks the head "swing" at the start, "latin" from the fifth bar and "swing" again from the twelfth bar; the style words are not written into the music.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the book starts with a four-bar bass vamp as intro (printed on a bass staff with the melody resting, repeated, with a fourth ending leading into the head); only the melody is written here, so the vamp is left out and only the last pickup note of the intro (D sharp over E major seven) is kept.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 e4:maj7 |
+	ees1:maj7 |
+	a1:13 |
+	d1:maj7 |
+	aes1:7.9- | \myEndLine
+	g1:maj7 |
+	fis1:7 |
+	b1:m7 |
+	c1:maj7.11+ | \myEndLine
+	b1:m7 |
+	b1:m7/a |
+	gis1:m7.5- |
+	g2:m7 c2:7 | \myEndLine
+	f1:maj7 |
+	b1:7 |
+	bes1:maj7 |
+	a1:7.9+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Latin" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 4 dis''4 |
+	d''2 bes'4. fis'8~ |
+	fis'2. a'4 |
+	cis''8 a'8 fis'8 a'8~ a'2~ |
+	a'2. r8 d'8 |
+	a'4 fis'8 fis'8 r8 d'4 a'8 |
+	r8 fis'8 r8 fis'8 r8 fis'8 d'4 |
+	a'4 fis'8 fis'8 r8 d'4 a'8 |
+	r8 fis'8 r8 fis'8 r8 fis'8 d'4 |
+	a'4 fis'8 fis'8 r8 d'4 fis'8 |
+	r8 d'4 d'8 \times 2/3 { e'8 d'8 b8 } d'4~ |
+	d'1 |
+	r2 r4 r8 c'8 |
+	e'8 f'8 c'8 d'8 e'8 f'8 g'8 a'8 |
+	b'8 c''8~ c''2. |
+	c''4. e'8 f'8 c''8~ c''4 |
+	R1 |
+}
+{% endif %}

@@ -1,0 +1,145 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Bud Powell"
+style = "Jazz"
+composer = "Chick Corea"
+piece = "Med. Up Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1ce50b61-3216-56a3-8eb6-ae2ae86bf20e"
+location = "rbk3:38"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book pages: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF pages 43-44, printed pages 38-39.
+	- tempo is an editorial practice suggestion.
+	- the Latin section (six bars) is slash (rhythm) bars in the book, written here as rests; the last Latin bar ends with the three-note pickup into the Swing chorus.
+	- the book writes "Ab o7" and "G# o7", written here as diminished sevenths.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 20 (C# m7 b5, F# 7 b9): the last beat is damaged on the scan (blotch at the foot of the page); written as an F eighth and an eighth rest, a guess.
+	- measure 18: the chord is C 7 b9 for the whole bar; the notes read A, E, C sharp, B natural then F sharp dotted quarter and G eighth.
+	- measures 15 and 16: Bb m7 is taken to last both bars; the low notes of measure 16 (B flat dotted quarter, G eighth tied to the G of measure 17) are on ledger lines.
+	- the tune is cut off at measure 20 on the page (the next page starts the Latin section); how the form returns to the head is not shown.
+	- the Latin section starts with a curved line under the first slash that is not transcribed.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:maj7 | b2.:m7.5- bes4:7 | a1:m7 | d1:7.9- | \myEndLine
+		g1:m7 | bes2:m7 ees2:7 | d1:m7 | g2:7 aes2:dim7 | \myEndLine
+		a2:m7 d2:7.9+ | g2:m7 des4:7 c4:7 | b4:7.11+ bes4:7 a4:7 aes4:7 |
+	} \alternative {
+		{
+			g2:7 ges2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			g2:7 ges2:7 | \myEndLineVoltaLast
+		}
+	}
+	f1:7 | s1 | bes1:m7 | s1 | \myEndLine
+	g1:m7 | c1:7.9- | e2:m7.5- a2:7.9- | cis2:m7.5- fis2:7.9- | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	b1:maj7 | c1:maj7/b | b1:maj7 | c1:maj7/b | \myEndLine
+	b1:maj7 | c1:maj7/b | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes2:m7 ees2:7 | a2:m7 d2:7 | aes2:m7 des2:7 | g2:m7 c2:7 | \myEndLine
+	f1:maj7 | b2:m7.5- e2:7 | a1:m7 | d1:7.9- | \myEndLine
+	g1:m7 | bes2:m7 ees2:7 | d1:m7 | g2:7 gis2:dim7 | \myEndLine
+	a2:m7 d2:7.9- | g2:m7 des4:7 c4:7 | b4:7.11+ bes4:7 a4:7 aes4:7 | g2:7 ges2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Up Swing" 4 = 160
+	\time 4/4
+	\key f \major
+
+	\partial 8 c'8 |
+
+	\repeat volta 2 {
+		a'8 bes'8 a'8 gis'8 a'8 c'8 d'8 g'8 ~ |
+		g'2. r8 f'8 |
+		e'4 r8 b8 d'8 b8 c'8 d'8 |
+		ees'8 b'4. r4 r8 ees''8 |
+		\times 2/3 { d''4 d'4 d'4 } d'8 e'8 f'8 g'8 ~ |
+		g'2. r8 gis'8 |
+		\times 2/3 { a'4 a4 a4 } a8 c'8 d'8 e'8 ~ |
+		e'2. r8 d'8 |
+		c'8 d'8 f'8 g'8 gis'8 a'8 bes'8 g'8 |
+		a'8 d'8 f'8 a'8 g'8 a'4. |
+		f'8 f'8 f'8 f'8 ~ f'8 f'4 f'8 ~ |
+	} \alternative {
+		{
+			f'8 c'8 f'4 ges'4. c'8 |
+		}
+		{
+			f'8 c'8 f'4 aes'4. f'8 ~ |
+		}
+	}
+	f'8 r8 r8 e'8 fis'8 e'8 f'8 aes'8 |
+	a'8 c''8 f''8 ees''8 des''8 a'8 fis'8 c''8 ~ |
+	c''4 bes'8 c''8 ~ c''2 ~ |
+	c''2 bes4. g8 ~ |
+	g4 r8 gis'8 a'8 c''4 b'16 bes'16 |
+	a'8 e'8 cis'8 b8 fis'4. g'8 |
+	a'4 g'8 b'8 ~ b'8 b'16 a'16 g'8 fis'8 ~ |
+	fis'4 e'8 g'8 ~ g'4 f'8 r8 |
+
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r2 r8 g'8 gis'8 a'8 |
+
+	bes'8 ees''4. ees''8 c''8 bes'4 |
+	e'8 b'4 d''8 b'4 a'4 |
+	aes'8 des''4. des''8 bes'8 aes'4 |
+	f'8 a'8 g'4 c''8 c'4 c'8 |
+	a'8 bes'8 a'8 gis'8 a'8 c''8 d''8 e''8 ~ |
+	e''2. r8 d''8 |
+	c''4 d'8 b8 c'8 d'8 c'4 |
+	ees'8 ees''4. r4 r8 ees''8 |
+	\times 2/3 { d''4 d'4 d'4 } d'8 e'8 f'8 g'8 ~ |
+	g'2. r8 gis'8 |
+	\times 2/3 { a'4 a4 a4 } a8 c'8 d'8 e'8 ~ |
+	e'2. r8 d'8 |
+	c'8 d'8 f'8 g'8 gis'8 a'8 bes'8 g'8 |
+	a'8 d'8 f'8 a'8 g'8 a'4. |
+	f'8 f'8 f'8 f'8 ~ f'8 f'4 f'8 ~ |
+	f'8 c'8 f'4 aes'2 |
+}
+{% endif %}

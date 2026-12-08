@@ -1,0 +1,113 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Eternal Triangle"
+style = "Jazz"
+composer = "Sonny Stitt"
+piece = "Medium Up"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1f5aba70-cbd2-55cd-9bec-d7f278278488"
+location = "rbk3:79"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 84, printed page 79.
+	- tempo is an editorial practice suggestion.
+	- the harmonized two-note passages (measures 7-10 and 25-26) are written here with the top note only; the lower voice is not transcribed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measures 7, 9 and 25: the top note of the dotted-quarter two-note chord is read as D (the lower note as C); the half note on the next chord is read as Eb over B natural.
+	- measure 8: the dotted-quarter chord and the tied eighth and quarter chords are written with their top notes only (C, then D tied).
+	- measures 7-10: chord positions inside the bar were read from the label positions.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	bes2:maj7 g2:m7 | c2:m7 f2:7 | d2:m7 g2:7 | c2:m7 f2:7 | \myEndLine
+	f2:m7 bes2:7 | ees1:7 |
+	} \alternative {
+	{
+	d2:m7 g2:7 | c2:m7 f2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	d2:m7 g2:7 | c4:m7 f4:7 bes2:maj7 | \myEndLineVoltaLast
+	}
+	}
+	b1:m7 | e1:7 | \myEndLine
+	bes1:m7 | ees1:7 | a2:m7 d2:7 | aes2:m7 des2:7 | \myEndLine
+	g2:m7 c2:7 | ges2:m7 ces2:7 | bes2:maj7 g2:m7 | \myEndLine
+	c2:m7 f2:7 | d2:m7 g2:7 | c2:m7 f2:7 | f2:m7 bes2:7 | \myEndLine
+	ees1:7 | d2:m7 g2:7 | c4:m7 f4:7 bes2:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Up" 4 = 180
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+	r8 a'8 \times 2/3 { bes'8 d''8 f''8 } a''8 g''8 f''8 d''8 |
+	es''8 f''8 g''8 es''8 d''8 f'8 a'8 c''8 ~ |
+	c''4 bes'8 f'8 a'8 g'8 r4 |
+	r2 r8 e''8 f''8 g''8 |
+
+	aes''8 c''8 cis''8 d''8 g''8 ges''8 f''8 e''8 |
+	es''8 bes'8 c''8 des''8 r2 |
+	} \alternative {
+	{
+	r8 d''4. es''2 |
+	c''4. d''8 ~ d''4 r4 |
+	}
+	{
+	r8 d''4. es''2 |
+	d''8 bes'8 c''8 bes'8 r2 |
+	}
+	}
+
+	r8 e''4. d''2 |
+	cis''4. b'8 ~ b'4 r4 |
+
+	r8 es''4 es''8 des''4 des''4 |
+	c''8 es''8 des''8 bes'8 r2 |
+	r8 d''8 c''8 e'8 b'8 a'8 r8 des''8 ~ |
+	des''4 ces''8 es'8 bes'8 aes'8 r4 |
+
+	r8 c''8 bes'8 d'8 a'8 g'8 r8 b'8 ~ |
+	b'4 a'8 des'8 aes'8 ges'8 r4 |
+	r8 a'8 \times 2/3 { bes'8 d''8 f''8 } a''8 g''8 f''8 d''8 |
+
+	es''8 f''8 g''8 es''8 d''8 f'8 a'8 c''8 ~ |
+	c''4 bes'8 f'8 a'8 g'8 r4 |
+	r2 r8 e''8 f''8 g''8 |
+	aes''8 c''8 cis''8 d''8 g''8 ges''8 f''8 e''8 |
+
+	es''8 bes'8 c''8 des''8 r2 |
+	r8 d''4. es''2 |
+	d''8 bes'8 c''8 bes'8 r2 |
+}
+{% endif %}

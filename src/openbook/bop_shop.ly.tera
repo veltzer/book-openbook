@@ -1,0 +1,117 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Bop Shop"
+style = "Jazz"
+composer = "Paul Ferguson"
+piece = "Med. Bright Bop"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cb756cf8-7d00-5735-ad66-8805dda9830f"
+location = "rbk3:32"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF pages 37-38, printed pages 32-33.
+	- tempo is an editorial practice suggestion.
+	- the book writes "G+7#9", written here as G7#5#9 (likewise C+7#9 and D+7#9).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 2: the book writes the fifth beat as C flat; the last statement (measure 26) writes the same sound as B natural.
+	- measures 5 and 13: the sixth note (E) carries the earlier flat in the bar; written as E flat.
+	- measure 9: first note could be read as A flat (flat sign at the first note on a ledger line).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	d1:m7.5- | g1:7.5+.9+ | c1:m6.9 | s1 | \myEndLine
+	a1:m7.5- | d1:7.5+.9+ | g1:maj7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	d1:m7.5- | g1:7.5+.9+ | c1:m6.9 | s1 | \myEndLine
+	a1:m7.5- | d1:7.9+.11+ | g1:maj7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:m7 | c1:7.5+.9+ | f1:maj7.11+ | s1 | \myEndLine
+	ees1:7 | d1:7.11+ | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	d1:m7.5- | g1:7.5+.9+ | c1:m6.9 | s1 | \myEndLine
+	a1:m7.5- | d1:7.9+.11+ | g1:maj7 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bop" 4 = 140
+	\time 4/4
+	\key g \major
+
+	\partial 4 g'8 aes'8 |
+
+	e''8 g''8 fis''8 e''8 f''8 cis''8 d''8 e''8 |
+	ees''8 g'8 aes'8 c''8 des''8 ces''8 bes'8 a'8 |
+	fis'8 a'8 aes'8 fis'8 g'8 e'8 ees'8 cis'8 |
+	d'8 a8 r4 r8 e'4 d'8 |
+	ees'8 b8 c'8 ees'8 g'8 b'8 d''8 f''8 |
+	aes''8 bes''8 aes''8 ges''8 f''8 d''8 ees''8 c''8 |
+	cis''8 e''8 ees''8 cis''8 d''8 a'8 bes'8 c''8 |
+	b'8 g''8 r4 r8 bes''4 a''8 |
+
+	aes''8 e''8 g''8 fis''8 f''8 c''8 ees''8 d''8 |
+	des''8 aes'8 c''8 b'8 bes'8 f'8 a'8 fis'8 |
+	g'8 d''8 des''8 b'8 c''8 aes'8 f'8 d'8 |
+	ees'8 a8 r4 r8 e'4 d'8 |
+	ees'8 b8 c'8 f'8 d'8 ees'8 aes'8 f'8 |
+	fis'8 b'8 gis'8 a'8 d''8 b'8 c''8 f''8 |
+	cis''8 e''8 ees''8 cis''8 d''8 e''8 fis''8 a''8 |
+	g''8 g'8 r4 r8 c''4 cis''8 |
+
+	d''8 bes'8 a'8 g'8 r8 e''8 ees''8 des''8 |
+	c''8 bes'8 r8 fis''8 e''8 ees''8 des''8 c''8 |
+	r8 g''8 f''8 e''8 ees''8 d''8 r8 b''8 |
+	a''8 g''8 e''8 d''8 b'8 a'8 g'8 f'8 ~ |
+	f'4. c'8 des'8 ees'8 f'8 a'8 |
+	bes'8 a'8 c''8 a'8 r4 gis'8 fis'8 |
+	b'8 gis'8 r4 g'4 r4 |
+	r8 gis'8 a'8 b'8 c''8 d''8 dis''8 e''8 ~ |
+
+	e''8 g''8 fis''8 e''8 f''8 cis''8 d''8 e''8 |
+	ees''8 g'8 aes'8 c''8 des''8 b'8 bes'8 a'8 |
+	fis'8 a'8 aes'8 fis'8 g'8 e'8 ees'8 cis'8 |
+	d'8 a8 r4 r8 e'4 d'8 |
+	ees'8 b8 c'8 f'8 d'8 ees'8 aes'8 f'8 |
+	fis'8 b'8 gis'8 a'8 d''8 b'8 c''8 f''8 |
+	cis''8 e''8 ees''8 cis''8 d''8 e''8 fis''8 a''8 |
+	g''8 g'8 r4 r2 |
+}
+{% endif %}

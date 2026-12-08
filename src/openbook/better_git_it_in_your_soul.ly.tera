@@ -1,0 +1,121 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Better Git It In Your Soul"
+style = "Jazz"
+composer = "Charles Mingus"
+piece = "Med. Bright 3"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d3ba9f69-1a56-55e9-8723-e90267aad234"
+location = "rbk3:26"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 31, printed page 26.
+	- tempo is an editorial practice suggestion.
+	- the slashed (improvised) bars of the book are written here as rests.
+	- the book prints a second voice (chord stabs) in the last two bars of the long held f before the To Coda sign; only the melody is written here.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the intro has no chords in the book (NO CHORD); the intro is repeated because the book ends it with a repeat sign.
+	- the To Coda sign is placed at the end of the last bar of the long f notes, where the book prints it at the right edge of the system.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		s2. | s2. | s2. | s2. | \myEndLine
+		s2. | s2. | s2. | s2. | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2.:6 | s2. | bes2.:7 | c2.:9sus4 | \myEndLine
+		f2.:6 | s2. | bes2.:7 | s2. | \myEndLine
+		f2.:6 | s2. | bes2.:7 | c2.:9sus4 | \myEndLine
+		bes2./f | s2. | s2. | s2. | \myEndLine
+		f2.:7.9+ | bes2.:9 | \myEndLine
+	} \alternative {
+		{
+			f2.:7.9+ | bes2.:9 | \myEndLineVoltaNotLast
+		}
+		{
+			f2.:7.9+ | s2. | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes2. | bes2.:7 | f2. | s2. | \myEndLine
+	bes2. | bes2.:7 | f2. | s2. | \myEndLine
+	bes2. | bes2.:7 | f2. | f2.:7 | \myEndLine
+	g2.:7 | s2. | c2.:7 | s2. | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	f2.:7.9+ | bes2.:9 | f2.:7.9+ | s2. | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright" 4 = 150
+	\time 3/4
+	\key f \major
+
+	\repeat volta 2 {
+		f'4 f' f' | a'2 r4 | f'4 f' f' | a'2 r4 |
+		f'4 f' f' | b'!4 bes' a' | as'4 f' es' | f'2. |
+	}
+
+	\repeat volta 2 {
+		\textMark \markup { \musicglyph "scripts.segno" }
+		r4 d''8 c'' d'' c'' | d'' c'' a' g' f' d' | f'2 g'4 | a'2. |
+		r4 d''8 c'' d'' c'' | d'' c'' a' g' f' d' | f'2 g'4 | f'2. |
+		r4 d''8 c'' d'' c'' | d'' c'' a' g' f' d' | f'2 g'4 | a'2. |
+		f''2. ~ | f''2. ~ | f''2. ~ | f''2.^\markup { To Coda \musicglyph "scripts.coda" } |
+		r2. | r2. |
+	} \alternative {
+		{
+			r2. | r2. |
+		}
+		{
+			r2. | r2 f'4 |
+		}
+	}
+
+	bes'4 bes' bes' | d''4 d'' d'' | c''4. d''8 c'' d'' | a'8 g' f'4 f' |
+	bes'4 bes' bes' | d''4 d'' d'' | c''4. d''8 c'' d'' | a'2 f'4 |
+	bes'4 bes' bes' | d''4 d'' d'' | c''4. d''8 c'' d'' | a'8 g' f'4 r4 |
+	g''2. ~ | g''2. ~ | g''4 e'' e'' | c''2 d''4_\markup{ \bold\tiny {D.S. al Coda} } |
+
+	\textMark \markup { \musicglyph "scripts.coda" }
+	r2. | r2. | r2. | r2. |
+}
+{% endif %}
