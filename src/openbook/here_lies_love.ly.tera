@@ -1,0 +1,141 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Here Lies Love"
+style = "Jazz"
+composer = "Leo Robin, Ralph Rainger"
+poet = "Leo Robin, Ralph Rainger"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f3192948-1aa1-5a08-af39-6b8e62cbea7a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Leo Robin, Ralph Rainger - Here Lies Love.mxl.
+	- source revision: http://wikifonia.org/node/4301/revisions/5761/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	d1:m7 |
+	e2:dim7 a2:7 |
+	d2:m7 g4:m7 c4:7 | \myEndLine
+	f2:maj7 e4:dim7 a4:7 |
+	d2:m7 g4:m7 c4:7 |
+	f2:maj7 e4.:dim7 a8:7 |
+	d2:m7 bes2:7 | \myEndLine
+	e2:dim7 a2:7 |
+	d1:m7 |
+	e2:dim7 a2:7 |
+	d2:m7 g4:m7 c4:7 | \myEndLine
+	f2:maj7 e4:dim7 a4:7 |
+	d2:m7 g4:m7 c4:7 |
+	f2:maj7 e8:dim7 a4.:7 |
+	d2:m7 a2:7 | \myEndLine
+	d1:maj7 |
+	fis2:m7 gis4:dim7 cis4:7 |
+	fis1:m7 |
+	s2 b4:dim7 e4:7 | \myEndLine
+	a2:maj7 b4:dim7 e4:7 |
+	a2:maj7 gis2:dim7 |
+	a2:maj7 gis2:dim7 |
+	fis1:maj7 | \myEndLine
+	a1:7 |
+	d1:m7 |
+	e2:dim7 a2:7 |
+	d2:m7 g4:m7 c4:7 | \myEndLine
+	f2:maj7 e4:dim7 a4:7 |
+	d2:m7 g4:m7 c4:7 |
+	f2:maj7 e4.:dim7 a8:7 |
+	d2:m7 a2:7 | \myEndLine
+	d1:maj7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r2 r8 a'8 gis'8 a'8 |
+	f'2 r8 a'8 g'8 a'8 |
+	e'2 r8 a'8 gis'8 a'8 |
+	d''8 d''4 d''8 c''4 c''8 a'8 ~ |
+	a'2 r8 a'8 gis'8 a'8 |
+	d''8 d''4 d''8 c''4 c''8 a'8 ~ |
+	a'2 g'8 a'4 g'8 |
+	f'2 d'2 |
+	e'2 r8 a'8 gis'8 a'8 |
+	f'2 r8 a'8 g'8 a'8 |
+	e'2 r8 a'8 gis'8 a'8 |
+	d''8 d''4 d''8 c''4 c''8 a'8 ~ |
+	a'2 r8 a'8 gis'8 a'8 |
+	d''8 d''4 d''8 c''4 c''8 a'8 ~ |
+	a'2 g'8 a'4 g'8 |
+	f'2 e'2 |
+	d'2 a'4 fis'4 |
+	cis'2 d'8 e'8 d'8 e'8 |
+	cis'2 a'4 fis'4 |
+	cis'2 d'8 e'8 d'8 e'8 |
+	cis'2 d'4 f'4 |
+	e'2 gis'4 b'4 |
+	a'2 b'4 d''4 |
+	cis''1 ~ |
+	cis''2 r8 a'8 gis'8 a'8 |
+	f'2 r8 a'8 g'8 a'8 |
+	e'2 r8 a'8 gis'8 a'8 |
+	d''8 d''4 d''8 c''4 c''8 a'8 ~ |
+	a'2 r8 a'8 gis'8 a'8 |
+	d''8 d''4 d''8 c''4 c''8 a'8 ~ |
+	a'2 g'8 a'4 g'8 |
+	f'2 e'2 |
+	d'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	The end has come, my heart is numb, "'twas" like a bolt from the blue a -- bove. I can't
+	be -- lieve it but you are gone, dar -- ling, and here lies love. The sky is dark, I hear
+	a lark, he sounds as sad as a mouun -- ful dove. The dew ap -- pears like the tears of
+	dawn, dar -- ling for here lies love. All my dreams lost be -- yond re -- call, dreams of
+	spring blas -- ted in the "fall;" you gave lips, you gave arms, I gave all! I ought to
+	cry, my eyes are "dry;" there's on -- ly one thing I'm con -- scious of, I on -- ly know
+	that I can't go on, dar -- ling, for here lies love.
+}
+{% endif %}

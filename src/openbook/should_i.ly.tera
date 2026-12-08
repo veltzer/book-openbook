@@ -1,0 +1,157 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Should I"
+style = "Jazz"
+composer = "Nacio Herb Brown"
+poet = "Arthur Freed"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "78d51ab4-2abb-5203-9d38-3cb18915e811"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Nacio Herb Brown, Arthur Freed - Should I.mxl.
+	- source revision: http://wikifonia.org/node/12036/revisions/16299/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	g1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	d1:7 |
+	s1 |
+	g1 | \myEndLine
+	s1 |
+	g1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	d1:7 |
+	s1 |
+	g1 | \myEndLine
+	s2. c4 |
+	g1:7 |
+	c1 |
+	g1:7 | \myEndLine
+	c1 |
+	a2.:7 e4:m7 |
+	a2:7 a4:dim a4:7 |
+	a2:m7 d2:7 | \myEndLine
+	d2.:9 d4:7 |
+	g1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	d1:7 |
+	s1 |
+	} \alternative {
+	{
+	g1 | \myEndLine
+	s2. d4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	g1 | \myEndLine
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key g \major
+
+	r2 r4 d'4 |
+	\repeat volta 2 {
+	b2. d'4 |
+	b'2. d'4 |
+	b4 d'4 b4 d'4 |
+	b'2. d'4 |
+	c'2. d'4 |
+	a'2 b'2 |
+	\times 2/3 { a'8 b'8 a'8 } g'2. ~ |
+	g'2. d'4 |
+	b2. d'4 |
+	b'2. d'4 |
+	b4 d'4 b4 d'4 |
+	b'2. d'4 |
+	c'2. d'4 |
+	a'2 b'2 |
+	\times 2/3 { a'8 b'8 a'8 } g'2. ~ |
+	g'2. a'4 |
+	g'2. a'4 |
+	g'2. a'4 |
+	g'4 a'4 g'4 a'4 |
+	g'2. b'4 |
+	a'2. b'4 |
+	a'2 d'4 e'4 |
+	g'2 fis'2 |
+	e'2. d'4 |
+	b2. d'4 |
+	b'2. d'4 |
+	b4 d'4 b4 d'4 |
+	b'2. d'4 |
+	c'2. d'4 |
+	a'2 b'2 |
+	} \alternative {
+	{
+	\times 2/3 { a'8 b'8 a'8 } g'2. ~ |
+	g'2. d'4 |
+	}
+	{
+	\times 2/3 { a'8 b'8 a'8 } g'2. ~ |
+	g'2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Should I re -- veal ex -- act -- ly how I feel, Should I con -- fess I love __ _ _ you. __
+	Should I re -- cite be -- neath the pale moon -- light, And swear by stars a -- bove __ _
+	_ you. __ Could I re -- peat the sweet -- est stor -- y told. Could I en -- treat, would
+	it be too bold. Should I re -- veal ex -- act -- ly how I feel, Should I con -- fess I
+	love __ _ _ you. __ _ love __ _ _ you. __
+}
+{% endif %}

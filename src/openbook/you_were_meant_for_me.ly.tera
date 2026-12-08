@@ -1,0 +1,136 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "You Were Meant For Me"
+style = "Jazz"
+composer = "Nacio Herb Brown"
+poet = "Arthur Freed"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "cb2c90a5-507e-5675-8427-7ac4b4ab5743"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Nacio Herb Brown, Arthur Freed - You Were Meant For Me.mxl.
+	- source revision: http://wikifonia.org/node/6018/revisions/8336/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:7 |
+	s1 |
+	f1 |
+	s1 | \myEndLine
+	c1:7 |
+	s1 |
+	f1 |
+	s1 | \myEndLine
+	d2:7 a2:7 |
+	d1:7 |
+	g1:7 |
+	g1:7 | \myEndLine
+	s1 |
+	g1:7 |
+	c4 c2.:7 |
+	s4 b4 f4 des4 | \myEndLine
+	c1:7 |
+	s1 |
+	f1 |
+	s1 | \myEndLine
+	c1:7 |
+	g1:m |
+	a1:7 |
+	s2. a4:7 | \myEndLine
+	d1:7 |
+	s1 |
+	g2:m d2:7 |
+	g4:m d4:m g4:7 c4 | \myEndLine
+	c1:7 |
+	g2:m7 c2:7 |
+	f1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	d''2 c''2 |
+	d'2 e'2 |
+	a'1 ~ |
+	a'1 |
+	d''2 c''2 |
+	d'2 e'2 |
+	a'1 ~ |
+	a'1 |
+	d''2 cis''2 |
+	c''4 b'4 bes'4 a'4 |
+	a'4 as'4 g'4 f'4 ~ |
+	f'1 |
+	a'4 as'4 g'4 fis'4 |
+	f'2 d'2 |
+	d''4 c''4 d''4 c''4 ~ |
+	c''4 b'4 c''4 cis''4 |
+	d''2 c''2 |
+	d'2 e'2 |
+	a'1 ~ |
+	a'2. c''4 |
+	d''2 c''2 |
+	d'2 e'2 |
+	a'1 ~ |
+	a'2. a'4 |
+	es''2 d''2 |
+	c''2. a'4 |
+	bes'4 g'4 a'4 fis'4 |
+	g'4 a'4 bes'4 c''4 |
+	d''2 c''2 |
+	d'2 a'2 |
+	f'1 ~ |
+	f'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	You were meant for me I was meant for you Na -- ture pat -- terned you and when she was
+	done you were all the sweet things rolled in -- to one youre like a plain -- tive mel --
+	o -- dy that ne -- ver lets me free for I'm con -- tent the an -- gels must have sent you
+	and they meant you just for me.
+}
+{% endif %}

@@ -1,0 +1,161 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I've Got Five Dollars"
+style = "Jazz"
+composer = "Richard Rodgers"
+poet = "Lorenz Hart"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "48aa43d9-0f1b-5c84-a091-72d942419372"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Richard Rodgers, Lorenz Hart - I've Got Five Dollars.mxl.
+	- source revision: http://wikifonia.org/node/12997/revisions/17430/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 8, 24, 33, 34; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	ees1 |
+	aes2 bes2:7 |
+	ees1 |
+	aes2 bes2:7 | \myEndLine
+	ees4:maj7 c4:m7 ees2 |
+	aes2 bes2:7 |
+	ees1 |
+	aes4 g4:m fis4:m f4:m | \myEndLine
+	ees1 |
+	aes2 bes2:7 |
+	c2:m7 ees2 |
+	aes2 bes2:7 | \myEndLine
+	ees4:maj7 c4:m7 ees2 |
+	aes2 bes2:7 |
+	ees1 |
+	ges1 | \myEndLine
+	bes1:7 |
+	aes2. ees4 |
+	s4 bes2.:7 |
+	s4 ees2. | \myEndLine
+	aes4 bes2.:7 |
+	s4 ees2. |
+	c4:m7 f2.:7 |
+	bes4 f4:m c4:m bes4:7 | \myEndLine
+	ees1 |
+	aes2 bes2:7 |
+	c2:m7 ees2 |
+	aes2 bes2:7 | \myEndLine
+	ees4:maj7 c4:m7 ees2 |
+	bes2:m6 c2:7 |
+	f1:7 |
+	aes1:7 | \myEndLine
+	} \alternative {
+	{
+	ees2 c2:m7 |
+	des1*1/3:7 f1*1/3:7.5- bes1*1/3:7 | \myEndLineVoltaNotLast
+	}
+	{
+	ees1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	\repeat volta 2 {
+	r4 bes'4 g'4 as'4 |
+	bes'8 bes'8 r4 r2 |
+	c''4 bes'4 g'4 as'4 |
+	bes'8 bes'8 r4 r2 |
+	d''4 c''4 g'4 as'4 |
+	bes'8 bes'8 r4 r2 |
+	es''4 d''4 g'4 as'4 |
+	bes'1 |
+	r4 bes'4 g'4 as'4 |
+	bes'8 bes'8 r4 r2 |
+	c''4 bes'4 g'4 as'4 |
+	bes'8 bes'8 r4 r2 |
+	d''4 c''4 g'4 as'4 |
+	bes'8 bes'8 r4 r2 |
+	es''4 d''4 g'4 as'4 |
+	bes'1 ~ |
+	bes'4 bes'4 f'4 g'4 |
+	as'2. g'4 |
+	g'4 f'2. |
+	f'4 g'2. |
+	es'4 f'2. |
+	f'4 g'2. |
+	es''4 f''2. |
+	bes'1 |
+	r4 bes'4 g'4 as'4 |
+	bes'8 bes'8 r4 r2 |
+	c''4 bes'4 g'4 as'4 |
+	bes'8 bes'8 r4 r2 |
+	d''4 c''4 g'4 as'4 |
+	bes'8 bes'8 r4 r2 |
+	es''4 d''8 c''8 ~ c''4 d''4 |
+	es''4 d''8 c''8 ~ c''4 d''4 |
+	} \alternative {
+	{
+	es''1 |
+	R1 |
+	}
+	{
+	es''1 ~ |
+	es''4 r4 r2 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	"(Boy) I've" got five dol -- "lars;" I'm in good con -- di -- "tion;" And I've got am --
+	bi -- "tion;" That be -- longs to "you;" Six shirts and col -- "lars;" Debts be -- yond
+	en -- dur -- "ance;" On my life in -- sur -- "ance;" That be -- longs to "you;" __ I've
+	got a heart that must be spur -- "tin'!" Just be cer -- tain I'll be true! Take my five
+	dol -- lars! Take my shirt and col -- lars! Take my heart that hol -- lers, "\"Ev" --
+	"'ry" -- thing __ I've got be -- longs __ to you! you! __
+}
+{% endif %}

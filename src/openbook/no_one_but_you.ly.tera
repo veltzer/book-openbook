@@ -1,0 +1,160 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "No One But You"
+style = "Jazz"
+composer = "Nicholas Brodszky"
+poet = "Jack Lawrence"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "0bee4635-1930-5b69-8288-aaec2dc93365"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Nicholas Brodszky, Jack Lawrence - No One But You.mxl.
+	- source revision: http://wikifonia.org/node/20556/revisions/27172/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check the first ending at source measure 32: the archived bracket stops before its repeat sign and was extended to it.
+	- check source measure 25: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	\repeat volta 2 {
+	g2. |
+	s2. |
+	g2.:maj7 | \myEndLine
+	s2. |
+	g2. |
+	s2. |
+	e2.:7 | \myEndLine
+	s2. |
+	a2:m a4:m7 |
+	s2 d4:7 |
+	g2. | \myEndLine
+	e2.:m7 |
+	a2.:7 |
+	e2:m7 a4:7 |
+	a2.:m7 | \myEndLine
+	d2.:9 |
+	g2. |
+	s2. |
+	g2.:maj7 | \myEndLine
+	s2. |
+	g2. |
+	s2. |
+	e2.:7 | \myEndLine
+	s2. |
+	a2:m a4:m7 |
+	s4 d2:7 |
+	g4 fis4:7 c4:9 | \myEndLine
+	d2:m6 e4:7 |
+	a2.:m7 |
+	s2 d4:7 |
+	} \alternative {
+	{
+	g4 e2:m7 | \myEndLine
+	a2:m7 d4:7.9- | \myEndLineVoltaNotLast
+	}
+	{
+	g2 f4 | \myEndLineVoltaLast
+	}
+	}
+	g2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \major
+
+	r4 r8 b'8 c''8 b'8 |
+	\repeat volta 2 {
+	c''4. b'8 a'8 g'8 |
+	a'4. g'8 fis'8 e'8 |
+	fis'2. ~ |
+	fis'4. g'8 a'8 g'8 |
+	a'4. g'8 fis'8 e'8 |
+	fis'4. e'8 d'8 c'8 |
+	e'2. ~ |
+	e'2. |
+	e'8 f'8 f'8 e'8 e'8 g'8 |
+	g'4 fis'2 |
+	fis'8 g'8 g'8 fis'8 fis'8 a'8 |
+	a'4 g'2 |
+	g'8 a'8 a'8 g'8 g'8 b'8 |
+	b'4 a'4. g'8 |
+	a'2. ~ |
+	a'4. b'8 c''8 b'8 |
+	c''4. b'8 a'8 g'8 |
+	a'4. g'8 fis'8 e'8 |
+	fis'2. ~ |
+	fis'4. g'8 a'8 g'8 |
+	a'4. g'8 fis'8 e'8 |
+	fis'4. e'8 d'8 c'8 |
+	e'2. |
+	e'2. |
+	e'8 f'8 f'8 e'8 e'8 g'8 |
+	g'4 fis'2 |
+	a'4 fis'4 g'4 |
+	d''4. b'8 c''8 b'8 |
+	c''4. b'8 a'8 g'8 |
+	a'2 b'4 |
+	} \alternative {
+	{
+	g'2. ~ |
+	g'8 r8 r8 b'8 c''8 b'8 |
+	}
+	{
+	g'2. ~ |
+	}
+	}
+	g'2 r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	No One But You could take my heart be -- fore you came. No one but you could make my heart
+	burst in -- to flame. Now I hear my -- self con -- fess -- ing All the dreams I've been
+	sup -- press -- ing, All at once my lips are bless -- ing your name. Your hands are cool,
+	your eyes are warm, your smile is bliss. I'd be a fool to fear the storm that's in your
+	kiss _ Let your kiss de -- stroy or save me, so shall it be! Till life is "thru'" No One
+	But You for me. No One But me
+}
+{% endif %}

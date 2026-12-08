@@ -1,0 +1,139 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Talk To The Trees"
+style = "Jazz"
+composer = "Frederick Loewe"
+poet = "Alan Jay Lerner"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6fddbf49-c41a-504c-96ef-823a02c260de"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Frederick Loewe, Alan Jay Lerner - I Talk To The Trees.mxl.
+	- source revision: http://wikifonia.org/node/4321/revisions/5790/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	g1:m |
+	g2:m c2:7 |
+	f1 | \myEndLine
+	s2 g2:m7 |
+	c1:7 |
+	g2:m c2:7 |
+	f1 | \myEndLine
+	s1 |
+	g1:m7 |
+	s2 c2:7 |
+	f1 | \myEndLine
+	s2 g2:m7 |
+	c1 |
+	c1:7 |
+	f1 | \myEndLine
+	s1 |
+	bes1 |
+	s1 |
+	f1 | \myEndLine
+	d1:7 |
+	g1:m7 |
+	s2 g2:7 |
+	c1 | \myEndLine
+	c1:7 |
+	g1:m7 |
+	s2 c2:7 |
+	f1 | \myEndLine
+	s2 g2:m7 |
+	c2 g2:m |
+	c1:7 |
+	f1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 c'4 \times 2/3 { a'8 g'8 a'8 } |
+	bes'1 ~ |
+	bes'4 g'4 bes'4 g'4 |
+	a'4 f'8 d'8 c'2 ~ |
+	c'4 c'4 bes4 c'8 d'8 |
+	g'1 ~ |
+	g'2 g'8 a'8 f'8 g'8 |
+	a'2 c''2 ~ |
+	c''2 c'4 \times 2/3 { a'8 g'8 a'8 } |
+	bes'1 ~ |
+	bes'4 g'4 bes'4 g'4 |
+	a'4 f'8 d'8 c'2 ~ |
+	c'4 c'4 bes4 c'8 d'8 |
+	g'1 ~ |
+	g'2 a'2 |
+	f'1 ~ |
+	f'4 r4 r4 f'4 |
+	bes'8 bes'8 bes'8 c''8 d''2 ~ |
+	d''4 d''4 e''4 d''4 |
+	e''4. d''8 c''2 ~ |
+	c''4 c''4 d''4 c''4 |
+	d''4. c''8 bes'2 ~ |
+	bes'2 a'2 |
+	g'1 ~ |
+	g'2 c'4 \times 2/3 { a'8 g'8 a'8 } |
+	bes'1 ~ |
+	bes'4 g'4 bes'4 g'4 |
+	a'4 f'8 d'8 c'2 ~ |
+	c'4 c'4 bes4 c'8 d'8 |
+	g'2 g'2 ~ |
+	g'2 a'2 |
+	f'1 ~ |
+	f'2 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I talk to the trees __ but they don't lis -- ten to me __ I talk to the stars __ but they
+	nev -- er hear me __ the breeze has -- n't time __ to stop and hear what I say __ I talk
+	to them all __ in vain __ but sud -- den -- ly my words __ reach some -- one el -- se's
+	ear __ touch some -- one el -- se's heart __ strings too __ I tell you my dreams __ and
+	while you're list -- "'ning" to me __ I sud -- den -- ly see them __ come true __
+}
+{% endif %}

@@ -1,0 +1,107 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Winter Weather"
+style = "Jazz"
+composer = "Fats Waller"
+poet = "Fats Waller"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b605eb66-29f1-50dd-8971-05d1669bae39"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Fats Waller - Winter Weather.mxl.
+	- source revision: http://wikifonia.org/node/13882/revisions/18622/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 3, 4, 7, 8, 9, 11, 12, 14, 15, 16; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	c1:7 |
+	f2/a aes4:dim aes4:dim |
+	g2:m c4:9 c4:9 | \myEndLine
+	f1 |
+	d1 |
+	g2/b bes4:dim bes4:dim |
+	a2:m7 d4:9 d4:9 | \myEndLine
+	d2:m6 g4:7 g4:7 |
+	c1:9 |
+	f2/a aes4:dim aes4:dim |
+	g2:m7 c4:7 c4:7 | \myEndLine
+	f1 |
+	a2:m7 d4:9 d4:9 |
+	s8 g4..:9 g4..:9 |
+	g2:m7 c4:7 c4:7 | \myEndLine
+	f1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\partial 4. c'8 d'8 f'8 |
+	c''8 a'8 r4 r2 |
+	f'8 d'8 r4 r4 c''8 a'8 |
+	c''8 a'8 c''4 c''8 c''4 a'8 |
+	f'8 d'8 r4 r8 d'8 e'8 g'8 |
+	d''8 b'8 r4 r2 |
+	g'8 e'8 r4 r4 d''8 d''8 |
+	d''4 d''8 b'8 r4 r4 |
+	c''4 c''4 a'8 c'8 d'8 f'8 |
+	c''8 a'8 r4 r2 |
+	f'8 d'8 r4 r4 c''8 a'8 |
+	c''4 c''8 a'8 c''4 a'8 f'8 ~ |
+	f'8 d'8 r4 r8 d'8 e'8 g'8 |
+	d''8 b'8 r4 r2 |
+	g'8 e'8 r4 r4 c''8 a'8 |
+	c''8 a'8 c''8 a'8 c''4 a'8 f'8 ~ |
+	f'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	i love the win -- ter wea -- ther so the too of us can get to -- get -- her there's no --
+	thing swee -- ter fin -- er when it's nice and cold I can hold my ba by clo -- ser to me
+	and col -- lect all the kiss -- es do __ me I love the win -- ter wea -- ther "'cause" I
+	got my love to keep me warm
+}
+{% endif %}

@@ -1,0 +1,136 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Shadow Waltz"
+style = "Jazz"
+composer = "Harry Warren"
+poet = "Al Dubin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "421c0de6-1300-5c72-9b85-89da960847e4"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Harry Warren, Al Dubin - Shadow Waltz.mxl.
+	- source revision: http://wikifonia.org/node/3734/revisions/4874/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2. |
+	s2. |
+	s2. |
+	g2.:7 | \myEndLine
+	c2. |
+	s2. |
+	d2.:m |
+	a2.:7 | \myEndLine
+	d2.:m |
+	s2. |
+	g2.:7 |
+	s2. | \myEndLine
+	c2. |
+	d2.:7 |
+	g2.:7 |
+	s2. | \myEndLine
+	c2. |
+	s2. |
+	d2.:m |
+	g2.:7 | \myEndLine
+	c2.:7 |
+	s2. |
+	f2. |
+	s2. | \myEndLine
+	d2.:m |
+	s4 f2:m |
+	c2. |
+	e2.:m | \myEndLine
+	g2.:7 |
+	s2. |
+	c2. |
+	s2. | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	g'8 a'8 b'8 c''8 b'8 a'8 |
+	b'8 a'8 d''4 r8 b'8 |
+	a'2. ~ |
+	a'2 r4 |
+	g'8 a'8 b'8 c''8 b'8 a'8 |
+	b'8 a'8 d''4 r8 b'8 |
+	a'2. ~ |
+	a'2 r4 |
+	d''8 e''8 f''8 g''8 f''8 e''8 |
+	f''8 e''8 g''4 r8 e''8 |
+	d''2. ~ |
+	d''4 e''4 f''4 |
+	fis''4 g''4 c''4 ~ |
+	c''4 b'4 c''4 |
+	cis''4 d''4 g'4 ~ |
+	g'2. |
+	g'8 a'8 b'8 c''8 b'8 a'8 |
+	b'8 a'8 d''4 r8 b'8 |
+	a'2. ~ |
+	a'2 r4 |
+	c''8 d''8 e''8 f''8 e''8 d''8 |
+	f''8 e''8 g''4 r8 e''8 |
+	d''2. ~ |
+	d''4 a''4. a''8 |
+	d''2. ~ |
+	d''4 as''4 as''4 |
+	g''2. ~ |
+	g''2 r4 |
+	g'8 a'8 b'8 c''8 d''8 e''8 |
+	f''8 e''8 g''4 r8 e''8 |
+	c''2. ~ |
+	c''2 r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	In the shad -- ows let me come and sing to you Let me dream a song that I can bring to you
+	Take me in your arms and let me cling to you let me lin -- ger long let me live my song In
+	the win -- ter let me bring the spring to you let me feel that I mean ev'ry -- thing to
+	you _ Loves old song will be new In the shad -- ows when I come and sing to you.
+}
+{% endif %}

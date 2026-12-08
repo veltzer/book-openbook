@@ -1,0 +1,158 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Manhattan Serenade"
+style = "Jazz"
+composer = "Louis Alter"
+poet = "Harold Adamson"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "dcce133f-f36e-579e-8a70-65dc2f5f1f77"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Louis Alter, Harold Adamson - Manhattan Serenade.mxl.
+	- source revision: http://wikifonia.org/node/4953/revisions/6715/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 16, 28, 31, 32, 33; the archive places successive symbols at the same offset.
+	- check the first ending at source measure 31: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f2:maj9 f2:6 |
+	g1:7 |
+	c8:9 c4:7.9- c1*5/8:7 |
+	g2:9 c2:7 | \myEndLine
+	f2:maj9 f2:6 |
+	g2:7 g2:7 |
+	c8:9 c4:7.9- c1*5/8:7 |
+	g2:9 c2:7 | \myEndLine
+	f2:7 f4:9 f4:7.9- |
+	bes2:maj7 bes2 |
+	bes1:m |
+	f1 | \myEndLine
+	d2.:m f4:aug |
+	d2:m7 d2:m6 |
+	g2:7 bes2:7 |
+	a2 c2:7 | \myEndLine
+	f2:maj9 f2:6 |
+	g1:7 |
+	c8:9 c4:7.9- c1*5/8:7 |
+	g2:9 c2:7 | \myEndLine
+	f2:maj9 f2:6 |
+	g1:7 |
+	c8:9 c4:7.9- c1*5/8:7 |
+	g2:9 c2:7 | \myEndLine
+	f1 |
+	g1:9 |
+	f1 |
+	d4.:7 g4.:9 c4:9 | \myEndLine
+	f4. c8:aug c4.:m6 d8:7 |
+	bes2:m6 g2:m7 |
+	} \alternative {
+	{
+	f1*1/6 des1*1/6:7 c1*1/6:7 c2:dim |
+	bes4:7 bes4:m6 g4:m7 c4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f2 f2:m6 | \myEndLineVoltaLast
+	}
+	}
+	f2:maj7 f2:6 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key f \major
+
+	\repeat volta 2 {
+	g'4. f'8 ~ f'8 g'4 f'8 |
+	g'4. f'8 ~ f'8 g'4 f'8 |
+	d'8 des'4 c'8 ~ c'2 ~ |
+	c'2 r2 |
+	g'4. f'8 ~ f'8 g'4 f'8 |
+	g'4. f'8 ~ f'8 g'4 f'8 |
+	d'8 des'4 c'8 ~ c'2 ~ |
+	c'2 r2 |
+	r8 f'8 g'8 a'8 d''4 d''4 |
+	a'4 a'4 d'2 |
+	r8 f'8 g'8 f'8 c''4 bes'4 |
+	a'1 |
+	r8 d'8 e'8 f'8 a'4 a'4 |
+	f'4 f'4 d'2 |
+	r8 d'8 e'8 d'8 f'4 f'4 |
+	e'1 |
+	g'4. f'8 ~ f'8 g'4 f'8 |
+	g'4. f'8 ~ f'8 g'4 f'8 |
+	d'8 des'4 c'8 ~ c'2 ~ |
+	c'2 r2 |
+	g'4. f'8 ~ f'8 g'4 f'8 |
+	g'4. f'8 ~ f'8 g'4 f'8 |
+	d'8 des'4 c'8 ~ c'2 ~ |
+	c'2 r2 |
+	c'8 d'4 f'8 ~ f'8 g'8 a'4 |
+	d''1 |
+	f'8 g'4 a'8 ~ a'8 c''8 d''4 |
+	e''2. d''4 |
+	c''8 c''4 a'8 c''8 c''4 a'8 |
+	c''8 c''4 a'8 c''8 a'8 g'8 d'8 |
+	} \alternative {
+	{
+	f'2 r2 |
+	r1 |
+	}
+	{
+	f'1 ~ |
+	}
+	}
+	f'2 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	That night in Man -- hat -- tan was the start of it, We lived it and we loved ev -- "'ry"
+	part of "it;" The glow of moon -- light in the park, The lights that spelled your name,
+	The au -- tumn breeze that fanned the spark that set our hearts a -- flame. Our kiss was a
+	sky ride to the high -- est stars, We made it with -- out touch -- ing the han -- dle
+	bars. And I give you my love to the mel -- o -- dy of The mus -- ic, the mad -- ness that
+	made our Man -- hat -- tan Ser -- en -- nade. nade.
+}
+{% endif %}

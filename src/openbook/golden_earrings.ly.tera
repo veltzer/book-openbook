@@ -1,0 +1,154 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Golden Earrings"
+style = "Jazz"
+composer = "Victor Young"
+poet = "Jay Livingston, Ray Evans"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "db03649c-a168-5e24-9b90-636ee34e1b4f"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Victor Young, Jay Livingston, Ray Evans - Golden Earrings.mxl.
+	- source revision: http://www.wikifonia.org/node/3015/revisions/3821/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c2.:m g4:7 |
+	aes4 c2.:m |
+	a2 d2:7 |
+	g1:7 | \myEndLine
+	c2:m d2:7 |
+	g2:7 f2:m |
+	c2:m g2:7 |
+	c2.:m aes4:7 | \myEndLine
+	c2.:m g4:7 |
+	aes4 c2.:m |
+	a1 |
+	g1:7 | \myEndLine
+	c2:m d2:7 |
+	g2:7 f2:m |
+	c2:m g2:7 |
+	c1:m | \myEndLine
+	f1:m |
+	bes1 |
+	ees1 |
+	s1 | \myEndLine
+	aes1 |
+	s1 |
+	f1:7 |
+	g1:7 | \myEndLine
+	c1:m |
+	aes4 c2.:m |
+	a2 d2:7 |
+	g1:7 | \myEndLine
+	c2:m7 d2:7 |
+	g2:7 f2:m |
+	c2:m g2:7 |
+	} \alternative {
+	{
+	c1:m | \myEndLineVoltaNotLast
+	}
+	{
+	c1:m | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	\repeat volta 2 {
+	g'2. g'4 |
+	as'4 g'2 g'4 |
+	f'4. es'8 d'4 c'4 |
+	d'2. g'4 |
+	es''4. es''8 d''4 c''4 |
+	b'4 g'4 c''4 f'4 |
+	es'4. f'8 d'4 d'4 |
+	c'2. fis'4 |
+	g'2. g'4 |
+	as'4 g'2 g'4 |
+	f'4. es'8 d'4 c'4 |
+	d'2 r4 g'4 |
+	es''4. es''8 d''4 c''4 |
+	b'4 g'4 c''4 f'4 |
+	es'4. f'8 d'4 d'4 |
+	c'1 |
+	c''1 ~ |
+	c''8 c''8 b'8 c''8 d''8 c''8 bes'8 as'8 |
+	g'2 ~ g'8 f'8 es'8 f'8 |
+	g'1 |
+	bes'1 ~ |
+	bes'4 a'8 bes'8 c''8 bes'8 as'8 ges'8 |
+	f'2 ~ f'8 f'8 d'8 f'8 |
+	g'2. fis'4 |
+	g'2. g'4 |
+	as'4 g'2 g'4 |
+	f'4. es'8 d'4 c'4 |
+	d'2. g'4 |
+	es''4. es''8 d''4 c''4 |
+	b'4 g'4 c''4 f'4 |
+	es'4. f'8 d'4 d'4 |
+	} \alternative {
+	{
+	c'1 |
+	}
+	{
+	c'1 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	There's a sto -- ry the gyp -- sys know is true that when your love wears gold -- en
+	ear -- rings he be -- longs to you an old love sto -- ry that's known to ve -- ry few but
+	if you wear these gold -- en ear -- rings love will come to you By __ the burn -- ing fire
+	_ they will glow __ with ev -- "'ry" coal You __ will hear de -- sire whis -- pered low __
+	in -- side your soul so be my gyp -- sy make love your guid -- ing light and let this pair
+	of gold -- en ear -- rings cast their spell to -- night night.
+}
+{% endif %}

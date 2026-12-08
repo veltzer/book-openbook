@@ -1,0 +1,139 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "You Hit The Spot"
+style = "Jazz"
+composer = "Harry Revel"
+poet = "Mack Gordon"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6bf86727-dc23-5b94-90db-822b00964ef7"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Harry Revel, Mack Gordon - You Hit The Spot.mxl.
+	- source revision: http://wikifonia.org/node/9758/revisions/13295/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees2:maj7 ees2 |
+	s1 |
+	s2 ees2:m |
+	f1:7 | \myEndLine
+	bes2:maj7 bes2 |
+	s1 |
+	s1 |
+	c1:7 | \myEndLine
+	f1:7 |
+	s2 b2:dim |
+	f1:7 |
+	s1 | \myEndLine
+	fis2.:dim g4:m |
+	s1 |
+	c2:7 ges2:7 |
+	bes1:7 | \myEndLine
+	ees2:maj7 ees2 |
+	s1 |
+	s2 ees2:m |
+	f1:7 | \myEndLine
+	bes2:maj7 bes2 |
+	s1 |
+	s1 |
+	c1:7 | \myEndLine
+	ees1 |
+	ees1:m7 |
+	g1:m |
+	c1:9 | \myEndLine
+	s1 |
+	s1 |
+	f2.:9 f4:7 |
+	bes1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key bes \major
+
+	d''2 bes'8 g'4 es'8 ~ |
+	es'2. g'8 bes'8 |
+	d''8 d''4 d''8 ~ d''4 d''8 d''8 |
+	d''8 f''4 d''8 ~ d''2 |
+	c''2 a'8 f'4 d'8 ~ |
+	d'2. f'8 a'8 |
+	c''8 c''4 c''8 ~ c''8 bes'8 g'8 bes'8 |
+	c''8 d''4 c''8 ~ c''2 |
+	a'2 c''8 c''8 es'4 |
+	g'2 g'2 |
+	g'2 g'4. g'8 |
+	g'4 a'2. |
+	a'4 a'4 a'4 bes'4 ~ |
+	bes'2. bes'4 |
+	des''4 c''4 bes'4 des''4 |
+	r8 c''4 bes'8 c''4 cis''4 |
+	d''2 bes'8 g'4 es'8 ~ |
+	es'2. g'8 bes'8 |
+	d''8 d''4 d''8 ~ d''4 d''8 d''8 |
+	d''8 f''4 d''8 ~ d''2 |
+	c''2 a'8 f'4 d'8 ~ |
+	d'2. f'8 a'8 |
+	c''8 c''4 c''8 ~ c''8 bes'8 g'8 bes'8 |
+	c''8 d''4 c''8 ~ c''2 |
+	bes'8 bes'8 bes'8 bes'8 ~ bes'8 bes'4. |
+	bes'8 bes'8 bes'8 bes'8 ~ bes'8 bes'4. |
+	d''4 d''8 bes'8 ~ bes'8 d''8 bes'4 |
+	g'2. g'4 |
+	d''4 bes'4 g'2 |
+	d''4 bes'4 g'2 |
+	r4 d''2 f'4 |
+	bes'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	You hit the spot __ like a balm -- y breeze __ on a night in May, __ You hit the spot __
+	like a cool mint ju -- lip on a summ -- "'ry" day. __ You hit a new high in my es -- ti --
+	ma -- tion. I had to fall, __ "'cause" you've got so much on the ball. Oh! you hit the
+	spot __ like the first em -- brace __ when the knot is tied. __ You hit the spot __ like a
+	pipe and slip -- pers by a fire -- _ side. __ Mat -- ter of fact -- ly don't know ex --
+	act -- ly what it is __ that you've got. But ooh -- ooh -- ooh you -- ooh -- ooh hit the
+	spot.
+}
+{% endif %}

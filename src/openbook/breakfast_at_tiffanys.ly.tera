@@ -1,0 +1,137 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Breakfast at Tiffany's"
+style = "Jazz"
+composer = "Henry Mancini"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "de936bd4-c546-5e8a-9869-b9ce820616ad"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Henry Mancini - Breakfast at Tiffany's.mxl.
+	- source revision: http://wikifonia.org/node/21899/revisions/28920/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s4 f2. |
+	d1:7 |
+	g2:m7 a2:m7 |
+	bes2:m7 ees2:7 | \myEndLine
+	aes2 f2:m |
+	g1:7 |
+	e1:m7 |
+	ees1:7 | \myEndLine
+	d2:m7 g2:7 |
+	g2:m7 c2:7 |
+	}
+	f1:m7 |
+	bes2:7 bes2:7/aes | \myEndLine
+	g1:m7 |
+	ges1:9 |
+	ces2.:maj7 ces4:6 |
+	bes1:9 | \myEndLine
+	ees1:maj7 |
+	s1 |
+	ees1:m |
+	aes2:7 aes2:7/ges | \myEndLine
+	f1:m7 |
+	bes1:7 |
+	aes1:7 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s4 f2. |
+	d1:7 | \myEndLine
+	g2:m7 a2:m7 |
+	bes2:m7 ees2:7 |
+	aes2 f2:m |
+	g1:7 | \myEndLine
+	e1:m7 |
+	ees1:7 |
+	d2:m7 g2:7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	r4 c'8 d'8 f'4 a'4 |
+	d''2 \times 2/3 { c''4 bes'4 a'4 } |
+	c''4 bes'4 a'4. g'8 |
+	bes'2 ~ bes'2 |
+	r4 bes'8 as'8 g'4 f'4 |
+	g'2 \times 2/3 { g'4 e'4 f'4 } |
+	g'1 ~ |
+	g'2 \times 2/3 { g'4 es'4 f'4 } |
+	g'2 ~ g'2 ~ |
+	g'2 ~ g'2 |
+	}
+	r4 as4 c'4 g'4 |
+	e'4 f'4 g'4 as'4 |
+	b'2. b4 |
+	e'2. des'4 |
+	bes2. ges'4 |
+	g'2 f'2 |
+	d'1 |
+	d'1 |
+	r4 ges4 des'4 f'4 |
+	d'4 es'4 f'4 ges'4 |
+	as'2. bes'4 |
+	ces''2. bes'4 |
+	ges'2. as'4 |
+	a'2 as'2 |
+	f'1 |
+	g'1 |
+	r4 c'8 d'8 f'4 a'4 |
+	d''2 \times 2/3 { c''4 bes'4 a'4 } |
+	c''4 bes'4 a'4. g'8 |
+	bes'2 ~ bes'2 |
+	r4 bes'8 as'8 g'4 f'4 |
+	g'2 \times 2/3 { g'4 e'4 f'4 } |
+	g'1 ~ |
+	g'2 \times 2/3 { g'4 es'4 f'4 } |
+	g'2 ~ g'2 |
+	\endBar
+}
+{% endif %}

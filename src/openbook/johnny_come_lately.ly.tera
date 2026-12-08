@@ -1,0 +1,145 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Johnny Come Lately"
+style = "Jazz"
+composer = "Billy Strayhorn"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e4cc8a52-fd26-5cb0-a873-a050147eff98"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Billy Strayhorn - Johnny Come Lately.mxl.
+	- source revision: http://wikifonia.org/node/20197/revisions/26669/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g1:m7 |
+	ees2:9 d2:7.9- |
+	g1:m7 |
+	ees2:9 d2:7.9- | \myEndLine
+	g1:m6 |
+	ees2:7 d2:7.9+ |
+	g1:m7 |
+	ees2:7 d2:7.9+ | \myEndLine
+	g1:m7 |
+	ees2:9 d2:7.9- |
+	g1:m7 |
+	ees2:9 d2:7.9- | \myEndLine
+	g1:m6 |
+	ees2:7 d2:7.9+ |
+	g1:m7 |
+	f2:m7 bes2:7 | \myEndLine
+	ees2:6 f2:m7 |
+	g2:m7 f2:m |
+	ees2:6 f2:m7 |
+	g2:m7 f2:m7 | \myEndLine
+	ees2:6 f2:m7 |
+	g2:m7 c2:7.9- |
+	f2:m6 bes2:7 |
+	a2:7.9- d2:7.9+ | \myEndLine
+	g1:m7 |
+	ees2:9 d2:7.9- |
+	g1:m7 |
+	ees2:9 d2:7.9- | \myEndLine
+	g1:m6 |
+	ees2:7 d2:7.9+ |
+	} \alternative {
+	{
+	g1:m7 |
+	ees2.:7 d4:7.9+ | \myEndLineVoltaNotLast
+	}
+	{
+	g1:m6 | \myEndLineVoltaLast
+	}
+	}
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+	d'2. g'8 f''8 ~ |
+	f''4 es''8 fis'8 ~ fis'4 d''8 d'8 ~ |
+	d'2. g'8 f''8 ~ |
+	f''4 es''8 fis'8 ~ fis'4 d''8 e'8 ~ |
+	e'2 r8 g'4. |
+	bes'4 des''4 e''4 f''8 g''8 ~ |
+	g''1 ~ |
+	g''2. r8 d''8 |
+	d'2. g'8 f''8 ~ |
+	f''4 es''8 fis'8 ~ fis'4 d''8 d'8 ~ |
+	d'2. g'8 f''8 ~ |
+	f''4 es''8 fis'8 ~ fis'4 d''8 e'8 ~ |
+	e'2 r8 g'4. |
+	bes'4 des''4 e''4 f''8 g''8 ~ |
+	g''1 ~ |
+	g''4 f''4 f''4 f''4 |
+	f''4. es''8 c''8 bes'4 f''8 ~ |
+	f''1 |
+	ges''4. es''8 c''8 bes'4 g''8 ~ |
+	g''1 |
+	f''4. es''8 c''8 bes'4 f''8 ~ |
+	f''2. g''4 |
+	d''2. es''4 |
+	e''2 f''4 r8 d''8 |
+	d'2. g'8 f''8 ~ |
+	f''4 es''8 fis'8 ~ fis'4 d''8 d'8 ~ |
+	d'2. g'8 f''8 ~ |
+	f''4 es''8 fis'8 ~ fis'4 d''8 e'8 ~ |
+	e'2 r8 g'4. |
+	bes'4 des''4 e''4 f''8 g''8 ~ |
+	} \alternative {
+	{
+	g''1 ~ |
+	g''2. r8 d''8 |
+	}
+	{
+	g''1 ~ |
+	}
+	}
+	g''1 |
+	\endBar
+}
+{% endif %}

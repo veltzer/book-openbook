@@ -1,0 +1,137 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Constantly"
+style = "Jazz"
+composer = "Jimmy Van Heusen"
+poet = "Johnny Burke"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6aa7024b-2be0-5aca-baca-a6319b7b7c8d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jimmy Van Heusen, Johnny Burke - Constantly.mxl.
+	- source revision: http://wikifonia.org/node/20595/revisions/27227/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees1 |
+	g1:m |
+	c1:m7 |
+	f1:7 | \myEndLine
+	aes1:m |
+	s2 bes2:9 |
+	ees2 c2:m7 |
+	f2:m7 bes2:7 | \myEndLine
+	ees1 |
+	g1:m |
+	c1:m7 |
+	f1:7 | \myEndLine
+	aes1:m |
+	s2 bes2:9 |
+	ees2 aes2:m |
+	ees2 g2:7 | \myEndLine
+	c1:m9 |
+	aes2:7 g2:7 |
+	c2:m g2:aug |
+	c2:m7 f2:9 | \myEndLine
+	f1:m7 |
+	des2:9 c2:9 |
+	f1:7 |
+	bes1:7 | \myEndLine
+	ees1 |
+	g1:m |
+	c1:m7 |
+	f1:7 | \myEndLine
+	aes1:m |
+	s2 bes2:9 |
+	ees1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	g'2. es'4 |
+	bes'2. d''4 |
+	bes'4 g'4 es'2 ~ |
+	es'2 r4 c''4 |
+	ces''4 as'4 f'2 ~ |
+	f'4 es'4 d'4 as'4 |
+	g'1 ~ |
+	g'2. r4 |
+	g'2. es'4 |
+	bes'2. d''4 |
+	bes'4 g'4 es'2 ~ |
+	es'2 r4 c''4 |
+	ces''4 as'4 f'2 ~ |
+	f'4 es'4 d'4 f'4 |
+	es'1 ~ |
+	es'4 es'8 f'8 g'4 g'4 |
+	d''4 c''2. ~ |
+	c''4 bes'8 as'8 g'4 f'4 |
+	es'1 ~ |
+	es'4 f'4 g'4 d''4 |
+	c''2. g'4 |
+	bes'4 as'4 g'4 c''4 |
+	f'1 ~ |
+	f'4 f'4 fis'4 c''4 |
+	g'2. es'4 |
+	bes'2. d''4 |
+	bes'4 g'4 es'2 ~ |
+	es'2 r4 c''4 |
+	ces''4 as'4 f'2 ~ |
+	f'4 es'4 d'4 f'4 |
+	es'1 ~ |
+	es'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Con -- stant -- ly I looked for you, __ No day or two __ but con -- stant -- ly. Con --
+	stant -- ly I wished you near __ And now you're here __ so close to me. __ And it is --
+	n't ma -- gic, and you do ex -- ist, For af -- ter all, I know when I've been "kissed;" __
+	And you were meant to be my heart's de -- light, Not just to -- night but con -- stant --
+	ly.
+}
+{% endif %}

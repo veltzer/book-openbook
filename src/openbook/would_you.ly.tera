@@ -1,0 +1,127 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Would You"
+style = "Jazz"
+composer = "Nacio Herb Brown"
+poet = "Arthur Freed"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "556327c1-b006-5cf2-8beb-8c2d9726f0f9"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Nacio Herb Brown, Arthur Freed - Would You.mxl.
+	- source revision: http://wikifonia.org/node/5234/revisions/7130/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	\repeat volta 2 {
+	ees2. |
+	s2. |
+	f2.:m7 | \myEndLine
+	bes2.:7 |
+	ees2. |
+	s2. |
+	f2.:m7 | \myEndLine
+	bes2.:7 |
+	ees2. |
+	ees2.:7 |
+	aes2. | \myEndLine
+	aes2.:m |
+	} \alternative {
+	{
+	ees2 f4 |
+	c2:m7 f4:7 |
+	aes2:m bes4:7 | \myEndLine
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	f2.:7 |
+	bes2:7 aes4:m7 |
+	ees2. | \myEndLine
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key es \major
+
+	r2 g'4 |
+	\repeat volta 2 {
+	es'4. bes8 es'8 g'8 |
+	c''2 g'4 |
+	bes'2 c'4 |
+	g'2 g'4 |
+	es'4. bes8 es'8 g'8 |
+	c''2 g'4 |
+	bes'2 c'4 |
+	g'2 g'4 |
+	es'4. es'8 d'8 es'8 |
+	es''4. es'8 d'8 es'8 |
+	es''2 es'4 |
+	ces''2. |
+	} \alternative {
+	{
+	g'2 g'4 |
+	c''2 c''4 |
+	f'2 f'4 |
+	bes'2 g'4 |
+	}
+	{
+	c''2. |
+	d'2 es'4 |
+	es'2. ~ |
+	es'2 r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	He holds her in his arms Would you, would you, He tells her of her charms would you, would
+	you, they met as you and I and they were on -- ly friends. But be -- fore the sto -- ry
+	ends He'll I would would you
+}
+{% endif %}

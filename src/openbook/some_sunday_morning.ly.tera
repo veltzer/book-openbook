@@ -1,0 +1,131 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Some Sunday Morning"
+style = "Jazz"
+composer = "M.K. Jerome, Ray Heindorf"
+poet = "Ted Koehler"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "09e0cf3f-c7bf-539f-b019-b4303535ef4d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/M.K. Jerome, Ray Heindorf, Ted Koehler - Some Sunday Morning.mxl.
+	- source revision: http://wikifonia.org/node/5874/revisions/8172/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 9; the archive places successive symbols at the same offset.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	s1 |
+	f1 |
+	s1 | \myEndLine
+	g1:7 |
+	s1 |
+	c1 |
+	d1:m7 | \myEndLine
+	g2:7 c2 |
+	s4 d2.:7 |
+	f1 |
+	s1 | \myEndLine
+	c1 |
+	g1:7 |
+	c1 |
+	f1 | \myEndLine
+	g1:7 |
+	c1 |
+	g2 a2:m |
+	d1:m7 | \myEndLine
+	g1:7 |
+	c1 |
+	g2 a2:m |
+	d1:m7 | \myEndLine
+	c1 |
+	g1:7 |
+	c1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	f'2 e'4. f'8 |
+	g'4 c''2 b'4 |
+	b'2 a'4. gis'8 |
+	a'1 |
+	f'2 d'4. e'8 |
+	f'4 b'2 a'4 |
+	a'2 g'4. fis'8 |
+	g'1 |
+	g'2 e'4. f'8 |
+	g'4 c''2 b'4 |
+	d''2 c''4 b'4 |
+	a'1 _\markup{ \bold\tiny {To Coda} } |
+	g'4 e''2 c''4 |
+	b'4 g'2 d''4 |
+	c''1 ~ |
+	c''1 |
+	b'4 b'8 c''8 d''4 b'4 |
+	c''4 g'2. |
+	b'4 b'8 c''8 a'4 a'8 b'8 |
+	g'1 |
+	b'4 b'8 c''8 d''4 b'4 |
+	c''4 g'2. |
+	b'4 b'8 c''8 a'4 a'8 b'8 |
+	g'1 _\markup{ \bold\tiny {D.C. al Coda} } |
+	\textMark \markup { \musicglyph "scripts.coda" } g'2 e''4 c''4 |
+	b'4 g'2 d''4 |
+	c''1 ~ |
+	c''2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Some Sun -- day morn -- ing is go -- ing to be some Sun -- day morn -- ing for some -- one
+	and me bells will be chim -- ing an old mel -- o -- dy spec -- "'lly" for some -- one and
+	me there'll be an or -- gan play -- ing friends and re -- la -- tions will stare say cant
+	you hear them say -- ing Gee what a peach of a pair! some Sun -- day morn -- ing, you'll
+	see.
+}
+{% endif %}

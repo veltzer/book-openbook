@@ -1,0 +1,149 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Almost In Your Arms"
+style = "Jazz"
+composer = "Ray Evans"
+poet = "Jay Livingston"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "8c1137ef-6f29-5e93-b14f-17758aea78bd"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Ray Evans, Jay Livingston - Almost In Your Arms.mxl.
+	- source revision: http://wikifonia.org/node/20244/revisions/26733/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	c1:maj7 |
+	a1:m7 |
+	d1:m7 | \myEndLine
+	g1:7 |
+	d1:m7 |
+	g1:7 |
+	c1:maj7 | \myEndLine
+	s1 |
+	g1:m7 |
+	c1:7 |
+	f1:maj7 | \myEndLine
+	fis1:dim7 |
+	c1:maj7 |
+	cis1:dim7 |
+	d1:m7 | \myEndLine
+	g1:7 |
+	c1:maj7 |
+	a1:m7 |
+	d1:m7 | \myEndLine
+	g1:7 |
+	d1:m7 |
+	g1:7 |
+	c1:maj7 | \myEndLine
+	s1 |
+	g1:m7 |
+	c1:7 |
+	f1:maj7 | \myEndLine
+	fis1:dim7 |
+	c1:maj7 |
+	d2:m7 g2:7 |
+	c1:maj7 | \myEndLine
+	d2.:m7 g4:7 |
+	}
+	c1:maj7 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 8 g'8 |
+	\repeat volta 2 {
+	a'2 ~ a'8 c'8 e'8 g'8 |
+	a'2 ~ a'8 c'8 e'8 g'8 |
+	a'2. b4 |
+	b2. r8 g'8 |
+	a'2 ~ a'8 b8 d'8 g'8 |
+	a'2 ~ a'8 b8 d'8 g'8 |
+	a'2. c'4 |
+	c'2. c''4 |
+	d''2 ~ d''8 e'8 g'8 c''8 |
+	d''2 ~ d''8 e'8 g'8 c''8 |
+	d''2. a'4 |
+	c''1 |
+	a'8 as'8 g'8 as'8 a'2 |
+	a'8 as'8 g'8 as'8 a'2 |
+	a'8 as'8 g'8 as'8 a'2 |
+	a'8 as'8 g'8 as'8 a'4. g'8 |
+	a'2 ~ a'8 c'8 e'8 g'8 |
+	a'2 ~ a'8 c'8 e'8 g'8 |
+	a'2. b4 |
+	b2. r8 g'8 |
+	a'2 ~ a'8 b8 d'8 g'8 |
+	a'2 ~ a'8 b8 d'8 g'8 |
+	a'2. c'4 |
+	c'2. c''4 |
+	d''2 ~ d''8 e'8 g'8 c''8 |
+	d''2 ~ d''8 e'8 g'8 c''8 |
+	d''2. a'4 |
+	c''2. r8 b'8 |
+	a'8 as'8 g'8 as'8 a'2 |
+	a'8 as'8 g'8 as'8 a'4 b'8 g'8 |
+	c''1 ~ |
+	c''2. r8 g'8 |
+	}
+	c''1 ~ |
+	c''2 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	You're near, __ that mo -- ments here, __ I'm al -- most in your arms! T -- night __ the
+	mood is right, __ I'm al -- most in your arms! One sigh, __ one word and I, __ will rush
+	to your em -- brace. Say that der -- tain word! Sigh that cer -- tain sigh! And with all
+	my heart, to your arms I'll fly! It's strange, __ how we are changed __ by things that
+	seem so small. One look __ can write a book, __ one touch can say it all! We've know __
+	those nights a -- lone, __ and now we've found our way. I'm al -- most inyour arms, __ _
+	al -- most in your arms to __ _ stay! __ You're stay! __
+}
+{% endif %}

@@ -1,0 +1,164 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "(There's) Always Something There To Remind Me"
+style = "Jazz"
+composer = "Burt Bacharach"
+poet = "Hal David"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "acc01f02-6d40-55b1-aefa-60c7702ec3f4"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Burt Bacharach, Hal David - (There's) Always Something There To Remind Me.mxl.
+	- source revision: http://www.wikifonia.org/node/2531/revisions/3171/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1 |
+	c1:maj7 |
+	c1:7 |
+	f1 | \myEndLine
+	f1:m6 |
+	c1 |
+	c1:maj7 |
+	c1:7 | \myEndLine
+	f1 |
+	s1 |
+	s1 |
+	c1 | \myEndLine
+	g1:7 |
+	c1:7 |
+	f2. g4:7 |
+	c1 | \myEndLine
+	s1 |
+	c1:7 |
+	f1 |
+	c1 | \myEndLine
+	s1 |
+	e1:m7 |
+	a1:m7 |
+	s1 | \myEndLine
+	f1:maj7 |
+	g1 |
+	c1 |
+	s1 | \myEndLine
+	} \alternative {
+	{
+	s1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	\repeat volta 2 {
+	c1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+	r4 r8 c'8 e'8 f'4. |
+	g'4. e'8 g'4 a'4 |
+	bes'4 r8 bes'8 a'4 g'4 |
+	f'4 g'8 f'8 ~ f'8 e'8 d'4 ~ |
+	d'1 |
+	r4 r8 c'8 e'8 f'4. |
+	g'4. e'8 g'8 a'4. |
+	bes'4 bes'8 a'8 ~ a'4 g'4 |
+	f'4 c'8 f'8 ~ f'8 g'8 a'4 ~ |
+	a'4. f'8 a'8 b'4. |
+	c''2. b'4 |
+	d''8 c''4. ~ c''2 |
+	r4 r8 b'8 c''4 d''4 |
+	e''4 e''4 f''4 e''8 d''8 ~ |
+	d''8 e''4 f''8 e''4 d''4 |
+	r1 |
+	r1 |
+	e''4 e''4 f''4 e''8 d''8 ~ |
+	d''8 e''4 f''8 e''4 d''4 |
+	r1 |
+	r2 e''4 c''4 |
+	b'2. c''4 |
+	a'4 e'2. ~ |
+	e'4 e'4 a'4 c''4 |
+	e''2 ~ e''8 f''8 e''4 |
+	d''4. g'8 e''8 d''8 c''8 a'8 |
+	g'4. f'8 e'2 ~ |
+	e'2 d'8 c'8 d'8 c'8 |
+	} \alternative {
+	{
+	d'8 e'8 ~ e'2. ~ |
+	e'2 r2 |
+	}
+	{
+	d'8 e'8 e'2. ~ |
+	}
+	}
+	e'2 r2 |
+	\repeat volta 2 {
+	r4 r8 g'8 bes'8 g'8 bes'8 g'8 |
+	bes'4 g'4 bes'4. c''8 ~ |
+	c''4 r4 r2 |
+	r1 |
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I walk a -- long the cit -- y streets you used to walk a -- long __ with "me;" __ And
+	ev -- "'ry" step I take re -- calls how much __ in love we used __ to be. __ Oh, how can I
+	for -- get you, __ When there is Al -- ways Some -- thing There __ To Re -- mind "Me;"
+	Al -- ways Some -- thing There __ To Re -- mind Me. I was born to love you __ And I will
+	nev -- er be free, You'll al -- ways be a part of me. __ Wo __ _ wo __ _ wo. __ _ wo. __ _
+	_ I'll ne -- ver love an -- oth -- er, ba -- by. __
+}
+{% endif %}

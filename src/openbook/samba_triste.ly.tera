@@ -1,0 +1,122 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Samba triste"
+style = "Jazz"
+composer = "Baden Powell"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "df18afd7-e561-5486-a9bc-2d3041062946"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Baden Powell - Samba triste.mxl.
+	- source revision: http://wikifonia.org/node/18138/revisions/24030/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check the first ending at source measure 13: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	fis2:dim |
+	f2:dim |
+	a2:m |
+	a2:m/g | \myEndLine
+	fis2:dim |
+	f2:dim |
+	e2:m7.5- |
+	a2:7 | \myEndLine
+	d2:m7 |
+	g2:7 |
+	s1*5/16 e8.:7 |
+	a2:m7 | \myEndLine
+	} \alternative {
+	{
+	fis2:dim |
+	s2 |
+	d2:m6 |
+	e2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	s8 fis4.:dim | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	a4:dim gis4:dim |
+	a2:m |
+	a2:m/g | \myEndLine
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key c \major
+
+	\repeat volta 2 {
+	c''16 b'8 a'16 ~ a'8 a'8 ~ |
+	a'8 b'16 c''16 ~ c''16 d''8 e''16 ~ |
+	e''16 dis''8 e''16 ~ e''4 ~ |
+	e''2 |
+	c''16 b'8 a'16 ~ a'4 ~ |
+	a'8 b'16 c''16 ~ c''16 e''8 g''16 ~ |
+	g''16 fis''8 g''16 ~ g''16 fis''8 g''16 ~ |
+	g''4 ~ g''16 a''8 a''16 ~ |
+	a''16 g''8 f''16 ~ f''4 ~ |
+	f''8 e''16 g''16 ~ g''16 f''8 e''16 ~ |
+	e''16 d''8 c''16 ~ c''16 d''8 e''16 ~ |
+	e''4 r4 |
+	} \alternative {
+	{
+	\times 2/3 { c''8 c''8 c''8 } \times 2/3 { c''8 c''8 c''8 } |
+	d''4 ~ d''16 d''8 b'16 ~ |
+	b'16 b'8 ais'8 b'8 e''16 ~ |
+	e''4 e''4 |
+	}
+	{
+	r8 c''8 b'8 a'8 |
+	}
+	}
+	\repeat volta 2 {
+	dis''4 ~ dis''16 d''8 c''16 ~ |
+	\times 2/3 { c''8 a'8 a'8 ~ } a'16 ~ a'8. ~ |
+	a'2 |
+	}
+	\endBar
+}
+{% endif %}

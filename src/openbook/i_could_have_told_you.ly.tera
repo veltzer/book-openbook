@@ -1,0 +1,160 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Could Have Told You"
+style = "Jazz"
+composer = "Arthur Williams (pseudonym of James Van Heusen)"
+poet = "Carl Sigman"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a0501daa-4bf7-5c5f-8086-1e28ae89b178"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Arthur Williams (pseudonym of James Van Heusen), Carl Sigman - I Could Have Told You.mxl.
+	- source revision: http://wikifonia.org/node/4282/revisions/6428/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 34; the archive places successive symbols at the same offset.
+	- check the first ending at source measure 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	c1:7 |
+	ees1:m6 |
+	bes1:maj7 | \myEndLine
+	des1:dim7 |
+	c1:m7 |
+	f1:7 |
+	bes1:maj7 | \myEndLine
+	d2:m7 g2:7 |
+	c1:7 |
+	ees1:m |
+	bes1:maj7 | \myEndLine
+	des1:dim7 |
+	c1:m7 |
+	f1:7 |
+	d1:dim7 | \myEndLine
+	g1:7.9- |
+	c1:m7 |
+	f1:7 |
+	bes1 | \myEndLine
+	g2:m7 b2:dim7 |
+	c1:m |
+	f1:7 |
+	bes1:maj7 | \myEndLine
+	d2:m7 g2:7 |
+	c1:7 |
+	ees1:m |
+	bes1:maj7 | \myEndLine
+	des1:dim7 |
+	c1:m7 |
+	f1:7 |
+	} \alternative {
+	{
+	bes1:maj7 | \myEndLine
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	bes2 c2:m7 | \myEndLineVoltaLast
+	}
+	}
+	bes1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	r4 f'4 g'4 bes'4 |
+	\repeat volta 2 {
+	d''4 c''2 bes'4 |
+	d''4 c''2 bes'4 |
+	\times 2/3 { c''4 c''4 c''4 } \times 2/3 { c''4 a'4 bes'4 } |
+	c''4 bes'2 g'4 |
+	\times 2/3 { bes'4 a'4 g'4 } bes'2 |
+	r8 bes'8 a'8 g'8 f'4 es'4 |
+	d'1 ~ |
+	d'4 f'4 g'4 bes'4 |
+	d''4 c''2 bes'4 |
+	d''4 c''2 bes'4 |
+	\times 2/3 { c''4 c''4 c''4 } \times 2/3 { c''4 a'4 bes'4 } |
+	c''4 bes'2 g'4 |
+	\times 2/3 { bes'4 a'4 g'4 } bes'2 |
+	r8 bes'8 a'8 g'8 f'4 es'4 |
+	f'1 ~ |
+	f'4 as'4 g'4. d'8 |
+	es'2. c'8 d'8 |
+	es'4 f'4 g'4 a'4 |
+	g'4 f'4 bes'2 ~ |
+	bes'4 a'4 g'4. d'8 |
+	es'2. c'8 d'8 |
+	es'4 f'4 g'4 a'4 |
+	g'4 f'4 d''2 ~ |
+	d''4 f'4 g'4 bes'4 |
+	d''4 c''2 bes'4 |
+	d''4 c''2 bes'4 |
+	\times 2/3 { c''4 c''4 c''4 } \times 2/3 { c''4 a'4 bes'4 } |
+	c''4 bes'2 g'4 |
+	\times 2/3 { es''4 d''4 c''4 } es''2 |
+	r8 es''8 d''8 c''8 bes'4 c''4 |
+	} \alternative {
+	{
+	bes'1 ~ |
+	bes'4 f'4 g'4 bes'4 |
+	}
+	{
+	bes'1 ~ |
+	}
+	}
+	bes'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I could have told you she'd hurt you, she'd love you a -- while then de -- sert you, if
+	on -- ly you asked, I could have told you so. I could have saved you some cry -- ing, yes,
+	I could have told you she's ly -- ing, but you were in love and did -- n't want to know. I
+	hear her now as I toss and turn and try to sleep. I hear her now mak -- ing pro -- mis --
+	es she'll nev -- er keep. and so it's o -- ver and done with, she'll find some -- one new
+	to have fun with, thru all of my tears I could have told you so. I could have so.
+}
+{% endif %}

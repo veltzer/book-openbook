@@ -1,0 +1,178 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Darling Lili"
+style = "Jazz"
+composer = "Henry Mancini"
+poet = "Johnny Mercer"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e03f1e1b-b61d-5f4a-932e-d06ce8608982"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Henry Mancini, Johnny Mercer - Darling Lili.mxl.
+	- source revision: http://wikifonia.org/node/6972/revisions/9612/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 16; the archive places successive symbols at the same offset.
+	- check the first ending at source measure 38: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d2:m7 g2:aug |
+	\repeat volta 2 {
+	c1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s2 cis2:dim |
+	d1:m7 | \myEndLine
+	g2:7 a4:aug a4:7 |
+	d1:m7 |
+	s2 g2:7 |
+	c1 | \myEndLine
+	a1:m |
+	d1:9 |
+	a2:m7 d2:9 |
+	d2:m7 g2:7 | \myEndLine
+	d2:m7 g2:aug |
+	c1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	g2:m7 c2:7 |
+	s1 |
+	f1 | \myEndLine
+	fis1:dim |
+	c1 |
+	s2 b4 c4 |
+	f1:m | \myEndLine
+	s1 |
+	c1 |
+	s1 |
+	a1:aug | \myEndLine
+	s1 |
+	d1:m |
+	s1 |
+	d1:m7/g | \myEndLine
+	s1 |
+	} \alternative {
+	{
+	c1 |
+	a1:m |
+	d1:m7 | \myEndLine
+	s2 g2:aug | \myEndLineVoltaNotLast
+	}
+	{
+	c1 | \myEndLineVoltaLast
+	}
+	}
+	f1 |
+	c1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	c''2 \fermata b'2 \fermata |
+	\repeat volta 2 {
+	d''2 c''2 ~ |
+	c''2 e'4 g'4 |
+	c''4 d''2 e''4 |
+	d''4 c''4 g'4 e'4 |
+	d'2 e'2 ~ |
+	e'4 d'4 e'4 g'4 |
+	a'1 ~ |
+	a'2 f'4 e'4 |
+	d'2 f'4 a'4 |
+	c''2 b'2 |
+	r4 e'4 g'4 b'4 |
+	d''2 c''2 |
+	r4 fis'4 a'4 c''4 |
+	e''2 a'2 |
+	d''1 |
+	c''2 b'2 |
+	d''2 c''2 ~ |
+	c''2 e'4 g'4 |
+	c''4 d''2 e''4 |
+	d''4 c''4 g'4 e'4 |
+	d'2 e'2 ~ |
+	e'4 d'4 e'4 g'4 |
+	a'1 ~ |
+	a'2 b'4 c''4 |
+	d''2 c''2 ~ |
+	c''2 b'4 c''4 |
+	e''2 d''2 ~ |
+	d''2 b'4 c''4 |
+	d''2. c''4 |
+	b'2 c''2 |
+	f''1 ~ |
+	f''2 f''4 e''4 |
+	a'2 e''2 |
+	c''2 a'2 |
+	f'2 d''2 ~ |
+	d''2 a'2 |
+	} \alternative {
+	{
+	c''1 ~ |
+	c''1 |
+	r1 |
+	c''2 b'2 |
+	}
+	{
+	c''1 ~ |
+	}
+	}
+	c''1 ~ |
+	c''1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Dar -- ling Li -- li __ is an an -- gel from hea -- ven come to see us __ a lit -- tle
+	while. __ Stage -- door John -- nies wait for her, our boys en -- core "her;" They just
+	a -- dore her style. Dar -- ling -- Li -- li __ does -- n't dream of the hearts she keeps
+	on break -- ing __ with just a smile. __ But you'd bet -- ter __ just for -- get "her;" __
+	Tod -- dle off and let her be, __ Leave that dar -- ling, dar -- ling Li -- li __ to
+	me. __ Dar -- ling
+}
+{% endif %}

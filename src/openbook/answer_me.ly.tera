@@ -1,0 +1,155 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Answer Me"
+style = "Jazz"
+composer = "Gerhard Winkler, Fred Rauch"
+poet = "Carl Sigman"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3fb1dcb5-04df-5fa4-959a-d160b024d186"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Gerhard Winkler, Fred Rauch, Carl Sigman - Answer Me.mxl.
+	- source revision: http://wikifonia.org/node/3214/revisions/4086/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	ees2. |
+	bes2. |
+	aes2. |
+	ees2. | \myEndLine
+	aes2. |
+	ees2. |
+	f4:m7 bes2:7 |
+	ees2. | \myEndLine
+	s2. |
+	bes2. |
+	aes2. |
+	ees2. | \myEndLine
+	aes2. |
+	ees2. |
+	f4:m7 bes2:7 |
+	ees2. | \myEndLine
+	g2.:m |
+	ees2.:7 |
+	g2.:m |
+	s2. | \myEndLine
+	s2. |
+	ees2. |
+	f2.:7 |
+	bes2.:7 | \myEndLine
+	ees2. |
+	bes2. |
+	aes2. |
+	ees2. | \myEndLine
+	aes2. |
+	ees2. |
+	f4:m7 bes2:7 |
+	} \alternative {
+	{
+	ees2. | \myEndLineVoltaNotLast
+	}
+	{
+	ees2. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key es \major
+
+	\repeat volta 2 {
+	g'8. bes'16 bes'2 |
+	c''8. bes'16 bes'2 |
+	bes'8. as'16 as'8 as'8 as'8 bes'8 |
+	as'8. g'16 g'2 |
+	f'8. g'16 as'8 c''8 as'8 f'8 |
+	f'8. es'16 es'4. f'8 |
+	es'8. d'16 d'4. bes8 |
+	g'2 r4 |
+	g'8. bes'16 bes'2 |
+	c''8. bes'16 bes'2 |
+	bes'8. as'16 as'8 g'8 as'8 bes'8 |
+	as'8. g'16 g'2 |
+	f'8. g'16 as'8 c''8 as'8 f'8 |
+	f'8. es'16 es'4. f'8 |
+	es'8. d'16 d'4. bes8 |
+	es'2 r4 |
+	d'8 g'8 bes'8 d''8 bes'8 g'8 |
+	f'4 es'4. f'8 |
+	es'4 d'4. cis'8 |
+	d'2 r4 |
+	d'8 g'8 bes'8 d''8 bes'8 g'8 |
+	f'4 es'4. d'8 |
+	c'8 d'8 es'4 g'4 |
+	f'2 r4 |
+	g'8. bes'16 bes'2 |
+	c''8. bes'16 bes'2 |
+	bes'8. as'16 as'8 g'8 as'8 bes'8 |
+	as'8. g'16 g'2 |
+	f'8. g'16 as'8 c''8 as'8 f'8 |
+	f'8. es'16 es'4. f'8 |
+	es'8. d'16 d'4 f'4 |
+	} \alternative {
+	{
+	es'2 r4 |
+	}
+	{
+	es'2 r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	An -- swer me oh my love just what sin have I been guil -- ty of? tell me how I came to
+	lose your love? please ans -- wer me my love. You were mine yes -- ter -- day I be --
+	lieved that love was here to stay, won't you tell me where I've gone a -- stray please
+	an -- swer me my love. If you're hap -- pi -- er with -- out me I'll try not to care, But
+	if you still think a -- bout me please lis -- ten to my prayer You must know I've been
+	true Won't you say that we can start a -- new In my sorr -- ow now I turn to you please
+	an -- swer me my love. love.
+}
+{% endif %}

@@ -1,0 +1,134 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "How Am I To Know"
+style = "Jazz"
+composer = "Jack King"
+poet = "Dorothy Parker"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6f1e6cdf-ff6b-5a24-a92a-3b91685dcef7"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jack King, Dorothy Parker - How Am I To Know.mxl.
+	- source revision: http://wikifonia.org/node/14349/revisions/19240/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:7 |
+	s1 |
+	ees1:m |
+	s1 | \myEndLine
+	f1:7 |
+	s1 |
+	ees1 |
+	s1 | \myEndLine
+	s1 |
+	c1:7 |
+	s1 |
+	ees1:m | \myEndLine
+	s1 |
+	f1:7 |
+	s1 |
+	bes1 | \myEndLine
+	s1 |
+	g1:7 |
+	s2 ees2:m6 |
+	s1 | \myEndLine
+	f1:7 |
+	s2 ees2 |
+	s1 |
+	c1:7 | \myEndLine
+	s1 |
+	ees1:m |
+	s1 |
+	f1:7 | \myEndLine
+	s1 |
+	bes1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key bes \major
+
+	d''1 ~ |
+	d''2 e'8 g'8 bes'8 d''8 |
+	d''1 ~ |
+	d''2 es'8 ges'8 bes'8 d''8 |
+	d''1 ~ |
+	d''4 d''4 c''4 d''4 |
+	a'1 ~ |
+	a'2 g'2 |
+	\times 2/3 { r4 g''4 g''4 } \times 2/3 { f''4 fes''4 es''4 } |
+	d''1 ~ |
+	d''2 e'8 g'8 bes'8 d''8 |
+	d''1 ~ |
+	d''2 es'8 ges'8 bes'8 d''8 |
+	d''1 ~ |
+	d''4 c''4 d''4 es''4 |
+	f''1 ~ |
+	f''2 bes'8 c''8 d''8 es''8 |
+	f''1 |
+	es''4 d''4 ges'2 ~ |
+	ges'2 f'4 ges'4 |
+	es''1 |
+	d''4 c''4 f'2 ~ |
+	f'1 |
+	d''1 ~ |
+	d''2 e'8 g'8 bes'8 d''8 |
+	d''1 ~ |
+	d''2 es'8 ges'8 bes'8 d''8 |
+	d''2 \times 2/3 { d''4 c''4 d''4 } |
+	c''1 |
+	bes'1 ~ |
+	bes'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Oh, __ how am I to know? __ if it's real -- ly love __ that found it's way __ here. _ _ _
+	_ _ Oh, __ how am I to know? __ will it lin -- ger on __ and leave me then. __ _ _ _ _ I
+	dare not guess __ at this strange hap -- pi -- ness. __ Oh, __ how am I to know? __ can it
+	be that love has come to stay here. __
+}
+{% endif %}

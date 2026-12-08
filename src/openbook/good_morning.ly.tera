@@ -1,0 +1,114 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Good morning"
+style = "Jazz"
+composer = "Nacio Herb Brown"
+poet = "Arthur Freed"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6979f0af-187a-5120-914e-b472bab76771"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Nacio Herb Brown, Arthur Freed - Good morning.mxl.
+	- source revision: http://wikifonia.org/node/2753/revisions/15027/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s4 c2. |
+	s1 |
+	s1 |
+	s4 g2.:7 | \myEndLine
+	s1 |
+	s2 c2 |
+	}
+	f1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	d1 |
+	s1 | \myEndLine
+	g1:7 |
+	c1 |
+	s1 |
+	s1 | \myEndLine
+	s4 g2.:7 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	g'4 e'4 g'4 r4 |
+	g'4 e''4 c''4 r4 |
+	g'4 e''8 d''8 c''8 c''8 g'4 |
+	fis'4 f'4 g'4 r4 |
+	d''4 b'4 g'4 r4 |
+	d''4 r4 c''2 |
+	}
+	c''4 a'4 bes'4 a'4 |
+	c''4 a'4 bes'4 r8 r8 |
+	a'4 c''4 a'8 bes'8 a'4 |
+	c''2 r4 r4 |
+	d''4 b'4 c''4 b'8 r8 |
+	d''4 b'4 c''4 b'8 c''8 |
+	d''4 c''4 b'8 a'8 g'4 |
+	g'4 e'4 g'4 r4 |
+	g'4 e''4 c''4 r4 |
+	g'4 e''4 d''8 c''8 c''8 g'8 |
+	fis'4 f'4 g'2 |
+	d''4 b'4 g'2 |
+	d''2 c''2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Good morn ing good morn -- ing We've danced the whole night through Good morn -- ing Good
+	morn -- ing to you. When the band be -- gan to play, the stars were shin -- ing -- bright
+	now the milk -- mans on his way it too late to say good -- night. -- Good morn -- ing good
+	morn -- ing we danced the whole night through Good morn -- ing good morn -- ing to you.
+}
+{% endif %}

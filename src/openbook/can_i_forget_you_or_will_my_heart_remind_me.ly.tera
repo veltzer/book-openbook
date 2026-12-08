@@ -1,0 +1,157 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Can I Forget You, Or Will My Heart Remind Me?"
+style = "Jazz"
+composer = "Jerome Kern"
+poet = "Oscar Hammerstein II"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1e213a11-14bb-59e1-bbf7-d7e84a75bb61"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jerome Kern, Oscar Hammerstein II - Can I Forget You, Or Will My Heart Remind Me?.mxl.
+	- source revision: http://wikifonia.org/node/3706/revisions/4835/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. f4 |
+	\repeat volta 2 {
+	s2. c4:7 |
+	f2. c4:7 |
+	f2 c2:7 | \myEndLine
+	f2 c2:7 |
+	f2. c4:7 |
+	f2 g2:7 |
+	g1:m7 | \myEndLine
+	c1:7 |
+	f2. c4:7 |
+	f2. c4:7 |
+	f2 c2:7 | \myEndLine
+	f2.:7 bes4 |
+	c2. c4:7 |
+	f2 g4:m7 c4:7 |
+	f1 | \myEndLine
+	s1 |
+	bes2. c4:7 |
+	f1 |
+	g2.:m7 c4:7 | \myEndLine
+	f2 c2:7 |
+	bes1 |
+	f1 |
+	g1:7 | \myEndLine
+	g2.:m7 c4:7 |
+	f2. c4:7 |
+	f2. c4:7 |
+	f2 c2:7 | \myEndLine
+	f2.:7 bes4 |
+	f2. c4:7 |
+	f2 g2:m7 |
+	} \alternative {
+	{
+	f1 | \myEndLine
+	g2:m7 c2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLine
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r2 r4 c'4 |
+	\repeat volta 2 {
+	a'2. g'4 |
+	f'4 c'2 c'4 |
+	c'4 f'4 g'4 bes'4 |
+	a'4 c''4 bes'2 |
+	a'2. g'4 |
+	f'4 g'8 f'8 e'4 f'4 |
+	g'1 ~ |
+	g'2. c'4 |
+	a'2. g'4 |
+	f'4 c'2 c'4 |
+	c'4 f'4 g'4 bes'4 |
+	a'4 c''2 bes'4 |
+	a'2. g'4 |
+	c''4 a'4 f'4 g'4 |
+	f'1 ~ |
+	f'2. r4 |
+	d''2. e''4 |
+	d''2 c''2 |
+	d''2. e''4 |
+	d''2 c''2 |
+	c''2. bes'4 |
+	bes'2 a'2 |
+	a'4 g'8 f'8 g'4 a'4 |
+	c'2. c'4 |
+	a'2. g'4 |
+	f'4 c'2 c'4 |
+	c'4 f'4 g'4 bes'4 |
+	a'4 c''2 bes'4 |
+	a'2. g'4 |
+	c''4 a'4 f'4 g'4 |
+	} \alternative {
+	{
+	f'1 ~ |
+	f'4 r4 r4 c'4 |
+	}
+	{
+	f'1 ~ |
+	f'2 ~ f'4 r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Can I for -- get "you/" or will my heart re -- mind me that once we walked in a moon --
+	lit "dream/" can I for -- get you or will my heart re -- mind me how sweet you make the
+	moon -- light seem will the glo -- ry of your near -- ness fade, as moon -- light fades in
+	a veil of "rain/" can I for -- get you when "ev'" -- ry night re -- minds me how much I
+	want you back a -- gain. Can gain
+}
+{% endif %}

@@ -1,0 +1,142 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Sweet Gingerbread Man"
+style = "Jazz"
+composer = "Alan, Marilyn Bergman,, Michel Legrand"
+poet = "Alan, Marilyn Bergman,, Michel Legrand"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "46a41e46-f319-5cbc-8fe1-b234a33bab5d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Alan & Marilyn Bergman, & Michel Legrand - Sweet Gingerbread Man.mxl.
+	- source revision: http://wikifonia.org/node/20062/revisions/26485/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check source measure 14: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g2 g2/fis |
+	e2:m e2:m/d |
+	c2 a2:7/cis |
+	d2:sus4 d2 | \myEndLine
+	g2 g2/fis |
+	e2:m e2:m/d |
+	c2 a2:7/cis |
+	d2:sus4 d2 | \myEndLine
+	b1:m7 |
+	e1:m7 |
+	b1:m7 |
+	e2:m7 e2:m7/d | \myEndLine
+	c2 g2/b |
+	a2:m7 a2:m7/d |
+	b2:sus4 b2 |
+	b2:sus4 b2 | \myEndLine
+	c2 g2/b |
+	a2:m7 a2:m7/d |
+	g2 a2:m7/d |
+	g1 | \myEndLine
+	}
+	b1:m7 |
+	e1:m7 |
+	c2 f2 |
+	bes1 | \myEndLine
+	s1 |
+	s1 |
+	s2 f2 |
+	d2 a2:m7/d | \myEndLine
+	d2 a2:m7/d |
+	d2 a2:m7/d |
+	d1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	b'4 d''8. b'16 d''8. e''16 d''8. b'16 ~ |
+	b'8. a'16 g'4 r4 r8 g'8 |
+	e'2 r4 r8 g'8 |
+	d'2 r2 |
+	b'4 d''8. b'16 d''4 e''8. d''16 |
+	b'8. a'16 g'4 r4 r8 g'8 |
+	e'2 r4 r8 g'8 |
+	a'2 r2 |
+	r4 d''4 d''8. b'16 d''8. e''16 |
+	e''4 d''4 \times 2/3 { d''8 b'8 d''8 } r4 |
+	r4 d''4 d''8. b'16 d''8. e''16 ~ |
+	e''8. d''16 e''8. d''16 \times 2/3 { b'4 a'4 g'4 } |
+	r4 g'4 g'8. e'16 g'8. d''16 |
+	d''4 g'4 g'8. e'16 g'8. b'16 ~ |
+	b'1 ~ |
+	b'1 |
+	r4 g'4 g'8. e'16 g'8. d''16 ~ |
+	d''4 g'4 g'8. e'16 g'8. g'16 ~ |
+	g'1 ~ |
+	g'2. r4 _\markup{ \bold\tiny {Fine} } |
+	}
+	b'4 b'8. a'16 b'8. d''16 b'8. a'16 |
+	b'4 e'4 \times 2/3 { e'8 d'8 e'8 } r4 |
+	r4 c'4 f'8 e'8 r8 d'8 ~ |
+	d'1 ~ |
+	d'4 d'4 a'8 g'8 r8 f'8 ~ |
+	f'1 |
+	r4 f'4 c''8 bes'8 r8 a'8 ~ |
+	a'1 ~ |
+	a'1 |
+	d''1 ~ _\markup{ \bold\tiny {D.C. al Fine, no repeat} } |
+	d''1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Feel like I'm made out "o'" gin -- ger -- bread, uh, huh, uh, huh, crumd pick -- "in'" lip
+	lick -- "in'" gin -- ger bread, uh, huh, uh, huh. Can't think a -- bout rain -- _ y
+	weath -- er now, I've fi -- nal -- ly got my -- self to -- geth -- er now, fresh out "o'"
+	the pan, _ Sweet Gin -- ger -- bread Man fresh out "o'" the pan sweet gin -- ger -- bread
+	man. I got a feel -- "in'" would -- n't trade for an -- y -- thing, for all the beans, for
+	all the greens, for all the world Oh!
+}
+{% endif %}

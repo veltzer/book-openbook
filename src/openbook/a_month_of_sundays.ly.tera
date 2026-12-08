@@ -1,0 +1,166 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Month Of Sundays"
+style = "Jazz"
+composer = "Robert Emmett Dolan"
+poet = "Johnny Mercer"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d13a8fb8-113f-5074-bc32-25af49d4c978"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Robert Emmett Dolan, Johnny Mercer - A Month Of Sundays.mxl.
+	- source revision: http://www.wikifonia.org/node/2388/revisions/3003/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	g1 |
+	gis1:dim7 |
+	a1:m7 | \myEndLine
+	bes1:dim7 |
+	g1 |
+	e1:m7 |
+	a1:m7 | \myEndLine
+	d1:7 |
+	g1 |
+	gis1:dim7 |
+	a1:m7 | \myEndLine
+	s2 dis2:dim7 |
+	e1:m |
+	a1:7 |
+	a1:m7 | \myEndLine
+	d1:7 |
+	g2. gis4:dim7 |
+	s1 |
+	a1:m7 | \myEndLine
+	bes1:dim7 |
+	g1 |
+	e1:m7 |
+	d1:m7 | \myEndLine
+	g1:7 |
+	c1:maj7 |
+	c1:m |
+	g1 | \myEndLine
+	bes1:dim |
+	a1:m7 |
+	s2 b2:7 |
+	e1:m | \myEndLine
+	a1:9 |
+	g2 g2:aug |
+	a2:m7 d2:7.9- |
+	} \alternative {
+	{
+	g1 | \myEndLine
+	a2:m7 d2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	g1 | \myEndLine
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key g \major
+
+	\partial 4 d'4 |
+	\repeat volta 2 {
+	\time 4/4 d'2. d'4 |
+	d'4 e'2 e'4 |
+	e'2. e'4 |
+	e'4 fis'2 fis'4 |
+	fis'2. fis'4 |
+	fis'4 g'2 e'4 |
+	d''1 ~ |
+	d''2. d''4 |
+	d''2. d''4 |
+	d''4 b'2 c''4 |
+	d''4 e'4 g'4 c''4 |
+	a'2 ~ a'4 b'4 |
+	b'2. b'4 |
+	b'4 g'2 a'4 |
+	b'4 c'4 e'4 a'4 |
+	fis'2. d'4 |
+	d'2. d'4 |
+	d'4 e'2 e'4 |
+	e'2. e'4 |
+	e'4 fis'2 fis'4 |
+	fis'2. fis'4 |
+	fis'4 g'2 e'4 |
+	d''1 ~ |
+	d''2. d''4 |
+	d''2. d''4 |
+	d''4 b'2 c''4 |
+	d''4 b'4 a'4 g'4 |
+	fis'4 dis'2 e'4 |
+	d''4 e'4 g'4 c''4 |
+	a'2 b'2 |
+	g'1 ~ |
+	g'2. g'4 |
+	g'4 g'8 g'8 g'8 g'8 g'8 g'8 |
+	g'4 b'4 ~ b'4 a'4 |
+	} \alternative {
+	{
+	g'1 ~ |
+	g'2 r4 d'4 |
+	}
+	{
+	g'1 ~ |
+	g'2. \fermata r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I'm glad I wait -- ed A Month Of Sun -- days to find some -- bod -- y like you. __ I've
+	seen more day -- breaks turn in -- to lone -- ly nights, __ Those signs of Broad -- way
+	should have that man -- y lights. Have you tried wait -- ing A Month Of Sun -- days for
+	just one dream to come true? __ I'll have to own up, That if you had -- n't shown up,
+	There'd on -- ly be one thing to do, __ I'd wait for a mil -- lion months of Sun --
+	days __ for you. __ I'm you.
+}
+{% endif %}

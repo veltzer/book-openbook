@@ -1,0 +1,157 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Something To Remember You By"
+style = "Jazz"
+composer = "Arthur Schwartz"
+poet = "Howard Dietz"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "7d58cb54-86f5-547e-89c5-c9dac116e071"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Arthur Schwartz, Howard Dietz - Something To Remember You By.mxl.
+	- source revision: http://wikifonia.org/node/4134/revisions/5484/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 4, 8, 12, 18, 23, 28, 32, 33; the archive places successive symbols at the same offset.
+	- check the first ending at source measure 31: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f2 c4:7 c4:7sus4 |
+	f2. f4:dim |
+	g2:m7 f4:dim c4:7 |
+	g2:m7 c2:7 | \myEndLine
+	f2. f4:7 |
+	g2:m7 c2:7 |
+	f1 |
+	g2:m7 c2:7 | \myEndLine
+	f2 c4:7 c4:7sus4 |
+	f2. f4:dim |
+	g2:m7 f4:dim c4:7 |
+	g2:m7 c2:7 | \myEndLine
+	f2. f4:7 |
+	g2:m7 c2:7 |
+	f1 |
+	s2 c4:aug f4 | \myEndLine
+	g2:m7 c2:7 |
+	g4:m7 c4:7 c4:dim c4:7 |
+	bes2:m f2 |
+	s2 c4:aug f4 | \myEndLine
+	d2:m e2:7 |
+	d2:m6 e2:7 |
+	a2:m e2 |
+	g2.:m7 c4:7 | \myEndLine
+	f2 c4:7 c4:7sus4 |
+	f2. f4:dim |
+	g2:m7 f4:dim c4:7 |
+	g2:m7 c2:7 | \myEndLine
+	f2. f4:7 |
+	c4:7 g2:m7 c4:7 |
+	} \alternative {
+	{
+	f2. f4:dim |
+	g2:m7 c2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f2 c2:7/f | \myEndLineVoltaLast
+	}
+	}
+	f1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key f \major
+
+	\repeat volta 2 {
+	r4 c''4 c''4 c''4 |
+	c''4 a'4 f'4 d'4 |
+	bes'4 g'4 e'4 c'4 ~ |
+	c'1 |
+	r4 c''4 c''4 c''4 |
+	d''4 bes'4 g'4 e'4 |
+	f'1 |
+	g'1 |
+	r4 c''4 c''4 c''4 |
+	c''4 a'4 f'4 d'4 |
+	bes'4 g'4 e'4 c'4 ~ |
+	c'1 |
+	r4 c''4 c''4 c''4 |
+	d''4 bes'4 g'4 e'4 |
+	f'1 ~ |
+	f'2 e'4 f'4 |
+	a'4. g'8 g'2 ~ |
+	g'2 fis'4 g'4 |
+	bes'4. a'8 a'2 ~ |
+	a'2 gis'4 a'4 |
+	c''4. b'8 b'2 ~ |
+	b'2 c''4 d''4 |
+	e''1 |
+	d''8 d''4 bes'8 g'4 c''4 |
+	r4 c''4 c''4 c''4 |
+	c''4 a'4 f'4 d'4 |
+	bes'4 g'4 e'4 c'4 ~ |
+	c'1 |
+	r4 c''4 c''4 c''4 |
+	e''4 d''4 bes'4 g'4 |
+	} \alternative {
+	{
+	f'2. r4 |
+	R1 |
+	}
+	{
+	f'1 ~ |
+	}
+	}
+	f'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Oh, give me some -- thing to re -- mem -- ber you by, when you are far a -- way from me
+	dear. Some lit -- tle some -- thing, mean -- ing love can -- not die, No mat -- ter where
+	you chance to be. Though I'll pray for you, night and day for "you;" it will see me
+	through like a charm, till you're re -- turn -- ing. So give me some -- thing to re --
+	mem -- ber you by, when you are far a -- way from me. me.
+}
+{% endif %}

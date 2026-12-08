@@ -1,0 +1,211 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Most Beautiful Girl in the World"
+style = "Jazz"
+composer = "Richard Rodgers"
+poet = "Lorenz Hart"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1e34a0cc-a7e2-5f8b-8275-d3ac3d508590"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Richard Rodgers, Lorenz Hart - The Most Beautiful Girl in the World.mxl.
+	- source revision: http://wikifonia.org/node/11808/revisions/15844/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	\repeat volta 2 {
+	f2.:maj7 |
+	s2. |
+	e2./f | \myEndLine
+	s2. |
+	f2:maj7 e4/f |
+	s2. |
+	f2.:maj7 | \myEndLine
+	e2./f |
+	g2.:m7 |
+	c2.:7 |
+	s2. | \myEndLine
+	} \alternative {
+	{
+	s2. |
+	a2.:m7 |
+	aes2.:maj7 |
+	g2.:m7 | \myEndLine
+	c2.:11 | \myEndLineVoltaNotLast
+	}
+	{
+	c2.:7 |
+	s2. |
+	a2.:m7.5- |
+	s2. | \myEndLine
+	d2.:7 | \myEndLineVoltaLast
+	}
+	}
+	d2.:m9 |
+	g2.:13.9- |
+	c2.:6 | \myEndLine
+	c2.:maj7 |
+	d2.:m9 |
+	g2.:13.9- |
+	c2.:6 | \myEndLine
+	c2.:maj7 |
+	a2.:m7 |
+	d2.:7 |
+	d2.:m7 | \myEndLine
+	g2.:7 |
+	ees2.:9 |
+	d2.:9 |
+	des2.:9 | \myEndLine
+	c2.:9 |
+	f2.:maj7 |
+	s2. |
+	e2./f | \myEndLine
+	s2. |
+	f2.:maj7 |
+	e2./f |
+	f2.:maj7 | \myEndLine
+	e2./f |
+	g2.:m7 |
+	c2.:7 |
+	s2. | \myEndLine
+	s2. |
+	a2.:m7.5- |
+	s2. |
+	d2.:7sus4 | \myEndLine
+	d2.:9 |
+	g2.:m7 |
+	gis2.:dim |
+	f2.:6/a | \myEndLine
+	bes2.:9 |
+	f2.:6 |
+	des2.:9 |
+	f2.:6 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key f \major
+
+	r4 c'4 \fermata d'4 \fermata |
+	\repeat volta 2 {
+	e'4 c'4 d'4 |
+	e'4 c'4 d'4 |
+	e'2. ~ |
+	e'4 g'4. f'8 |
+	e'4 r4 e'4 ~ |
+	e'4 g'4. f'8 |
+	e'4 r4 e'4 ~ |
+	e'4 f'4. d'8 |
+	c'4 r4 c'4 ~ |
+	c'4 c'4 d'4 |
+	e'4 f'4 g'4 |
+	} \alternative {
+	{
+	g'4 a'4 g'4 |
+	c''2. ~ |
+	c''2. ~ |
+	c''2. ~ |
+	c''4 c'4 d'4 |
+	}
+	{
+	g'4 a'4 bes'4 |
+	c''4 d''4 c''4 |
+	es''2. ~ |
+	es''2. ~ |
+	es''2. |
+	}
+	}
+	e''2 e''4 ~ |
+	e''4 e''4. e''8 |
+	c''2. ~ |
+	c''2. |
+	e''2 e''4 ~ |
+	e''4 e''4. e''8 |
+	c''2. ~ |
+	c''2. |
+	d''2 d''4 ~ |
+	d''4 d''4. d''8 |
+	g'2. ~ |
+	g'4 g'4 a'4 |
+	bes'4 c''4 bes'4 |
+	c''4 bes'4 c''4 |
+	g'2. |
+	g'4 c'4 d'4 |
+	e'4 c'4 d'4 |
+	e'4 c'4 d'4 |
+	e'2. ~ |
+	e'4 g'4. f'8 |
+	e'4 r4 e'4 ~ |
+	e'4 g'4. f'8 |
+	e'4 r4 e'4 ~ |
+	e'4 f'4. d'8 |
+	c'4 r4 c'4 ~ |
+	c'4 c'4 d'4 |
+	e'4 f'4 g'4 |
+	g'4 a'4 g'4 |
+	c''4 d''4 c''4 |
+	es''2. ~ |
+	es''2. ~ |
+	es''4 d''4 e''4 |
+	f''2 d''4 |
+	f''2 d''4 |
+	f''4 d''4 e''4 |
+	f''4 d''4 e''4 |
+	f''2. ~ |
+	f''2. ~ |
+	f''4 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	The most beau -- ti -- ful girl in the world picks my ties out, eats my can -- dy drinks
+	my bran -- dy The most beau -- ti -- ful girl in the world. The most lieve it's a won --
+	der -- ful world. so -- cial, not a bit. Nat -- "'ral" kind of wit. She'd shine an -- y
+	where and she has -- n't got plat -- i -- num hair. _ The most beau -- ti -- ful house in
+	the world. has a mort -- gage. What do I care? It's good -- bye care when my slip -- pers
+	are next to the ones that be -- long to the one and on -- ly beau -- ti -- ful girl in the
+	world.
+}
+{% endif %}

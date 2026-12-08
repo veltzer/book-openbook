@@ -1,0 +1,138 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Only five minutes more"
+style = "Jazz"
+composer = "Jule  Styne"
+poet = "Sammy Cahn"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "db77e08b-328a-5e85-9edd-31a7dbc142e7"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jule  Styne, Sammy Cahn - Only five minutes more.mxl.
+	- source revision: http://wikifonia.org/node/2559/revisions/29093/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check source measure 28: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+	- check source measure 29: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+	- check source measure 30: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	c1 |
+	s2 e2:7 |
+	f2 a2 | \myEndLine
+	d2:m d2:7 |
+	s4 d1*9/16:m g8.:7 |
+	s2 c2 |
+	s1 | \myEndLine
+	s1 |
+	s2 e2:7 |
+	f2 a2:7 |
+	d1*9/16:m d1*5/16:7 g8:7 | \myEndLine
+	d2.:m g4:7 |
+	s1 |
+	c1 |
+	f1 | \myEndLine
+	f1:m |
+	c2. c4 |
+	g2:7 c2:7 |
+	f1 | \myEndLine
+	c2 e4:7 a4:m |
+	d2.:7 g4:7 |
+	s1 |
+	s4 c2. | \myEndLine
+	s2 e2:7 |
+	f2 a8 a4.:7 |
+	d2:m d2:7 |
+	d2..:m7 g8:7 | \myEndLine
+	s4 g8 g4:7 c4. |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r4 c'4 r8 e'8 r8 r8 |
+	g'2 c'4 e'4 |
+	g'2 c''4 b'4 |
+	a'2 f'4 e'4 |
+	d'2 d''8 c''4 b'8 ~ |
+	b'8 r8 c''8 r8 a'8 r8 g'16 r16 r8 |
+	a'8 r8 f'4 e'8 r8 r4 |
+	c'4 r4 e'4 r4 |
+	g'2 c'4 e'4 |
+	g'2 c''4 b'4 |
+	a'2 f'4 e'4 |
+	d'2 r16 d''4 c''16 b'8 |
+	c''8 r8 a'4 g'4 r4 |
+	a'8 r8 b'4 c''2 ~ |
+	c''1 |
+	e''4 c''4 d''4 c''4 |
+	e''4 c''4 d''4 c''4 |
+	e''4 c''4 a'4 g'4 ~ |
+	g'4 r4 r2 |
+	a'4 c''4 c''4 a'4 |
+	g'4 a'4 b'4 c''4 |
+	d''4 c''4 a'4 g'4 ~ |
+	g'4 r4 c'4 e'4 |
+	r4 g'2 c'8 e'8 |
+	g'2 c''4 b'4 |
+	a'2 f'8 r8 e'8 r8 |
+	d'2 d''8 c''4 b'8 |
+	c''8 a'4 g'2 r8 |
+	g'4 a'8 b'4 c''8 r8 r8 |
+	c''2 r2 |
+	R1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	_ me five min -- utes more, On -- ly five min -- utes more, let me stay, let me stay, in
+	your arms Here am I beg -- ging for on -- ly five min -- utes more, on -- ly five min --
+	utes more, of your _ All week long I dreamed a -- bout our Sat -- ur -- day date, Don't
+	you know that Sun -- day morn -- ing you can sleep late? Give me five min -- utes more,
+	on -- ly five min -- utes more, Let me stay, let me stay _ In your arms.
+}
+{% endif %}

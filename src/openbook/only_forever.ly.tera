@@ -1,0 +1,132 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Only Forever"
+style = "Jazz"
+composer = "James V. Monaco"
+poet = "Johnny Burke"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "54a9c893-4721-55a9-8081-7ba2a3878c2a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/James V. Monaco, Johnny Burke - Only Forever.mxl.
+	- source revision: http://wikifonia.org/node/7856/revisions/10799/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check source measure 24: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+	- check source measure 25: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	g1 |
+	s1 |
+	a1:m | \myEndLine
+	s2 a2:m7 |
+	a1:7 |
+	s2 d2:7 |
+	g1 | \myEndLine
+	s1 |
+	}
+	g1 |
+	f1 |
+	c1 | \myEndLine
+	s1 |
+	b1:7 |
+	s2 b2:m |
+	a1:7 | \myEndLine
+	s1 |
+	a1:m7 |
+	s1 |
+	g1 | \myEndLine
+	s1 |
+	a1:m |
+	s2 a2:m7 |
+	a1:7 | \myEndLine
+	s2 d2:7 |
+	g1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r2 fis'8 a'8 \times 2/3 { g'8 b8 d'8 } |
+	\repeat volta 2 {
+	g'4 g'2. ~ |
+	g'4 gis'8 b'8 a'4 c'8 e'8 |
+	a'1 ~ |
+	a'2 c''4 b'8 a'8 |
+	es'4 es'2. |
+	e'4 es'4 d'4 fis'8 a'8 |
+	g'1 ~ |
+	g'4 fis'8 a'8 g'4 b8 d'8 |
+	}
+	g'1 ~ |
+	g'4 c''4 c''4 e'8 g'8 |
+	c''4 c''2. |
+	r4 c''8 b'8 c''4 d''8 c''8 |
+	b'4 b'2. |
+	r4 b'4 b'4 fis'8 b'8 |
+	fis'4 fis'2. ~ |
+	fis'2 fis'4 a'8 fis'8 |
+	e'4 e'2. ~ |
+	e'4 fis'8 a'8 g'4 b8 d'8 |
+	g'4 g'2. ~ |
+	g'4 gis'8 b'8 a'4 c'8 e'8 |
+	a'1 ~ |
+	a'2 c''4 b'8 a'8 |
+	es'4 es'2. |
+	e'4 es'4 d'4 fis'8 a'8 |
+	g'1 ~ |
+	g'2 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Do I want to be with you as the years come and go? on -- ly for ev -- er _ If you care to
+	know would I grant all your ask how long would it take me to be near if you beck -- oned?
+	off hand I would fig -- ure less than a sec -- ond do you think I'll re -- mem -- ber how
+	you looked when you smiled? on -- ly for ev -- er _ that's put -- ting it mild.
+}
+{% endif %}

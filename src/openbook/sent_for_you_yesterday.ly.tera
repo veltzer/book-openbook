@@ -1,0 +1,124 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Sent For You Yesterday"
+style = "Jazz"
+composer = "Count Basie"
+poet = "Ed Durham, Jimmy Rushing"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b8c6b0bc-d0a5-50c7-99f2-8ab7bbde9531"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Count Basie, Ed Durham, Jimmy Rushing - Sent For You Yesterday.mxl.
+	- source revision: http://wikifonia.org/node/4625/revisions/6285/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 12; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	g2 g2:7 |
+	c1:7 |
+	g1 | \myEndLine
+	g1:7 |
+	c1:7 |
+	s1 |
+	g1 | \myEndLine
+	s1 |
+	d2:7 a2:m7 |
+	d1:7 |
+	g4 g4:9 c4 c4:m | \myEndLine
+	g2 d2:13 |
+	s2 g2:7 |
+	c2.:7 d4:7 |
+	g1 | \myEndLine
+	g1:7 |
+	c1:7 |
+	s1 |
+	g1 | \myEndLine
+	s1 |
+	a1:m7 |
+	s2 d8:11 g4.:dim/d |
+	g1:6 | \myEndLine
+	d2:13.9- g2:6 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key g \major
+
+	r2 r8 d''4 b'8 |
+	d''4 c''4 b'8 g'4 des''8 ~ |
+	des''8 c''4. bes'4 g'8 d'8 ~ |
+	d'1 ~ |
+	d'2 r8 d''4 g'8 |
+	d''4 c''8 bes'8 ~ bes'8 g'4 d''8 ~ |
+	d''8 c''4. bes'4 g'8 d'8 ~ |
+	d'1 ~ |
+	d'2 r8 e'4 g'8 |
+	bes'4 a'8 g'8 ~ g'8 d'8 e'8 g'8 |
+	bes'8. bes'16 a'8 g'8 ~ g'8 g'4 g'8 ~ |
+	g'1 ~ |
+	g'4 r4 r8 b'8 b'8 g'8 |
+	b'4 g'8 d'8 ~ d'4. g'8 |
+	bes'8 a'4 g'8 ~ g'4 f'8 d'8 ~ |
+	d'1 ~ |
+	d'2 r8. b'16 b'8. g'16 |
+	bes'4 g'8 e'8 ~ e'4. g'8 |
+	bes'4 a'8 g'8 ~ g'4 g'8 e'8 ~ |
+	e'8 d'4. ~ d'2 ~ |
+	d'2 r8 b'4 g'8 |
+	b'4 b'4 g'8 g'4 g'8 |
+	b'4 b'4 g'8 g'4 g'8 ~ |
+	g'1 ~ |
+	g'4 r4 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Don't the moon look lone -- some shin -- "nin'" through the trees? __ Don't the moon look
+	lone -- some shin -- "nin'" through the trees? __ Don't your house look lone -- some when
+	your ba -- by packs up __ to leave? __ Sent for you yes -- ter -- day __ and here you
+	come __ to -- day, __ Sent for you yes -- ter -- day __ and here you come __ to -- day, __
+	_ you can't love me ba -- by and treat me that -- a -- way. __
+}
+{% endif %}

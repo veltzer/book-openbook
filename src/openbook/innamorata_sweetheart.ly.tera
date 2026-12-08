@@ -1,0 +1,147 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Innamorata (Sweetheart)"
+style = "Jazz"
+composer = "Harry Warren"
+poet = "Jack Brooks"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "5bfa79c1-a258-5806-b27e-46145ddb0969"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Harry Warren, Jack Brooks - Innamorata (Sweetheart).mxl.
+	- source revision: http://wikifonia.org/node/8712/revisions/12030/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 16, 33; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	bes2. |
+	d2.:m7 |
+	ees2. |
+	s2. | \myEndLine
+	f2.:7 |
+	c2:m7 f4:7 |
+	bes2. |
+	s2. | \myEndLine
+	bes2./d |
+	des2.:dim7 |
+	c2.:m7 |
+	f2.:7 | \myEndLine
+	s2. |
+	f2.:aug |
+	bes2. |
+	c4.:m7 f4.:7 | \myEndLine
+	bes2. |
+	d2.:m7 |
+	ees2. |
+	c2.:m7 | \myEndLine
+	f2.:7 |
+	c2:m7 f4:7 |
+	bes2. |
+	s2. | \myEndLine
+	d2.:m7.5- |
+	g2.:7 |
+	c2:m c4:m7 |
+	s2 ges4:7 | \myEndLine
+	bes2/f g4:m |
+	c2:m9 f4:9 |
+	bes2. |
+	c2.:m7 | \myEndLine
+	}
+	bes4. ees4./bes |
+	bes2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key bes \major
+
+	\repeat volta 2 {
+	d''4. d''8 d''8 d''8 |
+	c''4. a'8 c''8 a'8 |
+	a'8 g'4. ~ g'4 ~ |
+	g'2. |
+	c''4. c''8 c''8 c''8 |
+	bes'4. a'8 c''8 a'8 |
+	a'8 f'4. ~ f'4 ~ |
+	f'2. |
+	bes'4. g'8 bes'8 g'8 |
+	bes'2 g'4 |
+	es'2. ~ |
+	es'2. |
+	a'4. f'8 a'8 f'8 |
+	a'2 f'4 |
+	d'2. ~ |
+	d'2. |
+	d''4. d''8 d''8 d''8 |
+	c''4. a'8 c''8 a'8 |
+	a'8 g'4. ~ g'4 ~ |
+	g'2. |
+	c''4. c''8 c''8 c''8 |
+	bes'4. a'8 c''8 a'8 |
+	a'8 f'4. ~ f'4 ~ |
+	f'2. |
+	as'4. as'8 as'8 as'8 |
+	g'4. d'8 d'8 f'8 |
+	f'8 es'8 es'8 g'8 g'8 bes'8 |
+	bes'8 c''8 c''8 bes'8 c''8 cis''8 |
+	d''4. d''8 d''8 d''8 |
+	d''4 bes'4 c''4 |
+	bes'2. ~ |
+	bes'4 r2 |
+	}
+	bes'2. ~ |
+	bes'4 \fermata r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	If our lips should meet, In -- nam -- o -- ra -- ta, __ kiss me, kiss me sweet In --
+	nam -- o ra -- ta. __ Hold me close and say you're mine, __ with a love as warm as
+	wine. __ I'm at Heav -- en's door, In -- nam -- o -- ra -- ta. __ Want you more and more,
+	In -- nam -- o -- ra -- ta. __ You're a sym -- pho -- ny, a ver -- y beau -- ti -- ful
+	so -- na -- ta, my In -- nam -- o -- ra -- ta, say that you're my sweet -- heart, my
+	love. __ love. __
+}
+{% endif %}

@@ -1,0 +1,153 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Married An Angel"
+style = "Jazz"
+composer = "Richard Rodgers"
+poet = "Lorenz Hart"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "8df32c81-b572-57a2-8659-0a77ef8d8071"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Richard Rodgers, Lorenz Hart - I Married An Angel.mxl.
+	- source revision: http://wikifonia.org/node/19880/revisions/26234/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f2 c2:7 |
+	f2 d2:m |
+	g2:m7 c2:7 |
+	f2 d2:m | \myEndLine
+	g2:m7 c2:7 |
+	f2 d2:7 |
+	g2.:m7 c4:7 |
+	f1 | \myEndLine
+	f2 c2:7 |
+	f2 d2:m |
+	g2:m7 c2:7 |
+	f2 d2:m | \myEndLine
+	g2:m7 c2:7 |
+	f2 d2:7 |
+	g2.:m7 c4:7 |
+	f1 | \myEndLine
+	d2.:m7 g4:7 |
+	c1 |
+	d2.:m7 g4:7 |
+	c1 | \myEndLine
+	c2.:m7 f4:7 |
+	bes1 |
+	f2 g2:9 |
+	c2:7 c2:7.9- | \myEndLine
+	f2 c2:7 |
+	f2 d2:m |
+	g2:m7 c2:7 |
+	f2 d2:m | \myEndLine
+	g2:m7 c2:7 |
+	f2 d2:7 |
+	g2.:m7 c4:7 |
+	} \alternative {
+	{
+	f2. c4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key f \major
+
+	\repeat volta 2 {
+	a'2 bes'2 |
+	c''1 |
+	r4 d''4 d''8. c''16 bes'4 |
+	c''4 c''2. |
+	r4 bes'4 bes'8. a'16 g'4 |
+	a'4 a'4 d''2 |
+	d'4 e'4 f'4 g'4 |
+	a'1 |
+	a'2 bes'2 |
+	c''1 |
+	r4 d''4 d''8. c''16 bes'4 |
+	c''4 c''2. |
+	r4 bes'4 bes'8. a'16 g'4 |
+	a'4 a'4 d''2 |
+	d'4 e'4 f'4 g'4 |
+	f'1 |
+	r4 a'8. b'16 c''4 d''4 |
+	d''4 g'2. |
+	r4 a'8. b'16 c''4 d''4 |
+	g'1 |
+	r4 g'8. a'16 bes'4 c''4 |
+	c''4 f'2 g'4 |
+	a'4 a'4 d''4 d''4 |
+	e'2 bes'2 |
+	a'2 bes'2 |
+	c''1 |
+	r4 d''4 d''8. c''16 bes'4 |
+	c''4 c''2. |
+	r4 bes'4 bes'8. a'16 g'4 |
+	a'4 a'4 d''2 |
+	d'4 e'4 f'4 g'4 |
+	} \alternative {
+	{
+	f'2 r2 |
+	}
+	{
+	f'2 ~ f'4 r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Have you heard I mar -- ried an an -- gel, I'm sure that the change will be aw -- f'lly
+	good for me. Have you heard, An an -- gel I mar -- ried, To heav -- en she's car -- ried
+	this fel -- low with a kiss. She is sweet and gen -- tle, So it is -- n't strange, When
+	I'm sen -- ti -- men -- tal, She loves me like an an -- gel. Now you've heard, I mar --
+	ried an an -- gel, This beau -- ti -- ful change "'ll" be aw -- f'lly good for me. me. __
+}
+{% endif %}

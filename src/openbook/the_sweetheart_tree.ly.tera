@@ -1,0 +1,140 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Sweetheart Tree"
+style = "Jazz"
+composer = "Henry Mancini"
+poet = "Johnny Mercer"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "65313192-8b66-58e8-b9aa-45fb954563cf"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Henry Mancini, Johnny Mercer - The Sweetheart Tree.mxl.
+	- source revision: http://wikifonia.org/node/9609/revisions/13117/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 32; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	f2. |
+	a2.:m |
+	bes2. | \myEndLine
+	g2.:m7 |
+	f2. |
+	a2.:m |
+	bes2. | \myEndLine
+	c2:7 cis4:dim |
+	d2.:m |
+	a2.:m |
+	bes2. | \myEndLine
+	f2. |
+	d2.:m7 |
+	g2.:7 |
+	g2.:m7 | \myEndLine
+	s2. |
+	f2. |
+	a2.:m |
+	bes2. | \myEndLine
+	g2.:m |
+	f2. |
+	f2.:7 |
+	bes2. | \myEndLine
+	b2.:dim |
+	f2. |
+	c2:m7 f4:7 |
+	bes2. | \myEndLine
+	b2.:dim |
+	f2. |
+	g2:m7/c c4:7 |
+	f4. bes4. | \myEndLine
+	f2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key f \major
+
+	r2 c'4 |
+	f'2 g'8 a'8 |
+	c''2 d''8 c''8 |
+	a'4 f'2 ~ |
+	f'2 c'4 |
+	f'2 g'8 a'8 |
+	c''2 d''8 c''8 |
+	g'2. ~ |
+	g'2 a'8 g'8 |
+	f'2 d''4 |
+	c''2 a'8 g'8 |
+	f'2 d''4 |
+	c''2 a'8 g'8 |
+	f'4 d'4 e'4 |
+	f'2 a'4 |
+	g'2. ~ |
+	g'2 c'4 |
+	f'2 g'8 a'8 |
+	c''2 d''8 c''8 |
+	a'4 f'2 ~ |
+	f'2 c'4 |
+	f'2 g'8 a'8 |
+	c''2 f'4 |
+	d''2. ~ |
+	d''2 d''4 |
+	d''4 c''4. a'8 |
+	g'2 a'4 |
+	c''4 bes'4 f'4 |
+	d'2 g'8 f'8 |
+	c'4 f'4 a'4 |
+	c''2 g'8 a'8 |
+	f'2. ~ |
+	f'2. |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	They say there's a tree in the for -- est, __ A tree that will give you a "sign;" __ Come
+	a -- long with me, to the sweet -- heart tree, Come and carve your name next to mine. __
+	They say if you kiss the right sweet -- heart, __ The one you've been wait -- ing
+	"for;" __ Big blos -- soms of white will burst in -- to sight And your love will be true
+	ev -- er -- more.
+}
+{% endif %}

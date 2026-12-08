@@ -1,0 +1,163 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Deep In A Dream"
+style = "Jazz"
+composer = "Jimmy van Heusen"
+poet = "Eddie DeLange"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c67e41ed-2816-50e8-b364-ce6fe1e776c5"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jimmy van Heusen, Eddie DeLange - Deep In A Dream.mxl.
+	- source revision: http://wikifonia.org/node/12505/revisions/16879/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 9, 31; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	c2 c2:aug |
+	c2:6 c2:7 |
+	f2 f2:aug | \myEndLine
+	f2:6 f2:7 |
+	bes4 bes4:aug bes4:6 a4:7 |
+	d2:m d4:dim bes4:7 |
+	a2:m d2:7 | \myEndLine
+	g4.:7 f4.:m7 g4:7 |
+	c2 c2:aug |
+	c2:6 c2:7 |
+	f2 f2:aug | \myEndLine
+	f2:6 f2:7 |
+	bes4 bes4:aug b4:6 a4:7 |
+	d2:m d4:dim bes4:7 |
+	a2:m d4:7 des4:7 | \myEndLine
+	c1 |
+	aes2. e4:7 |
+	bes2:m7 ees2:7 |
+	aes2 aes2:dim | \myEndLine
+	bes2:m7 ees2:7 |
+	aes2. e4:7 |
+	bes2:m7 ees2:7 |
+	ees2:6 f2:m7 | \myEndLine
+	d2.:m7 g4:7 |
+	c2 c2:aug |
+	c2:6 c2:7 |
+	f2 f2:aug | \myEndLine
+	f2:6 f2:7 |
+	bes4 bes4:aug bes4:6 a4:7 |
+	d2:m d4:dim bes4:7 |
+	} \alternative {
+	{
+	a2:m d4:7 des4:7 | \myEndLine
+	c2 c4:dim g4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	a2:m d4:7 des4:7 | \myEndLine
+	c1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key c \major
+
+	r2 r4. g'8 |
+	\repeat volta 2 {
+	e'8 e'8 e'8 e'8 ~ \times 2/3 { e'4 d'4 c'4 } |
+	e'8 f'8 g'8 e'8 ~ e'4. c'8 |
+	a'8 a'8 a'8 a'8 ~ \times 2/3 { a'4 g'4 f'4 } |
+	a'8 bes'8 c''8 a'8 ~ a'4. f'8 |
+	d''8 d''8 d''8 bes'8 ~ bes'4 a'8 g'8 |
+	f'8 f'8 f'8 d'8 ~ d'4 c'8 d'8 |
+	\times 2/3 { e'4 e'4 e'4 } a'4. e'8 |
+	d'2. r8 g'8 |
+	e'8 e'8 e'8 e'8 ~ \times 2/3 { e'4 d'4 c'4 } |
+	e'8 f'8 g'8 e'8 ~ e'4. c'8 |
+	a'8 a'8 a'8 a'8 ~ \times 2/3 { a'4 g'4 f'4 } |
+	a'8 bes'8 c''8 a'8 ~ a'4. f'8 |
+	d''8 d''8 d''8 bes'8 ~ bes'4 a'8 g'8 |
+	f'8 f'8 f'8 d'8 ~ d'4 c'8 d'8 |
+	\times 2/3 { e'4 e'4 e'4 } a'4 b8 c'8 ~ |
+	c'2 r8 c'8 c'8 c'8 |
+	es'8 es'8 ~ es'2 e'4 |
+	\times 2/3 { f'4 g'4 as'4 } \times 2/3 { bes'4 c''4 des''4 } |
+	\times 2/3 { es''4 d''4 bes'4 } \times 2/3 { as'4 g'4 f'4 } |
+	es'2 r8 c'8 c'8 c'8 |
+	es'8 es'8 ~ es'2 e'4 |
+	\times 2/3 { f'4 g'4 as'4 } \times 2/3 { bes'4 c''4 des''4 } |
+	\times 2/3 { es''4 c''4 as'4 } \times 2/3 { es''4 c''4 as'4 } |
+	g'2. r8 g'8 |
+	e'8 e'8 e'8 e'8 ~ \times 2/3 { e'4 d'4 c'4 } |
+	e'8 f'8 g'8 e'8 ~ e'4. c'8 |
+	a'8 a'8 a'8 a'8 ~ \times 2/3 { a'4 g'4 f'4 } |
+	a'8 bes'8 c''8 a'8 ~ a'4. f'8 |
+	d''8 d''8 d''8 bes'8 ~ bes'4 a'8 g'8 |
+	f'8 f'8 f'8 d'8 ~ d'2 |
+	} \alternative {
+	{
+	\times 2/3 { e'4 e'4 e'4 } a'4 b8 c'8 ~ |
+	c'2 r4 r8 g'8 |
+	}
+	{
+	\times 2/3 { e'4 e'4 e'4 } a'4 b'8 c''8 ~ |
+	c''2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I dim all the lights __ and I sink in my chair, __ The smoke from my cig -- a -- rette
+	climbs through the air __ The walls of my room __ fade a -- way in the blue __ and I'm
+	deep in a dream of you. the smoke makes a stair -- way for you to de -- scend, __ you come
+	to my arms, __ may this bliss nev -- er end, __ For we love a -- new __ just as we used to
+	do, __ When I'm deep in a dream of you. __ Then from the ceil -- ing __ sweet mu -- sic
+	comes steal -- ing, we glide through a lov -- ers re -- "frain;" You're so ap -- peal --
+	ing __ that I'm soon re -- veal -- ing my love for you o -- ver a -- gain. My cig -- a --
+	rette burns __ me, I wake with a start, __ my hand is -- n't hurt __ but there's pain in
+	my heart. __ A -- wake or a -- sleep __ ev -- "'ry" mem -- "'ry" I'll keep __ deep in a
+	dream of you. __ I deep in a dream of you. __
+}
+{% endif %}

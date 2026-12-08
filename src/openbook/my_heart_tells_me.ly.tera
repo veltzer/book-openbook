@@ -1,0 +1,165 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "My Heart Tells Me"
+style = "Jazz"
+composer = "Harry Warren"
+poet = "Mack Gordon"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "351579a1-9226-59f8-9204-2b33c22cdccf"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Harry Warren, Mack Gordon - My Heart Tells Me.mxl.
+	- source revision: http://wikifonia.org/node/20303/revisions/26832/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c2 e2:m |
+	c2 g2:dim |
+	d1:m |
+	s2 d2:m7 | \myEndLine
+	g2:7 bes2:m |
+	d2:m7 g2:7 |
+	f2 c2 |
+	s2 g2:7 | \myEndLine
+	c1 |
+	c1:aug |
+	f1 |
+	g1:7 | \myEndLine
+	a1:m |
+	s2 d2:9 |
+	d1:m7 |
+	f2:m g2:7 | \myEndLine
+	c2 e2:m |
+	c2 g2:dim |
+	d1:m |
+	s2 d2:m7 | \myEndLine
+	g2:7 bes2:m |
+	d2:m7 g2:7 |
+	f2 c2 |
+	s2 g2:7 | \myEndLine
+	c1 |
+	c1:aug |
+	a2:m a2:m7 |
+	d2:9 c2:dim | \myEndLine
+	c2 c4:m c4:dim |
+	d2:m7 g2:7 |
+	g1:m |
+	a1:7 | \myEndLine
+	d1:9 |
+	d4:m7 g4:7 d4:m7 d4:dim |
+	} \alternative {
+	{
+	c1 |
+	d2:m7 g2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c2 c2:dim |
+	d2:m7 g2:7 | \myEndLine
+	c1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+	e'2 e'2 |
+	e'4 e'4 e'4 e'4 |
+	e'2 d'4 f'4 ~ |
+	f'1 |
+	f'2 f'2 |
+	f'4 f'4 f'4 f'4 |
+	f'2 e'4 g'4 ~ |
+	g'1 |
+	g'2 e''2 |
+	e''4 e''4 d''4 c''4 |
+	d''1 |
+	g'1 |
+	e'2 c''2 |
+	c''4 c''4 b'4 fis'4 |
+	a'2. d'4 |
+	as'2 g'2 |
+	e'2 e'2 |
+	e'4 e'4 e'4 e'4 |
+	e'2 d'4 f'4 ~ |
+	f'1 |
+	f'2 f'2 |
+	f'4 f'4 f'4 f'4 |
+	f'2 e'4 g'4 ~ |
+	g'1 |
+	g'2 e''2 |
+	e''4 e''4 d''4 c''4 |
+	e'2 c''2 |
+	b'2. a'4 |
+	g'2 g'2 |
+	g'4 a'4 e'4 f'4 |
+	g'1 ~ |
+	g'2 r4 a'4 |
+	e''2 e''2 |
+	e''4 d''4 c''4 b'4 |
+	} \alternative {
+	{
+	c''1 ~ |
+	c''1 |
+	}
+	{
+	c''1 ~ |
+	c''1 ~ |
+	c''1 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	My heart tells me this is just a fling, __ yet you say our love means ev -- "'ry" --
+	thing. __ Do you mean what you are say -- ing, or is this a lit -- tle game you're play --
+	ing? My heart tells me I will cry a -- gain, __ Lips that kiss like yours could lie a --
+	gain. __ If I'm fool e -- nough to see this thru, Will I be sor -- ry if I do, __ Should I
+	be -- lieve my heart or you? __ you? __
+}
+{% endif %}

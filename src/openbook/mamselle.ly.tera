@@ -1,0 +1,139 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Mam'selle"
+style = "Jazz"
+composer = "Edmund Goulding"
+poet = "Mack Gordon"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b7192f4c-3107-5a55-89cf-d604648c744e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Edmund Goulding, Mack Gordon - Mam'selle.mxl.
+	- source revision: http://wikifonia.org/node/7251/revisions/10079/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s2 a4:m7 d4:7 |
+	g1 | \myEndLine
+	s1 |
+	a2:m7 d2:7 |
+	a2:m7 d2:7 |
+	g1:maj7 | \myEndLine
+	g1 |
+	g1:maj7 |
+	g1:7 |
+	c1 | \myEndLine
+	c1:m |
+	g2 e2:m |
+	a2.:m7 d4:7 |
+	g2 e2:m | \myEndLine
+	a1 |
+	a1:m7 |
+	d1:7 |
+	g1:maj7 | \myEndLine
+	s2 a4:m7 d4:7 |
+	g1:maj7 |
+	s1 |
+	a2:m7 d2:7 | \myEndLine
+	a2:m7 d2:7 |
+	g1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r4 d'4 e'4 b'4 |
+	fis'4. c''8 fis'2 ~ |
+	fis'4 d'4 e'4 b'4 |
+	fis'4. b'8 fis'2 ~ |
+	fis'4 d'4 e'4 g'4 |
+	c''4. g'8 fis'4. e'8 |
+	c''4. g'8 fis'4. e'8 |
+	b'4. g'8 e'2 ~ |
+	e'8 r8 d'4 e'4 b'4 |
+	fis'4. b'8 fis'2 ~ |
+	fis'4 g'4 a'4 b'4 |
+	a'4. e''8 a'2 ~ |
+	a'4 a'4 b'4 c''4 |
+	d''4 g'8 g'8 g'8 g'8 g'8 g'8 |
+	g'4 a'2 g'4 |
+	d''4 g'8 g'8 g'8 g'8 g'8 g'8 |
+	g'4 b'2 g'4 |
+	d''1 ~ |
+	d''8 r8 d'4 e'4 b'4 |
+	fis'4. b'8 fis'2 ~ |
+	fis'4 d'4 e'4 b'4 |
+	fis'4. b'8 fis'2 ~ |
+	fis'4 d'4 e'4 g'4 |
+	c''4. g'8 fis'4. e'8 |
+	e''4. c''8 a'4 fis'4 |
+	g'1 ~ |
+	g'2. r4 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	A small ca -- fe Mam -- selle our re -- dez -- vous mam -- selle the vi -- o -- lins were
+	warm and sweet and so were you mam -- selle and as the night danced by a kiss be -- came a
+	sigh your love -- ly eyes seemed to spark -- le just like wine does, no heart ev -- er
+	yearned the way that mine does for you and yet I know too well some day you'll say good --
+	bye then vi -- o -- lins will cry and so will I mam -- selle
+}
+{% endif %}

@@ -1,0 +1,138 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I'm Stepping Out With A Memory Tonight"
+style = "Jazz"
+composer = "Allie Wrubel"
+poet = "Herb Magidson"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3ae935d0-cddf-5555-9534-7fc7af291cb2"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Allie Wrubel, Herb Magidson - I'm Stepping Out With A Memory Tonight.mxl.
+	- source revision: http://wikifonia.org/node/18063/revisions/23920/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	e1:m |
+	a1:m7 |
+	d1:7 | \myEndLine
+	g1 |
+	s2 g2:aug |
+	c1 |
+	b2:m7 e2:7 | \myEndLine
+	a1:m |
+	a2:m7 d2:7 |
+	g2:maj7 b2:7 |
+	e1:m | \myEndLine
+	b1 |
+	cis2:m7 fis2:7 |
+	b2:m e2:7 |
+	a2:m7 d2:7 | \myEndLine
+	g1 |
+	e1:m |
+	a1:m7 |
+	d1:7 | \myEndLine
+	g1 |
+	d2:m7 g2:aug |
+	c1 |
+	s1 | \myEndLine
+	a1:m |
+	f1:7 |
+	g1:maj7 |
+	e2:m7 a2:7 | \myEndLine
+	a1:m7 |
+	d1:7 |
+	g2 ees2:7 |
+	g1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key g \major
+
+	d'2 e'8 fis'4 g'8 ~ |
+	g'2. a'8 b'8 |
+	c''4 dis'4 e'4 d''4 |
+	b'2. a'4 |
+	d''4 b'4 d''4. b'8 |
+	a'4 g'4 b'4. g'8 |
+	e'1 ~ |
+	e'1 |
+	r4 dis'4 \times 2/3 { e'4 g'4 e'4 } |
+	b'4 b'4 b'4. fis'8 |
+	a'4 a'4 a'4 b'4 |
+	g'1 |
+	r4 fis'4 fis'4 fis'4 |
+	\times 2/3 { gis'4 f'4 fis'4 } cis''4. fis'8 |
+	\times 2/3 { b'4 b'4 b'4 } \times 2/3 { d''4 b'4 d''4 } |
+	a'1 |
+	d'2 e'8 fis'4 g'8 ~ |
+	g'2. a'8 b'8 |
+	c''4 dis'4 e'4 d''4 |
+	b'2. a'4 |
+	d''4 b'4 d''4. b'8 |
+	a'4 g'4 b'8 g'4. |
+	a'1 ~ |
+	a'2 \times 2/3 { gis'4 a'4 b'4 } |
+	c''4 c''4 \times 2/3 { c''4 dis'4 e'4 } |
+	d''4 c''2 a'4 |
+	b'4 b'2 fis'4 |
+	a'2. e'4 |
+	g'4 g'8 g'8 g'4 dis'8 e'8 |
+	b'4 a'4 g'4 a'4 |
+	g'1 ~ |
+	g'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I'm Step -- ping out With a mem -- o -- ry to -- night, to paint the town the way we used
+	to do, I'll dine at the old ca -- fe, where we had so much fun, and or -- der cock --
+	tails for two in -- stead of the us -- u -- al one. Then af -- ter dark in a han -- som
+	"thru'" the park, while rem -- i -- nis -- cing I'll be kiss -- ing you. A lot of folks
+	may think that I'm cra -- zy, well, may -- be they're right, but, I'm step -- ping out
+	with a mem -- o -- ry to -- night.
+}
+{% endif %}

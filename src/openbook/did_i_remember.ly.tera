@@ -1,0 +1,138 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Did I Remember?"
+style = "Jazz"
+composer = "Walter Donaldson"
+poet = "Harold Adamson"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "db80b5d7-694f-596b-8a9d-606c7e0a1ce2"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Walter Donaldson, Harold Adamson - Did I Remember?.mxl.
+	- source revision: http://wikifonia.org/node/10045/revisions/13627/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 7, 8, 24; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees1 |
+	d1:7 |
+	f1:m7 |
+	bes1:7 | \myEndLine
+	f1:m7 |
+	bes1:7 |
+	ees2 e2:dim |
+	f2:m7 bes2:7 | \myEndLine
+	ees1 |
+	d1:7 |
+	f1:m7 |
+	bes1:7 | \myEndLine
+	f1:m7 |
+	bes1:7 |
+	ees1:9 |
+	s2 c2:7 | \myEndLine
+	f1:m |
+	s2 g2:7 |
+	c1:m |
+	s1*2/3 c1*1/6:m7 c1*1/6:m6 | \myEndLine
+	d1:7 |
+	s1*2/3 d1*1/6:aug d1*1/6:7 |
+	g1 |
+	bes1*1/3:7 bes1*1/3:13 bes1*1/3:7 | \myEndLine
+	ees1 |
+	d1:7 |
+	f1:m7 |
+	bes1:7 | \myEndLine
+	f1:m7 |
+	bes1:7 |
+	ees2 ees2:maj7 |
+	s2 ees2 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key es \major
+
+	r4 es''4 d''4 es''4 |
+	d''4 d''2 c''4 |
+	bes'4 bes'4 c'4 c'4 |
+	g'4 g'2 f'4 |
+	bes'4 bes'4 c'4 c'4 |
+	g'4 g'2 f'4 |
+	bes'1 ~ |
+	bes'1 |
+	r4 es''4 d''4 es''4 |
+	d''4 d''2 c''4 |
+	bes'4 bes'4 c'4 c'4 |
+	g'4 g'2 f'4 |
+	bes'4 bes'4 c'4 c'4 |
+	f'4 g'2 bes'4 |
+	f'1 ~ |
+	f'4 des''4 c''4 bes'4 |
+	e'4 f'4 g'4 as'4 |
+	b'4 c''4 d''4 f''4 |
+	f''2 es''4 es''4 ~ |
+	es''2 \times 2/3 { es''4 d''4 c''4 } |
+	d''2 a'4 a'4 ~ |
+	a'2 \times 2/3 { es''4 d''4 c''4 } |
+	d''2 d''2 |
+	d''1 |
+	r4 es''4 d''4 es''4 |
+	d''4 d''2 c''4 |
+	bes'4 bes'4 c'4 c'4 |
+	g'4 g'2 f'4 |
+	bes'4 bes'4 c'4 c'4 |
+	g'4 g'2 g'4 |
+	es'2 fis'8 g'8 a'8 bes'8 |
+	d''4 es''4 g''2 \fermata |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Did I re -- mem -- ber to tell you I a -- dore you, And I am lliv -- ing for you a --
+	lone? __ Did I re -- mem -- ber to say, "\"I'm" lost with -- out "you,\"" And just how mad
+	a -- bout you I've grown? __ _ _ _ you were in my arms and that was all I kne __ we were
+	a -- lone we two, __ What did I say to you? Did I re -- mem -- ber to tell you I a -- dore
+	you, And pray for -- ev -- er -- more you are mine?
+}
+{% endif %}

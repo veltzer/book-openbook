@@ -1,0 +1,142 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I'll String Along With You"
+style = "Jazz"
+composer = "Harry Warren"
+poet = "Al Dubin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "782c87fe-0400-5e64-a482-9a1ca505f399"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Harry Warren, Al Dubin - I'll String Along With You.mxl.
+	- source revision: http://wikifonia.org/node/16601/revisions/22057/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s8. ees1*13/16 |
+	s1 |
+	s1 |
+	g2:7 c2:7 | \myEndLine
+	f2:m f2:m7 |
+	bes2 bes2:7 |
+	} \alternative {
+	{
+	bes2:6 bes2:7 |
+	ees1 | \myEndLineVoltaNotLast
+	}
+	{
+	bes2:6 bes2:7 |
+	ees1 | \myEndLine
+	f4:m fis4:dim ees2/g | \myEndLineVoltaLast
+	}
+	}
+	s2 aes2:m6 |
+	ees4/g ges2.:dim |
+	bes2:7 e2:dim | \myEndLine
+	bes2:7 fis2:dim |
+	ees2. ees4:7 |
+	aes4 aes2.:m6 |
+	ees1 | \myEndLine
+	bes1:aug7 |
+	s8. ees1*13/16 |
+	s1 |
+	s8. ees1*13/16 | \myEndLine
+	g2:7 c2:7 |
+	f1:m |
+	bes2 bes2:7 |
+	bes2:6 bes2:7 | \myEndLine
+	ees1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key es \major
+
+	\repeat volta 2 {
+	r8. g'16 as'8. g'16 bes'4 es'4 |
+	g'4 g'2. |
+	r8. g'16 as'8. g'16 bes'4 es'4 |
+	g'2 ~ g'2 |
+	r4 f'8. g'16 as'8. bes'16 c''8. es''16 |
+	d''4 d''8. des''16 c''2 |
+	} \alternative {
+	{
+	bes'4 bes'8. a'16 as'4 bes'4 |
+	g'1 |
+	}
+	{
+	bes'4 bes'8. a'16 as'4 d'4 |
+	es'1 |
+	r4 r4 r4 r4 |
+	}
+	}
+	r8. es''16 es''8. es''16 es''8. es''16 es''8. es''16 |
+	es''4 es''2 d''4 |
+	c''4 c''4 c''4 c''4 |
+	c''2 ~ c''2 |
+	r8. bes'16 bes'8. bes'16 bes'8. bes'16 bes'8. bes'16 |
+	as'4 as'2 as'4 |
+	g'4 g'4 d''4 d''4 |
+	fis'1 |
+	r8. g'16 as'8. g'16 bes'4 es'4 |
+	g'4 g'2. |
+	r8. g'16 as'8. g'16 bes'4 es'4 |
+	g'2 ~ g'2 |
+	r4 f'8. g'16 as'8. bes'16 c''8. es''16 |
+	d''4 d''8. des''16 c''2 |
+	bes'4 bes'8. a'16 as'4 d'4 |
+	g'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	You may not be an an -- gel, "'cause" an -- gels are so few. But un -- til the day that
+	one comes a -- long I'll string a -- long with you. I'll sing my song to you. For ev --
+	"'ry" lit -- tle fault that you have Say, I've got three or four. The hu -- man lit -- tle
+	faults you do have just make me love you more. You may not be an an -- gel, but still I'm
+	sure you'll do. So un -- til the day that one comes a -- long I'll string a -- long with
+	you.
+}
+{% endif %}

@@ -1,0 +1,141 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "When The Red Red Robin"
+style = "Jazz"
+composer = "Harry Woods"
+poet = "Harry Woods"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c9f31370-3d67-5b13-9108-c8bc07055c32"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Harry Woods - When The Red Red Robin .mxl.
+	- source revision: http://wikifonia.org/node/19459/revisions/25697/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	g2 e2:m |
+	a2:m7 d2:7 |
+	g1 | \myEndLine
+	s1 |
+	s2 e2:m |
+	a2:m7 d2:7 |
+	g1 | \myEndLine
+	g1:7 |
+	c1 |
+	s2 d2:7 |
+	g1:6 | \myEndLine
+	s1 |
+	e1:m7 |
+	s2 a2:7 |
+	d2:7 gis2:dim | \myEndLine
+	a2:m7 d2:7 |
+	g2 e2:m |
+	a2:m7 d2:7 |
+	g1 | \myEndLine
+	s1 |
+	s1 |
+	d1:7/a |
+	g1 | \myEndLine
+	g1:aug |
+	c1 |
+	c1:m |
+	g1 | \myEndLine
+	cis1:dim |
+	g1/d |
+	d1:7 |
+	g2 c2 | \myEndLine
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key g \major
+
+	r2 r4 g'8. a'16 |
+	b'4 b'4 b'8. a'16 g'4 |
+	a'4 a'4 a'8. g'16 fis'4 |
+	g'2. d'4 |
+	b'2. g'8. a'16 |
+	b'4 b'4 b'8. a'16 g'4 |
+	a'4 a'4 a'8. g'16 fis'4 |
+	g'2. d'4 |
+	d''1 |
+	e''4 c''2 e''4 |
+	c''4 e''8 c''8 ~ c''8 b'8 a'4 |
+	d''4 b'2 d''4 |
+	b'4 d''8 b'8 ~ b'8 a'8 g'4 |
+	b'4 g'2 b'4 |
+	g'4 b'8 g'8 ~ g'8 fis'8 e'4 |
+	a'4 r4 b'2 |
+	c''8 d''8 e''4 b'4 a'4 |
+	b'4 b'4 b'8. a'16 g'4 |
+	a'4 a'4 a'8. g'16 fis'4 |
+	g'2. d'4 |
+	b'1 |
+	d''4 d''4 d''8. c''16 b'4 |
+	c''4 c''4 c''8. b'16 a'4 |
+	d''2. g'4 |
+	dis''1 |
+	e''4 e''8. dis''16 e''8. d''16 c''4 |
+	es''8. es''16 es''8. fis''16 es''8. d''16 c''4 |
+	d''2 b'4 g'4 |
+	e'2. g'8. a'16 |
+	b'4 b'4 b'8. a'16 g'4 |
+	a'4 a'4 a'8. g'16 fis'4 |
+	g'1 ~ |
+	g'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	When The Red, Red, Rob -- in comes bob, bob, bob -- bin a -- long, a -- long, there'll be
+	no more sob -- "bin'" when he starts throb -- "bin'" his old sweet song. Wake up, wake up
+	you sleep -- y head, get up, get up, get out of bed, cheer up, cheer up, the sun is red,
+	live, love, laugh and be hap -- py. What if I've been blue, now I'm walk -- "in'" through
+	fields of flow'rs, rain may glis -- ten but still I lis -- ten for hours and hours. I'm
+	just a kid a -- gain, do -- "in'" what I did a -- gain, sing -- ing a song, When the Red,
+	Red, Rob -- in comes bob, bob, bob -- "bin'" a long.
+}
+{% endif %}

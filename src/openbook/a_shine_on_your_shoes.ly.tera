@@ -1,0 +1,139 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Shine On Your Shoes"
+style = "Jazz"
+composer = "Arthur Schwartz"
+poet = "Howard Dietz"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "01c42486-3dff-5c46-82f8-7ed2be172579"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Arthur Schwartz, Howard Dietz - A Shine On Your Shoes.mxl.
+	- source revision: http://wikifonia.org/node/16599/revisions/22054/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s4 bes4:7 f4:7 bes4:7 |
+	\repeat volta 2 {
+	ees2. ees4:7 |
+	aes2. aes4:m6 |
+	ees4 ees2.:7 | \myEndLine
+	aes1:7 |
+	ees2 ees2:7 |
+	aes2.:7 bes4:7 |
+	ees2 f2:7 | \myEndLine
+	} \alternative {
+	{
+	bes2:7 f4:7 bes4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	s2 d2:7 | \myEndLineVoltaLast
+	}
+	}
+	g1:m |
+	s2. d4:7 |
+	g2:m/d g2:m6 | \myEndLine
+	a2:7 d2:7 |
+	g2:m7 c2:9 |
+	c2:m7 f2:13 |
+	f2.:m7 bes4:7 | \myEndLine
+	s2 f4:7 bes4:7 |
+	ees2. ees4:7 |
+	aes2. aes4:m6 |
+	ees4 ees2.:7 | \myEndLine
+	aes1:7 |
+	ees2 c2:m7 |
+	f2:m7 bes2:7 |
+	ees1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key es \major
+
+	r4 bes'4 c''4 d''4 |
+	\repeat volta 2 {
+	es''2 bes'4 g'4 |
+	f'2. g'8 as'8 |
+	bes'8 c''8 bes'4 g'4 es'4 |
+	c'2. g'8 as'8 |
+	bes'8 c''8 bes'4 g'4 es'4 |
+	c'4 c'2 d'4 |
+	es'8 f'8 es'4 c'4 es'4 |
+	} \alternative {
+	{
+	f'8 r8 bes'4 c''4 d''4 |
+	}
+	{
+	c''2 bes'4 c''4 |
+	}
+	}
+	d''2 bes'4 g'4 |
+	a'2. bes'8 c''8 |
+	d''8 es''8 d''4 bes'4 g'4 |
+	a'2 ~ a'2 |
+	bes'2 g'4 bes'4 |
+	\times 2/3 { c''4 d''4 es''4 } f''4 d''4 |
+	c''2. bes'4 |
+	r4 bes'4 c''4 d''4 |
+	es''2 bes'4 g'4 |
+	f'2. g'8 as'8 |
+	bes'8 c''8 bes'4 g'4 es'4 |
+	c'2. g'8 as'8 |
+	bes'8 c''8 bes'4 g'4 bes'4 |
+	es''2 f''2 |
+	es''1 ~ |
+	es''2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	When there's a shine on your shoes, there's a me -- lo -- dy in your "heart,." with a
+	sing -- a -- ble hap -- py feel -- ing, a won -- der -- ful way to start. To face the by
+	When you walk down the street with a hap -- py go luck -- y beat, you'll find a lot in
+	what I'm re -- peat -- ing. When there's a shine on your shoes, there's a mel -- o -- dy
+	in your heart. What a won -- der -- ful way to start the day.
+}
+{% endif %}

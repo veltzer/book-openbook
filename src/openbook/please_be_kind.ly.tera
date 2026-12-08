@@ -1,0 +1,133 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Please Be Kind"
+style = "Jazz"
+composer = "Saul Chaplin"
+poet = "Sammy Cahn"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "0b71fcc0-f8d9-5892-b350-8978c7fb7ef5"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Saul Chaplin, Sammy Cahn - Please Be Kind.mxl.
+	- source revision: http://wikifonia.org/node/16592/revisions/25822/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1 |
+	s2. aes4:dim |
+	d2:m7 g2:11 |
+	f2:m6/aes g2:7 | \myEndLine
+	}
+	c1:7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+	\times 2/3 { c'4 d'4 e'4 } g'4 a'4 |
+	b'2. a'4 |
+	g'4 e'4 d'2 ~ |
+	d'2 r2 |
+	}
+	c'4 e'4 g'4 bes'4 |
+	a'2. g'4 |
+	c'4 d'4 e'4 g'4 |
+	e'2. es'4 |
+	d'4 fis'4 a'4 c''4 |
+	b'2. a'4 |
+	c''4 c''4 f'4 f'4 |
+	a'2 e'2 |
+	\times 2/3 { c'4 d'4 e'4 } g'4 a'4 |
+	b'2. a'4 |
+	g'4 e'4 d'2 ~ |
+	d'2 r2 |
+	\times 2/3 { c'4 d'4 e'4 } g'4 a'4 |
+	c''2. dis''4 |
+	d''4 c''4 c''2 ~ |
+	c''2. c'4 |
+	c''4 c''4 bes'4 as'4 |
+	c''4 c''4 bes'4 as'4 |
+	g'4 g'4 b'4 g'4 |
+	b'2 gis'4 a'4 |
+	c''2 c''2 |
+	c''2 d''4 c''4 |
+	c''1 ~ |
+	c''1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	This is my first af -- fair, so please be kind. This is all so grand, my dreams are on
+	par -- ade. If you'll just un -- der -- stand, they'll ne -- ver ne -- ver fade. So tell
+	me your love's sin -- cere, oh, please be kind. Tell me I need -- n't fear oh, please be
+	kind. "'Cause" if you leave me, dear, I know my heart will lose its mind. If you love me,
+	please be kind.
+}
+{% endif %}

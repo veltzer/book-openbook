@@ -1,0 +1,184 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Isn't This A Lovely Day"
+style = "Jazz"
+composer = "Irving Berlin"
+poet = "Irving Berlin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e204fd34-dfcc-5b2e-97cc-f13455a56317"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Irving Berlin - Isn't This A Lovely Day.mxl.
+	- source revision: http://wikifonia.org/node/13058/revisions/26515/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	g1:6 |
+	gis1:dim |
+	a2:m6 d2:7 | \myEndLine
+	g1 |
+	s2 gis2:dim |
+	a2:m7 d2:7 |
+	g2 gis2:dim | \myEndLine
+	a2:m7 d2:7 |
+	g1 |
+	gis1:dim |
+	a2:m6 d2:7 | \myEndLine
+	g1 |
+	b1:m |
+	s2 fis2:7 |
+	b2:m e2:7 | \myEndLine
+	a4.:m7 d1*5/8:7 |
+	g2 g2:7/f |
+	e2:m7 g2:7/d |
+	\repeat volta 2 {
+	c1 | \myEndLine
+	c1:m6 |
+	g2 g2:7/f |
+	e2:m7 g2:7/d |
+	s8 c2.. | \myEndLine
+	c1:m6 |
+	g1 |
+	s1 |
+	g1/b | \myEndLine
+	bes1:dim |
+	a2:m6 gis2:dim |
+	a2:m7 d2:7 |
+	g1 | \myEndLine
+	ges1:aug |
+	bes1/f |
+	a2:m6 d2:7 |
+	c1 | \myEndLine
+	c1:m6 |
+	g2 g2:7/f |
+	e2:m7 g2:7/d |
+	s8 c2.. | \myEndLine
+	c1:m6 |
+	g1 |
+	s1 |
+	d1:m/g | \myEndLine
+	s1 |
+	e1:m7 |
+	a1:9 |
+	c1 | \myEndLine
+	c1:m6 |
+	g1 |
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 8 d'8 |
+	e'8 e'8 e'8 e'8 ~ e'8 b'4 e'8 |
+	f'8 f'8 f'8 f'8 ~ f'8 b'4. |
+	fis'8 fis'8 fis'8 e''8 ~ e''8 d''8 cis''4 |
+	d''2. b'8 c''8 |
+	d''4 e''4 c''4 d''4 |
+	\times 2/3 { b'4 c''4 a'4 } g'4 fis'4 |
+	g'1 ~ |
+	g'2 r4 r8 d'8 |
+	e'8 e'8 e'8 e'8 ~ e'8 b'4 e'8 |
+	f'8 f'8 f'8 f'8 ~ f'8 b'4. |
+	fis'8 fis'8 fis'8 e''8 ~ e''8 d''8 cis''4 |
+	d''2. b'8 cis''8 |
+	d''4 e''4 fis''4 e''4 |
+	\times 2/3 { d''4 cis''4 b'4 } ais'4 cis''4 |
+	b'1 ~ |
+	b'8 b'8 c''8 b'8 a'4 b'4 |
+	g'1 ~ |
+	g'1 |
+	\repeat volta 2 {
+	e'8 g'8 a'8 b'8 a'8 a'4 a'8 ~ |
+	a'8 ais'8 b'8 d''8 ~ d''8 ais'8 b'8 d'8 ~ |
+	d'1 ~ |
+	d'1 |
+	e'8 g'8 a'8 b'8 a'8 a'4 a'8 ~ |
+	a'8 ais'8 b'8 d''8 ~ d''8 ais'8 b'8 e''8 ~ |
+	e''1 ~ |
+	e''1 |
+	r4 fis''4 fis''4 fis''4 |
+	r4 fis''4 fis''4 fis''4 |
+	\times 2/3 { fis''4 f''4 e''4 } e''8 e''4 e''8 ~ |
+	e''1 |
+	r4 d''4 d''4 d''4 |
+	r4 d''4 d''4 d''4 |
+	\times 2/3 { f''4 d''4 bes'4 } f'4 g'4 |
+	a'1 |
+	e'8 g'8 a'8 b'8 a'8 a'4 a'8 ~ |
+	a'8 ais'8 b'8 d''8 ~ d''8 ais'8 b'8 d'8 ~ |
+	d'1 ~ |
+	d'1 |
+	e'8 g'8 a'8 b'8 a'8 a'4 a'8 ~ |
+	a'8 ais'8 b'8 d''8 ~ d''8 ais'8 b'8 e''8 ~ |
+	e''1 ~ |
+	e''2 d''4 e''4 |
+	f''4 e''8 e''8 d''8 d''8 c''8 c''8 |
+	b'8 b'8 a'8 a'8 g'8 g'8 a'8 a'8 |
+	b'2 g'4 b'4 ~ |
+	b'1 |
+	e'8 g'8 a'8 b'8 a'8 a'4 a'8 ~ |
+	a'4 a'8 g'8 fis'4 a'4 |
+	g'1 ~ |
+	g'1 |
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	The weath -- er is "fright'" -- ning The thun -- der and light -- ning Seem to be hav --
+	ing their way But as far as I'm con -- cerned, it's a love -- ly day __ The turn in the
+	weath -- er Will keep us to -- geth -- er So I can hon -- est -- ly say That as far as I'm
+	con -- cerned, it's a love -- ly day __ And ev -- "'ry" -- thing's o. -- k. __ Is -- n't
+	this a love -- ly day __ To be caught __ in the rain? __ You were go -- ing on your way __
+	Now you've got __ to re -- main __ Just as you were go -- ing, leav -- ing me all at
+	sea __ The clouds broke, they broke and oh! What a break for me I can see the sun up
+	high __ "Tho'" we're caught __ in the storm __ I can see where you and I __ Could be co --
+	zy and warm __ Let the rain pit -- ter pat -- ter But it real -- ly does -- n't mat -- ter
+	If the skies are gray __ Long as I can be with you __ it's a love -- ly day __
+}
+{% endif %}

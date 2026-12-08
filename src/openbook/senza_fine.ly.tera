@@ -1,0 +1,200 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Senza Fine"
+style = "Jazz"
+composer = "Gino Paoli"
+poet = "Alec Wilder"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "7c505483-408c-5128-8f66-1a08ded54585"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Gino Paoli, Alec Wilder - Senza Fine.mxl.
+	- source revision: http://wikifonia.org/node/11640/revisions/15635/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	ees2. |
+	c2.:m7 |
+	f2.:m7 |
+	bes2.:7 | \myEndLine
+	ees2. |
+	c2.:m7 |
+	f2.:m7 |
+	bes2.:7 | \myEndLine
+	cis2:m7 fis4:7 |
+	cis2:m7 fis4:7 |
+	b2. |
+	gis2.:m7 | \myEndLine
+	cis2.:m7 |
+	s2 fis4:7 |
+	b2. |
+	s2. | \myEndLine
+	f2.:7 |
+	s2. |
+	} \alternative {
+	{
+	bes2.:7 |
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	bes2.:7 |
+	bes2.:7 | \myEndLineVoltaLast
+	}
+	}
+	bes2.:m7 |
+	ees2.:7 |
+	aes2.:maj7 |
+	s2. | \myEndLine
+	bes2.:m7 |
+	ees2.:7 |
+	aes2.:maj7 |
+	s2. | \myEndLine
+	bes2.:m7 |
+	s2. |
+	ees2.:7.9- |
+	s2. | \myEndLine
+	aes2. |
+	s2. |
+	f2.:m7 |
+	s2. | \myEndLine
+	g2.:7 |
+	s2. |
+	c2.:7 |
+	s2. | \myEndLine
+	f2.:7 |
+	s2. |
+	bes2.:7 |
+	s2. | \myEndLine
+	ees2. |
+	c2.:m7 |
+	f2.:m7 |
+	bes2.:7 | \myEndLine
+	ees2. |
+	c2.:m7 |
+	f2.:m7 |
+	bes2.:7 | \myEndLine
+	ees2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key es \major
+
+	\repeat volta 2 {
+	f'2 es'4 |
+	f'2 es'4 |
+	r4 c'4 es'4 |
+	f'4 g'4 bes'4 |
+	f'2 es'4 |
+	f'2 es'4 |
+	r4 c'4 es'4 |
+	f'4 g'4 bes'4 |
+	b'2 ais'4 |
+	b'2 ais'4 |
+	ais'2 gis'4 |
+	ais'2 gis'4 |
+	b'2 ais'4 |
+	b'2 ais'4 |
+	ais'2 gis'4 |
+	ais'2 gis'4 |
+	as'2 ges'4 |
+	as'2 ges'4 |
+	} \alternative {
+	{
+	ges'2 f'4 |
+	ges'2 f'4 |
+	}
+	{
+	ges'2. |
+	f'2. |
+	}
+	}
+	f'2 f'4 |
+	g'2 g'4 |
+	c''2 c''4 |
+	g'2 g'4 |
+	f'2 f'4 |
+	g'2 g'4 |
+	c''2 c''4 |
+	g'2 g'4 |
+	c''2 bes'4 |
+	c''2 bes'4 |
+	c''2 bes'4 |
+	c''2 bes'4 |
+	bes'2 as'4 |
+	bes'2 as'4 |
+	bes'2 as'4 |
+	bes'2 as'4 |
+	as'2 g'4 |
+	as'2 g'4 |
+	as'2 g'4 |
+	as'2 g'4 |
+	g'2 f'4 |
+	g'2 f'4 |
+	g'2 f'4 |
+	g'2 r4 |
+	f'2 es'4 |
+	f'2 es'4 |
+	r4 c'4 es'4 |
+	f'4 g'4 bes'4 |
+	f'2 es'4 |
+	f'2 es'4 |
+	r4 c'4 es'4 |
+	f'4 g'4 bes'4 |
+	f'2. |
+	es'2. |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Sen -- za Fi -- ne, Let it al -- ways be Sen -- za Fi -- ne. There's no end to our love,
+	our hopes, our dreams, our sighs, No end at all, no sad good -- byes. No fears, no tears,
+	no love that dies. It's ev -- er. All we are and all we know is love and love a -- lone,
+	and so the world may spin it's wear -- y way, it's lone -- ly night and lone -- ly day,
+	while we go float -- ing far a -- bove in nev -- er end -- ing time -- less love. Sen --
+	za Fi -- ne, La la la la la Sen -- za Fi -- ne, La la la la la La la.
+}
+{% endif %}

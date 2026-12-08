@@ -1,0 +1,140 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Take Love Easy"
+style = "Jazz"
+composer = "Duke Ellington"
+poet = "John LaTouche"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3bd687a8-8cf8-5758-bf69-b44511d4cde2"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Duke Ellington, John LaTouche - Take Love Easy.mxl.
+	- source revision: http://wikifonia.org/node/6651/revisions/9190/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 4, 12, 28; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a2:7 d2:7 |
+	g2:7 c2:7 |
+	f2:maj7 a2:7 |
+	a2:m7 d2:7 | \myEndLine
+	g2:7 c2:7 |
+	f4:7 e4:7 ees4:7 d4:7 |
+	g2:7 c2:7 |
+	f1:maj7 | \myEndLine
+	a2:7 d2:7 |
+	g2:7 c2:7 |
+	f2:maj7 a2:7 |
+	a2:m7 d2:7 | \myEndLine
+	g2:7 c2:7 |
+	f4:7 e4:7 ees4:7 d4:7 |
+	g2:7 c2:7 |
+	f1:maj7 | \myEndLine
+	c2:m7 f2:7 |
+	c2:m7 f2:7 |
+	bes2:maj7 c4:m7 f4:7 |
+	bes2.:maj7 bes4:dim7 | \myEndLine
+	d2:m7 g2:7 |
+	d2:m7 g2:7 |
+	g1:m7 |
+	c1:aug7 | \myEndLine
+	a2:7 d2:7 |
+	g2:7 c2:7 |
+	f2:maj7 a2:7 |
+	a2:m7 d2:7 | \myEndLine
+	g2:7 c2:7 |
+	f4:7 e4:7 ees4:7 d4:7 |
+	g2:7 c2:7 |
+	f1:maj7 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r8 a'8 a'8 a'8 ~ a'8 d'4. |
+	a'4 a'8 a'8 ~ a'8 c'4. |
+	e'8 f'8 a'8 c''8 e''4 a'8 d''8 ~ |
+	d''1 |
+	r8 e''8 es''8 d''8 ~ d''8 des''4. |
+	c''4 ces''8 bes'8 ~ bes'8 a'8 gis'8 a'8 |
+	f'4 d'4 r4 gis'8 a'8 |
+	f'1 |
+	a'4 a'4 a'4 d'4 |
+	\times 2/3 { r4 a'4 a'4 } a'4 c'4 |
+	e'8 f'8 a'8 c''8 e''4 a'8 d''8 ~ |
+	d''1 |
+	r8 e''8 es''8 d''8 ~ d''8 des''4. |
+	c''4 ces''8 bes'8 ~ bes'8 a'8 gis'8 a'8 |
+	f'4 d'4 r4 gis'8 a'8 |
+	f'2. f'4 |
+	g'4 g'4 g'4 f'4 |
+	r8 g'8 g'8 g'8 ~ g'2 |
+	f'8 g'8 bes'4 a'4 c''8 g'8 ~ |
+	g'2. gis'4 |
+	a'4 a'4 a'4 g'4 |
+	r8 a'8 a'8 a'8 ~ a'4 g'4 |
+	d''4 d'4 e'4 f'4 |
+	a'4 c''8 gis'8 ~ gis'2 |
+	r8 a'8 a'8 a'8 ~ a'8 d'4. |
+	a'4 a'8 a'8 ~ a'8 c'4. |
+	e'8 f'8 a'8 c''8 e''4 a'8 d''8 ~ |
+	d''1 |
+	r8 e''8 es''8 d''8 ~ d''8 des''4. |
+	c''4 ces''8 bes'8 ~ bes'8 a'8 gis'8 a'8 |
+	f'4 d'4 r4 gis'8 a'8 |
+	f'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Take love eas -- y, eas -- y, eas -- y, nev -- er let your feel -- ings show. Make it
+	breez -- y, breez -- y, breez -- y, eas -- y come and eas -- y go. Nev -- er smile too
+	bright -- ly, bright -- ly, when your heart is rid -- ing high, let your heart break oh so
+	slight -- ly when your bab -- y says good -- bye. That well know flame is might -- y hot
+	as all of us have learned, so hand -- le it with vel -- vet gloves and your won't get your
+	fing -- ers burned. Take love eas -- y, eas -- y, eas -- y on the free and eas -- y plan,
+	and if you can't take it eas -- y, take it eas -- y as you can!
+}
+{% endif %}

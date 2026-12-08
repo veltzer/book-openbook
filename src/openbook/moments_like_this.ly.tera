@@ -1,0 +1,137 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Moments Like This"
+style = "Jazz"
+composer = "Burton Lane, Frank Loesser"
+poet = "Burton Lane, Frank Loesser"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "ac955cd2-3089-5da7-b983-e8380b03bb0a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Burton Lane, Frank Loesser - Moments Like This.mxl.
+	- source revision: http://wikifonia.org/node/4201/revisions/5601/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes1:maj7 |
+	g1:aug7 |
+	c1:m7 |
+	f1:aug7 | \myEndLine
+	bes1:maj7 |
+	d1:aug7 |
+	ees1:maj7 |
+	aes1:7 | \myEndLine
+	bes1:maj7 |
+	fis1:7 |
+	d1:7 |
+	g1:7 | \myEndLine
+	c1:m7 |
+	s1 |
+	c1:m7 |
+	f1:7 | \myEndLine
+	bes1:maj7 |
+	g1:aug7 |
+	c1:m7 |
+	f1:aug7 | \myEndLine
+	bes1:maj7 |
+	d1:aug7 |
+	ees1:maj7 |
+	aes1:7 | \myEndLine
+	bes1:maj7 |
+	fis1:7 |
+	d1:7 |
+	g1:7 | \myEndLine
+	c1:m7 |
+	f1:7 |
+	bes1:maj7 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	d'2 es'4 d'4 |
+	es'2 d'4 es'4 |
+	f'2 g'4 f'4 |
+	g'2 f'4 g'4 |
+	a'2 bes'4 a'4 |
+	bes'2 a'4 bes'4 |
+	c''1 ~ |
+	c''2 bes'4 a'4 |
+	a'4 c''4 r4 bes'4 |
+	fis'4 a'4 r4 g'4 |
+	d'1 ~ |
+	d'2 es'4 f'4 |
+	fis'4 a'4 r4 g'4 |
+	d'4 f'4 r4 es'4 |
+	c'1 ~ |
+	c'2 cis'2 |
+	d'2 es'4 d'4 |
+	es'2 d'4 es'4 |
+	f'2 g'4 f'4 |
+	g'2 f'4 g'4 |
+	a'2 bes'4 a'4 |
+	bes'2 a'4 bes'4 |
+	c''1 ~ |
+	c''2 bes'4 a'4 |
+	a'4 c''4 r4 bes'4 |
+	fis'4 a'4 r4 g'4 |
+	d''1 ~ |
+	d''2 cis'4 d'4 |
+	es'4 bes'2 es'4 |
+	d'2 f'2 |
+	bes'1 ~ |
+	bes'2 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Mo -- ments like this make me thrill through and through, care -- less mo -- ments like
+	this, close to you. Non -- cha -- lant -- ly we dine and we dance yet my heart seems to
+	melt in your glance. Sweet mo -- ments like this with the soft lights a -- glow, make me
+	long for your kiss, though I know I'd be just one of all your af -- fairs, but at mo --
+	ments like this, who cares?
+}
+{% endif %}

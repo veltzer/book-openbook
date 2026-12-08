@@ -1,0 +1,190 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Never Has Seen Snow"
+style = "Jazz"
+composer = "Harold Arlen"
+poet = "Truman Capote"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "7cf773a6-7fb8-5984-9aa0-351236843f4e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Harold Arlen, Truman Capote - I Never Has Seen Snow.mxl.
+	- source revision: http://wikifonia.org/node/11381/revisions/15341/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 44, 45, 50, 51; the archive places successive symbols at the same offset.
+	- check source measure 9: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+	- check source measure 43: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	g2 a4.:m d8:7 |
+	b4:m e2:m7 a8:m d8:7 |
+	g4:7 f4:7 a4:7 d4:7 | \myEndLine
+	c1:9 |
+	g2 a4.:m d8:7 |
+	b4:m e4:m7 d4:m7 d4:7 |
+	g4:9 f4:7 des4:7 ees8:7 d8:7 | \myEndLine
+	g2 b4:m a4:m |
+	g4 a4:m b4:m a4:m |
+	g4 a4:m b4:m a4:m |
+	g4 a4:m b4:m a4:m | \myEndLine
+	g4 a4:m b4:m a4:m |
+	g4 a4:m b4:m a4:m |
+	s1 |
+	s1 | \myEndLine
+	\repeat volta 2 {
+	g4 a4:m b4:m a4:m |
+	g4 a4:m b4.:m a8:m |
+	g4 a4:m b4:m a4:m |
+	g4 a4:m b4:m a4:m | \myEndLine
+	g4 a4:m b8:m a4.:m |
+	g4 a4:m bes4 a4:m |
+	g4 a4:m b4:m a4:m |
+	g4 a4:m b4:m a4:m | \myEndLine
+	g2 a4:m6 d4:7 |
+	aes2:dim a4:m6 d4:7 |
+	s8 g1*5/8 a4:m6 |
+	aes2:dim a4:m7 d4:7 | \myEndLine
+	g4 a4:m bes4 a4:m |
+	g4 a4:m b4:m a4:m7 |
+	}
+	b2:m7 e2:7 |
+	b2:m7 e2:9 | \myEndLine
+	b2:m7 e2:9 |
+	bes4:dim b4:m7 e2:9 |
+	e4.:aug7 a1*5/8:7 |
+	ees2:7 d2:9 | \myEndLine
+	a4:m7 d4:7 a4:m7 aes4:m7.5- |
+	a4:m7 a4:m6 a8:m7 ees4.:dim |
+	a4:m7 d4:9 g2:m |
+	a1:m7 | \myEndLine
+	s2. d4:7.9- |
+	g2 a4:m d4:7 |
+	aes2:dim a4:m6 d4:7 |
+	g4 a4:m b4:m a4:m | \myEndLine
+	g4 a4:m bes4 g4:7 |
+	c2 c2:6 |
+	c8:m c4.:m6 c8:m7 c4.:m6 |
+	g4 f4 c2 | \myEndLine
+	c2:m7 ees4:maj7 d4:7 |
+	g1*1/3 a1*1/3:m6 d1*1/3:7 |
+	aes2:dim d2:7 |
+	g1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key g \major
+
+	r2 r4 r8 d'16 g'16 |
+	a'8 g'8 b'8 d'8 e'4. d'16 g'16 |
+	a'8 g'8 d''2 ~ d''8 b'16 d''16 |
+	e''8 d''8 b'16 b'16 g'8 bes'16 a'16 g'8 e'8 g'8 |
+	e'2. ~ e'8 d'16 g'16 |
+	a'8 g'8 b'8 d'8 e'4. d'16 g'16 |
+	a'8 g'8 d''4 ~ d''4 d''8 b'16 d''16 |
+	e''8 d''8 b'8 g'16 g'16 e'16 g'16 e'16 d'16 b'8 d'8 |
+	r2 g'4 ~ g'4 ~ |
+	g'4 ~ g'4 r4 r4 |
+	r8 a'16 g'16 a'8 g'8 a'8 g'8 e''4 |
+	r8 a'16 g'16 a'8 g'8 a'8 g'8 e'8 d'8 |
+	bes'16 a'16 g'8 ~ g'4 ~ g'4 ~ g'4 |
+	g'4 ~ g'4 ~ g'4 ~ g'4 |
+	R1 |
+	r2 r4 g'4 |
+	\repeat volta 2 {
+	b'8 c''8 d''8 g'8 b'4 ~ b'4 ~ |
+	b'4 ~ b'4 c''4 r8 r16 a'16 |
+	b'8 c''8 d''8 g'8 b'4 ~ b'4 |
+	b'4 b'4 c''4 r4 |
+	b'4 c''8 d''8 f''16 e''16 d''8 ~ d''4 ~ |
+	d''8 b'8 c''8 d''8 f''16 e''16 d''8 g'8 g'8 |
+	b'4 c''8 r8 r4 g'8 g'8 |
+	b'4 c''8 r8 r4 r4 |
+	r2 r4 r4 |
+	r2 r4 r4 |
+	r8 b'4 g'8 b'8 g'8 c''4 |
+	r8 d''4 g'8 d''8 g'8 d''8 c''8 |
+	b'8 g'8 ~ g'4 g'4 g'4 |
+	g'4 g'4 r4 g'4 |
+	}
+	fis'8. fis'16 gis'8. fis'16 g'2 |
+	b'8. b'16 c''8. c''16 cis''8 e''4. |
+	r8 fis'8 \times 2/3 { fis'8 gis'8 fis'8 } g'4 b'8 c''8 |
+	cis''8 e''8 g'8 fis'8 ~ fis'4. fis'8 |
+	e'8 fis'8 e'8 fis'8 ~ fis'4. fis'8 |
+	a'8. a'16 bes'8. bes'16 b'8 d''8 d''8 d''8 |
+	d''4 a'4 b'8 c''8 gis'8 a'8 |
+	b'8 b'8 b'8 a'8 e'8 fis'4. |
+	b'8 b'8 b'8 a'8 e'8 fis'4. |
+	R1 |
+	r2 r4 d'4 |
+	d''2 ~ d''4 ~ d''4 ~ |
+	d''2 d''4 ~ d''8 g'8 |
+	b'8 c''8 d''8 g'8 b'2 |
+	b'8 c''8 d''8 e''8 f''2 |
+	e''8 e''4 g'8 a'16 g'16 a'4. |
+	es''8 es''4 g'8 a'16 g'16 a'4. |
+	b'16 b'16 b'8 b'8 b'8 c''8 g'4. |
+	r4 g''8 g'8 a'8 g'8 a'4 |
+	g'1 ~ |
+	g'1 ~ |
+	g'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I done lost my ug -- ly spell, I am cheer -- ful now. Got the warm all o -- vers a smoo --
+	"thin'" my worr -- ied brow. Oh, the girl I used to be, she ain't me no more, _ I _ closed
+	the door on the girl _ I was _ be -- _ feel -- "in'" fine and full of bliss, what I
+	real -- ly wants to say is this. _ _ _ I nev -- er has seen snow. _ A all the same I know
+	_ _ _ snow ain't so beau -- ti -- ful, c'ain't be so beau -- ti -- ful like my love is
+	like my love is. Noth -- "in'" do com -- pare, noth -- "in'" an -- y -- where with my
+	love. _ _ _ _ A stone rolled off my heart when I laid my eyes on that near to me boy with
+	the far a -- way look. And right from the start I saw a new ho -- ri -- zon and a road to
+	take me where I want -- ed to be took, _ need -- ed to be took. _ And though _ I ne -- ver
+	has seen snow. All the same I know noth -- "in'" will ev -- er be, noth -- in can ev -- er
+	be beau -- ti -- ful as my love is like my love is to me.
+}
+{% endif %}

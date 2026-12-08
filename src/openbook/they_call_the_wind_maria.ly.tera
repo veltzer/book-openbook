@@ -1,0 +1,155 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "They Call The Wind Maria"
+style = "Jazz"
+composer = "Fredrick Loewe"
+poet = "Alan Jay Lerner"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "15cf248c-8435-52de-8603-a4df33801279"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Fredrick Loewe, Alan Jay Lerner - They Call The Wind Maria.mxl.
+	- source revision: http://wikifonia.org/node/2165/revisions/26088/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 28; the archive places successive symbols at the same offset.
+	- check the first ending at source measures 26, 28: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 3 {
+	f1 |
+	d1:m |
+	f1 | \myEndLine
+	s1 |
+	d1:m |
+	a1:m |
+	g2:m c2:7 | \myEndLine
+	f1 |
+	s2 c2:7 |
+	f1 |
+	d1:m | \myEndLine
+	f1 |
+	s1 |
+	d1:m |
+	a1:m | \myEndLine
+	g2:m c2:7 |
+	f1 |
+	s1 |
+	d1:m | \myEndLine
+	s1 |
+	a1:m |
+	s1 |
+	g1:m | \myEndLine
+	c1:7 |
+	} \alternative {
+	{
+	f1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	f2 f2 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key f \major
+
+	\partial 4 c'4 |
+	\repeat volta 3 {
+	f'4 a'4 a'4. gis'8 |
+	a'4 f'4 f'4 r8 c'8 |
+	f'4 a'4 a'4 gis'4 |
+	a'4 f'4 r4 r8 c'8 |
+	f'4 a'4 a'4. gis'8 |
+	a'4 c''4 c''4 a'8 c''8 |
+	d''4 c''4 a'4 g'4 |
+	a'4 a'2. ~ |
+	a'4 r4 r4 r8 c'8 |
+	f'4 a'4 a'4. gis'8 |
+	a'4 f'4 f'4. c'8 |
+	f'4 a'4 a'4 gis'4 |
+	a'4 c''4 r4 r8 c''8 |
+	d''4 a'4 a'4. d''8 |
+	c''4 a'4 a'4. c''8 |
+	d''4 c''4 a'4 g'4 |
+	a'4 f'4 r2 |
+	r2 r4 r8 c''8 |
+	d''4 a'2. ~ |
+	a'4 r4 r4 r8 d''8 |
+	c''4 a'2. ~ |
+	a'4 r4 r4 r8 c''8 |
+	d''2 c''2 |
+	a'2 g'2 |
+	} \alternative {
+	{
+	a'4 a'2. ~ |
+	a'4 r4 r4 r8 c'8 |
+	}
+	{
+	a'4 a'2. ~ |
+	a'4 r4 r4 r8 c'8 |
+	}
+	{
+	a'4 a'2. ~ |
+	}
+	}
+	a'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	A -- way out here they have a name for rain and wind and fi -- re. The rain is Tess, the
+	fire is Joe, and they call the wind Ma -- ri -- a. Ma -- ri -- a blows the stars a --
+	round, and sends the clouds a -- fly -- "in.'" Ma -- ri -- a makes the moun -- tain sound
+	like folks were up there dy -- "in.'" Ma -- ri -- a! Ma ri -- a! They call the wind Ma --
+	ri -- a! Be -- ri -- a! Out ri -- a!
+}
+{% endif %}

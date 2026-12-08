@@ -1,0 +1,140 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Am I In Love?"
+style = "Jazz"
+composer = "Harry Warren"
+poet = "Al Dubin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "4f302d16-0a4b-5381-b444-2c93cdbd12d2"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Harry Warren, Al Dubin - Am I In Love?.mxl.
+	- source revision: http://wikifonia.org/node/11308/revisions/15250/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 32; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	g1 |
+	a2.:m7 d4:9 |
+	g2:maj7 g2:6 | \myEndLine
+	a2.:m7 d4:9 |
+	g2. g4:6 |
+	g2.:maj7 g4 |
+	g2.:maj7 g4 | \myEndLine
+	g1:dim |
+	d2.:7 a4:m7 |
+	d1:7 |
+	f2:7 e2:7 | \myEndLine
+	d2:m6 e2:7 |
+	a1:7 |
+	s1 |
+	a2:m7 d2:7 | \myEndLine
+	a2.:m7 d4:7 |
+	g1 |
+	a2.:m7 d4:9 |
+	g2:maj7 g2:6 | \myEndLine
+	a2.:m7 d4:9 |
+	g2. g4:6 |
+	g2.:maj7 g4:6 |
+	b2.:m7 g4 | \myEndLine
+	d2.:m7 f4:dim |
+	c1:6 |
+	c1:m6 |
+	d4:7 g4 b4:7sus4 e4:m | \myEndLine
+	a2.:7 c4:m6 |
+	g2 b4:m6 b4:dim |
+	c4:6 c4:m6 d4:7 d4:7.9- |
+	g2 ees2:7 | \myEndLine
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r2 r4 r8 b'8 |
+	d'2. b'4 |
+	a'2. b'4 |
+	d'4 d'4 d'4 b'4 |
+	a'2. b'4 |
+	d'4 d'4 d'4 e'4 |
+	fis'4 fis'4 fis'4 g'4 |
+	fis'2. g'4 |
+	e'2. fis'4 |
+	d'4 e'4 fis'4 g'4 |
+	a'4 b'4 c''4 d''4 |
+	c''2 b'2 ~ |
+	b'2 r4 b'4 |
+	e'4 fis'4 g'4 a'4 |
+	b'4 bes'4 a'4 as'4 |
+	g'2 fis'2 |
+	e'2. b'4 |
+	d'2. b'4 |
+	a'2. b'4 |
+	d'4 d'4 d'4 b'4 |
+	a'2. b'4 |
+	d'4 d'4 d'4 e'4 |
+	fis'4 fis'4 fis'4 g'4 |
+	a'4 a'4 a'4 b'4 |
+	d''2. e''4 |
+	d''2. c''4 |
+	es'2. d''4 |
+	c''4 b'4 a'4 b'4 |
+	a'2 a'4 b'4 |
+	d'4 d'4 d'4 b'4 |
+	a'4 a'4 a'4 b'4 |
+	g'1 ~ |
+	g'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Am I in love? Am I the vic -- tim of the thing that makes a ti -- ger ten -- der as a
+	dove? There must be some -- thing wrong with me I know it. "I.m" fair -- ly float -- ing
+	while I'm quot -- ing po -- et -- ry. Am I in love? Am I the vic -- tim of the ma -- gic
+	of the moon -- light and a mil -- lion stars a -- bove? Am I in love? I on -- ly wish I
+	knew, _ But if I am, then I'm in love with you.
+}
+{% endif %}

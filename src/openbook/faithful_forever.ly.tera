@@ -1,0 +1,156 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Faithful Forever"
+style = "Jazz"
+composer = "Leo Robin, Ralph Rainger"
+poet = "Leo Robin, Ralph Rainger"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2f035f8b-6d6f-5cca-8efc-5f042d6a5610"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Leo Robin and Ralph Rainger - Faithful Forever.mxl.
+	- source revision: http://wikifonia.org/node/21519/revisions/28437/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check the first ending at source measure 31: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f4 bes2:m f4 |
+	s4 f2:maj9 f4 |
+	a1:m |
+	c2:m d2:7 | \myEndLine
+	g1:m7 |
+	bes1:m |
+	f2:maj7 f2:6 |
+	g2:m7 c2:7 | \myEndLine
+	f4 bes2:m f4 |
+	s4 f2:maj9 f4 |
+	a1:m |
+	c2:m d2:7 | \myEndLine
+	g1:m |
+	bes1:m |
+	f1:maj7 |
+	f1:7 | \myEndLine
+	bes1 |
+	a1:7 |
+	d1:m |
+	s2 f4:aug d4:m7 | \myEndLine
+	g2:7 d2:9.5+ |
+	g1:7 |
+	c1:9 |
+	c1:aug7 | \myEndLine
+	f4 bes2:m f4 |
+	s4 f2:maj9 f4 |
+	a1:m |
+	c2:m d2:7 | \myEndLine
+	g1:m |
+	bes2:m c2:7 |
+	} \alternative {
+	{
+	f1 |
+	g2:m7 c2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	a'4 bes'2 a'4 |
+	c'4 g'2 f'4 |
+	c''4 d''2 c''4 |
+	es'2. d'4 |
+	bes'4 c''2 bes'4 |
+	des'2. f'4 |
+	a'4. a'8 a'2 ~ |
+	a'1 |
+	a'4 bes'2 a'4 |
+	c'4 g'2 f'4 |
+	c''4 d''2 c''4 |
+	es'2. d'4 |
+	bes'4 c''2 bes'4 |
+	des'2. f'4 |
+	a'4. a'8 a'2 ~ |
+	a'2 c''4 f'4 |
+	g'4. g'8 g'2 ~ |
+	g'2 bes'4. a'8 |
+	f'1 ~ |
+	f'2 a'4 f'4 |
+	e'4 e'4 e'4 e'4 |
+	e'4. cis'8 \times 2/3 { d'4 e'4 f'4 } |
+	g'2. c'4 |
+	gis'1 |
+	a'4 bes'2 a'4 |
+	c'4 g'2 f'4 |
+	c''4 d''2 c''4 |
+	es'2. d'4 |
+	bes'4 c''2 bes'4 |
+	des'2 a'2 |
+	} \alternative {
+	{
+	f'2 a'4 c''4 |
+	\times 2/3 { d''4 bes'4 a'4 } g'2 |
+	}
+	{
+	f'1 ~ |
+	}
+	}
+	f'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Faith -- ful for -- ev -- er what ev -- er I do, Re -- mem -- ber I'm true, Re -- mem --
+	ber that. Faith -- ful for -- ev -- er and thank -- ful for you, I'll keep smil -- ing
+	through, re -- mem -- ber that. We may be a -- part now and then But I'll hold you in my
+	heart, till you're in my arms a -- gain. Faith -- ful for -- ev -- er I prom -- ise to be,
+	so al -- ways have faith in me. _ _ _ _ _ _ me.
+}
+{% endif %}

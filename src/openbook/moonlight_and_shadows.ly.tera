@@ -1,0 +1,156 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Moonlight And Shadows"
+style = "Jazz"
+composer = "Frederick Hollander"
+poet = "Leo Robin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "eda7784f-6cc2-5221-830d-197097d09a8c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Frederick Hollander, Leo Robin - Moonlight And Shadows.mxl.
+	- source revision: http://wikifonia.org/node/21570/revisions/28507/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check the first ending at source measure 31: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f2. f4:aug |
+	f1:7 |
+	d2.:m7.5- f4 |
+	s1 | \myEndLine
+	c2.:7 b4:dim |
+	c2.:7 c4:aug7 |
+	f2 d2:m |
+	g2:m7 c2:7 | \myEndLine
+	f2. f4:aug |
+	f1:7 |
+	d2.:m7.5- f4 |
+	s1 | \myEndLine
+	c2.:7 b4:dim |
+	c2.:7 c4:aug7 |
+	f2 g2:m7 |
+	des2:7 f2 | \myEndLine
+	f1:7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	f1:m |
+	s1 |
+	des1:7 |
+	c1:7 | \myEndLine
+	f2. f4:aug |
+	f1:7 |
+	d2.:m7.5- f4 |
+	s1 | \myEndLine
+	c2.:7 b4:dim |
+	c2.:7 c4:aug7 |
+	} \alternative {
+	{
+	f2 d2:m |
+	g2:m c4:7 c4:aug7 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	a'4 c''2 cis''4 |
+	d''4 c''2 a'4 |
+	as'4 g'4 f'4 c'4 ~ |
+	c'2. d'8 des'8 |
+	c'8 bes'4 g'8 ~ g'4 d'8 des'8 |
+	c'8 bes'4 g'8 ~ g'4 d'4 |
+	a'1 ~ |
+	a'1 |
+	a'4 c''2 cis''4 |
+	d''4 c''2 a'4 |
+	as'4 g'4 f'4 c'4 ~ |
+	c'2. d'8 des'8 |
+	c'8 bes'4 g'8 ~ g'4 d'8 des'8 |
+	c'8 bes'4 g'8 ~ g'4 d'4 |
+	f'1 ~ |
+	f'1 |
+	c''4 cis''4 d''4 f'4 ~ |
+	f'2. f'4 |
+	c''4 cis''4 d''4 f'4 ~ |
+	f'1 |
+	f'4 f'4 as'4 as'4 |
+	c''4 c''2 c''4 |
+	des''2. as'4 |
+	c''1 |
+	a'4 c''2 cis''4 |
+	d''4 c''2 a'4 |
+	as'4 g'4 f'4 c'4 ~ |
+	c'2. d'8 des'8 |
+	c'8 bes'4 g'8 ~ g'4 d'8 des'8 |
+	c'8 bes'4 g'8 ~ g'4 d'4 |
+	} \alternative {
+	{
+	f'1 |
+	d'4 f'4 g'4 gis'4 |
+	}
+	{
+	f'1 ~ |
+	}
+	}
+	f'2 ~ f'4 r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Moon -- light and shad -- oes and you in my arms, And a mel -- o -- dy in the bam -- boo
+	tree, my sweet. E -- ven in shad -- ows I feel no a -- larms, While you hold me tight in
+	the jun -- gle night, my sweet. Close to my heart you al -- ways will be, Nev -- er,
+	nev -- er, nev -- er to part from me. Moon -- light and shad -- ows and you in my arms I
+	be -- long to you, you be -- long to me, my sweet. _ _ _ _ sweet.
+}
+{% endif %}

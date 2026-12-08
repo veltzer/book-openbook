@@ -1,0 +1,187 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "By Love Possessed"
+style = "Jazz"
+composer = "Elmer Bernstein"
+poet = "Sammy Cahn"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "7bb7594f-bda6-507e-be2d-ea977e83873b"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Elmer Bernstein, Sammy Cahn - By Love Possessed.mxl.
+	- source revision: http://wikifonia.org/node/8659/revisions/11958/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 36; the archive places successive symbols at the same offset.
+	- check the first ending at source measure 44: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 a2:7 |
+	\repeat volta 2 {
+	d1:m7 |
+	g1:7.9- |
+	c1 | \myEndLine
+	s2 e2:7 |
+	a1:m |
+	e1:m |
+	d1:m7 | \myEndLine
+	g1:7 |
+	c1 |
+	s1 |
+	b1:m7 | \myEndLine
+	e1:7 |
+	a1:m |
+	s1 |
+	e1:m | \myEndLine
+	g2:m6 a2:7 |
+	d1:m7 |
+	g1:7.9- |
+	c1 | \myEndLine
+	s2 e2:7 |
+	a1:m |
+	e1:m |
+	d1:m7 | \myEndLine
+	g1:7 |
+	c1:7 |
+	g1:7 |
+	c1:7 | \myEndLine
+	g1:7 |
+	c2.:7 bes4 |
+	c2.:9 c4:7 |
+	f1:9 | \myEndLine
+	s2 f4:6 c4:6 |
+	d1:m7 |
+	e2:7 b4:m7 e4:7 |
+	a2:m a2:m7 | \myEndLine
+	a2:m6 f2:m6 |
+	c1 |
+	s1 |
+	c1:aug7 | \myEndLine
+	s1 |
+	a1:m |
+	d2:m7 g2:7.9- |
+	} \alternative {
+	{
+	c2 d2:m7 | \myEndLine
+	g4:7 g4:m6 a2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key c \major
+
+	r4 e'8 f'8 \times 2/3 { g'4 f'4 e'4 } |
+	\repeat volta 2 {
+	a'4. d'8 d'4. d'8 |
+	d''2. b'4 |
+	c''4. g'8 g'2 ~ |
+	g'4 b'8 c''8 \times 2/3 { d''4 c''4 b'4 } |
+	c''4. a'16 b'16 \times 2/3 { c''4 b'4 a'4 } |
+	b'4. g'16 a'16 \times 2/3 { b'4 a'4 g'4 } |
+	a'1 ~ |
+	a'4 g'4 g'4 g'4 |
+	f''4. e''8 e''2 ~ |
+	e''4 g'4 f''8 e''8 d''8 c''8 |
+	d''1 ~ |
+	d''4 e'4 e'4 e'4 |
+	d''4. c''8 c''2 ~ |
+	c''4 e'4 d''8 c''8 b'8 a'8 |
+	b'4. g'8 g'2 ~ |
+	g'4 e'8 f'8 \times 2/3 { g'4 f'4 e'4 } |
+	a'4. d'8 d'4. d'8 |
+	d''2. b'4 |
+	c''4. g'8 g'2 ~ |
+	g'4 b'8 c''8 \times 2/3 { d''4 c''4 b'4 } |
+	c''4. a'16 b'16 \times 2/3 { c''4 b'4 a'4 } |
+	b'4. g'16 a'16 \times 2/3 { b'4 a'4 g'4 } |
+	a'1 ~ |
+	a'4 g'4 e'4. d'8 |
+	e'1 ~ |
+	e'4 a'4 \times 2/3 { g'4 e'4 d'4 } |
+	e'1 ~ |
+	e'4 b'4 \times 2/3 { g'4 e'4 d'4 } |
+	e'2. f'4 |
+	g'2. c'4 |
+	a'1 ~ |
+	a'2 f'4 g'4 |
+	a'4 a'2 a'4 |
+	\times 2/3 { b'4 c''4 b'4 } a'4 b'4 |
+	c''1 ~ |
+	c''2 c''2 |
+	d''4. e''8 e''2 ~ |
+	e''2 c''2 |
+	d''4. e''8 e''2 ~ |
+	e''2 c''2 |
+	d''4. e''8 e''2 ~ |
+	e''2 d''2 |
+	} \alternative {
+	{
+	c''2 r2 |
+	r4 e'8 f'8 \times 2/3 { g'4 f'4 e'4 } |
+	}
+	{
+	c''1 ~ |
+	}
+	}
+	c''1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	From the mo -- ment that we car -- ressed, By Love Pos -- sessed was "I;" __ From the
+	mo -- ment we kissed, all my plans to re -- sist were re -- placed with a sigh. __ Your
+	lips were warm on mine, __ And ten -- der was your "touch;" __ I tried so not to care, __
+	but sud -- den -- ly I cared too much. __ All my fears seemed to come to rest, By Love
+	Pos -- sessed was "I;" __ When your arms held me tight, could I ques -- tion the night,
+	could I ask my -- self why? __ I on -- ly know __ I need -- ed you so, __ And wheth -- er
+	the end be high or low __ in the val -- ley, or some -- where a -- top the "crest;" __ By
+	love pos -- sessed, __ by love pos -- sessed __ by love pos -- sessed __ am I. From the
+	mo -- ment that I. __
+}
+{% endif %}

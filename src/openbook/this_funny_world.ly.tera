@@ -1,0 +1,157 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "This Funny World"
+style = "Jazz"
+composer = "Richard Rodgers"
+poet = "Lorenz Hart"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "13ec1a2f-d17a-5964-b77b-2853923b43c7"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Richard Rodgers, Lorenz Hart - This Funny World.mxl.
+	- source revision: http://wikifonia.org/node/16654/revisions/22123/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g1 |
+	d1:7 |
+	g1 |
+	c2 f4:maj7 f4:7 | \myEndLine
+	g1 |
+	d1:7 |
+	f2:m6 e2:7 |
+	d2:m e4:7sus4 e4 | \myEndLine
+	a1:m9 |
+	s4 a2:m d4:7 |
+	g2. g4:sus4 |
+	g1 | \myEndLine
+	e2.:m e4:m7 |
+	fis1:7 |
+	b2:m7 e2:7 |
+	a2:7 d2:m7 | \myEndLine
+	g1 |
+	d1:7 |
+	g1 |
+	c2 d4:7 d4:7.9- | \myEndLine
+	g1 |
+	f2 g2:7 |
+	c2 c2/b |
+	c2/a c2/g | \myEndLine
+	a1:7 |
+	s4 d2.:m7 |
+	g1:7 |
+	c2:6 c2:m6 | \myEndLine
+	g1 |
+	c2 d2:7 |
+	} \alternative {
+	{
+	g4 a2:7.9- d4:7 |
+	ees2:7 d4:7sus4 d4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	g1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	r8 b'8 c''8 b'8 d''4. g'8 |
+	fis'8 g'8 a'8 c'8 ~ c'8 d'8 e'4 |
+	d'2 d'2 |
+	d'''8 e''8 e''8 e''8 e''4 es''4 |
+	r8 b'8 c''8 b'8 d''4. g'8 |
+	fis'8 g'8 a'8 c'8 ~ c'8 d'8 e'4 |
+	d'2 d'2 |
+	d'''8 e''8 e''8 e''8 f''4 e''4 |
+	r8 e'8 fis'8 g'8 ~ g'8 a'8 b'4 |
+	c''4 c''2. |
+	r8 fis'8 g'8 a'8 ~ a'8 b'8 c''4 |
+	d''1 |
+	r8 g'8 a'8 b'8 cis''8 ~ cis''8 d''4 |
+	e''4 e''2 cis''4 |
+	b'8 b'4 fis'8 b'2 |
+	a'8 a'4 e'8 a'2 |
+	r8 b'8 c''8 b'8 d''4. g'8 |
+	fis'8 g'8 a'8 c'8 ~ c'8 d'8 e'4 |
+	d'2 d'2 |
+	d'''8 e''8 e''8 e''8 e''4 es''4 |
+	r8 b'8 c''8 b'8 d''4. g'8 |
+	f'8 g'8 a'8 b'8 ~ b'8 c''8 d''4 |
+	e''1 ~ |
+	e''1 |
+	r8 cis''8 d''8 cis''8 e''4. a'8 |
+	b'8 a'8 d''2. |
+	r8 b'8 c''8 b'8 d''4. g'8 |
+	a'8 g'8 c''2. |
+	r8 b'8 c''8 b'8 d''4. g'8 |
+	e''4 e''4 e''4 fis'4 |
+	} \alternative {
+	{
+	g'1 ~ |
+	g'2. r4 |
+	}
+	{
+	g'1 ~ |
+	g'2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	This fun -- ny world, makes fun of the things __ that you strive for. _ _ _ _ _ _ This
+	fun -- ny world, can laugh at the dreams __ that you live "for;" _ _ _ _ _ _ If you're
+	beat -- en con -- ceal it! There's not pi -- ty for you. For the world can -- not feel it,
+	Just keep to your -- self. Weep to your -- self. This fun -- ny world can turn right a --
+	round __ and for -- get you. _ _ _ _ _ _ It's al -- ways sure to roll right a -- long __
+	when you're through. __ If you are borke you should -- n't mind It's all a joke for you
+	will find, This fun -- ny world is mak -- ing fun of you. __ you. __
+}
+{% endif %}

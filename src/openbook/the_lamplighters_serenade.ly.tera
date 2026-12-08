@@ -1,0 +1,125 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Lamplighter's Serenade"
+style = "Jazz"
+composer = "Paul Francis Webster, Hoagy Carmichael"
+poet = "Paul Francis Webster, Hoagy Carmichael"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "bb831063-0e60-5cc2-b0ce-4e19cd3e5c30"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Paul Francis Webster & Hoagy Carmichael - The Lamplighter's Serenade.mxl.
+	- source revision: http://wikifonia.org/node/19608/revisions/26063/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	bes1 |
+	ees1 |
+	f1:7 | \myEndLine
+	bes1 |
+	s1 |
+	ees2 c2:m7 |
+	f1:7 | \myEndLine
+	bes1 |
+	ees1:7 |
+	bes2:6 g2:7 |
+	c2:m7 f2:7 | \myEndLine
+	bes1 |
+	ees1:7 |
+	bes2:6 g2:7 |
+	c1:7 | \myEndLine
+	c2:m7 f2:7 |
+	bes1 |
+	ees1 |
+	f1:7 | \myEndLine
+	bes1 |
+	s1 |
+	ees2:6 c2:m7.5- |
+	f1:7 | \myEndLine
+	bes1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key bes \major
+
+	r2 r4 r8 f'8 |
+	e'8. f'16 e'8. f'16 d''4. a'8 |
+	c''4. g'8 bes'4. c''8 |
+	a'4 a'8 a'8 a'4 g'8 a'8 |
+	g'8 f'4. ~ f'2 |
+	e'8. f'16 e'8. f'16 d''4. a'8 |
+	c''8. bes'16 a'8. bes'16 g'4. bes'8 |
+	a'4 a'8 bes'8 g'4 a'4 |
+	bes'2 ~ bes'4. bes'8 |
+	a'8. a'16 \times 2/3 { g'8 g'8 a'8 ~ } a'4. g'8 |
+	g'8. g'16 \times 2/3 { f'8 f'8 g'8 ~ } g'4 r8 f'8 |
+	f'4. es'8 f'4 es'8 f'8 |
+	es'8 d'8 ~ d'2 r8 bes'8 |
+	a'8. a'16 \times 2/3 { g'8 g'8 a'8 ~ } a'4. g'8 |
+	g'8. g'16 \times 2/3 { f'8 f'8 g'8 ~ } g'4 r8 f'8 |
+	g'4 g'8 g'8 \times 2/3 { g'4 a'4 bes'4 } |
+	c''2 ~ c''8 bes'8 a'8 g'8 |
+	e'8. f'16 e'8. f'16 d''4. a'8 |
+	c''4. g'8 bes'4. c''8 |
+	a'4 a'8 a'8 a'4 g'8 a'8 |
+	g'8 f'4. ~ f'2 |
+	e'8. f'16 e'8. f'16 d''4. a'8 |
+	c''8. bes'16 a'8. bes'16 es''4. bes'8 |
+	a'4 a'8 bes'8 g'4 a'4 |
+	bes'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	A mo -- ment af -- ter dark a -- round the park an old fash -- ioned gent comes par --
+	ad -- ing dressed in fun -- ny clothes, but sing -- ing as he goes, The Lamp -- light --
+	er's Ser -- e -- nade. The old boy loves to talk with coup -- les on the walk, -- but when
+	it's half af -- ter love -- time, he reach -- es for his sticks and from his bag of tricks
+	he lights ev -- "'ry" star in the sky. And if a la -- dy or a beau should ans -- wer no!
+	he sprink -- les their hearts witg his mag -- ic then he "steal;s" a -- way to sing an --
+	oth -- er day The Lamp -- light -- er's Ser -- e -- nade.
+}
+{% endif %}

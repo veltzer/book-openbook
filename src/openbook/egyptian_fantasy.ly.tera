@@ -1,0 +1,130 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Egyptian Fantasy"
+style = "Jazz"
+composer = "Sidney Bechet"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "47a6c1bd-da93-5474-9327-01b0c45936a0"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Sidney Bechet  - Egyptian Fantasy.mxl.
+	- source revision: http://wikifonia.org/node/13856/revisions/18578/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 15, 17, 18, 20, 21, 23, 25, 26, 28, 29, 32; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2. s2. |
+	f1:m |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	c1:7 |
+	s1 |
+	f1:m | \myEndLine
+	s1 |
+	f1:m |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	c2:7 c2:aug |
+	c2.:7 c8:aug c8:aug |
+	f1:m | \myEndLine
+	s2 e4:7 e4:7 |
+	aes2 des4:7 des4:7 |
+	aes1 |
+	aes2 e4 e4 | \myEndLine
+	aes2 d4:7 d4:7 |
+	ees1:7 |
+	des2 ees4:7 ees4:7 |
+	aes1 | \myEndLine
+	bes2:m7 ees4:aug ees4:aug |
+	aes2 des4:7 des4:7 |
+	aes1 |
+	aes2 e4 e4 | \myEndLine
+	aes2 d4:7 d4:7 |
+	ees1:7 |
+	bes1:m7 |
+	aes4 aes4:dim aes4:dim bes4:m7 | \myEndLine
+	aes1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key as \major
+
+	\partial 2. f'8 as'8 c''8 f'8 as'8 c''8 |
+	f''4. c''8 ~ c''2 |
+	r4 as'8 bes'8 c''8 bes'8 as'8 bes'8 |
+	c''4. as'8 c''2 |
+	r4 as'8 bes'8 c''8 as'8 bes'8 c''8 |
+	bes'4. g'8 bes'2 |
+	r4 g'8 as'8 bes'8 as'8 g'8 bes'8 |
+	as'4. f'8 as'2 |
+	r4 as'8 bes'8 c''8 as'8 bes'8 c''8 |
+	f''4. c''8 ~ c''2 |
+	r4 as'8 bes'8 c''8 bes'8 as'8 bes'8 |
+	c''4. as'8 c''2 |
+	r4 as'8 bes'8 c''8 as'8 bes'8 c''8 |
+	bes'4 des''2 c''4 |
+	g'4 bes'2 as'4 |
+	f'4 g'8 as'8 g'8 f'8 e'8 g'8 |
+	f'8 r8 r4 es''2 |
+	c''4 c''4 b'4 b'4 |
+	c''4 r4 r2 |
+	f'4 f'4 e'4 e'4 |
+	es'4 r4 r2 |
+	r8 g'8 bes'8 g'8 f'8 es'4 as'8 |
+	b'8 c''8 es'8 d'8 des'8 es'8 des'8 bes8 |
+	c'4. es'8 as'2 ~ |
+	as'4 r4 r4 b'4 |
+	c''4 c''4 b'4 b'4 |
+	c''4 r4 r2 |
+	f'4 f'4 e'4 e'4 |
+	es'4 r4 r2 |
+	es'8 es'8 r8 es'8 ~ es'2 |
+	r8 c''4. as'8 es'8 des'8 bes8 |
+	es'4 as2. ~ |
+	as4 f'8 as'8 c''8 f'8 as'8 c''8 |
+	\endBar
+}
+{% endif %}

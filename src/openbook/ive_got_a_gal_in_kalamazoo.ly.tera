@@ -1,0 +1,154 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I've Got a Gal In Kalamazoo"
+style = "Jazz"
+composer = "Harry Warren"
+poet = "Mack Gordon"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "98d0fb27-d2ff-547c-a5bd-bc16bc54ac51"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Harry Warren, Mack Gordon - I've Got a Gal In Kalamazoo.mxl.
+	- source revision: http://wikifonia.org/node/16488/revisions/21926/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 11; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees4. ees1*5/8:7 |
+	aes1 |
+	\repeat volta 2 {
+	ees4. ees1*5/8:7 |
+	aes1 | \myEndLine
+	ees4. f1*5/8:m7 |
+	ees2 e2:dim |
+	f4.:m7 b2:7 f8:m7 |
+	s4. bes1*5/8:7 | \myEndLine
+	ees4. ees1*5/8:7 |
+	} \alternative {
+	{
+	aes1 | \myEndLineVoltaNotLast
+	}
+	{
+	ees8. aes8. ees1*5/8:7 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	s1 | \myEndLine
+	s2 bes2:m6 |
+	c1:7 |
+	s1 |
+	s2.. bes8:7 | \myEndLine
+	s8. g4:dim f1*9/16:m7 |
+	f4.:9 b4:7.5- bes4.:7 |
+	ees4. ees1*5/8:7 |
+	aes1 | \myEndLine
+	ees2 ees2:7 |
+	aes1 |
+	ees4. f1*5/8:m7 |
+	ees2. e4:dim | \myEndLine
+	f4.:m7 bes2:7 f8:m7 |
+	s4. bes1*5/8:7 |
+	s4. c1*5/8:7 |
+	s2 bes2:9 | \myEndLine
+	ees4. ees2:7 aes8 |
+	s4. aes4.:m bes4:7 |
+	ees1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key es \major
+
+	es'8 es'4 es'4 es'4 es'8 ~ |
+	es'8 es'4 es'4 es'4 es'8 ~ |
+	\repeat volta 2 {
+	es'8. g'16 bes'8 es''8 ~ es''2 ~ |
+	es''2 c''2 |
+	bes'8. es'16 es'8 es'8 ~ es'2 ~ |
+	es'2 r4 r8 bes'8 ~ |
+	bes'8. as'16 f'8 bes'8 ~ bes'8. as'16 f'8 bes'8 ~ |
+	bes'8. as'16 f'8 bes'8 ~ bes'4. as'8 |
+	g'8. es'16 es'8 es'8 ~ es'8 es'4 es'8 ~ |
+	} \alternative {
+	{
+	es'8 es'4 es'4 es'4 es'8 ~ |
+	}
+	{
+	es'8 es'4 es'8 ~ es'8 r16 es'16 f'8. g'16 |
+	}
+	}
+	as'8 g'4. es''8 d''4. |
+	as'8. g'16 fis'8. g'16 es''8 d''4. |
+	des''2 bes'8 g'4 e'8 ~ |
+	e'1 |
+	ges'8 f'4. des''8 c''4. |
+	ges'8. f'16 e'8. f'16 des''8 c''4 bes'8 ~ |
+	bes'8. c''16 bes'8. a'16 as'8 es''8 r8 g'8 ~ |
+	g'8 g'4 g'4 g'4. |
+	es'8 es'4 es'4 es'4 es'8 ~ |
+	es'8 es'4 es'4 es'4 es'8 ~ |
+	es'8. g'16 bes'8 es''8 ~ es''2 ~ |
+	es''2 c''2 |
+	bes'8. es'16 es'8 es'8 ~ es'2 ~ |
+	es'2 r4 r8 bes'8 ~ |
+	bes'8. as'16 f'8 bes'8 ~ bes'8. as'16 f'8 bes'8 ~ |
+	bes'8. as'16 f'8 bes'8 ~ bes'4. as'8 |
+	g'8. g'16 g'8 g'8 ~ g'2 |
+	r8. ges''16 f''8. es''16 ges''8. f''16 es''8. c''16 |
+	es''8 es''4 es''4 es''4 es''8 |
+	es''8 es''4 es''8 es''8. es'16 g'4 |
+	es'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	A B C D E F G H I got a gal in Ka -- la -- ma -- zoo Don't wan -- na boast but I know
+	she's the toast of Ka -- la -- ma -- zoo zoo zoo zoo zoo zoo Years zoo zoo I'm gon -- na
+	send a wire _ hop -- pin on a fly -- er leav -- "in'" to day. Am I dream -- "in'?" I can
+	hear her screa -- "min'" "\"Hy" -- a Mis -- ter Jack -- "son\"" ev -- ry things O K A L A
+	M A Z O Oh what a gal a real pip -- per -- oo. I'll make my bid for that freck -- le faced
+	kid I'm hur -- ry -- in to. I'm "goin'" to Mi -- chi -- gan to see the swee -- test gal _
+	in Ka _ la -- ma zoo.
+}
+{% endif %}

@@ -1,0 +1,176 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Come On Home"
+style = "Jazz"
+composer = "Horace Silver"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "10177ff3-dafc-5266-93a4-81855dd282cc"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Horace Silver - Come On Home.mxl.
+	- source revision: http://wikifonia.org/node/21248/revisions/28057/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	\repeat volta 2 {
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	} \alternative {
+	{
+	s1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	ees1:m6 |
+	f2:m7 bes2:7 | \myEndLine
+	ees1:m6 |
+	bes2:m7 ees2:7 |
+	aes1:m6 |
+	f2:m7 bes2:7 | \myEndLine
+	ees1:m6 |
+	ees1:m6 |
+	fis2:m7 b2:7 |
+	f2:m7 bes2:7 | \myEndLine
+	ees2:m6 c2:7 |
+	b2:7 bes2:7 |
+	}
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key ges \major
+
+	\partial 4 \times 2/3 { r8 c'8 es'8 } |
+	es'4 r4 r2 |
+	r2 \times 2/3 { r8 es'8 ges'8 } \times 2/3 { as'8 ges'8 es'8 } |
+	ges'4 r4 r2 |
+	r2 bes'16 des''8. as'32 a'32 as'32 ges'32 es'16 des'16 |
+	es'4 r4 r2 |
+	r4 \times 2/3 { ges'8 f'8 es'8 } des'8 bes8 f'8 c'8 ~ |
+	c'1 |
+	\times 2/3 { r8 r8 bes'8 } \times 2/3 { des''8 bes'8 des''8 } \times 2/3 { bes'8 ges'8 bes'8 } \times 2/3 { ges'8 es'8 b8 } |
+	bes1 ~ |
+	bes2 r4 \times 2/3 { es'8 ges'8 as'8 } |
+	\repeat volta 2 {
+	\times 2/3 { as'8 ges'8 bes'8 } r4 r4 \times 2/3 { es'8 ges'8 as'8 } |
+	\times 2/3 { as'8 ges'8 es'8 } r4 r4 \times 2/3 { es'8 ges'8 as'8 } |
+	\times 2/3 { as'8 ges'8 bes'8 } r4 \times 2/3 { r8 des''8 a'8 } \times 2/3 { as'8 ges'8 es'8 } |
+	\times 2/3 { as'8 ges'8 es'8 } r4 r4 \times 2/3 { as'8 ces''8 des''8 } |
+	\times 2/3 { des''8 ces''8 es''8 } r4 r4 \times 2/3 { as'8 ces''8 des''8 } |
+	\times 2/3 { des''8 ces''8 as'8 } r4 r4 \times 2/3 { es'8 ges'8 as'8 } |
+	\times 2/3 { as'8 ges'8 bes'8 } r4 \times 2/3 { r8 des''8 a'8 } \times 2/3 { as'8 ges'8 es'8 } |
+	\times 2/3 { as'8 ges'8 es'8 } r4 r4 \times 2/3 { es'8 ges'8 as'8 } |
+	\times 2/3 { fis'8 dis'8 b8 } r4 r4 \times 2/3 { r8 d'8 fis'8 } |
+	\times 2/3 { f'8 d'8 bes8 } r4 r4 \times 2/3 { r8 c'8 es'8 } |
+	} \alternative {
+	{
+	es'4 r4 r2 |
+	r2 r4 \times 2/3 { es'8 ges'8 as'8 } |
+	}
+	{
+	R1 |
+	}
+	}
+	\repeat volta 2 {
+	r4 r4 r4 r4 |
+	r4 r4 r4 r4 |
+	r4 r4 r4 r4 |
+	r4 r4 r4 r4 |
+	r4 r4 r4 r4 |
+	r4 r4 r4 r4 |
+	r4 r4 r4 r4 |
+	r4 r4 r4 r4 |
+	r4 _\markup{ \bold\tiny {After solos D.S. al Coda ( no repeat )} } r4 r4 r4 |
+	r4 r4 r4 r4 |
+	r4 r4 r4 r4 |
+	r4 r4 r4 \times 2/3 { es'8 ges'8 as'8 } |
+	}
+	es'4 r4 r2 |
+	r2 \times 2/3 { r8 es'8 ges'8 } \times 2/3 { as'8 ges'8 es'8 } |
+	ges'4 r4 r2 |
+	r2 bes'16 des''8. as'32 a'32 as'32 ges'32 es'16 des'16 |
+	es'4 r4 r2 |
+	r4 \times 2/3 { ges'8 f'8 es'8 } des'8 bes8 f'8 c'8 ~ |
+	c'1 |
+	\times 2/3 { r8 r8 bes'8 } \times 2/3 { des''8 bes'8 des''8 } \times 2/3 { bes'8 ges'8 bes'8 } \times 2/3 { ges'8 es'8 b8 } |
+	bes1 ~ |
+	bes2. \times 2/3 { b'8 bes'8 e'8 } |
+	es'4 r4 r2 |
+	\endBar
+}
+{% endif %}

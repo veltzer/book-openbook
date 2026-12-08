@@ -1,0 +1,167 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Hi-Lili Hi-Lo"
+style = "Jazz"
+composer = "Bronislau Kaper"
+poet = "Helen Deutsch"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e8d1310b-d02a-50bb-bf26-39df223db8a0"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Bronislau Kaper, Helen Deutsch - Hi-Lili Hi-Lo.mxl.
+	- source revision: http://wikifonia.org/node/4636/revisions/6283/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	\repeat volta 2 {
+	c2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	g2.:7 | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	d2.:m7 | \myEndLine
+	g2.:7 |
+	d2.:m7 |
+	g2.:7 |
+	c2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	g2.:m |
+	c2. |
+	f2. | \myEndLine
+	s2. |
+	d2.:m7 |
+	g2.:7 |
+	c2. | \myEndLine
+	s2. |
+	g2.:7 |
+	s2. |
+	c2. | \myEndLine
+	s2. |
+	f2. |
+	g2.:7 |
+	c2. | \myEndLine
+	s2. |
+	g2.:7 |
+	s2. |
+	c2. | \myEndLine
+	s2. |
+	}
+	g2.:7 |
+	s2. |
+	c2. | \myEndLine
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	r2 g'4 |
+	\repeat volta 2 {
+	e''2 c''4 |
+	g'4 c''4 e''4 |
+	a''2. |
+	g''2 g'4 |
+	g'4 e''4 g'4 |
+	g'4 e''4 f''4 |
+	d''2. ~ |
+	d''2 g'4 |
+	d''2 b'4 |
+	g'4 b'4 d''4 |
+	a''2 g''4 |
+	d''2 g'4 |
+	g''2 g''4 |
+	g''2 f''4 |
+	e''2. ~ |
+	e''2 g'4 |
+	e''2 c''4 |
+	g'4 c''4 e''4 |
+	a''2. |
+	g''2 g'4 |
+	g''2 g''4 |
+	g''4 f''4 e''4 |
+	a'2. ~ |
+	a'2 a'4 |
+	a'4 f''4 a'4 |
+	a'4 f''4 a'4 |
+	g'2 e''4 |
+	c''2 g'4 |
+	g'4 d''4 g'4 |
+	g'4 d''4 g'4 |
+	e''2. ~ |
+	e''2 a'4 |
+	a'4 f''4 a'4 |
+	a'4 f''4 a'4 |
+	g'2 e''4 |
+	c''2 g'4 |
+	g'4 d''4 g'4 |
+	g'4 d''4 g'4 |
+	c''2. ~ |
+	c''2 g'4 |
+	}
+	g'4 d''4 g'4 |
+	g'4 g''4 e''4 |
+	c''2. ~ |
+	c''2 r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	A song of love is a sad song hi Li -- li hi Li -- li hi -- lo a song of love is a song of
+	woe dont ask me how I know a song of love is a sad song for I have loved and its so I sit
+	at the win -- dow and watch the rain hi Li -- li hi Li -- li hi -- lo to -- mor -- row
+	I'll prob -- a -- bly love a -- gain hi Li -- li hi Li -- li hi lo A Li -- li hi Li -- li
+	HI -- Lo.
+}
+{% endif %}

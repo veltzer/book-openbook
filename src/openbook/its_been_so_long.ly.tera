@@ -1,0 +1,174 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "It's Been So Long"
+style = "Jazz"
+composer = "Walter Donaldson"
+poet = "Harold Adamson"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "99326ae3-be6f-51df-add9-99d60e42c54e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Walter Donaldson, Harold Adamson - It's Been So Long.mxl.
+	- source revision: http://wikifonia.org/node/18515/revisions/24511/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees2 c2:7 |
+	f1:m |
+	aes2:m6 bes2:7 |
+	ees1 | \myEndLine
+	s2 c2:7 |
+	f1:m |
+	f1:9 |
+	s4 f4:dim ees4 ees4:dim | \myEndLine
+	\repeat volta 2 {
+	bes1:m6 |
+	c1:7 |
+	bes2:m6 c2:7 |
+	bes2:m6 c2:7 | \myEndLine
+	f1:9 |
+	f1:7 |
+	f2:9 f2:7 |
+	f2:9 f2:7 | \myEndLine
+	bes1:7 |
+	s1 |
+	s1 |
+	f4:m fis4 g2:m | \myEndLine
+	ees1 |
+	s1 |
+	ees1 |
+	s4 ees4:dim ees4 ees4:dim | \myEndLine
+	bes1:m6 |
+	c1:7 |
+	bes2:m6 c2:7 |
+	bes2:m6 c2:7 | \myEndLine
+	f1:9 |
+	f1:7 |
+	f2:9 f2:7 |
+	f2:9 f2:7 | \myEndLine
+	ees1 |
+	d1:7 |
+	g1:7 |
+	c1:7 | \myEndLine
+	f1:7 |
+	bes1:7 |
+	} \alternative {
+	{
+	ees2 ees2:dim |
+	ees4:7 ees4:dim ees4 ees4:dim | \myEndLineVoltaNotLast
+	}
+	{
+	ees2 f2:m7 |
+	ees1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key es \major
+
+	r8 bes'8 g'8 bes'8 des''8 c''8 fis'8 g'8 |
+	bes'1 |
+	r8 as'8 as'8 as'8 as'8 as'8 g'8 fis'8 |
+	g'1 |
+	r8 bes'8 g'8 bes'8 des''8 c''8 fis'8 g'8 |
+	bes'1 |
+	r8 g'8 g'8 g'8 g'8 g'8 f'8 es'8 |
+	bes'4 a'4 bes'4 c''4 |
+	\repeat volta 2 {
+	des''1 |
+	c''2 ~ c''8 fis'4 g'8 |
+	des''4 des''8 c''8 ~ c''8 fis'4 g'8 |
+	des''4 des''8 c''8 ~ c''8 b4 c'8 |
+	g'1 |
+	f'2 ~ f'8 b4 c'8 |
+	g'4 g'8 f'8 ~ f'8 b4 c'8 |
+	g'4 g'8 f'8 ~ f'8 g'4 f'8 |
+	g'4 bes'8 g'8 ~ g'8 f'4. |
+	g'2. f'4 |
+	g'4 bes'8 g'8 ~ g'8 f'4. |
+	g'1 |
+	c''8 es''4 c''8 ~ c''2 |
+	c''8 es''4 c''8 ~ c''4. bes'8 |
+	c''4 es''4 c''8 g'4. |
+	bes'4 a'4 bes'4 c''4 |
+	des''1 |
+	c''2 ~ c''8 fis'4 g'8 |
+	des''4 des''8 c''8 ~ c''8 fis'4 g'8 |
+	des''4 des''8 c''8 ~ c''8 b4 c'8 |
+	g'1 |
+	f'2 ~ f'8 b4 c'8 |
+	g'4 g'8 f'8 ~ f'8 b4 c'8 |
+	g'4 g'8 f'8 ~ f'4 es'8 f'8 |
+	g'4 bes'4 bes'8 g'4 c''8 ~ |
+	c''4 c''4 c''8 d''4 g'8 ~ |
+	g'1 ~ |
+	g'4 bes'4 b'4 c''4 |
+	g'1 |
+	bes'1 |
+	} \alternative {
+	{
+	es''1 ~ |
+	es''8 r8 a'4 bes'4 c''4 |
+	}
+	{
+	es''1 ~ |
+	es''2 ~ es''4 r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I think of things we used to do And won -- der why we had to part, I think of all the joys
+	we knew And there's a long -- ing in my heart "'cause" it's been so long __ since I held
+	you tight, __ When we said good -- night, __ It's been so long __ hon -- ey can't you
+	see __ What you've done to me. __ I've been in a kind __ of daze, For days and days __ and
+	days, Feel -- "in'" blue __ miss -- "in'" you __ in oh, so man -- y ways "'cause" it was
+	so nice __ When we had that date, __ Ev -- "'ry" night at eight, __ It was so nice __ Then
+	we said good -- bye __ What a fool was I __ Let me get back in your arms __ Where I be --
+	long __ "'cause" it's been oh! so long. __ "'cause" it's been long. __
+}
+{% endif %}

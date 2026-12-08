@@ -1,0 +1,161 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Can't Begin To Tell You"
+style = "Jazz"
+composer = "James Monaco"
+poet = "Mack Gordon"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c868acc5-3b86-5816-9845-eee35c27f882"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/James Monaco, Mack Gordon - I Can't Begin To Tell You.mxl.
+	- source revision: http://wikifonia.org/node/4495/revisions/6064/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 8, 9, 16, 32, 34; the archive places successive symbols at the same offset.
+	- check the first ending at source measure 32: the archived bracket stops before its repeat sign and was extended to it.
+	- check source measure 35: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	c2 c2:maj7 |
+	g2.:m6 a4:7 |
+	d2:m7 a2:7 | \myEndLine
+	d1:9 |
+	g1:7 |
+	d2:m7 g2:7 |
+	c2 e2:dim | \myEndLine
+	d2:m7 g2:7 |
+	c2 c2:maj7 |
+	g2.:m6 a4:7 |
+	d2:m a2:7 | \myEndLine
+	d2.:m7 d4:9 |
+	g2:7 e4:m ees4 |
+	g1:7 |
+	c2 aes2:7 | \myEndLine
+	s2. c4:7 |
+	f1 |
+	e1:7 |
+	a1:7 | \myEndLine
+	a1:7 |
+	d2 d2:7 |
+	d2:6 d2:7 |
+	f2 g2:7 | \myEndLine
+	d2.:m7 g4:7 |
+	c2 c2:maj7 |
+	g2.:m6 a4:7 |
+	d1:m7 | \myEndLine
+	d1 |
+	g2:7 e4.:m ees8 |
+	g1:7 |
+	} \alternative {
+	{
+	c2 a2:m7 | \myEndLine
+	d2.:m7 g4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c1*1/3 a1*1/3:m6 f1*1/3:m | \myEndLineVoltaLast
+	}
+	}
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4 g'4 |
+	\repeat volta 2 {
+	c''4. b'8 d''4. c''8 |
+	g'4 e'2 f'4 |
+	e'4 d'4 cis'4 d'4 |
+	a'2. a'4 |
+	d''4. cis''8 e''4. d''8 |
+	a'4 ais'4 b'4 d''4 |
+	g'1 ~ |
+	g'2. g'4 |
+	c''4. b'8 d''4. c''8 |
+	g'4 e'2 f'4 |
+	e'4 d'4 cis'4 d'4 |
+	a'2. e''4 |
+	d''4 b'4 g'4 ges'4 |
+	f'4 g'4 b'4 d''4 |
+	c''1 ~ |
+	c''2. e''4 |
+	d''4 c''4 b'4 a'4 |
+	gis'4 b'2 b'4 |
+	a'4 b'4 e'4 b'4 |
+	a'2. a'4 |
+	d''4 des''4 c''4. d''8 |
+	b'4 d''4 a'4. b'8 |
+	a'4 g'4 d''4 b'4 |
+	a'2. g'4 |
+	c''4. b'8 d''4. c''8 |
+	g'4 e'2 f'4 |
+	e'4 d'4 cis'4 d'4 |
+	a'2. e''4 |
+	d''4. b'8 g'4. ges'8 |
+	f'4 g'4 b'4 d''4 |
+	} \alternative {
+	{
+	c''1 ~ |
+	c''2. g'4 |
+	}
+	{
+	c''1 |
+	}
+	}
+	c''2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I can't be -- gin to tell you, how much you mean to me. My world would end if ev -- er we
+	were through. I can't be -- gin to tell you how hap -- py I would be, If I could speak my
+	mind like oth -- ers do. I make such pret -- ty speach -- es when -- ev -- er we're a --
+	part, but when your near the words I choose re -- fuse to leave my heart. So take the
+	sweet -- est phras -- es the work has ev -- er known, and make be -- lieve I've said them
+	all to you. I you.
+}
+{% endif %}

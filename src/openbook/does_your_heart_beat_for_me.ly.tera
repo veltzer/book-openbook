@@ -1,0 +1,138 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Does Your Heart Beat For Me"
+style = "Jazz"
+composer = "Russ Morgan, Arnold Johnson"
+poet = "Mitchell Parish"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "5dc1dc42-2650-5a9b-90ce-559da8b488af"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Russ Morgan, Arnold Johnson, Mitchell Parish - Does Your Heart Beat For Me.mxl.
+	- source revision: http://wikifonia.org/node/9941/revisions/13502/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	d2:7 c2 |
+	d1:7 |
+	s1 | \myEndLine
+	d2:7 b4:m a4:m |
+	g1 |
+	s2 c2 |
+	g1 | \myEndLine
+	s1 |
+	a1:m |
+	s4 b2.:m |
+	a1:m | \myEndLine
+	d1:7 |
+	g1 |
+	s2 fis2 |
+	g1 | \myEndLine
+	s2 c4 cis4 |
+	d1:7 |
+	d1:7 |
+	s1 | \myEndLine
+	s2 b4:m a4:m |
+	g1 |
+	s2 a2:m |
+	b1:7 | \myEndLine
+	s2 bes4:7 b4:7 |
+	e1 |
+	s1 |
+	a1:7 | \myEndLine
+	s1 |
+	d1:7 |
+	s1 |
+	g1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key g \major
+
+	r2 gis'4 a'4 |
+	d''4 des''4 c''2 ~ |
+	c''2 gis'4 a'4 |
+	d''4 des''4 c''2 ~ |
+	c''2 b'4 a'4 |
+	g'2 g'2 ~ |
+	g'2 c''2 |
+	b'1 ~ |
+	b'2 d'2 |
+	a'2 a'2 ~ |
+	a'4 b'4 d''4 b'4 |
+	a'2 a'2 ~ |
+	a'2 d'2 |
+	b'2 b'2 ~ |
+	b'2 ais'2 |
+	b'1 ~ |
+	b'2 c''4 cis''4 |
+	d''4 des''4 c''2 ~ |
+	c''2 gis'4 a'4 |
+	d''4 des''4 c''2 ~ |
+	c''2 b'4 a'4 |
+	g'2 g'2 ~ |
+	g'2 c''2 |
+	b'1 ~ |
+	b'2 bes'4 b'4 |
+	e''2 c''2 ~ |
+	c''2 b'2 |
+	e''2 b'2 ~ |
+	b'2 a'4 b'4 |
+	d''2 b'2 ~ |
+	b'2 a'2 |
+	g'1 ~ |
+	g'4. r8 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	"Tho'" we said "\"good" -- "bye,\"" __ when the moon is high, __ Does your heart beat __
+	for me? __ I won -- der __ if I still lin -- ger __ in your mem -- o -- ry. __ When you
+	hear my name __ is the thrill the same __ as it once used __ to be? __ When you're lone --
+	some __ my sweet -- heart, __ Soes your hear beat __ for me.
+}
+{% endif %}

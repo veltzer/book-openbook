@@ -1,0 +1,138 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "How Soon"
+style = "Jazz"
+composer = "Henry Mancini"
+poet = "Al Stillman"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "81aba45f-1490-59f6-a128-21d438be861f"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Henry Mancini, Al Stillman - How Soon.mxl.
+	- source revision: http://wikifonia.org/node/21903/revisions/28924/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	f1 |
+	s1 |
+	g1:m/f | \myEndLine
+	s1 |
+	c1:7/f |
+	s1 |
+	f1 | \myEndLine
+	c1:m/ees |
+	d1:7 |
+	s1 |
+	g1:m | \myEndLine
+	g1:m/f |
+	c1:m/ees |
+	d1:7 |
+	g1:m7.5- | \myEndLine
+	s1 |
+	f1 |
+	s1 |
+	g1:m/f | \myEndLine
+	s1 |
+	c1:7/f |
+	s1 |
+	s1 | \myEndLine
+	d1:7 |
+	g1:m |
+	gis1:dim |
+	f1/a | \myEndLine
+	b1:m7.5- |
+	g1:m7 |
+	c1:7 |
+	f1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\partial 4 c'4 |
+	bes'2. a'4 |
+	e'4 f'4 g'4 a'4 |
+	c''1 ~ |
+	c''2. bes'4 |
+	a'2. g'4 |
+	f'4 e'4 f'4. g'8 |
+	c'1 ~ |
+	c'2. c'4 |
+	bes'2 a'2 ~ |
+	a'4 d'4 es'4. d'8 |
+	c''2 bes'2 ~ |
+	bes'4 d'4 es'4. d'8 |
+	d''2. c''4 |
+	gis'2. a'4 |
+	bes'1 ~ |
+	bes'2. c'4 |
+	bes'2. a'4 |
+	e'4 f'4 g'4 a'4 |
+	c''1 ~ |
+	c''2. bes'4 |
+	a'2. g'4 |
+	f'4 e'4 f'4. g'8 |
+	c''1 ~ |
+	c''2. d''4 |
+	d''2. d''4 |
+	d''4 d''4 e''4 f''4 |
+	f''2. c''4 |
+	a'2. f'4 |
+	d'2. bes'4 |
+	e'2. c'4 |
+	f'1 ~ |
+	f'4 r4 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	How soon the flame of love can die. How soon good -- night be -- comes good -- bye. You're
+	gone now, and life goes on now, and ev -- ry thing seems out of tune, But time can make a
+	change of heart. And love can make a -- no -- ther start. Some day you may come back to me
+	to stay, but who can say how soon.
+}
+{% endif %}

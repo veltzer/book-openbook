@@ -1,0 +1,140 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Paradise"
+style = "Jazz"
+composer = "Nacio Herb Brown"
+poet = "Gordon Clifford, Nacio Herb Brown"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "9269fde8-a4fe-5ab8-9d76-50ee7852ada0"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Nacio Herb Brown, Gordon Clifford - Paradise.mxl.
+	- source revision: http://wikifonia.org/node/9990/revisions/20147/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 15; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f2.:7 |
+	bes2. |
+	s2. |
+	f2.:7 | \myEndLine
+	s2. |
+	bes2. |
+	s2. |
+	f2.:7 | \myEndLine
+	s2. |
+	bes2.:7 |
+	ees2. |
+	ees2.:m6 | \myEndLine
+	s2. |
+	c2.:9 |
+	c4:7 g4:m7 c4:7 |
+	f2.:9 | \myEndLine
+	f2.:7 |
+	bes2. |
+	s2. |
+	f2.:7 | \myEndLine
+	s2. |
+	bes2. |
+	s2. |
+	f2.:7 | \myEndLine
+	s2. |
+	c2.:m7 |
+	bes2.:aug |
+	ees2. | \myEndLine
+	ees2.:m6 |
+	c2.:m7 |
+	f2.:7 |
+	bes2. | \myEndLine
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key bes \major
+
+	r4. e'8 f'8 fis'8 |
+	g'2 f'4 |
+	d'4. e'8 f'8 fis'8 |
+	g'4. a'8 d''8 cis''8 |
+	d''4. e'8 f'8 fis'8 |
+	g'2 f'4 |
+	d'4. e'8 f'8 fis'8 |
+	g'4. a'8 d''8 cis''8 |
+	d''2 c''4 |
+	bes'2 g'4 |
+	es'2 es'4 |
+	bes'2 g'4 |
+	es'2 es'8 es'8 |
+	d'4 a'4 as'4 |
+	g'2. |
+	g'4 d''4 des''4 |
+	c''4 ~ c''8 e'8 f'8 fis'8 |
+	g'2 f'4 |
+	d'4. e'8 f'8 fis'8 |
+	g'4. a'8 d''8 cis''8 |
+	d''4. e'8 f'8 fis'8 |
+	g'2 f'4 |
+	d'4. e'8 f'8 fis'8 |
+	g'4. a'8 d''8 cis''8 |
+	d''2 c''4 |
+	f'4. bes'8 a'8 bes'8 |
+	fis'4. bes'8 a'8 bes'8 |
+	g'4. bes'8 a'8 bes'8 |
+	ges'2 f'8 fis'8 |
+	g'2 gis'4 |
+	a'2 d''4 |
+	bes'2. ~ |
+	bes'2. |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	And then she holds my hand, Mm __ _ _ _ _ _ _ _ And then I un -- der -- stand, Mm __ _ _ _
+	_ _ _ _ Her eyes a -- fire with one de -- sire, Then a heav -- en -- ly kiss, Could I
+	re -- sist? __ And then she dims the lights, Mm __ _ _ _ _ _ _ _ And then she holds me
+	tight, Mm __ _ _ _ _ _ _ _ Her kiss, each fond ca -- ress, they lead the way to hap --
+	pi -- ness, she takes me to Par -- a dise. __
+}
+{% endif %}

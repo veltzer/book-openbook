@@ -1,0 +1,137 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Marta"
+style = "Jazz"
+composer = "L.Wolfe Gilbert, Moises Simons"
+poet = "L.Wolfe Gilbert, Moises Simons"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "86f73a6a-75e3-5437-9538-f2dddf74a40d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/L.Wolfe Gilbert, Moises Simons - Marta.mxl.
+	- source revision: http://wikifonia.org/node/7289/revisions/10040/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees1 |
+	g2 ges2 |
+	f1:m7 |
+	bes1:7 | \myEndLine
+	s1 |
+	s2 bes2:7 |
+	ees1 |
+	s1 | \myEndLine
+	c1:7 |
+	s1 |
+	f1:7 |
+	s1 | \myEndLine
+	c2:m7 f2:7 |
+	c2:m7 f2:7 |
+	bes1:7 |
+	s1 | \myEndLine
+	ees1 |
+	g2 ges2 |
+	f1:m7 |
+	bes1:7 | \myEndLine
+	s1 |
+	s1 |
+	ees1 |
+	s1 | \myEndLine
+	bes1:m7 |
+	s4 ees2.:7 |
+	aes1 |
+	s2 f2:7 | \myEndLine
+	ees1 |
+	bes1:7 |
+	ees1 |
+	aes2. ees4 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	es''2 d''2 ~ |
+	d''4 bes'8 c''8 d''4 c''8 d''8 |
+	c''2 as'2 ~ |
+	as'1 |
+	d''2 c''2 ~ |
+	c''4 as'8 bes'8 c''8 bes'8 c''4 |
+	bes'1 ~ |
+	bes'2 r2 |
+	des''2 e'2 ~ |
+	e'4 g'8 as'8 c''4 as'8 g'8 |
+	g'2 f'2 ~ |
+	f'4 c'8 d'8 es'4 f'8 a'8 |
+	g'2 f'2 ~ |
+	f'4 c'8 d'8 es'4 f'8 g'8 |
+	bes'1 ~ |
+	bes'2 r2 |
+	es''2 d''2 ~ |
+	d''4 bes'8 c''8 d''4 c''8 d''8 |
+	c''2 as'2 ~ |
+	as'2. r4 |
+	d''2 c''2 ~ |
+	c''4 as'8 bes'8 c''4 bes'8 c''8 |
+	bes'1 ~ |
+	bes'1 |
+	c''2 bes'2 ~ |
+	bes'4 es'8 f'8 g'4 es''8 c''8 |
+	g'2 f'2 ~ |
+	f'4 c'8 d'8 es'4 d'8 c'8 |
+	bes'1 ~ |
+	bes'4 bes'8 c''8 d''4 c''8 bes'8 |
+	es''1 ~ |
+	es''2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Mar ta ramb -- ling rose of the wild -- wood Mar -- ta with your frag -- rance di -- vine
+	Rose -- bud of the days of my child -- hood watched you bloom in the wild -- wood -- and I
+	hoped you'd be mine Mar -- ta now your eyes beam at twi -- light spark -- ling like each
+	dew -- drop at dawn Mar -- ta when I look for your love -- light I a -- wake with a sigh
+	and I find you are gone.
+}
+{% endif %}

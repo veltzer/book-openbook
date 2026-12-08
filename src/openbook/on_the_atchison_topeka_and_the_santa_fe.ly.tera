@@ -1,0 +1,174 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "On The Atchison, Topeka And The Santa Fe"
+style = "Jazz"
+composer = "Harry Warren"
+poet = "Johnny Mercer"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "ce3f3dde-aca0-54bf-87c6-88f1bc43e256"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Harry Warren, Johnny Mercer - On The Atchison, Topeka And The Santa Fe.mxl.
+	- source revision: http://wikifonia.org/node/9220/revisions/12643/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check the first ending at source measure 37: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	g2:7 c2 |
+	s1 |
+	s2. f4 | \myEndLine
+	c4. f8:6 c4 g4:aug |
+	c4 g4:7 c4 g4:7 |
+	c4. g8:dim a4:m aes4:7 |
+	c4 gis4:dim a4:m d4:m7 | \myEndLine
+	g4.:7 c1*5/8 |
+	s1 |
+	s2. g4:7 |
+	c4 g4:7 c2 | \myEndLine
+	s1 |
+	s1*11/16 f1*5/16 |
+	c4. f8:6 c4 g4:aug |
+	c4 g4:7 c4 g4:7 | \myEndLine
+	c4. gis8:dim a4:m aes4:7 |
+	c4 gis4:dim a4:m d4:m7 |
+	g2:7 c4 ees4:7 |
+	aes1:6 | \myEndLine
+	s1 |
+	s1 |
+	ees2:maj7 aes2 |
+	s4 ees4:maj7 aes4.:6 ees8 | \myEndLine
+	aes1:6 |
+	s1 |
+	s4 ees4:maj7 aes2:6 |
+	c4:m ees4:maj7 f4:m6 g4:m7 | \myEndLine
+	f4.:m aes8:maj7 f4:m6 g4:7 |
+	c4 g4:7 c2 |
+	s1 |
+	s2. f4 | \myEndLine
+	c4. f8:6 c4 g4:aug |
+	c4 g4:7 c2:maj7 |
+	c2:7 f4:6 d4:m7.5- |
+	c4 gis4:dim a4:m des4:m7 | \myEndLine
+	} \alternative {
+	{
+	g4.:7 c1*5/8 |
+	s1 |
+	s2. g4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	g4.:7 c1*5/8 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4 g'8. g'16 |
+	\repeat volta 2 {
+	c'4 d'4 e'8 g'4. |
+	e''8 d''4 c''8 ~ c''4. d''8 |
+	e''8. e''16 d''8. d''16 c''8. c''16 a'8. a'16 |
+	g'8 f'4 e'8 ~ e'4 g'8. g'16 |
+	c'4 d'4 e'4 g'8. g'16 |
+	e''8 d''4 c''8 ~ c''4 c''8. d''16 |
+	e''8. e''16 d''8. d''16 c''8. c''16 a'8. a'16 |
+	g'8 b'4 c''8 ~ c''4 r4 |
+	R1 |
+	r2 r4 g'8. g'16 |
+	c'4 d'4 e'8 g'4. |
+	e''8 d''4 c''8 ~ c''4. d''8 |
+	e''8. e''16 d''8. d''16 c''8. c''16 a'8. a'16 |
+	g'8 f'4 e'8 ~ e'4 g'8. g'16 |
+	c'4 d'4 e'4 g'8. g'16 |
+	e''8 d''4 c''8 ~ c''4 c''8. d''16 |
+	e''8. e''16 d''8. d''16 c''8. c''16 a'8. a'16 |
+	g'8 b'4 c''8 ~ c''4 c''8. bes'16 |
+	c''1 ~ |
+	c''2. es''8. c''16 |
+	es''4. c''8 es''4. c''8 |
+	es''4 d''4 c''4. d''8 |
+	e''8. e''16 d''8. d''16 c''8 bes'4 c''8 ~ |
+	c''2. es''8. c''16 |
+	es''4. c''8 es''4. c''8 |
+	es''4 d''4 c''4. d''8 |
+	es''8. es''16 d''8. d''16 c''8. c''16 bes'8. bes'16 |
+	as'8 g'4 f'8 ~ f'4 g'8. g'16 |
+	c'4 d'4 e'8 g'4. |
+	e''8 d''4 c''8 ~ c''4. d''8 |
+	e''8. e''16 d''8. d''16 c''8. c''16 a'8. a'16 |
+	g'8 f'4 e'8 ~ e'4 g'8. g'16 |
+	c'4 d'4 e'8 g'4. |
+	e''8 d''4 c''8 ~ c''4 c''8. d''16 |
+	e''8. e''16 d''8. d''16 c''8. c''16 a'8. a'16 |
+	} \alternative {
+	{
+	g'8 b'4 c''8 ~ c''4 r4 |
+	R1 |
+	r2 r4 g'8. g'16 |
+	}
+	{
+	g'8 b'4 c''8 ~ c''4 r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Do yuh hear that whis -- tle down the line? __ I fig -- ure that it's en -- gine num --
+	ber for -- ty nine, __ She's the on -- ly one that -- "'ll" sound that way. __ On the
+	Atch -- i -- son, To -- pe -- ka and the Sna -- ta Fe. __ See the "ol'" smoke ris -- in
+	"'round" the bend, __ I reck -- on that she knows she's gon -- na meet a friend, __ Folks
+	a -- round these parts get the time "o'" day __ From the Atch -- i -- son, To -- pe -- ka
+	and the San -- ta Fe. __ Here she comes! __ Ooh, __ _ _ ooh, __ _ ooh, __ _ _ _ Hey, Jim!
+	you bet -- ter git the rig! __ Ooh, _ _ ooh, __ _ ooh, __ _ _ _ She's got a list "o'"
+	pas -- sen -- gers that's pret -- ty big. __ And they'll all want lifts to Brown's Ho --
+	tel, __ "''Cause" lots "o'" them been trav -- el -- "in'" for quite a spell, __ All the
+	way from Phil -- a -- del -- phi -- ay, __ On the Atch -- i -- son, To -- pe -- ka, and
+	the San -- ta Fe. __ Do yuh San -- ta -- Fe. __
+}
+{% endif %}

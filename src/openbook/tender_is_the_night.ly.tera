@@ -1,0 +1,138 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Tender Is The Night"
+style = "Jazz"
+composer = "Sammy Fain"
+poet = "Paul Francis Webster"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c8b08067-84cb-54dc-8d71-86423bf2ef66"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Sammy Fain, Paul Francis Webster - Tender Is The Night.mxl.
+	- source revision: http://wikifonia.org/node/20320/revisions/26836/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:m |
+	c1:m/bes |
+	f1:m6/aes |
+	g1:7 | \myEndLine
+	c1 |
+	a1:m7 |
+	d1:m7 |
+	g1:7 | \myEndLine
+	d1:m7 |
+	e1:7 |
+	a2:m a2:m7+ |
+	a2.:m7 a4:6 | \myEndLine
+	d1:7 |
+	d1:7 |
+	d1:m7.5- |
+	g1:7 | \myEndLine
+	c1:m |
+	c1:m/bes |
+	f1:m6/aes |
+	g1:7 | \myEndLine
+	c1 |
+	g2:m7 c2:7 |
+	f2 f2:aug |
+	f2:6 a2:7 | \myEndLine
+	d1:m |
+	e1:7 |
+	a1:m7 |
+	d1:m7.5- | \myEndLine
+	c2/g d2:7/g |
+	d2:m7/g g2:7 |
+	c1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	es'4 g'4 c''4. d''8 |
+	c''2. es'4 |
+	d'4 f'4 b'4. c''8 |
+	b'2. d'4 |
+	c'4 e'4 a'4 b'4 |
+	a'4 g'4 f'4 e'4 |
+	g'8 a'8 g'2. ~ |
+	g'2. r4 |
+	e'4 g'4 e''4 d''4 |
+	c''4 b'4 a'4 b'4 |
+	c''4 c''2. ~ |
+	c''2. r4 |
+	d'4 fis'4 d''4 c''4 |
+	b'4 a'4 b'4 c''4 |
+	f'1 ~ |
+	f'2. r4 |
+	es'4 g'4 c''4. d''8 |
+	c''2. es'4 |
+	d'4 f'4 b'4. c''8 |
+	b'2. d'4 |
+	c'4 e'4 a'4. b'8 |
+	a'4 g'4 c''4 c''4 |
+	a'1 ~ |
+	a'2. r4 |
+	f'4 a'4 e''4. d''8 |
+	c''4 b'4 ais'4 b'4 |
+	e'4 g'4 d''4 c''4 |
+	f''2. c''4 |
+	c''4 b'8 c''8 d''8 c''4 b'8 |
+	c''4 b'8 c''8 d''8 c''4 b'8 |
+	c''1 ~ |
+	c''1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Tend -- der is the night. So ten -- der is the night. There's no -- one in the world ex --
+	cept the two of us. Should to -- mor -- row find us dis -- en -- chan -- ted, we have
+	shared a love that few have known. Sum -- mers by the sea, a sail -- boat in Ca -- pri.
+	These me -- mo -- ries shall be our ve -- ry own. E -- ven tho our dreams may va -- nish
+	in the mor -- ning light, we loved once in splen -- dor. How ten -- der, how ten -- der
+	the night.
+}
+{% endif %}

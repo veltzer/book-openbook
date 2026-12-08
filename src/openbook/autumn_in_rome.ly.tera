@@ -1,0 +1,146 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Autumn in Rome"
+style = "Jazz"
+composer = "Alessandro Cicognini, Paul Weston"
+poet = "Sammy Cahn"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3f4f2cc3-1f38-5619-84e1-1ffb1d915df0"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/ Alessandro Cicognini and Paul Weston, Sammy Cahn - Autumn in Rome.mxl.
+	- source revision: http://wikifonia.org/node/11046/revisions/14917/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2.:m |
+	aes2.:9 |
+	c2.:m |
+	aes2.:9 | \myEndLine
+	f2:m7 bes4:aug7 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	c2.:m |
+	aes2.:9 |
+	c2.:m |
+	aes2.:7 | \myEndLine
+	c4.:m bes4.:aug7 |
+	s2. |
+	f2.:m6 |
+	c2.:m | \myEndLine
+	c2.:7 |
+	s2. |
+	f2.:m |
+	s2. | \myEndLine
+	bes2.:7 |
+	s2. |
+	ees2 f4:m6 |
+	c2.:m | \myEndLine
+	c2.:m |
+	aes2.:9 |
+	c2.:m |
+	aes2.:9 | \myEndLine
+	f2:m7 bes4:aug7 |
+	s2. |
+	f2:m6 g4:aug7 |
+	c2.:m | \myEndLine
+	f2.:m |
+	s2. |
+	c2.:m |
+	s2. | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key es \major
+
+	c'4 d'4. es'8 |
+	g'2. |
+	c'4 d'4. es'8 |
+	d''4 c''2 |
+	c''4 d''8 es''8 d''8 c''8 |
+	g'2. |
+	f'4 g'8 as'8 g'8 f'8 |
+	d'2. |
+	c'4 d'4. es'8 |
+	ges'2. |
+	c'4 d'4. es'8 |
+	d''4 c''2 |
+	c''4 d''8 es''8 d''8 c''8 |
+	g'2. |
+	f'4 g'8 as'8 g'8 es'8 |
+	c'2. |
+	c'8 d'8 e'8 f'8 g'8 as'8 |
+	bes'8 c''8 des''4. es''8 |
+	c''2. ~ |
+	c''2 r4 |
+	bes8 c'8 d'8 es'8 f'8 g'8 |
+	as'8 bes'8 ces''4. des''8 |
+	bes'2 as'8 bes'8 |
+	g'2. |
+	c'4 d'4. es'8 |
+	g'2. |
+	c'4 d'4. es'8 |
+	d''4 c''2 |
+	c''4 d''8 es''8 d''8 c''8 |
+	g'2. |
+	f'4 g'8 as'8 g'8 f'8 |
+	es'2. |
+	f'4 g'4 as'4 |
+	es''4 b'4. d''8 |
+	c''2. ~ |
+	c''2 r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Au -- tumn in Rome, My heart re -- mem -- bers foun -- tains where chil -- dren played,
+	gar -- dens where dreams were made. Au -- tumn in Rome, mem -- ories like em -- bers glow
+	when I seem to hear "\"Ar" -- ri -- va -- der -- ci "dear.\"" Walks be -- neath the pines
+	that grace the gol den sky. Stop -- ping now and then to share a lo -- vers sigh, you and
+	I. Let win -- ter come, all my De -- cem -- bers I'll spend just dream -- ing of the way
+	we fell in love one lov -- ely Au -- tumn in Rome.
+}
+{% endif %}

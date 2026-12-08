@@ -1,0 +1,141 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Singing In The Rain"
+style = "Jazz"
+composer = "Nacio Herb Brown"
+poet = "Arthur Freed"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c1e7ce99-5af9-5a2f-bcb8-145e76dc9c4e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Nacio Herb Brown, Arthur Freed - Singing In The Rain.mxl.
+	- source revision: http://wikifonia.org/node/7439/revisions/14741/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 32; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	g1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s2. gis4:dim |
+	d1:7 | \myEndLine
+	d2.:9 d4:7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	g1 | \myEndLine
+	g2.:6 g4 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s2. gis4:dim |
+	d1:7 | \myEndLine
+	d2.:9 d4:7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	d2.:9 d4:7 |
+	s1 |
+	s1 |
+	g1*1/3 g1*1/3:6 g1*1/3 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r2 r4 d'4 |
+	d''2 ~ d''8. b'16 a'8. g'16 |
+	e'2. d'4 |
+	g'2 ~ g'8. g'16 a'8. b'16 |
+	d''2. d'8. e'16 |
+	g'2 ~ g'8. a'16 b'4 |
+	d''2 b'4 d''4 |
+	d''2 ~ d''8. b'16 a'4 |
+	e'2. d'4 |
+	d''2 ~ d''8. b'16 a'4 |
+	e'2. d'4 |
+	d''2 b'4. a'8 |
+	e'2. d'4 |
+	d''2 ~ d''8. b'16 e'4 |
+	fis'2 ~ fis'8. b'16 e'4 |
+	g'2 ~ g'8. e'16 g'4 |
+	e'2. d'8. e'16 |
+	g'2 ~ g'8. a'16 b'4 |
+	d''2. d'8. e'16 |
+	g'2 ~ g'8. a'16 b'4 |
+	d''2. d'4 |
+	g'2 ~ g'8. a'16 b'4 |
+	d''2 b'4 d''4 |
+	d''2 ~ d''8. b'16 a'4 |
+	e'2. d'4 |
+	d''2 b'4. a'8 |
+	e'2. d'8 d'8 |
+	d''2 ~ d''8. b'16 a'4 |
+	e'2. d'4 |
+	d''8 d''4. ~ d''4 d'4 |
+	fis'8 fis'4 b'8 ~ b'4 d'4 |
+	g'1 ~ |
+	g'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I'm sing -- ing in the rain, Just sing -- ing in the rain. What a glo -- ri -- ous fee --
+	ling I'm hap -- py a -- gain, I'm laugh -- ing at clouds So dark up a -- bove, The
+	sun's __ in my heart __ And I'm read -- y for love. Let the storm -- y clouds chase Ev --
+	"'ry" -- one __ from the place, Come on __ with the rain, I've a smile __ on my face. I'll
+	walk down the lane With a hap -- py re -- frain, And sing -- "in'" __ just sing -- "in'"
+	in __ the rain.
+}
+{% endif %}

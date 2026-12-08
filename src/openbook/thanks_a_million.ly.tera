@@ -1,0 +1,156 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Thanks A Million"
+style = "Jazz"
+composer = "Arthur Johnston"
+poet = "Gus Kahn"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "0ecd4aed-a20c-5f8c-99d2-ad092569075c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Arthur Johnston, Gus Kahn - Thanks A Million.mxl.
+	- source revision: http://wikifonia.org/node/18500/revisions/24495/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d1:7 |
+	d1:dim |
+	a1:m |
+	d1:7 | \myEndLine
+	g1 |
+	b1:7 |
+	b2:dim e2:7 |
+	s1 | \myEndLine
+	a1:m |
+	d1:7 |
+	g1 |
+	s1 | \myEndLine
+	a1:7 |
+	s1 |
+	d1:7 |
+	s2 d2:dim | \myEndLine
+	d1:7 |
+	d1:dim |
+	a1:m |
+	d1:7 | \myEndLine
+	g1 |
+	b1:7 |
+	b2:dim e2:7 |
+	s1 | \myEndLine
+	c1 |
+	a2:m7 d2:7 |
+	g1 |
+	bes1:dim | \myEndLine
+	a1:m7 |
+	d1:7 |
+	} \alternative {
+	{
+	g1 |
+	d2:7 d2:dim | \myEndLineVoltaNotLast
+	}
+	{
+	g1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key g \major
+
+	\repeat volta 2 {
+	d'2. a4 |
+	e'4 e'2 b4 |
+	d'4 c'4 e'4 g'4 |
+	b'2. d''4 |
+	a'8 a'8 a'2 g'4 |
+	fis'8 fis'8 fis'2 b'4 |
+	f'2 e'2 ~ |
+	e'1 |
+	r4 c'4 e'4 g'4 |
+	b'4 d''2 b'4 |
+	a'4. g'8 g'4 g'4 ~ |
+	g'2. b'4 |
+	fis'4. e'8 e'4 e'4 ~ |
+	e'2. a'4 |
+	e'4. d'8 d'4 d'4 ~ |
+	d'2. r4 |
+	d'2. a4 |
+	e'4 e'2 b4 |
+	d'4 c'4 e'4 g'4 |
+	b'2. d''4 |
+	a'8 a'8 a'2 g'4 |
+	fis'8 fis'8 fis'2 b'4 |
+	f'2 e'2 ~ |
+	e'1 |
+	r4 e'4 g'4 b'4 |
+	d''4 d''4 d''4 c''4 |
+	b'2. fis'4 |
+	a'4 g'4 fis'4 f'4 |
+	e'2. d'4 |
+	c''4 a'2 b'4 |
+	} \alternative {
+	{
+	g'1 |
+	R1 |
+	}
+	{
+	g'1 ~ |
+	g'2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Thanks a mil -- lion, a mil -- lion thanks to you, For ev -- "'ry" -- thing that love
+	could bring you brought me. __ Each ten -- der love -- word you hap -- pened to say, __ Is
+	hid -- den a -- way, __ In mem -- "'ry's" bou -- quet. __ Thanks a mil -- lion, for I
+	rem -- em -- ber too, the ten -- der -- ness that your car -- ess -- es taught me. __ You
+	made a mil -- lion dreams come true and so I'ms say -- ing thanks a mil -- lion to you.
+	you. __
+}
+{% endif %}

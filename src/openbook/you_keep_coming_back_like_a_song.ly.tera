@@ -1,0 +1,158 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "You Keep Coming Back Like A Song"
+style = "Jazz"
+composer = "Irving Berlin"
+poet = "Irving Berlin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "bcf320b9-fb14-51a4-85fc-ee21065dff8e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Irving Berlin - You Keep Coming Back Like A Song.mxl.
+	- source revision: http://wikifonia.org/node/4220/revisions/5637/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check the first ending at source measure 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	ees1:maj7 |
+	f2:m7 bes2:7 |
+	ees1:maj7 | \myEndLine
+	f2:m7 bes2:7 |
+	ees2:maj7 e2:dim7 |
+	f2.:m7 bes4:7 |
+	ees1:maj7 | \myEndLine
+	bes2:m7 ees2:7 |
+	aes2:maj7 a2:dim7 |
+	g2:m7 c2:m7 |
+	f2:m7 bes2:7 | \myEndLine
+	ees1:maj7 |
+	c1:m7 |
+	f1:7 |
+	bes1:7 | \myEndLine
+	f2.:m7 bes4:7 |
+	ees1:maj7 |
+	f2:m7 bes2:7 |
+	ees1:maj7 | \myEndLine
+	f2:m7 bes2:7 |
+	ees2:maj7 e2:dim7 |
+	f2:m7 bes2:7 |
+	g1:7 | \myEndLine
+	s1 |
+	aes2:maj7 a2:dim7 |
+	s1 |
+	bes2:m7 ees2:7 | \myEndLine
+	aes2.:maj7 des4:7 |
+	g2:m7 c2:m7 |
+	f2:m7 bes2:7 |
+	} \alternative {
+	{
+	ees1:maj7 | \myEndLine
+	f2:m7 bes2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	ees1:maj7 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	r2 r4 bes4 |
+	\repeat volta 2 {
+	g'2 f'8 es'4 f'8 ~ |
+	f'2 d'4 c'4 |
+	bes1 ~ |
+	bes2 r4 bes4 |
+	bes'2 as'8 g'4 as'8 ~ |
+	as'4 g'2 fis'4 |
+	fis'4 g'2. ~ |
+	g'2 r4 es'4 |
+	c''2 d''8 es''4 bes'8 ~ |
+	bes'2 g'4 es'4 |
+	as'2 bes'8 c''4 g'8 ~ |
+	g'1 |
+	g'2 f'8 es'4 g'8 ~ |
+	g'2 f'4 es'4 |
+	d'2 es'8 e'4 f'8 ~ |
+	f'2. bes4 |
+	g'2 f'8 es'4 f'8 ~ |
+	f'2 d'4 c'4 |
+	bes1 ~ |
+	bes2 r4 bes4 |
+	bes'2 as'8 g'4 as'8 ~ |
+	as'2 bes'4 c''4 |
+	b'4 d''2. ~ |
+	d''1 |
+	r4 c''8 es''8 ~ es''8 d''8 c''8 bes'8 ~ |
+	bes'2 fis'4 g'4 |
+	c''8 bes'4 g'8 ~ g'4 f'4 |
+	es'2. f'4 |
+	g'2 f'8 es'4 f'8 ~ |
+	f'2 es'8 d'4 es'8 ~ |
+	} \alternative {
+	{
+	es'1 ~ |
+	es'2 r2 |
+	}
+	{
+	es'1 ~ |
+	}
+	}
+	es'2 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	You keep com -- ing back like a song. A song that keeps say -- ing "\"Re" -- mem --
+	"ber.\"" The sweet used to be that was once you and me keeps com -- ing back like an old
+	mel -- o -- dy. The per -- fume of ros -- es in May re -- turns to my room in De -- cem --
+	ber. From out of the past, where for -- got -- ten things be -- long, you keep com -- ing
+	back like a song.
+}
+{% endif %}

@@ -1,0 +1,155 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Never Never Will I Marry"
+style = "Jazz"
+composer = "Frank Loesser"
+poet = "Frank Loesser"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e46fa7d7-0160-507c-b13e-023faf36a796"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Frank Loesser - Never Never Will I Marry.mxl.
+	- source revision: http://wikifonia.org/node/17812/revisions/23615/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	des1:maj7 |
+	s1 |
+	c1:m7 |
+	f1:7 | \myEndLine
+	\repeat volta 2 {
+	bes1:m7 |
+	ees1:7 |
+	aes1:maj7 |
+	des1:7 | \myEndLine
+	ges1:maj7 |
+	s1 |
+	g2.:m7.5- c4:7.5+.9+.11+ |
+	des1:maj7 | \myEndLine
+	d2.:m7 g4:7 |
+	c1:maj7 |
+	d2.:m7 g4:7 |
+	c1:maj7 | \myEndLine
+	des1:maj7 |
+	s1 |
+	c1:m7 |
+	f1:m7 | \myEndLine
+	bes1:m7 |
+	s1 |
+	s2 bes2:7 |
+	aes1:6 | \myEndLine
+	}
+	des1:maj7 |
+	s1 |
+	aes1/c |
+	s1 | \myEndLine
+	des1:maj7 |
+	s1 |
+	c1:7 |
+	f1:7 | \myEndLine
+	s1 |
+	ees1:7 |
+	aes1:maj7 |
+	des1:maj7 | \myEndLine
+	s1 |
+	s1 |
+	aes1:maj7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	f'2. g'4 |
+	as'8 g'8 ~ g'2. |
+	es'2. c'4 |
+	es'8 c'8 ~ c'2. |
+	\repeat volta 2 {
+	f'2. g'4 |
+	as'8 g'8 ~ g'2. |
+	es'2 c'2 |
+	as1 |
+	\textMark \markup { \musicglyph "scripts.segno" } bes2. c'4 |
+	des'2 f'2 |
+	c''2. as'4 |
+	g'8 f'8 ~ f'2. |
+	f'2. e'4 |
+	g1 |
+	e'4 e'2 d'4 |
+	c'2. des'8 es'8 |
+	f'2. g'4 |
+	as'8 g'8 ~ g'2. |
+	es'2. c'4 |
+	es''2 c''2 |
+	as'2. bes'4 |
+	c''2 as'2 |
+	f'2 g'2 |
+	\textMark \markup { \musicglyph "scripts.coda" } as'1 _\markup{ \bold\tiny {To Coda last time} } |
+	}
+	r4 c''4 bes'8 as'4. |
+	r4 c''4 bes'4 as'4 |
+	r4 c''4 bes'4 as'4 |
+	r4 c''4 bes'4 as'4 |
+	r4 c''4 bes'8 as'4. |
+	r4 c''4 bes'4 as'4 |
+	r4 c''4 bes'4 as'4 |
+	r4 c''4 bes'4 as'4 _\markup{ \bold\tiny {D.S.} } |
+	\textMark \markup { \musicglyph "scripts.coda" } R1 _\markup{ \bold\tiny {Coda} } |
+	R1 |
+	r8 c''4. bes'8 as'8 r4 |
+	r8 c''4. bes'8 as'8 r4 |
+	r8 c''4. bes'8 as'8 r4 |
+	r8 f'8 as'8 c''8 ~ c''8 es''8 ~ es''8 g''8 \fermata ~ |
+	g''1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Ne -- ver, ne -- ver will I mar -- ry, Ne -- ver, ne -- ver will I wed. Born to wan -- der
+	so -- li -- ta -- "ry;" Wide my world, nar -- row my bed. Ne -- ver, ne -- ver, ne -- ver
+	will I mar -- ry, Born to wan -- der "'til" I'm dead. No bar -- dens to be -- ar, No
+	con -- science nor ca -- re, No mem -- ries to morn, _ No turn -- ing for I was
+}
+{% endif %}

@@ -1,0 +1,180 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Maybe This Time"
+style = "Jazz"
+composer = "John Kander"
+poet = "Fred Ebb"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "74965543-cf5b-5c43-bab5-8c164bef527f"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Kander, Fred Ebb - Maybe This Time.mxl.
+	- source revision: http://wikifonia.org/node/15028/revisions/20049/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 32, 36, 49; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	gis1 |
+	g1:6 |
+	g1:9 | \myEndLine
+	c1 |
+	c1:aug |
+	a1:m/c |
+	cis1:dim | \myEndLine
+	d1:7 |
+	e1:aug |
+	a1:9 |
+	d1:7 | \myEndLine
+	g1:9 |
+	c2 c2:m |
+	g2 e2:9 |
+	a2:7 d2:9 | \myEndLine
+	g1 |
+	g1:aug |
+	g1:6 |
+	g1:9 | \myEndLine
+	c1 |
+	c1:aug |
+	a1:m7 |
+	cis1:dim | \myEndLine
+	d1:7 |
+	s1 |
+	e1:m |
+	a1:9 | \myEndLine
+	g1/d |
+	g1:aug |
+	a1:m9 |
+	g2 ees2:7 | \myEndLine
+	aes1 |
+	aes1:aug |
+	aes1:13 |
+	aes2:9 aes2:7 | \myEndLine
+	des1 |
+	des1:aug |
+	des1:6 |
+	d1:dim | \myEndLine
+	ees1:7 |
+	s1 |
+	f2:m f2:m/ees |
+	bes1:9 | \myEndLine
+	aes1/ees |
+	aes1:aug |
+	f2:m aes2:6/ees |
+	bes2:m9 ees2:13 | \myEndLine
+	aes2 e2/gis |
+	aes1:6 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r4 \times 2/3 { r8 g8 a8 } \times 2/3 { b4 g8 ~ } g4 |
+	r4 \times 2/3 { g4 a8 } \times 2/3 { b4 g8 ~ } g4 |
+	r8 \times 2/3 { r8 g8 a8 } \times 2/3 { b4 g8 ~ } g8 a4 |
+	b1 |
+	r4 \times 2/3 { c'4 d'8 } \times 2/3 { e'4 c'8 ~ } c'4 |
+	r4 \times 2/3 { c'4 d'8 } \times 2/3 { e'4 c'8 ~ } c'4 |
+	r4 \times 2/3 { c'4 d'8 } \times 2/3 { e'4 c'4 d'4 } |
+	e'1 |
+	r4 \times 2/3 { fis'4 eis'8 } fis'4 d'4 |
+	e'1 |
+	r4 \times 2/3 { e'4 dis'8 } e'4 a4 |
+	b1 |
+	r4 \times 2/3 { d'4 cis'8 } \times 2/3 { d'4 g8 ~ } g4 |
+	r4 \times 2/3 { d'8 cis'8 d'8 ~ } d'4 \times 2/3 { g4 a8 } |
+	\times 2/3 { b4 c'8 ~ } c'4 d'4 \times 2/3 { r4 e'8 } |
+	b4 \times 2/3 { g4 a8 ~ } a2 |
+	r4 \times 2/3 { g4 a8 } \times 2/3 { b4 g8 ~ } g4 |
+	r4 \times 2/3 { g4 a8 } \times 2/3 { b4 g8 ~ } g4 |
+	r4 \times 2/3 { g4 b8 } \times 2/3 { b8 g4 ~ } \times 2/3 { g8 a4 } |
+	b1 |
+	r4 \times 2/3 { c'4 d'8 } \times 2/3 { e'4 c'8 ~ } c'4 |
+	r4 \times 2/3 { c'4 d'8 } \times 2/3 { e'4 c'8 ~ } c'4 |
+	r4 \times 2/3 { c'4 d'8 } \times 2/3 { e'4 c'4 d'4 } |
+	e'1 |
+	r4 \times 2/3 { fis'4 eis'8 } \times 2/3 { fis'4 d'8 ~ } d'4 |
+	r4 \times 2/3 { fis'4 eis'8 } \times 2/3 { fis'4 d'8 ~ } d'4 |
+	r4 \times 2/3 { g'4 fis'8 } g'4 ~ \times 2/3 { g'8 fis'8 g'8 } |
+	a'1 |
+	\times 2/3 { r4 b'8 ~ } \times 2/3 { b'8 b'8 ais'8 } \times 2/3 { b'8 g'4 ~ } g'4 |
+	r4 \times 2/3 { r8 b'8 ais'8 } \times 2/3 { b'4 g'8 ~ } g'4 |
+	r4 \times 2/3 { r8 b'8 ais'8 } \times 2/3 { b'4 g'4 e'4 } |
+	g'1 |
+	\key as \major r4 \times 2/3 { as4 bes8 } \times 2/3 { c'4 as8 ~ } as4 |
+	r4 \times 2/3 { as4 bes8 } \times 2/3 { c'4 as8 ~ } as4 |
+	r4 \times 2/3 { as4 bes8 } \times 2/3 { c'4 as4 bes4 } |
+	c'1 |
+	r4 \times 2/3 { des'4 es'8 } \times 2/3 { f'4 des'8 ~ } des'4 |
+	r4 \times 2/3 { des'4 es'8 } \times 2/3 { f'4 des'8 ~ } des'4 |
+	r4 \times 2/3 { des'4 es'8 } \times 2/3 { f'4 des'4 es'4 } |
+	f'1 |
+	r4 \times 2/3 { g'4 fis'8 } \times 2/3 { g'4 es'8 ~ } es'4 |
+	r4 \times 2/3 { g'4 fis'8 } \times 2/3 { g'4 es'8 ~ } es'4 |
+	r4 \times 2/3 { as'4 g'8 } as'4 ~ \times 2/3 { as'8 g'8 as'8 } |
+	bes'1 |
+	\times 2/3 { r4 c''8 ~ } \times 2/3 { c''8 c''8 b'8 } \times 2/3 { c''8 as'4 ~ } as'4 |
+	r4 \times 2/3 { r8 c''8 b'8 } \times 2/3 { c''4 as'8 ~ } as'4 |
+	r4 \times 2/3 { r8 c''8 b'8 } \times 2/3 { c''4 as'8 ~ } as'4 |
+	r4 \times 2/3 { r8 c''8 b'8 } \times 2/3 { c''4 as'4 f'4 } |
+	as'1 ~ |
+	as'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	May -- be this time __ I'll be luck -- y. May -- be this time __ he'll stay. May -- be
+	this time, __ For the first time, __ Love won't hur -- ry a -- way. He will hold me fast.
+	I'll be home at last. Not a los -- er __ an -- y -- more, __ like the last time __ and the
+	time be -- fore. __ Ev -- "'ry" -- bod -- y __ loves a win -- ner __ so no -- bod -- y __
+	loved me. Lad -- y Peace -- ful. __ La -- dy Hap -- py. __ That's what I long to be. All
+	the odds are __ in my fav -- or __ Some -- thing's bound __ to be -- gin. It's __ got to
+	hap -- pen, __ hap -- pen some -- time __ May -- be this time I'll win. Ev -- "'ry" --
+	bod -- y __ loves a win -- ner __ so no -- bod -- y loved me. La -- dy Peace -- ful. __
+	La -- dy Hap -- py. __ That's what I long to be. All the odds are __ in my fa -- vor. __
+	Some -- thing's bound __ to be -- gin. It's __ got to hap -- pen, __ hap -- pen some --
+	time, May -- be this time. __ May -- be this time I'll win.
+}
+{% endif %}

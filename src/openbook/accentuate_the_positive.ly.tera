@@ -1,0 +1,159 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Accentuate The Positive"
+style = "Jazz"
+composer = "Harold Arlen, Johhny Mercer"
+poet = "Harold Arlen, Johhny Mercer"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3e74ce9f-63cd-5682-8990-39c6e92a484e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Harold Arlen, Johhny Mercer - Accentuate The Positive.mxl.
+	- source revision: http://wikifonia.org/node/6452/revisions/8975/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2:m7 g2:m7/c |
+	\repeat volta 2 {
+	f2:6 f2:aug |
+	f2:6 f2:7 |
+	bes2:6 bes2:m6 | \myEndLine
+	des2:9 g4:aug7 c4:9 |
+	f2:6 f2:aug |
+	f2:6 f2:7 |
+	g2:m7 g2:m7/c | \myEndLine
+	f1 |
+	f2:6 f2:aug |
+	f2:6 f2:7 |
+	bes2:6 bes2:m6 | \myEndLine
+	des2:9 g4:aug7 c4:9 |
+	f2:6 f2:aug |
+	f2:6 f2:7 |
+	g2:m7 g2:m7/c | \myEndLine
+	f1 |
+	s1 |
+	f2.:9 f4:aug7 |
+	bes2 g4:m7 c4:9 | \myEndLine
+	f1 |
+	s2 f2:9 |
+	d4:7.9- g4:9 c4:aug7 f4:9 |
+	des1:11 | \myEndLine
+	c2.:9 c4:9.5+ |
+	f2:6 f2:aug |
+	f2:6 f2:7 |
+	bes2:6 bes2:m6 | \myEndLine
+	des2:9 g4:aug7 c4:9 |
+	f2:6 f2:aug |
+	f2:6 f2:7 |
+	g2:m7 c4:9sus4 c4:9 | \myEndLine
+	} \alternative {
+	{
+	f1 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r2 r8 c'8 d'8 f'8 |
+	\repeat volta 2 {
+	a'4 r4 a'4 r4 |
+	r8 a'8 a'8 f'8 a'8 g'8 f'4 |
+	g'4 r4 g'4 r4 |
+	r8 g'8 g'8 f'8 as'8 f'8 d'8 c'8 |
+	a'4 r4 a'4 r4 |
+	r8 f'8 a'8 f'8 a'8 g'8 f'4 |
+	g'8 g'4 f'8 g'8 a'8 f'8 d'8 |
+	f'2 ~ f'8 c'8 d'8 f'8 |
+	a'4 r4 a'4 r4 |
+	r8 a'8 a'8 f'8 a'8 g'8 f'4 |
+	g'4 r4 g'4 r4 |
+	r8 f'8 g'8 f'8 as'8 f'8 d'8 c'8 |
+	a'4 r4 a'4 r4 |
+	r8 f'8 a'8 f'8 a'8 g'8 f'4 |
+	g'8 f'8 g'8 f'8 g'8 a'8 f'8 d'8 |
+	f'2 ~ f'8 d''8 d''8 c''8 |
+	a'4 r4 r8 d''8 d''8 c''8 |
+	a'4 r4 d''8 c''8 as'8 g'8 |
+	f'2 a'8 f'8 d'8 f'8 |
+	f'2 ~ f'8 d''8 d''8 c''8 |
+	a'2 r8 d''4 c''8 |
+	es''8 es''8 d''4 c''4 a'4 |
+	g'1 ~ |
+	g'8 d''4 c''8 d''8 c''8 d''8 c''8 |
+	a'4 r4 a'4 r4 |
+	r8 a'8 a'8 f'8 a'8 g'8 f'4 |
+	g'4 r4 g'4 r4 |
+	r8 g'8 g'8 f'8 as'8 f'8 d'8 c'8 |
+	a'4 r4 a'4 r4 |
+	r8 a'8 a'8 f'8 a'8 g'8 f'4 |
+	d''8 d''4 c''8 a'8 f'8 d'8 f'8 |
+	} \alternative {
+	{
+	f'2 ~ f'8 c'8 d'8 f'8 |
+	}
+	{
+	f'2 r2 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	You've got to ac -- cen -- tu -- ate the pos -- i -- tive, e -- lim -- i -- nate the
+	neg -- a -- tive, __ _ latch on to the af -- fir -- ma -- tive, don't mess with mis -- ter
+	in be -- tween. __ You've got to spread joy up to the max -- i -- mum, bring gloom down to
+	the min -- i -- mum _ have faith or pan -- de -- mon -- iums _ li -- a -- ble to walk
+	up -- on the scene. __ To Il -- lus -- trate my last re -- mark, Jon -- ah in the whale,
+	No -- ah in the ark. What did they do, just when ev -- "'ry" -- thing got so dark? __
+	"\"Man,\"" they said, "\"We'd" bet -- ter ac -- cen -- tu -- ate the pos -- i -- tive,
+	e -- lim -- i -- nate the neg -- a -- tive, __ _ latch on to the af -- fir -- ma -- tive,
+	don't mess with mis -- ter in be -- "tween.\"" __ You've got to "tween.\""
+}
+{% endif %}

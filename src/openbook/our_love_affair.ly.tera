@@ -1,0 +1,202 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Our Love Affair"
+style = "Jazz"
+composer = "Arthur Freed, Roger Edens"
+poet = "Arthur Freed, Roger Edens"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "9834a2ca-2eda-5b05-b7a8-9dd7c6f15db5"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Arthur Freed, Roger Edens - Our Love Affair.mxl.
+	- source revision: http://wikifonia.org/node/22704/revisions/29862/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check the first ending at source measure 52: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 a4:7 e4:dim |
+	d4:m7 g4:dim d2:m7 |
+	s2 g2:7.9- |
+	c4 g4:7 c2 | \myEndLine
+	c4:7.9- c2. |
+	c2:maj7 a2:m7 |
+	d2:m7 g4:7 e4 |
+	c1 | \myEndLine
+	g2:m7 c2:7 |
+	f2:maj7 d2:m7 |
+	g2:m7 c4:7 bes4 |
+	f2 bes2:m6 | \myEndLine
+	f4 g4 c4:dim b4:dim |
+	c2 c2:aug |
+	f2 aes4:dim f4:m |
+	c2:maj7 a2:m | \myEndLine
+	d2:m7 f4.:m f8:dim |
+	c2 c2:aug |
+	d2:m7 g2:7 |
+	c2 e2:m | \myEndLine
+	d2:m7 g4:7 g4:aug |
+	\repeat volta 2 {
+	c2:maj7 c2 |
+	s1 |
+	d2:m7 g2:7 | \myEndLine
+	s1 |
+	c2:maj7 c2 |
+	s4 c2:maj7 c4 |
+	e2:m7 a4:m7 e4:m7 | \myEndLine
+	s2 c2:dim |
+	g1:7 |
+	d2.:m7 c4:dim |
+	g2:7 c4:dim d4:m7 | \myEndLine
+	s2. g4:aug |
+	c2 g4:aug g4:m6 |
+	s2 a2:7 |
+	d2.:7 g4:7 | \myEndLine
+	s1 |
+	c2:maj7 c2 |
+	s1 |
+	d2:m7 g2:7 | \myEndLine
+	s1 |
+	c2:maj7 c2 |
+	s4 c2:maj7 c4 |
+	e2:7 c4:dim g4:m6 | \myEndLine
+	s2 e2:7 |
+	f1 |
+	c1:dim |
+	g4 g4:aug e4:m7 a4:6 | \myEndLine
+	s2 a4:7 e4:dim |
+	d4:m7 g4:dim d2:m7 |
+	s2 g2:7 |
+	} \alternative {
+	{
+	c4 g4:7 c2 | \myEndLine
+	f4:m g2:7 g4:aug | \myEndLineVoltaNotLast
+	}
+	{
+	c4 g4:7 c2 | \myEndLineVoltaLast
+	}
+	}
+	g4:7.9- c2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key c \major
+
+	\partial 2 a'4 e'4 |
+	f'4 g'4 a'4 c''4 |
+	d''2 e''2 |
+	c''4 a''4 g''2 |
+	e''4 c''4 c'''4 r4 |
+	e'4 e'4 e'4 e'4 |
+	f'4 f'8 e'8 d'4 e'4 |
+	c'4 g'4 e'8 g'8 a'8 c''8 |
+	d''8 bes'8 g'8 f'8 e'4 c''4 |
+	a'4 a'4 a'4 a'4 |
+	bes'4 bes'8 a'8 g'4 f'8 g'8 |
+	f'2 g4 bes4 |
+	a4 g'4 a'4 b'4 |
+	c''4 c''4 c''4 c''4 |
+	d''4 c''8 a'8 g'4. f'8 |
+	e'4 e'4 e'4 e'4 |
+	a'4 g'8 f'8 e'4. d'8 |
+	c'4 c'4 c'4 c'4 |
+	g'4 f'8 e'8 d'8 c'8 d'4 |
+	c'4 c''4 r8 e'8 e''4 |
+	r8 f'8 f''4 d''4 g'4 |
+	\repeat volta 2 {
+	a'2 g'4 c'4 ~ |
+	c'2. g'4 |
+	a'2 g'4 b'4 ~ |
+	b'2 r4 g'4 |
+	a'2 g'4 c'4 ~ |
+	c'4 e'2 g'4 |
+	d''2 c''4 d''4 ~ |
+	d''2. c''4 |
+	b'2. d''4 |
+	a'4 a'2 c''4 |
+	g'4 g'4 b'4 f'4 ~ |
+	f'2. dis'4 |
+	e'4 g'4 g'4 g'4 ~ |
+	g'2. dis'4 |
+	e'4 b'4 b'4 b'4 ~ |
+	b'2. g'4 |
+	a'2 g'4 c'4 ~ |
+	c'2. g'4 |
+	a'2 g'4 b'4 ~ |
+	b'2 r4 g'4 |
+	a'2 g'4 c'4 ~ |
+	c'4 e'2 g'4 |
+	d''2 c''4 d''4 ~ |
+	d''2. c''4 |
+	e''2. d''4 |
+	c''4 c''2 a'4 |
+	b'4 b'4 g'4 b'4 ~ |
+	b'2 a'4 e'4 |
+	f'4 g'4 a'4 c''4 |
+	d''2 e''2 |
+	} \alternative {
+	{
+	c''4 a''4 g''2 |
+	e''4 d''4 g''4 g'4 |
+	}
+	{
+	c''4 a''4 g''2 |
+	}
+	}
+	e''4 c''4 c'''4 r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	_ _ _ _ _ _ _ _ _ _ _ _ _ _ Here we are two ver -- y be -- wil -- der'd peo -- ple. _ _ _
+	_ _ _ _ _ _ _ Here we are two babes that are lost in the wood. _ _ _ We're not quite
+	cer -- tain what has hap -- pen'd to us, This love -- ly thing that's so mar -- vel --
+	ous, But right from here the fu -- ture looks aw -- ful -- ly good _ _ _ _ _ _ Our Love
+	Af -- fair will be such fun, We'll be the en -- vy of ev -- "'ry" one, Those fa -- mous
+	lov -- ers we'll make them for -- get! From Ad -- am and Eve to Scar -- lett and Rhett
+	When youth has had its mer -- ry fling We'll spend our eve -- nings re -- mem -- ber --
+	ing Two hap -- py peo -- ple who say on the square, Is -- n't ours a love -- ly Love Af --
+	fair. _ _ _ _ _ Our
+}
+{% endif %}

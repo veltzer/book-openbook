@@ -1,0 +1,157 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Once Upon A Time"
+style = "Jazz"
+composer = "Charles Strouse"
+poet = "Lee Adams"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "9a96aa20-273b-526f-a2de-8678caecec7c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Charles Strouse, Lee Adams - Once Upon A Time.mxl.
+	- source revision: http://wikifonia.org/node/9203/revisions/12625/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 12, 13, 14; the archive places successive symbols at the same offset.
+	- check the first ending at source measure 11: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c2 c2:maj7 |
+	c2:6 c2:maj7 |
+	a1:m |
+	s1 | \myEndLine
+	f2:maj7 c2 |
+	c2:maj7 f4 c4 |
+	f1 |
+	d2:m7 g2:7 | \myEndLine
+	a1:m |
+	f2 g2:7 |
+	} \alternative {
+	{
+	c1 |
+	d2:m7 g2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c2 c2:maj7 | \myEndLineVoltaLast
+	}
+	}
+	c2:6 c2:maj7 | \myEndLine
+	d2:m7 g2:7 |
+	d4:m7 g4:7 c2:6 |
+	b4:m e4:7 a2:m |
+	b2:7 g2:7 | \myEndLine
+	s2 c2 |
+	g2:7 c2 |
+	a4:m7 c2.:7 |
+	g1:7 | \myEndLine
+	c2 c2:maj7 |
+	c2 c2:maj7 |
+	a1:m |
+	s1 | \myEndLine
+	f1:maj7 |
+	c2:maj7 c2:7 |
+	f1 |
+	b2:m7 g2:7 | \myEndLine
+	a1:m |
+	f2:maj7 g2:7 |
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	c''8 d''8 c''8 d''8 e''2 ~ |
+	e''4 d''4 c''4 b'4 |
+	c''8 b'8 a'8 g'8 e'2 ~ |
+	e'1 |
+	c'8 d'8 c'8 d'8 e'2 |
+	r4 g'4 f'8 e'8 d'8 c'8 |
+	a'1 ~ |
+	a'4 g'4 a'4 b'4 |
+	c''8 b'8 a'8 g'8 e'2 ~ |
+	e'2 f'8 g'8 e'8 d'8 |
+	} \alternative {
+	{
+	c'1 |
+	r1 |
+	}
+	{
+	c'1 |
+	}
+	}
+	r1 |
+	f'4. g'8 e'2 |
+	f'8 e'8 f'8 g'8 e'2 |
+	d'8 cis'8 d'8 e'8 c'8 d'8 e'8 g'8 |
+	a'8 gis'8 a'8 b'8 g'2 |
+	r8 a'4 d''8 c''4. g'8 |
+	a'8 gis'8 a'8 d''8 c''2 |
+	r4 e''2 c''8 e'8 |
+	a'1 |
+	c''8 d''8 c''8 d''8 e''2 ~ |
+	e''4 d''4 c''4 b'4 |
+	c''8 b'8 a'8 g'8 e'2 ~ |
+	e'1 |
+	c'8 d'8 c'8 d'8 e'2 ~ |
+	e'4 g'4 f'8 e'8 d'8 c'8 |
+	a'1 ~ |
+	a'4 g'4 a'4 b'4 |
+	c''8 b'8 a'8 g'8 e'2 ~ |
+	e'2 f'8 g'8 e'8 d'8 |
+	c'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Once up -- on a time __ a girl with moon -- light in her eyes __ put her hand in mine and
+	said she loved me so. __ But that was once up -- on a time, __ ver -- y long a -- go.
+	gone. How the breeze ruf -- fled through her hair, how we al -- ways laughed as "tho'"
+	to -- mor -- row was -- n't "there;" We were young and did -- n't have a care. Where did
+	it go? Once up -- on a time __ the world was sweet -- er than we knew, __ ev -- "'ry" --
+	thing was ours, __ How hap -- py we were "then;" __ But some -- how once up -- on a
+	time __ nev -- er comes a -- gain.
+}
+{% endif %}

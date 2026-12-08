@@ -1,0 +1,157 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "On The Street Of Dreams"
+style = "Jazz"
+composer = "Victor Young"
+poet = "Sam F. Lewis"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "5bda9990-ca1c-54da-8dee-d64f8d3c427a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Victor Young, Sam F. Lewis - On The Street Of Dreams.mxl.
+	- source revision: http://wikifonia.org/node/14518/revisions/19455/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 16, 20, 24, 32; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees1:m6 |
+	bes2:7 bes2:aug7 |
+	ees1:m6 |
+	bes2:7 bes2:aug7 | \myEndLine
+	ees2:m6 des2:7 |
+	b2:7 bes2:7 |
+	ees2:m6 aes2:9 |
+	bes2:m7.5- ees2:7 | \myEndLine
+	aes1:m6 |
+	bes1:aug7 |
+	ees1:m6 |
+	b2:7 bes2:aug7 | \myEndLine
+	ees2:m des2:7 |
+	b2:7 bes2:7 |
+	c2:m7.5- b2:7 |
+	f2:m11 bes2:7 | \myEndLine
+	\repeat volta 2 {
+	f1:9 |
+	f2:m9 bes2:7 |
+	ees2:maj7 aes2:maj7 |
+	g2:m11 c2:aug7 | \myEndLine
+	f1:9 |
+	f2:m9 bes2:7 |
+	ees2:maj7 bes2:aug7 |
+	bes2:m11 ees2:7 | \myEndLine
+	aes1:6 |
+	des1:7 |
+	g1:m7 |
+	des2:7 c2:7 | \myEndLine
+	f2:9 des2:9.11+ |
+	f2:m11 bes2:7 |
+	f2:m11 bes2:7 |
+	} \alternative {
+	{
+	ees2:6 c2:7.9- | \myEndLineVoltaNotLast
+	}
+	{
+	ees1:6 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	es'8 es'4. ~ es'2 ~ |
+	es'8 ges'8 f'8 es'8 ges'8 ges'4 ges'8 |
+	es'8 es'4. ~ es'2 ~ |
+	es'8 ges'8 f'8 es'8 ges'8 ges'4 ges'8 |
+	\times 2/3 { bes'4 bes'4 bes'4 } as'4. as'8 |
+	\times 2/3 { ges'4 ges'4 ges'4 } f'4. f'8 |
+	\times 2/3 { es'4 es'4 es'4 } es''4. es''8 |
+	\times 2/3 { des''4 des''4 des''4 } bes'2 |
+	as'8 as'4. ~ as'2 ~ |
+	as'8 as'8 ges'8 fes'8 as'8 ges'4 fes'8 |
+	es'8 es'4. ~ es'2 ~ |
+	es'8 ges'8 f'8 es'8 ges'8 ges'4 ges'8 |
+	\times 2/3 { bes'4 bes'4 bes'4 } as'2 |
+	\times 2/3 { ges'4 ges'4 ges'4 } f'2 |
+	ges'8 ges'8 as'8 bes'8 es''4 es''4 |
+	bes'1 |
+	\repeat volta 2 {
+	g'2 \times 2/3 { f'4 fis'4 g'4 } |
+	g'2 f'8 fis'8 fis'8 g'8 |
+	d'2 c'8 es'8 g'8 c''8 |
+	c''1 |
+	g'2 \times 2/3 { f'4 fis'4 g'4 } |
+	g'2 f'8 fis'8 fis'8 g'8 |
+	g'2 bes'8 b'8 c''8 es''8 |
+	es''1 |
+	f''2 \times 2/3 { es''4 c''4 as'4 } |
+	f'2 \times 2/3 { as'4 ces''4 d''4 } |
+	f''2 \times 2/3 { es''4 bes'4 a'4 } |
+	as'2 g'2 |
+	g'2 \times 2/3 { f'4 fis'4 g'4 } |
+	g'2 f'8 fis'8 fis'8 g'8 |
+	g'2 bes'8 b'8 c''8 es''8 |
+	} \alternative {
+	{
+	es''1 |
+	}
+	{
+	es''1 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Mid -- night, __ you heav -- y lad -- en, it's mid -- night. __ Come on and trade in your
+	old dreams for new, your new dreams for old. I know where they're bought, I know where
+	they're sold. Mid -- night, __ you've got to get there at mid -- night, __ and you'll be
+	met there by oth -- ers like you, broth -- ers as blue, smil -- ing on the street of
+	dream. Love laughs at a king, kings don't mean a thing on the street of dreams. Dreams
+	bro -- ken in two can be made like new on the street of dreams. Gold, sil -- ver and gold,
+	all you can hold is in the moon -- beams. Poor, no -- one is poor, long as love is sure on
+	the street of dreams. dreams.
+}
+{% endif %}
