@@ -1,0 +1,117 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "52nd Street Theme"
+style = "Jazz"
+composer = "Thelonious Monk"
+piece = "Up"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "70baaebc-3066-58b5-9b29-c03e2b9be02a"
+location = "rbk2:93"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 100, printed page 93.
+	- tempo is an editorial practice suggestion.
+	- the book writes "C+7" and "D+7", written here as C7#5 and D7#5; "Eb0" is written as an Eb diminished chord.
+	- the page carries no key signature; the notes are accidentals on C major.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the bridge (measures 9 to 16) has no key signature and many accidentals: re-check each flat and sharp.
+	- measure 9: the second note of the first pair could be F instead of G.
+	- measure 14: the dot after the F quarter note is read as a stray mark; a dotted quarter would make the bar too long.
+	- the chord on measure 16 is not printed (G7 carried over from measure 15).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		\grace s8 c2 a2:m7 | d2:m7 g2:7 | \grace s8 c2 a2:m7 | d2:m7 g2:7 | \myEndLine
+		\grace s8 c2 a2:m7 | d2:m7 g2:7 | c2 ees4.:dim d8:m7 | \myEndLine
+	} \alternative {
+		{
+			c1 | \myEndLineVoltaNotLast
+		}
+		{
+			c1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:7.5+ | s1 | f2 c2:7.5+ | f1 | \myEndLine
+	d1:7.5+ | s1 | g1:7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\grace s8 c2 a2:m7 | d2:m7 g2:7 | \grace s8 c2 a2:m7 | d2:m7 g2:7 | \myEndLine
+	\grace s8 c2 a2:m7 | d2:m7 g2:7 | c2 ees4.:dim d8:m7 | c1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Allegro" 4 = 200
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		\acciaccatura e'8 c'8 dis'8 e'8 g'8 c''8 a'8 r4 |
+		R1 |
+		\acciaccatura e'8 c'8 dis'8 e'8 g'8 c''8 a'8 r4 |
+		R1 |
+		\acciaccatura e'8 c'8 dis'8 e'8 g'8 c''8 a'8 r4 |
+		R1 |
+		\times 2/3 { e''8 c''8 a'8 } g'8 fis'8 ~ fis'4. fis'8 |
+	} \alternative {
+		{
+			r8 c''8 r4 r2 |
+		}
+		{
+			r8 c''8 r4 r2 |
+		}
+	}
+
+	as'8 g'8 des''8 c''8 a'8 e'8 bes'8 ges'8 |
+	d'8 as'8 e'8 c'8 des'8 ees'8 d'8 c'8 ~ |
+	c'2 c'4. c'8 |
+	r4 r8 d'8 e'8 fis'8 g'8 as'8 |
+	bes'8 a'8 ees''8 d''8 bes'8 fis'8 c''8 as'8 |
+	d'8 bes'8 fis'8 d'8 as'8 f'4 g'8 ~ |
+	g'8 g'8 g'4 \acciaccatura b'8 g'8 b'8 ees''8 g''8 ~ |
+	g''8 g''8 des''2. |
+
+	\acciaccatura e'8 c'8 dis'8 e'8 g'8 c''8 a'8 r4 |
+	R1 |
+	\acciaccatura e'8 c'8 dis'8 e'8 g'8 c''8 a'8 r4 |
+	R1 |
+	\acciaccatura e'8 c'8 dis'8 e'8 g'8 c''8 a'8 r4 |
+	R1 |
+	\times 2/3 { e''8 c''8 a'8 } g'8 fis'8 ~ fis'4. fis'8 |
+	r8 c''8 r4 r2 |
+}
+{% endif %}

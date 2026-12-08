@@ -1,0 +1,118 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Seven Steps to Heaven"
+style = "Jazz"
+composer = "Miles Davis"
+piece = "Fast Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e6223cbc-dda9-5e45-95c9-406b4a3c5039"
+location = "rbk1:379"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 387, printed page 379.
+	- tempo is an editorial practice suggestion.
+	- the intro is the treble staff only; the piano/bass staff of the intro is not typed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- intro: bars 3 and 4 are written in the book as two-bar repeat signs ("2" over a slash sign); typed here as copies of bars 1 and 2. The last intro bar (rests only) is read as quarter rest, quarter rest, half rest and may be wrong.
+	- the chords of bars 5 and 6 of part A are written in parentheses in the book.
+	- part A is repeated with repeat signs; the second A (bars 17-24) is written out again in the book, with a start-repeat sign that is not typed here.
+	- measure 9 (first bar of part B, the rising run): the fifth note could be F instead of a second E; the first note is B natural but could be A.
+	- measure 10 to 12: ties and the exact rhythm of the flagged eighth notes are hard to read.
+	- measure 12 of part B: a dot after the half note is ignored.
+	- measure 14 of part B: the note after the eighth rest could be an eighth note A flat.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f1:maj7 | ees1:6 | f1:maj7 | ees1:6 | \myEndLine
+	f1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2:maj7 bes2:7 | e2:m7.5- a2:7 | d2:m7 aes2:7 | g1:7 | \myEndLine
+		g1:m7 | c1:7 | ees2:maj7 e2 | f1:maj7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:maj7 | d1:m7 | e1:m7 | f2:m7 bes2:7 | \myEndLine
+	ees1:maj7 | aes2:m7 des2:7 | ges1:maj7 | g2:m7 c2:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f2:maj7 bes2:7 | e2:m7.5- a2:7 | d2:m7 aes2:7 | g1:7 | \myEndLine
+	g1:m7 | c1:7 | ees2:maj7 e2 | f1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast Jazz" 4 = 200
+	\time 4/4
+	\key f \major
+
+	r8 c''8 r4 r8 c''8 r4 |
+	r8 c''8 r4 r8 c''8 r4 |
+	r8 c''8 r4 r8 c''8 r4 |
+	r8 c''8 r4 r8 c''8 r4 |
+	r4 r4 r2 |
+
+	\repeat volta 2 {
+		c''4 r4 f'4 r4 |
+		a'4 r4 g'4 r4 |
+		f'2 f'4. f'8 |
+		r1 |
+		r1 |
+		r1 |
+		f'2 f'4. f'8 |
+		r1 |
+	}
+
+	b8 c'8 d'8 e'8 e'8 f'8 g'8 a'8 ~ |
+	a'4 g'8 f'8 e'8 d'4 g'8 ~ |
+	g'1 ~ |
+	g'2 r8 e'8 f'8 bes'8 ~ |
+	bes'1 ~ |
+	bes'2 r8 g'8 aes'8 des''8 ~ |
+	des''1 |
+	r4 g'2. |
+
+	c''4 r4 f'4 r4 |
+	a'4 r4 g'4 r4 |
+	f'2 f'4. f'8 |
+	r1 |
+	r1 |
+	r1 |
+	f'2 f'4. f'8 |
+	r1 |
+}
+{% endif %}

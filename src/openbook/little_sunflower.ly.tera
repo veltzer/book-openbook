@@ -1,0 +1,117 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Little Sunflower"
+style = "Jazz"
+composer = "Freddie Hubbard"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "04e28e4b-f996-5308-bd66-5ca2426a13f8"
+location = "rbk2:216"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 223, printed page 216.
+	- tempo is an editorial practice suggestion.
+	- the scan marks the first section Dmi7 (Dorian); written as D minor 7 throughout.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 1: the beats do not add up cleanly in the scan; the figure after the half rest is written as eighth, quarter, eighth tied into measure 2, matching measure 3.
+	- measures 4 and 5: pitches of the eighth pairs (D C in measure 4, G A in measure 5) are uncertain by a step.
+	- the second part is written with its own repeat and two endings.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1:m7 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | \myEndLine
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		es1:maj7 | s1 | s1 | s1 | \myEndLine
+		d1:maj7 | s1 | s1 | \myEndLine
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderato" 4 = 100
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+		r2 b'8 b'4 b'8 ~ |
+		b'8 c''4 c''8 ~ c''2 |
+		r2 c''8 c''4 d''8 ~ |
+		d''8 e''4 e''8 ~ e''4 d''8 c''8 |
+		b'4 g'8 a'8 ~ a'2 |
+		a'1 ~ |
+		a'1 ~ |
+	} \alternative {
+		{
+			a'1 |
+		}
+		{
+			r2 a'8 bes'8 a'8 f'8 |
+		}
+	}
+
+	\repeat volta 2 {
+		g'4. es'8 ~ es'2 |
+		es'1 ~ |
+		es'1 |
+		r4 r8 c'8 es'8 f'8 g'8 a'8 |
+		g'4. fis'8 ~ fis'2 |
+		fis'1 ~ |
+		fis'1 ~ |
+	} \alternative {
+		{
+			fis'2 a'8 bes'8 a'8 f'8 |
+		}
+		{
+			fis'2. r4 |
+		}
+	}
+}
+{% endif %}

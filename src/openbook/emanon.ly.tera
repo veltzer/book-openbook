@@ -1,0 +1,67 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Emanon"
+style = "Jazz"
+composer = "Dizzy Gillespie"
+piece = "Medium Bop"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "163afbfe-0ea5-513a-adf8-903aa1af3d8c"
+location = "rbk3:73"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 78, printed page 73.
+	- tempo is an editorial practice suggestion.
+	- the book prints the chords only where they change; the repeated Eb7 (measure 6), Bb7 (measure 8) are held chords written as empty measures.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:7 | ees1:7 | bes1:7 | \myEndLine
+		f2:m7 bes2:7 | ees1:7 | s1 | \myEndLine
+		bes1:7 | s1 | c1:m7 | \myEndLine
+		f1:7 | bes1:7 | f1:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Bop" 4 = 160
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+		bes4 r4 d'4 bes8 e'8 | r8 bes8 ees'2 r8 d'8 | r8 bes4 g8 \tuplet 3/2 { bes8 c' bes } g4 |
+		r8 bes8 c'8 des'8 ~ des'2 | bes4 r4 des'4 bes8 e'8 | r8 bes8 ees'2 r8 d'8 |
+		r8 bes4 g8 \tuplet 3/2 { bes8 c' bes } g4 | r8 bes8 c'8 des'8 ~ des'2 | bes4 r4 d'4 bes8 e'8 |
+		r8 bes8 ees'2 r8 d'8 | r8 bes4 g8 \tuplet 3/2 { bes8 c' bes } g4 | r8 bes8 c'8 des'8 ~ des'2 |
+	}
+}
+{% endif %}

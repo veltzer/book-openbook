@@ -1,0 +1,109 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Lament"
+style = "Jazz"
+composer = "J.J. Johnson"
+piece = "Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ed21199a-7d74-5348-99f4-d467dcd15460"
+location = "rbk1:257"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 265, printed page 257.
+	- tempo is an editorial practice suggestion.
+	- the book writes "C7(#9 b9)" and "C7 b9", written here as C7#9b9 and C7b9.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- form: the book has a coda sign at the end of bar 8, a start-repeat before bar 9, an end-repeat and "D.C. al coda" after bar 16, a coda sign at bar 17 and "FINE" under the tie in bars 23-24. The bar 8 repeat dots and the exact place of Fine are not expressed exactly here; check the form.
+	- the last bar has the chords "(G-7b5 C7b9)" in parentheses, typed here as plain chords.
+	- measure 3: the dotted half note could be D (not C); measure 6: the half note could be D.
+	- measure 4: a stray dot to the right of the whole note is ignored.
+	- measure 16: the flats and the repeated E flat are hard to read.
+	- measure 14: the sign before the D could be a natural or a sharp.
+	- the key signature looks like one flat; check it.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:m | ees2:m7 aes2:7 | des1:maj7 | g2:m7 c2:7 | \myEndLine
+	f2 e2:m7.5- | a2:m7.5- d2:7 | g1:m7 | e2:m7.5- a2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		d2:m c4:7 bes4:m6 | a2:m7 d2:m7 | g1:m7 | e2:m7.5- a2:7 | \myEndLine
+		d1:m | ees2:m7 aes2:7 | des1:maj7 | g2:m7.5- c2:7.9+.9- | \myEndLine
+	}
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	d2:m c4:7 bes4:m7 | a2:m7 d2:m7 | b1:m7.5- | bes2:m7 ees2:7 | \myEndLine
+	f2 d2:m7 | des2:7 c2:7 | f1 | g2:m7.5- c2:7.9- | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Ballad" 4 = 60
+	\time 4/4
+	\key f \major
+
+	r4 c''4 c''4. aes'16 c''16 |
+	f''4 f''2 ees''8 des''8 |
+	c''2. ees''8 des''8 |
+	bes'1 |
+
+	r4 a'4 a'4. c''8 |
+	c''4 c''2 bes'8 a'8 |
+	a'2. bes'4 |
+	a'1^\markup { \bold\tiny {To Coda} } |
+
+	\repeat volta 2 {
+		r4 f'8 g'8 a'4 bes'4 |
+		c''4 d''4 e''4 f''4 |
+		g''2. f''4 |
+		e''1 |
+
+		r4 f''4 f''4 f''4 |
+		f''4 d''8 bes'8 ees''2 |
+		r4 c''4 c''4. c''8 |
+		c''8 des''4 ees''8 ees''8 des''4._\markup{ \bold\tiny {D.C. al Coda} } |
+	}
+
+	r4 f'8^\markup { \musicglyph "scripts.coda" } g'8 a'4 bes'4 |
+	c''4 d''4 e''4 f''4 |
+	a''2. g''8 f''8 |
+	ees''4 \times 2/3 { des''8 aes'8 f'8 } c''4 bes'4 |
+
+	r4 a'4 c''4 f''4 |
+	g'2. a'4 |
+	f'1 ~ |
+	f'1_\markup{ \bold\tiny {Fine} } |
+}
+{% endif %}

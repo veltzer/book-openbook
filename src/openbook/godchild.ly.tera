@@ -1,0 +1,105 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Godchild"
+style = "Jazz"
+composer = "George Wallington"
+piece = "Medium Bop"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "dc78ddc9-517c-55eb-8b18-abb712f1ce10"
+location = "rbk3:100"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 105, printed page 100.
+	- tempo is an editorial practice suggestion.
+	- the book's slash (improvisation) measures are written as whole-bar rests; the head is written out twice, as in the book (the second time followed by two bars of Ab maj7).
+	- the book writes "B o7", written here as Bdim7, and "G7#9", written as G7#9.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 2: the beat positions of the notes between the quarter F and the second quarter G are read from the sum of durations (two sixteenths after the quarter F).
+	- positions of the chord changes inside measures are estimated from the spacing of the chord symbols.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		aes1:maj7 | bes2:m7 b2:dim7 | ees2:m7 aes2:7 | \myEndLine
+		des2:m7 ges2:7 | c2:m7 b2:m7 | bes2:m7 ees2:7 | \myEndLine
+		aes1:maj7 | \myEndLine
+	} \alternative {
+		{
+			bes2:m7 ees2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			aes2:maj7 g2:7.9+ | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:maj7 | d2:m7 g2:7 | c1:maj7 | d2:m7 g2:7 | \myEndLine
+	ees1:maj7 | f2:m7 bes2:7 | ees1:maj7 | bes2:m7 ees2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	aes1:maj7 | bes2:m7 b2:dim7 | ees2:m7 aes2:7 | \myEndLine
+	des2:m7 ges2:7 | c2:m7 b2:m7 | bes2:m7 ees2:7 | \myEndLine
+	aes1:maj7 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Bop" 4 = 150
+	\time 4/4
+	\key aes \major
+
+	% part "A"
+	\repeat volta 2 {
+		aes4 r8 bes8 c'8 des'4 ees'8 ~ | ees'8 f'4 g'16 f' g'4 r8 f'8 | ees'4 f'4 \tuplet 3/2 { ges'8 aes' ges' } f'8 aes'8 ~ |
+		aes'4 b8 bes8 ~ bes4 r8 ees'8 | \tuplet 3/2 { b8 c' ees' } \tuplet 3/2 { bes8 c' ees' } bes8 ges'4 e'8 | f'8 aes' bes' des'' c'' ees'' f'' aes'' |
+		r1 |
+	} \alternative {
+		{
+			r1 |
+		}
+		{
+			r1 |
+		}
+	}
+
+	% part "B"
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+
+	% part "C"
+	aes4 r8 bes8 c'8 des'4 ees'8 ~ | ees'8 f'4 g'16 f' g'4 r8 f'8 | ees'4 f'4 \tuplet 3/2 { ges'8 aes' ges' } f'8 aes'8 ~ |
+	aes'4 b8 bes8 ~ bes4 r8 ees'8 | \tuplet 3/2 { b8 c' ees' } \tuplet 3/2 { bes8 c' ees' } bes8 ges'4 e'8 | f'8 aes' bes' des'' c'' ees'' f'' aes'' |
+	r1 | r1 |
+}
+{% endif %}
