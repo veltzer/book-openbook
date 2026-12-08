@@ -1,41 +1,40 @@
-<%page args='part'/>
-% if part=='Vars':
-<%
-	# vim: set filetype=lilypond :
-	from scripts import attr
-	version=attr.Version()
-	version['doChords']=True
-	version['doVoice']=True
-	version['doLyrics']=True
-	attributes.add_version('My', version)
-	attributes.set_default_version_name('My')
+{#
+default_version = "My"
 
-	attributes['heb']=True
+[attributes]
+heb = true
+title = "אלוהים שלי"
+style = "Israeli"
+composer = "עוזי חיטמן"
+poet = "עוזי חיטמן"
+piece = "בלדה מתונה"
+singer = "עוזי חיטמן"
+arranger = "יאיר רוזנבלום"
+typesetter = "מרק ולצר <mark.veltzer@gmail.com>"
+completion = "2"
+uuid = "467b2af8-a26f-11df-b03d-0019d11e5a41"
 
-	attributes['title']=u'אלוהים שלי'
-	attributes['style']='Israeli'
-	attributes['composer']=u'עוזי חיטמן'
-	attributes['poet']=u'עוזי חיטמן'
-	attributes['piece']=u'בלדה מתונה'
-	attributes['singer']=u'עוזי חיטמן'
-	attributes['arranger']=u'יאיר רוזנבלום'
-	attributes['typesetter']=u'מרק ולצר <mark.veltzer@gmail.com>'
+[[youtube]]
+id = "fTZb0abU4Rw"
 
-	attributes['completion']='2'
-	attributes['uuid']='467b2af8-a26f-11df-b03d-0019d11e5a41'
-
-	attributes['idyoutube1']='fTZb0abU4Rw'
-
-%>
-% endif
-
-% if part=='Doc':
-	DONE:
+[versions.My]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}	DONE:
 	TODO:
-% endif
-
-% if part=='ChordsMy':
-\chordmode {
+{% endif %}
+{% if part == "ChordsMy" %}\chordmode {
 	\startChords
 	\startSong
 
@@ -58,32 +57,28 @@
 	\endSong
 	\endChords
 }
-% endif
-
-% if part=='VoiceMy':
-{
+{% endif %}
+{% if part == "VoiceMy" %}{
 	\tempo "Allegro" 4 = 128
 	\time 2/4
 	\key g \minor
 
-	%% part "A"
+	% part "A"
 	bes'4 bes | a a | g2~ | g4 a |
 	bes4 bes | a a | g2~ | g4 d |
 	g2 | a4 bes | d2 | c4 a |
 	bes bes | a a | g2~ | g |
 
-	%% part "A"
+	% part "A"
 	bes | a4 d | g,2~ | g4 a |
 	bes2 | a4 d4 | g,2~ | g |
 	g4 g | a bes | d c | c2 |
 	bes4 bes | c c | d2~ | d2 |
 }
-% endif
+{% endif %}
+{% if part == "LyricsMy" %}\lyricmode {
 
-% if part=='LyricsMy':
-\lyricmode {
-
-	%% part "A"
+	% part "A"
 	א -- לו -- הים ש -- לי, ר -- צי -- תי ש -- ת -- דע
 	ח -- לום ש -- ח -- למ -- תי ב -- לי -- לה ב -- מי -- טה
 	ו -- ב -- ח -- לום ר -- אי -- תי מל -- אך
@@ -117,4 +112,4 @@
 	על החלום שלי רציתי שתדע
 	אלוהים שלי, רק רציתי שתדע
 }
-% endif
+{% endif %}

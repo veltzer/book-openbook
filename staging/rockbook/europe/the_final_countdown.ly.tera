@@ -1,55 +1,57 @@
-<%page args='part'/>
-% if part=='Vars':
-<%
-	# vim: set filetype=lilypond :
-	from scripts import attr
-	version=attr.Version()
-	version['doGuitar']=True
-	version['doOwn']=True
-	attributes.add_version('DontMatter', version)
-	attributes.set_default_version_name('DontMatter')
+{% import "src/include/defs.ly.tera" as defs %}{#
+default_version = "DontMatter"
 
-	attributes['title']='The Final Countdown'
-	attributes['style']='Rock'
-	attributes['composer']='Europe'
-	attributes['poet']='Europe'
-	attributes['piece']='Upbeat'
-	attributes['typesetter']='Mark Veltzer <mark.veltzer@gmail.com>'
+[attributes]
+title = "The Final Countdown"
+style = "Rock"
+composer = "Europe"
+poet = "Europe"
+piece = "Upbeat"
+typesetter = "Mark Veltzer <mark.veltzer@gmail.com>"
+completion = "5"
+uuid = "7f247a70-c8f3-11e0-bb35-0019d11e5a41"
+remark = "same scale (fis:m) as the original version"
+lyricsurl = "http://www.elyrics.net/read/e/europe-lyrics/the-final-countdown-lyrics.html"
 
-	attributes['completion']='5'
-	attributes['uuid']='7f247a70-c8f3-11e0-bb35-0019d11e5a41'
+[[youtube]]
+id = "9jK-NcRmVcw"
+remark = "Original version by Europe"
 
-	attributes['remark']='same scale (fis:m) as the original version'
-
-	attributes['idyoutuberemark1']='Original version by Europe'
-	attributes['idyoutube1']='9jK-NcRmVcw'
-	attributes['lyricsurl']='http://www.elyrics.net/read/e/europe-lyrics/the-final-countdown-lyrics.html'
-%>
-% endif
-
-% if part=='Doc':
-	DONE:
+[versions.DontMatter]
+doChords = false
+doVoice = false
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = true
+doExtra = false
+doPrep = false
+doOwn = true
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}	DONE:
 	TODO:
 	- mark what has been done to this tune.
 	- some of the frets are way off (e/gis is hilarious!)
 	- the special bar lines are not demarcated correctly. This is a lilypond issue. Check it out.
 	- document the youtube performance.
-% endif
+{% endif %}
 
-<%namespace name='defs' file='../../include/defs.ly.mako'/>
 
-<%def name='chords()'>
+{% macro chords() %}
 	\chordmode {
 		\mark "Opening"
 		\startRepeat
-		%% the remarked part is from the song but it is repeated so I just
-		%% put it once...
-		%%\repeat volta 4 {
-		%%	fis1:m | d | b:m | e2 e/fis |
-		%%}
-		%%\repeat volta 2 {
-		%%	fis:m e | a d | cis1*2:7 |
-		%%}
+		% the remarked part is from the song but it is repeated so I just
+		% put it once...
+		%\repeat volta 4 {
+		%	fis1:m | d | b:m | e2 e/fis |
+		%}
+		%\repeat volta 2 {
+		%	fis:m e | a d | cis1*2:7 |
+		%}
 		\repeat volta 2 {
 			fis1:m | d | b:m | e2 e/fis |
 		}
@@ -91,22 +93,21 @@
 		}
 		\endBar
 	}
-</%def>
+{% endmacro %}
 
-% if part=='Own':
-\score {
+{% if part == "Own" %}\score {
 	<<
 		\new FretBoards {
-			${chords()}
+			{{ self::chords() }}
 		}
-		${defs.chordDefs()}
-		${chords()}
+		{{ defs::chordDefs() }}
+		{{ self::chords() }}
 	>>
-	%%\midi {}
+	%\midi {}
 	\layout {}
 }
 
-%% Lyrics
+% Lyrics
 \verticalSpace
 \verticalSpace
 \markup {
@@ -164,4 +165,4 @@
 		}
 	}
 }
-% endif
+{% endif %}

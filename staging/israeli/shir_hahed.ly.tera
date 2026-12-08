@@ -1,45 +1,44 @@
-<%page args='part'/>
-% if part=='Vars':
-<%
-	# vim: set filetype=lilypond :
-	from scripts import attr
-	version=attr.Version()
-	version['doChords']=True
-	version['doVoice']=True
-	version['doLyrics']=True
-	attributes.add_version('My', version)
-	attributes.set_default_version_name('My')
+{#
+default_version = "My"
 
-	attributes['heb']=True
+[attributes]
+heb = true
+title = "שיר ההד"
+style = "Israeli"
+composer = "יוחנן זראי"
+poet = "יעקב שבתאי"
+piece = "בלדה איטית"
+singer = "אריק לביא"
+typesetter = "מרק ולצר <mark.veltzer@gmail.com>"
+completion = "4"
+uuid = "56513346-a26f-11df-b591-0019d11e5a41"
 
-	attributes['title']=u'שיר ההד'
-	attributes['style']='Israeli'
-	attributes['composer']=u'יוחנן זראי'
-	attributes['poet']=u'יעקב שבתאי'
-	attributes['piece']=u'בלדה איטית'
-	attributes['singer']=u'אריק לביא'
-	attributes['typesetter']=u'מרק ולצר <mark.veltzer@gmail.com>'
+[[youtube]]
+id = "IUZQgbhivqw"
 
-	attributes['completion']='4'
-	attributes['uuid']='56513346-a26f-11df-b591-0019d11e5a41'
-
-	attributes['idyoutube1']='IUZQgbhivqw'
-
-%>
-% endif
-
-% if part=='Doc':
-	DONE:
+[versions.My]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}	DONE:
 	TODO:
 		- after the first verse there is a transposition of 1.5 steps up
 		though the chord Ab7 (which is the alter-dominant of g which we are
 		going to...).
 		- finish the tune.
 		- align all the lyrics.
-% endif
-
-% if part=='ChordsMy':
-\chordmode {
+{% endif %}
+{% if part == "ChordsMy" %}\chordmode {
 	\startChords
 
 	\mark "פתיחה"
@@ -60,10 +59,8 @@
 
 	\endChords
 }
-% endif
-
-% if part=='VoiceMy':
-{
+{% endif %}
+{% if part == "VoiceMy" %}{
 	\tempo "Moderato" 4 = 112
 	\time 6/8
 	\key e \major
@@ -74,10 +71,8 @@
 
 	b8 e b e4. ~ | e8 fis gis fis e cis | cis2. ~ | cis2. |
 }
-% endif
-
-% if part=='LyricsMy':
-\lyricmode {
+{% endif %}
+{% if part == "LyricsMy" %}\lyricmode {
 	_ _ _ _ _ _ _ _ _ _ _
 	_ _ _ _ _ _ _ _ _ _ _
 	_ _ _ _ _
@@ -110,4 +105,4 @@
 	והד לי עונה מפסגת הר סיני:
 	"הו מה רחוק, רחוק, רחוק, רחוק!"
 }
-% endif
+{% endif %}

@@ -1,54 +1,46 @@
-<%page args='part'/>
-% if part=='Vars':
-<%
-	# vim: set filetype=lilypond :
-	from scripts import attr
-	version=attr.Version()
-	version['doChords']=True
-	version['doVoice']=True
-	version['doLyrics']=True
-	version['doExtra']=True
-	attributes.add_version('My', version)
-	attributes.set_default_version_name('My')
+{#
+default_version = "My"
 
-	attributes['heb']=True
+[attributes]
+heb = true
+title = "כמה אהבה"
+style = "Israeli"
+composer = "מאיר בנאי"
+poet = "מאיר בנאי"
+piece = "פלמנקו"
+singer = "מאיר בנאי"
+typesetter = "מרק ולצר <mark.veltzer@gmail.com>"
+completion = "4"
+uuid = "9196fc14-f623-11e2-afd9-ebf7136455e5"
+structure = "Intro,Verse,Chorus,Verse2,Chorus,Instrumental"
+lyricsurl = "http://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=606&wrkid=3894"
 
-	attributes['title']=u'כמה אהבה'
-	attributes['style']='Israeli'
-	# from the internet
-	attributes['composer']=u'מאיר בנאי'
-	# from the internet
-	attributes['poet']=u'מאיר בנאי'
-	# mine
-	attributes['piece']=u'פלמנקו'
-	# from the internet
-	attributes['singer']=u'מאיר בנאי'
-	attributes['typesetter']=u'מרק ולצר <mark.veltzer@gmail.com>'
+[[youtube]]
+id = "MtkYo-IVCjw"
+remark = "Meir Banay in original version"
 
-	attributes['completion']='4'
-	attributes['uuid']='9196fc14-f623-11e2-afd9-ebf7136455e5'
-
-	# mine
-	attributes['structure']='Intro,Verse,Chorus,Verse2,Chorus,Instrumental'
-
-	attributes['idyoutuberemark1']='Meir Banay in original version'
-	attributes['idyoutube1']='MtkYo-IVCjw'
-	attributes['lyricsurl']='http://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=606&wrkid=3894'
-
-%>
-% endif
-
-% if part=='Doc':
-	DONE:
+[versions.My]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = true
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}	DONE:
 	- added meta data for the tune from the internet
 	- added lyrics url.
 	- added youtube performances.
 	- filled in the tunes structure
 	TODO:
-% endif
-
-% if part=='ChordsMy':
-\chordmode {
+{% endif %}
+{% if part == "ChordsMy" %}\chordmode {
 	\startChords
 	\startSong
 
@@ -100,28 +92,24 @@
 	\endSong
 	\endChords
 }
-% endif
-
-% if part=='VoiceMy':
-{
+{% endif %}
+{% if part == "VoiceMy" %}{
 	\tempo "Allegro" 4 = 120
 	\time 4/4
 	\key f \minor
 
-	%% Intro
+	% Intro
 	c1~ | c2 \tuplet 3/2 { c4 des c } | c4. bes8 bes2~ | bes \tuplet 3/2 { bes4 aes c } |
 	c4. f,8 f2 | g \tuplet 3/2 { g4 ees' bes } | c1~ | c |
 
-	%% Verse
+	% Verse
 }
-% endif
-
-% if part=='LyricsMy':
-\lyricmode {
-	%% Intro
+{% endif %}
+{% if part == "LyricsMy" %}\lyricmode {
+	% Intro
 	_ _ _ _ _ _ _ _ _ _
 
-	%% A part
+	% A part
 	היה זה בוקר יום ראשון
 	העיירה עוד ישנה
 	והוא ממשיך ושר,
@@ -135,10 +123,8 @@
 	כשהיא שלחה אליו מבט
 	העולם שתק
 }
-% endif
-
-% if part=='Extra':
-%% Lyrics
+{% endif %}
+{% if part == "Extra" %}% Lyrics
 \verticalSpace
 \verticalSpace
 \markup {
@@ -162,4 +148,4 @@
 		}
 	}
 }
-% endif
+{% endif %}

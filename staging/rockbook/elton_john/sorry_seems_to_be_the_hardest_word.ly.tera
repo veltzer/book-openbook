@@ -1,51 +1,48 @@
-<%page args='part'/>
-% if part=='Vars':
-<%
-	# vim: set filetype=lilypond :
-	from scripts import attr
-	version=attr.Version()
-	version['doGuitar']=True
-	version['doOwn']=True
-	attributes.add_version('DontMatter', version)
-	attributes.set_default_version_name('DontMatter')
+{% import "src/include/defs.ly.tera" as defs %}{#
+default_version = "DontMatter"
 
-	# from wikipedia
-	attributes['title']='Sorry Seems to Be the Hardest Word'
-	# from wikipedia
-	attributes['style']='Pop,R&B'
-	# from wikipedia
-	attributes['composer']='Elton John'
-	# from wikipedia
-	attributes['poet']='Bernie Taupin'
-	# from me
-	attributes['piece']='Ballad'
-	attributes['typesetter']='Mark Veltzer <mark.veltzer@gmail.com>'
+[attributes]
+title = "Sorry Seems to Be the Hardest Word"
+style = "Pop,R&B"
+composer = "Elton John"
+poet = "Bernie Taupin"
+piece = "Ballad"
+typesetter = "Mark Veltzer <mark.veltzer@gmail.com>"
+completion = "5"
+uuid = "795b5442-53f8-11e2-9a2d-871ce68b4fd7"
+remark = "same scale (g:m) as the original version"
+lyricsurl = "http://www.eltonography.com/songs/sorry_seems_to_be_the_hardest_word.html"
+wiki = "Sorry_Seems_to_Be_the_Hardest_Word"
 
-	attributes['completion']='5'
-	attributes['uuid']='795b5442-53f8-11e2-9a2d-871ce68b4fd7'
+[[youtube]]
+id = "c3nScN89Klo"
+remark = "Original Elton John Video clip"
 
-	attributes['remark']='same scale (g:m) as the original version'
-
-	attributes['idyoutuberemark1']='Original Elton John Video clip'
-	attributes['idyoutube1']='c3nScN89Klo'
-	attributes['lyricsurl']='http://www.eltonography.com/songs/sorry_seems_to_be_the_hardest_word.html'
-	attributes['wiki']='Sorry_Seems_to_Be_the_Hardest_Word'
-%>
-% endif
-
-% if part=='Doc':
-	DONE:
+[versions.DontMatter]
+doChords = false
+doVoice = false
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = true
+doExtra = false
+doPrep = false
+doOwn = true
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}	DONE:
 	- filled in the meta data from wikipedia, youtube and the web.
 	- put in the chords (my own extraction).
 	- put in the lyrics from the internet.
 	- checked and fixed the lyrics according to the real song.
 	TODO:
 	- write down the melody?!?
-% endif
+{% endif %}
 
-<%namespace name="defs" file="../../include/defs.ly.mako"/>
 
-<%def name="chords()">
+{% macro chords() %}
 	\chordmode {
 		\mark "Opening"
 		\startPart
@@ -70,22 +67,21 @@
 		\mark "Instrumental Ending"
 		g2:m/f g:m/e | g:m/ees g:m/d | c:m7.9 a4:m7.5- d:7.9- | g1:m9 | \myEndLine
 	}
-</%def>
+{% endmacro %}
 
-% if part=='Own':
-\score {
+{% if part == "Own" %}\score {
 	<<
 		\new FretBoards {
-			${chords()}
+			{{ self::chords() }}
 		}
-		${defs.chordDefs()}
-		${chords()}
+		{{ defs::chordDefs() }}
+		{{ self::chords() }}
 	>>
-	%%\midi {}
+	%\midi {}
 	\layout {}
 }
 
-%% Lyrics
+% Lyrics
 \verticalSpace
 \verticalSpace
 \markup {
@@ -135,4 +131,4 @@
 		}
 	}
 }
-% endif
+{% endif %}

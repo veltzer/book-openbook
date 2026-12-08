@@ -1,41 +1,40 @@
-<%page args='part'/>
-% if part=='Vars':
-<%
-	# vim: set filetype=lilypond :
-	from scripts import attr
-	version=attr.Version()
-	version['doChords']=True
-	version['doVoice']=True
-	version['doLyrics']=True
-	attributes.add_version('My', version)
-	attributes.set_default_version_name('My')
+{#
+default_version = "My"
 
-	attributes['heb']=True
+[attributes]
+heb = true
+title = "בשדה ירוק"
+style = "Israeli"
+composer = "דני סנדרסון"
+poet = "מאיר אריאל"
+piece = "בלדה איטית"
+singer = "דני סנדרסון"
+typesetter = "מרק ולצר <mark.veltzer@gmail.com>"
+completion = "4"
+uuid = "42424480-a26f-11df-abb4-0019d11e5a41"
 
-	attributes['title']=u'בשדה ירוק'
-	attributes['style']='Israeli'
-	attributes['composer']=u'דני סנדרסון'
-	attributes['poet']=u'מאיר אריאל'
-	attributes['piece']=u'בלדה איטית'
-	attributes['singer']=u'דני סנדרסון'
-	attributes['typesetter']=u'מרק ולצר <mark.veltzer@gmail.com>'
+[[youtube]]
+id = "En9qtX5VnLE"
 
-	attributes['completion']='4'
-	attributes['uuid']='42424480-a26f-11df-abb4-0019d11e5a41'
-
-	attributes['idyoutube1']='En9qtX5VnLE'
-
-%>
-% endif
-
-% if part=='Doc':
-	DONE:
+[versions.My]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}	DONE:
 	TODO:
 	- mark what has been done with this tune.
-% endif
-
-% if part=='ChordsMy':
-\chordmode {
+{% endif %}
+{% if part == "ChordsMy" %}\chordmode {
 	\startChords
 	\startSong
 
@@ -50,10 +49,8 @@
 	\endSong
 	\endChords
 }
-% endif
-
-% if part=='VoiceMy':
-{
+{% endif %}
+{% if part == "VoiceMy" %}{
 	\time 4/4
 	\key f \major
 	\partial 4 a'8 c |
@@ -66,10 +63,8 @@
 
 	d4 a'8 g4 f8 e4 |
 }
-% endif
-
-% if part=='LyricsMy':
-\lyricmode {
+{% endif %}
+{% if part == "LyricsMy" %}\lyricmode {
 	ב -- ש -- דה י -- רוק, על גב -- עה תלו -- לה.
 	ב -- מ -- קום ר -- חוק, סוף ד -- רך לא סלו -- לה.
 	ב -- ש -- דה י -- רוק, על גב -- עה תלו -- לה.
@@ -110,4 +105,4 @@
 	בשדה ירוק, על גבעה תלולה
 	אהבת חיי ליפול עוד עלולה
 }
-% endif
+{% endif %}

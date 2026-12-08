@@ -1,39 +1,38 @@
-<%page args='part'/>
-% if part=='Vars':
-<%
-	# vim: set filetype=lilypond :
-	from scripts import attr
-	version=attr.Version()
-	version['doChords']=True
-	version['doVoice']=True
-	version['doLyrics']=True
-	attributes.add_version('My', version)
-	attributes.set_default_version_name('My')
+{#
+default_version = "My"
 
-	attributes['heb']=True
+[attributes]
+heb = true
+title = "צרות טובות"
+style = "Israeli"
+composer = "שלום חנוך"
+poet = "שמרית אור"
+piece = "בלדה מתונה"
+singer = "שלום חנוך"
+typesetter = "מרק ולצר <mark.veltzer@gmail.com>"
+completion = "0"
+uuid = "5a9b270e-a26f-11df-a792-0019d11e5a41"
 
-	attributes['title']=u'צרות טובות'
-	attributes['style']='Israeli'
-	attributes['composer']=u'שלום חנוך'
-	attributes['poet']=u'שמרית אור'
-	attributes['piece']=u'בלדה מתונה'
-	attributes['singer']=u'שלום חנוך'
-	attributes['typesetter']=u'מרק ולצר <mark.veltzer@gmail.com>'
-
-	attributes['completion']='0'
-	attributes['uuid']='5a9b270e-a26f-11df-a792-0019d11e5a41'
-%>
-% endif
-
-% if part=='Doc':
-	DONE:
+[versions.My]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}	DONE:
 	TODO:
 	- add you tube performances.
 	- document what has been done to this tune.
-% endif
-
-% if part=='ChordsMy':
-\chordmode {
+{% endif %}
+{% if part == "ChordsMy" %}\chordmode {
 	\startChords
 
 	\startSong
@@ -55,16 +54,12 @@
 
 	\endChords
 }
-% endif
-
-% if part=='VoiceMy':
-{
+{% endif %}
+{% if part == "VoiceMy" %}{
 	a b c d e f
 }
-% endif
-
-% if part=='LyricsMy':
-\lyricmode {
+{% endif %}
+{% if part == "LyricsMy" %}\lyricmode {
 	בעירי היו שתי עלמות
 	שתי עלמות יפות ותאומות.
 	הן היו תמיד כל כך דומות,
@@ -98,4 +93,4 @@
 	שתיים הן ולא יודעות
 	זו על זו וזו על זו..
 }
-% endif
+{% endif %}
