@@ -1,0 +1,146 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Till"
+style = "Jazz"
+composer = "Charles Danvers"
+poet = "Carl Sigman"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "450d884b-200d-580d-bc41-9c214e80006a"
+location = "Ultimate-Fake-Book-C:674"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Charles Danvers, Carl Sigman - Till.mxl.
+	- source revision: http://wikifonia.org/node/3778/revisions/4946/view.
+	- book index reference: Ultimate-Fake-Book-C:674 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 31, 33; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d1 |
+	s1 |
+	fis1:m |
+	s1 | \myEndLine
+	e1:m7 |
+	s1 |
+	a1:7 |
+	d1:7 | \myEndLine
+	g1 |
+	e1:m6 |
+	d1 |
+	s1 | \myEndLine
+	e1:m7 |
+	s1 |
+	e1:9 |
+	a1:7 | \myEndLine
+	d1 |
+	s1 |
+	fis1:7 |
+	s1 | \myEndLine
+	g1 |
+	s1 |
+	e1:9 |
+	a1:7 | \myEndLine
+	d1 |
+	s1 |
+	fis1:m |
+	s1 | \myEndLine
+	e1:m7 |
+	s2 a2:9 |
+	d2 d2:dim |
+	e2:m7 a2:7 | \myEndLine
+	}
+	d2 g2:7 |
+	d1:6 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key d \major
+
+	\repeat volta 2 {
+	d'1 ~ |
+	d'8 cis'8 d'8 fis'8 a'4. d'8 |
+	cis'1 ~ |
+	cis'8 c'8 cis'8 fis'8 a'4. cis'8 |
+	b1 ~ |
+	b8 ais8 b8 d'8 g'4. a'8 |
+	fis'1 ~ |
+	fis'2. r4 |
+	b'1 ~ |
+	b'8 dis'8 e'8 g'8 b'4. cis'8 |
+	a'1 ~ |
+	a'8 cis'8 d'8 fis'8 a'4. d'8 |
+	g'1 ~ |
+	g'8 ais8 b8 d'8 g'4. b8 |
+	fis'1 |
+	e'1 |
+	d''1 ~ |
+	\times 2/3 { d''4 cis''4 e''4 } \times 2/3 { d''4 cis''4 b'4 } |
+	cis''1 ~ |
+	\times 2/3 { cis''4 b'4 d''4 } \times 2/3 { cis''4 b'4 a'4 } |
+	b'1 ~ |
+	\times 2/3 { b'4 a'4 cis''4 } \times 2/3 { b'4 a'4 g'4 } |
+	fis'1 |
+	e'1 |
+	d'1 ~ |
+	d'8 cis'8 d'8 fis'8 a'4. d'8 |
+	cis'1 ~ |
+	cis'8 c'8 cis'8 fis'8 a'4. cis'8 |
+	b1 ~ |
+	b8 ais8 b8 d'8 b'4. cis'8 |
+	d'1 ~ |
+	d'4 r4 r2 |
+	}
+	d'1 ~ |
+	d'2 ~ d'4 r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Till the moon de -- serts the sky Till all the seas run dry Till then I'll wor -- ship
+	you. Till the trop -- ic sun grows cold Till this young world grows old My dar -- ling
+	I'll a -- dore you. You are the rea -- son to live All I own I would give, just to have
+	you a -- dore me. Till the riv -- ers flow up -- stream Till lov -- ers cease to dream
+	Till then I'm yours, be mine. mine.
+}
+{% endif %}

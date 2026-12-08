@@ -1,0 +1,161 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Did You Ever See A Dream Walking?"
+style = "Jazz"
+composer = "Harry Revel"
+poet = "Mack Gordon"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6ef20e96-fd9f-588e-966a-dd934e58d87e"
+location = "Ultimate-Fake-Book-C:152"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Harry Revel, Mack Gordon - Did You Ever See A Dream Walking?.mxl.
+	- source revision: http://wikifonia.org/node/11282/revisions/15222/view.
+	- book index reference: Ultimate-Fake-Book-C:152 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 13; the archive places successive symbols at the same offset.
+	- check the first ending at source measures 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1 |
+	g1 |
+	s2. d4:dim |
+	a4:m7 d2.:7 | \myEndLine
+	c4 d2.:7 |
+	a2:m7 d2:7 |
+	s1 |
+	e4:dim g2. | \myEndLine
+	s1 |
+	s2 g2:maj7 |
+	g1:7 |
+	c1 | \myEndLine
+	g2:aug g2:m |
+	a1:7 |
+	s1 |
+	d2:7 d4:dim d4:7 | \myEndLine
+	s1 |
+	g1 |
+	s2. d4:dim |
+	a4:m7 d2.:7 | \myEndLine
+	a4:m7 d2.:7 |
+	g1 |
+	g1:7 |
+	c1 | \myEndLine
+	s1 |
+	c1:m |
+	s2 g2:aug |
+	g2 a1*1/3:7 g1*1/6 | \myEndLine
+	a1:7 |
+	a2:m7 d2:7 |
+	a2:m7 d2:7 |
+	} \alternative {
+	{
+	a4:m7 d4:7 a4:m7 d4:7 | \myEndLine
+	g4 d4:dim d2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c4 d4:7 c4 d4:7 | \myEndLineVoltaLast
+	}
+	}
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	r2. b8. c'16 |
+	d'8. d'16 d'8. d'16 d'2 |
+	b'4 g'4 r4 b4 |
+	e'4 d'2. |
+	d'4 r4 r4 b8. c'16 |
+	d'8. d'16 d'8. d'16 d'2 |
+	c''4 a'4 r4 c'4 |
+	e'4 d'2. ~ |
+	d'4 r4 r4 g'8. a'16 |
+	b'8. b'16 b'8. b'16 b'2 |
+	d''4 b'2 g'4 |
+	b'4 g'4 g'4 g'4 ~ |
+	g'1 |
+	b'4 g'4 g'4 g'4 ~ |
+	g'2 fis'4 g'4 |
+	a'4 d'4 d'4 d'4 ~ |
+	d'2. b8. c'16 |
+	d'8. d'16 d'8. d'16 d'2 |
+	b'4 g'4 r4 b4 |
+	e'4 d'2. |
+	d'4 r4 r4 g'8. a'16 |
+	b'8. b'16 b'8. b'16 b'4 b'4 |
+	d''4 b'2 g'4 |
+	b'4 a'2. ~ |
+	a'4 r4 r4 b'8. c''16 |
+	d''8 d''8 d''4 d''8 d''4. |
+	\times 2/3 { d''4 cis''4 c''4 } b'2 |
+	\times 2/3 { b'4 d''4 b'4 } \times 2/3 { g'4 b'4 g'4 } |
+	e'2. b8. c'16 |
+	d'4 d'8. d'16 d'8. d'16 d'8. d'16 |
+	d'4 d'8. d'16 d'8. d'16 d'8. d'16 |
+	} \alternative {
+	{
+	d'8. d'16 d'8. d'16 e'4 fis'4 |
+	g'4 r4 r4 b8. c'16 |
+	}
+	{
+	d'8. d'16 d'8. d'16 e'4 b'4 |
+	}
+	}
+	g'2 ~ g'4 r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Did you ev -- er see a dream walk -- ing? Well I did! __ _ Did you ev -- er hear a dream
+	talk -- ing? Well I did! __ Did you ev -- er have a dream thrill you with "\"Will" you be
+	"mine?\"" __ Oh, it's so grand __ and it's too, too di -- vine. __ Did you ev -- er see a
+	dream danc -- ing? Well I did! __ _ Did you ev -- er see a dream ro -- manc -- ing? Well I
+	did! __ Did you ev -- er find Heav -- en rignt in your arms, Say -- ing I love you, I do.
+	Well the dream that was walk -- "in'" and the dream that was talk -- "in'" And the Heav --
+	en in my arms was you. Did you Heav -- en in my arms was you. __
+}
+{% endif %}

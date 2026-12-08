@@ -1,0 +1,184 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Love Changes Everything"
+style = "Jazz"
+composer = "Andrew Lloyd Webber"
+poet = "Charles Hart, Don Black"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1e8dfb19-caf1-5553-b3d0-746a70efcba0"
+location = "Ultimate-Fake-Book-C:399"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Andrew Lloyd Webber, Charles Hart, Don Black - Love Changes Everything.mxl.
+	- source revision: http://wikifonia.org/node/5208/revisions/7124/view.
+	- book index reference: Ultimate-Fake-Book-C:399 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- check the first ending at source measures 19: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a2. e4:7 |
+	a2. e4:7 |
+	a2. d4 |
+	a1 | \myEndLine
+	a2. e4:7 |
+	a2. e4:7 |
+	a2. d4 |
+	a1 | \myEndLine
+	e1:7 |
+	a1 |
+	a2/cis d2 |
+	s4 e2.:7 | \myEndLine
+	a2. e4:7 |
+	a2. e4:7 |
+	a2. e4 |
+	a2. a4:7 | \myEndLine
+	d1 |
+	d2/e e2:7 |
+	} \alternative {
+	{
+	a1 |
+	a1 | \myEndLineVoltaNotLast
+	}
+	{
+	a1 | \myEndLineVoltaLast
+	}
+	}
+	a1/g | \myEndLine
+	bes2. f4 |
+	bes2. f4 |
+	bes1 |
+	bes1 | \myEndLine
+	bes2. f4 |
+	bes2. f4 |
+	bes2. ees4 |
+	bes1 | \myEndLine
+	f2. f4:7 |
+	bes1 |
+	bes2 ees2 |
+	bes4/f f2 f4:7 | \myEndLine
+	bes2.. f8 |
+	bes2.. f8 |
+	bes2. f4 |
+	bes1 | \myEndLine
+	ees1 |
+	s2 ees2/f |
+	f1:7 |
+	bes1 | \myEndLine
+	ees1/g |
+	ees2/f f2:7 |
+	bes1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\repeat volta 2 {
+	a'2 r8 a'8 b'8 d''8 |
+	cis''8. b'16 a'2 gis'8 b'8 |
+	a'4 e'2 d'8 fis'8 |
+	e'2 r2 |
+	a'2 r8 a'8 b'8 d''8 |
+	cis''8. b'16 a'2 gis'8 b'8 |
+	a'4 e'2 d'8 fis'8 |
+	e'2 r2 |
+	b'2 r8 b'8 cis''8 d''8 |
+	cis''8. b'16 a'2 cis''8 d''8 |
+	e''4. e''8 fis''4. d''8 |
+	cis''4 b'2 e'4 |
+	a'2 r8 a'8 b'8 d''8 |
+	cis''8. b'16 a'2 gis'8 b'8 |
+	a'4 e'2 cis''8 b'8 |
+	e''2. r4 |
+	fis''8 e''8 e''8 d''8 d''8 cis''8 cis''8 b'8 |
+	fis'2 gis'2 |
+	} \alternative {
+	{
+	a'2. r4 |
+	R1 |
+	}
+	{
+	a'1 ~ |
+	}
+	}
+	a'2 r2 |
+	\key bes \major bes'2 ~ bes'8 bes'8 c''8 es''8 |
+	d''8. c''16 bes'2 a'8 c''8 |
+	bes'4 f'2 es'8 g'8 |
+	f'2. r4 |
+	bes'2 ~ bes'8 bes'8 c''8 es''8 |
+	d''8. c''16 bes'2 a'8 c''8 |
+	bes'4 f'2 es'8 g'8 |
+	f'2. r4 |
+	c''2 ~ c''8 c''8 d''8 es''8 |
+	d''8. c''16 bes'2 d''8 es''8 |
+	f''4. f''8 g''4. es''8 |
+	d''4 c''2 f'4 |
+	bes'2 ~ bes'8 bes'8 c''8 es''8 |
+	d''8. c''16 bes'2 a'8 c''8 |
+	bes'4 f'2 d''8 c''8 |
+	f''1 |
+	g''8 f''8 f''8 es''8 es''8 d''8 d''8 c''8 |
+	g'2 a'2 |
+	bes'1 ~ |
+	bes'2 r2 |
+	g''8 f''8 f''8 es''8 es''8 d''8 d''8 c''8 |
+	g''2 a''2 |
+	bes''1 ~ |
+	bes''2 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Love, love -- chang -- es ev -- ery -- thing ":hands" and fac -- es, earth and sky. Love,
+	love chang -- es ev -- ery -- thing how you live and how you die. Love can make the sum --
+	mer fly or a night seem like a life time. Yes love, love chang -- es ev -- ery -- thing
+	now I tremb -- le at your name noth -- ing in the world will ev -- er be the same. same.
+	Off in -- to the world we "go;" plan -- ning fu -- tues, shap -- ing years. Love bursts in
+	and sud -- den -- ly all our wis -- dom dis -- ap -- pears. Love makes fools of ev --
+	ery -- one, all the rules we make are bro -- ken. Yes love, love chang -- es ev -- ery --
+	"one;" live or per -- ish in its flame. Love will nev -- er nev -- er let you be the same.
+	Love will nev -- er nev -- er let you be the same.
+}
+{% endif %}

@@ -1,0 +1,158 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Can't Stop Loving You"
+style = "Jazz"
+composer = "Don Gibson"
+poet = "Don Gibson"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b7d8a23e-c59a-5542-9eb3-74fc8d5ddafa"
+location = "The_Real_Book_Of_Blues:209"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Don Gibson - I Can't Stop Loving You.mxl.
+	- source revision: http://wikifonia.org/node/5432/revisions/7395/view.
+	- book index reference: The_Real_Book_Of_Blues:209 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- check the first ending at source measures 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	c1 |
+	c1:7 |
+	f1 | \myEndLine
+	f1:7 |
+	c1 |
+	s1 |
+	d1:7 | \myEndLine
+	g1:7 |
+	c1 |
+	c1:7 |
+	f1 | \myEndLine
+	f1:7 |
+	c1 |
+	s2 g2:7 |
+	c1 | \myEndLine
+	f4 c2. |
+	f1 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	f1 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	} \alternative {
+	{
+	c1 | \myEndLine
+	c1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r4 g'4 e'8 d'8 c'4 |
+	\repeat volta 2 {
+	e'1 ~ |
+	e'4 c''4 c''4 g'4 |
+	a'1 ~ |
+	a'4 r4 c''4 c''8 a'8 |
+	\times 2/3 { c''8 a'8 g'8 ~ } g'2. ~ |
+	g'4 e'4 a'8 g'4 e'8 |
+	d'1 ~ |
+	d'4 g'4 e'8 d'8 c'4 |
+	e'1 ~ |
+	e'4 c''8 d''8 c''4 f'8 a'8 ~ |
+	a'1 ~ |
+	a'4 r8 c''8 \times 2/3 { c''4 d''4 c''4 } |
+	\times 2/3 { e''8 d''8 c''8 ~ } c''8 a'8 g'2 ~ |
+	g'4 g'4 g'8 b'4 d''8 |
+	c''1 ~ |
+	c''4 e''4 e''4 d''4 |
+	c''4. a'8 a'2 ~ |
+	a'4 r8 f'8 f'8 g'8 a'8 g'8 ~ |
+	g'1 ~ |
+	g'4 r8 c'8 e'4 a'4 |
+	g'4. f'8 d'2 ~ |
+	d'4 d'8 e'8 c'4 d'8 e'8 ~ |
+	e'1 ~ |
+	e'8 r8 e''4 e''4 d''4 |
+	c''4. a'8 a'2 ~ |
+	a'4 r8 f'8 f'8 g'8 a'8 g'8 ~ |
+	g'1 ~ |
+	g'4 r8 c'8 e'4 a'4 |
+	g'4 ~ g'8 f'8 d'4. e'8 |
+	f'4 f'4 e'4 d'8 c'8 ~ |
+	} \alternative {
+	{
+	c'1 ~ |
+	c'4 g'2 e'8 c'8 |
+	}
+	{
+	c'1 ~ |
+	}
+	}
+	c'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Those hap -- _ py hours that we once knew, Though long a -- go, _ _ they still make me
+	blue. They say _ that time heals a bro -- ken heart. But time has stood still __ _ _ _ _
+	since we've been a -- part. __ I cant stop lov -- ing you, I've made up my mind to live in
+	mem -- o -- ries of the lone -- some kind. I cant stop want -- ing you, It's use -- less
+	to "say;" So I'll just live my life in dreams of yes -- ter -- day. Those hap -- py
+}
+{% endif %}

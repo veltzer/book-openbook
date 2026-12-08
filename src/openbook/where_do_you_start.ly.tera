@@ -1,0 +1,158 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Where Do You Start"
+style = "Jazz"
+composer = "Johnny Mandel"
+poet = "Alan Bergman"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "84f54d07-88e9-5a85-8dd9-cc319f6c2340"
+location = "Great_Gig_Book:323"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Johnny Mandel, Alan Bergman - Where Do You Start.mxl.
+	- source revision: http://wikifonia.org/node/21850/revisions/28866/view.
+	- book index reference: Great_Gig_Book:323 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+	ees1:6.9 |
+	aes1/bes |
+	ees1:6.9 | \myEndLine
+	bes2:m7 ees2:aug7 |
+	aes1*5/8:maj7 aes4.:6 |
+	aes1*5/8:m7 aes4.:m6 |
+	g2:m7 c2:9 | \myEndLine
+	f2:9 bes2:7.9- |
+	} \alternative {
+	{
+	ees2:6 ges2:9 |
+	b1*5/8:maj7 bes4.:7sus4 | \myEndLineVoltaNotLast
+	}
+	{
+	ees1:6.9 | \myEndLineVoltaLast
+	}
+	}
+	aes2:m7 des2:7sus4 |
+	ges4:maj7 ees2.:m7 | \myEndLine
+	c2:m7 f2:7.5+.9+.11+ |
+	aes4:maj9/bes ges2.:m7 |
+	bes4:7sus4 bes2.:dim7 |
+	aes1:maj9/bes | \myEndLine
+	ees1:6.9 |
+	aes1/bes |
+	ees1:6.9 |
+	bes2:m7 ees2:aug7 | \myEndLine
+	aes1*5/8:maj7 aes4.:6 |
+	aes1*5/8:m7 aes4.:m6 |
+	g2:m7 c2:9 |
+	f2:m7 bes2:13 | \myEndLine
+	g2:m9 c2:13 |
+	g2:m9 c2:13 |
+	f2:7sus4 f2:13 |
+	bes4:7sus4 bes2.:7.9- | \myEndLine
+	ees1:6.9 |
+	f1:m7/ees |
+	ees1:6.9 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	\partial 4. es''8 d''8 es''8 |
+	\repeat volta 2 {
+	bes'2 r8 es''8 d''8 es''8 |
+	bes'8 es''8 d''8 es''8 bes'8 es''8 d''8 es''8 |
+	bes'2 r8 es''8 d''8 es''8 |
+	bes'8 es''8 d''8 es''8 b'8 es''8 d''8 es''8 |
+	c''2 r8 es''8 d''8 es''8 |
+	b'2 r8 es'8 f'8 es'8 |
+	bes'8 c''8 c''8 bes'8 bes'8 c''8 c''8 bes'8 |
+	f'8 g'8 g'8 f'8 f'8 g'8 g'8 f'8 |
+	} \alternative {
+	{
+	es'1 ~ |
+	es'2 r8 es''8 d''8 es''8 |
+	}
+	{
+	es'2 r8 es'8 f'8 g'8 |
+	}
+	}
+	as'8 bes'8 as'8 bes'8 b'8 des''8 b'8 des''8 |
+	es''8 des''8 des''2 r8 bes'8 |
+	c''8 d''8 c''8 d''8 es''8 f''8 es''8 f''8 |
+	g''8 f''8 f''2 r8 es''8 |
+	es''8 d''8 d''2 r8 c''8 |
+	c''8 bes'8 bes'4 r8 es''8 d''8 es''8 |
+	bes'2 r8 es''8 d''8 es''8 |
+	bes'8 es''8 d''8 es''8 bes'8 es''8 d''8 es''8 |
+	bes'2 r8 es''8 d''8 es''8 |
+	bes'8 es''8 d''8 es''8 b'8 es''8 d''8 es''8 |
+	c''2 r8 es''8 d''8 es''8 |
+	b'2 r8 es'8 f'8 es'8 |
+	bes'8 c''8 c''8 bes'8 bes'8 c''8 c''8 bes'8 |
+	bes'8 c''8 c''8 bes'8 bes'8 c''8 c''8 bes'8 |
+	c''8 d''8 d''8 c''8 c''8 d''8 d''8 c''8 |
+	c''8 d''8 d''8 c''8 c''8 d''8 d''8 c''8 |
+	f''8 g''8 g''8 f''8 f''8 g''8 g''8 f''8 |
+	es''4 d''4 c''4 d''4 |
+	es''1 ~ |
+	es''1 ~ |
+	es''1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Where do you start? How do you sep -- a -- rate the pre -- sent from the past? How do you
+	deal with all the things you thought would last, that did -- n't last? with bits of mem --
+	"'ries" scat -- tered here and there. I look a -- round and don't know were to start. __
+	Which books are part. One day thee'll be a song or some -- thing in the air a -- gain to
+	catch me by sur -- prise and you'll be there a -- gain. A mo -- ment in what might have
+	been. Where do you start? do you al -- low your -- self a lit -- tle time to cry or do you
+	close your eyes and kiss it all good -- bye? I guess you try. and though I don't know
+	where and don't know when, I'll find my -- self in love a -- gain, I pro -- mise there
+	will al -- ways be a lit -- tle place no one will see, a ti -- ny part, deep in my heart,
+	that stays in love with you. __
+}
+{% endif %}

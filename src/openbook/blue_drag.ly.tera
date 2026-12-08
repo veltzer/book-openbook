@@ -1,0 +1,127 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Blue Drag"
+style = "Jazz"
+composer = "Joe Myrow"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e1735b8f-948f-5ab8-9b03-1883ce52ace9"
+location = "Fakebook_Django:20"
+copyright = "Creative Commons BY-NC-SA"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Joe Myrow - Blue Drag.mxl.
+	- source revision: http://wikifonia.org/node/986/revisions/2398/view.
+	- book index reference: Fakebook_Django:20 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d2:m d2:m/c |
+	bes2:m7.5- bes2:7 |
+	d2:m d2:m/c |
+	b2:m7.5- bes2:7 | \myEndLine
+	d1:m |
+	e1:m7.5- |
+	bes2:7 a2:7 |
+	d2:m a2:7 | \myEndLine
+	d2:m d2:m/c |
+	bes2:m7.5- bes2:7 |
+	d2:m d2:m/c |
+	b2:m7.5- bes2:7 | \myEndLine
+	d1:m |
+	e1:m7.5- |
+	bes2:7 a2:7 |
+	d1:m | \myEndLine
+	g1:m |
+	s1 |
+	d1:m |
+	s1 | \myEndLine
+	g1:m |
+	s1 |
+	d2:m d2:m/c |
+	bes2:7 a2:7 | \myEndLine
+	d2:m d2:m/c |
+	bes2:m7.5- bes2:7 |
+	d2:m d2:m/c |
+	b2:m7.5- bes2:7 | \myEndLine
+	d1:m |
+	e1:m7.5- |
+	bes2:7 a2:7 |
+	d2:m a2:7 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	f''8 a''8 r8 f''8 a''4 a''4 |
+	f''2 d''4 r4 |
+	f''8 a''8 r8 f''8 a''4 a''4 |
+	f''2 r4 r4 |
+	f''8 a''8 r8 f''8 a''4 a''4 |
+	g''2 r4 d''8 d''8 |
+	a''8 as''8 ~ as''4 g''8 f''8 d''8 d''8 ~ |
+	d''2 ~ d''2 |
+	f''8 a''8 r8 f''8 a''4 a''4 |
+	f''2 d''4 r4 |
+	f''8 a''8 r8 f''8 a''4 a''4 |
+	f''2 r4 r4 |
+	f''8 a''8 r8 f''8 a''4 a''4 |
+	g''2 r4 d''8 d''8 |
+	a''8 as''8 ~ as''4 g''8 f''8 d''8 d''8 ~ |
+	d''2 r4 bes''8 a''8 |
+	g''8 g''4 a''8 f''8 f''4 g''8 |
+	e''8 e''4 f''8 d''8 e''8 f''8 g''8 |
+	a''4. f''8 a''2 ~ |
+	a''2 bes''4. a''8 |
+	g''8 g''4 a''8 f''8 f''4 g''8 |
+	e''8 e''4 f''8 d''8 e''8 f''8 g''8 |
+	a''4. f''8 a''2 |
+	r2 r2 |
+	f''8 a''8 r8 f''8 a''4 a''4 |
+	f''2 d''4 r4 |
+	f''8 a''8 r8 f''8 a''4 a''4 |
+	f''2 r4 r4 |
+	f''8 a''8 r8 f''8 a''4 a''4 |
+	g''2 r4 d''8 d''8 |
+	a''8 as''8 ~ as''4 g''8 f''8 d''8 d''8 ~ |
+	d''2 r2 |
+	\endBar
+}
+{% endif %}

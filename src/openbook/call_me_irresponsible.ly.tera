@@ -1,0 +1,166 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Call Me Irresponsible"
+style = "Jazz"
+composer = "James Van Heusen"
+poet = "Sammy Cahn"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "772a81f4-80de-55f8-9208-bb4a0c4d95e8"
+location = "Great_Gig_Book:144"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/James Van Heusen, Sammy Cahn - Call Me Irresponsible.mxl.
+	- source revision: http://wikifonia.org/node/4023/revisions/5358/view.
+	- book index reference: Great_Gig_Book:144 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 12, 35; the archive places successive symbols at the same offset.
+	- check source measure 30: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f2 f2:6 |
+	fis1:dim7 |
+	g2:m g2:m6 |
+	gis1:dim7 | \myEndLine
+	f2:maj7/a f2 |
+	a1:7 |
+	d1:aug7 |
+	a2.:m7 d4:aug7 | \myEndLine
+	g1:m |
+	c4:dim7 c2.:7 |
+	a1:m7.5- |
+	d1*1/3:7.9- d1*1/3:aug d1*1/3:7 | \myEndLine
+	d2:m7/g g2:7 |
+	s1 |
+	g1:m7/c |
+	g2:m7 c2:7 | \myEndLine
+	f2 f2:6 |
+	fis1:dim7 |
+	g2:m g2:m6 |
+	gis1:dim7 | \myEndLine
+	f2:maj7/a f2 |
+	a1:7 |
+	d1:7 |
+	s1 | \myEndLine
+	g1:m |
+	c4:dim7 c2.:7 |
+	a1:m7.5- |
+	d1:9 | \myEndLine
+	g1:m7 |
+	c4:dim7 c2.:7 |
+	a1:7 |
+	d2.:7.9- d4:7 | \myEndLine
+	g1:m7 |
+	c1:7.9- |
+	} \alternative {
+	{
+	f2 g2:m7/c |
+	f2.:maj7 g4:m7/c | \myEndLineVoltaNotLast
+	}
+	{
+	f1 |
+	f1:maj7 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	c'2 d'2 |
+	b4 c'8 d'8 ~ d'8 des'8 c'4 |
+	d'2 e'2 |
+	cis'4 d'8 e'8 e'8 es'8 d'4 |
+	e'2 f'2 |
+	e'4 f'8 g'8 ~ g'8 ges'8 f'4 |
+	bes'1 ~ |
+	bes'2. r4 |
+	c''2 d''2 |
+	b'4 c''8 d''8 ~ d''8 des''8 c''4 |
+	g'1 |
+	fis'1 |
+	f'2 g'2 |
+	e'4 f'8 g'8 ~ g'8 ges'8 f'4 |
+	bes2. c'4 |
+	d'2 e'2 |
+	c'2 d'2 |
+	b4 c'8 d'8 d'8 des'8 c'4 |
+	d'2 e'2 |
+	cis'4 d'8 e'8 ~ e'8 es'8 d'4 |
+	e'2 f'2 |
+	e'4 f'8 g'8 ~ g'8 ges'8 f'4 |
+	d''1 ~ |
+	d''2. r4 |
+	c''2 d''2 |
+	b'4 c''8 d''8 ~ d''8 des''8 c''4 |
+	c''2 d''2 |
+	b'4 c''8 d''8 ~ d''8 des''8 c''4 |
+	c''2 d''2 |
+	b'4 c''8 d''8 des''8 des''8 c''4 |
+	a'1 ~ |
+	a'2 r4 a'4 |
+	c''4 b'8 bes'8 ~ \times 2/3 { bes'4 a'4 as'4 } |
+	g'2. f'4 |
+	} \alternative {
+	{
+	f'1 ~ |
+	f'2. r4 |
+	}
+	{
+	f'1 ~ |
+	f'1 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Call me ir -- re -- spon si -- ble call me un -- re -- li _ a -- ble throw in un -- de --
+	pend -- a -- ble too do my fool -- ish al -- i -- bis bore you? well I'm not too clev er I
+	just a -- dore you call me un -- pre -- dict _ a -- ble tell me I'm im -- prac ti -- cal
+	rain -- bows I'm in -- clined to pur -- sue Call me ir -- re -- spon si -- ble -- yes I'm
+	un -- re -- li a ble but its un -- de -- ni _ a -- bly true I'm ir -- re -- spon -- si --
+	bly mad for you you.
+}
+{% endif %}

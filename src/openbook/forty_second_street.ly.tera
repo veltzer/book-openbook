@@ -1,0 +1,139 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Forty Second Street"
+style = "Jazz"
+composer = "Harry Warren"
+poet = "Al Dubin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "942ad944-5606-5cc4-a084-f1e9d20a5785"
+location = "Just_Standards_Real_Book:123"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Harry Warren, Al Dubin - Forty Second Street.mxl.
+	- source revision: http://www.wikifonia.org/node/2908/revisions/3676/view.
+	- book index reference: Just_Standards_Real_Book:123 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 4, 11, 28; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e1:m |
+	s1 |
+	e1:m |
+	e1*5/16:m b1*5/16:7 b4.:7 | \myEndLine
+	e1:m |
+	s1 |
+	b1:7 |
+	e1:m | \myEndLine
+	s1 |
+	s1 |
+	e2:m b2:7 |
+	e1*5/8:m b4.:7 | \myEndLine
+	e1:m |
+	s1 |
+	b1:7 |
+	e1:m | \myEndLine
+	c1:7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	a1:7 |
+	s1 |
+	e1:m |
+	ees1*5/8:7 b4.:7 | \myEndLine
+	e1:m |
+	s1 |
+	e1:m |
+	e1*5/16:m b1*5/16:7 b4.:7 | \myEndLine
+	e1:m |
+	s1 |
+	b1:7 |
+	e1:m | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	e'4 e'4 e'2 ~ |
+	e'4 g'4 e'4 g'4 |
+	b'1 ~ |
+	b'2 r8 b'4. |
+	e''4 d''4 b'4 a'4 |
+	g'8 gis'8 a'8 ais'8 ais'2 |
+	b'4 b'4 r8 g'8 g'4 |
+	e'2. r4 |
+	e'4 e'4 e'2 ~ |
+	e'4 g'4 e'4 g'4 |
+	b'1 ~ |
+	b'2 r8 b'4 b'8 |
+	e''4 d''4 b'4 a'4 |
+	g'8 gis'8 a'8 ais'8 ~ ais'2 |
+	b'4 b'4 r8 g'8 g'4 |
+	e'2 ~ e'4. r8 |
+	e'4 e'4 e'8 g'4. |
+	e'4 e'4 e'8 g'4. |
+	e'4 fis'4 g'4 a'4 |
+	e'2 ~ e'4 r4 |
+	g'4 g'4 g'4 b'4 |
+	g'4 g'4 g'8 b'4. |
+	e'4 fis'4 g'4 a'4 |
+	bes'2 ~ bes'8 bes'4. |
+	e'4 e'4 e'2 ~ |
+	e'4 g'4 e'4 g'4 |
+	b'1 ~ |
+	b'2 r8 b'4 b'8 |
+	e''4 d''4 b'4 a'4 |
+	g'8 gis'8 a'8 ais'8 ~ ais'2 |
+	b'4 b'4 g'8 g'4. |
+	e'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Come and meet __ those danc -- ing feet __ On the av -- en -- ue I'm tak -- ing you to
+	for -- ty sec -- ond street Hear the beat __ of danc -- ing feet __ It's a song I love the
+	mel -- o -- dy of __ for -- ty sec -- ond street __ lit -- tle nif -- ties from the fif --
+	ties inn -- o -- cent and sweet __ sex -- y lad -- ies from the eight -- ies who are in
+	dis -- creet __ side by side they're __ glo -- or -- i -- fied __ where the un -- der --
+	world can meet the elite on __ for -- ty se -- cond street.
+}
+{% endif %}

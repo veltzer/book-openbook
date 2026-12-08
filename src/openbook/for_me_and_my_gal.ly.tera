@@ -1,0 +1,159 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "For Me and My Gal"
+style = "Jazz"
+composer = "George W Meyer"
+poet = "Edgar Leslie, Ray Goetz"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "9f25c328-2728-556f-a4d0-5816363dd40d"
+location = "Ultimate-Fake-Book-C:201"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/George W Meyer, Edgar Leslie, Ray Goetz - For Me and My Gal.mxl.
+	- source revision: http://wikifonia.org/node/7975/revisions/10990/view.
+	- book index reference: Ultimate-Fake-Book-C:201 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 4, 16, 20; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2. s2. |
+	\repeat volta 2 {
+	a2:m7 d2:7 |
+	a2:m7 d4:7sus4 d4:7 |
+	g1*1/3 c1*1/3 c1*1/3:m | \myEndLine
+	g2 a4:m7 d4:7 |
+	a2:m7 d2:7 |
+	a2:m7 d4:7sus4 d4:aug7 |
+	g1 | \myEndLine
+	g1 |
+	b2:7 fis2:m7 |
+	b2:7 fis4:m7 b4:7 |
+	e2:m e2:m7+ | \myEndLine
+	e2:m7 e2:m6 |
+	a2:7 e2:m7 |
+	a2:7 ees2:7 |
+	d2:7 ees2:7 | \myEndLine
+	d2:7 a4:m7 d4:7 |
+	a2:m7 d2:7 |
+	a2:m7 d4:7sus4 d4:7 |
+	g1*1/3 c1*1/3 c1*1/3:m | \myEndLine
+	g2 a4:m7 d4:7 |
+	a2:m7 d2:7 |
+	a2:m7 d4:7sus4 d4:aug7 |
+	b1:7 | \myEndLine
+	b2:7 d4:m7 d4:7 |
+	g1:7 |
+	d4.:m7 g1*5/8:7 |
+	c4. c4.:m6 c4:6 | \myEndLine
+	cis2.:dim7 gis4:dim7 |
+	a2:m7 d2:7 |
+	a2:m7 d4:7sus4 d4:7 |
+	} \alternative {
+	{
+	g1 | \myEndLine
+	s4 g4 a4:m7 d4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	g1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 2. d'4 e'4 fis'4 |
+	\repeat volta 2 {
+	d''2 d''2 ~ |
+	d''4 d''4 c''8 b'8 a'4 |
+	g'1 ~ |
+	g'4 d'4 e'4 fis'4 |
+	c''2 c''2 ~ |
+	c''4 c''4 c''8 b'8 ais'4 |
+	b'1 ~ |
+	b'4 b'8 ais'8 b'8 a'8 g'4 |
+	fis'2 b'2 ~ |
+	b'4 b'8 ais'8 b'8 a'8 fis'4 |
+	g'2 b'2 ~ |
+	b'4 b'8 ais'8 b'8 a'8 g'4 |
+	cis'2 a'2 ~ |
+	a'4 e'8 fis'8 g'8 a'8 b'4 |
+	d''1 ~ |
+	d''4 d'4 e'4 fis'4 |
+	d''2 d''2 ~ |
+	d''4 d''4 c''8 b'8 a'4 |
+	g'1 ~ |
+	g'4 d'4 e'4 fis'4 |
+	c''2 c''2 ~ |
+	c''4 c''4 c''8 b'8 ais'4 |
+	b'1 ~ |
+	b'4 b'4 c''4 cis''4 |
+	r8 d''8 d''8 d''8 d''8 b'8 b'8 a'8 |
+	a'8 g'4 g'8 ~ g'4 b'4 |
+	a'8 g'4 g'8 ~ g'4 a'4 |
+	bes'2 ~ bes'4 b'4 |
+	d''2 d''2 ~ |
+	d''4 d''4 c''8 b'8 a'4 |
+	} \alternative {
+	{
+	g'4 r4 r2 |
+	r4 d'4 e'4 fis'4 |
+	}
+	{
+	g'1 ~ |
+	}
+	}
+	g'4 r4 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	The bells are ring -- ing __ for me and my gal, __ The birds are sing -- ing __ for me and
+	my gal. -- __ Ev "'ry" -- bod -- y's been know -- ing __ To a wed -- ding they're go --
+	ing __ And for weeks they've been sew -- ing, __ Ev "'ry" Su -- sie and Sal. __ They're
+	con -- gre -- gat -- ing __ for me and my gal, __ The Par -- son's wait -- ing __ for me
+	and my gal. __ And some -- time I'm "goin'" to build a lit -- tle home for two, For three
+	or four or more, __ In Love -- land __ for me and my gal. The bells are gal. __
+}
+{% endif %}

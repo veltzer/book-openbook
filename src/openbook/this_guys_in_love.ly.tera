@@ -1,0 +1,142 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "This Guy's In Love"
+style = "Jazz"
+composer = "Burt Bacharach"
+poet = "Hal David"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "80a62436-1ae3-5652-acca-a852c16b12c1"
+location = "Great_Gig_Book:177"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Burt Bacharach, Hal David - This Guy's In Love.mxl.
+	- source revision: http://wikifonia.org/node/18103/revisions/23973/view.
+	- book index reference: Great_Gig_Book:177 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 25; the archive places successive symbols at the same offset.
+	- check source measure 23: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	ees1:maj7 |
+	aes1:maj7 |
+	s1 |
+	des1:maj7 | \myEndLine
+	ees1:maj7 |
+	aes1:maj7 |
+	d2:m7 g2:7 |
+	c1:m7 | \myEndLine
+	bes1:m7 |
+	des2/ees ees2:7 |
+	aes1:maj7 |
+	aes1:m6 | \myEndLine
+	g1:m7 |
+	c1:m7 |
+	f1:m9 |
+	} \alternative {
+	{
+	bes1:7sus4 | \myEndLineVoltaNotLast
+	}
+	{
+	bes1:7sus4 | \myEndLineVoltaLast
+	}
+	}
+	ees1:maj7 |
+	aes1:maj7 |
+	ees1:maj7 |
+	aes1:maj7 | \myEndLine
+	ees2.:maj7 d4:m7 |
+	c1:m7 |
+	s2 f2:7 |
+	bes2 bes2:maj7 | \myEndLine
+	bes1:7 |
+	ees1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	\repeat volta 2 {
+	r4 g'8 g'8 ~ g'4 g'8 g'8 ~ |
+	g'4. r8 r4 r8 g'8 |
+	c''4 c'4. es'8 f'4 |
+	f'2. r4 |
+	r4 g'8 g'8 ~ g'4 g'8 g'8 ~ |
+	g'4. r8 r4 r8 g'8 |
+	g'4 g'4 a'4 b'4 |
+	d''8 es''4 es''8 ~ es''2 |
+	des''8 es''4 es''8 ~ es''2 |
+	des''4 f''4 es''4 des''4 |
+	es''4 f''4 g''8 f''4. |
+	f'4 g'4 g'4 f'4 |
+	bes'2. g'4 |
+	c''4 es'2 f'4 |
+	bes'2. g'4 |
+	} \alternative {
+	{
+	c''4 es'4 f'8. es'16 f'4 |
+	}
+	{
+	c''4 es'4 f'8. es'16 f'4 |
+	}
+	}
+	r4 g'8 g'8 ~ g'4 g'8 g'8 ~ |
+	g'2 r2 |
+	r4 g'8 g'8 ~ g'4 g'8 g'8 ~ |
+	g'2 r2 |
+	r4 g'8 g'8 ~ g'4 a'4 |
+	bes'2. a'4 |
+	g'2 c''8 a'4. |
+	f'1 ~ |
+	f'4 r8 f'8 \times 2/3 { as'4 g'4 f'4 } |
+	g'16 f'16 es'8 ~ es'2 r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	You see this guy This guy's in love with you. Yes I'm in love Who looks at you the way I
+	do? When you smile I can tell we know each oth -- er ver -- y well. How can I show you I'm
+	glad I got to know you, "'cause" heart keep break -- ing "'cause" I need your love, __ I
+	want your love, __ say you're __ in love, in love with this guy If not I shall die
+}
+{% endif %}

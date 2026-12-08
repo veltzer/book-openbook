@@ -1,0 +1,159 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Picnic"
+style = "Jazz"
+composer = "George W. Duning"
+poet = "Steve Allen"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3aa3a9b9-0baf-5654-a3eb-da77c74d7732"
+location = "Ultimate-Fake-Book-C:520"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/George W. Duning, Steve Allen - Picnic.mxl.
+	- source revision: http://wikifonia.org/node/4184/revisions/5575/view.
+	- book index reference: Ultimate-Fake-Book-C:520 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 2, 3, 10, 11, 16, 26, 27; the archive places successive symbols at the same offset.
+	- check the first ending at source measures 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	c4.:maj7 d4.:m7 g4:7 |
+	c4:maj7 b4.:dim7 e4.:7 |
+	a1:m7 | \myEndLine
+	d1:7 |
+	d2:m7 g2:7 |
+	d2:m7 g2:7 |
+	c1:maj7 | \myEndLine
+	d2:m7 g2:7sus4 |
+	c4.:maj7 d4.:m7 g4:7 |
+	c4:maj7 b4.:dim7 e4.:7 |
+	a1:m7 | \myEndLine
+	d1:7 |
+	d2:m7 g2:7 |
+	d2:m7 g2:7 |
+	c2:maj7 f2:7 | \myEndLine
+	c1:maj7 |
+	d2:m7 g2:7 |
+	c2.:maj7 a4:7 |
+	d2:m7 g2:7 | \myEndLine
+	c1:maj7 |
+	a1:m7 |
+	d1:7 |
+	d1:m7 | \myEndLine
+	g1:7sus4 |
+	c4.:maj7 d4.:m7 g4:7 |
+	c4:maj7 b4.:dim7 e4.:7 |
+	a1:m7 | \myEndLine
+	d1:7 |
+	d2:m7 g2:7 |
+	d2:m7 g2:7 |
+	} \alternative {
+	{
+	c1:maj7 | \myEndLine
+	d2:m7 g2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c1:maj7 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 a4 c'4 |
+	\repeat volta 2 {
+	e'2. g'4 |
+	b'4 d''2. |
+	r4 e''4 d''4. c''8 |
+	d''4 e''2 c''4 |
+	g'4 b'4 a'2 |
+	c'4 f'4 e'4. dis'8 |
+	e'1 ~ |
+	e'4 r4 a4 c'4 |
+	e'2. g'4 |
+	b'4 d''2. |
+	r4 e''4 d''4. c''8 |
+	d''4 e''2 c''4 |
+	g'4 b'4 a'2 |
+	c'4 f'4 e'4. b8 |
+	c'1 ~ |
+	c'2 a4 c'4 |
+	g'2 e'4 f'4 |
+	a'4 g'2 e'4 |
+	g'4. g'8 b'4. g'8 |
+	e'2 ~ \times 2/3 { e'4 c'4 e'4 } |
+	a'2 c'4 e'4 |
+	b'4 a'2 b'4 |
+	c''4 e''4 d''4 b'4 |
+	a'2 a4 c'4 |
+	e'2. g'4 |
+	b'4 d''2. |
+	r4 e''4 d''4. c''8 |
+	d''4 e''2 c''4 |
+	g'4 b'4 a'2 |
+	c'4 f'4 e'4. b8 |
+	} \alternative {
+	{
+	c'1 ~ |
+	c'2 a4 c'4 |
+	}
+	{
+	c'1 ~ |
+	}
+	}
+	c'2 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	On a pic -- nic morn -- ing, with -- out a warn -- ing, I looked at you and some -- how I
+	knew. On a day for sing -- ing, my heart went wing -- ing, a pic -- nic grove was our
+	ren -- dez -- vous. You and I in the sun -- shine, we strolled the fields and "farms;" at
+	the last light of eve -- ning I held you in my arms. Now when days grow storm -- y, and
+	lone -- ly for me I just re -- call pic -- nic time with you. On a you.
+}
+{% endif %}

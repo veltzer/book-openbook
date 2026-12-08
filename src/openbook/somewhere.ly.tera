@@ -1,0 +1,168 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Somewhere"
+style = "Jazz"
+composer = "Leonard Bernstein"
+poet = "Stephen Sondheim"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "02f72e59-b051-539b-ad6b-0def9bdbdac4"
+location = "Great_Gig_Book:105"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Leonard Bernstein, Stephen Sondheim - Somewhere.mxl.
+	- source revision: http://wikifonia.org/node/22188/revisions/29270/view.
+	- book index reference: Great_Gig_Book:105 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- check the first ending at source measures 35: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	bes2 bes2:7 |
+	ees2:7 aes2 |
+	f2:m7 bes2:7 |
+	ees2:7 aes2 | \myEndLine
+	bes2 bes2:7 |
+	g2:m c2:m |
+	aes2 des2 |
+	bes1 | \myEndLine
+	bes2 bes2:7 |
+	ees2:7 aes2 |
+	f2:m7 bes2:7 |
+	ees2:7 aes2 | \myEndLine
+	bes2 bes2:7 |
+	g2:m c2:m |
+	aes2 des2 |
+	bes2:m ges2 | \myEndLine
+	ces1 |
+	aes1:m |
+	ees1:m |
+	f1:m7 | \myEndLine
+	ces2 aes2:m |
+	ges1 |
+	s1 |
+	d1:m7 | \myEndLine
+	bes2 bes2:7 |
+	ees2:7 aes2 |
+	f2:m7 bes2:7 |
+	ees2 aes2 | \myEndLine
+	bes2 bes2:7 |
+	g2:m c2:m |
+	aes2 des2 |
+	bes2:m ges2 | \myEndLine
+	ces1 |
+	aes1:m |
+	} \alternative {
+	{
+	ees2 ees2:7 |
+	aes1 | \myEndLineVoltaNotLast
+	}
+	{
+	ees2 ees2:7 | \myEndLineVoltaLast
+	}
+	}
+	aes1 | \myEndLine
+	ees1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	\repeat volta 2 {
+	bes2 as'2 |
+	g'4. es'8 c'2 |
+	r4 c''4 bes'4 as'4 |
+	g'4. es'8 c'2 |
+	d'4. es'8 \times 2/3 { f'4 g'4 as'4 } |
+	bes'4. g'8 es'2 |
+	c''4. as'8 f'2 |
+	es'8 d'4. ~ d'2 |
+	bes2 as'2 |
+	g'4. es'8 c'2 |
+	r4 c''4 bes'4 as'4 |
+	g'4. es'8 c'2 |
+	d'4. es'8 \times 2/3 { f'4 g'4 as'4 } |
+	bes'4. g'8 es'2 |
+	c''4. as'8 f'2 |
+	des''4. bes'8 ges'2 |
+	des''8 es''4. ~ es''2 |
+	des''8 es''4. ~ es''2 |
+	\times 2/3 { f''4 es''4 des''4 } \times 2/3 { c''4 des''4 es''4 } |
+	es''8 as'4. ~ as'2 |
+	\times 2/3 { des''4 ces''4 bes'4 } \times 2/3 { as'4 bes'4 ces''4 } |
+	des''8 ges'4. ~ ges'2 |
+	c''8 f'4. ~ f'2 ~ |
+	f'1 |
+	bes2 as'2 |
+	g'4. es'8 c'2 |
+	r4 c''4 bes'4 as'4 |
+	g'4. es'8 c'2 |
+	d'4. es'8 \times 2/3 { f'4 g'4 as'4 } |
+	bes'4. g'8 es'2 |
+	c''4. as'8 \times 2/3 { f'4 g'4 as'4 } |
+	des''4. bes'8 ges'2 |
+	des''8 es''4. ~ es''2 |
+	des''8 es''4. ~ es''2 |
+	} \alternative {
+	{
+	des''8 es''4. ~ es''2 ~ |
+	es''2 r2 |
+	}
+	{
+	des''8 es''4. ~ es''2 ~ |
+	}
+	}
+	es''1 ~ |
+	es''1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	There's a place for us, Some -- where a place for us. Peace and qui -- et and op -- en air
+	wait for us some -- where. __ There's a time for us, Some -- day a time for us. Time to --
+	geth -- er with time to spare, Time to learn, Time to care. Some -- day __ some --
+	where, __ We'll find a new way of liv -- ing, __ We'll find a way of for -- giv -- ing, __
+	Some -- where. __ There's a place for us, A time andand place for us. Hold my hand and
+	we're half way there, Hold my hand and I'll take you there, some -- how, __ some --
+	day, __ some -- where. some -- where.
+}
+{% endif %}

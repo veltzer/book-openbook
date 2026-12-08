@@ -1,0 +1,129 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Speak Softly Love (Godfather Love Theme)"
+style = "Jazz"
+composer = "Nino Rota"
+poet = "Larry Kusic"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "73e439c1-6e99-5ad9-aafd-28e6f75e8562"
+location = "Ultimate-Fake-Book-C:228"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Nino Rota, Larry Kusic - Speak Softly Love (Godfather Love Theme).mxl.
+	- source revision: http://wikifonia.org/node/20360/revisions/26892/view.
+	- book index reference: Ultimate-Fake-Book-C:228 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2:m f2:m6/c |
+	c2:m f2:m6/c |
+	c2:m f2:m6/c |
+	c2:m f2:m6/c | \myEndLine
+	\repeat volta 2 {
+	c2:m f2:m/c |
+	c1:m |
+	s2 c2:m/ees |
+	f1:m | \myEndLine
+	s1 |
+	c1:m |
+	c2:m/g g4:7sus4 g4:7 |
+	c1:m | \myEndLine
+	bes2:7/d bes2:7 |
+	ees1 |
+	des2/f f2:m6/aes |
+	g1 | \myEndLine
+	c2:m f2:m/c |
+	c1:m |
+	s2 f4:m/c c4:m |
+	f4:m6 c4:m f2:m/c | \myEndLine
+	f1:m |
+	c1:m |
+	c2:m/g g4:7sus4 g4:7 |
+	c1:m | \myEndLine
+	}
+	c1:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	r8 c'8 g'8 c'8 f'2 |
+	r8 c'8 g'8 c'8 f'2 |
+	r8 c'8 g'8 c'8 f'2 |
+	r8 c'8 g'8 c'8 f'8 g'8 c''8 es''8 |
+	\repeat volta 2 {
+	d''8 c''8 es''8 c''8 d''8 c''8 as'8 bes'8 |
+	g'2 r8 g'8 c''8 es''8 |
+	d''8 c''8 es''8 c''8 d''8 c''8 g'8 ges'8 |
+	f'2 r8 f'8 as'8 b'8 |
+	d''2 ~ d''8 f'8 as'8 b'8 |
+	c''2 r8 c'8 es'8 g'8 |
+	as'8 g'8 bes'8 as'8 as'8 g'8 g'8 b8 |
+	c'2 r8 c''8 c''8 ces''8 |
+	bes'2 d''4 c''8 as'8 |
+	g'2 r8 g'8 bes'8 g'8 |
+	f'2 ~ f'8 f'8 as'8 fis'8 |
+	g'2 r8 g'8 c''8 es''8 |
+	d''8 c''8 es''8 c''8 d''8 c''8 as'8 bes'8 |
+	g'2 r8 g'8 c''8 es''8 |
+	d''8 c''8 es''8 c''8 d''8 c''8 g'8 ges'8 |
+	f'2 r8 f'8 as'8 b'8 |
+	d''2 ~ d''8 f'8 as'8 b'8 |
+	c''2 r8 c'8 es'8 g'8 |
+	as'8 g'8 bes'8 as'8 as'8 g'8 g'8 b'8 |
+	c''2 r8 g'8 c''8 es''8 |
+	}
+	c''1 \fermata |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ Speak soft -- ly love, and hold me warm a -- gainst your
+	heart. I feel your words, the ten -- der, trem -- bling mo -- ments start. We're in a
+	world __ our ver -- y own, Shar -- ing a love that on -- ly few have ev -- er known. Wine
+	col -- ored days warmed by the sun, Deep vel -- vet nights __ when we are one. Speak
+	soft -- ly, love, so no one hears us but the sky. The vows of love we make will live un --
+	til we die. My life is yours, __ and all be -- cause, You came in -- to my world with
+	love, so soft -- ly, love. Speak soft -- ly love.
+}
+{% endif %}

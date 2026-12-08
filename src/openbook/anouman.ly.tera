@@ -1,0 +1,132 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Anouman"
+style = "Jazz"
+composer = "Django Reinhardt"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "65cabab2-e034-5926-8306-9dd0502be9a0"
+location = "Fakebook_Django:9"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Django Reinhardt - Anouman.mxl.
+	- source revision: http://wikifonia.org/node/18731/revisions/24778/view.
+	- book index reference: Fakebook_Django:9 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 20, 21; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1:m7 |
+	e2:m7 a2:7 |
+	d1:m7 |
+	c2:m7 f2:7 | \myEndLine
+	bes1:maj7 |
+	e2:m7 a2:7 |
+	d1:m |
+	e8:m7 a4.:7 d8:m g4.:7 | \myEndLine
+	c8:m7 f4.:7 bes4.:7 ees8:7 |
+	d1:m7 |
+	e2:m7 a2:7 |
+	d1:m7 | \myEndLine
+	c2:m7 f2:7 |
+	bes1:maj7 |
+	e2:m7 a2:7 |
+	d1:m | \myEndLine
+	e2:m7 a4:7 d4:m |
+	a2:m7 d2:7 |
+	a2:m7 d2:7 |
+	g2:m7 c2:7 | \myEndLine
+	g2:m7 c2:7 |
+	b2:m7 e2:7 |
+	b2:m7 e2:9 |
+	a1:m7 | \myEndLine
+	e2:m7 ees2:9.5- |
+	d1:m7 |
+	e2:m7 a2:7 |
+	d1:m7 | \myEndLine
+	c2:m7 f2:7 |
+	bes1:maj7 |
+	e2:m7 a2:7 |
+	d1:m7 | \myEndLine
+	e1:m7 |
+	d1:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	a2 a8 b16 cis'16 d'16 e'16 f'16 g'16 |
+	a'16 c''16 a'16 e'16 c''4 ~ c''4 bes'4 |
+	a'2 ~ a'16 cis'16 d'16 e'16 f'16 g'16 a'16 bes'16 |
+	d''16 bes'16 g'16 es'16 d''4 ~ d''2 |
+	c''16 a'16 f'16 d'16 c''4 ~ c''2 |
+	b'4 ~ b'16 g'16 e'16 d'16 cis'4 bes'4 |
+	a'2 a8 b8 cis'16 d'16 e'16 f'16 |
+	g'8 g'4 f'32 g'32 f'32 e'32 f'8 f'4 es'8 |
+	es'8 es'4 d'32 es'32 d'32 c'32 d'8 d'4 cis'8 |
+	a2 ~ a8 b16 cis'16 d'16 e'16 f'16 g'16 |
+	a'16 c''16 a'16 e'16 c''4 ~ c''4 bes'4 |
+	a'2 ~ a'16 cis'16 d'16 e'16 f'16 g'16 a'16 bes'16 |
+	d''16 bes'16 g'16 es'16 d''4 ~ d''2 |
+	c''16 a'16 f'16 d'16 c''4 ~ c''2 |
+	b'4 ~ b'16 g'16 e'16 d'16 cis'4 bes'4 |
+	a'2 a8 b8 cis'16 d'16 e'16 f'16 |
+	g'8 g'4 f'32 g'32 f'32 d'32 g'8 f'32 g'32 f'32 cis'32 d'4 |
+	c''8 c''4 d''8 b'4. \times 4/5 { a'32 b'32 a'32 gis'32 a'32 } |
+	c''8 c''4 d''8 b'4. g'8 |
+	bes'1 ~ |
+	bes'2. r4 |
+	d''4. e''8 cis''4. b'8 |
+	d''4. e''8 cis''4. b'8 |
+	c''2. c''8 e'8 |
+	bes'4. es'8 a'2 |
+	a2 ~ a8 b16 cis'16 d'16 e'16 f'16 g'16 |
+	a'16 c''16 a'16 e'16 c''4 ~ c''4 bes'4 |
+	a'2 ~ a'16 cis'16 d'16 e'16 f'16 g'16 a'16 bes'16 |
+	d''16 bes'16 g'16 es'16 d''4 ~ d''2 |
+	c''16 a'16 f'16 d'16 c''4 ~ c''2 |
+	b'4 ~ b'16 g'16 e'16 d'16 cis'4 bes'4 |
+	a'2 a8 b8 cis'16 d'16 e'16 f'16 |
+	g'8 g'4 f'32 g'32 f'32 e'32 \times 2/3 { as'8 g'8 f'8 } d'4 ~ |
+	d'2. r4 |
+	\endBar
+}
+{% endif %}

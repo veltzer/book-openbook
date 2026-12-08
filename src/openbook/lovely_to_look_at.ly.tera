@@ -1,0 +1,106 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Lovely To Look At"
+style = "Jazz"
+composer = "Jerome Kern"
+poet = "Dorothy Fields, Jimmy McHugh"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "8152f21d-e9f0-5987-a320-db5e9269815e"
+location = "Great_Gig_Book:173"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jerome Kern, Dorothy Fields, Jimmy McHugh - Lovely To Look At.mxl.
+	- source revision: http://wikifonia.org/node/4467/revisions/6031/view.
+	- book index reference: Great_Gig_Book:173 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 15; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1 |
+	s2 d2:m |
+	g1:m |
+	c1:7 | \myEndLine
+	g1:m |
+	c1:7 |
+	f2 d2:7 |
+	g2:m c2:7 | \myEndLine
+	f1 |
+	s2 d2:m |
+	e4:7 a2.:7 |
+	d2:7 g2:7 | \myEndLine
+	c2:7 g2:m |
+	c1:7 |
+	f2 bes2 |
+	f1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	f'8 f'4 e'8 g'8 g'4 f'8 |
+	bes'8 bes'4 a'8 e''4. d''8 |
+	c''8 c''4 bes'8 d'2 ~ |
+	d'4 e'4 g'4 e''4 |
+	d''8 d''4 c''8 d'2 ~ |
+	d'4 e'4 g'4 e''4 |
+	d''8 d''8 \times 2/3 { a'8 a'8 a'8 } d''8 d''8 a'8 a'8 |
+	d''8 d''8 \times 2/3 { a'8 a'8 a'8 } d''8 d''8 a'8 c'8 |
+	f'8 f'4 e'8 g'8 g'4 f'8 |
+	bes'8 bes'4 a'8 f''4. d''8 |
+	\times 2/3 { e''8 e''8 b'8 } e''2. ~ |
+	e''2 ~ e''4 d''4 |
+	c''8 c''8 \times 2/3 { g'8 g'8 g'8 } c''8 c''8 g'8 g'8 |
+	c''8 c''8 \times 2/3 { g'8 g'8 g'8 } c''8 c''8 a'8 a'8 |
+	f'1 ~ |
+	f'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Love -- ly -- to look at de -- light -- ful to know and heav -- en to kiss a com -- bi --
+	na -- tion like this is quite my most im -- pos -- si -- ble scheme come true i -- mag --
+	ine find -- ing a dream like you! you're love -- ly to look at its thrill -- ing to hold
+	you ter -- ri -- bly tight for we're to -- geth -- er the moon is new and oh its love --
+	ly to look at you to -- night.
+}
+{% endif %}

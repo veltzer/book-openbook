@@ -1,0 +1,162 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Certain Smile"
+style = "Jazz"
+composer = "Sammy Fain"
+poet = "Paul Francis Webster"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "04a1d677-3775-5bfe-b718-f55010c56e25"
+location = "Real_Book_3:53"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Sammy Fain, Paul Francis Webster - A Certain Smile.mxl.
+	- source revision: http://wikifonia.org/node/8639/revisions/26001/view.
+	- book index reference: Real_Book_3:53 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 8, 16, 24; the archive places successive symbols at the same offset.
+	- check the first ending at source measures 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	g1:m7 |
+	s2 c2:7 |
+	f1 | \myEndLine
+	s1 |
+	g1:m |
+	c2:9 c2:7 |
+	f2 f2:maj7 | \myEndLine
+	f1:6 |
+	e1:m7 |
+	a2:7 e4:m7 a4:7 |
+	d1:m | \myEndLine
+	g1:9 |
+	c1 |
+	d2:m7 g2:7 |
+	g1*1/3:m7 c1*1/3:9 f1*1/3 | \myEndLine
+	c1:7 |
+	g1:m7 |
+	s2 c2:7 |
+	f1 | \myEndLine
+	s1 |
+	g1:m |
+	c2:9 c2:7 |
+	f2 f2:maj7 | \myEndLine
+	f2:7 c4:m7 f4:7 |
+	a4 bes2. |
+	d4:7 d2:7.9- d4:7 |
+	g1:m7 | \myEndLine
+	bes2:m6 a4:aug bes4:m6 |
+	f2 d2:m |
+	g2:m7 c2:9 |
+	} \alternative {
+	{
+	f1 | \myEndLine
+	f1 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	c1:7 |
+	f1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r4 c'4 f'4 a'4 |
+	\repeat volta 2 {
+	g'1 ~ |
+	g'4 c'4 e'4 g'4 |
+	f'1 ~ |
+	f'4 c'4 f'4 c''4 |
+	bes'4 bes'4 bes'4 bes'4 |
+	bes'4 a'8 bes'8 c''4 g'4 |
+	a'1 ~ |
+	a'4 a'4 a'4 a'4 |
+	a'1 ~ |
+	a'4 a'4 b'4 cis''4 |
+	cis''4 d''4 a'4 f'4 |
+	a'1 |
+	b'4 c''4 g'4 e'4 |
+	f'4 d'4 f'4 b'4 |
+	c''1 ~ |
+	c''4 c'4 f'4 a'4 |
+	g'1 ~ |
+	g'4 c'4 e'4 g'4 |
+	f'1 ~ |
+	f'4 c'4 f'4 c''4 |
+	bes'4 bes'4 bes'4 bes'4 |
+	bes'4 a'8 bes'8 c''4 g'4 |
+	a'1 ~ |
+	a'4 a'4 bes'4 c''4 |
+	cis''4 d''4 d''4 d''4 |
+	d''4 es''4 es''4 d''4 |
+	f''4 d''4 d''4 bes'4 |
+	bes'2 a'4 g'4 |
+	c''4 a'4 f'4 d'4 |
+	d''4 bes'4 g'4 e'4 |
+	} \alternative {
+	{
+	f'1 ~ |
+	f'4 c'4 f'4 a'4 |
+	}
+	{
+	f'1 ~ |
+	}
+	}
+	f'1 ~ |
+	f'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	A cer -- tain smile, a cer -- tain face, __ Can lead and un -- sus -- pect -- ing heart on
+	a mer -- ry "chase;" __ A fleet -- ing glance __ can say so man -- y love -- ly things,
+	Sud -- den -- ly you know why my heart sings. __ You love a while, __ and when love
+	goes, __ You try to hide the tears in -- side with a cheef -- ful "pose;" __ But in the
+	hush of night ex -- act -- ly like a bit -- ter -- sweet re -- frain, Comes that cer --
+	tain smile to haunt your heart a -- gain. __ A cer -- tain gain. __
+}
+{% endif %}

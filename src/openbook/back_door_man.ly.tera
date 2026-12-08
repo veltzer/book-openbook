@@ -1,0 +1,106 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Back Door Man"
+style = "Jazz"
+composer = "Willie Dixon"
+poet = "Willie Dixon"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a7e7d108-d888-51ec-9044-f3082e059f8e"
+location = "The_Real_Book_Of_Blues:14"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Willie Dixon - Back Door Man.mxl.
+	- source revision: http://www.wikifonia.org/node/685/revisions/895/view.
+	- book index reference: The_Real_Book_Of_Blues:14 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e1.:7 |
+	s1. |
+	s1. |
+	s1. | \myEndLine
+	s2. |
+	s1. |
+	s1. |
+	s1. | \myEndLine
+	s1. |
+	s1. |
+	s1. |
+	s1. | \myEndLine
+	s1. |
+	s1. |
+	s1. |
+	s1. | \myEndLine
+	s1. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 80
+	\time 12/8
+	\key e \major
+
+	r4 d''8 ~ d''4 b'8 ~ b'8 a'8 g'8 b'4 r8 |
+	r4 e'8 g'8 g'4 b'8 a'8 g'8 e'4 r8 |
+	r4 d''8 b'4 a'8 ~ a'8 g'8 e'8 ~ e'4. |
+	r4 e'8 b'8 b'4 a'8 g'8 e'8 ~ e'4. |
+	\time 6/8 r4 e'8 g'4. |
+	\time 12/8 r4 d''8 b'8 a'8 gis'8 e'4 e'8 e'4 r8 |
+	r4 e''16 e''16 e''4. ~ e''4 a'8 g'4 e'8 ~ |
+	e'4 r8 r4. r2. |
+	r1. |
+	r4 d''8 b'4 a'8 gis'4 e'8 r4. |
+	r4 b'8 a'4 b'8 ~ b'4. r4. |
+	r4 d''8 d''4 gis'8 ~ gis'4 e'16 e'16 e'4 r8 |
+	r4 g'8 e'4 e'8 ~ e'4. r4. |
+	r4 d''8 b'4 e''8 ~ e''4 e''8 ~ e''4. |
+	r4 b'8 d''4 b'8 a'8 g'8 e'8 ~ e'4 r8 |
+	r4 d''8 b'4 g'8 ~ g'4 e'8 ~ e'4. |
+	r4 g'8 e'8 e'8 e'8 ~ e'4. r4. |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I am _ _ _ a back door man. _ _ _ I _ am _ _ a back door man. _ _ Well, the men don't _ _
+	know but the "lit-" tle girls "un-" "der-" stand. When "ev-" "'ry-" "bo-" dy's try'n to
+	sleep, I'm some where "mak-" "in'" my "mid-" night creep. Just the "morn-" "in'" the
+	"roo-" ster crow, _ _ "Some-" "thin'" tell me I got to go.
+}
+{% endif %}

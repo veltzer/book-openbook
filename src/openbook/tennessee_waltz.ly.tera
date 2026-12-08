@@ -1,0 +1,159 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Tennessee Waltz"
+style = "Jazz"
+composer = "Pee Wee King  © 1946"
+poet = "Redd Stewart 1946"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "7c1ce31d-ae96-52fa-a3dd-5ae2c99dca70"
+location = "TheBook:359"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Pee Wee King   1946, Redd Stewart 1946 - Tennessee Waltz.mxl.
+	- source revision: http://wikifonia.org/node/4837/revisions/16006/view.
+	- book index reference: TheBook:359 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- check the first ending at source measures 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	\repeat volta 2 {
+	c2. |
+	s2. |
+	c2.:7 | \myEndLine
+	f2. |
+	c2. |
+	s2. |
+	g2.:7 | \myEndLine
+	s2. |
+	c2. |
+	s2. |
+	c2.:7 | \myEndLine
+	f2. |
+	c2. |
+	s4 g2:7 |
+	c2. | \myEndLine
+	s2. |
+	s2. |
+	e2.:7 |
+	f2. | \myEndLine
+	c2. |
+	s2. |
+	s2. |
+	g2.:7 | \myEndLine
+	s2. |
+	c2. |
+	s2. |
+	c2.:7 | \myEndLine
+	f2. |
+	c2. |
+	s4 g2:7 |
+	} \alternative {
+	{
+	c2. | \myEndLine
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	c2. | \myEndLineVoltaLast
+	}
+	}
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	r4 c'4 d'4 |
+	\repeat volta 2 {
+	e'8 g'8 ~ g'4 c'8 d'8 |
+	e'8 g'8 ~ g'4 c''8 d''8 |
+	e''8 g''8 ~ g''4 e''8 d''8 |
+	c''4 a'4 c''8 d''8 |
+	c''4 g'4. c''8 |
+	a'4 g'4 e'4 |
+	d'2. ~ |
+	d'8 r8 r4 c'8 d'8 |
+	e'8 g'8 ~ g'4 c'8 d'8 |
+	e'8 g'8 ~ g'4 c''8 d''8 |
+	e''8 g''8 ~ g''4 e''8 d''8 |
+	c''4 a'4 c''4 |
+	c''4 g'4. a'8 |
+	e'4 b4 d'4 |
+	c'2. ~ |
+	c'2 c''8 d''8 |
+	e''4 g''4. e''8 |
+	d''2 e''8 e''8 |
+	d''4 c''4 a'4 |
+	g'2 g'8 b'8 |
+	c''4 a'4 g'4 |
+	e'4 a'4 g'4 |
+	d'2. ~ |
+	d'2 c'8 d'8 |
+	e'8 g'8 ~ g'4 c'8 d'8 |
+	e'8 g'8 ~ g'4 c''8 d''8 |
+	e''8 g''8 ~ g''4 e''8 d''8 |
+	c''4 a'4. b'8 |
+	c''4 g'4 a'4 |
+	e'4 b4 d'4 |
+	} \alternative {
+	{
+	c'2. ~ |
+	c'2 c'8 d'8 |
+	}
+	{
+	c'2. ~ |
+	}
+	}
+	c'2 r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I was waltz -- ing with my dar -- lin to the Ten -- _ see _ waltz _ when and old friend I
+	hap -- pened to see In -- tro duced him to my loved one and _ while they were _ waltz --
+	ing my friend stole my sweet -- heart from me I re -- mem -- ber the night and the Ten --
+	nes -- see Waltz Now I know just how much I have lost Yes I lost my lit -- tle dar -- lin
+	the _ night they were _ play -- ing the beau -- ti -- ful Ten -- nes -- seem Waltz. I was
+	Waltz.
+}
+{% endif %}

@@ -1,0 +1,191 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Ain't Got Nobody"
+style = "Jazz"
+composer = "Dave Peyton, Spencer Williams"
+poet = "Roger Graham"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "98d1bc04-3637-5c01-834f-a826c6207f56"
+location = "The_Real_Book_Of_Blues:110"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Dave Peyton, Spencer Williams, Roger Graham - I Ain't Got Nobody.mxl.
+	- source revision: http://wikifonia.org/node/13260/revisions/17807/view.
+	- book index reference: The_Real_Book_Of_Blues:110 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 23, 24, 31, 47, 49; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2 g2:aug |
+	g2:6 g2:aug |
+	g4 e4:m a8:m7 d4.:7 |
+	g2. b4:7 | \myEndLine
+	e2:m b2:7/fis |
+	e2:m/g e2:m7 |
+	a2.:7 a4:7.5- |
+	d2.:7 d4:aug7 | \myEndLine
+	g1*5/8 g4.:aug |
+	g2:6 g2:aug |
+	g4 e4:m a8:m7 d4.:7 |
+	g2. gis4:dim | \myEndLine
+	d2/a gis2:dim |
+	d2./a dis4:dim |
+	a2:7/e a2:7.5-/ees |
+	d2.:7 d4:aug7 | \myEndLine
+	\repeat volta 2 {
+	g1:7 |
+	s4 fis2:7 e4:7 |
+	a1:9 |
+	a2.:7 a4:7.5-/ees | \myEndLine
+	g2./d e4:m |
+	a2:m7 d2:7.9- |
+	g4 g4:7 c4 c4:m |
+	g4 g4:dim a4:m7 d4:aug7 | \myEndLine
+	g1:7 |
+	s4 fis4:7 f4:7 e4:7 |
+	a1:9 |
+	a1:7 | \myEndLine
+	s1 |
+	s1 |
+	d1*1/3 e1*1/3:m7 f1*1/3:dim |
+	d2.:7/fis d4:7 | \myEndLine
+	g1:7 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	e1:7 |
+	s1 |
+	a2.:9 cis4:dim |
+	d2:9 d4:7.9- d4:aug7 | \myEndLine
+	g1:7 |
+	s4 fis4:7 f4:7 e4:7 |
+	a1:9 |
+	a2.:7 a4:7.5-/ees | \myEndLine
+	g2./d e4:m |
+	a2:m7 d2:7.9- |
+	} \alternative {
+	{
+	g2 g2:7 |
+	c2:6 c4:m6 d4:aug7 | \myEndLineVoltaNotLast
+	}
+	{
+	g1*1/3 a1*1/3:m7/g g1*1/3:dim |
+	g1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	b'4 b'4 b'8 b'4. |
+	b'8 b'4 b'8 ~ b'4. dis'8 |
+	b'8 a'8 g'8 e'8 g'8 a'4. |
+	g'2. r8 a'8 |
+	b'4 b'4 b'4. b'8 |
+	b'8 b'4 b'8 ~ b'4. e'8 |
+	b'8 a'4 a'8 ~ a'4 b'8 a'8 ~ |
+	a'2. r4 |
+	b'4 b'4 b'8 b'4. |
+	b'8 b'4 b'8 ~ b'4. dis'8 |
+	b'8 a'8 g'8 e'8 g'8 a'4. |
+	g'2. r8 b'8 |
+	a'4 b'8 cis''8 ~ cis''4. b'8 |
+	b'4 a'2 fis'8 g'8 |
+	a'4 a'4 a'8 a'4 a'8 ~ |
+	a'2 r4 d'4 |
+	\repeat volta 2 {
+	d''1 ~ |
+	d''4 cis''4 c''4 b'8 b'8 ~ |
+	b'1 |
+	a'2 r8 g'8 a'4 |
+	b'4 a'2 e'4 |
+	g'2 a'2 |
+	g'1 ~ |
+	g'2. r4 |
+	d''1 ~ |
+	d''4 cis''4 c''4 b'8 b'8 ~ |
+	b'1 |
+	a'2. r4 |
+	cis''4 cis''4 b'8 a'4. |
+	cis''8 bis'8 cis''8 bis'8 cis''8 a'4. |
+	d''1 ~ |
+	d''2. r4 |
+	r4 e''4 e''4. d''8 |
+	e''4 d''4 e''8 b'4. |
+	r4 d''2 cis''4 |
+	c''1 |
+	r4 c''2 b'4 |
+	c''8 b'4 c''8 ~ c''4 b'4 |
+	r4 b'4 b'4 bes'8 a'8 ~ |
+	a'2 r4 d'4 |
+	d''1 ~ |
+	d''4 cis''4 c''4 b'8 b'8 ~ |
+	b'1 |
+	a'2 r8 g'8 a'4 |
+	b'4 a'2 e'4 |
+	g'2 a'2 |
+	} \alternative {
+	{
+	g'1 ~ |
+	g'2 r4 d'4 |
+	}
+	{
+	g'1 ~ |
+	g'2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	There's a say -- ing go -- ing round, __ and I be -- gin to think it's "true:" It's aw --
+	ful hard to love some -- one __ when they don't care __ "'bout" you. __ Once I had a
+	lov -- "in'" gal, __ as good as an -- y in this "town;" But now I'm sad __ and lone -- ly,
+	for she's gone and turned me down. __ Now I __ ain't got no -- bo -- dy, And there's no --
+	bod -- y cares for me. __ I'm __ so sad and lone -- "ly;" Won't some bod -- y come and
+	take a chance with me? __ I'll sing sweet love songs, hon -- ey, all the time, If you'll
+	come and be __ my sweet ba -- by mine. __ "'Cos" I __ ain't got no -- bod -- y, And
+	there's no -- bod -- y cares for me. __ No, me. __
+}
+{% endif %}

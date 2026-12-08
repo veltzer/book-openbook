@@ -1,0 +1,159 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Smiles"
+style = "Jazz"
+composer = "Lee J. Roberts"
+poet = "J. Will Callahan"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2ff392e8-e162-5a0b-b2f1-447e6c21da55"
+location = "Ultimate-Fake-Book-C:593"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Lee J. Roberts, J. Will Callahan - Smiles.mxl.
+	- source revision: http://wikifonia.org/node/9506/revisions/20806/view.
+	- book index reference: Ultimate-Fake-Book-C:593 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 16, 32; the archive places successive symbols at the same offset.
+	- check the first ending at source measures 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	d1 |
+	s1 |
+	d1:7 | \myEndLine
+	s2 a4:m7 d4:7 |
+	g1/b |
+	s1 |
+	g1/d | \myEndLine
+	g2. g4:m |
+	b1:7 |
+	s1 |
+	e1:m | \myEndLine
+	s1 |
+	a1:7 |
+	e2:m7 a2:6 |
+	d2:7 d2:dim7 | \myEndLine
+	d1:7 |
+	g1:7 |
+	s1 |
+	d1:m | \myEndLine
+	s2 g2:aug |
+	cis1:dim |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	ais1:dim |
+	s1 |
+	g1 | \myEndLine
+	s1 |
+	d4:7 a2.:m7 |
+	s2 d2:7 |
+	} \alternative {
+	{
+	g2 g4:dim7 ais4:dim7/g | \myEndLine
+	g2 d2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	g2 g2:dim7 | \myEndLineVoltaLast
+	}
+	}
+	a2:dim7 g2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key g \major
+
+	r2 d'4 e'4 |
+	\repeat volta 2 {
+	fis'1 ~ |
+	fis'4 e'4 fis'4 g'4 |
+	a'2 a'2 ~ |
+	a'2 g'4 fis'4 |
+	g'1 ~ |
+	g'4 fis'4 g'4 a'4 |
+	b'1 ~ |
+	b'2 b'4 ais'4 |
+	b'2. cis''4 |
+	dis''4 cis''4 b'4 ais'4 |
+	b'2 b'2 ~ |
+	b'2 ais'4 b'4 |
+	cis''2. b'4 |
+	g'4 a'4 fis'4 e'4 |
+	a'1 ~ |
+	a'2 b'4 c''4 |
+	d''2. b'4 |
+	d''4 b'4 d''4 b'4 |
+	a'2 a'2 ~ |
+	a'2 g'4 a'4 |
+	b'2. ais'4 |
+	b'4 ais'4 b'4 g'4 |
+	e'1 ~ |
+	e'2 e'4 fis'4 |
+	g'2. fis'4 |
+	a'4 g'4 fis'4 g'4 |
+	d''2 b'2 ~ |
+	b'2 c''4 cis''4 |
+	d''4 c''2 a'4 |
+	e'2 fis'2 |
+	} \alternative {
+	{
+	g'2 ~ g'2 ~ |
+	g'2 d'4 e'4 |
+	}
+	{
+	g'2 ~ g'2 ~ |
+	}
+	}
+	g'2 ~ g'4 r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	There are smiles __ that make us hap -- py, __ there are smiles __ that make us "blue;" __
+	There are smiles that steal a -- way the tear drops __ as the sun -- beams steal a -- way
+	the dew. __ There are smiles that have a ten -- der mean -- ing, __ that the eyes of love
+	a -- lone can see, __ and the smiles that fill my life with sun -- shine __ are the smiles
+	that you give to me. There are me. __
+}
+{% endif %}

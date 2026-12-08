@@ -1,0 +1,141 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "She"
+style = "Jazz"
+composer = "Charles Aznavour"
+poet = "Herbert Kretzmer"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d8eb4bac-ef24-5db2-9483-aff7b8d141c1"
+location = "Ultimate-Fake-Book-C:581"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Charles Aznavour, Herbert Kretzmer - She.mxl.
+	- source revision: http://wikifonia.org/node/7982/revisions/26791/view.
+	- book index reference: Ultimate-Fake-Book-C:581 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 9; the archive places successive symbols at the same offset.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the first ending at source measures 8: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1 |
+	ees1:dim |
+	f1 |
+	c2 a2:7 | \myEndLine
+	d1:m |
+	aes1:dim |
+	c1 |
+	} \alternative {
+	{
+	f2 g2 | \myEndLine
+	c4 f4 g4:sus4 g4 | \myEndLineVoltaNotLast
+	}
+	{
+	d2 g2 | \myEndLineVoltaLast
+	}
+	}
+	c1 |
+	aes1 |
+	ees1 |
+	des1 | \myEndLine
+	c1 |
+	f2:m bes2 |
+	ees2 c2:m |
+	d2 d2:7 | \myEndLine
+	s2 g2 |
+	d2 g2 |
+	f1 |
+	c1 | \myEndLine
+	d2:m g2 |
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	\textMark \markup { \musicglyph "scripts.segno" } c''4 ~ c''16 b'16 c''16 b'16 d''8 c''8 b'8 a'8 |
+	c''4 ~ c''16 b'16 c''16 b'16 d''8 c''8 b'8 a'8 |
+	c''4 ~ c''16 b'16 c''16 b'16 d''8 c''8 b'8 a'8 |
+	g'8. f'16 e'8 f'8 g'4 r4 |
+	r8 f'8 f'16 e'16 f'16 e'16 g'8 f'8 e'8 d'8 |
+	f'4 ~ f'16 e'16 f'16 e'16 g'8 f'8 e'8 d'8 |
+	e'4 ~ e'16 g16 a16 c'16 f'8 e'8 d'8 c'8 _\markup{ \bold\tiny {To Coda} } |
+	} \alternative {
+	{
+	d'4 ~ d'16 a16 b16 c'16 e'8 d'8 c'8 b8 |
+	c'4 r4 r2 |
+	}
+	{
+	d'4. a8 c'4 b4 |
+	}
+	}
+	c'2 r2 |
+	c''4 ~ c''16 es'16 f'16 g'16 as'8 bes'8 c''16 es''16 c''16 c''16 |
+	bes'4. bes'8 a'16 bes'16 es''16 bes'16 as'16 g'16 as'16 bes'16 |
+	as'4 ~ as'16 des'16 es'16 e'16 f'8. g'16 as'8 c''8 |
+	g'8 as'8 g'4 r2 |
+	as'4 ~ as'16 as'16 g'16 as'16 bes'8 as'8 g'16 f'16 g'16 as'16 |
+	g'4 ~ g'16 g'16 fis'16 g'16 c''8 g'8 g'16 es'16 f'16 g'16 |
+	fis'4 ~ fis'16 d'16 e'16 f'16 fis'16 a'8. r8 b'16 b'16 |
+	c''4 b'8 b'8 ~ b'4 r4 _\markup{ \bold\tiny {D.S. al Coda} } |
+	\textMark \markup { \musicglyph "scripts.coda" } d'4 a16 b16 c'16 e'16 d'8 c'8 b4 |
+	r8 c'8 ~ c'2. |
+	c''1 |
+	r2 d'2 |
+	e'1 \fermata |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	She __ may be the face I can't for -- get a trace of plea -- sure or re -- gret __ may be
+	my trea -- sure or the price I have to pay She may _ be the song that sum -- mer sings __
+	may be the chill that aut -- umn brings __ may be a hun -- dred diff -- "'rent" things __
+	with in the meas -- ure of a day. seem in -- side her shell. She __ who al -- ways seems
+	so hap -- py in a crowd, whose eyes can be so pri -- vate and so proud __ no -- one's
+	al -- lowed to see them when they cry. She may be the love that can -- not hope to last __
+	may come to me from sha -- dows of the past __ that I re mem -- ber till the day I die. be
+	the mean -- ing of my life is she, __ she, mm she
+}
+{% endif %}

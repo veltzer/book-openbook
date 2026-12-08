@@ -1,0 +1,107 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Takes Two To Tango"
+style = "Jazz"
+composer = "Al Hoffman, Dick Manning"
+poet = "Al Hoffman, Dick Manning"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "49635a34-e772-51b5-9008-357a6cdcbced"
+location = "Ultimate-Fake-Book-C:640"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Al Hoffman & Dick Manning - Takes Two To Tango.mxl.
+	- source revision: http://wikifonia.org/node/19715/revisions/26017/view.
+	- book index reference: Ultimate-Fake-Book-C:640 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s8 ees2.. |
+	bes1:7 |
+	s1 | \myEndLine
+	ees2 bes2:7 |
+	ees1 |
+	bes1:7 |
+	s1 | \myEndLine
+	ees1 |
+	ees1 |
+	f2:m7 bes2:7 |
+	s1 | \myEndLine
+	ees2. bes4:7 |
+	ees2 ees2:7 |
+	aes2 a2:dim |
+	ees2/bes bes2:7 | \myEndLine
+	ees2 bes2:7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key es \major
+
+	r2 r4 bes4 |
+	\textMark \markup { \musicglyph "scripts.segno" } r8 es'4 bes8 es'4 bes4 |
+	r8 d'4 bes8 d'4 bes4 |
+	r8 bes'4 c''8 bes'8 as'8 g'8 f'8 |
+	es'8 f'8 es'8 c'8 bes4 bes4 |
+	r8 es'4 bes8 es'4 bes4 |
+	r8 d'4 bes8 d'4 bes4 |
+	bes'4. as'8 g'4 f'4 |
+	es'2. g'8 bes'8 _\markup{ \bold\tiny {Fine} } |
+	es'4 g'8 bes'8 es'4 g'8 bes'8 |
+	as'2. f'8 as'8 |
+	d'4 f'8 as'8 d'4 f'8 as'8 |
+	g'2 r4 g'8 bes'8 |
+	es'4 g'8 bes'8 es'4 g'8 bes'8 |
+	c''2. c''8 d''8 |
+	es''8 bes'8 c''8 as'8 bes'8 g'8 as'8 f'8 |
+	es'2 _\markup{ \bold\tiny {repeat 4 times, thenD.S. al fine} } bes'4 bes4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Takes Two To Tan -- go, two to tan -- go, two to real -- ly get the feel -- ing of ro --
+	mance. Let's do the tan -- go, do the tan -- go, do the dance of love. "1....You" can sail
+	on a ship by your -- self, take a nap or a nip by your -- self, You can get in to debt on
+	your own, There are lots of things that you can do a -- lone. But, takes
+}
+{% endif %}

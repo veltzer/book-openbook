@@ -1,0 +1,152 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "This Nearly Was Mine"
+style = "Jazz"
+composer = "Richard Rodgers"
+poet = "Oscar Hammerstein II"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "cb6f4d7a-beec-52cc-a125-7a4b90396f51"
+location = "Ultimate-Fake-Book-C:667"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Richard Rodgers, Oscar Hammerstein II - This Nearly Was Mine.mxl.
+	- source revision: http://wikifonia.org/node/7804/revisions/26924/view.
+	- book index reference: Ultimate-Fake-Book-C:667 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c2. |
+	d2.:m7 |
+	ees2.:dim |
+	c2./e | \myEndLine
+	g2./b |
+	bes2.:dim |
+	f2./a |
+	f2.:m/aes | \myEndLine
+	c2./g |
+	fis2.:m7.5- |
+	f2. |
+	f2.:m | \myEndLine
+	c2. |
+	g2.:7 |
+	c2. |
+	s2. | \myEndLine
+	}
+	f2./a |
+	c2./g |
+	f2. |
+	s2. | \myEndLine
+	c2./e |
+	g2./d |
+	c2. |
+	c2.:7 | \myEndLine
+	f2. |
+	g2.:m7 |
+	f2. |
+	d2.:7 | \myEndLine
+	g2. |
+	s2. |
+	d2.:m7 |
+	g2.:7 | \myEndLine
+	f2. |
+	f2.:m |
+	c2. |
+	g2.:7 | \myEndLine
+	c2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	\repeat volta 2 {
+	c'2. |
+	c'4 b4 c'4 |
+	c'2. ~ |
+	c'2 r4 |
+	g'2. |
+	g'4 fis'4 g'4 |
+	g'8 c''8 f'2 ~ |
+	f'2 r4 |
+	e'2. |
+	e'4 dis'4 e'4 _\markup{ \bold\tiny {To Coda} } |
+	e'8 a'8 d'2 ~ |
+	d'2 r4 |
+	c'2. |
+	c'4 b4 c'4 |
+	c'2. ~ |
+	c'2 r4 |
+	}
+	f'4 e'4 f'4 |
+	c''2 bes'4 |
+	a'2. ~ |
+	a'2 r4 |
+	c'4 b4 c'4 |
+	g'2 f'4 |
+	e'2. ~ |
+	e'2 r4 |
+	f'4 e'4 f'4 |
+	c''2 bes'4 |
+	a'2. |
+	d''2 d''4 |
+	d''2. ~ |
+	d''2. |
+	g'2. ~ |
+	g'2 r4 _\markup{ \bold\tiny {D.C. al Coda} } |
+	\textMark \markup { \musicglyph "scripts.coda" } e'8 a'8 c''2 ~ |
+	c''2 r4 |
+	c''2. |
+	c''4 b'4 c''4 |
+	c''2. ~ |
+	c''2. |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	One dream in my heart, one love to be liv -- ing for, one love to be liv -- ing for, this
+	near -- ly was mine. Close to my heart she came, on -- ly to fly a -- way, on -- ly to fly
+	as day flies from moon -- light. par -- a -- dise once near -- ly was mine.
+}
+{% endif %}

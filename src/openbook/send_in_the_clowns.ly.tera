@@ -1,0 +1,162 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Send In The Clowns"
+style = "Jazz"
+composer = "Stephen Sondheim"
+poet = "Stephen Sondheim"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6efcde2b-e1d5-56e1-999b-e82225756d3a"
+location = "Just_Standards_Real_Book:298"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Stephen Sondheim - Send In The Clowns.mxl.
+	- source revision: http://wikifonia.org/node/3387/revisions/13204/view.
+	- book index reference: Just_Standards_Real_Book:298 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+	- verify editorial chord spacing in measures 18; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+	ees1*9/8 ees4.:sus4 |
+	ees1*9/8 e4.:maj9 |
+	ees1*9/8 | \myEndLine
+	aes1*9/8:maj9 aes4.:6 |
+	} \alternative {
+	{
+	bes1*5/4/ees aes4/ees |
+	bes1*9/8/ees aes4./ees | \myEndLineVoltaNotLast
+	}
+	{
+	bes1*9/8/ees f4.:m/ees | \myEndLineVoltaLast
+	}
+	}
+	ees1. |
+	g1*9/8:m d4.:m7 | \myEndLine
+	g1*9/8:m d4.:m9 |
+	g1*9/8:m |
+	c1*9/8:m7 g4. |
+	ees4.:6/bes f4.:7/a aes4.:6 | \myEndLine
+	g1*9/8:sus4 f4.:m7.5- |
+	g1*9/8:m/bes aes4.:6/bes |
+	bes1*5/4/ees aes4 |
+	ees1*9/16/ees b1*9/16 aes4. | \myEndLine
+	\repeat volta 2 {
+	ees1*9/8 ees4.:sus4 |
+	ees1*9/8 ees4.:maj9 |
+	ees1*9/8 |
+	aes1*9/8:maj9 aes4.:6 | \myEndLine
+	b1.:7/ees |
+	} \alternative {
+	{
+	bes1.:9/ees |
+	ees1*5/4 ees4:sus4 |
+	ees1*9/8 ees4.:sus4 | \myEndLineVoltaNotLast
+	}
+	{
+	bes1.:9/ees |
+	ees1*5/4 ees4:sus4 |
+	ees1. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 80
+	\time 12/8
+	\key es \major
+
+	\partial 4. as8 bes8 es'8 |
+	\repeat volta 2 {
+	es'4. r4. r4. as8 bes8 es'8 |
+	es'4. r4. r4. f'8 g'8 es'8 |
+	\time 9/8 f'8 g'8 g'8 g'4. g'8 bes'8 bes8 |
+	\time 12/8 c'4. r4. r4. c'8 es'8 as8 |
+	} \alternative {
+	{
+	bes2. r2 r4 |
+	r2. r4. as8 bes8 es'8 |
+	}
+	{
+	bes2. r4. c'8 es'8 d'8 |
+	}
+	}
+	es'2. r4. d'8 g'8 f'8 |
+	g'2. r4. d'8 g'8 f'8 |
+	g'2. r4. d'8 a'8 f'8 |
+	\time 9/8 g'8 a'8 a'8 a'8 bes'8 bes'8 bes'8 a'8 f'8 |
+	\time 12/8 g'2. r4. d'8 g'8 d'8 |
+	\time 9/8 es'8 f'8 f'8 f'8 g'8 g'8 g'8 f'8 c'8 |
+	\time 12/8 d'2. r4. ces'8 es'8 ces'8 |
+	d'2. r4. c'8 es'8 as8 |
+	bes2. r2 r4 |
+	r2. r4. as8 bes8 es'8 |
+	\repeat volta 2 {
+	es'4. r4. r4. as8 bes8 es'8 |
+	es'4. r4. r4. f'8 g'8 es'8 |
+	\time 9/8 f'8 g'8 g'8 g'8 bes'4 g'8 bes'8 bes8 |
+	\time 12/8 c'2. r4 bes8 c'8 es'8 as8 |
+	bes2. r4 bes8 c'8 es'8 as8 |
+	} \alternative {
+	{
+	bes2. r4 bes8 c'8 es'8 d'8 |
+	es'2. r2 r4 |
+	r2. r4. as8 bes8 es'8 |
+	}
+	{
+	bes2. r4 bes8 c'8 es'8 f'8 |
+	es'2. r2 r4 |
+	R1. |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Is -- n't it rich? _ we a pair? Me here at last on the ground, you in mid -- air. Send In
+	The Clowns. Is -- n't it clowns Send In The Clowns. Just when I'd stopped o -- pen -- ing
+	doors, Fi -- nal -- ly know -- ing the one that I want -- ed was yours, Mak -- ing my
+	en -- trance a -- gain with my u -- su -- al flair, Sure of my lines, No one is there.
+	Don't you love farce? My fault, I fear. I thought that you'd want what I want. Sor -- ry,
+	my dear. But where are the clowns Quick Send In The Clowns. Don't both -- er, they're here
+	Is -- n't it clowns. Well, may -- be next year
+}
+{% endif %}
