@@ -1,0 +1,126 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Times Lie"
+style = "Jazz"
+composer = "Chick Corea"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "04c44c60-51f9-500c-ae9f-72ef816341a4"
+location = "rbk3:316"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF pages 321-322, printed pages 316-317.
+	- tempo is an editorial practice suggestion.
+	- the scan has a repeat sign at the end of the first ending (marked "TO SOLOS") with no opening repeat sign; it is read here as a repeat to the top. The second ending is marked "TO ENDING" and is followed by a two-bar vamp.
+	- the quadruplets in 3/4 (bracket "4") are written as four quarter notes in the time of three.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- where the repeat returns to (bar 1, as assumed here) is not marked on the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		bes2.:maj7 | aes2.:maj7/bes | bes2.:maj7 | aes2.:maj7/bes | \myEndLine
+		bes2.:maj7 | aes2.:maj7/bes | bes2.:maj7 | s4. e4.:7 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		ees2.:maj7 | aes2.:7 | ees2.:maj7 | d4:m7.5- g2:7 | \myEndLine
+		c2.:m7 | ges2.:7 | c2.:m7 | f2.:7 | \myEndLine
+		\endPart
+
+		\myMark "A"
+		\startPart
+		bes2.:maj7 | aes2.:maj7/bes | bes2.:maj7 | aes2.:maj7/bes | \myEndLine
+		bes2.:maj7 | aes2.:maj7/bes | e2.:m7.5- | a2.:7 | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		d2.:maj7 | a2.:m7 | d2.:maj7 | cis4.:m7.5- fis4.:7 | \myEndLine
+		b2.:maj7 | fis2.:m7 | b2.:maj7 | fis2.:m7 | \myEndLine
+		b2.:maj7 | fis2.:m7 | b2.:maj7 | fis2.:m7 | \myEndLine
+		\endPart
+
+		\myMark "D"
+		\startPart
+		b2.:maj7 | fis4.:m7 f4.:7 | e4.:maj7 g4./aes | a2./g | \myEndLine
+		d4./bes e4./a | c4./aes a4./g | fis4.:m7 e4./c |
+
+	} \alternative {
+		{
+			a4./b b4.:7 | e2.:maj7 | d2.:maj7 | c2.:m7.5- | b2.:7.11+ | \myEndLineVoltaNotLast
+		}
+		{
+			a4./b b4.:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		e2.:maj7 | d2./e | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz Waltz" 4 = 132
+	\time 3/4
+	\key bes \major
+
+	\repeat volta 2 {
+		d'2 r8 f'8 | c'2 r8 es'8 | \times 3/4 { d'4 f' bes' d' } | d'8 c'~ c'2 |
+		f'4 d''4. f'8 | es'8 c''~ c''2 | bes'8 g' f'2~ | f'4. fis'4. |
+		g'2 r8 bes'8 | f'2 r8 aes'8 | \times 3/4 { g'4 bes' es'' f'' } | g''8 f''~ f''4. es''8 |
+		d''8 c''~ c''2 | r4 bes'4 aes'4 | g'8 f'~ f'2 | r4 es'2 |
+		d'2 r8 f'8 | c'2 r8 es'8 | \times 3/4 { d'4 f' bes' d' } | d'8 c'~ c'2 |
+		f'4 d''4. f'8 | es'8 c''~ c''2 | d''4 g''4. c''8 | bes'4. a'4. |
+		fis'2~ fis'8 a'8 | e'2 r8 g'8 | \times 3/4 { fis'4 a' d'' e'' } | \times 3/4 { fis''4 g'' e'' dis'' } |
+		fis''2 r8 bes'8 | a'2. | r8 fis''8~ fis''4. bes'8 | a'2. |
+		fis''4. bes'4. | a'2 gis'4 | \times 2/3 { fis'8 gis' fis'~ } fis'2~ | fis'2.~ |
+		fis'2. | r4 r8 g'4. | gis'4. b'4. | cis''4. e''4. |
+		fis''4. gis''4. | e''4. cis''4. | b'4. gis'4. |
+	} \alternative {
+		{
+			e'4. cis'4. | b2.~ | b2. | r2 r4 | r2 r4 |
+		}
+		{
+			e'4. fis'4. |
+		}
+	}
+
+	\repeat volta 2 {
+		e'2.~ | e'2. |
+	}
+}
+{% endif %}

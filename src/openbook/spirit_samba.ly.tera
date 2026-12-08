@@ -1,0 +1,161 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Spirit Samba"
+style = "Jazz"
+composer = "Ron Eschete"
+piece = "Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9ba2409f-97e5-5863-856c-55ba76aa0693"
+location = "rbk3:278"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF pages 283-284, printed pages 278-279.
+	- tempo is an editorial practice suggestion; the book marks Samba, half note = 132, with "Swing" at bars 17-18 and "Latin" from bar 19, "Rhy. tacit" at bar 16.
+	- the book says "Solo on changes, then D.C. al Coda"; the sign over the C major seventh chord (bar 33) is the "to Coda" sign, the coda is the last system of the second page.
+	- the book writes "G+7" in bar 16, written here as G7#5.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 7: the second note is a C flat (flat sign next to the head) and could be read differently.
+	- measure 14: the eighth note after the rests carries a natural sign; read as C (the natural sign is only a reminder).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	c1:m |
+	d1:7 |
+	g1:7 |
+	c1:7 | \myEndLine
+	f1:m7 |
+	bes1:7 |
+	ees1:maj7 |
+	e1:maj7.11+ | \myEndLine
+	ees1 |
+	f1:7 |
+	bes1:7 |
+	ees1 | \myEndLine
+	aes1 |
+	s1 |
+	des1 |
+	g1:7.5+ | \myEndLine
+	c2 a2:m7 |
+	d2:m7 g2:7 |
+	aes1:maj7 |
+	s1 | \myEndLine
+	g1:maj7 |
+	c1:7 |
+	ces1:maj7 |
+	f1:7 | \myEndLine
+	bes1:maj7 |
+	e1:7 |
+	a1:maj7 |
+	e2:m7 a2:7 | \myEndLine
+	d2 b2 |
+	aes2 f2 |
+	d1:6.9 | \myEndLine
+	d2:m7 g2:7 |
+	c1:maj7 |
+	ees2:m7 aes2:7 | \myEndLine
+	des1:6.9 |
+	d2:m7.5- g2:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	ees1:6.9 |
+	s1 |
+	aes1:6.9 |
+	s1 | \myEndLine
+	ges1:maj7.11+ |
+	s1 |
+	f1/g |
+	s1 | \myEndLine
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba" 4 = 176
+	\time 2/2
+	\key c \minor
+
+	\partial 4 g'4 |
+	\repeat volta 2 {
+	ees''2 g'4. fis'8 ~ |
+	fis'2. ees''4 |
+	d''2 f'4. e'8 ~ |
+	e'2 r8 c''4. |
+	bes'4 a'8 aes'8 ~ aes'2 |
+	r4 r8 f'8 r8 g'4 aes'8 |
+	c''8 ces''4 bes'8 ~ bes'2 ~ |
+	bes'2. bes'4 |
+	g''2 bes'4. a'8 ~ |
+	a'2. ges''4 |
+	f''2 aes'4. g'8 ~ |
+	g'2 r8 ees''4. |
+	des''4 c''8 c''8 ~ c''2 |
+	r4 r8 c''8 r8 des''4 ees''8 |
+	f''8 ees''4 g''8 ~ g''2 |
+	g''4-^ r4 r8 g''4 f''8 |
+	e''8 f''8 g''8 c''8 ~ c''8 d''8 e''8 d''8 ~ |
+	d''8 e''8 f''8 b'8 ~ b'8 c''8 d''4 |
+	c''4 c''2. ~ |
+	c''4. d''8 ~ d''4 c''4 |
+	b'4 b'2. |
+	r8 c''4 e''4 ges''4 e''8 |
+	ees''4 ces'''4 r2 |
+	r4 r8 f''8 ~ f''4. ees''8 |
+	d''4 bes''4 r2 |
+	r4 r8 e''8 ~ e''4. d''8 |
+	cis''4 e'2. ~ |
+	e'2 r4 fis'8 g'8 |
+	a'8 d''8 a'8 g'8 fis'8 b'8 f'8 e'8 |
+	ees'8 aes'8 ees'8 des'8 c'8 f'8 c'8 bes8 |
+	b1 |
+	r8 d'8 g'8 c''8 f'8 b'4 e''8 |
+	\textMark \markup { \musicglyph "scripts.coda" } d''4. c''8 ~ c''2 |
+	r8 ees'8 aes'8 des''8 ges'8 c''4 f''8 |
+	ees''4. des''8 ~ des''2 |
+	r8 d'8 g'8 c''8 b'8 a'8 g'4 _\markup{ \bold\tiny {D.C. al Coda} } |
+	}
+
+	\textMark \markup { \musicglyph "scripts.coda" } d''4. c''8 ~ c''2 ~ |
+	c''1 |
+	d''4. c''8 ~ c''2 ~ |
+	c''1 |
+	c''1 ~ |
+	c''1 |
+	c''1 ~ |
+	c''1 |
+	c'''4-^ r4 r2 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,157 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Number 6"
+style = "Jazz"
+composer = "Lawrence Williams"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "dc690d1a-23da-5495-8806-4dcd5f9926cd"
+location = "rbk3:217"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 222, printed page 217.
+	- tempo is an editorial practice suggestion.
+	- the first eight bars are repeated (repeat sign at the end of the second line, none at the start); the rest is played once.
+	- the book writes "E+7#9", written here as E7#5#9, and "E+7" and "G+7" likewise as E7#5.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the scan prints extra barlines inside measures 4, 6, 10, 16, 24 and 35 (after a tied dotted note or half note); they are ignored here and the measures are written as full 4/4 bars.
+	- measure 4: the last two notes carry no accidentals, so by the carry-over rule they are A flat and B flat (written here as A flat and B flat); check by ear.
+	- measure 23 (Abm7): the printed bar adds up to only 3 and a half beats; written as a 7/8 bar to match the page, check whether a beat is missing.
+	- measure 20: the tied half note is read as A sharp (sharp sign on the eighth before it).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:maj7 |
+		s1 |
+		ees1:7 |
+		s1 | \myEndLine
+		a1:m7 |
+		e1:7.5+.9+ |
+		a1:m7 |
+		e1:7.5+.9+ | \myEndLine
+	}
+	ees1:7 |
+	s1 |
+	aes1:m7 |
+	s1 |
+	des1:7 | \myEndLine
+	s1 |
+	ges1:7 |
+	s1 |
+	des4:7 c4:7 b4:7 bes4:7 | \myEndLine
+	ees1:maj7 |
+	bes1:7.11+ |
+	e1:maj7.11+ |
+	bes1:7.11+ |
+	ees1:maj7 | \myEndLine
+	aes2..:m7 |
+	des1:7 |
+	ges1:maj7 |
+	g1:7 | \myEndLine
+	s1 |
+	c1:m7 |
+	s1 |
+	f1:7 | \myEndLine
+	s1 |
+	bes1:m7 |
+	s1 |
+	ees1:7 |
+	s1 | \myEndLine
+	aes1:m7 |
+	s1 |
+	g1:maj7.11+ |
+	e2:m7 |
+	s2. | \myEndLine
+	a2.:m7 |
+	e2.:7.5+ |
+	a1:m7 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		e''1 ~ |
+		e''4 d''8 c''8 b'4 a'4 |
+		c''1 ~ |
+		c''4 bes'8 aes'8 g'8 aes'8 bes'4 |
+		b'4. a'8 b'8 a'4 g'8 ~ |
+		g'4. f'8 ~ f'2 |
+		e'2 ~ e'8 d'8 c'8 g'8 ~ |
+		g'1 |
+	}
+	c''1 ~ |
+	c''4. bes'8 c''4 bes'4 |
+	ees'4. ees'8 ~ ees'2 ~ |
+	ees'2 des'4 ces'4 |
+	bes'1 ~ |
+	bes'4. aes'8 bes'4 aes'4 |
+	des'4. des'8 ~ des'2 ~ |
+	des'2 c'4 des'4 |
+	g'8 bes'8 fis'8 a'8 f'8 aes'8 \times 2/3 { e'8 g'8 f'8 } |
+	d'2. c'8 bes8 |
+	e'8 g'4. ~ g'4 f'8 ais'8 ~ |
+	ais'2. c'8 bes8 |
+	e'8 g'4. ~ g'4 f'8 d'8 ~ |
+	d'2. c'8 bes8 |
+	\time 7/8
+	bes'8 des''4 ~ des''4 ces''4 |
+	\time 4/4
+	g'4. aes'8 bes'8 ces''8 des''4 ~ |
+	des''4. bes'8 \times 2/3 { aes'8 bes'8 ges'8 } r4 |
+	e''1 ~ |
+	e''4. d''8 e''4 d''4 |
+	g'4. g'8 ~ g'2 ~ |
+	g'2 f'4 ees'4 |
+	d''1 ~ |
+	d''4. c''8 d''4 c''4 |
+	f'4. f'8 ~ f'2 ~ |
+	f'2 ees'4 des'4 |
+	c''1 ~ |
+	c''4. bes'8 c''4 bes'4 |
+	ees'4. ees'8 ~ ees'2 ~ |
+	ees'2 des'4 ees'4 |
+	cis''2. b'4 |
+	\time 2/4
+	e''4 d''4 |
+	\time 3/4
+	r4 cis''4 b'4 |
+	r4 a'4 g'4 |
+	r4 g'8 f'4 e'8 ~ |
+	\time 4/4
+	e'1 ~ |
+	e'1 |
+}
+{% endif %}

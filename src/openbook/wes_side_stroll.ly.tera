@@ -1,0 +1,117 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Wes Side Stroll"
+style = "Jazz"
+composer = "Gary Aprile"
+piece = "Montuno"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ca77ac23-7bc3-51b0-927c-e1917f435984"
+location = "rbk3:336"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book pages: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF pages 341-342, printed pages 336-337.
+	- the scan is a piano-style grand staff; only the treble staff melody is written here, the bass staff part is left out.
+	- tempo is an editorial practice suggestion.
+	- the SOLO CHANGES page (chords only, 20 bars) and the "Perc." marking of the last bar are left out.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the treble staff of the second system on the second page is missing from the scan: the three bars (Fm7 Bb7, Fm7 Bb7, Em7 A7) are left as empty spacers, the melody there could not be read.
+	- the second ending has no chord symbols on the scan; Dm7 G7 as in the first ending is assumed.
+	- the three chords in the bars with G7 F#7 F7, Bb7 A7 Ab7 and D7#9 Ab7 G7 are placed by the position of the labels, the exact beats are uncertain.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	d2:m7 g2:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d2:m7 g2:7 | d2:m7 g2:7 | d2:m7 g2:7 | d2:m7 g2:7 | \myEndLine
+		d2:m7 g2:7 | d2:m7 g2:7 | d2:m7 g2:7 |
+	} \alternative {
+		{
+			d2:m7 g2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			d2:m7 g2:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g4:7 fis4:7 f2:7 | bes4:7 a4:7 aes2:7 | e2:7.9+ bes4:7 a4:7 | s1 | \myEndLine
+	d2:7.9+ aes4:7 g4:7 | s1 | f2:m7 bes2:7 | f2:m7 bes2:7 | \myEndLine
+	f2:m7 bes2:7 | f2:m7 bes2:7 | e2:m7 a2:7 | s1 | \myEndLine
+	d1:m7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Montuno" 4 = 132
+	\time 4/4
+	\key c \major
+
+	r2 d'8 f'8 g'8 f'8 |
+
+	% part "A"
+	\repeat volta 2 {
+		a'2 r8 d''8 aes'8 g'8~ |
+		g'2 f'8 g'8 a'8 f'8 |
+		d'1 |
+		r2 d'8 f'8 g'8 a'8~ |
+		a'2 r8 c''8 aes'8 g'8 |
+		g'2 b8 d'8 f'8 b8 |
+		d'1 |
+	} \alternative {
+		{
+			r2 d'8 f'8 g'8 f'8 |
+		}
+		{
+			r2 d'8 f'8 g'8 a'8 |
+		}
+	}
+
+	% part "B"
+	r2 r8 aes'8 d'8 f'8 |
+	r2 r8 cis'8 d'8 g'8~ |
+	g'1 |
+	r8 c''8 aes'8 g'8 f'8 d'8 c'8 f'8 |
+	R1 |
+	r4 b8 d'8 f'8 d'8 b8 d'8 |
+	R1 |
+	R1 |
+	s1 |
+	s1 |
+	s1 |
+	r4 aes'8 g'8 f'8 d'8 c'4 |
+	r2 r4 d'4-^ |
+}
+{% endif %}

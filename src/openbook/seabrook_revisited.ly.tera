@@ -1,0 +1,84 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Seabrook Revisited"
+style = "Jazz"
+composer = "Jack Zucker"
+piece = "Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e88a3e4b-64d7-5644-bd04-74ac53d405e1"
+location = "rbk3:259"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 264, printed page 259.
+	- tempo is an editorial practice suggestion.
+	- the first 16 bars are repeated (end repeat sign at Fine), then the 16 bar B part; D.C. al Fine.
+	- the book marks bars 5-8 of the last system "6/8 Feel (Melody Only)": written here as half-note triplets in 4/4 with a half rest.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B part bar 1 (Am7b5): first note read as Eb (flat sign, dotted quarter), could be D flat.
+	- B part bar 9 (6/8 feel) and last bars: accidentals and pitch of the half notes read from small print, check.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		a1:maj7 | s1 | f1:maj7 | s1 | \myEndLine
+		a1:maj7 | s1 | e1:m7 | a1:7.5+.9+ | \myEndLine
+		d1:maj7 | cis1:7.9- | fis1:m7 | b1:7.9-.11+ | \myEndLine
+		g1:maj7.11+ | s1 | f1:maj7.11+ | s1 | \myEndLine
+		\endPart
+	}
+
+	\myMark "B"
+	\startPart
+	a1:m7.5- | d1:7.9- | g1:m7 | g1:m7/f | \myEndLine
+	b1:maj7 | e1:7 | ees1:m7 | d2:m7 g2:7 | \myEndLine
+	fis1:maj7 | e1:maj7 | d1:maj7 | c1:maj7 | \myEndLine
+	a1/b | s1 | bes1:maj7.11+ | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba" 4 = 132
+	\time 4/4
+	\key a \major
+
+	\repeat volta 2 {
+		cis''8 d''4 e''4 d''4 cis''8~ | cis''4. d''8 cis''8 b'8 a'8 b'8~ | b'1~ | b'1 |
+		cis''8 d''4 e''4 d''4 cis''8~ | cis''4. d''8 cis''8 b'8 a'8 fis''8~ | fis''2. gis''8 f''8~ | f''1 |
+		e''4. d''8 cis''8 d''4 f''8~ | f''8 e''4 d''4 cis''4 b'8 | a'2~ a'8 cis''8 gis''8 f''8~ | f''2~ f''8 dis''4. |
+		d''2.. a''8 | fis''8 e''4 d''8~ d''8 cis''8 b'4~ | b'2~ b'8 a'8 g''8 e''8~ | e''1_\markup{ \bold\tiny {Fine} } |
+	}
+
+	ees''4. d''8 cis''8 d''8 r8 f''8~ | f''2 bes''4. a''8~ | a''1~ | a''1 |
+	ais''4. gis''8 fisis''8 gis''8 r8 cis'''8~ | cis'''2 ais''8 gis''8 fis''8 f''8~ | f''2~ f''8 gis''8 fis''8 g''8~ | \times 2/3 { g''2 e''2 d''2 } |
+	\times 2/3 { r2 cis''2 dis''2 } | \times 2/3 { r2 e''2 fis''2 } | \times 2/3 { r2 gis''2 a''2 } | \times 2/3 { r2 b''2 c'''2 } |
+	cis'''2 b''2 | fis''2 e''2 | a''2 ges''2 | e''2 d''2_\markup{ \bold\tiny {D.C. al Fine} } |
+}
+{% endif %}

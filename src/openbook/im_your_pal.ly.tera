@@ -1,0 +1,97 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I'm Your Pal"
+style = "Jazz"
+composer = "Steve Swallow"
+piece = "Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d4d90045-49af-5070-bb47-f32f5e8654e8"
+location = "rbk1:221"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf and The Real Book of Jazz Volume I.pdf (the cleaner scan was read), PDF page 234, printed page 221.
+	- tempo is an editorial practice suggestion.
+	- melody only: the page prints a second (bass) staff, which is not transcribed.
+	- the book writes "G+7" and "A-"; written here as G7#5 and Am. Slash chords (bass notes) are taken from the cleaner scan; the other scan omits most of them.
+	- the last bar (2/4, marked "last x only", with "Fine") is played only on the last time through the repeated 13 bars.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measures 6 and 10: the F over the D7/A chord is written as F natural (no sharp is printed); check whether F sharp is meant.
+	- measure 5: the last B (fourth note of the last group) has no accidental and is read as B flat by the carried accidental.
+	- measure 11: the first of the two sixteenths is read as D (could be E); measure 13: the two sixteenths are read as D and E.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c2 a2:7/cis |
+		d2:m7 g2:7.5+/dis |
+		c2/e aes2/ees |
+		g2:maj7/d a4:m7 d4:7 | \myEndLine
+		g2:maj7 bes2 |
+		f2:m/aes d2:7/a |
+		g2:m7/bes b4:m7.5- e4:7 |
+		a2:m f2:maj7/a | \myEndLine
+		bes2:maj7/a f2:m/aes |
+		d2:7/a g2:m/bes |
+		a2:7/cis d4:m d4:m7/c |
+		bes2:maj7 f2:m/aes | \myEndLine
+		c2/g d4:m7 g4:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	c2 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Ballad" 4 = 60
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		e'8 d'8 c'4 c'4. c''8 |
+		b'1 |
+		c''4 d''8 e''8 c''8 ees'8 aes'8 c''8 |
+		d''4. g'8 a'2 |
+		d''8 d''4. d''8. bes'16 f'8. bes'16 |
+		c''8. f'16 f'4 c''8. f'16 f'8. f'16 |
+		a'4. g'8 f'4. e'8 |
+		e'4 ~ \times 2/3 { e'8 a'8 c''8 } e''4 ~ \times 2/3 { e''8 d''8 c''8 } |
+		d''4 ~ \times 2/3 { d''8 c''8 bes'8 } c''8. f'16 f'4 |
+		c''8. f'16 f'4 d''8. g'16 g'4 |
+		e''8. a'16 a'8 d''16 e''16 f''4. e''8 |
+		d''8 bes'8 f'8 bes'8 c''8. f'16 ~ f'8 e'16 f'16 |
+		g'8 c'8 ~ c'8 d'16 e'16 d'2 |
+	}
+	\time 2/4
+	c'2 ^\markup{ \tiny "last x only" } _\markup{ \bold\tiny {Fine} } |
+}
+{% endif %}

@@ -1,0 +1,109 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "In The Days Of Our Love"
+style = "Jazz"
+composer = "Marian McPartland"
+piece = "Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "23c311b0-b400-5786-b5b4-7b1e9b629b65"
+location = "rbk3:146"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 151, printed page 146.
+	- tempo is an editorial practice suggestion.
+	- the chord "Am sus" is written as Asus4.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the scan has a repeat start sign after the first note but no closing repeat sign was found (the fifth line ends with a final bar line, the sixth line with a plain bar line); no repeat is written here.
+	- measure 5: the third note is read as a quarter note E (the rhythm only adds up that way), followed by two sixteenth notes.
+	- measure 22: a quarter-note triplet whose last unit is split into two eighth notes (read from the bracket over the last three groups).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	a2:m e2:7.9- |
+	a2:m7 d4:m7 g4:7 |
+	c1:maj7 |
+	e1:7.9- | \myEndLine
+	a2:m e2:7.9- |
+	a2:m7 d4:m7 g4:7 |
+	c2:maj7 f2:maj7 |
+	e1:7.9- | \myEndLine
+	a2:sus4 a2:m |
+	f1:maj7 |
+	d1:7 |
+	d2:m7 f2/g | \myEndLine
+	c1:maj7 |
+	f1:maj7 |
+	cis1:m |
+	d1:m7 |
+	e1:sus4 | \myEndLine
+	a2:m7 e2:7.9- |
+	a2:m7 d4:m7 g4:7 |
+	c1:maj7 |
+	e1:7.9- | \myEndLine
+	a1:m7 |
+	f1/a |
+	a2:m6 d2:7.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Ballad" 4 = 60
+	\time 4/4
+	\key c \major
+
+	\partial 8 e'8 |
+	e''4 ~ \times 2/3 { e''8 d''8 c''8 } \times 2/3 { b'8 c''8 b'8 ~ } b'4 ~ |
+	b'8 c''8 b'8 a'8 e''8 c''8 a''8 g''8 |
+	e''2. \times 2/3 { e''8 d''8 c''8 } |
+	b'8 e'8 ~ e'2. |
+	r8 e''4 d''16 c''16 \times 2/3 { b'8 c''8 b'8 ~ } b'4 ~ |
+	b'8 c''8 b'8 a'8 e''8 c''8 a''8 g''8 |
+	e''2. \times 2/3 { e''8 d''8 c''8 } |
+	b'8 e'8 ~ e'2 g'4 |
+	a'1 |
+	r8 a''8 g''8 f''8 a'8 b'8 c''8 d''8 |
+	e''2. r8 e''8 |
+	e''4 f''4 d''4. a''8 |
+	b''1 |
+	r8 c'''8 b''8 a''8 g''8 a''8 c''8 d''8 |
+	e''2. r8 e''8 |
+	e''4 f''4 d''4 a''4 |
+	b''2. r8 e'8 |
+	e''4 ~ \times 2/3 { e''8 d''8 c''8 } \times 2/3 { b'8 c''8 b'8 ~ } b'4 ~ |
+	b'8 c''8 b'8 a'8 e''8 c''8 a''8 g''8 |
+	e''2. \times 2/3 { e''8 d''8 c''8 } |
+	b'8 e'8 ~ e'2. |
+	a'2 ~ \times 2/3 { a'4 e''4 d''8 c''8 } |
+	b'8 c''8 b'2. ~ |
+	b'2 r8 c''8 b'8 a'8 |
+}
+{% endif %}

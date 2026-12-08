@@ -1,0 +1,95 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Re: Person I Knew"
+style = "Jazz"
+composer = "Bill Evans"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7c57252c-74f3-59ae-bda3-ee8e62936662"
+location = "rbk3:248"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 253, printed page 248.
+	- tempo is an editorial practice suggestion.
+	- the scan has a repeat over the first 16 bars, a coda sign at the end of bar 12 and the coda (last 6 bars) at the bottom of the page; the last two bars are written under 8va.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 7: the scan has a barline after the dotted half note, leaving the measure one beat short; written here as one measure with the following two eighth notes.
+	- the coda sign at the end of bar 12 carries no "To Coda" words on the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		c1:6.9 | c1:7.5+.9 | fis1:5+/c | bes1:maj7/c | \myEndLine
+		f1:m7/c | s1 | c1:m9 | s1 | \myEndLine
+		f1:m7+/c | c1:m9 | f1:m7/c | bes1:maj7.5+/c | \myEndLine
+		f1:m7+/c | bes1:maj7/c | f1:m7/c | des1/c | \myEndLine
+		\endPart
+	}
+
+	\myMark "Coda"
+	\startPart
+	f1:m7+/c | bes1:maj7/c | f1:m7/c | \myEndLine
+	des1/c | s1 | des1/c | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		e'4. g'8 d''2 ~ |
+		d''4. g'8 gis'4 d''4 ~ |
+		d''4. gis'8 a'8 d''8 ~ \times 2/3 { d''8 c''8 bes'8 } |
+		a'8 d''8 ~ d''2. |
+		R1 |
+		\times 2/3 { r4 c''4 d''4 } \times 2/3 { ees''4 d''4 c''4 } |
+		d''2. bes'8 g'8 ~ |
+		g'1 |
+		r4 bes''4 aes''4 g''4 |
+		f''2 ~ \times 2/3 { f''4 ees''4 d''4 } |
+		ees''2 ~ \times 2/3 { ees''4 d''4 c''4 } |
+		d''1 \textMark \markup { \musicglyph "scripts.coda" } |
+		r4 r8 c''8 d''4 e''4 |
+		f''4 g''4 e''4 c''4 |
+		r8 g'8 aes'8 bes'8 c''8 ees''8 g''8 aes''8 ~ |
+		aes''8 bes''4. g''4 f''4 |
+	}
+
+	\textMark \markup { \musicglyph "scripts.coda" } r4 c''4 d''4 e''4 |
+	f''4 g''4 e''4 c''4 |
+	r8 g'8 aes'8 bes'8 c''8 d''8 ees''8 f''8 |
+	g''8 aes''8 bes''8 c'''8 des'''8 ees'''8 f'''8 g'''8 |
+	\ottava #1 aes''4 bes''4 g''4 f''4 ~ |
+	f''1 \ottava #0 |
+}
+{% endif %}

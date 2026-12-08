@@ -1,0 +1,106 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Leap of Faith"
+style = "Jazz"
+composer = "Chuck Israels"
+piece = "Bright Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8f5d7fb9-5947-52cc-92f3-b578d94f666e"
+location = "rbk3:168"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 173, printed page 168.
+	- tempo is an editorial practice suggestion.
+	- the scan has no rehearsal letters, so there is one section; the repeat has a first ending and a "Last" ending of four bars each.
+	- the book writes "Eb+7#9", "Bb+7#9" and "E+7#9", written here as Eb7#5#9, Bb7#5#9 and E7#5#9.
+	- the four ending measures are written in two-note and three-note block chords in the scan; only the top note of each chord is written here as the melody. Accent and marcato marks are not written.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measures 9 to 12 and the Last ending: top notes of the block chords are read from smudged clusters; the lower voices are omitted. The two sharps stacked before the B7 cluster in the Last ending and the accidentals of the final E7 and Ab7 chords are hard to read; the top notes C sharp and F sharp are the best reading.
+	- chord changes inside the ending bars (F7 and Bb7 in measure 12, E7 and Ab7 in the last measure) are placed from the horizontal position of the chord symbols.
+	- measure 1: the flat before the F in the second half could be read as Fb (written) because it is printed on the F line.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	ees1:7 |
+	des1:7 |
+	ees2:7.11+ ees2:7.5+.9+ |
+	a1:7 | \myEndLine
+	aes1:7 |
+	a1:7 |
+	ees2:7 d2:7 |
+	des2:7 c2:7 | \myEndLine
+	} \alternative {
+	{
+	b1:7 |
+	bes1:7.5+.9+ |
+	ees2:7 des4:7 b4:7 |
+	b4:7 f8:7 bes8:7.5+.9+ s2 | \myEndLineVoltaNotLast
+	}
+	{
+	b1:7 |
+	bes1:7.5+.9+ |
+	ees2:7 des4:7 b4:7 |
+	b4:7 e8:7.5+.9+ aes8:7.11+ s2 | \myEndLineVoltaLast
+	}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright Swing" 4 = 200
+	\time 4/4
+	\key ees \major
+
+	\repeat volta 2 {
+	es'8 bes8 c'8 f'8 des'8 g'8 fes'8 ces''8~ |
+	ces''8 as'8 a'8 bes'8~ bes'8 a'16 as'16 f'4 |
+	r8 c''8 r4 bes'4. e'8~ |
+	e'2. r8 d'8 |
+	es'8 b8 c'8 ges'8~ ges'4 es'8 bes'8~ |
+	bes'2 b'8 c''8 fis'8 g'8~ |
+	g'2 r8 ges'8 r4 |
+	r8 f'8 r8 e'8~ e'2 |
+	} \alternative {
+	{
+	dis'8 fis'8 r8 b'8 r2 |
+	r4 bes'4 r8 f'8 fis'8 g'8~ |
+	g'2 f'4 cis''4~ |
+	cis''4 b'8 ges''8~ ges''2 |
+	}
+	{
+	dis'8 fis'8 r8 b'8 r2 |
+	r4 bes'4 r8 f'8 fis'8 g'8~ |
+	g'2 f'4 cis''4~ |
+	cis''4 b'8 fis''8~ fis''2\fermata |
+	}
+	}
+}
+{% endif %}

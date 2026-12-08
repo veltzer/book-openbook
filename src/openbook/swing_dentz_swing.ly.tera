@@ -1,0 +1,166 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Swing Dentz Swing"
+style = "Jazz"
+composer = "Chick Corea"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5289da32-e0d8-59e0-a8ca-ee1a04ad5bdd"
+location = "rbk3:292"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF pages 297-298, printed pages 292-293.
+	- tempo is an editorial practice suggestion.
+	- the first bar (before the repeat sign) is a full bar; the tie from its last note into the repeated bar is kept, the same tie from the end of the first ending back to the repeat sign is not written.
+	- the sign over the C major seventh chord in bar 31 is the "to Coda" sign; the coda (Ritard) is the last system of the second page. The book prints no "D.C. al Coda" text.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the book gives no explicit D.C. al Coda instruction after the last bar: confirm the intended route from the end of the tune to the coda.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	d1:m7 |
+	e1:7 |
+	a1:m7 |
+	s1 | \myEndLine
+	d1:m7 |
+	e1:7 |
+	a1:m7 |
+	s1 | \myEndLine
+	a1:7 |
+	s1 |
+	d1:m7 |
+	bes1:maj7 | \myEndLine
+	a1:m7 |
+	fis1:m7.5- |
+	} \alternative {
+	{
+	f1:m7 |
+	e1:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f1:m7 |
+	e1:7 | \myEndLineVoltaLast
+	}
+	}
+	g1:m7 |
+	s1 |
+	aes1:m7 |
+	des1:7 | \myEndLine
+	fis1:7.9- |
+	b1:7.9- |
+	e1:m7 |
+	c1:7 | \myEndLine
+	b1:m7 |
+	s1 |
+	aes1:7 |
+	s1 | \myEndLine
+	g1:7 |
+	s1 |
+	c1:maj7 |
+	f1:7 | \myEndLine
+	c1:maj7.11+ |
+	b1:7 |
+	e1:m7 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	c1:maj7 |
+	f1:7 |
+	c1:7 |
+	b1:7 | \myEndLine
+	e1:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 140
+	\time 4/4
+	\key c \major
+
+	r4 r8 e'8 dis'8 e'4 e''8 ~ |
+	\repeat volta 2 {
+	e''4. e'8 dis'4 e'8 d''8 ~ |
+	d''4. e'8 dis'8 e'4 d''8 ~ |
+	d''4 c''8 b'8 c''2 |
+	r4 r8 e'8 dis'8 e'4 e''8 ~ |
+	e''4. e'8 dis'4 e'8 d''8 ~ |
+	d''2 r8 dis'8 e'8 d''8 ~ |
+	d''4 c''8 b'8 c''2 |
+	r4 r8 a'8 gis'8 a'4 a''8 ~ |
+	a''4. a'8 gis'4 a'8 g''8 ~ |
+	g''4. a'8 bes'4 a'8 d''8 ~ |
+	d''4 e''4 f''4 g''8 f''8 ~ |
+	f''2 a'4 e''8 d''8 ~ |
+	d''4. c''8 b'4 c''8 b'8 ~ |
+	b'4. a'8 gis'4 a'8 g'8 ~ |
+	} \alternative {
+	{
+	g'4. f'8 e'4 f'8 e'8 ~ |
+	e'4. e'8 dis'8 e'4 e''8 |
+	}
+	{
+	g'4.\repeatTie f'8 e'4 f'8 e'8 ~ |
+	e'4. f'8 ees'4 e'8 a8 ~ |
+	}
+	}
+	a1 ~ |
+	a2 c'4 e'8 des'8 ~ |
+	des'1 |
+	f'2 fis'4. g'8 ~ |
+	g'2 fis'4. c''8 ~ |
+	c''2 b'4. fis'8 ~ |
+	fis'4. e'8 dis'4 e'8 g'8 ~ |
+	g'1 |
+	d''4. b'8 ~ b'2 ~ |
+	b'2. d''8 b'8 |
+	d''4. b'8 ~ b'2 ~ |
+	b'2 d''4 b'4 |
+	e''4. b'8 ~ b'2 ~ |
+	b'2 a'4. g'8 |
+	\textMark \markup { \musicglyph "scripts.coda" } b'2 e'4. g'8 ~ |
+	g'2 fis'4 g'8 f'8 ~ |
+	f'1 |
+	g'2 fis'4. e'8 ~ |
+	e'1 ~ |
+	e'2. r4 |
+
+	\textMark \markup { \musicglyph "scripts.coda" } b'1 |
+	a'1 |
+	g'1 |
+	fis'1 |
+	e'1 |
+	\endBar
+}
+{% endif %}

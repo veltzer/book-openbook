@@ -1,0 +1,139 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "In Her Family"
+style = "Jazz"
+composer = "Pat Metheny, Lyle Mays"
+piece = "Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "efd1d413-60d0-57a0-bc9e-123da2e56126"
+location = "rbk3:144"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 149, printed page 144.
+	- tempo is an editorial practice suggestion.
+	- form as written: the first eleven bars repeat (first ending is a whole-note F marked "Fine", second ending continues), the piece ends with "D.C. al Fine" (back to the repeat sign, play to the first ending and stop); the separate ENDING is written as the last part.
+	- the chord "G no 3rd" is written as G5; the book's "B" chords (a Cb major arpeggio in the melody) are written as B.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 11: the scan has a second voice (a whole note F below the eighth notes); only the melody (eighth notes) is written here.
+	- measure 6 chord "G no 3rd" and the chord names with "B" (B major against Cb spelling in the melody) should be checked against a recording or other source.
+	- the grace note in the last bar of the ENDING is written as an acciaccatura on F.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		a1:m7 |
+		g1:m7 |
+		f1:maj7 |
+		e1:m7 | \myEndLine
+		d2:m f2 |
+		g2:5 f2 |
+		d2:m7 a2:m |
+		g2/b bes2 | \myEndLine
+		f2/a b2/e |
+		f2 b2 |
+		f2 b2 |
+	} \alternative {
+		{
+		f1 | \myEndLineVoltaNotLast
+		}
+		{
+		f1 |
+		des1 |
+		ees1/des |
+		b1:maj7 | \myEndLineVoltaLast
+		}
+	}
+	des1/ces |
+	a1:maj7 |
+	f1/ees |
+	g1:m7 | \myEndLine
+	s1 |
+	e1:m7 |
+	b1:m7 |
+	ees1:m7 | \myEndLine
+	bes1:m7 |
+	d1:m7 |
+	a1:m7 |
+	f1:maj7.11+/a |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	f1 |
+	\grace s8 s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Ballad" 4 = 60
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+		e''4 e''4 g''4. e''8 |
+		f''4 d''2. |
+		e''4 e''4 c''4 e''4 |
+		d''4 b'4 a'4. g'8 |
+		a'4. c''8 a'4. d''8 |
+		a'4. c''8 a'4. g'8 |
+		a'4 c''4 e''4 ~ \times 2/3 { e''8 f''8 g''8 } |
+		g''4 d''4 f''4 ~ \times 2/3 { f''8 e''8 d''8 } |
+		c''4 f''4 f''4. es''8 |
+		c''4 a'4 f'2 |
+		f''8 c''8 f''8 e''8 es''8 ces''8 ges'8 es'8 |
+	} \alternative {
+		{
+		f'1^\markup { \italic { Fine } } |
+		}
+		{
+		f'2. r8 c''8 |
+		f''4. f''8 f''4 f''4 |
+		f''4 bes'4 c''4 des''4 |
+		es''4. f''8 ges''2 |
+		}
+	}
+	r4 f''4 ges''4 aes''4 |
+	aes''4 des''4 es''4 fes''4 |
+	a''4 f''4 g''4 a''4 |
+	a''4. c'''8 d'''2 ~ |
+	d'''1 |
+	d'''4 d'''4 cis'''4 b''4 |
+	cis'''4 cis'''4 b''4 a''4 |
+	des'''4 des'''4 c'''4 bes''4 |
+	c'''4 aes''4 c'''4 f''4 |
+	c'''4 c'''4 b''4 a''4 |
+	g''4 e''4 c''4 d''4 |
+	e''1 ~ |
+	e''1^\markup { \italic { D.C. al Fine } } |
+	r8 f8 c'8 f'8 a'8 c''8 f''8 a''8 |
+	\grace f''8 f'''1 \fermata |
+}
+{% endif %}

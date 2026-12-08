@@ -1,0 +1,144 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Irv's At Midnight"
+style = "Jazz"
+composer = "Ernie Krivda"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1c5d1bbb-1608-5547-a1fc-16ab59546fb7"
+location = "rbk3:149"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 154, printed page 149.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the last three lines of the scan repeat the head (with a second repeat start sign and coda signs); they are written out in full without a repeat or coda jump because the scan shows no closing repeat sign or D.S. instruction.
+	- measure 2 of the head: the A is read as A-flat because no natural sign is printed there (it is printed in measure 6).
+	- the F after an F-sharp in the same bar without a natural sign is read as F-sharp (accidental carried through the bar), in the bridge and in the lines of triplet-free eighths.
+	- the E in the bar after "G7" in the bridge is read as E-flat (no accidental printed).
+	- chord positions inside a bar (G7 on the last eighth of the sixth line, Ab7 on the third beat) are estimated from where the symbols are printed.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:m7 |
+		c1:m7 |
+		as1:7 |
+		as1:7 |
+		d1:m7.5- |
+		g1:7.5+ |
+	} \alternative {
+		{
+			c2:m7 es2:7 |
+			as2:maj7 g2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			c1:m7 |
+			c1:7.5+ | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:m7 |
+	bes1:7.5+ |
+	es2:maj7 g2:7 |
+	c1:m7 |
+	des2:7 b2:7 | \myEndLine
+	bes2:7 as2:7 |
+	g1:7.5+ |
+	g2:7.5+ as2:7 |
+	g2:7.5+ as4.:7 g8:7 |
+	c1:m7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c1:m7 |
+	c1:m7 |
+	as1:7 |
+	as1:7 |
+	d1:m7.5- |
+	g1:7.5+ |
+	c2:m7 es2:7 |
+	as2:maj7 g2:7 |
+	c1:m7 |
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 132
+	\time 4/4
+	\key c \minor
+
+	\partial 8 d''8 |
+	\repeat volta 2 {
+		es''8 c''8 r4 r2 |
+		r4 g'8 as'8 c''8 es''8 ~ es''4 |
+		c''4 r4 r2 |
+		r4 g'8 bes'8 c''8 es''8 ~ es''4 |
+		d''4 r4 r2 |
+		r4 g'8 a'8 c''8 es''8 ~ es''4 |
+	} \alternative {
+		{
+			c''4 r4 r2 |
+			r2 r4 r8 d''8 |
+		}
+		{
+			c''4 r4 r2 |
+			r2 r8 c'16 d'16 \times 2/3 { e'8 f'8 g'8 } |
+		}
+	}
+
+	as'4 ~ as'8 f'8 e'8 f'8 r8 bes'8 ~ |
+	bes'2. r8 as'8 |
+	g'8 fis'8 g'8 fis'8 g'8 f'8 es'8 g'8 ~ |
+	g'2. r8 es'8 |
+	f'8 e'8 f'8 e'8 f'8 es'8 des'8 es'8 |
+	f'8 e'8 f'8 e'8 f'8 as'8 fis'8 g'8 ~ |
+	g'4 r8 g'8 fis'8 bes'8 fis'8 g'8 ~ |
+	g'4 r8 g'8 fis'8 bes'8 fis'8 g'8 |
+	g'8 fis'8 g'8 bes'8 f'8 d'8 f'8 g'8 |
+	r8 d'8 r8 g8 r4 r8 d''8 |
+
+	es''8 c''8 r4 r2 |
+	r4 g'8 as'8 c''8 es''8 ~ es''4 |
+	c''4 r4 r2 |
+	r4 g'8 bes'8 c''8 es''8 ~ es''4 |
+	d''4 r4 r2 |
+	r4 g'8 a'8 c''8 es''8 ~ es''4 |
+	c''4 r4 r2 |
+	R1 |
+	c''4 r4 r2 |
+}
+{% endif %}

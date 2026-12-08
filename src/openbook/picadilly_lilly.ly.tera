@@ -1,0 +1,128 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Picadilly Lilly"
+style = "Jazz"
+composer = "Dave Liebman"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "137568b3-7011-5fbd-979d-531b2a63d841"
+location = "rbk3:239"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 244, printed page 239.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e1:maj7 |
+	s1 |
+	a1:m7 |
+	s1 | \myEndLine
+	c1:m7 |
+	b1:7.9- |
+	e1:maj7 |
+	f1:7.9- | \myEndLine
+	e1:maj7 |
+	s1 |
+	a1:m7 |
+	s1 | \myEndLine
+	c1:m7 |
+	b1:7.9- |
+	e1:maj7 |
+	s1 | \myEndLine
+	a1:m7 |
+	s1 |
+	g1:aug7 |
+	s1 | \myEndLine
+	a1:m7 |
+	s1 |
+	g1:aug7 |
+	s1 | \myEndLine
+	c1:m/f |
+	ees1:m/aes |
+	b1:aug7 |
+	s1 | \myEndLine
+	e1:maj7 |
+	a1:m7 |
+	aes1:maj7 |
+	b1:7.9- | \myEndLine
+	e2:maj7 g2:maj7 |
+	bes2:maj7 aes2:maj7 |
+	e2:maj7 a2:7.11+ |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 132
+	\time 4/4
+	\key c \major
+
+	gis'8 b'8 cis''8 dis''8 ~ dis''2 |
+	dis''4 cis''8 b'8 ais'8 gis'8 ~ gis'4 |
+	e'8 g'8 a'8 b'8 ~ b'2 |
+	b'4 a'8 g'8 fis'8 e'8 ~ e'4 |
+	c'8 es'8 f'8 g'8 ~ g'2 |
+	dis'4 d'8 c'8 b4 a4 |
+	gis1 |
+	r1 |
+	gis'8 b'8 cis''8 dis''8 ~ dis''2 |
+	dis''4 cis''8 b'8 ais'8 gis'8 ~ gis'4 |
+	e'8 g'8 a'8 b'8 ~ b'2 |
+	b'4 a'8 g'8 fis'8 e'8 ~ e'4 |
+	c'8 es'8 f'8 g'8 ~ g'2 |
+	dis'4 d'8 c'8 b4 a4 |
+	gis8 dis'8 ~ dis'2. ~ |
+	dis'2. d'8 g'8 |
+	fis'1 |
+	d'8 g'8 fis'8 g'8 \times 2/3 { f'8 d'8 c'8 } a'8 d''8 |
+	b'1 ~ |
+	b'2. es'8 g'8 |
+	fis'1 |
+	d'8 g'8 fis'8 g'8 \times 2/3 { f'8 d'8 c'8 } a'8 d''8 |
+	b'1 ~ |
+	b'2. c'8 f'8 |
+	d'2. es'8 aes'8 |
+	f'1 |
+	g'8 c''4 a'8 ~ a'2 ~ |
+	a'1 |
+	gis'8 b'8 cis''8 dis''8 ~ dis''2 |
+	b'4 a'8 g'8 fis'8 e'8 ~ e'4 |
+	c'8 es'8 f'8 g'8 ~ g'2 |
+	es'4 d'8 c'8 b4 a4 |
+	gis4. dis'8 b4. fis'8 |
+	d'8 a'8 ~ a'4 g'8 c'8 ~ c'4 |
+	b4. fis'8 r4 dis'4 ~ |
+	dis'1 |
+
+}
+{% endif %}

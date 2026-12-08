@@ -1,0 +1,113 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Patz Blues"
+style = "Jazz"
+composer = "Pat Metheny"
+piece = "Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d23687b2-df3c-5e93-ab4a-b60fa3f72e5d"
+location = "rbk3:235"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 240, printed page 235.
+	- the page is a piano arrangement; only the treble-clef melody is written here, the bass-clef staff is left out.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 3 and 4 of the page's fifth system (section B): the first note after the eighth rest is printed as C-flat (B natural) in the scan and written as such; check by ear.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2 s2 |
+
+	\myMark "A"
+	\startPart
+	f1:7 |
+	c1:m7 |
+	f1:7 |
+	c1:m7 | \myEndLine
+	f1:7 |
+	c1:m7 |
+	f2:7 bes2:7 |
+	f2/a f2:7 | \myEndLine
+	bes1:7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	f1:7 |
+	c1:aug7 |
+	f1:7 |
+	e2:7 ees4:7 d4:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	des1:7 |
+	c1:7 |
+	s1 |
+	s1 | \myEndLine
+	f2:7 bes2:7 |
+	f2/a aes2:dim7 |
+	g4:m7 c2.:7sus4 |
+	f1:7 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Funk" 4 = 96
+	\time 4/4
+	\key f \major
+
+	\partial 2 a'4 bes'4 |
+	c''4 r4 a'4. g'8 |
+	r2 g'4 bes'4 |
+	a'4 r4 f'4. es'8 |
+	r2 \times 2/3 { d'4 f'8 } \times 2/3 { f'8 d'8 f'8 } |
+	r2 d''4. c''8 |
+	r2 \times 2/3 { d'4 f'8 } \times 2/3 { g'8 d'8 f'8 } |
+	r2 es''2 |
+	d''2 c''2 |
+	r4 d''8 aes'8 bes'8 f'8 a'8 d'8 ~ |
+	d'4 f'8 d'8 aes'8 c'8 ~ c'4 |
+	d'4 f'8 aes8 ~ aes4 c'8 bes'8 ~ |
+	bes'4 aes'8. bes'16 \times 2/3 { a'8 f'8 c'8 } bes8 a8 ~ |
+	a4 r4 es''2 |
+	d''4. c''8 \times 2/3 { r4 c'8 } \times 2/3 { d'8 c'8 f'8 } |
+	r2 c''2 |
+	c''2 c''4. c''8 |
+	r2 r8 f''8 es''4 |
+	f''8 es''8 r8 c''8 ~ c''2 |
+	r8 ces''8 bes'4 aes'4 bes'4 |
+	r8 ces''8 bes'4 \times 2/3 { aes'4 f''8 } \times 2/3 { f''8 es''8 f''8 } |
+	r2 f''2 |
+	f''2 f''4. f''8 |
+	r8 aes''8 g''8. d''16 f''4 d''4 |
+	c''4 d''4 a'4 d'8 f'8 |
+
+}
+{% endif %}

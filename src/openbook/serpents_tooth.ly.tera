@@ -1,0 +1,102 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Serpent's Tooth"
+style = "Jazz"
+composer = "Miles Davis"
+piece = "Medium Up Tempo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "72df4ba7-bff4-5e56-b3a1-873bab124ec4"
+location = "rbk3:263"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 268, printed page 263.
+	- tempo is an editorial practice suggestion.
+	- the head is repeated with first and second endings, then an 8 bar solo chorus (slash bars on the page, written here as rests), then the head again written out in full and ending on a fermata.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	bes2:maj7 b2:dim7 | c2:m7 cis2:dim7 | d2:m7 d2:7.5+ | \myEndLine
+	ees2:m7+ aes2:7.11+ | bes1:maj7 | ees2:maj7 aes2:7 | \myEndLine
+	} \alternative {
+	{
+	d2:m7 g2:7 | c2:m7 f2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	bes1:maj7 | s1 | \myEndLineVoltaLast
+	}
+	}
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	bes1:7 | s1 | ees1:maj7 | s1 | \myEndLine
+	c1:7 | s1 | f1:7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes2:maj7 b2:dim7 | c2:m7 cis2:dim7 | d2:m7 d2:7.5+ | \myEndLine
+	ees2:m7+ aes2:7.11+ | bes1:maj7 | ees2:maj7 aes2:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	bes1:maj7 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Up" 4 = 180
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+		f'8 d'8 c'8 bes8 b8 d'8 g'8 f'8 | es'8 c'8 es'8 g'8 cis'8 e'8 a'8 g'8 | f'8 d'8 f'8 bes'8 fis'8 bes'8 es''8 d''8 |
+		c''8 bes'8 ges'8 es'8 d'8 c'8 r4 | r4 f'4 fis'2 | g'8 bes'8 g'8 f'8 r8 es'8 r4 |
+	} \alternative {
+		{
+			f'1~ | f'1 |
+		}
+		{
+			r8 f'8 g'8 a'8 r8 bes'8 r8 c''8 | r8 d''8 r8 f''8~ f''2 |
+		}
+	}
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+
+	f'8 d'8 c'8 bes8 b8 d'8 g'8 f'8 | es'8 c'8 es'8 g'8 cis'8 e'8 a'8 g'8 | f'8 d'8 f'8 bes'8 fis'8 bes'8 es''8 d''8 |
+	c''8 bes'8 ges'8 es'8 d'8 c'8 r4 | r4 f'4 fis'2 | g'8 bes'8 g'8 f'8 r8 es'8 r4 |
+
+	r8 f'8 g'8 a'8 r8 bes'8 r8 c''8 | r8 d''8 r8 f''8~ f''2\fermata |
+}
+{% endif %}

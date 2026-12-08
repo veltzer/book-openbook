@@ -1,0 +1,106 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Panhandle Hook"
+style = "Jazz"
+composer = "Ernie Krivda"
+piece = "Bright Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "89af43a0-50c0-5c62-90a6-dc9954959f84"
+location = "rbk3:232"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 237, printed page 232.
+	- tempo is an editorial practice suggestion.
+	- the book writes "A+7#9" and "D+7#9", written here as A7#5#9 and D7#5#9.
+	- the first line of the page (a two-bar bass-clef vamp with a two-bar repeat sign, marked "last X") is not written here; only the head from the second line on is.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the head has a repeat start sign at the second line but no matching end sign; the 16 bars are written out once here, with the vamp left out.
+	- transcribe the bass-clef vamp on the first line of the page.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1:m |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	bes1:7 |
+	s1 |
+	a1:7 |
+	s1 | \myEndLine
+	bes1:7 |
+	s1 |
+	a1:7.5+.9+ |
+	d1:7.5+.9+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright Swing" 4 = 180
+	\time 4/4
+	\key c \major
+
+	d'1 ~ |
+	d'4 f'8 d'8 g'8 a'4 d'8 ~ |
+	d'1 ~ |
+	d'4 f'8 d'8 g'8 a'4 c''8 ~ |
+	c''2 a'4 c''8 b'8 ~ |
+	b'2. g'8 d'8 ~ |
+	d'1 ~ |
+	d'2 r8 f'8 e'8 c'8 |
+	d'1 ~ |
+	d'4 f'8 d'8 g'8 a'4 d'8 ~ |
+	d'1 ~ |
+	d'4 f'8 d'8 g'8 a'4 c''8 ~ |
+	c''2 a'4 c''8 b'8 ~ |
+	b'2. g'4 |
+	a'8 b'8 a'2. ~ |
+	a'2. a'4 |
+	bes'2 f''4. e''8 ~ |
+	e''2. d''4 |
+	cis''8 g'8 a'2. ~ |
+	a'2. a'4 |
+	bes'4. f''8 e''8 d''4 c''8 ~ |
+	c''8 bes'4. f'4 g'8 a'8 ~ |
+	a'1 |
+	a'2 r8 a'8 gis'8 a'8 |
+}
+{% endif %}

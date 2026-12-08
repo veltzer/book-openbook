@@ -1,0 +1,83 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Henniger Flats"
+style = "Jazz"
+composer = "David Pritchard"
+piece = "Med. Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "501b5ac7-9ea6-574a-a4f4-f83e61bb741a"
+location = "rbk1:190"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf (and the cleaner second scan), PDF page for index page 203, printed page 190.
+	- tempo is an editorial practice suggestion.
+	- the scan has a bass clef staff below the melody holding only chord symbols and slash rhythm; only the melody is written here. The pickup triplet sits before the opening repeat sign; the whole form repeats.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 1: the small 16th note before the whole note is read as a grace note A leading to B.
+	- measure 7: a wavy line between the two half notes (trill or gliss?) is not written.
+	- measure 9: first note of the triplet sits high above the staff with a flat; read as B flat above the staff.
+	- measure 2: the second note of the second group depends on whether the flat carries through the bar (read as B flat).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2 s2 |
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		\grace s16 g1:7 | s1 | s1 | s1 | \myEndLine
+		ees1:7 | s1 | c1:7 | s1 | \myEndLine
+		a1:7.9- | s1 | g1:7 | s1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Rock" 4 = 112
+	\time 4/4
+	\key c \major
+
+	\partial 2 \times 2/3 { g''4 d''4 g'4 } |
+
+	\repeat volta 2 {
+		\grace a'16 b'1 |
+		g'16 g'16 bes'16 g'16 c''16 bes'16 g'16 g'16 f'16 f'16 a'8 g'4 ~ |
+		g'1 ~ |
+		g'1 |
+		\times 2/3 { g''4 des''4 c''4 } bes'2 ~ |
+		bes'2 g'4. bes'8 |
+		d''2 bes'2 ~ |
+		bes'1 |
+		\times 2/3 { bes''4 e''4 bes'4 } des''2 ~ |
+		des''1 |
+		g'16 g'16 bes'16 g'16 c''16 bes'16 g'16 g'16 f'16 f'16 a'8 g'4 ~ |
+		g'1 |
+	}
+}
+{% endif %}

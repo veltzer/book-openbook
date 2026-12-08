@@ -1,0 +1,114 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Tidal Breeze"
+style = "Jazz"
+composer = "Harold Danko"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9f6d9f11-6b9a-5816-9fe6-964465dc1e10"
+location = "rbk3:314"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 319, printed page 314.
+	- tempo is an editorial practice suggestion.
+	- the tune is written out in full on the scan (32 bars, the second half repeats the first with a new ending); the rehearsal letters are editorial.
+	- the book writes "G+7#9", written here as G7#5#9.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the scan prints small dots above many notes (accent or staccato marks); they are not transcribed.
+	- chord change positions inside measures 8, 9, 11 and 16 are placed by symbol position against the notes and could be off by a beat.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2 s2 |
+
+	\myMark "A"
+	\startPart
+	bes1:6.9 | s1 | aes1:7.11+ | s1 | \myEndLine
+	bes1:6.9 | s1 | aes1:7 | s2 ges2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f2.:7.9+ ges4:7 | s1 | f2.:7.9+ ges4:7 | s1 | \myEndLine
+	g1:7.5+.9+ | s1 | aes1:7.11+ | s2 a2:7.9- | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes1:6.9 | s1 | aes1:7.11+ | s1 | \myEndLine
+	bes1:6.9 | s1 | aes1:7 | s2 ges2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f2.:7.9+ ges4:7 | s1 | f2.:7.9+ ges4:7 | s1 | \myEndLine
+	g1:7.5+.9+ | s1 | aes1:7.11+ | aes1:7.9+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Swing" 4 = 140
+	\time 4/4
+	\key bes \major
+
+	\partial 2 bes'4 ges'8 f'8 ~ |
+	f'4 bes'4 d''8 f''4. ~ |
+	f''2 es''4 bes'8 d''8 ~ |
+	d''1 ~ |
+	d''2 bes'4 ges'8 f'8 ~ |
+	f'4 bes'4 d''8 f''4. ~ |
+	f''2 es''4 bes'8 es'8 ~ |
+	es'1 ~ |
+	es'2 es'4 e'8 f'8 ~ |
+	f'4 aes'8 f'8 ~ f'8 e'8 es'4 |
+	ges'8 es'4. ~ es'4 e'4 |
+	f'4 aes'8 f'8 ~ f'4 fis'4 |
+	a'8 fis'4. g'4 bes'8 des''8 ~ |
+	des''2. ces''8 bes'8 ~ |
+	bes'1 |
+	r8 d''4 r8 d''4 cis''8 b'8 ~ |
+	b'2 bes'4 ges'8 f'8 ~ |
+	f'4 bes'4 d''8 f''4. ~ |
+	f''2 es''4 bes'8 d''8 ~ |
+	d''1 ~ |
+	d''2 bes'4 ges'8 f'8 ~ |
+	f'4 bes'4 d''8 f''4. ~ |
+	f''2 es''4 bes'8 es'8 ~ |
+	es'1 ~ |
+	es'2 es'4 e'8 f'8 ~ |
+	f'4 aes'8 f'8 ~ f'8 e'8 es'4 |
+	ges'8 es'4. ~ es'4 e'4 |
+	f'4 aes'8 f'8 ~ f'4 fis'4 |
+	a'8 fis'4. g'4 bes'8 des''8 ~ |
+	des''2. ces''8 bes'8 ~ |
+	bes'1 |
+	r8 d''4 r8 d''4 cis''8 b'8 ~ |
+	b'1 |
+	\endBar
+}
+{% endif %}

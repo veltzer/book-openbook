@@ -1,0 +1,137 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Prism"
+style = "Jazz"
+composer = "Keith Jarrett"
+piece = "Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "22f5450b-9517-5ffa-8418-335a44c98b9d"
+location = "rbk3:244"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 249, printed page 244.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- last system: the scan prints a short first bar (one quarter note) and short following bars; the notes are regrouped here into 4/4 bars, which add up exactly.
+	- the scan's end repeat and the two coda signs are written as a repeat with a first ending (the two whole notes) and a final bar (E6/9 with fermata).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g1:m7 |
+	g1:m5+ |
+	f2:maj7 e2:m7 |
+	cis2:m7.5- f2:7.9- | \myEndLine
+	b2:m7 d2:m7 |
+	a2:7.9- bes2:maj7 |
+	d1:m7 |
+	d2.:7sus4 d4:7 | \myEndLine
+	c2:m7 g2:m7 |
+	e2:m7.5- d2:m7/e |
+	a1:m |
+	a1:m7+ | \myEndLine
+	f2:maj7 c2:maj7 |
+	c1:m7 |
+	a1:m7+/b |
+	b2:m7 e2:7 | \myEndLine
+	fis1:m7 |
+	a2:m/b fis2:7.9- |
+	a2/b a2:m/b |
+	a2:m/b b2/a | \myEndLine
+	g2:maj7.5+ e2:m/g |
+	fis1:m7.5- |
+	c1:maj7 |
+	b2:m7 e2:7 | \myEndLine
+	fis2:m7 f2:maj7 |
+	e2:7.9- fis4:m7.5- e4/d |
+	e2/c f2:7sus4 |
+	f1:7 | \myEndLine
+	c2:maj7/e a2/e |
+	a1:6/e |
+	} \alternative {
+	{
+	bes1/e |
+	b2/e d2:7sus4 | \myEndLineVoltaNotLast
+	}
+	{
+	e1:6.9 | \myEndLineVoltaLast
+	}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Ballad" 4 = 66
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	g'4. fis'8 g'2 ~ |
+	g'4. f'8 bes'8 a'8 g'8 f'8 |
+	e'4. a'8 g'2 ~ |
+	g'4. cis'8 \times 2/3 { g'4 fis'4 e'4 } |
+	d'4. e'8 \times 2/3 { f'4 e''4 d''4 } |
+	cis''4. a'8 \times 2/3 { d''4 g'4 bes'4 } |
+	a'4. f'8 d'2 ~ |
+	d'2. g'8 fis'8 |
+	g'4 \times 2/3 { c'4 es'4 d'4 } bes'8 a'8 |
+	bes'4 d''8 cis''8 \times 2/3 { d''4 a'4 b'4 } |
+	c''4. b'8 c''2 ~ |
+	c''1 |
+	\times 2/3 { c''4 b'4 a'4 } \times 2/3 { e'4 c'4 d'4 } |
+	\times 2/3 { es'4 d'4 c'4 } g4. a8 |
+	b1 |
+	r4 b8 a8 gis4 e4 |
+	e'4. dis'8 e'2 ~ |
+	e'4. fis'8 g'8 f'8 e'8 d'8 |
+	cis'4. fis'8 e'2 ~ |
+	e'2 dis'4 b4 |
+	b'2 \times 2/3 { e'4 fis'4 g'4 } |
+	g'4 fis'4 f'4. a8 |
+	b1 |
+	r4 b8 a8 gis4 e4 |
+	a4 b8 c'8 ~ c'4 a'8 gis'8 ~ |
+	gis'8 e'8 ~ e'4 a'4 b'4 |
+	e''4 dis''8 a'8 ~ a'2 ~ |
+	a'2. b'4 |
+	b'4 bes'8 e'8 ~ e'4 g'8 fis'8 ~ |
+	fis'2. cis'8 e'8 ~ |
+	} \alternative {
+	{
+	\textMark \markup { \musicglyph "scripts.coda" } e'1 ~ |
+	e'1 |
+	}
+	{
+	\textMark \markup { \musicglyph "scripts.coda" } e'1 \fermata |
+	}
+	}
+
+}
+{% endif %}

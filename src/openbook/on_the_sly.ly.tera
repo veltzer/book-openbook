@@ -1,0 +1,127 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "On The Sly"
+style = "Jazz"
+composer = "Chuck Israels"
+piece = "Med. Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "47c68515-0f64-501e-bc78-40e3fd025610"
+location = "rbk3:220"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 225, printed page 220.
+	- tempo is an editorial practice suggestion.
+	- the page is subtitled "Tribute to Fats Waller"; the accents marked on the page are written as marcato signs.
+	- the book writes "G+7" and "C+7", written here as G7#5 and C7#5; "Eo7" is written as E diminished 7.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the page has a repeat start sign at measure 5 but no matching repeat end sign; the form is not repeated here.
+	- the small falling curves (measures 6, 10 and 31) are not written.
+	- measure 5: the last note could be A instead of B (it sits between the B line and the A space).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	fis2:m7.5- f2:m6 |
+	e2:m7 a2:7 |
+	d2:m7 g2:7.9- |
+	c2:6.9 g2:7.9- | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	c1:6.9 |
+	s1 |
+	f1:maj7 |
+	bes1:7 | \myEndLine
+	c1:6.9 |
+	a1:m7.5- |
+	d1:7 |
+	g1:7 | \myEndLine
+	c1:6.9 |
+	g2:m7 c2:7 |
+	f1:maj7 |
+	bes1:7 | \myEndLine
+	c2:maj7 b2:7 |
+	bes2:7 a2:7 |
+	d2:m7 g2:7.9- |
+	c1:6.9 | \myEndLine
+	g2:m7 aes2:7 |
+	g2:7 c2:7.5+ |
+	f1:6.9 |
+	s1 | \myEndLine
+	d1:7 |
+	s1 |
+	d2:m7 e2:dim7 |
+	f2:6.9 g2:7 | \myEndLine
+	c1:6.9 |
+	s1 |
+	f1:maj7 |
+	bes1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Swing" 4 = 140
+	\time 4/4
+	\key c \major
+
+	c''4-^ a'4-^ c''4-^ d''8 c''8 |
+	dis''8 e''8 r8 a'8 r4 gis'8 a'8 |
+	c''8 a'8 r8 e''8 r8 e''8 r8 c''8 ~ |
+	c''2 r8 aes'4. |
+	r8 c'8 r8 d'8 e'8 c'8 r8 b'8 |
+	r8 a'4. ~ a'4 c'4 |
+	\acciaccatura dis'8 e'2 g'8 a'8 r8 d'8 ~ |
+	d'2. c'4-^ |
+	e'4. g'8 c''8 a'8 r8 ees'8 |
+	r8 c'4. a4-^ c'4-^ |
+	d'4-^ d'4-^ b'8 b'8 r8 g'8 ~ |
+	g'2. g'4-^ |
+	c''8 a'8 r8 g'8 r8 e'8 r8 d'8 |
+	r8 c'4. ~ c'4 c'4-^ |
+	a4 c'8 d'8 r8 c'8 g'4 ~ |
+	g'2. f'4-^ |
+	e'8 g'8 r8 a'8 ~ a'4. dis'8 |
+	e'8 g'8 r8 a'8 ~ a'4 gis'8 a'8 |
+	c''8 a'8 r8 e''8 r8 e''8 r8 c''8 ~ |
+	c''2. c''4-^ |
+	d''2 c''2 |
+	a'8 g'8 r8 d'8 ~ d'2 |
+	r8 d'8 r8 c'8 d'8 c'8 r8 a'8 ~ |
+	a'2. a'4-^ |
+	b'4. b'8 b'8 b'8 r8 fis'8 |
+	r8 e'4. d'4-^ e'4-^ |
+	g'2 g'8 e'8 r8 g'8 |
+	r8 a'4. ~ a'2 |
+	c''4-^ c''4-^ c''8 c''8 r8 \acciaccatura gis'8 a'8 |
+	r8 g'4. ~ g'4 c'4-^ |
+	e'2 g'8 a'8 r8 d'8 ~ |
+	d'2. c'4-^ |
+}
+{% endif %}

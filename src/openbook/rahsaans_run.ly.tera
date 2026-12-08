@@ -1,0 +1,135 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Rahsaan's Run"
+style = "Jazz"
+composer = "Woody Shaw"
+piece = "Bright"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0de40636-1ff0-590e-8eac-38ba158fb8eb"
+location = "rbk3:246"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 251, printed page 246.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- drum solo bars (first and coda): the first bar of each also shows a chord stab for B+7#9 above the rests, which is not transcribed; the bars are written as rests (the book shows slash notation).
+	- the scan has a coda sign at the end of the 16-bar head and another at the final drum solo; the first-ending/second-ending repeat is written as a volta and the signs are placed as printed. The page's key signature shows one sharp on the drum solo staves only.
+	- second ending, second bar: the second eighth note is read as D4 (it hangs below the staff); the matching bar of the final system has E4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a1:m7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	d1:m7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	a1:m7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	b1:7.5+.9+ |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	} \alternative {
+	{
+	b1:m7.5- |
+	b2:m7.5- e2:7.9+ | \myEndLineVoltaNotLast
+	}
+	{
+	b2:m7.5- e2:7.5+.9+ |
+	a1:m7 | \myEndLineVoltaLast
+	}
+	}
+	b1:7.5+.9+ |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	b2:m7.5- e2:7.5+.9+ |
+	a1:m7 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright" 4 = 160
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	a'2 e''4 r8 d''8 ~ |
+	d''2. a'8 g'8 |
+	d''2 c''8 g'8 d''4 ~ |
+	d''4. es''8 d''8 c''8 a'8 g'8 |
+	a'2 e''4 r8 d''8 ~ |
+	d''2. c''8 g'8 |
+	d''2 c''8 g'8 d''4 ~ |
+	d''4. es''8 d''8 c''8 a'8 g'8 |
+	d''2 a''4 r8 g''8 ~ |
+	g''1 ~ |
+	g''1 ~ |
+	g''1 |
+	a'2 e''4 r8 d''8 ~ |
+	d''2. c''8 g'8 |
+	d''2 c''8 g'8 d''4 ~ |
+	\textMark \markup { \musicglyph "scripts.coda" } d''1 |
+	r1 _\markup{ \bold\tiny {drum solo} } |
+	r1 |
+	r1 |
+	r1 |
+	} \alternative {
+	{
+	b'2 c''4. g'8 |
+	f'8 c'8 g'2 r4 |
+	}
+	{
+	b'2 c''4. a'8 |
+	g'8 d'8 a'2. |
+	}
+	}
+	\textMark \markup { \musicglyph "scripts.coda" } r1 _\markup{ \bold\tiny {drum solo} } |
+	r1 |
+	r1 |
+	r1 |
+	b''2 c'''4. a''8 |
+	g''8 e''8 a''2. |
+	g'8 e'8 a'2. \fermata |
+
+}
+{% endif %}

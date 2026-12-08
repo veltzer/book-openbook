@@ -1,0 +1,132 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Lovers Rain Dance"
+style = "Jazz"
+composer = "Chip Stephens"
+piece = "Med. Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e81c9759-6a49-576b-bc00-8df5a6596c3f"
+location = "rbk3:181"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 186, printed page 181.
+	- tempo is an editorial practice suggestion.
+	- structure as printed: pickup, first 16 bars repeated (segno at the start, coda sign at the end of bar 16), 16 more bars, D.S. al Coda, then an 8 bar coda with fermatas ("solo on entire form, fermatas on last X only").
+	- the book writes "F+7#9", "Bb+7#9", "Gb+7#9" and "A+7#9"; written here as 7#5#9.
+	- the first and second bar of the fourth line are written in "quadruplet" form (4 quarter-note values in the time of 3 beats) as printed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the key signature has two flats; notes printed without accidental are read under the key signature (for example the E flats in bars 2, 6, 12 and 25).
+	- bars 28-30: the tied half notes sit on the first ledger line below the staff (read as C4); check.
+	- bar 16: the parenthesized cue quarter note F (pickup for the repeat) is not written out.
+	- bar 39: the second note is read as E flat and the last as G; check.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes2.:maj7 | s2. | a2.:m7.5- | d2.:7.9- | \myEndLine
+		g2.:m7 | des2./ges | f2.:m7 | bes2.:7.5+.9+ | ees2.:maj7.11+ | \myEndLine
+		s2. | d2.:m7 | g2.:7.9-.11+ | ges2.:7.5+.9+ | s2. | \myEndLine
+		c2.:m7/f | f2.:7.5+.9+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	b2.:maj7 | s2. | fis2.:maj7 | s2. | \myEndLine
+	e2.:maj7 | s2. | ees2.:maj7 | s2. | \myEndLine
+	des2.:maj7 | g2.:m7 | a2.:7.5+.9+ | s2. | s2. | s2. | \myEndLine
+	d2.:maj7 | s2. | \myEndLine
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	e2.:m7.5- | ees2.:m7 | d2.:maj7 | s2. | \myEndLine
+	b2.:maj7 | c2.:m7 | f2.:7.9- | bes2.:maj7.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Swing" 4 = 132
+	\time 3/4
+	\key bes \major
+
+	\partial 4 f'4 |
+
+	% part "A"
+	\repeat volta 2 {
+		\times 3/4 { a'4^\markup { \musicglyph #"scripts.segno" } bes'4 f''2 ~ } |
+		f''2 ~ f''8 es''16 d''16 |
+		c''8 d''8 bes'2 ~ |
+		bes'2 ~ bes'8 f'8 |
+		\times 3/4 { a'4 bes'4 f''2 ~ } |
+		f''2 ~ f''8 es''16 d''16 |
+		c''8 d''8 bes'2 ~ |
+		bes'2 ~ bes'8 f'8 |
+		\times 2/3 { a'4 bes'4 a''4 ~ } a''4 ~ |
+		a''2 a''8 a''16 bes''16 |
+		f''2. ~ |
+		f''4 es''4 d''4 |
+		c''2. ~ |
+		c''2. ~ |
+		c''2. ~ |
+		c''2.^\markup { \musicglyph #"scripts.coda" } |
+	}
+
+	% part "B"
+	ais'8 b'8 fis''2 ~ |
+	fis''2 ~ fis''8 eis''8 |
+	cis''2. ~ |
+	cis''2. |
+	dis'8 e'8 dis''2 ~ |
+	dis''2 cis''8 b'8 |
+	bes'2. ~ |
+	bes'2. |
+	aes'4 aes'8 g'8 es'4 ~ |
+	es'2 g'4 |
+	g'8 f'8 c'2 ~ |
+	c'2 ~ c'8 f'8 |
+	f'8 e'8 c'2 ~ |
+	c'2. |
+	a2. ~ |
+	a2._\markup{ \bold\tiny {D.S. al Coda} } |
+
+	% part "Coda"
+	bes'2^\markup { \musicglyph #"scripts.coda" } ~ bes'8 a'8 |
+	\times 3/4 { bes'4 des''4 c''4 bes'4 } |
+	a'2. ~ |
+	a'2.^\markup { \italic fill } |
+	fis'4\fermata cis''8 ais'4 fis'8 |
+	g'4\fermata d''8 bes'4 g'8 |
+	ges'4\fermata_\markup { \italic "rit." } ees''8 b'4 g'8 |
+	e''2.\fermata |
+}
+{% endif %}

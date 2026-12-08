@@ -1,0 +1,109 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Muezzin'"
+style = "Jazz"
+composer = "Pepper Adams"
+piece = "Medium Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1b982180-ecf1-5ee3-9e53-9157dafb0578"
+location = "rbk3:205"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 210, printed page 205.
+	- tempo is an editorial practice suggestion.
+	- the page marks the head LATIN, the bridge-like second part (Dm7 to C7b9) as swing ("BREAK (Swing)" in the last bar of the second ending), the last chorus LATIN again, then "SOLO BREAK" over G major seventh (two bars of slashes, written here as rests) and "ALL SOLOS SWING"; the coda (four tied whole notes and a final bar) is marked with coda signs.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the first ending ends on a G eighth that the scan ties over the repeat sign to the first note of the repeat; the tie is left out here because LilyPond cannot tie across a repeat start.
+	- the scan has an end-repeat sign after the two SOLO BREAK bars; it is not encoded (the matching start is not marked on the scan) and there is no written "D.C./D.S. al Coda" text, only the coda signs.
+	- last chorus, D7 bar (before SOLO BREAK): the last two eighths read as A flat, A flat (no natural sign on the last one); could be A natural.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+		f1:m6.9 | s1 | aes1:m7 | des1:7 | \myEndLine
+		a1:m7 | \myEndLine
+	} \alternative {
+		{
+			d1:7 | g1:maj7 | g2:m7.5- c2:7.9- | \myEndLineVoltaNotLast
+		}
+		{
+			d1:7 | g1:maj7 | s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:m7 | g1:7 | c1:maj7 | c2:m7 f2:7 | \myEndLine
+	bes1:maj7 | a2:m7 d2:7.9- | g1:m7.5- | c1:7.9- | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f1:m6.9 | s1 | aes1:m7 | des1:7 | \myEndLine
+	a1:m7 | d1:7 | g1:maj7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	g1:maj7 | s1 | s1 | s1 | \myEndLine
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Latin" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4. c''8 aes'8 g'8 ~ |
+	\repeat volta 2 {
+		g'2. f'8 g'8 | r4 r8 f'8 g'8 es'8 \times 2/3 { f'8 aes'8 c''8 } | des''8 es''8 ces''8 des''8 ~ des''2 ~ | des''2 r8 es''8 bes'8 b'8 ~ |
+		b'2 b'8 d''8 c''8 aes'8 ~ |
+	} \alternative {
+		{
+			aes'4. a'8 r8 b'8 c''8 d''8 | r8 b'8 fis'8 e'8 r8 c''8 aes'8 g'8 | r8 c'8 des'8 g'8 r8 c''8 aes'8 g'8 |
+		}
+		{
+			aes'4. \repeatTie a'8 r8 b'8 c''8 d''8 ~ | d''1 ~ | d''4 r8 d''8 e''8 g''8 fis''8 d''8 |
+		}
+	}
+
+	c''2 ~ c''8 gis'8 a'8 b'8 | r4 r8 e''8 r8 d''8 r8 c''8 | b'8 g'8 a'8 e''8 b'2 | r8 g'8 a'8 es''8 b'8 d''8 bes'8 a'8 ~ |
+	a'1 | a'4. bes'8 r8 es''8 d''8 c''8 ~ | c''2.. des''8 | fis'8 g'8 r8 es''8 r8 c''8 aes'8 g'8 ~ |
+
+	g'2. f'8 g'8 | r4 r8 f'8 g'8 es'8 \times 2/3 { f'8 aes'8 c''8 } | des''8 es''8 ces''8 des''8 ~ des''2 ~ | des''2 r8 es''8 bes'8 b'8 ~ |
+	b'2 b'8 d''8 c''8 aes'8 ~ | aes'4. a'8 r8 d''8 aes'8 aes'8 | \textMark \markup { \musicglyph "scripts.coda" } r1 | r1 |
+
+	\textMark \markup { \musicglyph "scripts.coda" } a'1 ~ | a'1 ~ | a'1 ~ | a'1 ~ |
+	a'4 ^\marcato r4 r2 |
+}
+{% endif %}

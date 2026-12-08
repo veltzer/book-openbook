@@ -1,0 +1,85 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Squirrel"
+style = "Jazz"
+composer = "Tadd Dameron"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "06272ea2-a193-5afc-8fbd-e48db9d71ba1"
+location = "rbk3:282"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 287, printed page 282.
+	- tempo is an editorial practice suggestion.
+	- the glissando-like line under the half note of bars 2, 6 and 10 is omitted; accents and staccato dots are kept.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+	f1:7 |
+	bes1:7 |
+	f1:7 |
+	s1 | \myEndLine
+	bes1:7 |
+	s1 |
+	f1:7 |
+	s1 | \myEndLine
+	g1:m7 |
+	c1:7sus4 |
+	f1:7 |
+	s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 132
+	\time 4/4
+	\key f \major
+
+	\partial 4. a'4. |
+	\repeat volta 2 {
+	f'4 r4 f'4 r8 f'8 |
+	r4 f'2-> d'4-. |
+	f'4-. r4 r2 |
+	r2 r8 aes'4. |
+	f'4 r4 f'4 r8 f'8 |
+	r4 f'2-> d'4-. |
+	f'4-. f'4-. r2 |
+	r2 r8 aes'4. |
+	f'4 r4 f'4 r8 f'8 |
+	r4 f'2-> d'4-. |
+	f'4-. f'4-. f'4-. r4 |
+	r1 |
+	}
+}
+{% endif %}

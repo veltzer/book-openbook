@@ -1,0 +1,86 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Sy Clone"
+style = "Jazz"
+composer = "Jack Zucker"
+piece = "Fast Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3f3cb713-81e4-5d35-9581-8d3aa3ed2a82"
+location = "rbk3:295"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 300, printed page 295.
+	- tempo is an editorial practice suggestion; the book says "Solo on blues" at the end.
+	- the book writes "+7#9" chords, written here as 7#5#9.
+	- bar 9 (Db7): the scan has a stray bar line after the dotted/quarter note; the bars were read so that the rhythm adds up (3 beats before and 1 beat after it make one 4/4 bar), so the bar line was ignored.
+	- the first F7 of the turnaround is printed one eighth early (over the last note of bar 2); written here at the start of bar 3.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 9: check the bar line and the rhythm of the tied C flat against the scan once more.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f1:7 |
+	bes1:7 |
+	f2:7 g2:7.9- |
+	c2:7.5+.9+ f2:7.5+.9+ | \myEndLine
+	bes1:7 |
+	s1 |
+	f1:7 |
+	d1:7.5+.9+ | \myEndLine
+	des2.:7 c4:7.5+.9+ |
+	c2:7.5+.9+ f2:7.5+.9+ |
+	f2:7.5+.9+ g2:7.9- |
+	c1:7.5+.9+ | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast Swing" 4 = 200
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	g'8 c'8 f'8 bes'8 c''8 g'8 d''8 ees''8 ~ |
+	ees''4. c''8 f''8 c''8 ges''8 aes''8 ~ |
+	aes''1 ~ |
+	aes''1 |
+	fis''8 g''8 d''8 aes'8 a'8 e'8 b8 bes8 ~ |
+	bes8 f'8 g'8 aes'8 ~ aes'2 |
+	cis''8 d''8 c''8 bes'8 a'8 g'8 f'8 d'8 |
+	ees'8 g'8 c''8 f''8 fis'2 |
+	aes'8-> ees'8 bes'8 ces''8 ~ ces''4 c''8-> g'8 |
+	d''8 ees''8 ~ ees''4 f''8-> c''8 ges''8 aes''8 ~ |
+	aes''1 ~ |
+	aes''1 |
+	}
+}
+{% endif %}

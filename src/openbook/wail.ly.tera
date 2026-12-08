@@ -1,0 +1,92 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Wail"
+style = "Jazz"
+composer = "Bud Powell"
+piece = "Med. Up Bop"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "213de041-4b2d-5dbe-9381-e98884b257e5"
+location = "rbk3:331"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 336, printed page 331.
+	- tempo is an editorial practice suggestion.
+	- the book writes "G+7#9" and "F+7#9", written here as G7#5#9 and F7#5#9; "E o7", "A o7" are written as diminished sevenths.
+	- navigation as printed: segno at the start of bar 10 (the second system of the second section), "Fine" in bar 16, "D.S. al Fine" after the last bar (bar 25).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the E diminished 7 chord in bars 1, 9 and 25 is placed on beat 3; by its position over the staff it could start on the off-beat before it (beat 2.5).
+	- bars 3, 11, 14 and 19: accidentals in the eighth-note runs (flats, naturals carried through the bar) should be rechecked by ear.
+	- bar 13: the last note is D flat (carried from the earlier D flat in the bar, no natural printed).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4. s4. |
+
+	\myMark "A"
+	\startPart
+	ees2:maj7 e:dim7 | f2:m7 fis:m7 | g2:m7.5- c:7 | f2:m7 bes:7 | \myEndLine
+	bes2:m7 ees:7 | aes2:maj7 a:dim7 | g2:m7/bes c:7 | f2:m7 bes:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees2:maj7 e:dim7 | f2:m7 fis:m7 | g2:m7.5- c:7 | f2:m7 bes:7 | \myEndLine
+	bes2:m7 ees:7 | aes2:maj7 a:dim7 | g4:m7/bes c:7 f:m7 bes:7 | ees1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1:7.5+.9+ | s1 | c1:7.11+ | s1 | \myEndLine
+	f1:7.5+.9+ | s1 | bes1:7.11+ | s1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	ees2:maj7 e:dim7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Up Bop" 4 = 200
+	\time 4/4
+	\key ees \major
+
+	\partial 4. bes8 c' d' |
+
+	f'8 d' es' f' g' bes' c'' f'' | r8 f'' es''4 r r8 des''~ | \times 2/3 { des''8 es'' des'' } c'' b' bes' fis' g' bes' | aes'8 e' g' f' r bes r es' |
+	r8 f' r d' es' f' g' bes' | b'8 c'' aes' f' fis' a' d'' bes' | r4 r8 d''16 des'' c''8 aes' g' b' | bes'8 ges' f' aes' g' e' r4 |
+
+	r8 d' es' f' g' bes' c'' f'' | \textMark \markup { \musicglyph "scripts.segno" } r8 f'' es'' b' r f'' r f'' | es''8 bes' r f'' r f'' es'' a'~ | a'8 c''16 d'' es''8 aes' r4 r8 fis'' |
+	g''8 es'' d'' c'' des'' a' bes' des'' | c''8 bes' b' bes' aes' ges' f' es' | g'4 g'2 aes'16 bes' aes' fis' | g'8_\markup{ \bold\tiny {Fine} } es' r4 r2 |
+
+	bes'8 bes' g' f' bes'4 g'8 bes' | g'8 f' bes'4 g'8 bes' g' f' | \times 2/3 { a'8 bes' a' } fis'8 e' a' f' r4 | r1 |
+	aes'8 aes' f' es' aes'4 f'8 aes' | f'8 es' aes'4 f'8 aes' f' es' | \times 2/3 { g'8 aes' g' } e'8 d' g' e' r4 | r2 r8 bes c' d' |
+
+	f'8 d' es' f' g' bes' c'' f''_\markup{ \bold\tiny {D.S. al Fine} } |
+}
+{% endif %}

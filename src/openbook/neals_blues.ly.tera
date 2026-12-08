@@ -1,0 +1,69 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Neal's Blues"
+style = "Jazz"
+composer = "Neal Creque, Bob Fraser"
+piece = "Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8268f145-f0c9-5f8f-b1ba-936e44730a47"
+location = "rbk3:209"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 214, printed page 209.
+	- tempo is an editorial practice suggestion.
+	- bar 4 has a second, lower voice on the scan (quarter rest, eighth rest, E eighth tied to a half note); only the upper voice (whole note C) is written.
+	- bars 11-12 are chord stabs of two or three stacked notes on the scan; only one note per stab is written (see TODO).
+	- the chord "(Gm7)" in bar 11 is printed in parentheses on the scan.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 11-12: the stacked notes could not be read reliably; written here are the top notes C (dotted quarter), G (eighth, a single note), B flat, C (tied) and C (dotted half); the real voicings and the exact top notes are unverified.
+	- bar 4: the lower voice is left out.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c2:7 c2:7/e | f2:7 b2:7 | c2:7 g2:m7 | c2:7 fis2:7 | \myEndLine
+		f2:7 bes2:7 | ees2:7 f2:7 | c2:7 g2:m7 | c1:7 | \myEndLine
+		g1:7 | f1:7 | c2:7 g4:m7 c4:7 | s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Swing" 4 = 160
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		c'''8 c''8 e''8 c'''8 bes''8 g''8 e''8 c''8 | f''8 f'8 a'8 f''8 es''8 c''8 a'8 f'8 | c''4 g'4 bes'8 c''8 d''8 c''8 ~ | c''1 |
+		f'8 g'8 a'8 c''8 bes'8 c''8 d''8 f''8 | es''8 f''8 g''8 bes''8 a''8 g''8 f''8 es''8 | e''4 c''4 bes'8 c''8 d''8 c''8 ~ | c''1 |
+		g'4 b'8 d''8 ~ d''4 \times 2/3 { b'8 a'8 g'8 } | c''4 \times 2/3 { a'8 g'8 f'8 } es'4 g'4 | c'4. g8 bes4 c'4 ~ | c'2. r4 |
+	}
+}
+{% endif %}

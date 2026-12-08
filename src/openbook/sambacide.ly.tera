@@ -1,0 +1,116 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Sambacide"
+style = "Jazz"
+composer = "Bill Dobbins"
+piece = "Afro-Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "883af9b1-9ee9-5a99-b9b9-755ee5cddbb5"
+location = "rbk3:258"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 263, printed page 258.
+	- tempo is an editorial practice suggestion.
+	- the scan is in cut time, with a repeat of the whole tune, a first ending, a second ending marked "solo break" (a measure of rest) and a coda marked by the coda sign at the start of the 25th measure.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measures 5 and 12: the scan prints a barline in the middle of the measure; written as single four-beat measures.
+	- measures 16 and 25: the chord changes inside the measure are read from the symbols' horizontal positions and may be off by half a beat.
+	- measures 25 and the coda: the repeated D sharp in the measure is read as sharp by the accidental rule.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1:7.9+ | s1 | g1:7.9+ | s1 | \myEndLine
+		c1:7.9+ | s1 | b1:maj7 | \myEndLine
+		e1:6.9 | a1:maj7 | d1:6.9 | des1:maj7.11+ | \myEndLine
+		ges1:maj7.11+ | des1:maj7.11+ | ges1:maj7.11+ | c2:m9 bes2:m9 | \myEndLine
+		c2:m9 s8 b4.:m9 | bes2:m9 aes2:m9 | bes2:m9 aes2:m9 | a1:maj7.11+ | \myEndLine
+		g1:maj7.11+ | a1:maj7.11+ | g1:maj7.11+ | a1:maj7.11+ | \myEndLine
+		g1:maj7.11+ | a2.:maj7.11+ ees4:7.9+ |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			ees1:7.9+ | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	a2.:maj7.11+ f4:maj7.11+ | f1:maj7.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Afro-Latin" 4 = 180
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+		d''4. c''8 e''8 fis''4-^ d''8-^ |
+		r8 des''8 c''8 b'8 bes'8 a'8 aes'8 d''8 |
+		bes'1 ~ |
+		bes'2 r8 g'8 b'8 c''8 ~ |
+		c''4. bes'8 d''8 e''4-^ c''8-^ |
+		r8 b'8 bes'8 a'8 aes'8 g'8 fis'8 c''8 |
+		ais'2 ~ ais'8 dis'8 gis'8 ais'8 ~ |
+		ais'2 ~ ais'8 dis'8 fis'8 gis'8 ~ |
+		gis'2 ~ gis'8 cis'8 fis'8 gis'8 ~ |
+		gis'2 a'8 gis'8 b'8 c''8 ~ |
+		c''1 ~ |
+		c''2 bes'8 aes'8 b'8 c''8 ~ |
+		c''1 |
+		r8 f'8 ges'8 aes'8 bes'8 c''8 des''8 ees''8 |
+		f''2 ~ f''8 c''8 ees''8 f''8 ~ |
+		f''2 r8 e''4. |
+		ees''2 ~ ees''8 bes'8 des''8 ees''8 ~ |
+		ees''2 ges''4-^ ges''4-^ |
+		dis''2. cis''4 ~ |
+		cis''8 cis'8 d'8 fis'8 gis'8 a'8 cis''8 fis''8 |
+		dis''2. cis''4 ~ |
+		cis''8 cis'8 d'8 fis'8 gis'8 a'8 cis''8 fis''8 |
+		dis''2. cis''4 ~ |
+		cis''8 cis'8 d'8 fis'8 gis'8 a'8 cis''8 fis''8 |
+		\textMark \markup { \musicglyph "scripts.coda" } dis''4. dis''8-^ r4 dis''4-^ |
+	} \alternative {
+		{
+			r8 dis'8 e'8 fis'8 g'8 a'8 ais'8 cis''8 |
+		}
+		{
+			R1^\markup { solo break } |
+		}
+	}
+
+	\textMark \markup { \musicglyph "scripts.coda" } dis''4.-- dis''8-^ r4 e''4-> ~ |
+	e''1\fermata |
+}
+{% endif %}

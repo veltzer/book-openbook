@@ -1,0 +1,112 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Rosewood"
+style = "Jazz"
+composer = "Woody Shaw"
+piece = "Latin-Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d2e5a95d-b991-5862-bbcf-30a1c58080da"
+location = "rbk3:250"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 255, printed page 250.
+	- tempo is an editorial practice suggestion.
+	- the first two systems and the fifth and sixth systems are written out twice on the scan and are written out twice here.
+	- measures 15 and 16 are slash bars on the scan, written as slash notation.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the last system of the scan ("B pedal", piano chord voicings in two voices) is not transcribed.
+	- the scan prints a barline after three beats in measures 19 and 23, leaving the next measure one beat short; written as single four-beat measures.
+	- chord positions inside measures are read from the symbol's horizontal position on the scan and may be off by a beat.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a2:m7 g2:m7 | a2:m7 g2:m7 | d2:m7 c4:m7 bes4:maj7 | aes1:maj7 | \myEndLine
+	a2:m7 g2:m7 | a2:m7 g2:m7 | d2:m7 c4:m7 bes4:maj7 | aes1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:maj7 | s1 | bes1:m7 | ees2:7 a2:7.11+ | \myEndLine
+	aes1:maj7 | s1 | aes1:maj7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d2:m7 c2:m7 | d2:m7 c2:m7 | f2:m7 ees4 e4:maj7.11+ | s1 | \myEndLine
+	d2:m7 c2:m7 | d2:m7 c2:m7 | f2:m7 ees4 e4:maj7.11+ | s1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	aes2:m7 ges2:m7 | aes4:m7 ges2.:m7 | a2:m7 g2:m7 | a4:m7 g2.:m7 | g1:m7/c | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Latin-Rock" 4 = 130
+	\time 4/4
+	\key c \major
+
+	e''8 d''8 c''8 a'8 a'8 c''8 d''8 e''8 ~ |
+	e''8 d''8 c''8 a'8 a'4 c''8 a'8 |
+	g'4-^ f'2 d'8 c'8 ~ |
+	c'2. r4 |
+	e''8 d''8 c''8 a'8 a'8 c''8 d''8 e''8 ~ |
+	e''8 d''8 c''8 a'8 a'4 c''8 a'8 |
+	g'4-^ f'2 d'8 c'8 ~ |
+	c'2. r4 |
+
+	d'4. f'8 ~ f'2 ~ |
+	f'4. a'16 g'16 f'8 d'8 c'8 bes8 |
+	des'4. f'8 ~ f'8 c''8 aes'8 g'8 ~ |
+	g'2 \times 2/3 { bes'16 c''16 bes'16 } ges'8 ~ ges'8 f'8 |
+	f'1 ~ |
+	f'1 |
+	\improvisationOn
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	\improvisationOff
+
+	a''8 g''8 f''8 d''8 ~ d''8 f''8 g''8 a''8 ~ |
+	a''8 g''8 f''8 d''8 ~ d''4 f''8 d''8 |
+	c''4-^ ees''8 c''8 aes'8 ees'8 bes'4 ~ |
+	bes'2. r4 |
+	a''8 g''8 f''8 d''8 ~ d''8 f''8 g''8 a''8 ~ |
+	a''8 g''8 f''8 d''8 ~ d''4 f''8 d''8 |
+	c''4-^ ees''8 c''8 aes'8 ees'8 bes'4 ~ |
+	bes'2. r4 |
+
+	b'2 a'2 |
+	b'4 a'2. |
+	c''2 bes'2 |
+	c''4 bes'2. |
+	r8 e''16 d''16 c''8 a'8 g'8 f'8 d'8 f'8 |
+}
+{% endif %}

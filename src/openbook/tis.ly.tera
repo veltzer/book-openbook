@@ -1,0 +1,68 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Tis'"
+style = "Jazz"
+composer = "Thad Jones"
+piece = "Swing Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "da661ec9-a579-52b8-86c9-cf87e9474f56"
+location = "rbk3:320"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 325, printed page 320.
+	- tempo is an editorial practice suggestion.
+	- the accent marks printed over some notes are not transcribed.
+	- the page ends with a repeat sign and has no opening repeat sign; it is read as a repeat of the whole 12 bars.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the scan is slightly skewed, so low and high notes were read with extra care; recheck the accidentals (flats in bars 5, 6, 8, 10).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		ees1:7.9+ | s1 | s1 | s1 | \myEndLine
+		aes1:7.9+ | s1 | ees1:7.9+ | s1 | \myEndLine
+		f1:m7 | bes1:7.9+ | ees1:7.9+ | s1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Swing Blues" 4 = 132
+	\time 4/4
+	\key ees \major
+
+	\repeat volta 2 {
+		bes8 d' r es' g' es' a'4~ | a'4 bes'8 g' r2 | bes8 d' r es' g' r a'4~ | a'4 bes'8 es'' r2 |
+		bes8 d' r es' ges' es' a'4~ | a'4 bes'8 ges' r2 | bes8 d' r es' g' es' a'4~ | a'4 bes'8 des'' r4 r8 b' |
+		c''8 b' c'' c'' r aes' g' f' | bes'8 ces'' bes' aes' r4 bes4~ | bes8 d' r es' g' r a'4~ | a'1 |
+	}
+}
+{% endif %}

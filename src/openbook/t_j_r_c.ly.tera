@@ -1,0 +1,124 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "T.J.R.C."
+style = "Jazz"
+composer = "Bill Dobbins"
+piece = "Medium Up Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0732d203-7377-565e-b35a-ed915e27a86a"
+location = "rbk3:296"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 301, printed page 296.
+	- the book prints the subtitle "(Thad Jones Rhythm Changes)"; the form is 32 bars, AABA, written out in full without repeat signs.
+	- tempo is an editorial practice suggestion.
+	- the book writes "+7" chords, written here as 7#5 (and 7#5#9, 7#5b9).
+	- where several chords share a bar, the chord changes are placed at beat 3 (or on each beat in the bars with four chords) from the horizontal position of the labels.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify the exact beat of the Ab7 in bar 5 and of the diminished chord in bar 6 (labels are not aligned with notes).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	aes2:6.9 f2:7.5+ |
+	bes2:m7 ees2:7.5+.9+ |
+	aes2:6.9 f2:7.5+ |
+	bes2:m7 ees2:7.9- | \myEndLine
+	ees2:m7 aes2:7 |
+	des2:6.9 d2:dim7 |
+	c2:m7 f2:7.9+ |
+	bes2:m7 ees2:7.9+ | \myEndLine
+	aes2:6.9 f2:7.5+ |
+	bes2:m7 ees2:7.5+.9+ |
+	aes2:6.9 f2:7.5+ |
+	bes2:m7 ees2:7.9- | \myEndLine
+	ees2:m7 aes2:7 |
+	des2:6.9 d2:dim7 |
+	c4:m7 f4:7 bes4:m7 ees4:7.9- |
+	aes1:6.9 | \myEndLine
+	g1:m7 |
+	c1:7 |
+	c1:m7 |
+	f1:7 | \myEndLine
+	f1:m7 |
+	bes1:7 |
+	bes2:m7 f2:7.9- |
+	bes2:m7 ees2:7 | \myEndLine
+	aes2:6.9 f2:7.5+ |
+	bes2:m7 ees2:7.5+.9+ |
+	aes2:6.9 f2:7.5+ |
+	bes2:m7 ees2:7.9- | \myEndLine
+	ees2:m7 aes2:7 |
+	des2:6.9 d2:dim7 |
+	c4:m7 f4:7.5+.9- bes4:m7 ees4:7.9- |
+	aes1:6.9 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Up Swing" 4 = 180
+	\time 4/4
+	\key aes \major
+
+	aes'2 a'8 f'4 bes'8 |
+	r8 e'8 f'8 b'8 ~ b'2 |
+	r8 c''4. des''8 b'8 c''8 f''8 ~ |
+	f''4 ees''4 c''8 bes'8 r4 |
+	r4 ees''2 c''4 |
+	aes'8 bes'4 aes'8 ~ aes'4 f'8 ees'8 ~ |
+	ees'4. aes'8 ~ aes'4. des''8 |
+	c''8 a'8 bes'8 ees''8 ~ ees''2 |
+	aes'2 a'8 f'4 bes'8 |
+	r8 e'8 f'8 b'8 ~ b'2 |
+	r8 c''4. des''8 b'8 c''8 f''8 ~ |
+	f''4 ees''4 c''8 bes'8 r4 |
+	r4 ees''2 c''4 |
+	aes'8 bes'4 aes'8 ~ aes'4 f''8 ees''8 ~ |
+	ees''4 c''4 aes'8 bes'4 aes'8 |
+	r2 aes'8 bes'8 b'8 c''8 ~ |
+	c''2. d''4 |
+	b'8 c''4 d''8 ~ d''8 b'8 c''8 f''8 ~ |
+	f''2. d''8 c''8 |
+	r2 r8 aes'8 a'8 bes'8 |
+	bes'2. c''4 |
+	a'8 bes'4 c''8 ~ c''8 a'8 bes'8 ees''8 ~ |
+	ees''4. c''8 ~ c''4. bes'8 ~ |
+	bes'4. c''8 r8 ees''4. |
+	aes'2 a'8 f'4 bes'8 |
+	r8 e'8 f'8 b'8 ~ b'2 |
+	r8 c''4. des''8 b'8 c''8 f''8 ~ |
+	f''4 ees''4 c''8 bes'8 r4 |
+	r4 ees''2 c''4 |
+	aes'8 bes'4 aes'8 ~ aes'4 f''8 ees''8 ~ |
+	ees''4 c''4 aes'8 bes'4 aes'8 |
+	r1 |
+	\endBar
+}
+{% endif %}

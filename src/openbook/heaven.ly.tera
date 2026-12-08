@@ -1,0 +1,80 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Heaven"
+style = "Jazz"
+composer = "Duke Ellington"
+piece = "Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0846c831-1d45-5c32-8da3-2a0869945828"
+location = "rbk1:187"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf (and the cleaner second scan), PDF page for index page 200, printed page 187.
+	- tempo is an editorial practice suggestion.
+	- the book writes "G7 alt.", written here as G7#5#9.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- key signature smudged; inferred as B flat major (two flats) from the chords, the final B flat maj7 and the written accidentals. No time signature is written; 4/4 assumed.
+	- measure 13: last note could be B flat or C (head sits on the B line).
+	- measure 15: last chord of the bar looks like B7 without a flat; read as B flat 7 because the melody there is D and F natural.
+	- measure 16: last note is on a ledger line below the staff, read as middle C.
+	- measures 1, 9: chord readings (A maj7 / B flat maj7, F-9 / B flat 9 sus4) are handwriting-dependent.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a4:maj7 bes2.:maj7 | g1:7.5+.9+ | c1:7.11+ | f1:7.5+ | \myEndLine
+	a4:maj7 bes2.:maj7 | g1:7.5+.9+ | c1:7.11+ | f1:7.5+ | \myEndLine
+	f2:m9 bes2:9sus4 | ees1:maj7 | e2:m7.5- a2:7.9- | d2:m7 c4:m7.5- f4:7 | \myEndLine
+	a4:maj7 bes2.:maj7 | g1:7.5+.9+ | c2:7 c4:m7 bes4:7 | bes1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Ballad" 4 = 60
+	\time 4/4
+	\key bes \major
+
+	gis'4 a'2 c''4 |
+	des'1 |
+	a'4 fis'2 g'4 |
+	cis''1 |
+	gis'4 a'2 c''4 |
+	des'1 |
+	a'4 fis'2 g'4 |
+	cis''2. d''8 c''8 |
+	c''2 ~ c''8 bes'8 g'8 f'8 |
+	g'1 |
+	c''2 ~ c''8 bes'8 g'8 f'8 |
+	g'2 ges'8 ges'8 g'4 |
+	gis'4 a'2 bes'4 |
+	b'2. g'4 |
+	cis''8 d''8 a'8 bes'8 fis'8 g'8 d'8 f'8 |
+	c'1 |
+}
+{% endif %}

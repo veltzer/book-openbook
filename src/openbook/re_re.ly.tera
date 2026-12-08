@@ -1,0 +1,98 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Re-Re"
+style = "Jazz"
+composer = "Bob Mintzer"
+piece = "Med. Up Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "67edb406-0807-5649-a281-0abb98a5dcb1"
+location = "rbk3:247"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 252, printed page 247.
+	- tempo is an editorial practice suggestion.
+	- the book writes "Back Home in Indiana" changes under the title.
+	- the slanted line from the half note in measure 24 to the next note is written as a glissando.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 29: the F+7 chord is placed on beat 3, the scan puts it between beats 2 and 3.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	aes1:maj7 | f1:7.5+ | bes1:7.11+ | s1 | \myEndLine
+	bes1:m7 | ees1:7 | aes1:maj7 | \myEndLine
+	ees2:m7 aes2:7 | des1:maj7 | des2:m7 ges2:7 | aes1:maj7 | \myEndLine
+	f1:7.9- | bes1:7.11+ | s1 | \myEndLine
+	bes1:m7 | ees1:7 | aes1:maj7 | f1:7.5+ | \myEndLine
+	bes1:7.11+ | s1 | g1:m7.5- | c1:7.5+ | \myEndLine
+	f1:m7 | c1:7.5+ | f1:m7 | c1:7.5+ | \myEndLine
+	f1:m7 | aes1:dim7 | c2:m7 f2:7.5+ | \myEndLine
+	bes1:m7 | ees2:7 s2 | aes1:maj7 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Up Swing" 4 = 160
+	\time 4/4
+	\key aes \major
+
+	g'4 c''4 f'2 |
+	r8 fis'8 a'8 b'8 des''8 ees''8 f''8 aes''8 |
+	g''4. aes'8 e''2 ~ |
+	e''2. r4 |
+	r4 r8 a'8 d''8 e''8 fis''8 f''8 |
+	des''8 aes'8 r4 b'8 g'8 e'8 des'8 |
+	c'8 f'8 bes'8 ees''8 g'2 |
+	r2 e''8 d''8 b'8 a'8 |
+	aes'8 ees''8 r4 r4 e'8 c''8 |
+	r2 bes'8 aes''8 r4 |
+	r2 r8 f'8 bes'8 ees''8 |
+	g''8 c'''8 f''8 bes''8 g''8 c''8 d''8 g''8 |
+	e''4. aes'8 ~ aes'2 |
+	d''8 g''8 e''8 aes'8 ~ aes'4 g'8 f'8 ~ |
+	f'1 |
+	r8 e'8 fis'8 a'8 b'8 aes'8 r4 |
+	r8 g'4 c''8 f'2 |
+	r8 aes'8 a'8 b'8 des''8 ees''8 f''8 g''8 |
+	d''4 e''8 aes'4 ~ aes'8 d''4 ~ |
+	d''2. r4 |
+	r8 a'8 bes'8 c''8 des''8 e''8 r8 aes''8 |
+	b''8 aes''8 bes''4 r8 ges''8 ees''4 |
+	r8 g''8 c''8 f''8 bes'8 ees''8 r4 |
+	des''4 a'8 e'8 ges'2 \glissando |
+	d'2. r4 |
+	e'8 bes'8 ees''8 ges''8 ~ ges''4. g''8 |
+	d''2. r4 |
+	r8 bes'8 b'8 d''8 f''8 g''8 bes''8 aes''8 |
+	d''8 e''8 ees''4 ~ ees''8 des''8 a'8 e'8 |
+	f'8 c''8 r4 d'8 g'8 a'8 b'8 |
+	\times 2/3 { bes'4 c'4 aes'4 ~ } aes'2 ~ |
+	aes'1 |
+}
+{% endif %}

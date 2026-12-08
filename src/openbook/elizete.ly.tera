@@ -1,0 +1,105 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Elizete"
+style = "Jazz"
+composer = "Clare Fisher"
+piece = "Bossa"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d870d705-bf7d-5ace-9c51-053af399168f"
+location = "rbk1:136"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf (and the cleaner second scan The Real Book of Jazz Volume I.pdf), PDF page 144, printed page 136.
+	- tempo is an editorial practice suggestion.
+	- the book writes "E7 alt.", written here as E7#5#9.
+	- form: bars 1-8, then an eight-bar first ending with a repeat back to the top, then a different eight-bar second ending.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 1 and 2: the quarter note before the tied pickup (b') could also be c''; read as b' from the stepwise line.
+	- chord in bar 3 of the first line could be read as D-7/F; the 7 of the maj7 chords is handwritten and could be a 9.
+	- bar 14 of the first ending: the second eighth was read as C#4 (sharp sign, natural sign on the later c'').
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		a1:m | a1:m/g | d1:m7/f | e1:7.5+.9+ | \myEndLine
+		ees1:maj7 | d2:m7 g2:7 | c1:maj7 | c1:7 | \myEndLine
+	} \alternative {
+	{
+		b1:m7.5- | e1:7.9- | e1:m7.5- | a1:7.9- | \myEndLine
+		a1:m7.5- | d1:7 | b1:m7.5- | e1:7.9- | \myEndLineVoltaNotLast
+	}
+	{
+		b1:m7.5- | e1:7.9- | a1:m7 | d1:7 | \myEndLine
+		des1:maj7 | g1:7.9- | c1:maj7 | b2:m7.5- e2:7.9- | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bossa" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		r4. e'8 a'8 b'4 c''8 ~ |
+		c''8 b'4 a'8 c''4 e'4 |
+		d'1 ~ |
+		d'1 |
+		r4. d'8 g'8 a'4 b'8 ~ |
+		b'8 a'4 g'8 b'4 g'4 |
+		a'1 ~ |
+		a'2 g'2 |
+	} \alternative {
+	{
+		e'1 ~ |
+		e'2 gis'4. f'8 |
+		e'1 ~ |
+		e'4. bes'8 a'4 e'4 |
+		es'1 |
+		r8 d'8 cis'8 d'8 c''4. b'8 |
+		b'1 ~ |
+		b'1 |
+	}
+	{
+		e'8 f'4 gis'8 b'4 d''8 e''8 ~ |
+		e''2. d''4 |
+		b'8 d''4 c''8 ~ c''4 b'4 ~ |
+		b'2. r8 des'8 ~ |
+		des'8 es'4 f'4 aes'4 g'8 ~ |
+		g'8 aes'4 b'8 d''4 b'8 c''8 ~ |
+		c''1 |
+		r1 |
+	}
+	}
+}
+{% endif %}

@@ -1,0 +1,164 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Thyme's Time"
+style = "Jazz"
+composer = "Dean Newton"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9814f5f1-969d-5cfe-8b32-b98fa670f6b4"
+location = "rbk3:312"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book pages: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF pages 317-318, printed pages 312-313.
+	- tempo is an editorial practice suggestion.
+	- the scan has no rehearsal letters; sections A to C are editorial. The 2nd ending is one bar; the head then continues with the rest of the form and a restatement of the opening, marked To Coda on the last bar, followed by the coda, then the solo changes (12 bars of slashes, in 4/4) and D.C. al Coda. The intro is a vamp played on D.C.
+	- the book writes "F+7" and "E°7", written here as F7#5 and E dim7.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 4 of the second page-1 line and its restatement: the last two notes are printed D-flat and C-flat, read as such.
+	- the second-ending bar 2 chord split (F#m7b5, F7sus, F7) and the Em7/A7 and Dm7/G7b9 splits of the restatement are placed by symbol position and could be off by one beat.
+	- coda bar 2: the tie between the quarter A-flat and the eighth A-flat printed in the intro is not printed here, written as seen.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	bes2.:maj7 | aes2.:maj7 | ges2.:maj7 | f2.:7.5+ | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	bes2.:maj7 | a2:m7 d4:7 | g2:m7 ges4:m7 | f2:m7 bes4:7.9- | \myEndLine
+	ees2.:7.11+ | cis2.:dim7 | d2.:m7 | g2.:7 | \myEndLine
+	e2.:7 | a2.:7 | d2.:7 | g2.:7 | \myEndLine
+	c2.:7 | f2.:7 |
+	} \alternative {
+	{
+	bes2.:maj7 | c2:m7 f4:7.9- | \myEndLineVoltaNotLast
+	}
+	{
+	bes2.:maj7 | \myEndLineVoltaLast
+	}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	fis4.:m7.5- f4:7sus4 f8:7 | b4.:m7 e4.:m7 | a2.:7.9- | \myEndLine
+	cis4.:m7.5- fis4.:7 | b4.:m7.5- b4.:7 | c2.:maj7 | c2.:6.9 | \myEndLine
+	c2.:m7 | f2.:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes2.:maj7 | a2:m7 d4:7 | g2:m7 ges4:m7 | f2:m7 bes4:7.9- | \myEndLine
+	ees2.:7.11+ | cis2.:dim7 | d2.:m7 | g2.:7 | \myEndLine
+	e2:m7 a4:7 | d2:m7 g4:7.9- | c4.:m7 f4.:7 | bes2.:6.9 | \myEndLine
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	ges2.:maj7.11+ | e2.:maj7.11+ | d2.:maj7.11+ | des2.:maj7 | \myEndLine
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	\repeat volta 2 {
+	bes1:maj7 | a2:m7 d2:7 | g2:m7 ges2:m7 | f2:m7 bes2:7 | \myEndLine
+	ees1:7 | e1:dim7 | bes1/f | g1:7 | \myEndLine
+	e2:m7 a2:7 | d2:m7 g2:7 | c2:m7 f2:7 | bes2:maj7 f2:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Swing" 4 = 150
+	\time 3/4
+	\key bes \major
+
+	c''4.^\markup { \tiny "(Vamp on D.C.)" } bes'8 ~ bes'8 c''8 |
+	bes'4 aes'4 ~ aes'8 bes'8 |
+	aes'4 ges'4. aes'8 |
+	f'2. |
+	\repeat volta 2 {
+	d'8 f'8 r4 g'8 f'8 |
+	e'8 g'8 r4 fis'8 a'8 |
+	g'8 bes'8 r8 c''8 a'8 b'8 |
+	bes'8 aes'8 g'8 aes'8 des''8 ces''8 |
+	a'8 bes'8 a'8 bes'8 g'8 es'8 |
+	a'8 bes'8 a'8 bes'8 g'8 e'8 |
+	f'2 \times 2/3 { d'8 e'8 f'8 } |
+	aes'4 fis'8 g'8 ~ g'8 f'8 |
+	e'4 d''4 r8 bes'8 |
+	a'8 b'4 c''4 cis''8 |
+	fis'8 c''8 r4 r8 ais'8 |
+	b'8 a'4 f'4 es'8 |
+	e'8 bes'8 r4 a'8 gis'8 |
+	a'4 bes'8 c''8 c''8 e''8 |
+	} \alternative {
+	{
+	d''8 a'8 c''8 g'8 bes'8 f'8 |
+	a'8 es'4 ges'8 ~ ges'8 f'8 |
+	}
+	{
+	d''8 a'8 c''8 g'8 bes'8 f'8 |
+	}
+	}
+	c''8 a'4 bes'8 ~ bes'8 c''8 |
+	d''4. d''4. |
+	cis''4. cis''8 d''8 e''8 |
+	e''4. e''4. |
+	d''4. dis''4. |
+	e''2. |
+	d''8 a'8 e'8 fis'8 g'8 d''8 |
+	es''4. bes'4. |
+	a'4 g'4 es'4 |
+	d'8 f'8 r4 g'8 f'8 |
+	e'8 g'8 r4 fis'8 a'8 |
+	g'8 bes'8 r8 c''8 a'8 b'8 |
+	bes'8 aes'8 g'8 aes'8 des''8 ces''8 |
+	a'8 bes'8 a'8 bes'8 g'8 es'8 |
+	a'8 bes'8 a'8 bes'8 g'8 e'8 |
+	f'2 \times 2/3 { d'8 e'8 f'8 } |
+	aes'4 fis'8 g'8 ~ g'8 f'8 |
+	e'4. f'8 g'8 a'8 |
+	f'4. g'8 aes'8 bes'8 |
+	g'4. a'4. |
+	\textMark \markup { \musicglyph "scripts.coda" } c''4 bes'2 |
+	\textMark \markup { \musicglyph "scripts.coda" } c''4. bes'8 ~ bes'8 c''8 |
+	bes'4 aes'4 aes'8 bes'8 |
+	aes'4 ges'4 a'4 |
+	aes'2. |
+	\time 4/4
+	\repeat volta 2 {
+	R1*11 |
+	R1^"D.C. al Coda" |
+	}
+	\endBar
+}
+{% endif %}

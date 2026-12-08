@@ -1,0 +1,105 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Something From Everyone"
+style = "Jazz"
+composer = "Paul Ferguson"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5cafaf7b-85d9-5a24-b098-7453d5a9a9bc"
+location = "rbk3:273"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 278, printed page 273.
+	- tempo is an editorial practice suggestion; the page has no tempo or style marking (only the word INTRO).
+	- 8 bar intro, then a 32 bar form (four 8-bar sections, double bars on the page) with a repeat sign at the end; the last bar is slashes (solo bar), written here as a rest.
+	- intro bar 4 is a quarter-note quadruplet (marked 4 on the page), written as a 3/4 tuplet.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- repeat bars: the page puts the repeat start sign in the middle of the second intro system, i.e. before the first bar of the 32 bar form.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	g2.:9sus4/f | aes4.:9sus4/f ges4.:9sus4/f | g2.:9sus4/f | b2./f | \myEndLine
+	g2.:9sus4/f | aes4.:9sus4/f ges4.:9sus4/f | g4.:9sus4/f aes4.:9sus4/f | d4.:m7/f e4.:7.5+.9+ | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+	\myMark "A"
+	\startPart
+	ees2.:7.5+.9+ | g4./aes aes4.:6.9 | d2.:7.5+.9+ | fis4./g g4.:maj7 | \myEndLine
+	cis2.:7.5+.9+ | f4./fis fis4.:m11 | ees2.:m11 | aes2.:7.5+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g2.:7.5+.9+ | g4.:9/c c4.:7.9+ | fis2.:7.5+.9+ | fis4.:9/b b4.:7.9+ | \myEndLine
+	f2.:7.5+.9+ | f4.:9/b bes4.:7.9+ | a2.:maj7 | aes2.:7.5+.9+ | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	des2.:6.9 | c4.:9/b b4.:13 | e2.:6.9 | aes4.:13/g g4.:13 | \myEndLine
+	c2.:6.9 | g4.:7/fis fis4.:7.5+.9+ | b2.:maj7 | bes2.:7.5+.9+ | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	a2.:13.11+ | g4./aes aes4.:6.9 | d2.:7.5+.9+ | g4.:7.11+ c4.:9 | \myEndLine
+	f2.:9sus4 | f2.:7.9+ | d2.:m7/f | e2.:7 | \myEndLine
+	\endPart
+
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Waltz" 4 = 140
+	\time 3/4
+	\key c \major
+
+	a'2. | bes'4. aes'4. | a'2. | \times 3/4 { es'4 f'4 ges'4 aes'4 } | a'2. |
+	b'4. aes'4. | a'4. bes'4. | c''4. d''4. |
+
+	\repeat volta 2 {
+		ees''2~ ees''8 des''8 |
+		d'4. es'4. | d''2~ d''8 c''8 | cis'4. d'4. | cis''2~ cis''8 b'8 | c'4. cis'8~ \times 2/3 { cis'8 b'8 a'8 } | aes'2.~ |
+		aes'2 r8 bes'8 |
+
+		ees''2~ ees''8 des''8 | d'4. es'4. | d''2~ d''8 c''8 | cis'4. d'4. |
+		cis''2~ cis''8 b'8 | c'4. cis'8~ \times 2/3 { cis'8 e'8 fis'8 } | gis'2.~ | gis'2 r8 a'8 |
+
+		bes'2~ bes'8 aes'8 |
+		c''4. cis''4. | fis'2~ fis'8 e'8 | dis''4. e''4. | a'2~ a'8 g'8 | f''4. fis''4. |
+		ais'2.~ | ais'2 r8 bes'8 |
+
+		ees''2~ ees''8 des''8 | d'4. es'4. | d''2~ d''8 c''8 |
+		cis'4. d'4. | g'2. | gis'2. | a'2. | r2. |
+	}
+}
+{% endif %}

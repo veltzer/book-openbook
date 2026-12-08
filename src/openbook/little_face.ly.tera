@@ -1,0 +1,171 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Little Face"
+style = "Jazz"
+composer = "Ernie Krivda"
+piece = "Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4dfd137f-df0a-554f-ac2a-cfdd6e044fc7"
+location = "rbk3:172"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book pages: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF pages 177 and 178 (the tune continues as "Little Face (P. 2)"), printed pages 172 and 173.
+	- tempo is an editorial practice suggestion.
+	- the scan has no rehearsal letters and the second page restates the first with variations, so the whole tune is written as one section; the repeat sign at the end of page 2 sends the player back to the top, and the coda sign after the measure with the tied B and G flat leads to the final Eb major 7 with the fermata.
+	- the book writes "G+7#9", "D+7#9", "Bb+7#9" and "C+7#9", written here as G7#5#9, D7#5#9, Bb7#5#9 and C7#5#9; "C+7" is written C aug 7.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 32 (E7#11): the dotted F sharp is tied from the half note before it; the printed bar line around the long tie is hard to see.
+	- measure 51 (second page, G minor 7 flat 5): the note value of the B flat (quarter) and the last D flat (carried flat) are read from a smudged print.
+	- chord change inside measure 16 and 48: C7 for one and a half beats, then C7/Bb, from the horizontal position of the symbol.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	ees2.:maj7 | des2.:7 | d2.:m7.5- | g2.:7.5+.9+ | \myEndLine
+	c2.:m7 | f2.:7 | bes2.:m7 | ees2.:7 | \myEndLine
+	aes2.:maj7 | s2. | a2.:m7.5- | d2.:7.5+.9+ | \myEndLine
+	g2.:m7 | aes2.:7 | des2.:7 | c4.:7 c4.:7/bes | \myEndLine
+	a2.:m7.5- | d2.:7.5+.9+ | g2.:maj7 | s2. | \myEndLine
+	g2.:m7.5-/c | ges2.:7.11+ | f2.:maj7 | s2. | \myEndLine
+	d2.:m7.5- | g2.:7.9- | c2.:m7 | f2.:7 | \myEndLine
+	f2.:m7/bes | bes2.:7 | b2.:7 | e2.:7.11+ | \myEndLine
+	ees2.:maj7 | des2.:7 | d2.:m7.5- | g2.:7.5+.9+ | \myEndLine
+	c2.:m7 | f2.:7 | bes2.:m7 | ees2.:7 | aes2.:maj7 | \myEndLine
+	s2. | a2.:m7.5- | d2.:7.5+.9+ | \myEndLine
+	g2.:m7 | aes2.:7 | des2.:7 | c4.:7 c4.:7/bes | \myEndLine
+	a2.:m7.5- | d2.:7.5+.9+ | g2.:m7.5- | c2.:aug7 | \myEndLine
+	f2.:m7.5- | bes2.:7.5+.9+ | ees2.:maj7 | c2.:7.5+.9+ | \myEndLine
+	aes2.:maj7 | a2.:m7.5- | f2.:m7/bes | bes2.:7.9- | \myEndLine
+	ees2.:maj7 | aes2.:7.11+ | ees2.:maj7 | aes2.:7.11+ | \myEndLine
+	g2.:m7 | c2.:aug7 | f2.:m7 | bes2.:7.9- | \myEndLine
+	} \alternative {
+	{
+	ees2.:maj7 |
+	des2.:7 |
+	b2.:7.11+ |
+	bes2.:7 | \myEndLineVoltaNotLast
+	}
+	{
+	ees2.:maj7 | \myEndLineVoltaLast
+	}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Ballad" 4 = 60
+	\time 3/4
+	\key ees \major
+
+	\partial 4 bes8 bes'8 |
+	\repeat volta 2 {
+	g'2.~ |
+	g'2 f'8 g'8 |
+	bes'2 \times 2/3 { as'8 bes'8 as'8 } |
+	g'2~ g'8 d'8 |
+	f'8 es'8~ es'2~ |
+	es'2 d'8 es'8 |
+	f'2 es'4 |
+	g'2~ g'8 es'8 |
+	c'2.~ |
+	c'2 r8 b8 |
+	\times 3/4 { c'4 d'4 es'4 d'4 } |
+	f'4. es'8 d'8 c'8 |
+	bes4. c'4. |
+	es'4. bes'4. |
+	g'2.~ |
+	g'4. g'8 c''8 d''8 |
+	es''2 d''8 es''8 |
+	d''2 c''4 |
+	b'2.~ |
+	b'2 fis'8 g'8 |
+	des''2 c''8 des''8 |
+	c''4. bes'4. |
+	a'2.~ |
+	a'2. |
+	\times 3/4 { bes'4 g'4 as'4 bes'4 } |
+	as'4. g'4. |
+	d'8 es'8~ es'8 g'4 bes'8 |
+	d''2~ d''8 c''8 |
+	bes'4. c''8 d''8 es''8 |
+	g'4. f'4. |
+	b'8 cis''8 fis'2~ |
+	fis'4. r8 c'8 bes'8 |
+	g'2.~ |
+	g'2 f'8 g'8 |
+	bes'2 \times 2/3 { as'8 bes'8 as'8 } |
+	g'2~ g'8 d'8 |
+	f'8 es'8~ es'2~ |
+	es'2 d'8 es'8 |
+	f'2 es'4 |
+	g'2~ g'8 es'8 |
+	c'2.~ |
+	c'2 r8 b8 |
+	\times 3/4 { c'4 d'4 es'4 d'4 } |
+	f'4. es'8 d'8 c'8 |
+	bes4. c'4. |
+	es'4. bes'4. |
+	g'2.~ |
+	g'4. g'8 c''8 d''8 |
+	es''2 d''8 es''8 |
+	d''2 c''4 |
+	des''8 f'8~ f'8 bes'4 des''8 |
+	c''2. |
+	bes'4. as'8 bes'8 b'8 |
+	\times 3/4 { des''4 ces''4 bes'4 as'4 } |
+	g'4. bes'4. |
+	es''2 f''4 |
+	\times 3/4 { g''4 es''4 c''4 d''4 } |
+	\times 3/4 { es''4 c''4 g'4 as'4 } |
+	bes'4. as'4. |
+	b'4. cis''4. |
+	d''2.~ |
+	d''4 f''4. es''8 |
+	d''2.~ |
+	d''4 f''4. es''8 |
+	d''4. bes'4. |
+	c''2 as'4 |
+	\times 3/4 { bes'4 as'4 g'4 as'4 } |
+	b'2~ b'8 ges'8^\markup { \musicglyph "scripts.coda" } |
+	} \alternative {
+	{
+	f'2.~ |
+	f'2.~ |
+	f'2.~ |
+	f'2. |
+	}
+	{
+	\textMark \markup { \musicglyph "scripts.coda" }
+	f'2.\fermata |
+	}
+	}
+}
+{% endif %}

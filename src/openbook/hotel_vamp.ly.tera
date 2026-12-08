@@ -1,0 +1,274 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Hotel Vamp"
+style = "Jazz"
+composer = "Steve Swallow"
+piece = "Even 8ths"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e3769304-8168-547c-9def-e2957f2a6ce3"
+location = "rbk1:197"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 210 (cross-checked against The Real Book of Jazz Volume I.pdf), printed page 197.
+	- tempo is an editorial practice suggestion.
+	- the book writes "F alt." etc., written here as F7#5#9; "lyd." chords are written as maj7#11.
+	- the melody is a sustained whole note per bar (tied across barlines in the scan); ties between different pitches (for example D flat to D) are left out.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- repeat signs: read as repeats at the end of the first and second 24-bar sections; the start of the second section is a plain double bar in the scan.
+	- section 3, measure 3: the head looks like C in the cleaner scan but D in the other scan; written as D.
+	- the stray sharp-like mark after the clef was read as smudge; no key signature, 4/4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	aes1 |
+	b1:maj7.11+ |
+	d1:maj7.11+ |
+	f1:7.5+.9+ | \myEndLine
+	des1:maj7.11+ |
+	e1:7.5+.9+ |
+	g1 |
+	bes1:maj7.11+ | \myEndLine
+	a1:maj7.11+ |
+	c1:maj7.11+ |
+	ees1:7.5+.9+ |
+	ges1 | \myEndLine
+	b1:maj7.11+ |
+	d1:7.5+.9+ |
+	f1 |
+	aes1:maj7.11+ | \myEndLine
+	g1:maj7.11+ |
+	bes1:maj7.11+ |
+	des1:7.5+.9+ |
+	e1 | \myEndLine
+	c1:7.5+.9+ |
+	ees1 |
+	ges1:maj7.11+ |
+	a1:maj7.11+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+	aes1 |
+	b1:maj7.11+ |
+	d1:maj7.11+ |
+	f1:7.5+.9+ | \myEndLine
+	e1:7.5+.9+ |
+	g1 |
+	bes1:maj7.11+ |
+	des1:maj7.11+ | \myEndLine
+	c1:maj7.11+ |
+	ees1:7.5+.9+ |
+	ges1 |
+	a1:maj7.11+ | \myEndLine
+	aes1:maj7.11+ |
+	b1:maj7.11+ |
+	d1:7.5+.9+ |
+	f1 | \myEndLine
+	e1 |
+	g1:maj7.11+ |
+	bes1:maj7.11+ |
+	des1:7.5+.9+ | \myEndLine
+	c1:7.5+.9+ |
+	ees1 |
+	ges1:maj7.11+ |
+	a1:maj7.11+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	aes1 |
+	b1:maj7.11+ |
+	d1:maj7.11+ |
+	f1:7.5+.9+ | \myEndLine
+	bes1:maj7.11+ |
+	des1:maj7.11+ |
+	e1:7.5+.9+ |
+	g1 | \myEndLine
+	c1:maj7.11+ |
+	ees1:7.5+.9+ |
+	ges1 |
+	a1:maj7.11+ | \myEndLine
+	d1:7.5+.9+ |
+	f1 |
+	aes1:maj7.11+ |
+	b1:maj7.11+ | \myEndLine
+	e1 |
+	g1:maj7.11+ |
+	bes1:maj7.11+ |
+	des1:7.5+.9+ | \myEndLine
+	ges1:maj7.11+ |
+	a1:maj7.11+ |
+	c1:7.5+.9+ |
+	ees1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	aes1 |
+	b1:maj7.11+ |
+	d1:maj7.11+ |
+	f1:7.5+.9+ | \myEndLine
+	des1:maj7.11+ |
+	e1:7.5+.9+ |
+	g1 |
+	bes1:maj7.11+ | \myEndLine
+	ges1 |
+	a1:maj7.11+ |
+	c1:maj7.11+ |
+	ees1:7.5+.9+ | \myEndLine
+	b1:maj7.11+ |
+	d1:7.5+.9+ |
+	f1 |
+	aes1:maj7.11+ | \myEndLine
+	e1 |
+	g1:maj7.11+ |
+	bes1:maj7.11+ |
+	des1:7.5+.9+ | \myEndLine
+	a1:maj7.11+ |
+	c1:7.5+.9+ |
+	ees1 |
+	ges1:maj7.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderato" 4 = 100
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	des'1 |
+	d'1 ~ |
+	d'1 ~ |
+	d'1 |
+	c'1 ~ |
+	c'1 ~ |
+	c'1 ~ |
+	c'1 |
+	b1 ~ |
+	b1 ~ |
+	b1 ~ |
+	b1 |
+	bes1 |
+	b1 ~ |
+	b1 ~ |
+	b1 |
+	a1 ~ |
+	a1 ~ |
+	a1 ~ |
+	a1 |
+	aes1 |
+	a1 ~ |
+	a1 ~ |
+	a1 |
+	}
+
+	\repeat volta 2 {
+	des'1 |
+	d'1 ~ |
+	d'1 ~ |
+	d'1 |
+	c'1 ~ |
+	c'1 ~ |
+	c'1 ~ |
+	c'1 |
+	b1 ~ |
+	b1 ~ |
+	b1 ~ |
+	b1 |
+	bes1 |
+	b1 ~ |
+	b1 ~ |
+	b1 |
+	a1 ~ |
+	a1 ~ |
+	a1 ~ |
+	a1 |
+	aes1 |
+	a1 ~ |
+	a1 ~ |
+	a1 |
+	}
+
+	des'1 |
+	d'1 ~ |
+	d'1 ~ |
+	d'1 |
+	c'1 ~ |
+	c'1 ~ |
+	c'1 ~ |
+	c'1 |
+	b1 ~ |
+	b1 ~ |
+	b1 ~ |
+	b1 |
+	bes1 |
+	b1 ~ |
+	b1 ~ |
+	b1 |
+	a1 ~ |
+	a1 ~ |
+	a1 ~ |
+	a1 |
+	aes1 |
+	a1 ~ |
+	a1 ~ |
+	a1 |
+
+	des'1 |
+	d'1 ~ |
+	d'1 ~ |
+	d'1 |
+	c'1 ~ |
+	c'1 ~ |
+	c'1 ~ |
+	c'1 |
+	b1 ~ |
+	b1 ~ |
+	b1 ~ |
+	b1 |
+	bes1 |
+	b1 ~ |
+	b1 ~ |
+	b1 |
+	a1 ~ |
+	a1 ~ |
+	a1 ~ |
+	a1 |
+	aes1 |
+	a1 ~ |
+	a1 ~ |
+	a1 |
+}
+{% endif %}

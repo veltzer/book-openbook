@@ -1,0 +1,102 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Hassan's Dream"
+style = "Jazz"
+composer = "Benny Golson"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "db86ca21-bf66-5e0e-bf15-c93a9018dc8f"
+location = "rbk1:185"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf (and the cleaner second scan), PDF page for index page 198, printed page 185.
+	- tempo is an editorial practice suggestion.
+	- bars 7-8 of the scan hold a second, lower voice (stems down, on ledger lines below the staff); only the upper melody line is transcribed here.
+	- the pickup note before the repeat sign is also the last note of the first ending.
+	- the chord symbols C and D with a small circle are read as diminished seventh chords (they fit the written A natural and C flat).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- key signature smudged on the first system; read as five flats (B flat minor).
+	- measure 8: the last two eighths are F and a flat-signed note on the same line (read as F flat); a curved line after them may be a tie into the F of measure 9 (not written here).
+	- measure 5 chord could be E flat minor 9 or 7; measure 6 chord read as C7 flat 9 then F7; measure 8 chord read as B flat minor 7; first ending bar chords read as C7 F7.
+	- measure 10 chord written F7(b13) (b9): read as two chords of two beats each.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		bes1:m | c:dim7 | bes:m | d:dim7 | \myEndLine
+		ees:m9 | c2:7.9- f:7 | bes1:m | bes:m7 | \myEndLine
+		ges1:7 | f2:7.13- f2:7.9- | bes2:m des2:7 | \myEndLine
+		\endPart
+	} \alternative {
+		{
+			\startPart
+			c2:7 f:7 | \myEndLineVoltaNotLast
+			\endPart
+		}
+		{
+			\startPart
+			bes1:m | \myEndLineVoltaLast
+			\endPart
+		}
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key bes \minor
+
+	\partial 4 bes4 |
+
+	\repeat volta 2 {
+		f'1 |
+		r4 ges'8 a'8 r8 ges'8 f'8 es'8 |
+		f'1 |
+		r4 as'8 ces''8 r8 as'8 ges'8 f'8 |
+		ges'2 ~ ges'8 f'8 ges'8 bes'8 |
+		des''2 c''2 |
+		f'1 ~ |
+		f'2 r8 bes'8 f'8 fes'8 |
+		f'2. bes'4 |
+		des''2 des''2 |
+		bes'1 ~ |
+	} \alternative {
+		{
+			bes'2. bes4 |
+		}
+		{
+			bes'2. r4 |
+		}
+	}
+}
+{% endif %}

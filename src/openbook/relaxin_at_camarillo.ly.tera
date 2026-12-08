@@ -1,0 +1,73 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Relaxin' At Camarillo"
+style = "Jazz"
+composer = "Charlie Parker"
+piece = "Bop Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "973bb554-da97-5ccf-995a-86ad55c4524c"
+location = "rbk3:249"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 254, printed page 249.
+	- tempo is an editorial practice suggestion.
+	- the index spells the title "Carmarillo", the page prints "Camarillo".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 4: the scan has a barline after the first two eighth notes, leaving that measure short; written here as one four-beat measure.
+	- measure 4: first note could be D or E (read as D); the B in the second triplet has no flat printed but follows a B-flat in the same measure, read as B-flat. Same for the E in measure 6.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:7 | s1 | s1 | \myEndLine
+	c1:7 | f1:7 | s1 | \myEndLine
+	c1:7 | a1:7 | d1:m7 | \myEndLine
+	g1:7 | e2:m7 a2:7.5+ | d2:m7 g2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bop Blues" 4 = 180
+	\time 4/4
+	\key c \major
+
+	r8 g'4 c''8 ~ c''8 e''8 f''8 c''8 |
+	e''8 c''8 f''4 ~ f''8 e''8 r8 c''8 |
+	f''8 c''8 r8 e''8 r8 c''8 r8 g''8 |
+	d''8 a'8 bes'8 c''8 \times 2/3 { des''8 ees''8 c''8 ~ } \times 2/3 { c''8 bes'8 c''8 } |
+	a'8 r8 r8 c''8 g''8 f''8 d''8 c''8 |
+	ees''8 f'8 a'8 ees''8 d''8 c''8 d''8 c''8 |
+	e''8 c''8 f''8 g''8 r4 d''8 g'8 |
+	g''8 cis''8 r8 a'8 \times 2/3 { aes'8 c''8 e''8 } a''8 e''8 |
+	g''8 a'8 r8 e''8 r8 d''8 c''8 a'8 |
+	d''8 e''8 f''8 g''8 e''4 c''8 fis''8 ~ |
+	fis''8 c''8 f''4 ~ f''8 ees''4 c''8 |
+	e''8 g''8 g''8 g''8 r2 |
+}
+{% endif %}

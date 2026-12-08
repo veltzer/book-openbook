@@ -1,0 +1,111 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Mandala"
+style = "Jazz"
+composer = "Bill Dobbins"
+piece = "Bossa Nova"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f52a1af2-2e51-57e4-9030-2970bd8499e8"
+location = "rbk3:188"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 193, printed page 188.
+	- tempo is an editorial practice suggestion.
+	- the tune is in 3/2 with an eighth note pickup, one 2/2 bar (alla breve sign) and one 4/4 bar of a whole note in the middle; all of this is as printed.
+	- the page prints the first three bars again after the middle vamp; the whole page is written out in full (no repeat signs).
+	- the page marks many notes with accents and tenuto signs; these are left out.
+	- the book writes "F+7" and "A+7", written here as 7#5.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the scan has barlines inside some measures (after the dotted quarter in measure 9, after the first seven eighths of the 2/2 measure, after the whole note of the middle vamp); they are written here as single measures so that the meter adds up.
+	- measure 6: second note is printed as C flat with a flat sign (written ces''); check.
+	- measure 4: first note is printed with a sharp on the A line space (A sharp); check against the chord E7.
+	- chord symbol positions inside measures were estimated from the horizontal placement over the notes; check.
+	- the last measure (solo break) has a coda sign on the page; no coda or D.S. text was found on the page, so nothing else is written.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	e1.:6.9 | a1:m7 d2:9 | cis2:m7 s8 c4:m7 b2:m7 s8 | e1.:7 | \myEndLine
+	a1.:m7.5- | aes1.:13 | d2:m7 s8 des4.:m7 c4:m9 f4:7.5+ | bes1.:maj7 | \myEndLine
+	e1:m7.5- a2:7.5+ | d2:m9 s8 ees4.:m9 c2:m9 | b2:m9 s8 c4.:m9 a2:m9 | aes2:m11 bes4.:m11 g2:m11 s8 | \myEndLine
+	f2:m11 s8 ees4.:6.9 | e1:6.9.11+ | s1. | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	e1.:6.9.11+ | a1:m7 d2:9 | cis2:m7 s8 c4:m7 b2:m7 s8 | e1.:7 | \myEndLine
+	a1.:m9 | c1.:m9 | ees1.:m9 | aes1.:13 | \myEndLine
+	des1.:6.9 | ges1.:13.11+ | f1.:6.9 | bes1.:6.9.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bossa Nova" 4 = 130
+	\time 3/2
+	\key c \major
+
+	\partial 8 e''8 |
+
+	% part "A"
+	dis''1 ~ \times 2/3 { dis''4 cis''4 gis'4 } |
+	b'1 ~ b'8 c''8 a'8 e'8 |
+	gis'4 a'8 gis'8 ~ gis'8 g'4 fis'8 ~ fis'8 d'8 a'8 cis''8 |
+	ais'4 b'2. ~ b'4. ees''8 |
+	d''1 ~ \times 2/3 { d''4 c''4 g'4 } |
+	bes'1 ~ bes'8 ces''8 aes'8 ees'8 |
+	g'4 aes'8 g'8 ~ g'8 ges'4 f'8 ~ f'8 des'8 aes'8 c''8 |
+	a'1 ~ a'8 bes'8 f'8 bes'8 |
+	a'2 ~ a'4. bes'16 c''16 cis''4. bes'8 |
+	a'4 a'4 ~ a'8 bes'4 g'8 ~ g'4. f'8 |
+	fis'4 fis'4 ~ fis'8 g'4 e'8 ~ e'8 g'8 b'8 c''8 |
+	ees''4 ees''4 ~ ees''8 f''4 d''8 ~ d''4. bes'8 |
+	\time 2/2
+	c''4 c''4 ~ c''8 d''4 bes'8 ~ |
+	\time 4/4
+	bes'1 ~ |
+	\time 3/2
+	bes'1 ~ bes'8 b'8 fis'8 b'8 |
+
+	% part "B"
+	bes'1 ~ \times 2/3 { bes'4 aes'4 bes'4 } |
+	b'1 ~ b'8 c''8 a'8 e'8 |
+	gis'4 a'8 gis'8 ~ gis'8 g'4 fis'8 ~ fis'8 d'8 a'8 cis''8 |
+	ais'4 b'2. ~ b'4. ees''8 |
+	d''1 ~ \times 2/3 { d''4 c''4 g'4 } |
+	f''1 ~ \times 2/3 { f''4 ees''4 bes'4 } |
+	aes''1 ~ \times 2/3 { aes''4 ges''4 des''4 } |
+	d''4 ees''8 f''8 r8 ees''4 c''8 ~ c''4. bes'8 |
+	c''4 bes'8 aes'8 ~ aes'2 ~ aes'4. ees''8 |
+	c''4 bes'8 aes'8 ~ aes'4. ees'8 fes'8 aes'8 c''8 ees''8 |
+	e''4 d''8 c''8 ~ c''2 ~ c''4. g''8 |
+	e''4^\markup { \musicglyph #"scripts.coda" } r4 r1^\markup { \bold "solo break" } |
+}
+{% endif %}

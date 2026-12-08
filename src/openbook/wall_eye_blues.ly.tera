@@ -1,0 +1,93 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Wall-Eye Blues"
+style = "Jazz"
+composer = "Arnold Loupacci"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cc792d23-3f4b-5ca4-97d7-4ece710b599d"
+location = "rbk3:332"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 337, printed page 332.
+	- tempo is an editorial practice suggestion.
+	- the scan marks a coda sign at the start of bar 11 and at the final bar; here the second ending is the coda (bars 11-12 replaced by the coda bars) on the repeat.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the first half-note of the coda is not tied from the previous bar on the scan; written as printed.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4. s4. |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:7 | ees1:7 | bes2:7 b:7 | bes2:7.5+ e:7 | \myEndLine
+		ees1:7 | ees2:7 aes:7 | bes2:7 aes:7 | g2:7.11+ des:7.11+ | \myEndLine
+		c1:m7 | f1:7.9+ |
+	} \alternative {
+		{
+			bes2:7 g:7.11+ | c2:7.9+ f:7 | \myEndLineVoltaNotLast
+		}
+		{
+			bes2:7 f:7.5+ | bes1:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Swing" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\partial 4. g''8 g'8 bes'8 |
+
+	\repeat volta 2 {
+		r2 r4 r8 bes'8 |
+		\tuplet 3/2 { des''16 es'' d'' } bes'8 d''8 es''8~ es''4 e''!8 f''8~ |
+		f''2. g''8 des''8~ |
+		des''2 r8 g''8 g'8 bes'8 |
+		r2 r4 r8 bes'8 |
+		\tuplet 3/2 { des''16 es'' d'' } bes'8 d''8 es''8~ es''4 e''!8 f''8~ |
+		f''2. g''8 des''8~ |
+		des''2 r8 g''8 g'8 bes'8 |
+		r2 r4 r8 bes'8 |
+		\tuplet 3/2 { des''16 es'' d'' } bes'8 d''8 es''8~ es''4 e''!8 f''8~ |
+	} \alternative {
+		{
+			f''2. g''8 f''8 |
+			r2 r8 g''8 g'8 bes'8 |
+		}
+		{
+			f''2~ f''8 g''8 des''8 c''8~ |
+			c''1 |
+		}
+	}
+}
+{% endif %}

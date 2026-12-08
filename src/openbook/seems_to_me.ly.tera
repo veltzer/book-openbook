@@ -1,0 +1,86 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Seems To Me"
+style = "Jazz"
+composer = "Pat Scott, Pat Pace"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f14fe164-a174-50f0-b8bb-ad3b3e3d0d3b"
+location = "rbk3:262"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 267, printed page 262.
+	- tempo is an editorial practice suggestion.
+	- written out in full (32 bars: A, B, A, then a different last eight bars), no repeat signs on the page.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes1:maj7 | g1:m7 | c1:m7 | f1:7 | \myEndLine
+	bes1:maj7 | g1:m7 | c1:m7 | f2:7 d2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g2:m7 ges2:7.5+ | f2:m7 bes2:7 | ees1:maj7 | aes1:7.11+ | \myEndLine
+	des1:maj7 | ges1:7.11+ | c1:m7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes1:maj7 | g1:m7 | c1:m7 | f1:7 | \myEndLine
+	bes1:maj7 | g1:m7 | c1:m7 | f2:7 d2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g2:m7 ges2:7.5+ | f2:m7 bes2:7 | ees1:m7 | aes1:7 | \myEndLine
+	des2:maj7 bes2:7 | ees2:m7 aes2:7 | des1:6.9 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 132
+	\time 4/4
+	\key bes \major
+
+	r8 c'4 bes8 c'4. bes8 | c'4 d'4 es'4 f'8 g'8~ | g'2. f'4 | c'2. r4 |
+	r8 c'4 bes8 c'4. bes8 | c'4 d'4 es'4 f'8 g'8~ | g'2 bes'2 | a'2. d'4 |
+
+	bes'2 bes'2 | bes'4 c''2 bes'4 | d'2 d'2 | d'4 f'2 es'4 |
+	c'2 c'2 | c'4 es'2 des'4 | c'1~ | c'2. r4 |
+
+	r8 c'4 bes8 c'4. bes8 | c'4 d'4 es'4 f'8 g'8~ | g'2. f'4 | c'2. r4 |
+	r8 c'4 bes8 c'4. bes8 | c'4 d'4 es'4 f'8 g'8~ | g'2 bes'2 | a'2. d'4 |
+
+	bes'2 bes'2 | bes'4 c''2 bes'4 | des''2 des''2 | des''4 es''2 e''4 |
+	f''2 aes'4. g'8 | ges'4 es''4 des''4 c''4 | des''1~ | des''4 r4 r2 |
+}
+{% endif %}

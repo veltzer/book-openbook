@@ -1,0 +1,92 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Tiny Capers"
+style = "Jazz"
+composer = "Clifford Brown"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a558b15c-0505-53a0-b4e6-e3b3898c18bb"
+location = "rbk3:319"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume III.pdf, PDF page 324, printed page 319.
+	- tempo is an editorial practice suggestion.
+	- the book writes "G+7" and "C#o7", written here as G7#5 and C#dim7.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 4, 12 and 28: the C#dim7 chord is placed on beat 4 by its position over the staff; it may start on the E natural (beat 3.5).
+	- bars 3, 11 and 27: the G+7 chord is placed on beat 3 by its position; it may start on beat 2.5.
+	- bar 23: the second note is E flat (no accidental printed), which is unusual over Dm7.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	bes2:maj7 d:7 | g2:m7 bes:7 | ees2:maj7 g:7.5+ | c2.:m7 cis4:dim7 | \myEndLine
+	d2:m7 ees:maj7 | d2:m7 g:m7 | c1:7 | c2:m7 f:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes2:maj7 d:7 | g2:m7 bes:7 | ees2:maj7 g:7.5+ | c2.:m7 cis4:dim7 | \myEndLine
+	d2:m7 ees:maj7 | d2:m7 g:m7 | c2:m7 f:7 | bes1:6.9 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees2:7.9- ees:7 | s1 | bes1:7 | s1 | \myEndLine
+	ees2:7.9- ees:7 | s1 | d2:m7 g:7 | c2:m7 f:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes2:maj7 d:7 | g2:m7 bes:7 | ees2:maj7 g:7.5+ | c2.:m7 cis4:dim7 | \myEndLine
+	d2:m7 ees:maj7 | d2:m7 g:m7 | c2:m7 f:7 | bes1:6.9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 152
+	\time 4/4
+	\key bes \major
+
+	\partial 4 f'4 |
+	bes'8 d'' c'' bes' a'4 a' | g' a'8 bes'~ bes' c'' bes' aes' | g' bes' g' f' es'4 d' | c' d'8 es'~ es' e' a' g' |
+	f'2 r8 bes' a' g' | f'2 r8 a' g' f' | e'4 d'8 c' d' g' es' c' | f'4 r r r8 f' |
+
+	bes'8 d'' c'' bes' a'4 a' | g' a'8 bes'~ bes' c'' bes' aes' | g' bes' g' f' es'4 d' | c' d'8 es'~ es' e' a' g' |
+	f'2 r8 bes' a' g' | f'2 r8 a' g' f' | es'8 f' c'2 d'4 | bes2. r8 bes |
+
+	e'4 bes'8 es'~ es'2~ | es'2. r8 bes | d'8 es' d' bes c' aes4.~ | aes2. r8 bes |
+	e'4 bes'8 es'~ es'2~ | es'2. r8 es' | d'8 es' f' d' c'4 b | c'8 d' bes a r4 r8 f' |
+
+	bes'8 d'' c'' bes' a'4 a' | g' a'8 bes'~ bes' c'' bes' aes' | g' bes' g' f' es'4 d' | c' d'8 es'~ es' e' a' g' |
+	f'2 r8 bes' a' g' | f'2 r8 a' g' f' | es'8 f' c'2 d'4 | bes2. r4 |
+}
+{% endif %}
