@@ -591,6 +591,10 @@ args = ["--offline", "--no-progress", "--persona=auditor"]
 [processor.checker.rumdl]
 src_files = ["README.md"]
 
+# spell-check the Markdown that rumdl lints (accepted words: .zspell-words)
+[processor.checker.zspell]
+src_files = ["README.md"]
+
 # every lint suppression names a rule and says why (see the fleet's CLAUDE.md)
 [processor.checker.suppressions]
 src_dirs = [".github", "config", "docs", "scripts", "tests"]
