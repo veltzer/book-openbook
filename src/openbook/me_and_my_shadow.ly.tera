@@ -1,0 +1,136 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Me And My Shadow"
+style = "Jazz"
+composer = "Al Jolson, Dave Dreyer"
+poet = "Billy Rose"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a083ac70-29a9-5b8f-8e00-fa232e38b41b"
+location = "Ultimate-Fake-Book-C:431"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Al Jolson, Dave Dreyer, Billy Rose - Me And My Shadow.mxl.
+	- source revision: http://wikifonia.org/node/5985/revisions/26075/view.
+	- book index reference: Ultimate-Fake-Book-C:431 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1 |
+	s1 |
+	bes1:m |
+	g1:m | \myEndLine
+	s1 |
+	s2 c2 |
+	f1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	e1:7 |
+	s1 | \myEndLine
+	d1:m |
+	f2:m g2:7 |
+	c1 |
+	s1 | \myEndLine
+	f1 |
+	s1 |
+	bes1 |
+	s2 ees2:7 | \myEndLine
+	d1:7 |
+	s1 |
+	g1:7 |
+	c1:7 | \myEndLine
+	f1 |
+	s1 |
+	bes1:m |
+	g1:m | \myEndLine
+	s1 |
+	s2 c2:7 |
+	f1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	f'1 |
+	a'2 c''2 |
+	cis''1 |
+	d''1 |
+	g'4 a'4 bes'4 c''4 |
+	f''2 e''2 |
+	c''1 ~ |
+	c''1 |
+	f'1 |
+	a'2 c''2 |
+	e''1 |
+	d''1 |
+	f''4 f''4 e''4 d''4 |
+	f''4 f''4 e''4 g'4 |
+	c''1 ~ |
+	c''4 c''4 d''4 e''4 |
+	f''4 b'4 d''2 ~ |
+	d''2 c''2 |
+	f''4 a'4 c''2 ~ |
+	c''2 bes'2 |
+	d''4 a'4 c''2 ~ |
+	c''2 bes'2 |
+	a'4 g'4 f'4 g'4 ~ |
+	g'4 r4 c''2 |
+	f'1 |
+	a'2 c''2 |
+	cis''1 |
+	d''1 |
+	g'4 a'4 bes'4 d''4 |
+	f''2 e''2 |
+	f''1 ~ |
+	f''4 r4 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Me and my shad -- ow stroll -- ing down the Av -- e -- nue Me and my shad -- ow not a soul
+	to tell our trou -- bles to and when its twelve o clock we climb the stair we nev -- er
+	knock for no -- bod -- ys there just me and my shad -- ow all a -- lone and feel -- ing
+	blue.
+}
+{% endif %}

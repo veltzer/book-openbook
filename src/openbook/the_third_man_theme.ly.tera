@@ -1,0 +1,139 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Third Man Theme"
+style = "Jazz"
+composer = "Anton Karas"
+poet = "Walter Lord"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "9473ccc5-bfd3-5add-8d03-6e322b50ba49"
+location = "Fakebook_Django:223"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Anton Karas, Walter Lord - The Third Man Theme.mxl.
+	- source revision: http://wikifonia.org/node/2273/revisions/17342/view.
+	- book index reference: Fakebook_Django:223 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	s1 |
+	g1:7 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	g1:7 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	g1:7 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	a1:7 |
+	s1 |
+	d2.:m a4:7 |
+	d1:m | \myEndLine
+	g1:7 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key c \major
+
+	\times 2/3 { g'4 gis'8 } \times 2/3 { a'4 gis'8 } a'4. g'8 |
+	a'1 |
+	\times 2/3 { g'4 gis'8 } \times 2/3 { a'4 gis'8 } a'4. g'8 |
+	a'1 |
+	g'8 gis'8 a'8 ais'8 b'4. ais'8 |
+	b'8 ais'8 b'8 ais'8 b'2 |
+	a'4. gis'8 a'4. gis'8 |
+	a'1 |
+	g'8 gis'8 a'4 ~ a'8 gis'8 a'8 gis'8 |
+	a'1 |
+	g'8 gis'8 a'4 ~ a'8 gis'8 a'8 gis'8 |
+	a'1 |
+	g'8 gis'8 a'8 ais'8 b'4. ais'8 |
+	b'8 ais'8 b'2 e''4 |
+	c''1 ~ |
+	c''4 r4 r2 |
+	g'8 gis'8 a'4 ~ a'8 gis'8 a'8 gis'8 |
+	a'1 |
+	g'8 gis'8 a'4 ~ a'8 gis'8 a'8 gis'8 |
+	a'1 |
+	g'8 gis'8 a'4 ~ a'8 gis'8 a'8 ais'8 |
+	b'1 |
+	ais'4. gis'8 ais'4. gis'8 |
+	ais'8 gis'8 ais'8 gis'8 ais'2 |
+	ais'4. gis'8 ais'4. gis'8 |
+	ais'8 gis'8 ais'2 e'4 |
+	g'4 fis'4 f'4 e'4 |
+	d'2. ais'4 |
+	g'8 gis'8 ais'4 ~ ais'8 gis'8 a'8 ais'8 |
+	b'2 e''2 |
+	c''1 ~ |
+	c''4 r4 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	When a zi -- ther starts to play, You'll re -- mem -- ber yes -- ter -- "day;" In its
+	haunt -- ing strain, Vi -- en -- na lives a -- gain, Free and bright and gay. In your
+	mind __ a sud -- den gleam of a half __ for -- got -- ten dream, Seems to glim -- mer when
+	you hear That Third Man Theme. __ Once a -- gain __ there comes to mind Some -- one
+	that __ you let be -- hind Love that some -- how did -- n't last In that hap -- py cit --
+	y of the past. Does she still re -- call the dream, That rap -- ture so su -- preme When
+	first she heard __ the haunt -- ing Third Man Theme? __
+}
+{% endif %}

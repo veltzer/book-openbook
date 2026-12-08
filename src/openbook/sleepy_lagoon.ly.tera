@@ -1,0 +1,160 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Sleepy Lagoon"
+style = "Jazz"
+composer = "Eric Coates"
+poet = "Jack Lawrence"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "5118fe9c-bc68-51e4-aa56-a746c0fdfb79"
+location = "Ultimate-Fake-Book-C:591"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Eric Coates, Jack Lawrence - Sleepy Lagoon.mxl.
+	- source revision: http://wikifonia.org/node/3190/revisions/25700/view.
+	- book index reference: Ultimate-Fake-Book-C:591 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	\repeat volta 2 {
+	c2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	a2.:m |
+	d2.:7 | \myEndLine
+	s2. |
+	d2.:m |
+	s2. |
+	g2.:7 | \myEndLine
+	s2. |
+	c2. |
+	d2. |
+	g2.:7 | \myEndLine
+	s2. |
+	c2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	c2.:7 |
+	s2. |
+	f2. | \myEndLine
+	s2. |
+	s2. |
+	f2.:m |
+	c2. | \myEndLine
+	a2.:7 |
+	d2.:m |
+	g2.:7 |
+	} \alternative {
+	{
+	c2. | \myEndLine
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	c2. | \myEndLine
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	r4 r8 c'8 \times 2/3 { d'8 e'8 g'8 } |
+	\repeat volta 2 {
+	e''4. d''8 \times 2/3 { c''8 a'8 g'8 } |
+	a'4. g'8 \times 2/3 { e'8 d'8 c'8 } |
+	e'4 e'2 ~ |
+	e'4. c'8 \times 2/3 { d'8 e'8 g'8 } |
+	e''4. d''8 \times 2/3 { c''8 a'8 g'8 } |
+	a'4. a'8 \times 2/3 { e'8 d'8 c'8 } |
+	e'4 e'2 ~ |
+	e'4. e'8 \times 2/3 { e'8 a'8 e'8 } |
+	d'4. e'8 \times 2/3 { e'8 a'8 e'8 } |
+	d'4. e'8 \times 2/3 { e'8 a'8 e'8 } |
+	g'4 g'2 ~ |
+	g'4. b'8 \times 2/3 { b'8 d''8 b'8 } |
+	a'4. b'8 \times 2/3 { b'8 d''8 b'8 } |
+	a'4. b'8 \times 2/3 { b'8 d''8 b'8 } |
+	g'4 g'2 ~ |
+	g'4 r8 c'8 \times 2/3 { d'8 e'8 g'8 } |
+	e''4. d''8 \times 2/3 { c''8 a'8 g'8 } |
+	a'4. g'8 \times 2/3 { e'8 d'8 c'8 } |
+	e'4 e'2 ~ |
+	e'4. c'8 \times 2/3 { d'8 e'8 g'8 } |
+	e''4. d''8 \times 2/3 { c''8 a'8 g'8 } |
+	a'4. g'8 \times 2/3 { e'8 d'8 c'8 } |
+	d'2. ~ |
+	d'4. c'8 \times 2/3 { d'8 e'8 c''8 } |
+	a'4. c'8 \times 2/3 { d'8 e'8 c''8 } |
+	as'4. c'8 \times 2/3 { d'8 e'8 c''8 } |
+	g'4 g'2 ~ |
+	g'4. g'8 \times 2/3 { g'8 f'8 e'8 } |
+	a'4. f'8 \times 2/3 { f'8 e'8 d'8 } |
+	g'2 a'4 |
+	} \alternative {
+	{
+	c''2. |
+	r4 r8 c'8 \times 2/3 { d'8 e'8 g'8 } |
+	}
+	{
+	c''2. ~ |
+	c''2. |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	A sleep -- y la -- goon a tro -- pi -- cal moon and two on an is -- land A sleep -- y
+	la -- goon and two hearts in tune in some lull -- a -- by land the fi -- re -- flies
+	gleam, re -- flects in a stream, they spark -- le and shim -- mer a star from on high
+	falls out of the sky and slow -- ly grows dim -- mer The leaves from the trees, all dance
+	in the breeze and float on the rip -- ples We're deep in a spell, as night -- in -- gales
+	tell of ro -- ses and dew The mom -- o -- ry of this mo -- ment of love, will haunt me
+	for -- ev -- er A trop -- i -- cal moon, a sleep -- y la -- goon and you A sleep -- y la
+	you.
+}
+{% endif %}

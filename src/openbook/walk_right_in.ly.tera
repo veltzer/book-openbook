@@ -1,0 +1,114 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Walk Right In"
+style = "Jazz"
+composer = "Gus Cannon, Hosie Woods"
+poet = "Gus Cannon, Hosie Woods"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "99df2957-bd4a-5fef-aac0-d5ccca754473"
+location = "The_Real_Book_Of_Blues:280"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Gus Cannon, Hosie Woods - Walk Right In.mxl.
+	- source revision: http://wikifonia.org/node/4355/revisions/5844/view.
+	- book index reference: The_Real_Book_Of_Blues:280 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g1 |
+	s2 e2:7 |
+	a2:7 d2:7 |
+	g1 | \myEndLine
+	s1 |
+	s2 e2:7 |
+	a1:7 |
+	d1:7 | \myEndLine
+	g1 |
+	s1 |
+	c1 |
+	s2 d2:7 | \myEndLine
+	g1 |
+	s2 e2:7 |
+	a2:7 d2:7 |
+	g1 | \myEndLine
+	}
+	g2. e4:7 |
+	a2:7 d2:7 |
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	g'4 g'4 d'2 |
+	g'8 fis'8 fis'4 e'2 |
+	bes'8 a'8 g'8 e'8 g'4 a'8 e'8 |
+	g'2. r4 |
+	g'4 g'4 d'2 |
+	g'8 fis'8 fis'4 e'2 |
+	a'8 gis'8 a'8 gis'8 a'4 b'4 |
+	a'1 |
+	g'8 g'8 e'8 e'8 d'8 d'8 e'8 d'8 |
+	g'4 e'8 b8 d'4 e'4 |
+	bes'8 a'8 g'8 e'8 bes'4 a'8 e'8 |
+	g'2 r2 |
+	g'4 g'4 d'2 |
+	g'8 fis'8 fis'4 e'2 |
+	bes'8 a'8 g'8 e'8 g'4 a'8 e'8 |
+	g'2. r4 |
+	}
+	g'2. r4 |
+	ais'8 b'8 c''8 cis''8 d''8 cis''8 ais'8 b'8 |
+	g'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Walk right in set right _ down dad -- dy let your mind roll _ on Walk right in set right _
+	down dad -- dy let your mine roll on Ev -- ry -- bod -- ys talk -- in bout a new way o
+	walk -- in do you wan -- na lose _ your mind? walk right in set right _ down dad -- dy let
+	your mind roll _ on down dad -- dy let your mind _ roll _ on
+}
+{% endif %}

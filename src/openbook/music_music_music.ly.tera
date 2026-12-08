@@ -1,0 +1,144 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Music! Music! Music!"
+style = "Jazz"
+composer = "Bernie Baum, Stephan Weiss"
+poet = "Bernie Baum, Stephan Weiss"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "54ce5eef-0e2b-590b-90b9-84a6d01aca9a"
+location = "Ultimate-Fake-Book-C:451"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Bernie Baum, Stephan Weiss - Music! Music! Music!.mxl.
+	- source revision: http://wikifonia.org/node/6218/revisions/8631/view.
+	- book index reference: Ultimate-Fake-Book-C:451 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	g1:7 |
+	c1:7 |
+	f1 |
+	s2 c2:7 | \myEndLine
+	f1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	g1:7 |
+	c1:7 |
+	f1 |
+	s1 | \myEndLine
+	c1:7 |
+	s1 |
+	f1 |
+	s1 | \myEndLine
+	c1:7 |
+	s1 |
+	f2 c2 |
+	g2:m7 c2:7 | \myEndLine
+	f1 |
+	s1 |
+	g2:7 c2:7 |
+	c1:7 | \myEndLine
+	g2:7 g2:7 |
+	c1:7 |
+	f1 |
+	s2 c2:7 | \myEndLine
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	c''4 d''4 c''4 d''4 |
+	c''8 d''4 c''8 ~ c''2 |
+	a'4 bes'4 a'4 bes'4 |
+	a'8 bes'4 a'8 ~ a'2 |
+	g'4 a'4 g'4 a'4 |
+	g'8 a'4 g'8 ~ g'4 a'4 |
+	g'4 f'4 g'4 f'4 |
+	g'4 f'4 r4 r4 |
+	c''4 d''4 c''4 d''4 |
+	c''8 d''4 c''8 ~ c''2 |
+	a'4 bes'4 a'4 bes'4 |
+	a'8 bes'4 a'8 ~ a'2 |
+	g'4 a'4 g'4 a'4 |
+	g'8 a'4 g'8 ~ g'4 a'4 |
+	g'4 f'4 g'4 f'4 |
+	g'4 f'4 r2 |
+	d''2 g'2 ~ |
+	g'4 a'4 bes'4 g'4 |
+	c''2 f'2 ~ |
+	f'8 r8 g'4 a'4 f'4 |
+	e'4 f'4 g'4 a'4 |
+	bes'8 c''4 d''8 ~ d''8 b'4. |
+	c''4 d''4 c''4 a'4 |
+	bes'8 c''4 bes'8 ~ bes'4 g'4 |
+	c''4 d''4 c''4 d''4 |
+	c''8 d''4 c''8 ~ c''2 |
+	a'4 bes'4 a'4 bes'4 |
+	a'8 bes'4 a'8 ~ a'2 |
+	g'4 a'4 g'4 a'4 |
+	g'8 a'4 g'8 ~ g'4 a'4 |
+	g'4 f'4 g'4 f'4 |
+	g'4 f'4 r2 |
+	}
+	g'4 f'4 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Put an -- oth -- er nick -- el in in the nick -- el -- o -- de -- on all I want is hav --
+	ing you and mu -- sic mu -- sic mu -- sic I'd do an -- y thing for you an -- y -- thing
+	you'd want me to all I want is kiss -- ing you and mu sic mu sic mu sic Clos -- er my dear
+	come clos -- er -- the ni -- cest part of an -- y mel -- o -- dy is when your danc -- ing
+	close to me so put an -- oth -- er nick -- el in in the nick -- el -- o -- de -- on all I
+	want is lov -- ing you and mu -- sic mu -- sic mu sic mu -- sic
+}
+{% endif %}

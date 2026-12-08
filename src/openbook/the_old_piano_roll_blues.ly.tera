@@ -1,0 +1,133 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Old Piano Roll Blues"
+style = "Jazz"
+composer = "Cy Coben"
+poet = "Cy Coben"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "05e73a3d-5428-56bd-b872-0f1d5d41c3cd"
+location = "The_Real_Book_Of_Blues:268"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Cy Coben - The Old Piano Roll Blues.mxl.
+	- source revision: http://wikifonia.org/node/4295/revisions/5749/view.
+	- book index reference: The_Real_Book_Of_Blues:268 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	c1:7 |
+	s1 |
+	f1 | \myEndLine
+	s1 |
+	c1:7 |
+	f1 |
+	g1:7 | \myEndLine
+	c1:7 |
+	s1 |
+	s1 |
+	f2 f2:7 | \myEndLine
+	d1:7 |
+	g1:m |
+	bes1 |
+	f1 | \myEndLine
+	d1:7 |
+	c1:7 |
+	s1 |
+	s2.. f8 | \myEndLine
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r8 c'8 d'8 dis'8 |
+	\repeat volta 2 {
+	e'8 c''8 b'8 bes'8 ~ bes'8 c'8 d'8 dis'8 |
+	e'8 c''8 b'8 bes'8 ~ bes'2 |
+	r8 d''8 d''8 c''8 d''8 c''8 a'8 f'8 ~ |
+	f'2. r8 d'8 |
+	e'8 dis'8 e'8 f'8 g'8 c'4 c'8 |
+	f'8 g'8 gis'8 a'8 ~ a'2 |
+	g'8 a'8 b'8 g'8 a'8 b'8 a'8 g'8 |
+	d''8 bes'8 g'8 e'8 r8 c'8 d'8 dis'8 |
+	e'8 c''8 b'8 bes'8 b'8 c'8 d'8 dis'8 |
+	e'8 c''8 b'8 bes'8 ~ bes'2 |
+	r8 a'8 a'8 gis'8 a'8 bes'8 c''8 d''8 ~ |
+	d''2 r8 a'8 gis'8 a'8 |
+	bes'4 a'4 g'4 a'4 |
+	bes'8 bes'8 a'8 g'8 ~ g'4 r8 bes'8 |
+	c''8 c''8 bes'8 bes'8 a'8 bes'4. |
+	c''8 c''8 bes'8 a'8 ~ a'8 c'8 d'8 dis'8 |
+	e'8 c''8 b'8 bes'8 ~ bes'8 c'8 d'8 dis'8 |
+	e'8 c''8 b'8 bes'8 ~ bes'2 |
+	r8 d''8 d''8 c''8 d''8 c''8 a'8 f'8 ~ |
+	} \alternative {
+	{
+	f'2 r8 c'8 d'8 dis'8 |
+	}
+	{
+	f'2 r2 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I wan -- na -- hear it a -- gain I wan -- na hear it a -- gain the old pi -- an -- o toll
+	blues we're sit -- ting at an up -- right my sweet -- ie and me push -- ing on the ped --
+	als mak -- ing sweet har -- mon -- y when we hear rink -- i -- ty tink _ and we hear
+	plink -- i -- ty plink we cud -- dle clos -- er it seems and while we kiss kiss kiss a --
+	way all our cares the play -- er pia -- no's play -- in razz -- a -- ma -- tazz I wan --
+	na hear it a -- gain I wan -- na hear it a -- gain -- the old pi -- an -- o roll blues. I
+	wan -- na
+}
+{% endif %}

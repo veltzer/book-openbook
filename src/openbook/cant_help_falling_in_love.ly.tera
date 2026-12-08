@@ -1,0 +1,142 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Can't Help Falling in Love"
+style = "Jazz"
+composer = "George Weiss, Hugo Peretti, Luigi Creatore"
+poet = "George Weiss, Hugo Peretti, Luigi Creatore"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "4e40ea26-6238-50ac-a607-906a6fc0f407"
+location = "Ultimate-Fake-Book-C:108"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/George Weiss, Hugo Peretti, Luigi Creatore - Can't Help Falling in Love.mxl.
+	- source revision: http://wikifonia.org/node/848/revisions/28396/view.
+	- book index reference: Ultimate-Fake-Book-C:108 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	ees2 g2:m |
+	c1:m |
+	aes2 ees2 |
+	bes1:7 | \myEndLine
+	aes2 bes2 |
+	c2:m aes2 |
+	ees2 bes2:7 |
+	ees1 | \myEndLine
+	}
+	\repeat volta 2 {
+	g2:m d2:7 |
+	g2:m d2:7 |
+	g2:m d2:7 |
+	g2:m c2:7 | \myEndLine
+	f2.:m bes4:7 |
+	ees2 g2:m |
+	c1:m |
+	aes2 ees2 | \myEndLine
+	bes1:7 |
+	aes2 bes2 |
+	c2:m aes2 |
+	ees2 bes2:7 | \myEndLine
+	} \alternative {
+	{
+	ees1 | \myEndLineVoltaNotLast
+	}
+	{
+	ees1 | \myEndLineVoltaLast
+	}
+	}
+	aes2 bes2 |
+	c2:m aes2 |
+	ees2 bes2:7 | \myEndLine
+	ees1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	\repeat volta 2 {
+	es'2 bes'2 |
+	es'2. \times 2/3 { r8 f'8 g'8 } |
+	as'2 g'2 |
+	f'2. \times 2/3 { r4 bes8 } |
+	c'2 d'2 |
+	es'2 \times 2/3 { f'4 g'4 as'4 } |
+	g'2 f'2 |
+	es'2. r4 |
+	}
+	\repeat volta 2 {
+	\times 2/3 { d'4 g'8 ~ } \times 2/3 { g'8 bes'8 d''8 } c''2 |
+	\times 2/3 { d'4 g'8 ~ } \times 2/3 { g'8 bes'8 d''8 } c''2 |
+	\times 2/3 { d'4 g'8 ~ } \times 2/3 { g'8 bes'8 d''8 } c''2 |
+	bes'4 bes'4 ~ \times 2/3 { bes'4 g'8 } bes'8 g'8 |
+	as'2. r4 |
+	es'2 bes'2 |
+	es'2. \times 2/3 { r8 f'8 g'8 } |
+	as'2 g'2 |
+	f'2. \times 2/3 { r4 bes8 } |
+	c'2 d'2 |
+	es'2 \times 2/3 { f'4 g'4 as'4 } |
+	g'2 f'2 |
+	} \alternative {
+	{
+	es'2. r4 |
+	}
+	{
+	es'2. \times 2/3 { r4 bes8 } |
+	}
+	}
+	c'2 d'2 |
+	es'2 \times 2/3 { f'4 g'4 as'4 } |
+	g'2 f'2 |
+	es'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Wise men say on -- ly fools rush in, but I can't help fal -- ling in love with you. Like a
+	ri -- ver flows sure -- ly to the sea, Dar -- ling, so it goes, some -- things are meant
+	to be. Take my hand. Take my whole life, too. For I can't help fal -- ling in love with
+	you. you. For I can't help fal -- ling in love with you.
+}
+{% endif %}

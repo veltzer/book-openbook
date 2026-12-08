@@ -1,0 +1,131 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Sing, Sing, Sing"
+style = "Jazz"
+composer = "Louis Prima"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "de6d02e9-5040-554b-b920-ebfa6a837e73"
+location = "Fakebook_Django:186"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Louis Prima - Sing, Sing, Sing.mxl.
+	- source revision: http://wikifonia.org/node/5812/revisions/24027/view.
+	- book index reference: Fakebook_Django:186 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	e2:m b2:7 |
+	e2:m b2:7 |
+	e2:m b2:7 |
+	e2:m b2:7 | \myEndLine
+	e2:m b2:7 |
+	e2:m b2:7 |
+	e1:m |
+	a4:m b8:7 e1*5/8:m | \myEndLine
+	e2:m b2:7 |
+	e2:m b2:7 |
+	e2:m b2:7 |
+	e2:m b2:7 | \myEndLine
+	e2:m b2:7 |
+	e2:m b2:7 |
+	e1:m |
+	a4:m b4:7 e2:m | \myEndLine
+	g2 d2:7 |
+	g2 d2:7 |
+	a2:m7 d2:7 |
+	g1 | \myEndLine
+	g2 d2:7 |
+	g2 d2:7 |
+	g2 d2:7 |
+	g2. b4:7 | \myEndLine
+	e2:m b2:7 |
+	e2:m b2:7 |
+	e2:m b2:7 |
+	e2:m b2:7 | \myEndLine
+	e2:m b2:7 |
+	e2:m b2:7 |
+	e1:m |
+	a4:m b8:7 e1*5/8:m | \myEndLine
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	b'2 a'2 |
+	g'2 a'2 |
+	r8 b'4 b'8 a'4 a'4 |
+	g'4 a'4 b'2 |
+	e''4 e''4 b'2 |
+	e''4 e''4 b'2 |
+	b'4 g'4 a'4 b'4 |
+	a'4 g'8 e'8 ~ e'4 r4 |
+	b'2 a'2 |
+	g'2 a'2 |
+	r8 b'4 b'8 a'4 a'4 |
+	g'4 a'4 b'2 |
+	e''4 e''4 b'2 |
+	e''4 e''4 b'2 |
+	b'4 g'4 a'4 b'4 |
+	a'4 g'8 e'8 ~ e'4 r4 |
+	g'4 g'4 a'4 b'4 |
+	g'4 b'4 a'2 |
+	d''4 d''4 d''4. c''8 |
+	b'4 g'4 g'2 |
+	g'4 g'4 a'4 b'4 |
+	g'4 b'4 a'2 |
+	b'4 d''4 d''4 e''4 |
+	b'4 g'4 g'4 r4 |
+	b'2 a'2 |
+	g'2 a'2 |
+	r8 b'4 b'8 a'4 a'4 |
+	g'4 a'4 b'2 |
+	e''4 e''4 b'2 |
+	e''4 e''4 b'2 |
+	b'4 g'4 a'4 b'4 |
+	a'4 g'8 e'8 ~ e'4 r4 |
+	}
+	\endBar
+}
+{% endif %}

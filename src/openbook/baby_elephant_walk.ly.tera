@@ -1,0 +1,87 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Baby Elephant Walk"
+style = "Jazz"
+composer = "Henry Mancini"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f1d2b709-baed-5345-95d2-825f3791b81f"
+location = "Ultimate-Fake-Book-C:58"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Henry Mancini - Baby Elephant Walk.mxl.
+	- source revision: http://wikifonia.org/node/1114/revisions/1473/view.
+	- book index reference: Ultimate-Fake-Book-C:58 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:7 |
+	s1 |
+	f1:7 |
+	s1 | \myEndLine
+	bes1:7 |
+	s1 |
+	f1:7 |
+	s1 | \myEndLine
+	c1:7 |
+	bes1:7 |
+	f1:7 |
+	s2 c2:7 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	f'8. a'16 c''8 f''8 a''8 g''8 f''8 d''8 |
+	b'8 c''8 r4 r2 |
+	f'8. a'16 c''8 f''8 a''8 g''8 f''8 d''8 |
+	c''2. d''8 as'8 ~ |
+	as'2. ~ as'8 d''8 |
+	as'8 f'8 r4 r2 |
+	f'8. a'16 c''8 f''8 a''8 g''8 f''8 d''8 |
+	b'8 c''8 r4 r4 r8 c''8 |
+	g''4 g''4 e''8 c''8 r8 c''8 |
+	f''4 f''4 es''16 f''16 es''16 c''16 bes'8 as'8 |
+	b'4 b'4 bes'16 b'16 bes'16 as'16 f'8 c'8 |
+	es'8 f'8 r4 r2 |
+	\endBar
+}
+{% endif %}

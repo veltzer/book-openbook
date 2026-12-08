@@ -1,0 +1,137 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Cecilia (does your mother know you're out)"
+style = "Jazz"
+composer = "Dave Dreyer"
+poet = "Herman Ruby"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1507c789-af27-5683-8a55-428c45ec596d"
+location = "Great_Gig_Book:235"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Dave Dreyer, Herman Ruby - Cecilia (does your mother know you're out).mxl.
+	- source revision: http://wikifonia.org/node/17694/revisions/23480/view.
+	- book index reference: Great_Gig_Book:235 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	s2 cis2:dim |
+	g1:7 |
+	g1:9 | \myEndLine
+	d2:m7 g2:7 |
+	d2:m7 g2:aug |
+	e1:m |
+	c1 | \myEndLine
+	e1:m |
+	ees1:dim |
+	g1:7 |
+	s1 | \myEndLine
+	s1 |
+	s2 g2:aug |
+	c4 d4:m7 ees4:dim e4:m |
+	f4 e4:m ees4:dim d4:m7 | \myEndLine
+	c1 |
+	s2 cis2:dim |
+	g1:7 |
+	g1:9 | \myEndLine
+	d2:m7 g2:7 |
+	d2:m7 g2:aug |
+	e1:7 |
+	a1:m | \myEndLine
+	d1:7 |
+	b1:7 |
+	c1 |
+	a1:7 | \myEndLine
+	g2:7 d2:m7 |
+	g2:7 d2:m7 |
+	c1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key c \major
+
+	g'4. e'8 a'4. e'8 |
+	g'4. e'8 a'4. e'8 |
+	g'1 |
+	a'4 r4 r2 |
+	a'4. f'8 b'4. f'8 |
+	a'4. f'8 b'4. g'8 |
+	b'1 |
+	c''4 r4 r2 |
+	b'2 d''2 |
+	a'2 c''2 |
+	g'4 a'4 ais'4 b'4 ~ |
+	b'1 |
+	b'2 d''2 |
+	a'2 b'2 |
+	e'4 f'4 fis'4 g'4 |
+	a'4 g'4 ges'4 f'4 |
+	g'4. e'8 a'4. e'8 |
+	g'4. e'8 a'4. e'8 |
+	g'1 |
+	a'4 r4 r2 |
+	a'4. f'8 b'4. f'8 |
+	a'4. f'8 b'4. g'8 |
+	b'1 |
+	c''4 r4 r2 |
+	e''2 c''2 |
+	b'2 a'2 |
+	dis'4 e'4 g'4 b'4 |
+	a'1 |
+	g'4. d'8 a'4. d'8 |
+	g'4. g'8 a'4. g'8 |
+	c''1 ~ |
+	c''4 r4 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Does your Moth -- er know you're out Ce -- ci -- lia. Does she know that I'm a -- bout to
+	steal you. Oh! my when I look in your eyes, Some -- thing tells me you and I should get
+	to -- geth -- er. How a -- bout a lit -- tle kiss Ce -- ci -- lia Just a kiss you'll
+	nev -- er miss Ce ci -- lia. Why do we two keep on wast -- ing time. Oh! Ce -- ci -- lia
+	say that you'll be mine.
+}
+{% endif %}

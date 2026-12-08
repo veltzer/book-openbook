@@ -1,0 +1,137 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Mele Kalikimaka"
+style = "Jazz"
+composer = "R. Alex Anderson"
+poet = "R. Alex Anderson"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "eec783ef-e70b-5735-9997-271d3042c1c5"
+location = "Ultimate-Fake-Book-C:432"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/R. Alex Anderson - Mele Kalikimaka.mxl.
+	- source revision: http://wikifonia.org/node/3460/revisions/18079/view.
+	- book index reference: Ultimate-Fake-Book-C:432 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	s1 |
+	g1 |
+	s1 | \myEndLine
+	g1 |
+	g2/b bes2:dim |
+	d1:7 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	a2:m7 d2:7 |
+	a2:m7 d2:7 | \myEndLine
+	a2:m7 d2:7 |
+	a2:m7 d2:7 |
+	g1 |
+	s1 | \myEndLine
+	g1:7 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	e1:7 |
+	s1 |
+	a2:7 d2:7 |
+	s1 | \myEndLine
+	g1 |
+	s1 |
+	s2 g2:7 |
+	e2.:aug e4:7 | \myEndLine
+	a1:m7 |
+	d1:7 |
+	g1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	d'8 d'4 d'8 cis'4 d'4 |
+	e'4 d'4 cis'4 d'4 |
+	b'2 fis'4 a'4 ~ |
+	a'2 e'4 fis'4 |
+	g'2. fis'4 |
+	g'4 fis'4 g'4 a'4 |
+	fis'1 ~ |
+	fis'2 r2 |
+	d'4. d'8 cis'4 d'4 |
+	e'4 d'4 cis'4 d'4 |
+	c''2 gis'4 b'4 ~ |
+	b'2 a'4 e'4 |
+	g'2 fis'2 |
+	e'2 d'2 |
+	b'1 ~ |
+	b'2. r4 |
+	d''4. d''8 cis''4 d''4 |
+	e''4 d''4 b'4 g'4 |
+	d''2 cis''4 c''4 ~ |
+	c''2. c''4 |
+	b'4. b'8 ais'4 g'4 |
+	c''4 b'4 gis'4 e'4 |
+	b'2 bes'4 a'4 ~ |
+	a'1 |
+	d'8 d'4 d'8 cis'4 d'4 |
+	e'4 d'4 cis'4 d'4 |
+	d''2 d''2 |
+	c''2. b'4 |
+	e''2 e''4 e''4 |
+	d''4 a'2 b'4 |
+	g'1 ~ |
+	g'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Me -- le ka -- li -- ki -- ma -- ka is the thing to say __ On a bright Ha -- wai -- ian
+	Christ -- mas Day __ That's the is -- land greet -- ing that we send to you __ from the
+	land where palm trees sway __ Here we know that Christ -- mas will be green and bright __
+	The sun to shine by day and all the stars at night __ Me -- le Ka -- li -- ki -- ma -- ka
+	is Ha -- wai -- i's way to say "\"Mer" -- ry Christ -- mas to "You\"" __
+}
+{% endif %}

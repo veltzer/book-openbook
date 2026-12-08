@@ -1,0 +1,134 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Mister Sandman"
+style = "Jazz"
+composer = "Pat Ballard"
+poet = "Pat Ballard"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "30aa0435-cf49-553b-b3a8-b16f5790f3fe"
+location = "Fakebook_Django:141"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Pat Ballard - Mister Sandman.mxl.
+	- source revision: http://wikifonia.org/node/6579/revisions/9105/view.
+	- book index reference: Fakebook_Django:141 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	aes2:6 f2:m7 |
+	bes2:m7 ees2:9 |
+	aes2:6 f2:m7 |
+	bes2:m7 ees2:9 | \myEndLine
+	\repeat volta 2 {
+	aes2:maj7 aes2:6 |
+	g2:7 g2/b |
+	c2:9 c2:7.9- |
+	f2:7 f2:aug7 | \myEndLine
+	bes2:9 d2:m7.5- |
+	ees2:9 e2:dim |
+	aes2:6 b2:dim |
+	e2:7 ees2:7 | \myEndLine
+	aes2:maj7 aes2:6 |
+	g2:7 g2/b |
+	c2:9 c2:7.9- |
+	f2:7 f2:aug7 | \myEndLine
+	bes1:m7 |
+	des1:m6 |
+	aes2:6 bes2:m11 |
+	aes2:6 f2:m7 | \myEndLine
+	} \alternative {
+	{
+	bes2:m7 ees2:9 | \myEndLineVoltaNotLast
+	}
+	{
+	bes2:m7 ees2:9 | \myEndLineVoltaLast
+	}
+	}
+	aes1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key as \major
+
+	as'8 c''8 es''8 g''8 f''8 es''8 c''8 as'8 |
+	bes'8 des''8 f''8 as''8 g''2 |
+	as'8 c''8 es''8 g''8 f''8 es''8 c''8 as'8 |
+	bes'8 des''8 f''8 as''8 g''4 es'8 f'8 |
+	\repeat volta 2 {
+	g'8 f'8 ~ f'4 r2 |
+	g'8 g'8 f'8 g'8 ~ g'4 r4 |
+	r8 as'8 as'8 g'8 as'8 as'8 r8 g'8 |
+	des'8 des'8 c'8 des'8 ~ des'4 r4 |
+	r8 g'8 g'8 f'8 g'4 r8 f'8 |
+	c'8 c'8 bes8 c'8 ~ c'8 es'8 ~ es'4 |
+	r8 bes'8 bes'8 as'8 bes'8 as'8 bes'8 as'8 |
+	b'4 b'4 c''8 bes'8 ~ bes'4 |
+	g'8 f'8 ~ f'4 r2 |
+	g'8 g'8 f'8 g'8 ~ g'4 r4 |
+	r8 as'8 as'8 g'8 as'8 as'8 r8 g'8 |
+	des'8 ~ des'8 c'8 des'8 ~ des'4 r4 |
+	bes4 des'8 f'8 ~ f'8 as'8 as'8 as'8 |
+	bes'2. as'8 bes'8 |
+	c''4 c''4 c''8 as'8 c''4 |
+	as'8 c''8 es''8 g''8 f''8 es''8 c''8 as'8 |
+	} \alternative {
+	{
+	bes'8 des''8 f''8 as''8 g''4 es'8 f'8 |
+	}
+	{
+	bes'8 des''8 f''8 as''8 g''2 ~ |
+	}
+	}
+	g''1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ Mis -- ter samd -- man bring me a
+	dream, make her com plex -- ion like peach -- es and cream. Give her two lips like ros --
+	es in clov -- ver, __ then tell her that my lone -- some nights are ov -- er. __ Sand
+	man, __ I'm so a -- lone, __ don't have no -- bod -- y to call __ my own __ Please turn
+	on __ your mag -- ic beam, Mis -- ter Sand -- man bring me a dream. _ _ _ _ _ _ _ _ _ _ _
+	_ Mis -- ter
+}
+{% endif %}

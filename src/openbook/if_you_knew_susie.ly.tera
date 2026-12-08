@@ -1,0 +1,142 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "If You Knew Susie"
+style = "Jazz"
+composer = "B.G.De Sylva, Joseph Meyer"
+poet = "B.G.De Sylva, Joseph Meyer"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "bc4af131-c133-5c88-ae4f-fc143c12ce65"
+location = "Ultimate-Fake-Book-C:317"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/B.G.De Sylva, Joseph Meyer - If You Knew Susie.mxl.
+	- source revision: http://wikifonia.org/node/5982/revisions/8267/view.
+	- book index reference: Ultimate-Fake-Book-C:317 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	c1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	a1:7 |
+	g1:7 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	c1 | \myEndLine
+	g1:7 |
+	c1:7 |
+	s1 |
+	f1 | \myEndLine
+	s1 |
+	d1:7 |
+	s1 |
+	g1:7 | \myEndLine
+	s1 |
+	c1 |
+	s1 |
+	d1:7 | \myEndLine
+	s1 |
+	d1:m7 |
+	g1:7 |
+	c1 | \myEndLine
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 g'2 |
+	\repeat volta 2 {
+	c''2 d''2 |
+	d''4 c''2 a'4 |
+	b'2 c''2 |
+	c''4 b'2. |
+	a'1 |
+	a'1 |
+	a'4 g'4 b'4 a'4 ~ |
+	a'2. g'4 |
+	b'2 c''2 |
+	c''4 b'2 g'4 |
+	a'2 b'2 |
+	b'4 a'2. |
+	g'1 |
+	g'1 |
+	e'4 f'4 fis'4 g'4 |
+	gis'4 a'4 ais'4 b'4 |
+	c''2 d''2 |
+	d''4 c''2. |
+	d''4 c''4 d''4 c''4 ~ |
+	c''1 |
+	d''2 e''2 |
+	e''4 d''2. |
+	e''4 d''4 e''4 d''4 |
+	e''4 d''4 b'4 g'4 |
+	c''2 d''2 |
+	d''4 c''2 a'4 |
+	d''2 e''2 |
+	e''4 d''2. |
+	f''1 |
+	e''4 dis''4 e''4 c''4 ~ |
+	c''1 |
+	R1 |
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	If you knew Sus -- sie like I know Sus -- ie Oh Oh oh what a girl theres none so clas --
+	sy as this fair las -- sie Oh Oh ho -- ly Mos -- es what a chas -- sis we went rid -- ing
+	she did -- nt bald back from Yon -- kers I'm the one who had to walk If you knew Sus -- ie
+	like I know Sus -- ie Oh oh what a girl.
+}
+{% endif %}

@@ -1,0 +1,129 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "(213) Cha Cha"
+style = "Jazz"
+composer = "David Torres"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "415a4dc6-5b07-57df-863b-fc2dcc7c69e8"
+location = "The_New_Real_Book_Eb_III:319"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/David Torres - (213) Cha Cha.mxl.
+	- source revision: http://wikifonia.org/node/20283/revisions/26790/view.
+	- book index reference: The_New_Real_Book_Eb_III:319 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	\repeat volta 2 {
+	g2:13.9- c2:7.9+ |
+	f2:13 d2:7.9+ |
+	e2:13 ges2:13 | \myEndLine
+	f2:11 b2:9.5- |
+	des2:13 c4.:7.5+ f8:11 |
+	s8 b4:7.5+ bes1*5/8:7 |
+	} \alternative {
+	{
+	des1*5/8/ees ees4:7 aes8:6 | \myEndLine
+	s1*5/8 aes4. | \myEndLineVoltaNotLast
+	}
+	{
+	b2:13 b4.:9.5- bes8:9 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	des2..:9 ges8:maj7 |
+	s1 |
+	f2..:9.11+ ees8:9 | \myEndLine
+	s1 |
+	des2:9 c2:7.5+ |
+	bes4.:7 a2:7.5+ aes8:13 |
+	s4. g2:7.9- c8:7.5+ | \myEndLine
+	aes1 |
+	g2:13.9- c4.:7.5+ f8:13 |
+	s2. d4:7.9+ |
+	e2:13 ges4.:13 f8:11 | \myEndLine
+	s2 f2:7.5- |
+	des2:13 c4.:7.5+ f8:11 |
+	s8 b4:7.5+ bes1*5/8:7 |
+	des1*5/8:13 c4:7.9+ f8:13 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key as \major
+
+	\partial 2 r8 c''8 bes'8 f'8 |
+	\repeat volta 2 {
+	as'2. ~ as'8 f'8 ~ |
+	f'2. r4 |
+	r8 d'8 as'8 des''8 es''8 bes'8 e'8 f'8 ~ |
+	f'2. r4 |
+	r8 b8 f'8 bes'8 as'8 es'8 bes8 f'8 |
+	r8 g'8 r8 as'8 ~ as'2 |
+	} \alternative {
+	{
+	as'4 f'8 f'8 r8 g'8 r8 f'8 ~ |
+	f'2 r8 c''8 bes'8 f'8 |
+	}
+	{
+	as'2 f'8 as'8 r8 f'8 ~ |
+	}
+	}
+	f'1 |
+	as''4 as''4 r4 r8 f'8 ~ |
+	f'1 |
+	b''4 r4 r4 r8 f'8 ~ |
+	f'2. r4 |
+	as''4 as''4 as''4 r4 |
+	r8 des''4 f''8 ~ f''8 g''4 as''8 ~ |
+	as''8 bes''4 b''8 ~ b''8 bes''8 b''8 c'''8 |
+	r2 r8 c''8 bes'8 f'8 |
+	as'2. ~ as'8 f'8 ~ |
+	f'2. r4 |
+	r8 d'8 as'8 des''8 es''8 bes'8 e'8 f'8 ~ |
+	f'2. r4 |
+	r8 b8 f'8 bes'8 as'8 es'8 bes8 f'8 |
+	r8 g'8 r8 as'8 ~ as'2 |
+	bes'4 as'8 f'8 r8 as'8 r8 f''8 |
+	\endBar
+}
+{% endif %}

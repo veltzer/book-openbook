@@ -1,0 +1,135 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Chi-baba chi-baba"
+style = "Jazz"
+composer = "Mack David, Al Hoffman, Jerry Livingstone"
+poet = "Mack David, Al Hoffman, Jerry Livingstone"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "513e6191-0e48-582b-a9d2-6cb5f062e516"
+location = "Ultimate-Fake-Book-C:121"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Mack David, Al Hoffman, Jerry Livingstone - Chi-baba chi-baba.mxl.
+	- source revision: http://wikifonia.org/node/4865/revisions/6596/view.
+	- book index reference: Ultimate-Fake-Book-C:121 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	c2. a4 |
+	g2:7 c2 |
+	c2. a4 | \myEndLine
+	g1*5/8:7 c4. |
+	c2. a4 |
+	g2:7 c2 |
+	c1 | \myEndLine
+	g2:7 c2 |
+	a2:m e2:7 |
+	a1:m |
+	a2:m e2:7 | \myEndLine
+	a1:m |
+	c2 g2:7 |
+	c1 |
+	d1:7 | \myEndLine
+	d2:m7 f4.:m g8:7 |
+	c2. a4 |
+	g2:7 c2 |
+	c2. a4 | \myEndLine
+	} \alternative {
+	{
+	d4:7 g4:7 c2 | \myEndLineVoltaNotLast
+	}
+	{
+	d4:7 g4:7 c2 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4 r8 g'8 |
+	\repeat volta 2 {
+	\times 2/3 { c''8 d''8 c''8 } \times 2/3 { b'8 a'8 a'8 } c''8 g'8 fis'8 g'8 |
+	b'8 a'8 \times 2/3 { f'8 e'8 d'8 } a'8 g'4 g'8 |
+	\times 2/3 { c''8 d''8 c''8 } \times 2/3 { b'8 a'8 b'8 } c''8 g'8 fis'8 g'8 |
+	b'8 a'8 f'4 d'8 c'4 g'8 |
+	\times 2/3 { c''8 d''8 c''8 } \times 2/3 { b'8 a'8 b'8 } c''8 g'8 fis'8 g'8 |
+	b'8 a'8 \times 2/3 { f'8 e'8 d'8 } a'8 g'4 g'8 |
+	\times 2/3 { c''8 d''8 c''8 } \times 2/3 { b'8 a'8 b'8 } c''8 g'8 fis'8 g'8 |
+	b'8 a'8 f'8 d'8 c'2 |
+	e'8 e'8 a'8 a'8 gis'8 gis'8 b'4 |
+	\times 2/3 { a'8 b'8 c''8 } b'8 a'8 e'2 |
+	e'8 e'8 a'8 a'8 gis'8 gis'8 b'8 b'8 |
+	a'1 |
+	g'8 g'8 c''8 c''8 b'8 b'8 d''4 |
+	\times 2/3 { c''8 d''8 e''8 } d''8 c''8 g'2 |
+	a'8 a'8 a'8 a'8 a'8 a'8 b'8 c''8 |
+	d''2 ~ d''4. g'8 |
+	\times 2/3 { c''8 d''8 c''8 } \times 2/3 { b'8 a'8 b'8 } c''8 g'8 fis'8 g'8 |
+	b'8 a'8 \times 2/3 { f'8 e'8 d'8 } a'8 g'4 g'8 |
+	\times 2/3 { c''8 d''8 c''8 } \times 2/3 { b'8 a'8 b'8 } c''8 g'8 fis'8 g'8 |
+	} \alternative {
+	{
+	a'8 a'8 b'8 b'8 c''4 r8 g'8 |
+	}
+	{
+	a'8 a'8 b'8 b'8 c''4 ~ c''4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Chi -- ba -- ba chi -- ba -- ba ch -- wa -- wa En -- ja -- la -- wa cook -- a la goom --
+	ba Chi -- ba -- ba chi -- ba -- ba chi -- wa -- wa my bam -- bi -- no go to sleep Chi --
+	ba -- ba chi -- ba -- ba chi -- wa -- wa En -- ja -- la -- wa cook -- a -- la goom -- ba
+	chi -- ba -- ba chi -- ba -- ba chi -- wa -- wa my bam -- bi -- no go to sleep. All the
+	stars are in the skies read -- y to say good -- night cant -- you see your doll is
+	sleep -- y too Close your drows -- y lit -- tle eyes Ma -- ma will hold you tight While
+	she sings a lul -- la -- bye to you Chi ba -- ba chi -- ba -- ba chi -- wa -- wa en -- ja
+	la -- wa cook -- a -- la goom -- ba chi -- ba -- ba chi -- ba -- ba chi -- wa -- wa my
+	bam -- bi -- no go to sleep. Chi bi -- no go to sleep.
+}
+{% endif %}

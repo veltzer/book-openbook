@@ -1,0 +1,127 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Tom Dooley"
+style = "Jazz"
+composer = "Traditional"
+poet = "Traditional"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c8833147-7e16-5f1e-899f-b292a870c190"
+location = "Ultimate-Fake-Book-C:686"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional - Tom Dooley.mxl.
+	- source revision: http://wikifonia.org/node/5798/revisions/8133/view.
+	- book index reference: Ultimate-Fake-Book-C:686 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f1 |
+	s1 |
+	s1 |
+	c1:7 | \myEndLine
+	s2 g2:m |
+	c1:7 |
+	s2 g2:m7 |
+	f1 | \myEndLine
+	s1 |
+	f1 |
+	s1 |
+	s1 | \myEndLine
+	c1:7 |
+	s2 g2:m7 |
+	s1 |
+	s2 g2:m7 | \myEndLine
+	f1 |
+	}
+	f1 |
+	f1 |
+	c2:7 g2:m7 | \myEndLine
+	f1 |
+	c2:7 g2:m7 |
+	f1 |
+	s2 c2 | \myEndLine
+	f1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	c'8 c'4 c'8 d'4 f'4 |
+	r4 a'4 a'2 |
+	c'8 c'4 c'8 d'4 f'4 |
+	g'1 |
+	c'8 c'4 c'8 d'4 f'4 |
+	r4 g'4 g'2 |
+	g'8 g'4 a'8 f'4 d'4 |
+	f'1 |
+	r2 r4 c'4 |
+	c'8 c'4. d'4 f'4 |
+	a'4 a'2. |
+	c'8 c'4. d'4 f'4 |
+	g'1 |
+	c'8 c'4. d'4 f'4 |
+	g'4 g'2. |
+	g'8 g'4. f'4 d'4 |
+	f'2. r4 |
+	}
+	f'2. r4 |
+	f'2. r4 |
+	g'8 g'4 a'8 f'4 d'4 |
+	f'2. r4 |
+	g'8 g'4 a'8 f'4 d'4 |
+	f'2. r4 |
+	f'8 f'4 c'8 d'8 c'8 d'4 |
+	f'2. r4 |
+	R1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Hang down your head Tom Doo -- ley hang down your head and cry hang down your head Tom
+	Doo -- ley poor boy, you're bound to die I met her on the moun -- tain then I took her
+	life met her on the moun -- tain stuck her with my knife
+}
+{% endif %}

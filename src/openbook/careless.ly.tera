@@ -1,0 +1,155 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Careless"
+style = "Jazz"
+composer = "Lew Quadling,"
+poet = "Eddy Howard, Dick Jurgens"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "7cd5736f-4e09-5cd3-8804-4a32ed98c742"
+location = "Ultimate-Fake-Book-C:110"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Lew Quadling, Eddy Howard, Dick Jurgens - Careless.mxl.
+	- source revision: http://wikifonia.org/node/18480/revisions/24472/view.
+	- book index reference: Ultimate-Fake-Book-C:110 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	b4:7 c2.:7 |
+	bes1*1/6:7 c1*7/12:7 bes4:7 |
+	g1:m7 |
+	a2.:m g4:m | \myEndLine
+	e4 f2. |
+	e1*1/6 f1*7/12 e4 |
+	c1:m |
+	d1:7 | \myEndLine
+	s4 g2.:m7 |
+	a1:m |
+	g1:dim |
+	d1:m | \myEndLine
+	s4 g2.:7 |
+	s4 g2.:9 |
+	s4 bes2. |
+	des1:m | \myEndLine
+	b4:7 c2.:7 |
+	b1*1/6:7 c1*7/12:7 b4:7 |
+	g1:m7 |
+	a2.:m g4:m | \myEndLine
+	e4 f2. |
+	e1*1/6 f1*7/12 e4 |
+	c1:m |
+	d1:7 | \myEndLine
+	s4 g2.:m7 |
+	bes4 bes4:m a4:m c4:7 |
+	f2 d2:m |
+	d2.:9 d4:aug | \myEndLine
+	f4:aug g2:9 f4:aug |
+	g2.:m7 g4:dim |
+	} \alternative {
+	{
+	f2 c4 f4 |
+	d4 g4:m d2:dim | \myEndLineVoltaNotLast
+	}
+	{
+	f2 ees2 |
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key f \major
+
+	\repeat volta 2 {
+	b'4 c''2. |
+	\times 2/3 { b'4 c''4 b'4 } c''4 b'4 |
+	bes'2. c''4 |
+	a'2. g'4 |
+	e'4 f'2. |
+	\times 2/3 { e'4 f'4 e'4 } f'4 e'4 |
+	es'2. f'4 |
+	d'1 |
+	r4 d'4 e'4 f'4 |
+	a'4 c''2 a'4 |
+	g'2 ~ \times 2/3 { g'4 e'4 g'4 } |
+	f'1 |
+	r4 d'4 e'4 f'4 |
+	g'4 a'2. |
+	r4 d''4 d''4 d''4 |
+	as'1 |
+	b'4 c''2. |
+	\times 2/3 { b'4 c''4 b'4 } c''4 b'4 |
+	bes'2. c''4 |
+	a'2. g'4 |
+	e'4 f'2. |
+	\times 2/3 { e'4 f'4 e'4 } f'4 e'4 |
+	es'2. f'4 |
+	d'1 |
+	r4 d'4 e'4 f'4 |
+	a'4 g'4 a'4 bes'4 |
+	c''2 a'2 |
+	e''2. d''4 |
+	cis''4 d''2 des''4 |
+	c''4 g'2 a'4 |
+	} \alternative {
+	{
+	f'1 |
+	R1 |
+	}
+	{
+	f'1 ~ |
+	f'2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Care -- less now that you've got me lov -- ing you, You're care -- less care -- less in
+	ev -- "'ry" -- thing you do. You break ap -- point -- ments and think __ you are smart. If
+	you're not care -- ful You'll break my heart. Care -- less now that my brid -- ges all are
+	burned, Your're care -- less Care -- les in things where I'm con -- cerned, Are you just
+	care -- less as you seem to be? Or do you just care less for me? me?
+}
+{% endif %}

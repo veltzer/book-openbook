@@ -1,0 +1,138 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "So Blue"
+style = "Jazz"
+composer = "B.G.De Sylva: Lew Brown, Ray Henderson"
+poet = "B.G.De Sylva: Lew Brown, Ray Henderson"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "5eb64acc-d269-53a4-8618-a43cf0314285"
+location = "The_Real_Book_Of_Blues:228"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/B.G.De Sylva: Lew Brown and Ray Henderson - So Blue.mxl.
+	- source revision: http://wikifonia.org/node/21968/revisions/29004/view.
+	- book index reference: The_Real_Book_Of_Blues:228 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	ees2. |
+	g2.:7/d |
+	c2.:7 | \myEndLine
+	f2:m aes4:m |
+	ees2./bes |
+	b2:7 bes4:7 |
+	ees2. | \myEndLine
+	} \alternative {
+	{
+	f2:m7 bes4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	ees2. | \myEndLineVoltaLast
+	}
+	}
+	aes2. |
+	aes2.:m |
+	ees2./g | \myEndLine
+	f2.:7 |
+	ees2./bes |
+	c2.:7 |
+	f2.:m7 | \myEndLine
+	bes2.:7 |
+	ees2. |
+	g2.:7/d |
+	c2.:7 | \myEndLine
+	f2:m aes4:m |
+	ees2./bes |
+	b2:7 bes4:7 |
+	ees2. | \myEndLine
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key es \major
+
+	\partial 4 bes'4 |
+	\repeat volta 2 {
+	es'4 ~ es'8. f'16 g'8. bes'16 |
+	b'4 ~ b'8. a'16 g'8. a'16 |
+	bes'4 ~ bes'8. as'16 g'8. bes'16 |
+	as'4 ~ as'8. g'16 f'8. as'16 |
+	g'4 ~ g'8. f'16 es'8. f'16 |
+	ges'2 f'4 |
+	es'2. ~ |
+	} \alternative {
+	{
+	es'4 r4 bes'4 |
+	}
+	{
+	es'4 r4 r8 es''8 |
+	}
+	}
+	f''8 f''8 ~ f''4. es''8 |
+	f''8 f''8 ~ f''4. es''8 |
+	f''8 f''8 ~ f''4. es''8 |
+	f''8 f''8 ~ f''4. es''8 |
+	c''8 c''8 ~ c''4. bes'8 |
+	c''8 c''8 ~ c''4. bes'8 |
+	f'2. ~ |
+	f'4 r4 bes'4 |
+	es'4 ~ es'8. f'16 g'8. bes'16 |
+	b'4 ~ b'8. a'16 g'8. a'16 |
+	bes'4 ~ bes'8. as'16 g'8. bes'16 |
+	as'4 ~ as'8. g'16 f'8. as'16 |
+	g'4 ~ g'8. f'16 es'8. f'16 |
+	ges'2 f'4 |
+	es'2. ~ |
+	es'4 r4 r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I knew I'd miss your smile and miss your kiss -- es for a -- while but nev -- er knew that
+	I'd be oh, So Blue I _ both sleep -- ing and wak -- ing my poor heart is ach -- ing you
+	know, Dear, it's break -- ing for you. I'll be in Heav -- en when I hold you in my arms
+	a -- gain but un -- til then I'll just be oh, So Blue.
+}
+{% endif %}

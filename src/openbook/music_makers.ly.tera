@@ -1,0 +1,157 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Music Makers"
+style = "Jazz"
+composer = "Harry James"
+poet = "Don Raye"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "96822752-fb17-5a0d-afb5-a7388e4e8921"
+location = "Ultimate-Fake-Book-C:451"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Harry James, Don Raye - Music Makers.mxl.
+	- source revision: http://wikifonia.org/node/20237/revisions/26722/view.
+	- book index reference: Ultimate-Fake-Book-C:451 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f2:m7 bes2:7 |
+	f2:m7 bes2:7 |
+	ees1:maj7 |
+	s1 | \myEndLine
+	f2:m7 bes2:7 |
+	f2:m7 bes2:7 |
+	ees1:maj7 |
+	g2:m7 c2:7 | \myEndLine
+	f2:m7 bes2:7 |
+	f2:m7 bes2:7 |
+	ees1:maj7 |
+	s1 | \myEndLine
+	f2:m7 bes2:7 |
+	f2:m7 bes2:7 |
+	ees1:maj7 |
+	s1 | \myEndLine
+	g1:7 |
+	aes4.:7 g1*5/8:7 |
+	c1:7 |
+	des4.:7 c1*5/8:7 | \myEndLine
+	f1:7 |
+	ges4.:7 f1*5/8:7 |
+	b1:7 |
+	f2:m7 bes2:7 | \myEndLine
+	f2:m7 bes2:7 |
+	f2:m7 bes2:7 |
+	ees1:maj7 |
+	s1 | \myEndLine
+	f2:m7 bes2:7 |
+	f2:m7 bes2:7 |
+	} \alternative {
+	{
+	ees1:maj7 |
+	g2:m7 c2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	ees1:maj7 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	\repeat volta 2 {
+	f'8 g'8 as'4 bes'2 |
+	f'8 g'8 as'4 bes'2 |
+	es'8 f'8 g'4 bes'2 |
+	r8 es''4. c''8 bes'8 g'8 bes'8 |
+	f'8 g'8 as'4 bes'2 |
+	f'8 g'8 as'4 bes'4 c''4 |
+	es'4. es'8 ~ es'2 ~ |
+	es'2 r2 |
+	f'8 g'8 as'4 bes'2 |
+	f'8 g'8 as'4 bes'2 |
+	es'8 f'8 g'4 bes'2 |
+	r8 es''4. c''8 bes'8 g'8 bes'8 |
+	f'8 g'8 as'4 bes'2 |
+	f'8 g'8 as'4 bes'4 c''4 |
+	es'4. es'8 ~ es'2 ~ |
+	es'2 r2 |
+	d''8 d''4 d''8 ~ d''8 g'8 b'4 |
+	es''4. d''8 ~ d''4 r4 |
+	d''8 d''4 d''8 ~ d''8 g'8 bes'4 |
+	es''4. d''8 ~ d''4 r4 |
+	d''8 d''4 d''8 ~ d''8 f'8 a'4 |
+	es''4. d''8 d''4 r4 |
+	des''8 des''4 des''8 ~ des''8 es''8 des''4 |
+	c''4. ces''8 ~ ces''4 bes'4 |
+	f'8 g'8 as'4 bes'2 |
+	f'8 g'8 as'4 bes'2 |
+	es'8 f'8 g'4 bes'2 |
+	r8 es''4. c''8 bes'8 g'8 bes'8 |
+	f'8 g'8 as'4 bes'2 |
+	f'8 g'8 as'4 bes'4 c''4 |
+	} \alternative {
+	{
+	es''4. es''8 ~ es''2 ~ |
+	es''2 r2 |
+	}
+	{
+	es''4. es''8 ~ es''2 ~ |
+	es''2 r2 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Though the man's dead, some -- where I read Shake -- speare once said, "\"You" folks can
+	have the men who make laws, give me the mu -- sic mak -- "ers.\"" __ I'd give my vote,
+	just for one note Men -- dels -- sohn wrote, and let you have the men that make laws, give
+	me the mu -- sic mak -- ers. __ Clas -- sic mu -- sic or low down, __ I like op -- "'ra"
+	or eight beats. __ There's no need __ for a show -- down, __ _ crit -- ic say __ they're
+	all great beats! __ So, let me re -- peat, give me the beat, rhyth -- mic or sweet, and
+	you can have the men who make laws, give me the mu -- sic mak -- ers. __ mak -- ers. __
+}
+{% endif %}

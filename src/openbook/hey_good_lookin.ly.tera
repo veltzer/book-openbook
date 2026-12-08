@@ -1,0 +1,158 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Hey Good Lookin'"
+style = "Jazz"
+composer = "Hank Williams"
+poet = "Hank Williams"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1479b620-04bf-5b13-a07d-0d8ed12b6473"
+location = "Ultimate-Fake-Book-C:248"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Hank Williams - Hey Good Lookin'.mxl.
+	- source revision: http://wikifonia.org/node/4439/revisions/5982/view.
+	- book index reference: Ultimate-Fake-Book-C:248 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	c1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	d1:7 |
+	g1:7 |
+	c1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	d1:7 |
+	g1:7 |
+	c1 | \myEndLine
+	s1 |
+	f1 |
+	c1 |
+	f1 | \myEndLine
+	c1 |
+	f1 |
+	c1 |
+	d1:7 | \myEndLine
+	g1:7 |
+	c1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	d1:7 |
+	g1:7 |
+	} \alternative {
+	{
+	c1 | \myEndLine
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	c1 | \myEndLine
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4 c''4 |
+	\repeat volta 2 {
+	c''2. a'4 |
+	g'8 a'8 r4 r4 c''4 |
+	c''2 g'4 a'4 |
+	g'8 a'8 r4 r2 |
+	a'8 gis'8 a'4 a'4 a'4 |
+	b'4 b'4 a'4 g'4 |
+	c''1 ~ |
+	c''2 r2 |
+	c''2. a'4 |
+	g'8 a'8 r4 r4 c''4 |
+	c''2 g'4 a'4 |
+	g'8 a'8 r4 r2 |
+	a'8 gis'8 a'4 a'4 a'4 |
+	b'4 b'4 a'4 g'4 |
+	c''1 ~ |
+	c''2 c''4 c''8 c''8 |
+	a'4 a'4 c''4 c''8 c''8 |
+	a'4 g'8 e'8 g'4. g'8 |
+	a'4 a'8 a'8 c''4 c''4 |
+	a'8 g'8 e'4 g'2 |
+	a'4 c''8 a'8 c''4 c''8 c''8 |
+	a'4 g'4 g'8 g'8 b'8 c''8 |
+	d''8 d''8 d''4 d''4 d''8 c''8 |
+	b'4 g'4 g'2 |
+	c''2. a'4 |
+	g'8 a'8 r4 r2 |
+	c''2 g'4 a'4 |
+	g'8 a'8 r4 r2 |
+	a'8 gis'8 a'4 a'4 a'4 |
+	b'4 b'4 a'4 g'4 |
+	} \alternative {
+	{
+	c''1 ~ |
+	c''2. c''4 |
+	}
+	{
+	c''1 ~ |
+	c''2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Hey hey good look -- in _ what cha got cook -- in how's a -- bout cook -- "in'" some --
+	"thin'" up with me hey sweet ba -- by _ dont you think may -- be we could find us a brand
+	new rec -- i -- pe I got a hot rod Ford and a two dol -- lar bill and I know a spot right
+	o -- ver the hill there's so -- da pop and the danc -- in's free so if you wan -- na have
+	fun come a -- long with me hey, good look -- in what cha got cook -- in how's a -- bout
+	cook -- in some -- thin up with me I'm
+}
+{% endif %}

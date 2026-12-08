@@ -1,0 +1,181 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "There's No Business Like Show Business"
+style = "Jazz"
+composer = "Irving Berlin"
+poet = "Irving Berlin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "be9bc91b-5b33-535f-a0e4-8f567eedab23"
+location = "Ultimate-Fake-Book-C:657"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Irving Berlin - There's No Business Like Show Business.mxl.
+	- source revision: http://wikifonia.org/node/6059/revisions/8389/view.
+	- book index reference: Ultimate-Fake-Book-C:657 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	c1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	} \alternative {
+	{
+	c1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	s1 | \myEndLine
+	a1:m7 |
+	d1:7 |
+	s1 |
+	d1:m7 | \myEndLine
+	g1:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	a1:7 |
+	s1 |
+	\repeat volta 2 {
+	d1:m |
+	g1:7 | \myEndLine
+	c1 |
+	a1:7 |
+	} \alternative {
+	{
+	d1 |
+	g1:7 | \myEndLine
+	c1 |
+	a1:7 | \myEndLineVoltaNotLast
+	}
+	{
+	d1 |
+	g1:7 | \myEndLine
+	c1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4 g'4 |
+	\repeat volta 2 {
+	c''2. c'4 ~ |
+	c'4 c'4 c'2 |
+	g'2. c'4 ~ |
+	c'4 c'4 c'2 |
+	g'2. c'4 ~ |
+	c'4 c'4 c'2 |
+	e'1 ~ |
+	e'1 |
+	b4 c'4 d'4 e'4 |
+	f'4 g'4 a'4 b'4 |
+	c''2 c''2 ~ |
+	c''1 |
+	b4 c'4 d'4 e'4 |
+	f'4 g'4 a'4 b'4 |
+	} \alternative {
+	{
+	c''1 ~ |
+	c''1 |
+	b4 c'4 d'4 e'4 |
+	f'4 g'4 a'4 b'4 |
+	c''2 c''2 ~ |
+	c''4 a'4 b'4 c''4 |
+	d''2 d''2 ~ |
+	d''4 b'4 a'4 b'4 |
+	a'1 ~ |
+	a'2 g'2 |
+	}
+	{
+	a'1 ~ |
+	}
+	}
+	a'1 |
+	R1 |
+	\repeat volta 2 {
+	d'4 e'4 f'4 g'4 |
+	a'4 b'4 c''4 d''4 |
+	e''2 e''4 cis''4 ~ |
+	cis''2. a'4 |
+	} \alternative {
+	{
+	d''2 d''4 b'4 ~ |
+	b'4 a'4 g'2 |
+	c''2 c''4 a'4 ~ |
+	a'1 |
+	}
+	{
+	d''2. b'4 ~ |
+	b'4 c''4 d''2 |
+	c''1 ~ |
+	c''2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	There's no bus -- "'ness" like show bus -- "'ness" like no bus -- "'ness" I know __ ev --
+	ry -- thing a -- bout it is ap -- peal -- ing __ ev -- ry -- thing that traf -- fic will
+	al -- low __ no -- where could you get that hap -- py feel -- ing __ when you are steal --
+	ing __ that ex -- tra bow __ there's low __ e -- ven with a tur -- key that you know will
+	fold __ you may be strand -- ed out in the cold __ go on __ with the show. __
+}
+{% endif %}

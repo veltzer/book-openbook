@@ -1,0 +1,97 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Five Long Years"
+style = "Jazz"
+composer = "Eddie Boyd"
+poet = "Eddie Boyd"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "903f766b-6897-58d0-b081-f76ce6af5276"
+location = "The_Real_Book_Of_Blues:88"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Eddie Boyd - Five Long Years.mxl.
+	- source revision: http://wikifonia.org/node/811/revisions/1075/view.
+	- book index reference: The_Real_Book_Of_Blues:88 (real_books_archive.gi/index); index pagination is not a verified PDF page number.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a local PDF edition; the book-index page number may differ.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	c1.:7 |
+	f1.:7 |
+	c1.:7 | \myEndLine
+	s1. |
+	f1.:7 |
+	s1. |
+	c1.:7 | \myEndLine
+	s1. |
+	g1.:7 |
+	f1.:7 |
+	c1.:7 | \myEndLine
+	s1*9/8
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 80
+	\time 12/8
+	\key c \major
+
+	\partial 4 g'8 bes'8 |
+	c''4 bes'8 c''4 bes'8 c''4 e''8 r4. |
+	r4 c''8 es''4 f''8 f''4 es''8 d''8 c''8 a'8 |
+	c''4. r4. r2. |
+	r2. r4. r8 c''8 c''8 |
+	es''4 c''8 g'4 f'8 es'4 c'8 r4. |
+	r4 c''8 es''4 f''8 f''4 es''8 d''8 c''8 a'8 |
+	c''4. r4. r2. |
+	r2. r4. r8 c''8 c''8 |
+	c''4 c''8 c''8 bes'8 c''8 c''8 bes'8 g'8 ~ g'4. |
+	r4 c''8 es''8 es''8 c''8 r8 g''8 es''8 f''16 es''16 c''4 |
+	r2. r4. r8. e'16 f'16 e'16 |
+	f'16 e'16 ~ e'4 r2.
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	If you've ev -- er been mis -- treat -- ed, you know just what I'm talk -- "in'" a -- bout
+	If you've ev -- er been mis -- treat -- ed, you know just what I'm talk -- "in'" a -- bout
+	I work five long years for one wo -- man _ and she had the nerve _ _ _ _ to kick me out.
+}
+{% endif %}
