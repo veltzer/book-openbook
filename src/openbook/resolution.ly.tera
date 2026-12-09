@@ -1,0 +1,135 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Resolution"
+style = "Jazz"
+composer = "Mahavishnu"
+piece = "Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d8af3932-bf2f-54be-a008-a3ac746f0814"
+location = "rbk1:363"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 376, printed page 363 (the cleaner second scan was used for reading; both agree).
+	- the page has a 12-bar chords-only intro (each chord held two bars, melody tacet), then the 24-bar theme of whole notes tied into quarter-note figures, ending on a held note with fermata and a snare roll.
+	- the page prints the tempo marking as Rock, quarter = 90 (handwriting hard to read) and the composer as Mahavishnu.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- last bar: the final high note (above the staff, two ledger lines, fermata) read as C6 by analogy with the rising whole-note pattern; the bar is otherwise a snare-roll slash.
+	- theme bars 12 and 24: the scan shows a natural sign before the last quarter (F); the engraver prints it as needed.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	aes1/a |
+	s1 |
+	bes1/a |
+	s1 | \myEndLine
+	a1:m |
+	s1 |
+	d1/a |
+	s1 | \myEndLine
+	a1:m |
+	s1 |
+	bes1/a |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	aes1/a |
+	s1 |
+	bes1/a |
+	s1 | \myEndLine
+	a1:m |
+	s1 |
+	d1/a |
+	s1 | \myEndLine
+	a1:m |
+	s1 |
+	bes1/a |
+	s1 | \myEndLine
+	aes1/a |
+	s1 |
+	bes1/a |
+	s1 | \myEndLine
+	a1:m |
+	s1 |
+	d1/a |
+	s1 | \myEndLine
+	a1:m |
+	s1 |
+	bes1/a |
+	s1 | \myEndLine
+	aes1/a |
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Rock" 4 = 90
+	\time 4/4
+	\key c \major
+
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	c'1 ~ |
+	c'4 c' bes aes |
+	d'1 ~ |
+	d'4 d' c' bes |
+	e'1 ~ |
+	e'4 e' d' c' |
+	fis'1 ~ |
+	fis'4 fis' e' d' |
+	g'1 ~ |
+	g'4 g' fis' e' |
+	a'1 ~ |
+	a'4 a' g' f' |
+	c''1 ~ |
+	c''4 c'' bes' aes' |
+	d''1 ~ |
+	d''4 d'' c'' bes' |
+	e''1 ~ |
+	e''4 e'' d'' c'' |
+	fis''1 ~ |
+	fis''4 fis'' e'' d'' |
+	g''1 ~ |
+	g''4 g'' fis'' e'' |
+	a''1 ~ |
+	a''4 a'' g'' f'' |
+	c'''1 \fermata |
+}
+{% endif %}

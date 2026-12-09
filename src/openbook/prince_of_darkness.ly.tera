@@ -1,0 +1,87 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Prince of Darkness"
+style = "Jazz"
+composer = "Wayne Shorter"
+piece = "Up Tempo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "034e9fb8-3e96-55c6-a0aa-cadddb9413c7"
+location = "rbk1:354"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf (and the cleaner second scan The Real Book of Jazz Volume I.pdf), PDF page 362, printed page 354.
+	- tempo is an editorial practice suggestion.
+	- the page shows a second staff with the rhythm figure, only the melody is written here; the last bar is marked FINE with the repeat.
+	- the book writes the chord of bars 11 and 12 as Bb maj7 with #5 and #11, and Bb maj7 with #11.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the key signature region is smudged; no key signature is read, accidentals are written in the melody (B flat, A flat).
+	- bar 3 and bar 7: the rhythm dotted quarter, eighth, half note on one repeated C was inferred from the spacing, the eighth head is blurred.
+	- bar 4: the third note of the eighth-note figure carries an accidental sign, read as B natural (could be A).
+	- bar 16: the tie from the last C into bar 1 at the repeat is not written.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2 s2 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:m9 | s1 | g1:m9 | s1 | \myEndLine
+		bes1:m7 | s1 | g1:m9 | s1 | \myEndLine
+		ges1:maj7 | s1 | bes1:maj7.5+.11+ | bes1:maj7.11+ | \myEndLine
+		bes1:7 | ees1:m7 | g1:m9 | s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Allegro" 4 = 200
+	\time 4/4
+	\key c \major
+
+	\partial 2 g'8 a' bes' c''~ |
+	\repeat volta 2 {
+		c''2. c''4-. |
+		r2 d''8 c'' bes' c''~ |
+		c''4. c''8 c''2 |
+		r2 d''8 c'' b' c''~ |
+		c''2. c''4-. |
+		r2 d''8 c'' bes' c''~ |
+		c''4. c''8 c''2 |
+		r2 c''8 d'' e'' f''~ |
+		f''2. f''4-. |
+		r2 d''8 c'' bes' a'~ |
+		a'2. bes'4~ |
+		bes'1 |
+		g'2. bes'4 |
+		r2 aes'4. g'8~ |
+		g'1 |
+		r2 g'8 a' bes' c'' _\markup{ \bold\tiny {Fine} } |
+	}
+}
+{% endif %}

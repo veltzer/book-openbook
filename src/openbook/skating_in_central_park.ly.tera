@@ -1,0 +1,119 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Skating in Central Park"
+style = "Jazz"
+composer = "John Lewis"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "13f7cd42-346f-52f3-b9e7-eca3d6cfe0a6"
+location = "rbk1:384"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 392, printed page 384 (cross-checked with the cleaner scan in The Real Book of Jazz Volume I.pdf).
+	- tempo is an editorial practice suggestion.
+	- the page says "Form: AABA" and "D.C. al Fine"; "(FINE)" is printed under the last bar of part A, written here on that bar.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the time signature overwrites the key signature; written in C major with accidentals, 3/4.
+	- part B bars 4-8 (flats): which notes carry the flat (B flat versus C flat) was judged from the position of the flat signs; check by ear.
+	- part B last bar: the run before the final quarter note (F G A flat B, then D) has a natural sign and a crowded beam; the fourth note could be A natural.
+	- the last bar line of part B shows repeat dots next to "D.C. al Fine"; not written as a repeat.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c2.:maj7 | g:7 | c:maj7 | g:7 | d:m7 | g:7 | \myEndLine
+		c:maj7 | c:7.5+ | f:maj7 | b:7 | e:m7 | a:m7 | \myEndLine
+		d:m7 | g:7 | c:maj7 |
+	} \alternative {
+		{
+			g2.:7 | \myEndLineVoltaNotLast
+		}
+		{
+			c2.:7.5+ | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f2.:m | f:m/e | f:m/ees | f:m/d | ees:maj7 | ees/d | \myEndLine
+	ees/c | ees/bes | a:m | a:m/g | fis:m7.5- | s | \myEndLine
+	f:m7 | s | d:m7 | g:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium" 4 = 120
+	\time 3/4
+	\key c \major
+
+	\repeat volta 2 {
+		e''2. |
+		e''2 ~ e''8 d''8 |
+		c''2. |
+		r8 g'8 a'8 b'8 c''8 e''8 |
+		a''2. |
+		g''2 ~ g''8 f''8 |
+		e''2. ~ |
+		e''2. |
+		a'2. |
+		b'2 a'4 |
+		g'2. |
+		a'2 g'4 |
+		f'2. |
+		g'2 f'4 |
+		e'2._\markup{ \bold\tiny {Fine} } |
+	} \alternative {
+		{
+			r8 g'8 aes'8 b'8 d''4 |
+		}
+		{
+			aes'4. bes'4. |
+		}
+	}
+
+	c''2. |
+	c''2 ~ c''8 c''8 |
+	c''4. f''4. ~ |
+	f''4 c''4 bes'4 |
+	bes'2. |
+	bes'2 ~ bes'8 bes'8 |
+	bes'4. ees''4. ~ |
+	ees''2 bes'4 |
+	a'2. |
+	a'2 ~ a'8 a'8 |
+	a'4. d''4. ~ |
+	d''2 a'4 |
+	aes'2. |
+	aes'2 g'4 |
+	f'2. ~ |
+	f'8 g'8 aes'8 b'8 d''4_\markup{ \bold\tiny {D.C. al Fine} } |
+}
+{% endif %}

@@ -1,0 +1,97 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Slowly Gone, Bygone"
+style = "Jazz"
+composer = "Dave Samuels"
+piece = "Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "20a8e14f-4ea6-5b7e-9bd8-9ce8e39fb339"
+location = "rbk1:385"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 393, printed page 385 (cross-checked with the cleaner scan in The Real Book of Jazz Volume I.pdf).
+	- tempo is an editorial practice suggestion.
+	- the page is marked INTRO over the first four bars (repeated); the last four bars of the page repeat the intro figure and end with a repeat sign, written here as a 20-bar repeated section.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 5 of the main section (E7): the beaming of the first three eighths (E, F sharp, G) is hard to see; rhythm was reconstructed to fill four beats.
+	- measure 7 of the main section (B7): first two notes (D sharp and F sharp) and the rhythm are unclear.
+	- measure 13 of the main section: the first note could be A or B.
+	- whether the repeat sign at the end of the page returns to the start of the main section (as written) or elsewhere.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		g1:7sus4 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		e1:7 | f1:maj7 | b1:7 | c1:maj7 | \myEndLine
+		cis1:dim7 | d1:m7 | b1:7 | c1:maj7 | \myEndLine
+		fis1:m7.5- | f1:maj7 | c1:maj7 | d1:7 | \myEndLine
+		g1:7sus4 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba" 4 = 120
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+		a'4. g'8 ~ g'2 ~ |
+		g'1 |
+		a'4 g'2. ~ |
+		g'1 |
+	}
+
+	\repeat volta 2 {
+		e''8 fis'8 g'8 e'4 f''4 e''8 ~ |
+		e''8 c''4 a'8 e'2 |
+		dis'8 fis'4 c''4 b'4 a'8 |
+		g'1 |
+		e'8 g'4 bes'4 g'4 a'8 ~ |
+		a'1 |
+		b'8 c''4 fis''4 dis''4 g''8 ~ |
+		g''1 |
+		a''2. g''4 |
+		f''2. e''4 |
+		d''4. c''8 g'4 c''4 |
+		d''2. c''4 |
+		a'4. g'8 ~ g'2 ~ |
+		g'1 |
+		a'4 g'2. ~ |
+		g'1 |
+	}
+}
+{% endif %}

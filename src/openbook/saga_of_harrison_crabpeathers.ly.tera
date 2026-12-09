@@ -1,0 +1,309 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Saga Of Harrison Crabfeathers"
+style = "Jazz"
+composer = "Steve Kuhn"
+piece = "Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5771dc61-fc65-53b7-8bd2-5420404249e5"
+location = "rbk1:365"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 378, printed page 365 (the cleaner second scan was used for reading).
+	- the page titles the tune "Saga Of Harrison Crabfeathers"; the index spells it Crabpeathers.
+	- after the 56-bar theme the page gives a solo form (A: E-7 aeolian 8 bars, C lydian 4, E-7 4; B: D-7 aeolian 8, Bb lydian 4, D-7 4; C: Ab lydian 8; D: C-7 aeolian 8, Ab lydian 4, C-7 4) with the repeat signs as printed, written here as four Instr sections with rests in the voice; "after solos, D.C. al fermata".
+	- the chords that the book writes as lydian (lyd.) are written as maj7#11.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the theme has no printed natural signs on the F notes under the Ab and D minor/Bb chords except one cautionary natural (theme bar 18); F is written natural throughout (the key signature has F sharp).
+	- theme bar 36: the last half note (flat sign, high) read as Bb4 (could be C5).
+	- theme bar 54: the half note C4 has no visible third beat; a quarter rest was added to fill the bar.
+	- theme bars 52-53 (fermatas): both fermatas are inside one bracket on the scan, probably meaning they are only played after the D.C.
+	- theme bars 34-48: the E flat/F distinctions rely on small flat signs.
+	- theme bars 49 and 51: first note could be G4 or A4 (read as G by analogy with bar 25).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e2.:m |
+	s2. |
+	s2. |
+	s2. |
+	c2.:maj7 |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	a2.:m |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	e2.:m |
+	s2. |
+	s2. |
+	s2. |
+	d2.:m |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	bes2.:maj7 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	g2.:m |
+	s2. |
+	s2. |
+	s2. |
+	d2.:m |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	aes2.:maj7 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. |
+	c2.:m |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	aes2.:maj7 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	f2.:m |
+	s2. |
+	s2. |
+	s2. |
+	s2. |
+	c2.:m | \myEndLine
+	s2. |
+	s2. |
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "Instr"
+		\startPart
+		e2.:m7 |
+		s2. |
+		s2. |
+		s2. | \myEndLine
+		s2. |
+		s2. |
+		s2. |
+		s2. | \myEndLine
+		c2.:maj7.11+ |
+		s2. |
+		s2. |
+		s2. | \myEndLine
+		e2.:m7 |
+		s2. |
+		s2. |
+		s2. | \myEndLine
+		\endPart
+
+		\myMark "Instr"
+		\startPart
+		d2.:m7 |
+		s2. |
+		s2. |
+		s2. | \myEndLine
+		s2. |
+		s2. |
+		s2. |
+		s2. | \myEndLine
+		bes2.:maj7.11+ |
+		s2. |
+		s2. |
+		s2. | \myEndLine
+		d2.:m7 |
+		s2. |
+		s2. |
+		s2. | \myEndLine
+		\endPart
+
+		\myMark "Instr"
+		\startPart
+		aes2.:maj7.11+ |
+		s2. |
+		s2. |
+		s2. | \myEndLine
+		s2. |
+		s2. |
+		s2. |
+		s2. | \myEndLine
+		\endPart
+
+		\myMark "Instr"
+		\startPart
+		c2.:m7 |
+		s2. |
+		s2. |
+		s2. | \myEndLine
+		s2. |
+		s2. |
+		s2. |
+		s2. | \myEndLine
+		aes2.:maj7.11+ |
+		s2. |
+		s2. |
+		s2. | \myEndLine
+		c2.:m7 |
+		s2. |
+		s2. |
+		s2. | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz Waltz" 4 = 180
+	\time 3/4
+	\key e \minor
+
+	b'2 d''4 |
+	a'2 g'4 |
+	b'2 e''4 |
+	a'2 g'4 |
+	e'4 fis' g' |
+	fis'2 d'4 |
+	e'2. ~ |
+	e'2 b'4 |
+	b'4 a' g' |
+	fis'2 e'4 |
+	b'4 a' g' |
+	fis'2 d'4 |
+	e'2. ~ |
+	e'2. ~ |
+	e'2. ~ |
+	e'2. |
+	a'2 c''4 |
+	g'2 f'4 |
+	a'2 d''4 |
+	g'2 f'4 |
+	d'4 e' f' |
+	f'2 c'4 |
+	d'2. ~ |
+	d'2 a'4 |
+	a'4 g' f' |
+	f'2 d'4 |
+	a'4 g' f' |
+	e'2 c'4 |
+	d'2. ~ |
+	d'2. ~ |
+	d'2. ~ |
+	d'2. |
+	g'2 f'4 ~ |
+	f'4 ees'2 |
+	d'2 ees'8 ees' ~ |
+	ees'4 bes'2 |
+	g'2 f'4 ~ |
+	f'4 ees'2 |
+	d'2 ees'4 ~ |
+	ees'4 f'2 |
+	g'2 bes'8 bes' |
+	f'2 ees'4 |
+	g'2 c''4 |
+	f'2 ees'4 |
+	c'4 d' ees' |
+	d'2 bes4 |
+	c'2. ~ |
+	c'2 g'4 |
+	g'4 f' ees' |
+	d'2 c'4 |
+	g'4 f' ees' |
+	d'2 \fermata bes4 |
+	c'2. \fermata ~ |
+	c'2 r4 |
+	R2. |
+	R2. |
+
+	\repeat volta 2 {
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2. |
+		R2.^\markup{ \bold\tiny {D.C. al fermata} } |
+	}
+}
+{% endif %}

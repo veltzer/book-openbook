@@ -1,0 +1,117 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Montage"
+style = "Jazz"
+composer = "Stu Balcomb"
+piece = "Bossa"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c5c7a211-6d68-53bb-a241-e2d5246608ae"
+location = "rbk1:300"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf (and the cleaner second scan The Real Book of Jazz Volume I.pdf), PDF page 313, printed page 300.
+	- tempo is an editorial practice suggestion.
+	- the book writes "Bossa", a segno at the first bar after the pick-up, "To Coda" at the end of the twelfth bar and "After solos, D.S. al Coda 2nd x"; the coda is a solo vamp "to hold or fade" repeated until the end.
+	- the first system has the key signature of two sharps, the second system five flats, and the later systems carry the five flats; the key changes are written in the voice.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 10, 14 and the coda bar 2: the busy run (A natural, B natural or G flat, A flat tied, then two eighths) is read from heavily blotted handwriting with cautionary accidentals in parentheses; check the exact pitches.
+	- bar 16: the natural signs before D and G and the flat before B flat are small and smudged.
+	- the printed grace-like curl before the second bar's eighth notes (bar 6) is read as an ornament and left out.
+	- the chord symbol of the pick-up bar is not printed; none is written.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	\repeat volta 2 {
+		a1:m7 |
+		d1:7 |
+		g1:maj7 |
+		g1:7 | \myEndLine
+		aes1:m7 |
+		des1:7 |
+		ges1:maj7 |
+		ges1:7 | \myEndLine
+		ces1:maj7 |
+		b2:m7 e2:7 |
+		bes1:m7 |
+		ees1:7 | \myEndLine
+		aes1:m7 |
+		des1:7 |
+		ges1:maj7 |
+		bes1:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	\repeat volta 2 {
+		aes1:m7 |
+		des1:7 |
+		ges1:maj7 |
+		a1:7.5- | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bossa" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 2 r8 d'8 g'8 b'8 |
+	\repeat volta 2 {
+		\textMark \markup { \musicglyph "scripts.segno" }
+		d''1 ~ |
+		d''2. a'4 |
+		b'4. d''8 r2 |
+		r2 r8 d'8 f'8 a'8 |
+		\key des \major
+		des''1 ~ |
+		des''2. es''8 bes'8 |
+		bes'1 ~ |
+		bes'2 r4 bes'4 |
+		bes'4. ges'8 ~ ges'4 aes'4 |
+		a'8 b'4 aes'8 ~ aes'4 bes'8 des''8 |
+		des''1 ~ |
+		des''2. c''4 _\markup{ \bold\tiny {To Coda} } |
+		bes'4. ges'8 ~ ges'4 aes'4 |
+		a'8 ges'4 aes'8 ~ aes'4 es'8 ges'8 ~ |
+		ges'2.. aes'8 ~ |
+		aes'2 r8 d'8 g'8 bes'8 _\markup{ \bold\tiny {After solos, D.S. al Coda 2nd x} } |
+	}
+	\textMark \markup { \musicglyph "scripts.coda" }
+	\repeat volta 2 {
+		bes'4. ges'8 ~ ges'4 aes'4 |
+		a'8 ges'4 aes'8 ~ aes'4 es'8 ges'8 ~ |
+		ges'1 \fermata ~ |
+		ges'2 r8 des''8 c''4 |
+	}
+}
+{% endif %}

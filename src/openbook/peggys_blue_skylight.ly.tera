@@ -1,0 +1,139 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Peggy's Blue Skylight"
+style = "Jazz"
+composer = "Charles Mingus"
+piece = "Med."
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a7c65d82-cf37-5d16-b5d1-d655b9aaf3ce"
+location = "rbk1:343"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 351, printed page 343 (cross-checked with The Real Book of Jazz Volume I.pdf, page 356; both scans agree).
+	- tempo is an editorial practice suggestion.
+	- the book writes "C7 alt.", written here as C7#5#9.
+	- key signature is five flats (Db major); all pitches follow it plus the written accidentals.
+	- the chord "F-(maj7)" is written as F minor with major seventh.
+	- the curved line between F4 and A flat in measures 14 and 30 (glissando or scoop) is not transcribed; staccato dots and the accent signs are not transcribed.
+	- the parenthesized low C notes in measures 19 and 23 are written as ordinary eighth notes.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measures 2-4 and 6-8: the two-note chords (thirds) are hand-drawn; read as E+G in measures 2-4 and B flat+G in measures 6-7, G sharp+B natural in measure 8.
+	- measure 10 and 26: the pitches of the triplet (D flat, D flat, F in measure 10; B flat, D flat, F in measure 26) are uncertain by a step.
+	- measures 21 and 22: a flat sign stands before the second note, read literally as C flat; it may be only a reminder, giving C.
+	- measure 23: the sharp note (F sharp or G sharp) and the second and third triplet notes (G, B flat, C) are uncertain.
+	- measure 32: the last note may carry a dot; written as a whole note.
+	- the pickup and the first-ending last bar both end with the same five-note run; the last note of measure 1 (B flat) could be C.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4. s4. |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1:m7.5- | c1:7.5+.9+ | f1:m7+ | \myEndLine
+		s1 | bes1:m7 | ees1:7.5+ | \myEndLine
+		aes1:maj7 | d1:7 | des1:7sus4 | \myEndLine
+		c1:7.9+ | b1:7 | bes1:7 | ees1:m7 | \myEndLine
+		aes1:7 |
+	} \alternative {
+		{
+			des1:maj7 | ges1:m7.5- | \myEndLineVoltaNotLast
+		}
+		{
+			des1:maj7 | s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	aes1:m7 | \myEndLine
+	des1:7 | g2:m7 c2:7 | f1:maj7 | \myEndLine
+	f1:m7 | bes1:7 | ees1:maj7 | \myEndLine
+	aes2:maj7 d2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	des1:7sus4 | c1:7.9+ | \myEndLine
+	b1:13 | bes1:7 | ees1:m7 | aes1:7 | \myEndLine
+	des1:maj7 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium" 4 = 120
+	\time 4/4
+	\key des \major
+
+	\partial 4. bes16 des'16 \times 2/3 { f'8 aes'8 c''8 } |
+
+	\repeat volta 2 {
+		bes'2 r8. bes16 des'16 f'16 aes'16 bes'16 |
+		aes'2. e'8 <e' g'>8~ |
+		<e' g'>1~ |
+		<e' g'>2 r8 f'16 aes'16 \times 2/3 { c''8 f''8 des''8 } |
+		c''2 r8 f'16 aes'16 c''16 f''16 des''16 c''16 |
+		des''2. ges'8 <g' bes'>8~ |
+		<g' bes'>1 |
+		<gis' b'>2. r4 |
+		ges'2~ ges'8 f'8 ees'8 des'8 |
+		ees'2 r8 a8 \times 2/3 { des'8 des'8 f'8 } |
+		aes'2~ aes'8 ges'8 f'8 ees'8 |
+		f'2 r8 ees'8 \times 2/3 { ges'8 bes'8 des''8 } |
+		\times 2/3 { f''4 des''8 } \times 2/3 { bes'8 ges'8 ees'8 } a8 f'4.~ |
+		f'2. aes'8 ees'8~ |
+	} \alternative {
+		{
+			ees'2 \times 2/3 { r8 a'8 bes'8 } \times 2/3 { des''8 b'8 c''8 } |
+			ges''4 r4 r8. bes16 des'16 f'16 aes'16 c''16 |
+		}
+		{
+			ees'2. r4 |
+			\times 2/3 { r4 c'4 des'4 } \times 2/3 { ees'4 f'4 ges'4 } |
+		}
+	}
+	b'8 c''8 b'8 c''8 r8 b'4 ais'8 |
+	b'8 c''8 b'8 c''8 r8 b'4 r8 |
+	r8 gis'8 \times 2/3 { a'8 c''8 d''8 } c''8 c'8 bes'8 c'8 |
+	a'8 c''8~ c''2. |
+	bes'8 ces''8 bes'8 ces''8 r8 bes'4 a'8 |
+	bes'8 ces''8 bes'8 ces''8 r8 bes'4 r8 |
+	r8 fis'8 \times 2/3 { g'8 bes'8 c''8 } bes'8 c'8 aes'8 c'8 |
+	g'8 c''8~ c''2. |
+	ges'2~ ges'8 f'8 ees'8 des'8 |
+	ees'2 r8 a8 \times 2/3 { bes8 des'8 f'8 } |
+	aes'2~ aes'8 ges'8 f'8 ees'8 |
+	f'2 r8 ees'8 \times 2/3 { ges'8 bes'8 des''8 } |
+	\times 2/3 { f''4 des''8 } \times 2/3 { bes'8 ges'8 ees'8 } a8 f'4.~ |
+	f'2. aes'8 ees'8~ |
+	ees'1~ |
+	ees'1 |
+}
+{% endif %}
