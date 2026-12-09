@@ -1,0 +1,96 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "In Your Quiet Place"
+style = "Jazz"
+composer = "Keith Jarrett"
+piece = "Rock Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "205eb66d-243f-546d-af5c-692bbd099173"
+location = "rbk1:233"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf and The Real Book of Jazz Volume I.pdf (the cleaner scan was read), PDF page 246, printed page 233.
+	- tempo is an editorial practice suggestion.
+	- the page prints no key signature; the one F sharp (measure 2) carries an explicit sharp.
+	- the last four bars (repeated) are written for two notes at a time (two voices in the second of them); only the top voice is written here.
+	- the book writes "A#o" for the fourth chord of measure 8; written here as A#dim7. The first chord is written "E-" (E minor).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measures 13 and 14: the top notes of the two-note chords sit between G and A on the staff; read as G (top voice only, the lower notes are not written). The rhythm of the upper voice in measure 14 is read as dotted eighth, sixteenth tied to eighth, eighth tied to half.
+	- measure 7: the last note could be G or A (the figure is read as G, B flat, A, G).
+	- measure 8: the held top note could be G or A, read as G.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e1:m |
+	b1:7/dis |
+	d2:m7 g2:7 |
+	c2 b2:m7 | \myEndLine
+	a2:m7 a2:m7/g |
+	fis2:m7.5- b2:7 |
+	c4 des4:7 d2:7 |
+	g4 a4:m7 ais4:dim7 g4/b | \myEndLine
+	c2 b2:m7 |
+	a2:m7 a2:m7/g |
+	fis1:m7.5- |
+	b1:7.9- | \myEndLine
+	\repeat volta 2 {
+		c2 g2 |
+		a4:7 d4:7 g2 |
+		fis1:m7.5- |
+		b1:7.9- | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Rock Ballad" 4 = 66
+	\time 4/4
+	\key c \major
+
+	b'2.. c''8 |
+	b'4 a'8 fis'8 ~ fis'2 |
+	r2 r8 g'16 a'16 ~ a'16 g'8 e''16 |
+	e''4 e''8 d''8 ~ d''8 e''4 c''8 ~ |
+	c''2.. c''8 |
+	b'4 a'8 fis'8 ~ fis'2 |
+	r2 r8 g'8 bes'16 a'16 g'8 |
+	g''2 ~ g''8 e''8 d''16 c''8 e''16 |
+	e''2. g''4 |
+	c''2. e''4 |
+	b'8 a'8 ~ a'2. |
+	a'8 a'8 ~ a'2. |
+	\repeat volta 2 {
+		g''2 g''2 |
+		g''8. g''16 ~ g''8 g''8 ~ g''2 |
+		R1 |
+		R1 |
+	}
+}
+{% endif %}

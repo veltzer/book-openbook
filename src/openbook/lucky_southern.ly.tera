@@ -1,0 +1,128 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Lucky Southern"
+style = "Jazz"
+composer = "Keith Jarrett"
+piece = "Bossa"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "dd995c7c-d24a-53b6-84b8-ad56a84225ba"
+location = "rbk1:276"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 283, printed page 276 (cross-checked with the second scan, The Real Book of Jazz Volume I.pdf).
+	- tempo is an editorial practice suggestion.
+	- the intro is four bars of chords only (repeated); the melody is written out in four eight-bar sections as on the page.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- intro bar 3: chord read as Dmaj6 (handwriting unclear).
+	- section C (bars 1-2 and 5-6, the F#-7 bars): the high notes sit on ledger lines and were read as B above the staff; could be A.
+	- section C bar 6 (A-7): the last quarter of the bar was read as C natural, could be B; the C natural written before the tie is the only natural sign on the page.
+	- section D bar 2 and bar 6: the last quarter before the tie could be D or E (read as D).
+	- section D bars 3 and 4: the symbols D/F# and F dim7 are written a beat before the barline on the page; placed here on the downbeat of the bar.
+	- last bar: the high dotted half note read as A above the staff, could be B.
+	- the long notes at the end of the second system are as written (Bb7 bar: F natural dotted quarter).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		d1:maj7 | d1:maj7.5+ | d1:6 | d1:maj7.5+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	d1:maj7 | s1 | e1:7 | s1 | \myEndLine
+	g1:maj7 | bes2:7 a2:7 | d1:maj7 | ees1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:maj7 | s1 | e1:7 | s1 | \myEndLine
+	g1:maj7 | bes2:7 a2:7 | d1:maj7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	fis1:m7 | s1 | e1:m7 | s1 | \myEndLine
+	fis1:m7 | s1 | a1:m7 | d1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	g1:maj7 | g1:m7 | d1/fis | f1:dim7 | \myEndLine
+	e1:m7 | bes2:7 a2:7 | d1:maj7 | ees1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bossa" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+
+	r4 a'8 d'' e'' e''4 fis''8 ~ |
+	fis''1 |
+	fis''4 e''8 d'' d'' e'' fis'' e'' ~ |
+	e''4 e''2. |
+	r2 b'4 d''4 |
+	f''4. e''8 ~ e''4 d''8 d'' |
+	d''8 b' a'2. |
+	r4 a''2. |
+
+	r4 a'8 d'' e'' e''4 fis''8 ~ |
+	fis''1 |
+	fis''4 e''8 d'' d'' e'' fis'' e'' ~ |
+	e''4 e''2. |
+	r2 b'4 d''4 |
+	f''4. e''8 ~ e''4 d''8 d'' |
+	d''8 e'' fis''2. ~ |
+	fis''1 |
+
+	r2 b''4 b''4 |
+	b''4. b''8 ~ b''4 fis''8 e'' ~ |
+	e''1 ~ |
+	e''1 |
+	r2 b''4 b''4 |
+	b''4. b''8 ~ b''4 b''8 c''' ~ |
+	c'''8 b''4 b'' c''' fis''8 ~ |
+	fis''4 e''8 e'' d'' e'' d''4 ~ |
+
+	d''2 b'4 d''4 |
+	f''8 e''4 d''8 ~ d'' e'' d''4 ~ |
+	d''2. b'4 ~ |
+	b'1 |
+	r2 b'4 d''4 |
+	f''8 e''4 d''8 ~ d'' e'' d''4 ~ |
+	d''1 |
+	r4 a''2. |
+}
+{% endif %}

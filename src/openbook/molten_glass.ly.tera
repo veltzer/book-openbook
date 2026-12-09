@@ -1,0 +1,91 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Molten Glass"
+style = "Jazz"
+composer = "Joe Farrell"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "87bae429-e6e2-5caa-bcd9-9118db7774eb"
+location = "rbk1:298"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book pages: real_books_archive.gi/The Real Book of Jazz Volume I.pdf (cleaner scan) and Real Book Vol 1.pdf, PDF page 311, printed page 298.
+	- tempo is an editorial practice suggestion.
+	- the scan has no key signature; every flat, sharp and natural is written as an accidental, carried through the bar by the usual rule. The chords sit on a second staff under the melody.
+	- form: the first eight bars are repeated, then eight more bars to the end (no endings).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 8: the first two notes sit below the staff with ledger lines that are drawn unclearly; read as G#3 and B3.
+	- bar 8: two accidentals stand before the last dotted quarter note; read as A flat.
+	- bar 12: the three low notes (first quarter, then two eighths) have sharp, natural, sharp signs and sit about between B3 and C4 without drawn ledger lines; read as C#4, C4 (natural), C#4.
+	- bar 14: first chord could be E maj7 or B maj7; bar 12: the "G maj7" over beat 3 might be G# maj7.
+	- bar 4: the notes D and G natural are read from the accidentals around them (G flat, G natural, F sharp cancelled by the natural in bar 5).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		c2:maj7 f2:maj7 | b2:m7.5- e2:7.9- | a1:maj7 | aes2:m7.5- des2:7 | \myEndLine
+		ees1:m7 | f2:m7.5- bes2:7.9- | ees1:maj7 | d2:m7.5- g2:7.9- | \myEndLine
+		\endPart
+	}
+
+	\myMark "B"
+	\startPart
+	c2:maj7 ees2:maj7 | aes2:maj7 ces2:maj7 | ges2:maj7 a2:maj7 | d2:maj7 g4:maj7 d4:maj7 | \myEndLine
+	cis2:maj7 e2:maj7 | e2:maj7 d2:maj7.11+ | c2:maj7.11+ bes2:maj7.11+ | aes1:maj7.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium" 4 = 100
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		g'16 e'16 a'16 g'16 \times 2/3 { b'16 a'16 g'16 } e'8 g'4. e'8 |
+		f'8 g'8 a'8 b'8 e''8 d''8 a'8 f'8 |
+		cis''16 d''16 cis''8 cis''2 ~ cis''8 cis'8 |
+		d'8 aes'8 ges'8 d'8 aes'4. g'16 fis'16 |
+		f'4. aes'8 f'8 d'8 des'8 c'8 |
+		ces'8 ees'8 f'8 aes'8 d'8 g'8 b'8 d''8 |
+		bes'16 f'16 bes'8 ~ bes'2. |
+		gis8 b8 bes'8 f'8 e''8 aes'4. |
+	}
+
+	g'4. bes'8 ~ bes'2 |
+	ees'8 f'16 ees'16 d'8 ees'8 bes'8 aes'4. |
+	f'4. gis'8 ~ gis'2 |
+	cis'4 c'8 cis'8 gis'8 fis'4. |
+	gis'4. dis''8 ~ dis''2 |
+	fis'2 cis''8 cis''4. |
+	b'8 a'4. a'8 g'4. |
+	g'8 f'4. ~ f'2 |
+}
+{% endif %}

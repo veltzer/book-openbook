@@ -1,0 +1,96 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Little Waltz"
+style = "Jazz"
+composer = "Ron Carter"
+piece = "Med."
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "22224034-1c96-551f-b505-78abb3d37ddb"
+location = "rbk1:270"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 265 (cleaner second scan: The Real Book of Jazz Volume I.pdf, page 283), printed page 270.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the scan has no rehearsal letters; sections A, B and C are editorial (C is the F-major restatement of the opening).
+	- second ending, measure 2: the accidental and pitch of the dotted quarter (written E natural) are small and could also be F.
+	- B section, measure 1: the scan shows no accidental on the opening D (written D natural to fit D-7b5; the key signature would make it Db).
+	- last bar of the B section: the chord is written "G" (plain) on the scan, possibly an unfinished G7.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2.:m | e2.:m7.5- | ees2.:m6 | des2.:maj7 | g2.:7 | \myEndLine
+		c2.:7 | f2.:m | \myEndLine
+	} \alternative {
+		{
+			c2.:7 | \myEndLineVoltaNotLast
+		}
+		{
+			c2.:7 | f2.:m | s2. | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d2.:m7.5- | g2.:7 | c2.:7 | f2.:7 | \myEndLine
+	bes2.:m7 | ees2.:7 | aes2. | g2 c4:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f2. | e2.:m7.5- | ees2.:m6 | des2. | \myEndLine
+	g2.:7 | c2.:7 | f2. | s2. | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key f \minor
+
+	\repeat volta 2 {
+		c'4 aes'2 | c'4 bes'2 | c'4 c''2 | c'4 des''2 | c'4 b'2 |
+		c'4 bes'2 | c'4 aes'2 |
+	} \alternative {
+		{
+			c'4 e'2 |
+		}
+		{
+			c'4 e'4. g'16 a'16 | f'2.~ | f'2. |
+		}
+	}
+	d'4. f'8 aes'8 c''8 | b'2. | c'8 bes'4 aes'4 a'8~ | a'2. |
+	c'4. f'8 bes'8 aes'8 | g'2. | c'8 ees'4 bes'4 aes'8 | b8 d'4 g'4 b8 |
+	c'4 a'2 | c'4 bes'2 | c'4 c''2 | c'4 des''2 |
+	c'4 b'2 | c'4 bes'2 | c'4 a'2 | c'4 f'2 |
+}
+{% endif %}

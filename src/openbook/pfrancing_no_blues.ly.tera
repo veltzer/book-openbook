@@ -1,0 +1,80 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Pfrancing (No Blues)"
+style = "Jazz"
+composer = "Miles Davis"
+piece = "Med. Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "60935737-36c0-5dd6-885b-3129513f00e9"
+location = "rbk1:348"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf (and the cleaner second scan The Real Book of Jazz Volume I.pdf), PDF page 356, printed page 348.
+	- tempo is an editorial practice suggestion.
+	- the repeat sign opens after the pickup bar and closes at the end of the last bar, which ends with the same pickup figure (written B natural, B flat, F, A flat).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 1, 3, 5, 6, 9: the figure on beat 4 sits high above the staff on ledger lines and the heads are hand-drawn high; read as B natural, B flat, F, B flat (bars 1, 3), G, B flat, F, B flat (bar 5), B flat B flat B flat then B natural B flat F A flat (bar 6), B flat, F E flat C (bar 9); the octave and the last note of the triplet could be off by a step.
+	- bar 11: the last beat is a two-note chord, read as A flat and D (the upper head could be E).
+	- bar 11: the second beat is four sixteenth notes, read E flat F F C.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4. s4. |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:7 | s1 | s1 | s1 | \myEndLine
+		bes1:7 | s1 | f1:7 | aes1:7 | \myEndLine
+		des1:7 | c1:7.9+ | f1:7 | f1:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 4. b'8 \times 2/3 { bes' f' aes' } |
+	\repeat volta 2 {
+		f'8 f' r4 r8 b''8 \times 2/3 { bes'' f'' bes'' } |
+		f''8 f'' r4 r8 b'8 \times 2/3 { bes' f' aes' } |
+		f'8 f' r4 r8 b''8 \times 2/3 { bes'' f'' bes'' } |
+		f''8 f'' r4 r8 f'8 \times 2/3 { aes' f' aes' } |
+		bes'8 bes' bes'4 r8 g''8 \times 2/3 { bes'' f'' bes'' } |
+		bes''8 bes'' bes''4 r8 b'8 \times 2/3 { bes' f' aes' } |
+		f'8 f' r4 r4 \times 2/3 { f''8 c'' ees'' } |
+		c''8 c'' r4 r8 f'8 \times 2/3 { aes' f' aes' } |
+		bes'8 bes' r4 r8 bes''8 \times 2/3 { f'' ees'' c'' } |
+		ees''8 c'' r4 r8 c''8 ees'' f'' |
+		f''4 ees''16 f'' f'' c'' bes'8 f' <aes' d''>4 |
+		f'4 r4 r8 b'8 \times 2/3 { bes' f' aes' } |
+	}
+}
+{% endif %}

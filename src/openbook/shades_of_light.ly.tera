@@ -1,0 +1,88 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Shades of Light"
+style = "Jazz"
+composer = "Hubert Laws"
+piece = "Med. Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5b624a4c-08aa-540a-8228-97b702b874cc"
+location = "rbk1:380"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 388, printed page 380 (cross-checked with the cleaner scan in The Real Book of Jazz Volume I.pdf).
+	- tempo is an editorial practice suggestion.
+	- the first bar (rest and three repeated notes, no chord) is a lead-in before the repeat sign; the same figure, in parentheses, is printed above the last bar of the page.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- pitches were read from hand-drawn blobs and may be off by a step; the lead-in notes (B5 or A5?), bar 5 and 6 eighth-note pairs, and the half-note in bar 13 (B4 or A4) are the least certain.
+	- no key signature is legible (the time signature overwrites it); written with accidentals and no key.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		a2:m7 d2:7 | f2:m7 bes2:7 | ges2:7 g2:7 | aes1:7 | \myEndLine
+		a2:m7 d2:7 | f2:m7 bes2:7 | b1:m7 | e2:7 ees2:7 | \myEndLine
+		aes2:maj7 g2:7 | fis2:m7 b2:7 | e2:maj7 fis2:m7 | gis2:m7 a2:m7 | \myEndLine
+		d1:m7 | g1:7 | c1:maj7 | e1:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 150
+	\time 4/4
+	\key c \major
+
+	r8 b''4. b''4 b''4 |
+
+	\repeat volta 2 {
+		b''2. a''8 g''8 ~ |
+		g''2. f''8 e''8 ~ |
+		e''1 |
+		r8 b''4. b''4 b''4 |
+		b''2. a''8 g''8 ~ |
+		g''2. a''8 g''8 |
+		e''1 |
+		r8 g''4. g''4 g''4 |
+		g''4 f''8 ees''8 ~ ees''2 |
+		r8 dis''4. dis''4 dis''4 |
+		dis''4 cis''8 b'8 ~ b'2 |
+		r8 b'4. b'4 b'4 |
+		b'2. a'8 g'8 ~ |
+		g'2. f'8 e'8 ~ |
+		e'1 ~ |
+		e'1 |
+	}
+}
+{% endif %}

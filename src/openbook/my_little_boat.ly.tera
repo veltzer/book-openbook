@@ -1,0 +1,96 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "My Little Boat"
+style = "Jazz"
+composer = "Roberto Menescal"
+piece = "Bossa"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c9e79135-8c41-5f80-b596-eeb3d57b9642"
+location = "rbk1:309"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf (and The Real Book of Jazz Volume I.pdf), PDF page 322 (index page), printed page 309.
+	- tempo is an editorial practice suggestion.
+	- the composer line is damaged in both scans (one reads "Imo Schmortz", the other "Roder.. Menescal"); written here as Roberto Menescal.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 4: the two chord symbols both read Gb7.
+	- measures 3 and 11 (and 7): the last two eighths sit on ledger lines and are hard to read; read as C natural and Db (measure 3), A# and B (measure 7), G# and A (measure 11).
+	- measures 2, 6, 10: the accidentals on the quarter notes (Ab, Gb, E natural / Eb) are read from small handwritten signs.
+	- the composer name is uncertain (see above).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		g1:maj7 |
+		s1 |
+		des2:m7 ges2:7 |
+		ges2:7 ges2:7 | \myEndLine
+		f1:maj7 |
+		s1 |
+		b2:m7 e2:7 |
+		b2:m7 e2:7 | \myEndLine
+		ees1:maj7 |
+		s1 |
+		a2:m7 d2:7 |
+		a2:m7 d2:7 | \myEndLine
+		g1:maj7 |
+		e1:7.9- |
+		a1:m7 |
+		d1:7.9- | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bossa" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+		fis'8 g'4 fis'8 a'4 fis'8 g' ~ |
+		g'8 fis' a'4 aes' g' |
+		ges'8 ges' ges' ges' ges'4 c'8 des' |
+		ges'8 ges' ges' ges' ges'4 r |
+		e'8 f'4 e'8 g'4 e'8 f' ~ |
+		f'8 e' g'4 ges' f' |
+		e'8 e' e' e' e'4 ais8 b |
+		e'8 e' e' e' e'4 r |
+		d'8 ees'4 d'8 f'4 d'8 ees' ~ |
+		ees'8 d' f'4 e' ees' |
+		d'8 d' d' d' d'4 gis8 a |
+		d'8 d' d' d' d' a'4 g'8 |
+		d'4. d'8 ~ d' e' d' e' |
+		f'2 r8 r4 r8 |
+		c'4. c'8 ~ c' d' c' d' |
+		ees'1 |
+	}
+}
+{% endif %}

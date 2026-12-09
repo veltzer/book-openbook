@@ -1,0 +1,90 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Herzog"
+style = "Jazz"
+composer = "Bobby Hutcherson"
+piece = "Med. Up Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "66f8b336-6825-55b9-945d-71513f2a62aa"
+location = "rbk1:192"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf (and the cleaner second scan), PDF page for index page 205, printed page 192.
+	- tempo is an editorial practice suggestion.
+	- the scan has a second staff below the melody holding only chord symbols and slash rhythm; only the melody is written here. Chord letters on the scan: F7 (mixo), B- (Dor.), C7sus4, A7sus4, F-11. The scan also has the bracketed numbers (8), (4), (4) over the vamp bars; they are not written here.
+	- key signature read as two flats (B flat major) with 4/4; the many accidentals are written as on the scan.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 2: the third and fourth notes of the second beamed group sit above the staff on ledger lines and are read as C and B flat (could be B and A).
+	- measure 3: two thin horizontal lines trail after the whole note (a hold or fall sign?); not written.
+	- measure 10: accidentals read as G sharp, E natural, C sharp, B natural; first eighth read as A on a ledger line.
+	- measure 21: last note read as B flat above the staff (flat sign next to it).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:7 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	b1:m | s1 | s1 | s1 | \myEndLine
+	c1:7sus4 | a1:7sus4 | s1 | c1:7sus4 | \myEndLine
+	a1:7sus4 | s1 | f1:m11 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Up Jazz" 4 = 170
+	\time 4/4
+	\key bes \major
+
+	r2 d''8 f''4. ~ |
+	f''4 es''8 g''8 c'''8 bes''8 f''8 c''8 |
+	bes'1 |
+	bes'8 c''8 f'8 g'8 ~ g'4. a'16 bes'16 |
+	a'8 f'8 d'8 c'8 ~ c'2 ~ |
+	c'2 f'8 a'8 c''8 es''8 ~ |
+	es''2 d''8 f''8 bes'8 c''8 ~ |
+	c''4. d''8 es''4 f''8 fis''8 ~ |
+	fis''1 |
+	r4 r8 a''8 gis''8 e''8 cis''8 b'8 ~ |
+	b'1 |
+	r4 r8 d''8 cis''8 a'8 fis'4 |
+	f'2 bes'4 g'4 ~ |
+	g'1 ~ |
+	g'1 |
+	f'2 bes'4 g'4 ~ |
+	g'1 ~ |
+	g'1 |
+	f''8 bes'4. ~ bes'4 f''8 bes'8 ~ |
+	bes'1 |
+	r2 f''8 d''8 f''8 bes''8 ~ |
+	bes''8 g''4 es''8 ~ es''8 f''4. |
+	f''8 bes'4. ~ bes'4 f''8 bes'8 ~ |
+	bes'1 |
+}
+{% endif %}

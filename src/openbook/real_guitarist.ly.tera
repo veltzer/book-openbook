@@ -1,0 +1,97 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Real Guitarist"
+style = "Jazz"
+composer = "Steve Kuhn"
+piece = "Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "6fd6aab4-a14b-571f-8387-9cbdfc205b2a"
+location = "rbk1:358"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 371, printed page 358 (the cleaner second scan, The Real Book of Jazz Volume I.pdf, was used for reading).
+	- the page is titled "The Real Guitarist (In The House)"; tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 6: first note (below the staff, with an accidental) read as C sharp; the chord root on the scan reads as F (could be E).
+	- measure 12: the last two triplet notes read as E and D (could be F and E).
+	- bar 17: the fermata is written in parentheses on the scan, kept as a plain fermata.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:maj7.11+ |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	f1:maj7.11+ |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	d1:maj7.11+ |
+	s1 |
+	g1:maj7.11+ |
+	g1:7 | \myEndLine
+	c1:maj7 |
+	s1 |
+	bes1:maj7.11+ |
+	s1 | \myEndLine
+	a1:m |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba" 4 = 120
+	\time 4/4
+	\key c \major
+
+	cis''4 a'8 fis' ~ fis' a'4 fis'8 ~ |
+	fis'8 a'8 fis'2. |
+	r4 r8 d'8 e'8 fis'4 g'8 ~ |
+	g'8 fis'4 e'4 d'4 e'8 |
+	c'1 |
+	r4 r8 cis'8 \times 2/3 { a'4 g' f' } |
+	e'4 d'8 e' ~ e' f'4 e'8 ~ |
+	e'2. a'4 |
+	gis'4 e'8 cis' ~ cis' e'4 cis'8 ~ |
+	cis'2 d'4 d''4 |
+	cis''4 a'8 fis' ~ \times 2/3 { fis'4 g' a' } |
+	b'4. a'8 \times 2/3 { g'4 e' d' } |
+	d'4 e'8 e' ~ e'2 ~ |
+	e'1 |
+	d'4 e'8 e' ~ e'2 ~ |
+	e'1 |
+	d'4 e'4 e'2 \fermata ~ |
+	e'1 ~ |
+	e'1 ~ |
+	e'2 r2 |
+}
+{% endif %}

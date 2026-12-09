@@ -1,0 +1,81 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Memphis Underground"
+style = "Jazz"
+composer = "Herbie Mann"
+piece = "Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4b64f780-d315-5601-953d-61028cf8d05f"
+location = "rbk1:305"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume I.pdf (and Real Book Vol 1.pdf), PDF page 318, printed page 305.
+	- tempo is an editorial practice suggestion.
+	- the page has a bass staff with the riff (A A rest D E Bb A G) in the two-bar intro and the repeated section; only the treble melody is written here.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 4 (bar 2 of the repeat): first note could be E or G (low-resolution scan); last note read as B-flat.
+	- measure 5: first quarter note could be A or B.
+	- measure 6: the two note heads after the first note are x-shaped (muted) in the scan, written as normal notes on C; the staccato and tenuto marks over measure 3 are not transcribed.
+	- the tie-like curves under the two repeated G eighths in measures 4 and 5 are written as ties; the curve between the D-sharp and E in measures 5-6 is written as a slur.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	c1:7 |
+	s1 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		c1:7 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Rock" 4 = 120
+	\time 4/4
+	\key c \major
+
+	R1 |
+	R1 |
+
+	\repeat volta 2 {
+		c''8 c'' r4 r c''8 c'' |
+		r8 e'4 g'8 ~ g' a'4 bes'8 |
+		r8 a'4 g'8 ~ g' f'4 dis'8 ( |
+		e'8 ) c'8 c'4 r2 |
+	}
+}
+{% endif %}

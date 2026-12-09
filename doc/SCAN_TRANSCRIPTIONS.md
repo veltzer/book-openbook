@@ -49,7 +49,7 @@ books do so only where the hand is clean.
 
 ## Full run
 
-After the pilot, every remaining Real Book 1-3 title missing from the book was attempted; so far 101 kept and 55 skipped.
+After the pilot, every remaining Real Book 1-3 title missing from the book was attempted; so far 125 kept and 84 skipped.
 
 | Tune | Location | Uncertain readings |
 | --- | --- | --- |
@@ -85,38 +85,59 @@ After the pilot, every remaining Real Book 1-3 title missing from the book was a
 | [From Now On](../src/openbook/from_now_on.ly.tera) | rbk3:91 | Latin interlude placement unclear (written after tune); all pitches read with pitch grid, no uncertain bars |
 | [From the Heart](../src/openbook/from_the_heart.ly.tera) | rbk3:92 | bars 37-42 melody staff absent (bass section), written as rests; bar 6 last note C vs E in bar 2; chord anticipations written one per bar; coda signs unexplained |
 | [Funkallero](../src/openbook/funkallero.ly.tera) | rbk3:96 | bar 9 two-note chords and bar 15 four-note cluster: only top note kept; solo-only parenthesised chords omitted; chord beats in bars 10-12 best reading; coda signs unexplained |
+| [Gaviota](../src/openbook/gaviota.ly.tera) | rbk3:98 | intro and C vamp (piano block chords) omitted; A m13/14 bar line moved half beat; Eb/E natural literal at A m6, B m13-14; B m8 c''' |
 | [Got a Match?](../src/openbook/got_a_match.ly.tera) | rbk3:103 | bar 12 last two notes (a' g') unclear; bars 14-16 two-note chords: top note only; staccato/accents omitted |
 | [Hassan's Dream](../src/openbook/hassans_dream.ly.tera) | rbk1:185 | key sig smudged (inferred 5 flats); m8 last two eighths (flat-signed note, possible tie into m9); chord readings m5,m6,m8,m10,ending1; lower second voice in m7-8 omitted |
 | [Heaven](../src/openbook/heaven.ly.tera) | rbk1:187 | key sig smudged (inferred Bb major, no time sig, 4/4 assumed); m13 last note Bb vs C; m15 last chord B7 vs Bb7; m16 final note C4 on ledger |
 | [Henniger Flats](../src/openbook/henninger_flats.ly.tera) | rbk1:190 | m1 grace-like 16th A before B whole; m7 wavy line not written; m9 first triplet note Bb5 high above staff; m2 flat carry-through on B; bass staff with chords only, melody only written |
+| [Herzog](../src/openbook/herzog.ly.tera) | rbk1:192 | key sig read as 2 flats; m2 notes 3-4 of 2nd group above staff (C/B flat vs B/A); m3 trailing lines not written; m10 accidentals; m21 last note Bb5 |
+| [Highwire The Aerialist](../src/openbook/high_wire_the_aerialist.ly.tera) | rbk3:110 | m26 has no note head (only tie arcs), read as tied whole F; m12 stray dot ignored; second voice in m32-33 and m36-37 omitted; Chick's Coda (slashes only) and coda sign omitted |
+| [Hold Out Your Hand](../src/openbook/hold_out_your_hand.ly.tera) | rbk1:195 | key sig smudged (inferred G major from chords/accidentals); bars 15-18 Bb3 vs B3; bar 24 2nd note C vs B; ending vamp bars low on staff, less certain, final tie not written |
 | [Hot House](../src/openbook/hot_house.ly.tera) | rbk3:113 | A-naturals after A-flat read as A-flat (m5,11,23,29); m18 and m21 final G read as G-flat; m24 first note read as quarter; m20 first note E-flat |
 | [Hotel Vamp](../src/openbook/hotel_vamp.ly.tera) | rbk1:197 | pedal-note vamp, 96 bars; sec3 bar3 head D vs C; repeat placement inferred; ties between different pitches omitted |
 | [I Need You Here](../src/openbook/i_need_you_here.ly.tera) | rbk3:122 | m13 stray dot after first quarter ignored; m14 last eighth read as F sharp by carry; chord change positions within bars estimated |
 | [I'm Your Pal](../src/openbook/im_your_pal.ly.tera) | rbk1:221 | m6/m10 F natural over D7 (sharp maybe omitted); m5 last Bb by carry; m11 D vs E sixteenth; m13 sixteenths D E; piano part, melody only |
+| [Icarus](../src/openbook/icarus.ly.tera) | rbk1:206 | long 2-page tune (rbk1:206-207); a few pitches +-1 step (sec A D5 vs E5, high ledger notes in sec B, final G4 whole notes); ties/pickup rests inferred; add9 chords |
 | [In A Capricornian Way](../src/openbook/in_a_capricornian_way.ly.tera) | rbk3:143 | hollow half-note pitches m18 (C) and m20 (G) read against staff; m15 third triplet note read as A-flat by carry; shakes/accents omitted |
 | [In Her Family](../src/openbook/in_her_family.ly.tera) | rbk3:144 | m11 second voice (whole note F) omitted; chord G no 3rd written G5; hollow note pitches read against deskewed staff; grace note in ending |
 | [In The Days Of Our Love](../src/openbook/in_the_days_of_our_love.ly.tera) | rbk3:146 | no closing repeat sign found for the opening repeat start, repeat omitted; m5 third note read as quarter; m22 quarter-note triplet with split last unit |
+| [In Your Quiet Place](../src/openbook/in_your_quiet_place.ly.tera) | rbk1:233 | m13-14 two-note chords: top voice only, top note G vs A; m14 upper-voice rhythm; m7 last note G vs A; m8 held note G vs A; no key signature read |
 | [Irv's At Midnight](../src/openbook/irvs_at_midnight.ly.tera) | rbk3:149 | final head written out linearly (no closing repeat or coda jump on scan); m2 A read as A-flat; F after F-sharp read as F-sharp by carry-over; E-flat after G7 in bridge; chord positions in bar estimated |
+| [Isotope](../src/openbook/isotope.ly.tera) | rbk1:239 | low C eighths with ledger line could be B; m12 last note C and natural G over Gb7; m2 chord read as Eb triad |
 | [Julian](../src/openbook/julian.ly.tera) | rbk3:162 | chord split positions inside bars (esp. bar 4 Fm7 3 beats + Bb7); final turnaround bar flats/A-flat read as printed; gis' repeated by accidental carry in A-maj7 bar |
 | [Ladies in Mercedes](../src/openbook/ladies_in_mercedes.ly.tera) | rbk3:164 | form (32-bar repeat then coda vamp) taken from signs; tempo marking only 'Salsa' |
 | [Leap of Faith](../src/openbook/leap_of_faith.ly.tera) | rbk3:168 | endings (bars 9-12 and Last) are block chords: only top notes written, clusters and stacked sharps uncertain; chord split positions in bar 12; Fb in bar 1; accents omitted |
 | [Little Face](../src/openbook/little_face.ly.tera) | rbk3:172 | two-page tune (pp.172-173); bar 32 tie/barlines, bar 51 note values, chord split in bars 16/48; repeat+coda structure inferred from signs |
+| [Little Waltz](../src/openbook/little_waltz.ly.tera) | rbk1:270 | 2nd ending bar 1 dotted quarter E natural vs F; B-section bar 1 opening D has no accidental on scan (written D natural); last B bar chord plain G |
+| [Look To The Sky](../src/openbook/look_to_the_sky.ly.tera) | rbk1:274 | low ledger-line notes read as Bb3 (could be C4); Coda bar 6 top quarter read Bb5; Gb dim chord; F#4 tied in Bb7alt; B-section lines 1-3 read as repeats of A; coda/repeat signs read as D.C. al Coda |
 | [Loud-Zee](../src/openbook/loud_zee.ly.tera) | rbk3:180 | m25-28 tied whole notes C4 vs B3 (ledger) |
 | [Lovers Rain Dance](../src/openbook/lovers_rain_dance.ly.tera) | rbk3:181 | E-flat vs E under key sig (m2,6,12,25,39); m28-30 ledger C4; cue pickup omitted; sharps in B section |
+| [Lucky Southern](../src/openbook/lucky_southern.ly.tera) | rbk1:276 | high F#-7 notes B vs A; A-7 bar last quarter C vs B; D vs E before ties in section D; chords D/F# and Fdim7 placed on downbeat; intro bar 3 chord Dmaj6 |
 | [Mandala](../src/openbook/mandala.ly.tera) | rbk3:188 | m6 second note Cb (ces''); m4 A# vs A; mid-measure barlines merged; chord positions inside bars estimated; accents/tenutos omitted |
 | [Matrix](../src/openbook/matrix.ly.tera) | rbk3:190 | m4 last eighth is a dyad (only upper Ab written); m5 low notes B and Ab by ledger position; coda first bar split by barline written as one measure |
 | [Mayreh](../src/openbook/mayreh.ly.tera) | rbk3:191 | m11 triplet third note des vs d; coda navigation text absent |
+| [Memphis Underground](../src/openbook/memphis_underground.ly.tera) | rbk1:305 | bar 4 first note E vs G; bar 5 first note A vs B; x-heads in last bar written as C; bass-staff riff omitted |
+| [Mevlevia](../src/openbook/mevlevia.ly.tera) | rbk1:290 | chord A7 vs A9/Amaj7 (small raised 7); F#7b9 raised figure; last bar small flagged 8th + ink smudge omitted, final chord Eb/B; D-A slur omitted; bar 25 third 16th D or E; plain C/F after C#/F# written sharp by carry rule |
 | [Mi Boj a Samba](../src/openbook/mi_boj_a_samba.ly.tera) | rbk3:194 | low notes (b3/a3) have no clear ledger lines; last row ending unmarked |
+| [Milano](../src/openbook/milano.ly.tera) | rbk1:294 | dotted/double-dotted half head between G and A read as G (bars 1,6); 2nd-ending last eighth Bb by carry; A-7 vs A7 as written; F-section 3rd-bar 8th group pitches by zoom |
+| [Molten Glass](../src/openbook/molten_glass.ly.tera) | rbk1:298 | bar 8 low notes G#3 B3 (ledger lines unclear) and A-flat dotted quarter (two accidentals); bar 12 low notes read C#4 C4 C#4; bar 14 first chord E vs B maj7; G vs G# maj7 bar 12 beat 3; bar 4 accidental reasoning; bar 15/16 G4 vs F4 heads |
 | [Muezzin'](../src/openbook/muezzin.ly.tera) | rbk3:205 | last chorus D7 bar: last two eighths aes/aes (maybe a natural); tie over first-ending repeat omitted; solo repeat sign and coda route not encoded |
+| [My Little Boat](../src/openbook/my_little_boat.ly.tera) | rbk1:309 | composer name damaged (read Roberto Menescal); bar 4 chords both Gb7; ledger-line eighths in bars 3/7/11; small accidentals in bars 2/6/10 |
 | [Neal's Blues](../src/openbook/neals_blues.ly.tera) | rbk3:209 | bars 11-12 chord stabs: only top notes guessed; bar 4 lower voice omitted |
+| [Night Dreamer](../src/openbook/night_dreamer.ly.tera) | rbk1:321 | dotted quarters read as Bb by accidental carry (bars 3,7,15); bar 7/15 small accidentals; bar 10 dot not counted; bar 12 final 16ths D-C; vamp rhythm/bass not transcribed |
 | [Now He Beats The Drum-Now He Stops](../src/openbook/now_he_beats_the_drum_now_he_stops.ly.tera) | rbk3:215 | m13 chord split; m17 8vb dyad; m18 G+7 start |
 | [Number 6](../src/openbook/number_6.ly.tera) | rbk3:217 | stray barlines ignored; m4 last notes by accidental carry; m23 is a 3.5-beat bar (7/8); m20 ais |
+| [Olhos De Gato](../src/openbook/olhos_de_gato.ly.tera) | rbk1:328 | m13 accidental read as Eb and chord as Amaj7(#11); m7/9/11 first note Gb; last-bar/END structure as printed |
 | [On The Sly](../src/openbook/on_the_sly.ly.tera) | rbk3:220 | no end repeat sign printed; m5 last note B vs A; falls omitted |
 | [Ow!](../src/openbook/ow.ly.tera) | rbk3:230 | last D of bars 1/3/5 read as D flat by accidental carry (no sign printed); m7 second D flat |
 | [Panhandle Hook](../src/openbook/panhandle_hook.ly.tera) | rbk3:232 | opening bass-clef vamp (line 1) omitted; head only; no end repeat sign printed |
 | [Passport](../src/openbook/passport.ly.tera) | rbk3:234 | 2nd ending bar 2 chord assumed Bb maj7; some low-register pitches (G3/F#3/G#3) read by ledger counting |
 | [Patz Blues](../src/openbook/patz_blues.ly.tera) | rbk3:235 | C-flat (B natural) after 8th rest in section B bars 3-4 read as printed; bass staff omitted (piano part) |
+| [Pearlie's Swine](../src/openbook/pearlies_swine.ly.tera) | rbk1:341 | m17 first two notes (B dotted-8th + F#/G 16th) hand-drawn ambiguity; ledger-line runs in m5/m23 (B A B C#); last bar cut at page edge (C# q, q rest, half rest); accents not transcribed |
+| [Pee Wee](../src/openbook/pee_wee.ly.tera) | rbk1:342 | two book-1 scans differ in chords of m2,m3,m5,m6,m17 (followed cleaner 1b scan); m8 first quadruplet note Ab3 vs other ledger-line pitch; waltz tempo editorial |
+| [Pfrancing (No Blues)](../src/openbook/pfrancing_no_blues.ly.tera) | rbk1:348 | beat-4 high figure (bars 1,3,5,6,9) read as B5/Bb5 level, octave/last note could be off a step; bar 11 final dyad Ab4+D5 (D could be E), bar 11 beat 2 sixteenths Eb F F C |
 | [Picadilly Lilly](../src/openbook/picadilly_lilly.ly.tera) | rbk3:239 | none major; form written as one section A (no rehearsal letters) |
+| [Pithycanthropus Erectus](../src/openbook/pithycanthropus_erectus.ly.tera) | rbk1:350 | time sig smudged (4/4 inferred); key read as 4 flats; bar 6 chord D-7 vs Db-7; section B held note A-flat could be a rest; bars 3-6 D read as Db by key signature |
 | [Point Of Return](../src/openbook/point_of_return.ly.tera) | rbk3:241 | bar 3 of 7th system short in scan (B half tied to dotted quarter), written as held B; C-flat in 4th system; repeat has no start sign |
 | [Prism](../src/openbook/prism.ly.tera) | rbk3:244 | last system bars regrouped into 4/4 (scan prints short bars); end repeat + coda signs written as volta; chord F#m7 / F maj7 split in bar 25 approximate |
 | [Rahsaan's Run](../src/openbook/rahsaans_run.ly.tera) | rbk3:246 | drum-solo chord stab not transcribed (rests); volta/coda structure as printed; D4 vs E4 in 2nd ending bar 2 pair |
@@ -129,7 +150,9 @@ After the pilot, every remaining Real Book 1-3 title missing from the book was a
 | [Seabrook Revisited](../src/openbook/seabrook_revisited.ly.tera) | rbk3:259 | B part m1 first note Eb vs Db; accidentals of 6/8-feel half notes; cautionary sharp readings |
 | [Seems To Me](../src/openbook/seems_to_me.ly.tera) | rbk3:262 | none |
 | [Serpent's Tooth](../src/openbook/serpents_tooth.ly.tera) | rbk3:263 | slash solo chorus written as rests; chord symbols B dim7 for B o7 |
+| [Shades of Light](../src/openbook/shades_of_light.ly.tera) | rbk1:380 | pitches read from blobby hand-drawn heads, may be off a step: lead-in (B5 or A5), bar 5-6 eighth pairs, bar 13 half note (B4/A4); key signature overwritten by time signature, written in C with accidentals |
 | [Something From Everyone](../src/openbook/something_from_everyone.ly.tera) | rbk3:273 | no tempo marking on page; slash bar at end written as rest; repeat start placed before bar 9 (first bar of 32-bar form) |
+| [Sometime Ago](../src/openbook/sometime_ago.ly.tera) | rbk1:392 | ending1 m1 and ending2 m1/m3/m9: very high blotted notes (A5/G5 read, could be a step off); ending1 m3 G natural over E7 (no sharp written); ending2 m7 chord Bb7 vs Bb-7; repeat sign at end of last system unclear |
 | [Song For Sisyphus](../src/openbook/song_for_sisyphus.ly.tera) | rbk3:274 | bars 19 and 31 add up to only 3.5 beats on the page (written as 7/8 bars with partial); B+7b9 chord symbols placed on barline |
 | [Spirit Samba](../src/openbook/spirit_samba.ly.tera) | rbk3:278 | bar 7 C-flat reading; bar 14 natural sign on c''; hollow note heads not machine-checked |
 | [Squirrel](../src/openbook/squirrel.ly.tera) | rbk3:282 | none |
@@ -139,6 +162,7 @@ After the pilot, every remaining Real Book 1-3 title missing from the book was a
 | [The Loop](../src/openbook/the_loop.ly.tera) | rbk3:178 | m12 first note Bb (no accidental on scan; m28 has natural); m39 quadruplet dot ignored |
 | [The Meaning of the Blues](../src/openbook/meaning_of_the_blues.ly.tera) | rbk3:192 | none noted; proofread against scan |
 | [The Monster and the Flower](../src/openbook/monster_the_flower.ly.tera) | rbk3:200 | B bars 10-13 ces/c natural readings; tie over B repeat omitted; coda navigation text absent |
+| [The Real Guitarist](../src/openbook/real_guitarist.ly.tera) | rbk1:358 | m6 first note C# vs other; chord root F vs E; m12 last triplet notes E D vs F E |
 | [Theme From Maxine](../src/openbook/theme_from_maxine.ly.tera) | rbk3:302 | pickup note B3 had no visible ledger line; 4-bar tag repeated with fermata written out as printed |
 | [Then I'll Be Tired Of You](../src/openbook/then_ill_be_tired_of_you.ly.tera) | rbk3:303 | sections A-D editorial (no rehearsal letters); chord beat positions approximated from symbol placement |
 | [Thier's Tears](../src/openbook/theirs_tears.ly.tera) | rbk3:307 | title printed Thier's Tears; chord beat positions approximated; second half written out as printed |
@@ -179,6 +203,8 @@ Skipped (not in the book):
 | Eiderdown | rbk1 | staff lines in the scan are thick merged slabs; note heads sit between/on lines indistinguishably at 220-500 dpi and guide.py lines did not align, so pitches (and some bar rhythms) could not be read reliably |
 | Eighty One | rbk1 | zoomed crops: bars 1-2 and 4 of A are smeared clusters of overlapping noteheads on blurred staff lines (illegible), same for B bar 1-2; far more than a quarter unreadable |
 | El Gaucho | rbk1 | zoomed crops: melody blurred, noteheads fused to staff lines; time signature and key signature undecidable; bars 5-8 have double-note clusters with a separate bass-line staff; rhythm of bar 1-2 does not add up; too much unreadable |
+| Empathy | rbk1 | zoomed crops: piano part with stacked left-hand voicings; melody in the 4th-6th systems runs on many ledger lines above the staff fused with sharps; chord symbols exist only for about half the bars (modal names like 'G lyd.'), the rest only as piano voicings |
+| Exercise #3 | rbk1 | zoomed crops: 16th-note lines on ledger lines A5-C6 fused with sharps and beams, bar 1 rhythm (rests vs flagged notes) undecidable, 8va passage, two-ending unison interlude |
 | Exercise #6 | rbk1 | melody staff lines are missing in the scan for most systems (notes float without a staff, clusters of unreadable accidentals); pitches cannot be determined |
 | Fables Of Faubus | rbk1 | scan warped and blurred in zoomed crops: key signature illegible, smeared 32nd-note runs and tuplets in the intro and several bars, notes on slanted staff cannot be pitched reliably |
 | Falling Grace | rbk1 | key signature is an illegible smudge in the zoomed crop (blob on the clef of both staves, number of flats cannot be counted), and the harmony changes key every few bars so it cannot be inferred; every pitch depends on it |
@@ -191,7 +217,6 @@ Skipped (not in the book):
 | Fortune Smiles | rbk1 | rubato 4-bar intro is a held chord with bass cues, bar 8 is a cluster of accidentals, and the quarter notes in the A section sit between G and A with ambiguous rhythm stems; melody staff mixed with bass-line cues, so form and pitches could not be read reliably |
 | Four Winds | rbk1 | melody-plus-bass-line score in alternating 4/4 and 3/4 with no chord symbols anywhere; chords would have to be invented from the bass staff |
 | Gary's Waltz | rbk1 | second half (about 20 of 38 bars) is parallel two-note blocks whose heads and tiny accidentals merge into blobs at 450 dpi, so the top-note melody cannot be read; first half readable but not enough alone |
-| Gaviota | rbk3 | three pages, piano two-staff intro and interlude plus a long melody with triplets and tied bars; not attempted |
 | Gemini | rbk1 | zoomed crops: intro bar is a stacked chord cluster with no readable pitches; bars in system 4 and 5 (rests, cluster notes below the staff, accidental-laden notes over C7#9/Bb chords) are illegible blobs; the long tied/slurred notes drift by a step between bars so ties cannot be confirmed |
 | General Mojo's Well Laid Plan | rbk1 | piano grand-staff part: melody in tight parallel two-note dyads, clef changes mid-staff, note heads not resolvable in zoomed crops; no separable melody line |
 | Gnu Blu | rbk3 | bars 7-10 are four-note block-chord voicings (about a third of the tune); top line not reliably separable by eye |
@@ -202,14 +227,42 @@ Skipped (not in the book):
 | Grow Your Own | rbk1 | melody bars are dense, blurry sixteenth/eighth figures packed with accidentals (flats, sharps, naturals) whose note heads, accidentals and beaming cannot be resolved in 250 dpi crops; later bars also layered with second voice (stacked dyads); well over a quarter of the melody unreadable |
 | H & H | rbk3 | written in block-chord voicings throughout; melody not separable by eye |
 | Heartsong | rbk3 | voiced multi-note chords through much of the tune and two-staff-style repeats/endings; melody not cleanly separable |
-| High Wire The Aerialist | rbk3 | three pages (~60 bars) with two-voice passages and a free coda; too long to transcribe reliably |
 | Hotel Hello | rbk1 | multi-voice piano part seen zoomed: dense three-to-four-voice 8th-note clusters in upper staff area plus a separate bass line, no separable melody |
+| Hotel Overture | rbk1 | piano score: upper staff is block-chord clusters over a bass line, no separable single melody line (seen in zoomed crop of system 1 and overview of all systems) |
 | Hullo Bolinas | rbk1 | piano grand-staff part: treble holds parallel two-note dyads with a second voice, bass staff holds bass notes plus chord clusters; no separable single melody line |
 | Ictus | rbk1 | Zoomed at 220 dpi: Carla Bley piano piece on grand staff, no chord symbols, no time signature, chromatic runs with bass line; no melody plus changes |
+| Ida Lupino | rbk1 | piano arrangement seen zoomed: separate top melody staff plus a grand-staff piano accompaniment, and no chord symbols anywhere on the page (harmony only as stacked piano voicings), so the chord changes cannot be read without inventing them |
+| Indian Lady | rbk1 | about 30% unreadable in zoomed crops of both scans: section A vamp has only ties and rhythm slashes without noteheads (3 of 4 bars), section E and the last bar of D are two-voice dyads with an independent lower voice (no separable melody), the C-section grace-note clusters (4 bars) are smudged blobs and the E13 bar at the end of C is ambiguous |
+| Inside In | rbk1 | three-staff piano score (two treble staves plus bass) in contrapuntal texture with dyads/chords in the top staff and no chord symbols; no separable melody line (seen in zoomed crops of both scans) |
+| Intrepid Fox | rbk1 | form cannot be determined: the two book-1 scans disagree on the navigation (the cleaner scan puts FINE in the coda bar after the C7sus4 line and has 'D.S. al coda' with coda signs, the other scan puts FINE at the end of the Bb7sus4/Db7sus4 line and has 'D.S. al Fine'), with 21 bars of ensemble rests, slash bars, a 22-bar solo vamp, and syncopated tied clusters across barlines whose beat counts are ambiguous |
+| June 15th 1967 | rbk1 | piano part: rhythmic block-chord voicings (2-4 note clusters on one staff, held chords, with a short single-note break line); no clearly separable melody line seen in zoomed crops |
+| La Fiesta | rbk1 | flamenco-feel tune: nearly every bar carries ornamental 32nd/16th-note clusters and tied grace figures whose rhythm could not be fixed reliably in the zoomed crops, and section B is a piano grand-staff part with key change; a faithful melody could not be produced |
+| Leroy The Magician | rbk1 | rock tune built from dense 32nd/16th-note chromatic runs, tuplets and drum-break bars with accidentals that are not resolvable in the scan; the solo section is slash chords only |
 | Lie Awake | rbk1 | most of the 8-bar melody sits on cross-shaped noteheads over 1-3 ledger lines (b5/c6/d6) whose pitch cannot be pinned within one step in both scans, plus an unclear triplet/16th rhythm in bar 5 and an unwritten rest bar; more than a quarter of the melody unreadable |
+| Litha | rbk1 | NOT FULLY READ, retry in its own chunk: 2 pages (rbk1:264-265, index 277-278), 3/4 section with accidental-dense bars then a 4/4 swing section with solo vamps and a time-signature change; no draft written |
+| Liturgy | rbk1 | NOT FULLY READ, retry in its own chunk: 2 pages (index 281-282), three-staff piano score (melody is the separable top staff, key signature unclear, accidental-heavy with triplets); no draft written |
+| Long As You Know You're Living Yours | rbk1 | NOT FULLY READ, retry in its own chunk: 1 dense page (index 284), about 36 bars of beamed eighth/sixteenth runs with ties, cue note and open solo vamp; only the first system was zoomed; no draft written |
+| Looking Back | rbk1 | zoomed crops: pickup bar rhythm does not sum, meter and key area smudged, last system is in extreme ledger-line register with a two-voice cluster, dense 16th runs with merged accidentals; two-staff part |
+| Majoong | rbk1 | zoomed crops: the Swing bridge bars 3-4 (Dbmaj7, Db-7 Gb7) are a descending run of seven or more beamed notes whose flats, heads and stems merge so the rhythm cannot be determined, and the F-7/Dbmaj7 phrase variants differ in single pitches (G vs F, dotted vs plain quarter) that cannot be settled; bar sums cannot be verified |
+| Mallet Man | rbk1 | zoomed crops: about 40 percent of the bars (A bars 2, 4, 6 and both endings) are runs of eighth notes where overlapping flat/natural signs and note heads cannot be told apart, and the intro key/time signature is smudged; two-staff piano layout |
+| Man In The Green Shirt | rbk1 | zoomed crops: most bars are rest or slash-only vamp bars, melody is a few fragments with a D.S., an open solo and an 8va two-voice system; no complete determinable melody and form |
+| May Dance | rbk1 | two-staff counterpoint (Dave Holland): in the 4/4 bar the top staff is a whole-bar rest while the bottom staff carries the line; both staves hold independent melodic lines, no single separable melody; mixed 3/4, 4/4, 6/4 meters |
 | Moonchild | rbk1 | scan too smudged at zoom: key signature crowded with accidentals, many stray naturals/sharps and beams merge, bar rhythms do not add up; melody not reliably readable |
+| Mother Of The Dead Man | rbk1 | two voices on one staff (tied whole-note line over a moving chromatic line, a bass-staff figure), heavy accidentals, key signature unreadable; melody not separable in zoomed crops of both scans |
+| Mysterious Traveler | rbk1 | ensemble part: stacked 3-4 note chord voicings on the top staff over a bass-staff ostinato, no chord symbols, constantly changing meter (3/4, 4/4, 5/4); no separable melody line in the zoomed crops of both scans |
+| Nimbus | rbk1 | both scans are cropped at the right edge: the last bar of systems 5-8 (bars 20, 24, 28, 32) is cut off and the tune's closing bars are missing; the fast runs and ledger-line clusters with stacked sharps/flats in bars 5, 11, 13, 20, 22, 24 cannot be read in the zoomed crops (about a third of the 33 bars) |
+| Nonsequence | rbk1 | free-time chromatic runs: bars 7-8 are 32nd-note runs with unresolvable rhythm, bar 10 (open note heads with dot + triplet) cannot be made to fill a 4/4 bar, and bars 11-18 are dense chromatic eighths whose accidentals/heads merge into the staff lines in the zoomed crops; too uncertain to transcribe without guessing |
+| One Finger Snap | rbk1 | intro (bars 1-4) and last bars of B are dense chromatic eighth/sixteenth runs whose noteheads and flat signs merge into blobs on the staff lines in the zoomed crops (about a third of the tune unreadable); key signature also unclear |
 | Only You Know | rbk3 | two-page piece (A, break, B, funk) with chordal piano-style break passages on page 2; melody not cleanly separable |
+| Peaches En Regalia | rbk1 | multi-staff big-band score (3 saxes in chord blocks, bass, drum fill, trills, guitar/flute ottava lines); in zoomed crops only 4 bars are a single melody line, rest is dense chordal 16th-note blocks, no separable melody |
+| Played Twice | rbk1 | zoomed crops (both scans) of rbk1:351: pickup bar and time signature merge into the clef blob, and in every system the noteheads, flats and ledger-line low notes (C/B/Db-flat) fuse with the staff lines so pitches cannot be read reliably |
+| Semblence | rbk1 | free rubato Jarrett line: rest glyph in bars 1-2 and the mixed triplet/eighth/sixteenth values in bars 1-3, 7-9 do not add up to 4/4 under any reading; clefless systems 2-4; more than a quarter of bars rhythmically unresolvable |
+| Senor Mouse | rbk1 | two-staff piano part (bass ostinato below, melody in parallel dyads/chord clusters above, ties between voicings, piano interlude pages) seen zoomed on 387-388; melody line not cleanly separable |
+| Sing Me Softly Of The Blues | rbk1 | vibraphone-style part: intro, bars 6-9, 12-13 and the END are 3-4 note block-chord stacks with sixteenths and scribbled accidentals (seen zoomed); melody line not separable in more than a quarter of the bars |
 | Some Nerve | rbk3 | scan cut off at left edge: clef, key signature and style marking lost; bass-clef part with stacked chord notes, key and melody not reliably determinable |
+| Some Skunk Funk | rbk1 | Funk ensemble score (horns+bass unison): dense chromatic 16th-note runs and cluster chords, smudged; no chord symbols; more than a quarter of melody unreadable in zoomed crops |
+| Space Circus Part 2 | rbk1 | two-staff piano part with dense chord voicings and no chord symbols (only E-7 and fill instructions); melody line not separable (seen in zoomed crops) |
+| Spiral Dance | rbk1 | two-staff piano page; in zoomed crops of both scans the treble-staff melody is smudged into the staff lines (accidentals, pitches and 16th/8th rhythms of bars 1-4 and 5-6 unreadable), key signature not legible, bass staff only slashes; well over a quarter of the melody unreadable |
 | Sweeping Up | rbk1 | solo changes vamp: top staff is empty with only chord symbols (D7 Gmaj7 F#m7 Bm Em7 Bm Am7); the written notes are piano chords and bass accompaniment, no melody |
 | Swing Shift | rbk3 | written for piano on two staves with block chords in both hands; melody line not separable |
 | The Long View | rbk3 | two-page tune (rbk3:176-177) with a second voice: held C over a rest plus quarter-note triplet in bar 4 cannot be written as one melody line without inventing rhythm; ornamented beamed passage with smudges on p.177; dense slash chords |

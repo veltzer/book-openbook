@@ -1,0 +1,116 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Night Dreamer"
+style = "Jazz"
+composer = "Wayne Shorter"
+piece = "Med. Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8b4f3fda-29a6-5ba1-94d9-e91bca971a53"
+location = "rbk1:321"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume I.pdf (cleaner scan; the other scan lacks the intro), PDF page 334 (index page), printed page 321.
+	- tempo is an editorial practice suggestion.
+	- the page has a 3-bar rubato intro (chords only, E-7, G-7, D7 alt.) and a 4-bar "in time" vamp with a rhythm figure over a bass line; these are written as chords with rests, the rhythm figure and bass line are not transcribed.
+	- the book writes "D7 alt.", written here as D7#5#9.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- melody bars 3, 7 and 15: the dotted quarter on the B line follows a B-flat in the same bar with no sign, so it is written B-flat (tied into the next bar); the natural B in bar 5 and 13 supports this.
+	- melody bars 7 and 15: the first group (8th and two 16ths) is read as A-flat B-flat A-flat (bar 7) and A B-flat A (bar 15); the small accidentals are hard to read.
+	- melody bar 10: the dot after the C-sharp quarter is not counted (the bar only adds up without it).
+	- melody bar 12: the two final sixteenths read as D (below the staff) and C, a large leap.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	e2.:m7 |
+	g2.:m7 |
+	d2.:7.5+.9+ | \myEndLine
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	g4.:maj7 bes4.:7 |
+	ees4.:maj7 d4.:7 |
+	g4.:maj7 bes4.:7 |
+	ees4.:maj7 d4.:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g4.:maj7 bes4.:7 |
+	ees4.:maj7 d4.:7 |
+	g4.:maj7 bes4.:7 |
+	ees4.:maj7 d4.:7 | \myEndLine
+	g4.:maj7 bes4.:7 |
+	ees4.:maj7 d4.:7 |
+	ees2.:m7 |
+	aes2.:7 | \myEndLine
+	e2.:7sus4 |
+	s2. |
+	f2.:7sus4 |
+	s2. | \myEndLine
+	g4.:maj7 bes4.:7 |
+	ees4.:maj7 d4.:7 |
+	g4.:maj7 bes4.:7 |
+	ees4.:maj7 d4.:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Waltz" 4 = 150
+	\time 3/4
+	\key c \major
+
+	R2. |
+	R2. |
+	R2. |
+
+	R2. |
+	R2. |
+	R2. |
+	R2. |
+
+	b'4 c'' d'' |
+	d'' c'' bes' |
+	a'8 bes'16 a' g'8 bes'4. ~ |
+	bes'2. |
+	b'4 c'' d'' |
+	d'' c'' bes' |
+	aes'8 bes'16 aes' ges'8 bes'4. ~ |
+	bes'2. |
+	b'4 e''4. cis''8 ~ |
+	cis''4 b' gis'8 fis' |
+	f'4 bes'4. g'8 ~ |
+	g'4. f'4 d'16 c'' |
+	b'4 c'' d'' ~ |
+	d''2 c''8. bes'16 |
+	a'8 bes'16 a' g'8 bes'4. ~ |
+	bes'2. |
+}
+{% endif %}

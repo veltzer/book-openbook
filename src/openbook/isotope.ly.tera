@@ -1,0 +1,90 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Isotope"
+style = "Jazz"
+composer = "Joe Henderson"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "349bec97-93e4-53ed-ac6b-406f437a7454"
+location = "rbk1:239"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf and The Real Book of Jazz Volume I.pdf (the cleaner scan was read), PDF page 252, printed page 239.
+	- tempo is an editorial practice suggestion; the page gives no tempo or style marking.
+	- the page prints no key signature; all accidentals are written as printed.
+	- the 12 bars are repeated; the pickup note is the same low C that ends bar 12.
+	- the page adds: "Solos on C blues using (C7 A7/Gb7 Eb7) as turnarounds".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the low eighth notes drawn with a ledger line (pickup, measure 1, measure 10, measure 12) are read as C (middle C); they could be B below.
+	- measure 12: the fourth note of the last group is read as middle C; the G before the E-flat is read as natural G over the Gb7 chord.
+	- measure 2: the second chord symbol is read as "Eb" (E flat major triad).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+		c1:7 |
+		ees1 |
+		des2:7 c2:7 | \myEndLine
+		e1:7 |
+		e1:7 |
+		ees2:7 b2:7 | \myEndLine
+		c1:7 |
+		a1:7sus4 |
+		aes1:7sus4 | \myEndLine
+		g1:7sus4 |
+		c1:7 |
+		a2:7 ges4:7 ees4:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 8 c'8 |
+	\repeat volta 2 {
+		fis'8 g'4 c''8 r8 c'8 r4 |
+		r4 \times 2/3 { a'8 aes'8 g'8 } fis'8 d''4. |
+		b'4 b'8 c''8 r2 |
+		r2 r8 bes'8 aes'8 f'8 |
+		aes'8 a'8 f'4 bes'4 c''4 |
+		ees''8 g'8 r4 d''8 a'8 b'4 |
+		c''8 e'8 r4 r4 r8 d'8 ~ |
+		d'2 r2 |
+		r8 c''8 \times 2/3 { aes'8 ges'8 des'8 } c''8 aes'8 ges'8 des'8 |
+		c'8 d'8 g'8 a'8 b'4. c''8 |
+		r2 des''8 bes'8 a'4 |
+		bes'8 g'8 e'4 g'8 ees'8 des'8 c'8 |
+	}
+}
+{% endif %}

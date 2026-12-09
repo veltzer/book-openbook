@@ -1,0 +1,123 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Look To The Sky"
+style = "Jazz"
+composer = "Jobim"
+piece = "Bossa"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "24dd3839-bfbc-59f7-89a1-7082a1bb280a"
+location = "rbk1:274"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 282 (cleaner second scan: The Real Book of Jazz Volume I.pdf, page 287), printed page 274.
+	- tempo is an editorial practice suggestion.
+	- the book writes "Bb7 alt.", written here as Bb7#5#9.
+	- form as read: A (16 bars), B (16 bars; the last two bars carry the coda sign and the repeat sign, read as D.C. al Coda), Coda (10 bars).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the notes on the low ledger lines (read as Bb3, the low pedal in the B section and the comping figures) cannot be told from C4 with certainty; the high ledger-line quarter in coda bar 6 (read as Bb5) could be C6.
+	- A section, bars 14 and 15-16: the chord in bar 14 is read as Gb dim (the sign could also be a half-diminished); the sharp on the tied F in bars 15-16 (Bb7 alt) is read as F#4.
+	- B section, bars 15-16: the coda sign and the repeat sign were interpreted as D.C. al Coda; the repeat at the top (A) has no explicit repeat sign at its start in this reading.
+	- the second and third lines of the A section and the first lines of B were read as identical repeats of A; only the differences were checked against the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees1:maj7 | s1 | ees1:m7 | aes1:7 | \myEndLine
+	ees1:maj7 | s1 | g1:m7 | c1:7.9- | \myEndLine
+	f1:m7 | s1 | aes1:m7 | des1:7 | \myEndLine
+	g1:m7 | ges1:dim7 | f1:m7 | bes1:7.5+.9+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1:maj7 | s1 | ees1:m7 | aes1:7 | \myEndLine
+	ees1:maj7 | s1 | g1:m7 | c1:7.9- | \myEndLine
+	f1:m7 | s1 | aes1:m7 | des1:7 | \myEndLine
+	ges1:maj7 | e1:maj7.11+ | ees1:maj7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	ees1:maj7 | g2:m7 c2:7.9- | f1:m7 | e1:maj7.11+ | \myEndLine
+	ees1:maj7 | aes2:m7 des2:7.9- | ges1:maj7 | e1:maj7.11+ | \myEndLine
+	ees1:maj7 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bossa" 4 = 130
+	\time 4/4
+	\key ees \major
+
+	\times 2/3 { d'4 bes4 c'4 } d'2~ |
+	\times 2/3 { d'4 bes4 c'4 } \times 2/3 { d'4 f'4 ees'4 } |
+	des'4. c'8 \times 2/3 { f'4 ees'4 d'4 } |
+	c'1 |
+	\times 2/3 { d'4 bes4 c'4 } d'2~ |
+	\times 2/3 { d'4 bes4 c'4 } \times 2/3 { d'4 f'4 ees'4 } |
+	bes'1~ |
+	bes'1 |
+	\times 2/3 { g'4 ees'4 f'4 } g'2~ |
+	\times 2/3 { g'4 ees'4 f'4 } g'4 bes'8 aes'8 |
+	aes'4. aes'8 aes'2~ |
+	aes'1 |
+	\times 2/3 { bes4 bes4 bes4 } \times 2/3 { bes4 bes4 bes4 } |
+	f'2 \times 2/3 { fes'4 ees'4 d'4 } |
+	\times 2/3 { bes4 bes4 bes4 } \times 2/3 { bes4 bes4 fis'4~ } |
+	fis'1 |
+
+	\times 2/3 { d'4 bes4 c'4 } d'2~ |
+	\times 2/3 { d'4 bes4 c'4 } \times 2/3 { d'4 f'4 ees'4 } |
+	des'4. c'8 \times 2/3 { f'4 ees'4 d'4 } |
+	c'1 |
+	\times 2/3 { d'4 bes4 c'4 } d'2~ |
+	\times 2/3 { d'4 bes4 c'4 } \times 2/3 { d'4 f'4 ees'4 } |
+	bes'1~ |
+	bes'1 |
+	\times 2/3 { g'4 ees'4 f'4 } g'2~ |
+	\times 2/3 { g'4 ees'4 f'4 } g'4 bes'8 aes'8 |
+	aes'4. aes'8 aes'2~ |
+	aes'2. bes'4 |
+	bes4. bes8 \times 2/3 { bes4 bes4 bes4 } |
+	bes4. bes8 \times 2/3 { bes4 bes4 bes4 } |
+	\textMark \markup { \musicglyph "scripts.coda" } bes1 |
+	bes1 _\markup{ \bold\tiny {D.C. al Coda} } |
+
+	\textMark \markup { \musicglyph "scripts.coda" } bes1~ |
+	bes2. bes'4 |
+	bes4. bes8 \times 2/3 { bes4 bes4 bes4 } |
+	bes4. bes8 \times 2/3 { bes4 bes4 bes4 } |
+	bes1 |
+	bes'2 bes'4 bes''4 |
+	bes'4. bes'8 \times 2/3 { bes'4 bes'4 bes'4 } |
+	bes'4. bes'8 \times 2/3 { bes'4 bes'4 bes'4 } |
+	bes'1~ |
+	bes'1 |
+}
+{% endif %}

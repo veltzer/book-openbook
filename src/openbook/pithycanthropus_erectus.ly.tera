@@ -1,0 +1,101 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Pithycanthropus Erectus"
+style = "Jazz"
+composer = "Charles Mingus"
+piece = "Med. Up"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "550f519f-072a-55c3-a914-7fc087278441"
+location = "rbk1:350"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf (and the cleaner second scan The Real Book of Jazz Volume I.pdf), PDF page 358, printed page 350.
+	- tempo is an editorial practice suggestion.
+	- the page marks section B as an indefinite solo fill (repeat) and section C as "on cue", four bars of rests with chords only; written here as repeated bar and rests.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the time signature is smudged; inferred as 4/4 from the bars (whole notes, half plus three quarter triplets).
+	- the key signature was read as four flats (F minor); the clef region is cluttered.
+	- measure 6: the chord could be read D-7 as written, or Db-7.
+	- section B: the held note (hollow head, read as a whole note A flat) could instead be a rest; the arrow and text over the second bar say indefinite solo fill.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:m | des1:maj7 | g1:m7.5- | c1:7.9- | \myEndLine
+	f1:m | d1:m7 | ees1:7 | aes1:7 | \myEndLine
+	g1:m7.5- | c1:7.9+ | f1:m7 | des1:maj7 | \myEndLine
+	aes1:m7 | des1:7 | ges1:maj7 | g2:m7.5- c2:7.9- | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f1:m7 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1:m7.5- | s1 | c1:7 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderato" 4 = 100
+	\time 4/4
+	\key f \minor
+
+	c'1~ |
+	c'1 |
+	des'1~ |
+	des'1 |
+	des'1~ |
+	des'2. des'4 |
+	e'1 |
+	d'4 r4 r2 |
+	ees'1~ |
+	ees'2 \times 2/3 { des'4 ees' des' } |
+	c'4 \times 2/3 { c'8 c' c' } c'2~ |
+	c'2~ c'8 c' des'16 f' aes' c'' |
+	ces''1~ |
+	ces''1 |
+	bes'4 \times 2/3 { bes'8 bes' bes' } bes'2~ |
+	bes'2~ bes'8 c' \times 2/3 { des'8 e' bes' } |
+
+	\repeat volta 2 {
+		aes'1 |
+		r1 |
+	}
+
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+}
+{% endif %}

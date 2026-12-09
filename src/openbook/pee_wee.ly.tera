@@ -1,0 +1,84 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Pee Wee"
+style = "Jazz"
+composer = "Tony Williams"
+piece = "Med. Waltz Tempo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "46b77810-6d3f-5bdb-adf6-d1d4d8357e5d"
+location = "rbk1:342"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume I.pdf, PDF page 355, printed page 342 (compared with Real Book Vol 1.pdf).
+	- tempo is an editorial practice suggestion.
+	- the book writes "G7 alt.", written here as G7#5#9.
+	- the three-note-quadruplet figures ("4" bracket) are four quarter notes in the time of three.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the two scans of this page differ in the chords of measures 2, 3, 5, 6 and 17: the cleaner scan (Jazz Volume I) was followed (Eb/Db, F/Db, Eb-7(#9), E7#9); the other scan reads Eb7, Dbmaj7(#5?), Ebm9(b5), no chord in measure 6.
+	- measure 8: the first note of the quadruplet is read as A flat below the staff (ledger lines hard to count).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	des2.:maj7 | ees2./des | f2./des | d2.:m7 | \myEndLine
+	ees2.:m7.9+ | e2.:7.9+ | ges2.:maj7.11+ | s2. | \myEndLine
+	g2.:7sus4 | g2.:7.5+.9+ | f2.:7sus4 | des2.:maj7.11+ | \myEndLine
+	ges2.:maj7 | g2.:7sus4 | g2.:7.5+.9+ | f4.:m11 des4.:maj7 | \myEndLine
+	ges2.:maj7.11+ | des2.:7sus4 | f2./des | s2. | s2. | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Waltz" 4 = 144
+	\time 3/4
+	\key c \major
+
+	c'8 bes8 c'4 des'4 |
+	ees'8 des'8 ees'4 e'4 |
+	f'2.~ |
+	f'2. |
+	r2. |
+	r2. |
+	des'4. f'8 ees'4 |
+	\times 3/4 { aes4 bes4 c'4 des'4 } |
+	c'2. |
+	\times 3/4 { f'4 g'4 aes'4 bes'4~ } |
+	bes'2. |
+	g'4. f'8~ f'8 g'16 aes'16 |
+	ees'2. |
+	r2. |
+	f'4 g'8. aes'16 bes'4 |
+	aes'4. des'4. |
+	\times 3/4 { c'4 bes4 c'4 des'4 } |
+	ees'2. |
+	f'2. |
+	r2. |
+	r2. |
+}
+{% endif %}

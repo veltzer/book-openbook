@@ -1,0 +1,92 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Pearlie's Swine"
+style = "Jazz"
+composer = "Steve Kuhn"
+piece = "Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7619ccbf-3c64-5b78-903e-7eac5f4b0238"
+location = "rbk1:341"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 349, printed page 341 (cross-checked with The Real Book of Jazz Volume I.pdf, page 354).
+	- tempo is an editorial practice suggestion.
+	- the accent marks written above the staff (band hits) are not transcribed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 17: the 16th note after the dotted eighth could be F sharp or G (handwriting), and the first note could be B or C.
+	- measures 5 and 23: the eighth-note runs sit on ledger lines below the staff (B, A, B, C sharp); the ledger-line count is hard to read.
+	- the last measure is partly cut off at the page edge: C sharp quarter, quarter rest, half rest as read.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	b1:m | s1 | gis1:m7.5- | cis1:7 | \myEndLine
+	fis1:m | s1 | s1 | \myEndLine
+	e1:m7 | s1 | s1 | \myEndLine
+	e1:7 | fis1:m | s1 | \myEndLine
+	b1:m | s1 | s1 | s1 | \myEndLine
+	gis1:m7.5- | cis1:7 | b1:7.11+ | s1 | \myEndLine
+	d1:maj7 | s1 | fis1:m | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Rock" 4 = 120
+	\time 4/4
+	\key b \minor
+
+	gis'4 a'8 g'8 fis'8 e'8 fis'8 g'8~ |
+	g'8. a'16 gis'4 fis'8 e'8 d'8 e'8~ |
+	e'2.. d'8 |
+	d'2. cis'4 |
+	cis'4 d'8 cis'8 b8 a8 b8 cis'8~ |
+	cis'1~ |
+	cis'1 |
+	fis'1 |
+	g'4 fis'4 e'8 d'8 e'8 fis'8~ |
+	fis'1 |
+	gis'4 fis'4 e'8 d'8 e'8 fis'8~ |
+	fis'1~ |
+	fis'1 |
+	b'1 |
+	a'4 gis'4 fis'8 g'8 a'8 b'8~ |
+	b'1~ |
+	b'8. fis'16 b'4 a'8 gis'8 fis'8 b'8~ |
+	b'1 |
+	a'4 gis'4 fis'8 e'8 fis'8 g'8~ |
+	g'1~ |
+	g'4 a'4 gis'8 fis'8 e'8 cis'8~ |
+	cis'1 |
+	d'4 cis'4 b8 a8 b8 cis'8~ |
+	cis'1~ |
+	cis'1~ |
+	cis'1~ |
+	cis'4 r4 r2 |
+}
+{% endif %}

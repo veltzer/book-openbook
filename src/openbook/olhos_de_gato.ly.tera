@@ -1,0 +1,92 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Olhos De Gato"
+style = "Jazz"
+composer = "Carla Bley"
+piece = "Med. Slow"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a633c100-2d29-58cd-a64d-ec205f06dd02"
+location = "rbk1:328"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume I.pdf (compared with Real Book Vol 1.pdf), PDF page 341, printed page 328.
+	- the page is a piano part (melody staff over a comping staff); only the melody staff was transcribed.
+	- the two-beat pickup before the repeat sign and the final two-beat bar (half rest) before the closing repeat are written as printed (the last bar is 2/4).
+	- the END section (five bars, fermata) is written as the last section.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 13: the accidental before the second note could be a flat (read as E flat); chord read as "Amaj7(#11)" (could be Ami7(#11)).
+	- measures 7, 9, 11: first note read as G flat; measure 7 rhythm read as eighth, quarter, eighth, half.
+	- bars with no chord symbol on the page (the pickup bars) keep the previous chord; the END section has only the chord A- on the page and the other bars are written as the same chord.
+	- the structure of the repeat (pickup before the sign, last bar a half rest) is taken as printed; how the last time through leads into the END section is not marked on the page.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2 s2 |
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		a1:m | s1 | f1:maj7/a | \myEndLine
+		s1 | bes1/a | s1 | d1:m/a | \myEndLine
+		s1 | c1:7.9-/bes | s1 | b1/bes | \myEndLine
+		s1 | a1:maj7.11+ | s1 | bes1/a | \myEndLine
+		s2 | \myEndLine
+		\endPart
+	}
+
+	\myMark "End"
+	\startPart
+	a1:m | s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Slow" 4 = 80
+	\time 4/4
+	\key c \major
+
+	\partial 2 r8 a8 c'8 e'8 |
+
+	\repeat volta 2 {
+		f'4 e'8 e'8~ e'8 e'4. | r2 r8 a8 c'8 e'8 | f'4 e'8 d'8~ d'2 |
+		r2 r8 a8 c'8 e'8 | f'4 e'8 d'8~ d'8 d'4. | r2 r8 bes8 d'8 f'8 | ges'8 ges'4 f'8 f'2 |
+		r2 r8 bes8 des'8 f'8 | ges'4 f'8 e'8~ e'2 | r2 r8 bes8 des'8 f'8 | ges'4 f'8 ees'8~ ees'2 |
+		r2 r8 a8 c'8 e'8 | f'4 e'8 ees'8~ ees'8 ees'4. | r2 r8 a8 c'8 e'8 | f'4 e'8 d'8~ d'2 |
+		\time 2/4 r2 |
+	}
+
+	\time 4/4
+	d'1~ |
+	d'2~ \times 2/3 { d'4 e'4 d'4 } |
+	c'1~ |
+	c'1~ |
+	c'4\fermata r4 r2 |
+}
+{% endif %}

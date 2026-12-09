@@ -1,0 +1,124 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Mevlevia"
+style = "Jazz"
+composer = "Mick Goodrick"
+piece = "Even 8ths"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cdc0579f-2433-5ab8-a127-adb331621dd7"
+location = "rbk1:290"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book pages: real_books_archive.gi/The Real Book of Jazz Volume I.pdf (cleaner scan) and Real Book Vol 1.pdf, PDF pages 303-304, printed pages 290-291.
+	- tempo is an editorial practice suggestion.
+	- the whole tune is in 5/4. The intro is five fermata bars of slash chords (B/E, C/Eb, Db/D, D/C#, Eb/C) followed by four bars of E-7 vamp; the written bars carry no melody, so they are rests here.
+	- the repeat sign opens at A and closes at the end of C (no endings, no D.C.).
+	- "Lyd." chords are written as maj7#11 (C Lyd. b7 as C7#11), "E-" as Em, "E-(maj7)" as Em(maj7).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the chord written "A7" with a small raised 7 (A section bar 4 and bar 13 of B) could be A7, A9 or Amaj7.
+	- the first chord of bar 7 reads "F#7 b9" (the raised figure could be 7 or 9).
+	- bar 28 (last written bar): a small flagged eighth note slurred to the B whole note, and a smudge of ink at the start of that system, are omitted (read as an ornament); the final chord is read as Eb/B.
+	- the slur from the D eighth at the end of bar 26 to the A whole note of bar 27 is omitted.
+	- bar 25: the third sixteenth could be D or E.
+	- accidentals follow the usual carry-through-the-bar rule: a plain C or F after a C# or F# in the same bar is written as sharp.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	b1*5/4/e | c1*5/4/ees | des1*5/4/d | d1*5/4/cis | ees1*5/4/c | \myEndLine
+	e1*5/4:m7 | s1*5/4 | s1*5/4 | s1*5/4 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		e1*5/4:m | c1*5/4:maj7.11+/e | e1*5/4:m7 | a1*5/4:7/e | \myEndLine
+		c1*5/4:maj7.11+/e | e1*5/4:m | fis1*5/4:7.9-/e | a2.:m7/e c2:maj7.11+/e | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		e1*5/4:m | c1*5/4:maj7.11+/e | e1*5/4:m7+ | e1*5/4:m7 | \myEndLine
+		a1*5/4:7/e | s1*5/4 | c1*5/4:maj7.11+/e | e1*5/4:m | \myEndLine
+		fis1*5/4:7.9-/e | s1*5/4 | a1*5/4:m7/e | c1*5/4:maj7.11+/e | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		e1*5/4:maj7 | c1*5/4:7.11+/e | a1*5/4:maj7.11+/e | fis1*5/4:m7 | \myEndLine
+		f1*5/4:maj7.11+ | s1*5/4 | e1*5/4:m | ees1*5/4/b | \myEndLine
+		s1*5/4 | s1*5/4 | s1*5/4 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Even eighths" 4 = 120
+	\time 5/4
+	\key c \major
+
+	r1*5/4\fermata | r1*5/4\fermata | r1*5/4\fermata | r1*5/4\fermata | r1*5/4\fermata |
+	r1*5/4 | r1*5/4 | r1*5/4 | r1*5/4 |
+
+	\repeat volta 2 {
+		b'8 d''4 fis''4 d''4 fis''8 e''4 |
+		\times 2/3 { g''8 a''8 fis''8 } b'1 |
+		r4 a'4 a'8 d''8 fis''8 e''8 g''8 a''8 |
+		cis''2. \times 2/3 { b'8 cis''8 a'8 } e'4 |
+		fis'4 fis'4 r8 fis'8 b'8 fis'8 b'8 e''8 |
+		b'8 d''4 fis''4 d''4 fis''8 e''4 |
+		g''8 a''8 e''4 r8 c''8 c''8 d''8 b'8 g'8 |
+		fis'8 g'8 b'8 c''8 e''8 fis''8 d''8 e''8 b'8 a'8 |
+
+		b'2. r8 b'8 e''8 a''8 |
+		c'''8 fis''8 e''8 c''8 g'8 fis'8 g'8 a'8 b'8 c''8 |
+		dis''2 b'2 c''4 ~ |
+		c''4 d''2 e''4 r4 |
+		fis''4 cis''2 b'2 |
+		a'2 e'4 a'8 cis''8 b'8 e''8 |
+		d''16 e''16 fis''16 a''16 fis''16 d''16 b'16 e''16 g''2 ~ g''8 fis''8 |
+		b'2. r2 |
+		r4 g''8 fis''8 ais'4. e''8 cis''8 g'8 |
+		e'4 fis'4 g'2 ais'8 e''16 cis''16 |
+		c''2 b'2 a'4 ~ |
+		a'4 fis'2 g'4 b'8 e''8 |
+
+		fis''2 b'4 cis''4 gis''4 |
+		a''2 d''2 b'8 a'8 |
+		b'8 cis''8 ~ cis''2. r4 |
+		e'8 a'4 cis''4 a'4 cis''8 b'4 |
+		b'16 c''16 d''16 g''16 e''4 r8 e''8 b'8 a'8 b'8 c''8 |
+		b'1 r8 d''8 |
+		a'1 r4 |
+		b'1 r4 |
+		r1*5/4 | r1*5/4 | r1*5/4 |
+	}
+}
+{% endif %}
