@@ -1,0 +1,99 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Wild Flower"
+style = "Jazz"
+composer = "Wayne Shorter"
+piece = "Med. Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9dcbde96-b4f5-535c-a06d-4b0d49577e88"
+location = "rbk1:464"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 477, printed page 464 (read mostly from the cleaner second scan).
+	- tempo is an editorial practice suggestion.
+	- "%" signs in the chord line are written as held chords.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- no key signature was found next to the clef; flats are written where the scan shows them.
+	- measure 4: the last eighth could be B or C (smudged); measure 12 clearly reads C, so C is used in both.
+	- measures 21-22: a curved line joins the last eighth (C) to the following D; written as a slur.
+	- measure 28: the last note is a half note E.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes2.:maj7 | s2. | aes2.:m7 | a2.:7.9- | \myEndLine
+	d2.:m7 | s2. | s2. | s2. | \myEndLine
+	bes2.:maj7 | s2. | aes2.:m7 | a2.:7.9- | \myEndLine
+	d2.:m7 | s2. | s2. | s2. | \myEndLine
+	g2.:m7 | s2. | c2.:m7 | f2.:7 | \myEndLine
+	bes2.:maj7 | ees2.:maj7 | s2. | s2. | \myEndLine
+	g2.:m7 | s2. | c2.:7.9- | s2. | \myEndLine
+	f2.:m7 | s2. | e2.:7.9+ | s2. | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Waltz" 4 = 120
+	\time 3/4
+	\key c \major
+
+	r4 d'4 ees'4 |
+	f'4 g'4 a'4 |
+	bes'4 bes'4 des''4 |
+	a'4 a'4. c''8 |
+	a'2. ~ |
+	a'2. ~ |
+	a'2. ~ |
+	a'2. |
+	r4 d'4 ees'4 |
+	f'4 g'4 a'4 |
+	bes'4 bes'4 des''4 |
+	a'4 a'4. c''8 |
+	a'2. ~ |
+	a'2. ~ |
+	a'2. ~ |
+	a'2 d'4 |
+	d''2. ~ |
+	d''4. c''8 bes'8 a'8 ~ |
+	a'4. f'8 d'8 d''8 |
+	c''4. c''8 bes'8 a'8 ~ |
+	a'4. f'8 d'8 c''8 ( |
+	d''2.) ~ |
+	d''2. ~ |
+	d''2. |
+	e''2. ~ |
+	e''4 c''4 a'4 |
+	des''4 e'4 a'4 ~ |
+	a'4 e'2 |
+	ees'2. ~ |
+	ees'2. |
+	g'2. ~ |
+	g'2. |
+}
+{% endif %}

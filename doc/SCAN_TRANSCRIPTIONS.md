@@ -49,7 +49,7 @@ books do so only where the hand is clean.
 
 ## Full run
 
-After the pilot, every remaining Real Book 1-3 title missing from the book was attempted; so far 133 kept and 101 skipped.
+After the pilot, every remaining Real Book 1-3 title missing from the book was attempted; so far 137 kept and 113 skipped.
 
 | Tune | Location | Uncertain readings |
 | --- | --- | --- |
@@ -152,6 +152,7 @@ After the pilot, every remaining Real Book 1-3 title missing from the book was a
 | [Rosewood](../src/openbook/rosewood.ly.tera) | rbk3:250 | last system (B pedal piano voicings) not transcribed; chord positions inside bars approximate; split barlines in m19/m23 merged |
 | [Saga Of Harrison Crabfeathers](../src/openbook/saga_of_harrison_crabpeathers.ly.tera) | rbk1:365 | m36 last half Bb4 vs C5; m54 quarter rest added; m49/51 first note G vs A; Eb/F flats |
 | [Sambacide](../src/openbook/sambacide.ly.tera) | rbk3:258 | mid-measure barlines in m5 and m12 merged; chord positions in m16 and m25 approximate; repeated D sharp read by accidental rule; tempo/time 2/2 cut time |
+| [Same Shame](../src/openbook/same_shame.ly.tera) | rbk1:366 | A/A' bar 6 triplet middle note Db; endings triplet notes; naturals in B bars 1 and 4; Fine without D.C |
 | [Santurce](../src/openbook/santurce.ly.tera) | rbk3:256 | m4-6 chord positions approximate; carried accidentals (B natural, E flat) applied by rule; m31 G+7 on beat 3 |
 | [Seabrook Revisited](../src/openbook/seabrook_revisited.ly.tera) | rbk3:259 | B part m1 first note Eb vs Db; accidentals of 6/8-feel half notes; cautionary sharp readings |
 | [Seems To Me](../src/openbook/seems_to_me.ly.tera) | rbk3:262 | none |
@@ -183,8 +184,11 @@ After the pilot, every remaining Real Book 1-3 title missing from the book was a
 | [Tune 88](../src/openbook/tune_88.ly.tera) | rbk3:326 | bar 6 and bar 10 sixteenth runs; carried accidentals; rhythm slash staff and accents omitted; repeat start assumed |
 | [Wail](../src/openbook/wail.ly.tera) | rbk3:331 | E dim7 chord on beat 3 in bars 1/9/25 (could be 2.5); eighth-run accidentals in bars 3,11,14,19; bar 13 last note D flat by carry |
 | [Wall-Eye Blues](../src/openbook/wall_eye_blues.ly.tera) | rbk3:332 | coda handled as 2nd ending; coda f half note has no incoming tie on scan |
+| [Waltz For A Lovely Wife](../src/openbook/waltz_for_a_lovely_wife.ly.tera) | rbk1:449 | bar 4 triplet/ledger-line notes smudged (D D C best reading); bars 7-8 tied half E4 vs F4; bar 11 third note E5 vs D5; chord G in bar 1 (not C); solo-fill bars 13-16 written as rests |
+| [Waltzin'](../src/openbook/waltzin.ly.tera) | rbk1:451 | bar 12 ledger-line flat note read as Cb4 (could be Bb3); bar 21 last triplet note F4; bars 23-24 curved line written as slur; bar 23 chord F#m7/B vs F#m7b5/B; several tiny sharps/flats read as printed |
 | [Wes Side Stroll](../src/openbook/wes_side_stroll.ly.tera) | rbk3:336 | grand staff, melody only; 3 bars on p2 sys2 (treble staff missing in scan) left as spacers; 2nd ending chords assumed; 3-chord bar beats uncertain; solo changes omitted |
 | [Why Did I Choose You](../src/openbook/why_did_i_choose_you.ly.tera) | rbk3:344 | triplet of half+quarter read from '3' signs; Gm maj7 written m7+; no natural sign on bar-4 whole note read as Eb |
+| [Wild Flower](../src/openbook/wild_flower.ly.tera) | rbk1:464 | no key signature found (flats written as shown); bar 4 last eighth B vs C (C used, as bar 12); curved line bars 21-22 written as slur |
 | [You're Everything](../src/openbook/youre_everything.ly.tera) | rbk3:356 | long 2-page tune; dense accidentals read via notehead detection; whole form put in one section A with a repeat; D.S. al Coda on fermata bar; a few tied-note accidentals (courtesy naturals) interpreted |
 
 Skipped (not in the book):
@@ -270,6 +274,8 @@ Skipped (not in the book):
 | Peri's Scope | rbk1 | Handwritten page of six 4-bar systems with triplet runs and ledger-line figures, several accidentals and chord symbols not legible, and the key signature (none vs two sharps) not settled in the zoomed crops of either scan; well over a quarter of the melody could not be fixed without guessing |
 | Played Twice | rbk1 | zoomed crops (both scans) of rbk1:351: pickup bar and time signature merge into the clef blob, and in every system the noteheads, flats and ledger-line low notes (C/B/Db-flat) fuse with the staff lines so pitches cannot be read reliably |
 | Portsmouth Figurations | rbk1 | zoomed crops of rbk1:352: continuous eighth-note lines, in most bars with heads on ledger lines above the staff where C6/B5/A5 cannot be told apart (hand-drawn heads sit 1-2 steps off the ledger bars), bars in system 4 (B-7, A-7) where heads, ties, rests and accidentals fuse, and an unexplained '2' mark and repeat/Fine form; well over a quarter of the melody would be guesswork |
+| Reincarnation Of A Lovebird | rbk1 | dense handwritten 8th/16th-note runs with many flats/sharps on ledger lines across ~56 bars over two pages; in the zoomed crops (guide.py, 330-600 dpi) even the opening triplet (A5/Bb5/B5 on merged ledger lines and accidentals) and the rising runs of bars 3-4 could not be pinned down, and the same figures recur throughout, so far more than a quarter of the pitches would be guesses; key signature also smudged |
+| Sea Journey | rbk1 | piano part: intro/vamp and part of the head are written as two-voice dyad voicings over a bass line (rows 1-3 and the end of page 370 and row 6 bars 2-4 at 250 dpi), with break/time sections and vamp repeat counts; melody not cleanly separable into a lead sheet |
 | Semblence | rbk1 | free rubato Jarrett line: rest glyph in bars 1-2 and the mixed triplet/eighth/sixteenth values in bars 1-3, 7-9 do not add up to 4/4 under any reading; clefless systems 2-4; more than a quarter of bars rhythmically unresolvable |
 | Senor Mouse | rbk1 | two-staff piano part (bass ostinato below, melody in parallel dyads/chord clusters above, ties between voicings, piano interlude pages) seen zoomed on 387-388; melody line not cleanly separable |
 | Sing Me Softly Of The Blues | rbk1 | vibraphone-style part: intro, bars 6-9, 12-13 and the END are 3-4 note block-chord stacks with sixteenths and scribbled accidentals (seen zoomed); melody line not separable in more than a quarter of the bars |
@@ -287,8 +293,18 @@ Skipped (not in the book):
 | Summer Samba | rbk1 | duplicate of so_nice.ly.tera (So Nice (Summer Samba), same Marcos and Paulo Sergio Valle tune) |
 | Swedish Pastry | rbk1 | pitches of about a quarter of the melody (the many ledger-line notes A5-F6 in m5,m6,m8,m9 and last system, drawn as blobs with 1-3 ledger bars plus accidentals) cannot be fixed to within a step in the zoomed crops of either scan |
 | Sweeping Up | rbk1 | solo changes vamp: top staff is empty with only chord symbols (D7 Gmaj7 F#m7 Bm Em7 Bm Am7); the written notes are piano chords and bass accompaniment, no melody |
+| Sweet Henry | rbk1 | systems 3-8 (about 40 of 60 bars) are written in stacked block chords; in the zoomed crops the top voice cannot be separated from the dense blobs |
+| Sweet Rain | rbk1 | ballad of dense beamed 16th/32nd runs and triplets with accidentals inside the beams, blurred in the crops; well over a quarter of the 14 bars unreadable, and key signature is unclear |
 | Swing Shift | rbk3 | written for piano on two staves with block chords in both hands; melody line not separable |
+| Tame Thy Pen | rbk1 | A bars 6-7 and B bars 7-9 are stacked block-chord stabs in dense blobs; top voice unreadable in about a quarter of the 16 bars |
+| Tell Me A Bedtime Story | rbk1 | held back: B bars 25-26 were filled with placeholder notes where the chord stabs are unreadable; needs a retry |
 | The Long View | rbk3 | two-page tune (rbk3:176-177) with a second voice: held C over a rest plus quarter-note triplet in bar 4 cannot be written as one melody line without inventing rhythm; ornamented beamed passage with smudges on p.177; dense slash chords |
 | The Raven | rbk1 | zoomed crops of rbk1:357: key signature sharps collide with the time signature and clef so key and meter cannot be counted; nearly every bar carries chromatic sharps/naturals fused with heads on ledger lines, chord symbols are ambiguous (C7 Db7 D7, A/C#, G/B) and several bars mix slash notation with melody, so well over a quarter of the melody would be guesswork |
+| Think On Me | rbk1 | two-staff piano part (key signature and clef change between systems, final coda systems with segno/coda signs); top-staff rhythms with double dots, pickups tied across barlines and accidentals could not be resolved reliably, form undeterminable |
 | Three And One | rbk3 | two-voice parallel-sixth dyads in bars 8-11 (shared stems and rests) and in the coda; melody voice not separable; coda sign/slash-bar form unclear |
+| Tough Talk | rbk1 | horn-section riff: bars 3,4,7,8 (a third of the 12 bars) are stacked dyads/clusters with overlapping smudged heads, no separable melody line; key signature smudged and 16th-note figures with cross-note heads; seen at 250dpi in all four systems of both scans |
+| Unquity Road | rbk1 | grand-staff guitar+bass page: melody doubled in two octaves with heads above the staff fused with sharp signs (sys 1 bars 1-3 unresolvable between G#/A#/B), stacked clusters in sys 1 bar 4, sys 2 bar 1 and ending 1 bar 3, meter changes 3/4-4/4; key signature not determinable; well over a quarter of the A section unreadable (checked at 200+ dpi in all six systems) |
+| Vashkar | rbk1 | zoomed crops of all three systems (both scans): melody is a modal, chromatic line with nearly every note carrying a smudged accidental fused to heads (sys 1 bars 1-3, sys 2 bars 1-3 sharps/naturals/flats blurred together, pitches between G#/A/A#/B unresolvable), grace/16th clusters blotted, no key signature; far more than a quarter of bars cannot be read reliably |
 | Walter L. | rbk1 | chromatic 16th/triplet runs with stacked ledger lines (bars 4,5,7,8,9) and ambiguous rhythm/accidentals illegible in zoomed crops of both scans; well over a quarter unreadable |
+| Waltz | rbk1 | notes in 12 of 28 bars (section B, system 3) float 3-6 steps above a steeply sloped staff with no ledger lines, so pitches cannot be read by counting; sharps/heads in bars 3-4 of system 4 ambiguous |
+| What Was | rbk1 | two-page chart mixing piano parts: two-staff intro/ending, melody bars written as stacked two- and three-note voicings (A bar 4, B bars 10-16 and the whole last system of page 2 are block chords), 4-sharp signature with notes floating above the staff; melody line not cleanly separable |

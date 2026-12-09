@@ -1,0 +1,82 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Waltz For A Lovely Wife"
+style = "Jazz"
+composer = "Phil Woods"
+piece = "Up"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b4ac85d6-0e3c-5f14-822c-389f7e9fb664"
+location = "rbk1:449"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 462, printed page 449 (checked against the cleaner second scan).
+	- tempo is an editorial practice suggestion.
+	- the four bars marked "Solo fill" (wavy line) are written as rests.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- measure 4: the triplet and the notes before it are small and smudged; D D C is the best reading, the first triplet note carries a natural sign.
+	- measures 7-8: the tied half note could be E4 or F4.
+	- measure 11: the third note could be E5 or D5.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g2.:maj7 | f:maj7 | fis:m7.5- | f:m6 | \myEndLine
+		c:/e | f:maj7 | fis2:m7.5- g4:dim7 | e2.:7/gis | \myEndLine
+		a:m7 | f:maj7 | b:m7.5- | e:7 | \myEndLine
+		bes2:m7 ees4:7 | a2:m7 d4:7 | aes2:m7 des4:7 | d2:m7 g4:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Up" 4 = 160
+	\time 3/4
+	\key c \major
+
+	\repeat volta 2 {
+		d'8 g'4 c''8 a'4 ~ |
+		a'8 g'4 e'8 d'4 ~ |
+		d'8 d'4 c'8 d'4 ~ |
+		d'8 d'4 c'8 \times 2/3 { d'8 d'8 c'8 } |
+		d'8 g'4 c''8 a'4 ~ |
+		a'8 g'4 e'8 d'8 c'8 |
+		e'2. ~ |
+		e'2. |
+		e'8 a'4 d''8 b'4 ~ |
+		b'2. |
+		f'8 b'4 e''8 b'4 ~ |
+		b'2. |
+		r2. |
+		r2. |
+		r2. |
+		r2. |
+	}
+}
+{% endif %}
