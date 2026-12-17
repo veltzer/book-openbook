@@ -1,0 +1,138 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Down For Double"
+style = "Jazz"
+composer = "Freddie Green"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "dfe45bc7-1aff-40ba-8e1f-7968824ad2bf"
+location = "rbk2:78"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 85, printed page 78 (cross-checked with Real Book Vol 2 in Bb.pdf, PDF page 84).
+	- form as printed: AABA (32 bars): eighth-note pickup into repeated 8-bar A with 2-bar first and second endings, 8-bar B (slash/solo notation), and 8-bar A'.
+	- tempo printed as half note = 107.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 3 and A' bar 3 (Bb G7): C-edition scan omits beat 3 (Bb4 staccato), leaving 3 beats; restored from the Bb-edition scan and parallel bar 5 of A'.
+	- A bar 5 (Bb G7): C-edition scan writes quarter rest + eighth rest + eighth D5 (total 4.5 beats); written as eighth rest + quarter D5 to match A' bar 5.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes2 g2:7 |
+		c2:7 f2:7 |
+		bes2 g2:7 |
+		c2:7 f2:7 | \myEndLine
+		bes2 g2:7 |
+		c2:7 f2:7 |
+	} \alternative {
+		{
+			bes2 g2:m7 |
+			c2:m7 f2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			bes2 c2:m7 |
+			bes2:dim bes2 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:7 |
+	s1 |
+	ees1 |
+	s1 | \myEndLine
+	c1:7 |
+	s1 |
+	f1:7 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes2 g2:7 |
+	c2:7 f2:7 |
+	bes2 g2:7 |
+	c2:7 f2:7 | \myEndLine
+	bes2 g2:7 |
+	c2:7 f2:7 |
+	bes1 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 2 = 107
+	\time 4/4
+	\key bes \major
+
+	\partial 8 cis''8 |
+
+	\repeat volta 2 {
+		d''8 f''8 d''8 c''8 bes'4-. g'4-. |
+		e'4 g'8 ees'8 ~ ees'4. d''8 ( |
+		d''8 ) d''4 g'8 bes'4-. g'4-. |
+		e'4 g'8 ees'8 ~ ees'4 r4 |
+		r8 d''4 g'8 bes'4-. g'4-. |
+		e'4 g'8 ees'8 ~ ees'4 g'8 bes'8 ~ |
+	} \alternative {
+		{
+			bes'8 bes'8 bes'8 bes'8 ~ bes'8 bes'8 bes'8 bes'8 ~ |
+			bes'8 bes'8 bes'8 bes'8 ~ bes'8 bes'8 r8 cis''8 |
+		}
+		{
+			bes'1 ( |
+			bes'2. ) r4 |
+		}
+	}
+
+	\improvisationOn
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 \improvisationOff r8 cis''8 |
+
+	d''8 f''8 d''8 c''8 bes'4-. g'4-. |
+	e'4 g'8 ees'8 ~ ees'4. d''8 ( |
+	d''8 ) d''4 g'8 bes'4-. g'4-. |
+	e'4 g'8 ees'8 ~ ees'4 r4 |
+	r8 d''4 g'8 bes'4-. g'4-. |
+	e'4 g'8 ees'8 ~ ees'4 g'8 bes'8 ~ |
+	bes'1 |
+	R1 |
+}
+{% endif %}

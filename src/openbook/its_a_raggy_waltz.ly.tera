@@ -1,0 +1,131 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "It's A Raggy Waltz"
+style = "Jazz"
+composer = "Dave Brubeck"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a91034af-b840-4a8e-b25d-25a5db1476c6"
+location = "rbk1:242"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 250, printed page 242 (cross-checked against Real Book Vol 1 in Bb.pdf, PDF page 252).
+	- form as printed: quarter-note pickup into A (12 bars) - B (8 bars) - A' (12 bars), with no repeats; "%" signs in the chord line are written as held chords.
+	- no tempo is printed on the page.
+	TODO:
+	- proofread every note, rhythm, chord and articulation against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	g2. |
+	d4:7 g2:dim7 |
+	g2.:7 |
+	g2.:7 | \myEndLine
+	c2.:7 |
+	c4:7 cis2:dim7 |
+	g2.:7 |
+	g4 e2:7 | \myEndLine
+	a2.:7.9- |
+	d2.:7.9- |
+	g4 g4:7 c4 |
+	g2. | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c2.:maj7 |
+	b2:m7 e4:m7 |
+	bes2:m7 ees4:7 |
+	aes2.:maj7 | \myEndLine
+	g2:m7 c4:7 |
+	f2:m7 bes4:7 |
+	e2:m7 ees4:7 |
+	d2.:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g2. |
+	d4:7 g2:dim7 |
+	g2.:7 |
+	g2.:7 | \myEndLine
+	c2.:7 |
+	c4:7 cis2:dim7 |
+	g2.:7 |
+	g4 e2:7 | \myEndLine
+	a2.:7.9- |
+	d2.:7.9- |
+	g4 g4:7 c4 |
+	g2. | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 3/4
+	\key g \major
+
+	\partial 4 d'8 e'8 |
+	g'8 d''8-> d'8 g'8 d'8 d''8-> |
+	d'8 g'8 aes'8 bes'8-> g'8 f'8 |
+	\acciaccatura cis''8 d''4 c''!8 b'8 g'16 d'16 g'8 ~ |
+	g'2 \times 2/3 { g'8 a'8 g'8 } |
+	bes'8 a'8 g'8 a'8 bes'8 a'8 |
+	g'4 bes'8 a'8 g'8 a'8 |
+	f'8 g'8 a'8 g'8 f'8 g'8 |
+	a'4 f'8 g'8 a'8 g'8 |
+	\times 2/3 { dis'8 e'8 g'8 } bes'4 a'8 g'8 |
+	\times 2/3 { fis'8 g'8 a'8 } ees''4 d''8 c''8 |
+	b'4 g'4 a'4 |
+	g'2 d''4 |
+
+	b'2 b'4 |
+	d''2 g'4 |
+	des''2 des''4 |
+	c''2. |
+	bes'2 bes'4 |
+	aes'2. |
+	g'2 f'4 |
+	fis'2 d'8 e'8 |
+
+	g'8 d''8-> d'8 g'8 d'8 d''8-> |
+	d'8 g'8 aes'8 bes'8-> g'8 f'8 |
+	\acciaccatura cis''8 d''4 c''!8 b'8 g'16 d'16 g'8 ~ |
+	g'2 \times 2/3 { g'8 a'8 g'8 } |
+	bes'8 a'8 g'8 a'8 bes'8 a'8 |
+	g'4 bes'8 a'8 g'8 a'8 |
+	f'8 g'8 a'8 g'8 f'8 g'8 |
+	a'4 f'8 g'8 a'8 g'8 |
+	\times 2/3 { dis'8 e'8 g'8 } bes'4 a'8 g'8 |
+	\times 2/3 { fis'8 g'8 a'8 } ees''4 d''8 c''8 |
+	b'4 g'4 a'4 |
+	g'2. |
+}
+{% endif %}

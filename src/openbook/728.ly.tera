@@ -1,0 +1,93 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "728"
+style = "Jazz"
+composer = "Johnny Coles"
+piece = "Up Tempo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "eff3df66-e1be-4c7b-a786-82e0aca933b9"
+location = "rbk2:312"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 319, printed page 312 (bottom half), cross-checked against Real Book Vol 2 in Bb.pdf (PDF page 318).
+	- tempo is an editorial practice suggestion for "(UP TEMPO)".
+	- page notes "(SOLOS BLOW FREE ON F7(#9))".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 16 ends with a parenthesized "(f)" pickup cue for repeating the head.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	f1:7.9+ |
+	s1 |
+	des2:7 c2:7 |
+	f2:7.9+ c2:7 | \myEndLine
+	f1:7.9+ |
+	s1 |
+	des1:7 |
+	c1:7.5+ | \myEndLine
+	f1:7.9+ |
+	s1 |
+	des2:7 c2:7 |
+	f2:7.9+ f2:7.5+ | \myEndLine
+	bes2:m7 ees2:7 |
+	aes2:m7 des2:7 |
+	g2:m7.5- c2:7 |
+	f1:7.9+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Up Tempo" 4 = 200
+	\time 4/4
+	\key f \minor
+
+	\partial 8 f''8 |
+	f''8 f''8 f''8 f''8 r8 f''8 r8 f''8 |
+	r8 f'8 r4 r8 f'8 g'8 aes'8 |
+	bes'8 aes'8 f'8 ees'8 g'8 f'8 des'8 ees'8 |
+	r2 r4 r8 f''8 |
+
+	f''8 f''8 f''8 f''8 r8 f''8 r8 f''8 |
+	r8 f'8 r4 r8 f'8 g'8 aes'8 |
+	bes'8 aes'8 f'8 ees'8 g'8 f'8 des'8 c'8 |
+	r2 r4 r8 f''8 |
+
+	f''8 f''8 f''8 f''8 r8 f''8 r8 f''8 |
+	r8 f'8 r4 r8 f'8 g'8 aes'8 |
+	bes'8 aes'8 f'8 ees'8 g'8 f'8 des'8 ees'8 |
+	r1 |
+
+	c''2 g'4 r8 ees''8 |
+	bes'8 aes'8 aes'8 aes'8 r8 f'8 g'8 aes'8 |
+	bes'8 aes'8 g'8 f'8 g'8 f'8 ees'8 f'8 |
+	r1 |
+}
+{% endif %}

@@ -1,0 +1,137 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Drive"
+style = "Jazz"
+composer = "Oliver Nelson"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "29b18185-a58d-460a-b961-9d310af81fca"
+location = "rbk2:81"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 88, printed page 81 (cross-checked with Real Book Vol 2 in Bb.pdf, PDF page 87).
+	- form as printed: AABA (32 bars): quarter-note pickup into repeated 8-bar A with 2-bar first and second endings, 8-bar B, and 8-bar A'.
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bar 2 (B7): F4 natural (both C and Bb editions omit sharp on F4/G4); verify against recording.
+	- B bar 7 (Cmaj7 A+7): beat 4 eighth note is read as Ab4 in C-edition scan (Bb-edition has B4 natural / A4 natural in C).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:maj7 |
+		f1:maj7 |
+		e1:m7 |
+		a1:m7 | \myEndLine
+		d1:m7 |
+		g1:7 |
+	} \alternative {
+		{
+			e2:m7 a2:7.5+ |
+			d2:m7 g2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			c1:maj7 |
+			g2:m7 c2:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:maj7 |
+	b1:7 |
+	e1:m7.5- |
+	a1:7 | \myEndLine
+	d1:m7.5- |
+	g1:7 |
+	c2:maj7 a2:7.5+ |
+	d2:m7 g2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c1:maj7 |
+	f1:maj7 |
+	e1:m7 |
+	a1:m7 | \myEndLine
+	d1:m7 |
+	g1:7 |
+	c2:maj7 a2:7 |
+	d2:m7 g2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 4 g'4 |
+
+	\repeat volta 2 {
+		b'2 g'2 |
+		e'2 f'8 e'4 f'8 |
+		g'2 e'2 |
+		c'4 r4 c'8 c'4 c'8 |
+		d'2 a2 |
+		b2 b8 b4 g'8 |
+	} \alternative {
+		{
+			e'2 g'2 |
+			g'2 d''2 |
+		}
+		{
+			c'1 ~ |
+			c'2. g'4 |
+		}
+	}
+
+	c''2 a'2 |
+	f'4. g'8 f'8 g'8 b'8 a'8 |
+	bes'2 g'2 |
+	ees'4. f'8 ees'8 f'8 a'8 g'8 |
+	aes'2 f'2 |
+	cis'2 d'8 e'4 g'8 |
+	e'2. aes'8 e'8 ~ |
+	e'2. g'4 |
+
+	b'2 g'2 |
+	e'2 f'8 e'4 f'8 |
+	g'2 e'2 |
+	c'4 r4 c'8 c'4 c'8 |
+	d'2 a2 |
+	g1 |
+	R1 |
+	R1 |
+}
+{% endif %}

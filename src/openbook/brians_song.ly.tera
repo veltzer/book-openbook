@@ -1,0 +1,156 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Brian's Song"
+style = "Jazz"
+composer = "Michel Legrand, Alan Bergman, Marilyn Bergman"
+piece = "Med. Rock / Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3681e82c-fb5b-4cca-b51e-205acdfd9d97"
+location = "rbk2:42"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 49, printed page 42 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 48).
+	- subtitle printed on the scan is "(The Hands of Time)"; composer is printed as "Legrand / Bergman".
+	- tempo is an editorial practice suggestion.
+	- form: 24-bar A-B-C followed by a 4-bar Bmi7/E vamp (D) inside a repeat, then an 8-bar Out Chorus (End).
+	- repeat "%" signs in the 4-bar vamp are written as held chords (s1).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bar 5 (m.13): the second eighth note has a sharp before B4 (B#4); verify against recording.
+	- C bar 5 (m.21): C5 and G4 have no natural signs printed in the key of A major; transcribed as C natural and G natural over the G chord.
+	- End bar 4 (m.32): the pickup eighth to bar 5 has no natural sign printed on G4; transcribed as G natural over Emi7/A A7-9.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		a2 a2:/gis |
+		d2:/fis e2:7/gis |
+		a2 a2:/gis |
+		d2:/fis e2:7/gis | \myEndLine
+		a2 a2:/gis |
+		fis2:m7 fis2:m7/e |
+		d2:sus4 d2:maj7 |
+		b2:m7/e e2:7 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		a2 a2:/gis |
+		d2:/fis e2:7/gis |
+		a2 a2:/gis |
+		fis1:m6 | \myEndLine
+		cis1:m7 |
+		fis1:m7 |
+		b2:7sus4 b2:7 |
+		e1:7 | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		e1:m7 |
+		e1 |
+		e1:m7 |
+		b2:m7 b2:m7/a | \myEndLine
+		g1 |
+		b2:sus4 b2 |
+		b2:m7/a e2:7/gis |
+		d2:/fis b4:m7/e e4:7 | \myEndLine
+		\endPart
+
+		\myMark "D"
+		\startPart
+		b1:m7/e |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	a2 a2:/gis |
+	d2:/fis e2:7/gis |
+	a2 a2:maj7 |
+	e2:m7/a a2:7.9- | \myEndLine
+	d1:maj7 |
+	a2:/cis fis2:m7 |
+	b2:m7 e2:7 |
+	a1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Rock / Samba" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\repeat volta 2 {
+		e'4. e'8 e'4 fis'4 |
+		d'2. e'4 |
+		e'4. e'8 e'4 fis'4 |
+		b'2. a'4 |
+		a'4. gis'8 a'4 b'4 |
+		e'4. fis'8 gis'4 a'4 |
+		g'2 fis'2 |
+		e'2. r4 |
+
+		e'4. e'8 e'4 fis'4 |
+		d'2. e'4 |
+		e'4. e'8 e'4 fis'4 |
+		dis''2. b'4 |
+		cis''4. bis'8 cis''4 d''4 |
+		e'4. fis'8 gis'4 a'4 |
+		b'4. cis''8 d''4 dis''4 |
+		e''4 r4 r4 r8 e'8 |
+
+		g'8 fis'8 g'8 a'8 g'4 e'8 g'8 |
+		gis'2. r8 e'8 |
+		g'8 fis'8 g'8 a'8 g'4 e'8 g'8 |
+		fis'8 e'8 d'8 b'8 ~ b'4 r8 d'8 |
+		b'8 a'8 b'8 c''8 b'4 a'8 g'8 |
+		fis'2. r8 fis'8 |
+		d''8 cis''8 b'8 a'8 gis'4 fis'8 e'8 |
+		fis'4 e'4 d'8 e'4. |
+
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	}
+
+	e'4. e'8 e'4 fis'4 |
+	d'2. e'4 |
+	e'4. e'8 e'4 gis'4 |
+	b'2. r8 g'8 |
+	a'4. gis'8 a'4 b'4 |
+	e'4. fis'8 gis'4 a'4 |
+	d'2 d'2 |
+	e'1 |
+}
+{% endif %}

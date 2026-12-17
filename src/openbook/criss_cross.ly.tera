@@ -1,0 +1,128 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Criss Cross"
+style = "Jazz"
+composer = "Thelonious Monk"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "40bc2644-b9f2-48ea-afd0-7ca6c3fa99ed"
+location = "rbk2:68"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 75, printed page 68 (cross-checked with Real Book Vol 2 in Bb.pdf, PDF page 74).
+	- form as printed: AABA (repeated 8-bar A with 1st/2nd endings, 6-bar B, 8-bar A).
+	- no tempo is printed on the page; key signature is Bb major (2 flats).
+	- "(Gm6)" is printed in parentheses above BbMaj7(#11) in A bar 1.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 1-3: the scan beams the triplet (D4-E4-D4) with a single beam; transcribed as 16th-note triplet + eighth note Bb3 to fit 4/4 time.
+	- B bars 1 and 4 (Cm7): the scan has a dot on the half-bar C5; transcribed as a half note to complete the 4/4 bar.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:maj7.11+ |
+		s1 |
+		s1 |
+		b1:dim7 | \myEndLine
+		f1 |
+		g1:7 |
+		ges1:7 |
+	} \alternative {
+		{
+			f1:7 | \myEndLineVoltaNotLast
+		}
+		{
+			f1:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:m7 |
+	f1:7 |
+	bes1 | \myEndLine
+	c1:m7 |
+	f1:7 |
+	bes1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes1:maj7.11+ |
+	s1 |
+	s1 |
+	b1:dim7 | \myEndLine
+	f1 |
+	g1:7 |
+	ges1:7 |
+	f1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+		\times 2/3 { d'16 e'16 d'16 } bes8 r4 r2 |
+		\times 2/3 { d'16 e'16 d'16 } bes8 f'4 r4 \times 2/3 { d'16 e'16 d'16 } bes8 |
+		g'4 r4 \times 2/3 { d'16 e'16 d'16 } bes8 bes8 a8 |
+		g'4 r4 r2 |
+		f''8 g'8 ees''8 g'8 d''8 g'8 c''8 g'8 |
+		r4 r8 d''8 r2 |
+		r2 d''8 g'8 d''8 g'8 |
+	} \alternative {
+		{
+			des''8 g'8 r4 r2 |
+		}
+		{
+			des''8 g'8 r4 r2 |
+		}
+	}
+
+	c''8 g'8 ees''8 g'8 c''2 ~ |
+	c''2. fis'16 a'16 g'8 ~ |
+	g'1 |
+	c''8 g'8 ees''8 g'8 c''2 ~ |
+	c''2. fis'16 a'16 g'8 ~ |
+	g'1 |
+
+	\times 2/3 { d'16 e'16 d'16 } bes8 r4 r2 |
+	\times 2/3 { d'16 e'16 d'16 } bes8 f'4 r4 \times 2/3 { d'16 e'16 d'16 } bes8 |
+	g'4 r4 \times 2/3 { d'16 e'16 d'16 } bes8 bes8 a8 |
+	g'4 r4 r2 |
+	f''8 g'8 ees''8 g'8 d''8 g'8 c''8 g'8 |
+	r4 r8 d''8 r2 |
+	r2 d''8 g'8 d''8 g'8 |
+	des''8 g'8 r4 r2 |
+}
+{% endif %}

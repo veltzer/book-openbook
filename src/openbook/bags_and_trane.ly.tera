@@ -1,0 +1,94 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Bags And Trane"
+style = "Jazz"
+composer = "Milt Jackson"
+piece = "Med. Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e20d0e04-620b-4b10-8f7c-baaff98f382b"
+location = "rbk2:15"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 22, printed page 15 (cross-checked with Real Book Vol 2 in Bb.pdf, PDF page 23).
+	- form: 4-bar Intro followed by a 12-bar C minor blues.
+	- only the upper melody staff is transcribed for the 12-bar blues; the lower staff bass/piano counterline is omitted.
+	TODO:
+	- proofread every note, rhythm, chord, and articulation against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bar 4: beat 4 has an eighth note F3 followed by a 16th rest and 16th note G4 pickup.
+	- A bars 2, 4, and 8: the triplet pickup is written as a quarter rest plus eighth note inside a 2/3 triplet (matching the single rest + eighth note under the "3" bracket in the scan).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	c1:m7 |
+	f2:m6 g2:7 |
+	c1:m |
+	s1 | \myEndLine
+	f1:m |
+	f2:m g2:7 |
+	c1:m7 |
+	s1 | \myEndLine
+	aes1:7 |
+	g1:7 |
+	c1:m |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Swing" 4 = 120
+	\time 4/4
+	\key c \minor
+
+	g4\marcato g4\tenuto g4\marcato g4\tenuto |
+	g4\marcato g4\tenuto g4\marcato g4\tenuto |
+	g4\marcato g4\tenuto g4\marcato g4\tenuto |
+	g4 bes4 g4 f8 r16 g'16 |
+
+	g''1 ~ |
+	g''4 \times 2/3 { r4 g''8 } g''8 f''8 ees''8 d''8 |
+	ees''1 ~ |
+	ees''2. \times 2/3 { r4 ees''8 } |
+	f''1 ~ |
+	f''4 r8 f''8 f''8 ees''8 d''8 c''8 |
+	ees''1 ~ |
+	ees''2. \times 2/3 { r4 ees''8 } |
+	f''1 ~ |
+	f''4 r8 f''8 f''8 ees''8 d''8 c''8 |
+	ees''1 ~ |
+	ees''1 |
+}
+{% endif %}

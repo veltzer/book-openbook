@@ -1,0 +1,121 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Bud's Bubble"
+style = "Jazz"
+composer = "Bud Powell"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ae77f275-33e8-426f-972d-df1546733c5d"
+location = "rbk2:48"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 55, printed page 48 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 54).
+	- tempo printed on the scan is half note = 150.
+	- form: 32-bar AABA (repeated 8-bar A, 8-bar B in slash notation, 8-bar final A).
+	- chords in bars 5-8 of the first A are omitted on realbk2.pdf and supplied from the final A (and confirmed in Real Book Vol 2 in Bb.pdf).
+	- bottom of scan notes recording source: Bud Powell - Roost Records #RLP-401.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 3, 4, 5, 6 (and C bars 3, 4, 5, 6): the lower eighth-note pickups (F4, C4, Eb4, C4) are parenthesized on the scan.
+	- B (8-bar bridge): printed as slash notation over D7, G7, C7, F7; transcribed as rests in the melody.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1 |
+		c2:m7 f2:7 |
+		bes2 b2:dim7 |
+		c2:m7 f2:7 | \myEndLine
+		aes2:m7 des2:7 |
+		ees2:m7 aes2:7 |
+		c2:m7 f2:7 |
+		bes1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:7 |
+	s1 |
+	g1:7 |
+	s1 | \myEndLine
+	c1:7 |
+	s1 |
+	f1:7 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes1 |
+	c2:m7 f2:7 |
+	bes2 b2:dim7 |
+	c2:m7 f2:7 | \myEndLine
+	aes2:m7 des2:7 |
+	ees2:m7 aes2:7 |
+	c2:m7 f2:7 |
+	bes1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 2 = 150
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+		d''8 c''8 bes'8 c''8 d''8 d''8 r4 |
+		g'8 a'8 g'8 f'8 g'8 a'8 c''8 d''8 ~ |
+		d''4 bes'8 ( f'8 ) g'4 g'8 f'8 ~ |
+		f'4 g'8 ( c'8 ) d'8 f'8 r4 |
+		ces''4 aes'8 ( ees'8 ) ges'4 ges'8 f'8 ~ |
+		f'4 ges'8 ( c'8 ) ees'4 f'8 fis'8 |
+		g'8 a'8 b'8 d''8 ~ d''4 c''8 d''8 ~ |
+		d''8 bes'4. r2 |
+	}
+
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+
+	d''8 c''8 bes'8 c''8 d''8 d''8 r4 |
+	g'8 a'8 g'8 f'8 g'8 a'8 c''8 d''8 ~ |
+	d''4 bes'8 ( f'8 ) g'4 g'8 f'8 ~ |
+	f'4 g'8 ( c'8 ) d'8 f'8 r4 |
+	ces''4 aes'8 ( ees'8 ) ges'4 ges'8 f'8 ~ |
+	f'4 ges'8 ( c'8 ) ees'4 f'8 fis'8 |
+	g'8 a'8 b'8 d''8 ~ d''4 c''8 d''8 ~ |
+	d''8 bes'4. r2 |
+}
+{% endif %}

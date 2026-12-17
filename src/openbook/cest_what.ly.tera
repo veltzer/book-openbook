@@ -1,0 +1,160 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "C'est What"
+style = "Jazz"
+composer = "Bud Shank"
+piece = "Bright Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4e8f49cf-a121-4254-90b1-7af6304ffa76"
+location = "rbk2:57"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 64, printed page 57.
+	- form as printed: 4-bar repeated Intro (Bright Latin), 8-bar A (Latin, printed with an opening repeat sign), 16-bar B (Swing, repeated with 4-bar 1st ending and 2-bar 2nd ending), 8-bar C (Latin).
+	- no key signature is printed (accidentals written).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bar 4: the cue in parentheses at the end of the slash bar is read as \parenthesize g'4. \parenthesize e'8 ~.
+	- A bars 2 and 6: the scan writes f'4 without a dot (7 eighths total); dotted (f'4.) to complete 4/4.
+	- A bar 4: the scan writes g'2 followed by a rest and e'8 ~ (3.5 beats); written as r4. e'8 ~ to complete 4/4.
+	- B bar 5: the scan writes g'4 f'8 ees'4 a'8 (6 eighths); dotted g'4. and ees'4. to complete 4/4.
+	- C bars 5 and 6: the scan omits dots on the quarters in the Latin syncopation; written as dotted-quarter + eighth pairs (d'4. e'8 c'4. ees'8 and d'4. e'8 c'4. c'8) to complete 4/4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		c1:maj7 |
+		s1 |
+		bes1:maj7/c |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	c1:maj7 |
+	s1 |
+	bes1:maj7/c |
+	s1 | \myEndLine
+	c1:maj7 |
+	s1 |
+	bes1:maj7/c |
+	s2 a2:maj7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		aes1:maj7 |
+		s2 g2:maj7 |
+		ges1:maj7 |
+		s2 g2:maj7 | \myEndLine
+		aes1:maj7 |
+		s2 g2:maj7 |
+	} \alternative {
+		{
+			ges1:maj7 |
+			s2 g2:maj7 | \myEndLine
+			aes2:maj7 a2:maj7 |
+			bes2:maj7 b2:maj7 | \myEndLineVoltaNotLast
+		}
+		{
+			ges1:maj7 |
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d1:m7.5- |
+	g1:7.5+ |
+	d1:m7.5- |
+	g1:7.5+ | \myEndLine
+	d1:m7.5- |
+	g1:7.5+ |
+	c1:m7 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright Latin" 4 = 160
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		\improvisationOn
+		b'4 b'4 b'4 b'4 |
+		b'4 b'4 b'4 b'4 |
+		b'4 b'4 b'4 b'4 |
+		b'4 b'4
+		\improvisationOff
+		\parenthesize g'4. \parenthesize e'8 ~ |
+	}
+
+	e'1 |
+	a4 c'8 e'8 f'4. a'8 ( |
+	e'1 ) ( |
+	g'2 ) r4. e'8 ~ |
+	e'1 |
+	a4 c'8 e'8 f'4. a'8 ( |
+	e'1 ) ( |
+	g'2 ) r8 ees'4 e'8 ( |
+
+	\repeat volta 2 {
+		g'2 ) _\markup { \bold "Swing" } ees'8 c'4 a'8 ( |
+		g'2 ) r8 ees'4 g'8 ( |
+		g'2 ) des'8 ces'4 a'8 ( |
+		g'2 ) r8 fis'4 g'8 ( |
+		g'4. ) f'8 ees'4. a'8 ( |
+		g'2 ) r8 ees'4 g'8 ( |
+	} \alternative {
+		{
+			g'4 ) des'8 ces'8 bes8 des'8 g'4 ~ |
+			g'2 fis'2 |
+			g'2 gis'2 |
+			a'2 ais'2 |
+		}
+		{
+			g'4 des'8 ces'8 bes8 des'8 g'4 ~ |
+			g'2. ees'4 |
+		}
+	}
+
+	d'2. _\markup { \bold "Latin" } e'8 ees'8 ~ |
+	ees'1 |
+	d'8 d'8 d'8 d'8 e'8 f'4 ees'8 ~ |
+	ees'1 |
+	d'4. e'8 c'4. ees'8 ( |
+	d'4. ) e'8 c'4. c'8 ~ |
+	c'1 ~ |
+	c'1 |
+}
+{% endif %}

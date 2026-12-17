@@ -1,0 +1,98 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Decision"
+style = "Jazz"
+composer = "Sonny Rollins"
+piece = "Med. Slow"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "09c9770d-7635-42c6-8cea-444ecc9ee4ab"
+location = "rbk2:408"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 415, printed page 408.
+	- form as printed: eighth-note pickup and 1-bar lead-in (no chord symbols), followed by a repeated 13-bar chorus.
+	- tempo is an editorial practice suggestion; printed header reads "[MED. SLOW]".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify the 16th-note pickup figures in bars 1, 3, 4, 6, 9, 10, 11, 12, 13 (Db4/C4 vs F4/G4 in the handwritten scan).
+	- bar 3 (Sys 2 bar 1): grace note before G4 is read as E4 natural; bar 4 (Sys 2 bar 2) and bar 13 (Sys 4 bar 3): half note below E4 is read as Db4 (no natural sign in scan; could be C4 with omitted ledger line).
+	- bar 13 (Sys 4 bar 3): grace note before Ab4 is read as G4 natural (cautionary).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "Intro"
+	\startPart
+	s1 |
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:m |
+		g2:m7.5- c2:7 | \myEndLine
+		f1:m |
+		c2:m7.5- f2:7 |
+		bes1:m |
+		s1 | \myEndLine
+		c2:m7.5- f2:7 |
+		bes1:m |
+		g2:7 c2:7 |
+		f1:m | \myEndLine
+		g2:m7.5- c2:7 |
+		f1:m |
+		g2:m7.5- c2:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Slow" 4 = 100
+	\time 4/4
+	\key f \minor
+
+	\partial 8 c''8 |
+	\times 2/3 { c''8 c''8 c''8 } c''8 c'8 r4 \times 2/3 { e'8 g'8 bes'8 } |
+
+	\repeat volta 2 {
+		aes'4. c''8 r4 c'16 f'16 r8 |
+		r8 f'8 g'8 aes'8 ~ aes'4 f'16 g'16 r8 |
+		r2 c'16 f'16 r8 r8 \acciaccatura e'8 g'8 ~ |
+		g'8 des'8 ~ des'2 c'16 f'16 r8 |
+		r2 r8 f'8 g'8 aes'8 ~ |
+		aes'4 aes'16 bes'16 r8 r4 c'8 f'8 |
+		r8 bes'4. g'4 f'4 |
+		aes'16 aes'16 r8 aes'8 bes'8 ~ bes'2 |
+		\times 2/3 { g'4 a'4 b'4 } c''4 f'16 g'16 r8 |
+		ees'16 f'16 r8 r4 r4 f'16 g'16 r8 |
+		r8 f'8 g'8 aes'8 ~ aes'4 f'16 g'16 r8 |
+		r2 c'16 f'16 r8 r4 |
+		\acciaccatura g'8 aes'4 des'2 c'16 f'16 r8 |
+	}
+}
+{% endif %}

@@ -1,0 +1,123 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Bunko"
+style = "Jazz"
+composer = "Lennie Niehaus"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f09ec4f6-293e-4d2e-9f0f-badf4a05469e"
+location = "rbk2:49"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 56, printed page 49 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 55).
+	- form as printed: 32-bar AABA (repeated 8-bar A, 8-bar B, 8-bar A).
+	- no tempo is printed on the page; key signature is F major (one flat).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A/C bar 1: the scan writes an eighth rest at the end of the bar (7 eighths total); written as a quarter rest at the end to complete 4/4.
+	- A/C bar 2: the scan's rhythm sums to 6 eighths (d4 des8 c8 r8 c8); dotted the first quarter (d4.) and made the final c a quarter (c4) to align with C7(b9) on beat 3 and complete 4/4.
+	- A/C bar 3: the scan's rhythm sums to 7 eighths (r8 c4 d8 r8 e8 r8); dotted the quarter (c4.) to align d8 with Ab7 on beat 3 and complete 4/4.
+	- A/C bar 7: the scan writes an eighth note on the final F; written as a quarter note (f4) to complete 4/4.
+	- B bar 3 and bar 7: the scan writes an eighth note on the last note of each bar (7 eighths total); written as a quarter note to complete 4/4.
+	- B bar 8: the scan's rhythm sums to 7 eighths (c8 bes4 a8 g8 triplet{g8 a8 g8}); made g8 a quarter note (g4) to complete 4/4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2 a2:dim |
+		g2:m7 c2:7.9- |
+		f2 aes2:7 |
+		g2:m7 c2:7.9- | \myEndLine
+		c2:m7 f2:7 |
+		bes2 b2:dim |
+		f4 g4:7 c4:7 f4 |
+		f1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:m7 |
+	f1:7 |
+	bes1 |
+	s1 | \myEndLine
+	bes1:m7 |
+	ees1:7 |
+	aes1 |
+	g2:m7 c2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f2 a2:dim |
+	g2:m7 c2:7.9- |
+	f2 aes2:7 |
+	g2:m7 c2:7.9- | \myEndLine
+	c2:m7 f2:7 |
+	bes2 b2:dim |
+	f4 g4:7 c4:7 f4 |
+	f1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+		a'8 g'8 f'8 e'8 r8 ees'8 r4 |
+		d'4. des'8 ( c'8 ) r8 c'4 |
+		r8 c'4. d'8 r8 e'8 r8 |
+		r8 d'8 f'8 ( g'8 ) a'4 c'8 d'8 |
+		e'8 e'8 e'8 e'8 f'8 ges'8 g'8 e'8 |
+		f'8 b'8 bes'8 aes'8 g'8 g'8 g'8 g'8 |
+		a'8 r8 g'8 r8 f'4-. f'4 |
+		r1 |
+	}
+
+	c'8 d'8 ees'8 f'8 g'8 a'8 bes'8 c''8 |
+	d''8 f''4. c''8 r8 a'8 bes'8 ~ |
+	bes'4. f'8 ( g'8 ) r8 aes'4 |
+	d''8 bes'8 g'8 ees'8 d'8 c'8 bes8 a8 |
+	bes8 c'8 des'8 ees'8 f'8 g'8 aes'8 bes'8 |
+	c''8 ees''4. bes'8 r8 g'8 aes'8 ~ |
+	aes'4. ees'8 ( f'8 ) r8 g'4 |
+	c''8 bes'4 a'8 g'4 \times 2/3 { g'8 a'8 ( g'8 ) } |
+
+	a'8 g'8 f'8 e'8 r8 ees'8 r4 |
+	d'4. des'8 ( c'8 ) r8 c'4 |
+	r8 c'4. d'8 r8 e'8 r8 |
+	r8 d'8 f'8 ( g'8 ) a'4 c'8 d'8 |
+	e'8 e'8 e'8 e'8 f'8 ges'8 g'8 e'8 |
+	f'8 b'8 bes'8 aes'8 g'8 g'8 g'8 g'8 |
+	a'8 r8 g'8 r8 f'4-. f'4 |
+	r1 |
+}
+{% endif %}

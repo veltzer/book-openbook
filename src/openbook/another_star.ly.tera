@@ -1,0 +1,145 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Another Star"
+style = "Jazz"
+composer = "Stevie Wonder"
+piece = "Calypso Feel"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8a650b18-0278-4f13-a027-d821c17a5fb7"
+location = "rbk2:8"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 15, printed page 8.
+	- includes the 8-bar bass intro (in bass clef, marked Intro), 8-bar Add Melody (marked A), 8-bar Add Horns (marked B), 8-bar repeated verse [A] (marked C), and 16-bar chorus (marked D).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro (Bass): verify whether the bass ostinato rhythm is quarter + eighth-note triplet per half-bar as transcribed.
+	- A (Add Melody) bars 2 and 6: verify the 16th-note/dotted-8th syncopation on beats 3-4.
+	- B (Add Horns) bar 8: verify the lead-in rhythm into section C.
+	- D bar 12 (C7): the last eighth note appears to tie across the system break to G4 in bar 13 (Fmi7), though the pitch on beat 4 of bar 12 reads as C5 (or Bb4); verify against the recording.
+	- D bar 14 (G7): verify the exact eighth-note rhythm on beats 2-4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f1:m9 | ees1:7 | des1:maj7 | c1:m7 | \myEndLine
+	bes1:m7 | c1:7.9+ | f1:m9 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f1:m9 | ees1:7 | des1:maj7 | c1:m7 | \myEndLine
+	bes1:m7 | c1:7.9+ | f1:m9 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:m9 | ees1:7 | des1:maj7 | c1:m7 | \myEndLine
+	bes1:m7 | c1:7.9+ | f1:m9 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		f1:m7 | ees1:7 | des1:maj7 | c1:m7 | \myEndLine
+		bes1:m7 | c1:7.9+ | f1:m9 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	ees1:m7 | aes1:7 | des1:maj7 | s1 | \myEndLine
+	ees1:m7 | aes1:7 | des1:maj7 | s1 | \myEndLine
+	f1:m7 | bes1:7 | ees1:maj7 | c1:7 | \myEndLine
+	f1:m7 | g1:7 | c1:7sus4 | c1:7.9- | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Calypso Feel" 4 = 120
+	\time 4/4
+	\key f \minor
+
+	\clef bass
+	f4 \times 2/3 { f8 f8 c8 } f4 \times 2/3 { f8 f8 c8 } |
+	ees4 \times 2/3 { ees8 ees8 bes,8 } ees4 \times 2/3 { ees8 ees8 bes,8 } |
+	des4 \times 2/3 { des8 des8 aes,8 } des4 \times 2/3 { des8 des8 aes,8 } |
+	c4 \times 2/3 { c8 c8 g,8 } c4 \times 2/3 { c8 c8 g,8 } |
+	bes,4 \times 2/3 { bes,8 bes,8 f,8 } bes,4 \times 2/3 { bes,8 bes,8 f,8 } |
+	c4 \times 2/3 { c8 c8 g,8 } c4 \times 2/3 { c8 c8 g,8 } |
+	f4 \times 2/3 { f8 f8 c8 } f4 \times 2/3 { f8 f8 c8 } |
+	f4 \times 2/3 { f8 f8 c8 } f4 \times 2/3 { f8 f8 c8 } |
+
+	\clef treble
+	\times 2/3 { r4 f'4 g'4 } \times 2/3 { bes'4 c''4 c''4 ~ } |
+	c''4. bes'16 aes'16 g'16 aes'8. ~ aes'16 f'8. |
+	f'1 ~ |
+	f'1 |
+	\times 2/3 { r4 f'4 g'4 } \times 2/3 { bes'4 c''4 c''4 ~ } |
+	c''4. bes'16 aes'16 g'16 aes'8. ~ aes'16 g'8. |
+	g'1 ~ |
+	g'1 |
+
+	aes'16 aes'16 aes'16 aes'16 r4 r8 c''4 bes'8 ~ |
+	bes'4. c''8 des''4 c''4 |
+	aes'16 aes'16 aes'16 aes'16 r4 r4 r8 bes'8 |
+	bes'4 g'4 f'4 g'4 |
+	f'16 f'16 f'16 f'16 r4 r2 |
+	g'16 g'16 g'16 g'16 r4 r2 |
+	aes'16 aes'16 aes'16 aes'16 r4 aes'16 aes'16 aes'16 aes'16 r4 |
+	aes'16 aes'16 aes'16 aes'16 ~ aes'8 bes'16 c''16 ~ c''8 bes'16 r16 r8 c''8 |
+
+	\repeat volta 2 {
+		c''8 ees''8 ~ ees''2. |
+		r4 \times 2/3 { c''8 c''8 c''8 } des''16 c''8. ~ \times 2/3 { c''8 bes'8 aes'8 ~ } |
+		aes'8 bes'8 ~ bes'2. |
+		r4 r8 c'8 \times 2/3 { f'4 g'4 aes'4 ~ } |
+		aes'4. bes'8 \times 2/3 { c''4 c''4 c''4 ~ } |
+		c''4 c'4 \times 2/3 { r4 c''4 bes'4 } |
+		aes'1 |
+		r2 r4 c''4 |
+	}
+
+	ees'4. ges'8 f'4. ees'8 |
+	bes'4. aes'8 \times 2/3 { aes'4 aes'4 aes'4 ~ } |
+	aes'8 f'8 ~ f'2. |
+	r2 r4 r8 ees'8 |
+	ees'4. ges'8 f'4. ees'8 |
+	bes'4 c''8 des''8 ~ des''4. c''8 ~ |
+	c''8 aes'8 ~ aes'2. |
+	r2 r4 r8 f'16 g'16 ~ |
+	g'4 aes'8 bes'8 ~ bes'4 b'4 ~ |
+	b'4 c''8 des''8 ~ des''8 c''8 bes'8 c''8 ~ |
+	c''4 bes'2. |
+	r4 r8 bes'8 g'8 aes'8 bes'8 c''8 |
+	g'2 r8 g'8 a'8 b'8 ~ |
+	b'4 c''8 d''8 ~ d''8 c''8 d''8 c''8 ~ |
+	c''1 ~ |
+	c''1 |
+}
+{% endif %}

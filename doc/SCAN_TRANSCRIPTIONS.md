@@ -49,33 +49,66 @@ books do so only where the hand is clean.
 
 ## Full run
 
-After the pilot, every remaining Real Book 1-3 title missing from the book was attempted; so far 137 kept and 113 skipped.
+After the pilot, every remaining Real Book 1-3 title missing from the book was attempted; so far 176 kept and 114 skipped.
 
 | Tune | Location | Uncertain readings |
 | --- | --- | --- |
+| [728](../src/openbook/728.ly.tera) | rbk2:312 | none |
+| [A Day In Vienna](../src/openbook/a_day_in_vienna.ly.tera) | rbk2:71 | A bars 3/11 beat 3 dotted quarter inferred to complete 4/4; A bar 12 beat 2-3 cramped; B bar 2 beat 4 A3 vs C4 |
 | [A Japanese Waltz](../src/openbook/japanese_waltz.ly.tera) | rbk3:155 | extra vertical lines in bars 3 and 24 read as one bar; bar 24 first note E natural (no accidental, no tie seen) |
 | [A Lotus on Irish Streams](../src/openbook/lotus_on_irish_streams.ly.tera) | rbk3:179 | m7-8 tied Bb read; m12 second note Bb; m22-24 high ledger notes |
+| [Ablution](../src/openbook/ablution.ly.tera) | rbk2:1 | bars 4, 10, 28 missing dots added for 4/4; bar 15 b'4 confirmed via Bb scan; bar 23 ais'4 |
+| [Affirmation](../src/openbook/affirmation.ly.tera) | rbk2:2 | bars 3 and 7 beat 3-4 rest/pickup; bars 8-9 around coda; bar 17 Gmi7 beat; coda vamp |
 | [Alanjuneally](../src/openbook/alanjuneally.ly.tera) | rbk3:6 | carried accidentals read as sharps in bars 28/29 and intro bar 8; chord placement mm20-21 by position |
+| [All God's Chillun Got Rhythm](../src/openbook/all_gods_chillun_got_rhythm.ly.tera) | rbk2:6 | bar 16/18 extraneous sharp+notehead artifact |
+| [Altoitis](../src/openbook/altoitis.ly.tera) | rbk2:7 | A/A' bar 3 G7 natural sign, B bar 4 triplet B3 |
+| [Another Star](../src/openbook/another_star.ly.tera) | rbk2:8 | bass intro rhythm, A bars 2/6 16th syncopations, D bar 12 tie/bar 14 rhythm |
+| [April Skies](../src/openbook/april_skies.ly.tera) | rbk2:9 | A bars 2/9 beat count, A bar 12 right-margin eighths, B bar 16 D.C. eighths |
 | [Autumn in 3](../src/openbook/autumn_in_3.ly.tera) | rbk3:12 | m4 B7sus4->B change on beat 3 vs 2; carried sharps m17 (gis) and m21 (cis); to-Coda sign position; F△7 under E triad/F△7 simplified |
+| [Backstage Sally](../src/openbook/backstage_sally.ly.tera) | rbk2:14 | bar 6 chromatic alterations, bars 9-10 dotted rhythms, bar 15 triplet |
+| [Bags And Trane](../src/openbook/bags_and_trane.ly.tera) | rbk2:15 | upper melody staff only; bars 2/4/8 triplet pickups as r4+eighth |
 | [Ballad for Anita](../src/openbook/ballad_for_anita.ly.tera) | rbk3:15 | m5 last note read fis by carry; m18 triplet es-d-es; no D.C. printed though coda sign present; chords on beats 1/3 by position |
+| [Barbara](../src/openbook/barbara.ly.tera) | rbk2:18 | bar 2 padded with r2. for missing beats; bar 10 beats 1-3 |
 | [Better Git It In Your Soul](../src/openbook/better_git_it_in_your_soul.ly.tera) | rbk3:26 | intro repeat sign and To Coda placement; slash bars written as rests; second voice in last bars of held f omitted |
+| [Beyond All Limits](../src/openbook/beyond_all_limits.ly.tera) | rbk2:23 | bar 2 sharps from A'; bar 6/30 A#4 vs Bb book B4; bar 7/31 G5 vs D5 |
 | [Beyond The Bluebird](../src/openbook/beyond_the_bluebird.ly.tera) | rbk3:27 | chord symbols inside triplets (bars 3,15,16) placed by symbol position; original has chords of 2/3 beat; final section repeats first 11 bars then new ending |
 | [Blue Daniel](../src/openbook/blue_daniel.ly.tera) | rbk3:28 | 3/4 meter deduced from triplet bars; coda signs and playing order as printed, no D.C. printed; sixteenth rests in bars 3,5,6,13,14 read at 400 dpi |
 | [Blues Backstage](../src/openbook/blues_backstage.ly.tera) | rbk3:30 | none uncertain; wavy line from long B flat down to E natural written as glissando; chords in bars 2,4 read as held |
 | [Bolivia](../src/openbook/bolivia.ly.tera) | rbk3:31 | 4-bar bass intro vamp omitted, only its last pickup note kept; all bars read at 450 dpi with pitch guides |
+| [Boogie Stop Shuffle](../src/openbook/boogie_stop_shuffle.ly.tera) | rbk2:38 | doChords=false; top voice on chord hits/dim harmony; bars 42 & 46 |
+| [Booker's Waltz](../src/openbook/bookers_waltz.ly.tera) | rbk2:39 | bars 4 & 20 beat 1 F4 nat vs Bb book F#4 |
 | [Bop Boy](../src/openbook/bop_boy.ly.tera) | rbk3:34 | measures 23-24 notes uncertain; faint end repeat sign after bar 24 written as repeat of both choruses; some accidentals read by carry rule |
 | [Bop Shop](../src/openbook/bop_shop.ly.tera) | rbk3:32 | m2 Cb vs m26 B natural (same sound); m5/m13 6th note E read as Eb by accidental carry; m9 first note A flat; dense chromatic bebop line, accidentals read by eye |
 | [Bossa Rokka](../src/openbook/bossa_rokka.ly.tera) | rbk3:36 | last note of first ending could be A sharp; add9 chord rendering; slash bars written as rests; final F sharp shown in parentheses in book |
+| [Brian's Song](../src/openbook/brians_song.ly.tera) | rbk2:42 | B m.5 B#4; C m.5 and End m.4 unprinted naturals on C5/G4 |
+| [Bright Boy](../src/openbook/bright_boy.ly.tera) | rbk2:43 | A m.5/m.6, A' m.4, Coda m.2/m.3 cramped triplets and syncopated Bb4 rhythm |
+| [Bright Moments](../src/openbook/bright_moments.ly.tera) | rbk2:44 | m.5 rhythm of Bb4-C5 before tied A4; 2nd ending m.4 beat slash + A4 |
+| [Brown Skin Girl](../src/openbook/brown_skin_girl.ly.tera) | rbk2:46 | A/B odd bars final note un-dotted on scan; B m.8 parenthesized rests and 2/4 D.C. bar |
 | [Bud Powell](../src/openbook/bad_powell.ly.tera) | rbk3:38 | last bar of the head page (bar 20) damaged on the scan, last beat guessed; chords of bars 16 and 18 inferred from label positions; Latin section slash bars written as rests; Swing chorus read from page 2 |
+| [Bud's Bubble](../src/openbook/buds_bubble.ly.tera) | rbk2:48 | first A m.5-8 chords supplied from final A and Bb scan; B slash-notation bridge as rests |
+| [Bunko](../src/openbook/bunko.ly.tera) | rbk2:49 | A/C bars 1-3,7 and B bars 3,7-8 rhythms adjusted from 6-7 eighths to 4/4 |
 | [Busch-Wacked](../src/openbook/busch_wacked.ly.tera) | rbk3:41 | E in measures 3-4 read as E flat (no sign, key signature); D in measure 22 read as natural; three A sections compared by eye with the first, not re-read note by note |
+| [Byrdlike](../src/openbook/byrdlike.ly.tera) | rbk2:407 | bars 6 and 8 upper-line pitches (Eb5/Db5) and opening repeat with no closing repeat |
+| [C'est What](../src/openbook/cest_what.ly.tera) | rbk2:57 | Intro bar 4 cue in parens; A bars 2,4,6, B bar 5, C bars 5-6 rhythms adjusted to 4/4 |
 | [Careful](../src/openbook/careful.ly.tera) | rbk3:45 | dense chromatic accidentals read note by note, each worth checking; second sixteenth of measure 13 read as F sharp; accents not transcribed; double bar after pickup omitted |
+| [Catch Me](../src/openbook/catch_me.ly.tera) | rbk2:56 | C bar 8 A7(#9) // ^ Dmi hit |
 | [Chariots](../src/openbook/chariots.ly.tera) | rbk3:49 | scan has closing repeat after section C with unclear start, coda sign before last bar; jump order uncertain; intro/solo slashes written as rests |
+| [Cheese Cake](../src/openbook/cheese_cake.ly.tera) | rbk2:60 | A/C bars 3-6,12,14 rhythms adjusted to 4/4; B bar 7 A#3 sharp |
+| [Circle](../src/openbook/circle.ly.tera) | rbk2:61 | A bars 2, 4, 12 and 3rd ending bar 11 have minor rhythmic/accidental ambiguities in the handwriting |
 | [Compensation](../src/openbook/compensation.ly.tera) | rbk3:55 | bar 16 second (low) voice omitted; slash bars written as rests; chord E maj7#11 prints as lyd; tied whole notes into slash bars written plain |
+| [Cookin'](../src/openbook/cookin.ly.tera) | rbk2:66 | bar 10 sharp on 3rd eighth (written E4 natural); 1st ending cautionary accidentals |
+| [Cork 'N' Bib](../src/openbook/cork_n_bib.ly.tera) | rbk2:70 | bars 1 and 5 beat-4 pickup slurred into next bar |
+| [Crazeology](../src/openbook/crazeology.ly.tera) | rbk2:67 | A bar 1 beaming/rhythm and A bar 3 missing dot completed for 4/4 |
+| [Criss Cross](../src/openbook/criss_cross.ly.tera) | rbk2:68 | A bars 1-3 triplets written as 16th-note triplets; B bars 1 and 4 dot omitted on C5 half note |
 | [Dacapolypso](../src/openbook/dacapolypso.ly.tera) | rbk3:60 | measure 19 barline split (3+1 beats) merged, first two notes may be 16th+dotted 8th; several chord positions off-beat guesses; possible D.C. unmarked; accents/dynamics omitted |
+| [Decision](../src/openbook/decision.ly.tera) | rbk2:408 | 16th-note pickups (C4/Db4 vs F4/G4); bars 4/13 Db4 vs C4; grace notes in bars 3/13 |
+| [Domingo](../src/openbook/domingo.ly.tera) | rbk2:76 | A bar 3 dotted quarter inferred; A bar 10 cramped; A 2nd ending bar 4; B bar 4 triplet |
 | [Don't Ask Why](../src/openbook/dont_ask_why.ly.tera) | rbk3:66 | measure 10 second 16th read as Ab (no natural sign); measure 23 8th and half may be tied; several off-beat chord positions guessed; two coda signs only marked; accents omitted |
 | [Don't Ever Go Away](../src/openbook/dont_ever_go_away.ly.tera) | rbk3:67 | measure 2 third note of the beamed run (D vs Eb) read from a small scan; measures 14,18,22 beamed runs read stepwise |
 | [Don't Look Back](../src/openbook/dont_look_back.ly.tera) | rbk3:68 | measure 28 middle note F vs G; measures 21-25 dotted-quarter pitches read from crop; road map (coda sign before 1st ending, coda after 2nd ending) kept in written order |
+| [Down For Double](../src/openbook/down_for_double.ly.tera) | rbk2:78 | A/A' bar 3 Bb4 staccato restored from Bb edition; A bar 5 rhythm adjusted to match A' bar 5; 8-bar B in slash notation |
 | [Elizete](../src/openbook/elizete.ly.tera) | rbk1:136 | bars 1-2 quarter before pickup b' vs c''; maj7 chords 7 vs 9; C#4 in first ending bar 14 |
+| [Equipoise](../src/openbook/equipoise.ly.tera) | rbk1:140 | bar 4 smudged D5 and bar 16 opening rhythm cross-checked against Bb scan |
 | [Eternal Triangle](../src/openbook/eternal_triangle.ly.tera) | rbk3:79 | harmonized passages (bars 7-10, 25-26) top voice only; bars 3-4 of second half and bar 14-17 rhythms; chord positions in endings |
 | [Father](../src/openbook/father.ly.tera) | rbk3:84 | last-bar rhythm, F-sharp in bar 4, chord positions within bars, ties across systems |
 | [Favela](../src/openbook/favela.ly.tera) | rbk3:85 | Bm7/Bb7/Ebmaj7 chord positions, coda slash rhythm, final bar of line 3 |
@@ -104,6 +137,9 @@ After the pilot, every remaining Real Book 1-3 title missing from the book was a
 | [In Your Quiet Place](../src/openbook/in_your_quiet_place.ly.tera) | rbk1:233 | m13-14 two-note chords: top voice only, top note G vs A; m14 upper-voice rhythm; m7 last note G vs A; m8 held note G vs A; no key signature read |
 | [Irv's At Midnight](../src/openbook/irvs_at_midnight.ly.tera) | rbk3:149 | final head written out linearly (no closing repeat or coda jump on scan); m2 A read as A-flat; F after F-sharp read as F-sharp by carry-over; E-flat after G7 in bridge; chord positions in bar estimated |
 | [Isotope](../src/openbook/isotope.ly.tera) | rbk1:239 | low C eighths with ledger line could be B; m12 last note C and natural G over Gb7; m2 chord read as Eb triad |
+| [It's A Raggy Waltz](../src/openbook/its_a_raggy_waltz.ly.tera) | rbk1:242 | none |
+| [Jinrikisha](../src/openbook/jinrikisha.ly.tera) | rbk1:244 | bar 3 duration padded to 4/4, bar 4 last two 16ths, bar 21 B4/C5, bar 23 rhythm |
+| [Journey To Recife](../src/openbook/journey_to_recife.ly.tera) | rbk1:246 | bar 10 beats 3-4 rhythm inferred from white notehead |
 | [Julian](../src/openbook/julian.ly.tera) | rbk3:162 | chord split positions inside bars (esp. bar 4 Fm7 3 beats + Bb7); final turnaround bar flats/A-flat read as printed; gis' repeated by accidental carry in A-maj7 bar |
 | [Ladies in Mercedes](../src/openbook/ladies_in_mercedes.ly.tera) | rbk3:164 | form (32-bar repeat then coda vamp) taken from signs; tempo marking only 'Salsa' |
 | [Leap of Faith](../src/openbook/leap_of_faith.ly.tera) | rbk3:168 | endings (bars 9-12 and Last) are block chords: only top notes written, clusters and stacked sharps uncertain; chord split positions in bar 12; Fb in bar 1; accents omitted |
@@ -168,6 +204,7 @@ After the pilot, every remaining Real Book 1-3 title missing from the book was a
 | [Swing Dentz Swing](../src/openbook/swing_dentz_swing.ly.tera) | rbk3:292 | no D.C. al Coda text printed; tie at end of first ending back to repeat omitted |
 | [Sy Clone](../src/openbook/sy_clone.ly.tera) | rbk3:295 | bar 9 stray bar line / rhythm reconstructed; F7 printed an eighth early |
 | [T.J.R.C.](../src/openbook/t_j_r_c.ly.tera) | rbk3:296 | beat of Ab7 (bar 5) and D dim (bar 6) chord changes inferred from label position |
+| [The Drive](../src/openbook/the_drive.ly.tera) | rbk2:81 | B bar 2 F4 natural; B bar 7 Ab4 vs A4 natural |
 | [The Loop](../src/openbook/the_loop.ly.tera) | rbk3:178 | m12 first note Bb (no accidental on scan; m28 has natural); m39 quadruplet dot ignored |
 | [The Meaning of the Blues](../src/openbook/meaning_of_the_blues.ly.tera) | rbk3:192 | none noted; proofread against scan |
 | [The Monster and the Flower](../src/openbook/monster_the_flower.ly.tera) | rbk3:200 | B bars 10-13 ces/c natural readings; tie over B repeat omitted; coda navigation text absent |
@@ -175,12 +212,14 @@ After the pilot, every remaining Real Book 1-3 title missing from the book was a
 | [Theme From Maxine](../src/openbook/theme_from_maxine.ly.tera) | rbk3:302 | pickup note B3 had no visible ledger line; 4-bar tag repeated with fermata written out as printed |
 | [Then I'll Be Tired Of You](../src/openbook/then_ill_be_tired_of_you.ly.tera) | rbk3:303 | sections A-D editorial (no rehearsal letters); chord beat positions approximated from symbol placement |
 | [Thier's Tears](../src/openbook/theirs_tears.ly.tera) | rbk3:307 | title printed Thier's Tears; chord beat positions approximated; second half written out as printed |
+| [Three Flowers](../src/openbook/three_flowers.ly.tera) | rbk1:429 | bar 10 1st ending B4 natural inferred from Bb scan |
 | [Thyme's Time](../src/openbook/thymes_time.ly.tera) | rbk3:312 | bar with last two notes read as Db/Cb (flats printed); chord splits in 2nd-ending bar 2, Em7/A7, Dm7/G7b9 placed by symbol position; coda bar 2 tie not printed; sections/form (volta, to coda, solo changes in 4/4) editorial reading |
 | [Tidal Breeze](../src/openbook/tidal_breeze.ly.tera) | rbk3:314 | dots above notes not transcribed; chord positions in bars 8, 9, 11, 16 placed by symbol position |
 | [Times Lie](../src/openbook/times_lie.ly.tera) | rbk3:316 | repeat start (assumed bar 1) not marked on scan; tied F# across last bars of C section read from scan |
 | [Tiny Capers](../src/openbook/tiny_capers.ly.tera) | rbk3:319 | chord placement of G+7 (beat 3) and C#dim7 (beat 4) inferred from label position; bar 23 E flat (no accidental printed) |
 | [Tis'](../src/openbook/tis.ly.tera) | rbk3:320 | scan slightly skewed; repeat start assumed at bar 1; accents omitted |
 | [To Kill A Brick](../src/openbook/to_kill_a_brick.ly.tera) | rbk3:321 | grace note C# in bar 2; extra vertical lines in bars 6-7 read as non-barlines (bars add to 4 beats); dotted F# half in bar 1 inferred from bar length |
+| [Trance](../src/openbook/trance.ly.tera) | rbk1:435 | system 5 bar 1 2nd chord confirmed via Bb scan; open solo/cue bars and coda 5-tuplet |
 | [Tune 88](../src/openbook/tune_88.ly.tera) | rbk3:326 | bar 6 and bar 10 sixteenth runs; carried accidentals; rhythm slash staff and accents omitted; repeat start assumed |
 | [Wail](../src/openbook/wail.ly.tera) | rbk3:331 | E dim7 chord on beat 3 in bars 1/9/25 (could be 2.5); eighth-run accidentals in bars 3,11,14,19; bar 13 last note D flat by carry |
 | [Wall-Eye Blues](../src/openbook/wall_eye_blues.ly.tera) | rbk3:332 | coda handled as 2nd ending; coda f half note has no incoming tie on scan |
@@ -308,3 +347,4 @@ Skipped (not in the book):
 | Walter L. | rbk1 | chromatic 16th/triplet runs with stacked ledger lines (bars 4,5,7,8,9) and ambiguous rhythm/accidentals illegible in zoomed crops of both scans; well over a quarter unreadable |
 | Waltz | rbk1 | notes in 12 of 28 bars (section B, system 3) float 3-6 steps above a steeply sloped staff with no ledger lines, so pitches cannot be read by counting; sharps/heads in bars 3-4 of system 4 ambiguous |
 | What Was | rbk1 | two-page chart mixing piano parts: two-staff intro/ending, melody bars written as stacked two- and three-note voicings (A bar 4, B bars 10-16 and the whole last system of page 2 are block chords), 4-sharp signature with notes floating above the staff; melody line not cleanly separable |
+| Wings Of Karma | rbk1 | 3-staff ensemble score with no separable melody line and no chord symbols |

@@ -1,0 +1,118 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Three Flowers"
+style = "Jazz"
+composer = "McCoy Tyner"
+piece = "Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0c9fdfcb-62b7-43a0-b120-8f0a6aa4f9bc"
+location = "rbk1:429"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 437, printed page 429 (cross-checked against Real Book Vol 1 in Bb.pdf, PDF page 439).
+	- form as printed: repeated 8-bar section with an 8-bar first ending (`1.`) and an 8-bar second ending (`2.`).
+	- "(JAZZ WALTZ)" is printed at the top left; no metronome tempo is printed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 10 (first ending): the second note is read as B4 natural (matching the Bb scan's C#5), though no natural sign is printed in the C scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees2.:maj7 |
+		des2.:maj7 |
+		ees2.:maj7 |
+		des2.:maj7 | \myEndLine
+		ees2.:maj7 |
+		des2.:maj7 |
+		a2.:m7 |
+		d2.:7 | \myEndLine
+	} \alternative {
+		{
+			g2.:maj7 |
+			f2.:7 |
+			g2.:maj7 |
+			f2.:7 | \myEndLine
+			e2.:maj7 |
+			d2.:7 |
+			e2.:maj7 |
+			f2:m7 bes4:7 | \myEndLineVoltaNotLast
+		}
+		{
+			g2.:maj7 |
+			f2.:7 |
+			g2.:maj7 |
+			f2.:7 | \myEndLine
+			e2.:maj7 |
+			d2.:7 |
+			e2.:maj7 |
+			f2:m7 bes4:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz Waltz" 4 = 120
+	\time 3/4
+	\key ees \major
+
+	\repeat volta 2 {
+		g'4 bes'4 r8 g'8 |
+		f'4. g'8 aes'8 bes'8 |
+		bes'4 c''4 d''4 |
+		des''4 c''4 bes'4 |
+		g'4 bes'4 r8 g'8 |
+		f'4. g'8 aes'8 bes'8 |
+		c''4 b'4 c''4 |
+		d''2 r8 bes'8 |
+	} \alternative {
+		{
+			b'4 b'4 r8 g'8 |
+			a'4 b'!4 c''4 |
+			d''4 e''4 b'4 |
+			a'2. |
+			gis'4 a'4 r8 e'8 |
+			fis'4 gis'4 a'4 |
+			b'4 cis''4 g'4 |
+			bes'2 r8 aes'8 |
+		}
+		{
+			b'4 d''4 r8 g'8 |
+			a'4 b'4. c''8 |
+			d''4 g''4 b'4 |
+			a'4. g'8 a'8 b'8 |
+			gis'4 a'4 r8 e'8 |
+			fis'4 gis'4 a'4 |
+			b'4 cis''4 gis'4 |
+			bes'2. |
+		}
+	}
+}
+{% endif %}

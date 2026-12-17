@@ -1,0 +1,103 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "All God's Chillun Got Rhythm"
+style = "Jazz"
+composer = "Gus Kahn, Bronislau Kaper, Walter Jurmann"
+piece = "Up"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c4883cfe-27df-47f8-bdb8-831f07ee81b5"
+location = "rbk2:6"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 13, printed page 6 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 14).
+	- 32-bar ABAC form arranged as two 16-bar sections (A and B).
+	- printed composer credit is "KAHN - KAPER"; Walter Jurmann is included as co-composer.
+	- bar 28 prints "(Aø7)" above Eb7 D7; Eb7 D7 is used in the chord line.
+	- bars 31-32 print turnaround chords in parentheses "(D7 Gmi7 C7)".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 16/18: an extraneous sharp and notehead appear below bar 14 / above bar 18 in the scan (also present in the Bb book); verify whether it is an alternate cue or manuscript artifact.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f2:maj7 d2:m7 | g2:m7 c2:7 | a2:m7 d2:7.9- | g2:m7 c2:7 | \myEndLine
+	f2:maj7 d2:m7 | g2:m7 c2:7 | a1:m7.5- | d1:7.9- | \myEndLine
+	b2:m7 e2:7 | a2:m7 d2:7 | g2:m7 c2:7 | f1:maj7 | \myEndLine
+	a1:7 | d1:m7 | g1:7 | c1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f2:maj7 d2:m7 | g2:m7 c2:7 | a2:m7 d2:7.9- | g2:m7 c2:7 | \myEndLine
+	f2:maj7 d2:m7 | g2:m7 c2:7 | a1:m7.5- | d1:7.9- | \myEndLine
+	b2:m7 e2:7 | a2:m7 d2:7 | g2:m7 c2:7 | ees2:7 d2:7 | \myEndLine
+	g1:m7 | c1:7 | f2 d2:7 | g2:m7 c2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Up" 4 = 200
+	\time 4/4
+	\key f \major
+
+	c'2 f'4 d'4 ~ |
+	d'4 g'4 e'2 |
+	c''2 bes'2 ( |
+	a'1 ) |
+	c'2 f'4 d'4 ~ |
+	d'4 g'4 e'2 |
+	c''1 ~ |
+	c''1 |
+	d''2 e''2 |
+	c''2 d''2 |
+	bes'2 c''2 |
+	a'1 |
+	g'2 a'2 |
+	f'2. e'4 |
+	d'4 e'4 f'4 fis'4 |
+	g'4 a'4 bes'4 b'4 |
+
+	c'2 f'4 d'4 ~ |
+	d'4 g'4 e'2 |
+	c''2 bes'2 ( |
+	a'1 ) |
+	c'2 f'4 d'4 ~ |
+	d'4 g'4 e'2 |
+	c''1 ~ |
+	c''1 |
+	d''2 e''2 |
+	c''2 d''2 |
+	bes'2 c''2 |
+	a'1 |
+	g'1 |
+	a'2 g'2 |
+	f'1 |
+	r1 |
+}
+{% endif %}

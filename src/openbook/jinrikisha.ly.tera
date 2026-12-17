@@ -1,0 +1,126 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Jinrikisha"
+style = "Jazz"
+composer = "Joe Henderson"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "faaf7786-d5d7-42a1-bebc-50c10beea138"
+location = "rbk1:244"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 252, printed page 244 (cross-checked against Real Book Vol 1 in Bb.pdf, PDF page 254).
+	- form as printed: 10-bar A section repeating from the beginning via a 6-bar first ending (`1.`) and a 10-bar second ending (`2.`); "%" signs in the chord line are written as held chords.
+	- no key signature or tempo is printed on the page; "(SWING)" is marked at the first ending.
+	- the scan also prints a trailing repeat barline at the very end of the second ending.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 3: the scan writes `r4 r8 d''8` with a tie/slur over `d''8` before the eighth-note triplet (3.5 beats); written as `r4 r8 d''4.` to fill 4/4.
+	- bar 4: the last two sixteenth notes are slightly cramped in the scan; read as F4-G4.
+	- bar 21: the eighth note after the rest is read as B4 natural (matching the Bb scan's Db5); could also be C5.
+	- bar 23: the rhythm of beats 2-4 is read as `c''4. bes'8 ees''8 ges''8 f''8 ~`.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		des1:maj7.11+ |
+		des1:maj7.11+ |
+		c1:m7.4 |
+		c1:m7.4 | \myEndLine
+		bes1:m7.13 |
+		bes1:m7.13 |
+		aes1:maj7 |
+		aes1:maj7 | \myEndLine
+		ges1:maj7.11+ |
+		ges1:maj7.11+ |
+	} \alternative {
+		{
+			f1:m |
+			f1:m | \myEndLine
+			f1:m |
+			f1:m |
+			g1:m7.5- |
+			c1:7.9+ | \myEndLineVoltaNotLast
+		}
+		{
+			f1:m |
+			f1:m |
+			f1:m |
+			f1:m |
+			bes1:m7 | \myEndLine
+			ges1:maj7 |
+			ces1:maj7 |
+			ges1:maj7 |
+			g1:m7.5- |
+			c1:7.9+.9-.5+.5- | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		r2 r8 g'8 c''4 |
+		des''8 c''8 bes'8 c''8 ~ c''2 |
+		r4 r8 d''4. \times 2/3 { f'8 g'8 c''8 } |
+		c''8 bes'8 aes'8 f'8 ~ f'4. f'16 g'16 |
+		g''4. e''16 f''16 g''2 ~ |
+		g''1 |
+		r2 g'8 a'8 bes'8 d''8 |
+		fis''8 g''4. b'8 c''4. |
+		r2 r4 \times 2/3 { f'8 bes'8 ees''8 } |
+		d''4 \times 2/3 { bes'8 ees''8 aes''8 } g''8 aes''8 g''8 f''8 ~ |
+	} \alternative {
+		{
+			f''4^\markup { \bold "(Swing)" } r8 c''8 ~ c''4 ees''8 d''8 ~ |
+			d''4. c''8 ees''8 d''8 c''4 |
+			r2 r4 r8 d''8 |
+			bes''8 aes''8 g''8 c''8 bes'8 f''8 a''8 g''8 ~ |
+			g''2 r8 d''8 bes'8 f''8 ~ |
+			f''2. r4 |
+		}
+		{
+			f''4. c''8 ~ c''4 ees''8 d''8 ~ |
+			d''4. c''8 ees''8 d''8 c''4 |
+			r2 r4 r8 d''8 |
+			bes''8 aes''8 g''8 c''8 bes'8 f''8 a''8 g''8 ~ |
+			g''2 r8 b'8 d''8 bes''8 ~ |
+			bes''4. aes''8 g''4. f''8 |
+			des''8 c''4. bes'8 ees''8 ges''8 f''8 ~ |
+			f''2 ges''8 f''8 ees''8 f''8 |
+			d''2 d''8 bes'8 aes'8 g'8 |
+			aes'2. r4 |
+		}
+	}
+}
+{% endif %}

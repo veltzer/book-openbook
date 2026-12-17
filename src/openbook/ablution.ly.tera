@@ -1,0 +1,151 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Ablution"
+style = "Jazz"
+composer = "Lennie Tristano"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "26c90b22-4570-4135-bfba-ab8af8245a2c"
+location = "rbk2:1"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 8, printed page 1, cross-checked against Real Book Vol 2 in Bb.pdf (PDF page 9).
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	- form as printed: 36-bar ABAC' (8 + 8 + 8 + 12 bars).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 4 and 28 (AbMaj7): beat 2 G4 is missing a dot in the scan; written as g'4. to complete the 4/4 measure.
+	- bar 10 (Fmi7): beat 4 Ab4 is missing a dot in the scan; written as aes'4. to complete the 4/4 measure.
+	- bar 15 (G): beat 3 has a sharp-like mark on B4 in the C scan; Bb scan shows C#5 (matching B4 natural in C), written as b'4.
+	- bar 23 (E): beat 2 read as ais'4 as written in the C scan (Bb scan has cis''4).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:m |
+	bes1:m7 |
+	ees1:7 |
+	aes1:maj7 | \myEndLine
+	des1:maj7 |
+	g1:7 |
+	c1:maj7 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:m |
+	f1:m7 |
+	bes2:7 ees2:7 |
+	a1:7 | \myEndLine
+	aes1:maj7 |
+	d1:7 |
+	g1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a1:m7 |
+	d1:7 |
+	g1:maj7 |
+	s1 | \myEndLine
+	fis1:m7 |
+	b1:7 |
+	e1 |
+	c1:7.5+ | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	f1:m |
+	bes1:m7 |
+	ees1:7 |
+	aes1:maj7 | \myEndLine
+	des1:maj7 |
+	ges1:7 |
+	c1:m7 |
+	b1:dim7 | \myEndLine
+	bes1:m7 |
+	a1 |
+	aes1 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 160
+	\time 4/4
+	\key aes \major
+
+	r4 d'8 c'8 a8 c'8 ~ c'16 d'16 c'16 a16 |
+	c'8 a8 c'8 a8 ~ a16 c'16 a16 g16 f'8 e'8 |
+	cis'8 d'8 ~ d'16 f'16 d'16 c'16 g'4. ees'8 ~ |
+	ees'8 ees'16 ees'16 g'4. f'8 \times 2/3 { f'8 g'8 aes'8 } |
+
+	g'2 r2 |
+	r4 e'8 c'8 d'2 |
+	r8 e'16 d'16 cis'8 d'8 a'8 g'8 f'8 e'8 |
+	\times 2/3 { e'8 e'8 e'8 } \times 2/3 { e'8 e'8 e'8 } cis'4 r4 |
+
+	r2 g8 g8 g8 g8 |
+	f'4 d'8 ees'8 f'8 aes'4. ~ |
+	aes'8 ges'8 \times 2/3 { ges'8 aes'8 c''8 } c''4 b'8 a'8 ~ |
+	\times 2/3 { a'8 b'8 c''8 } b'4 r2 |
+
+	r2 r8 f'8 aes'8 f'8 |
+	g'8 fis'8 g'8 a'8 c''8 d''8 c''8 bes'8 |
+	a'8 c''8 b'4 r2 |
+	r1 |
+
+	g'8 e'8 g'8 a'8 c''8 b'8 a'8 gis'8 |
+	r8 f'8 aes'8 c''8 b'8 a'8 gis'8 f'8 |
+	g'8 gis'8 a'8 b'8 a'8 b'8 cis''8 b'8 |
+	c''2 r2 |
+
+	b'8 gis'8 a'8 fis'8 ~ fis'8 gis'8 a'8 b'8 |
+	gis'8 ais'8 b'8 cis''8 d''8 c''8 b'8 a'8 |
+	gis'4 ais'4 \times 2/3 { fis'8 gis'8 b'8 } d''4 ~ |
+	d''8 bes'8 g'8 ees'8 c'2 |
+
+	r4 d'8 c'8 a8 c'8 ~ c'16 d'16 c'16 a16 |
+	c'8 a8 c'8 a8 ~ a16 c'16 a16 g16 f'8 e'8 |
+	cis'8 d'8 ~ d'16 f'16 d'16 c'16 g'4. ees'8 ~ |
+	ees'8 ees'16 ees'16 g'4. f'8 \times 2/3 { f'8 g'8 aes'8 } |
+
+	g'2 r2 |
+	r4 bes'4 ~ \times 2/3 { bes'8 c''8 ges'8 } \times 2/3 { f'8 ges'8 bes'8 } |
+	bes'4 ~ \times 2/3 { bes'8 g'8 ees'8 } \times 2/3 { f'8 g'8 bes'8 } bes'4 ~ |
+	\times 2/3 { bes'8 g'8 d'8 } \times 2/3 { e'8 g'8 bes'8 } aes'4 ~ \times 2/3 { aes'8 f'8 des'8 } |
+
+	\times 2/3 { ees'8 g'8 bes'8 } aes'4 ~ \times 2/3 { aes'8 f'8 des'8 } \times 2/3 { ees'8 f'8 aes'8 } |
+	gis'4 ~ \times 2/3 { gis'8 e'8 cis'8 } \times 2/3 { d'8 e'8 gis'8 } aes'4 ~ |
+	aes'4 aes'4 r2 |
+	r1 |
+}
+{% endif %}

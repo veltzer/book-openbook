@@ -1,0 +1,83 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Byrdlike"
+style = "Jazz"
+composer = "Freddie Hubbard"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ab6067fd-65ef-4bbf-935a-c158d7aeada0"
+location = "rbk2:407"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 414, printed page 407.
+	- form as printed: 12-bar blues in F with an eighth-note pickup (printed with an opening repeat sign at bar 1 and a double barline at bar 12).
+	- no tempo is printed on the page; key signature is F major (one flat).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 6: the second group of four eighths is read as Bb4, Db5, G5, F5.
+	- bar 8: the first four eighths are read as Eb5 (tied), Db5, Eb5, Db5, followed by r8 C5(nat) r8 A4(tied).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	f1:7 |
+	bes2:7 b2:dim |
+	f1:7 |
+	s1 | \myEndLine
+	bes1:7 |
+	b1:dim |
+	a1:m7 |
+	aes1:m7 | \myEndLine
+	g1:m7 |
+	c1:7.9- |
+	f2:7 d2:7.9- |
+	g2:m7 c2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\partial 8 c''8 |
+	r8 c''8 g'4 g'4. f'8 |
+	bes'4 aes'8 ( g'4. ) c''4 ~ |
+	c''8 c''4 bes'8 ( c''8 ) g'4 f'8 |
+	g'8 ees'8 f'8 r8 des''8 r8 bes'8 r8 |
+	bes'8 r8 r8 f'8 g'8 f'8 d'4 |
+	r8 f'8 g'8 aes'8 bes'8 des''8 g''8 f''8 |
+	e''8 d''8 e''8 d''8 r4 r8 ees''8 ~ |
+	ees''8 des''8 ees''8 des''8 r8 c''8 r8 a'8 ~ |
+	a'4. d''8 ees''4. bes'8 |
+	des''8 c''8 bes'8 c''8 bes'8 aes'8 r8 f'8 ~ |
+	f'4 f'8 d'8 c'8 d'8 c'8 d'8 |
+	r1 |
+}
+{% endif %}

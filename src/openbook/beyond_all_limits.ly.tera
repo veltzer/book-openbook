@@ -1,0 +1,163 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Beyond All Limits"
+style = "Jazz"
+composer = "Woody Shaw"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "21ff53ec-a966-4450-8fdc-b36dd945257e"
+location = "rbk2:23"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 30, printed page 23 (cross-checked with Real Book Vol 2 in Bb.pdf, PDF page 31).
+	- form: A (13 bars, repeated with 1-bar 1st and 2nd endings), B (10 bars), A' (14 bars ending on 2 tied whole-note bars).
+	- no tempo is printed on the page; the page notes "LARRY YOUNG - UNITY" at the bottom.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 2 (C#m7 F#7): the scan omits the sharps on G#4 and F#4, which are present in the parallel bar of A' (bar 26); sharps are included in both.
+	- A bar 6 and A' bar 6 (C#m F#7): the scan reads G#4-A#4-D5-D5 (C5 in A bar 6); the Bb Real Book reads B4 instead of A#4 and C#5 on beat 4.
+	- A bar 7 and A' bar 7 (BbMaj7): the whole note sits above the top line (G5, vs. D5 in the Bb Real Book).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4. s4. |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c2:m7 f2:7 |
+		cis2:m7 fis2:7 |
+		bes2:m7 ees2:7 |
+		aes1:maj7 | \myEndLine
+		a2:m7 d2:7 |
+		cis2:m fis2:7 |
+		bes1:maj7 |
+		s1 | \myEndLine
+		aes1:7 |
+		a1:maj7 |
+		f1:m7 |
+		ees1:7 | \myEndLine
+		f1:m7 |
+	} \alternative {
+		{
+			f1:m7 | \myEndLineVoltaNotLast
+		}
+		{
+			f1:m7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:maj7.11+ |
+	s1 |
+	aes2:m des2:7 |
+	ges2:maj7 b2:m/e | \myEndLine
+	s1 |
+	g2:m7 c2:7 |
+	f2:maj7 a2:m |
+	ges1:m | \myEndLine
+	ees1:m |
+	c1:m | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c2:m7 f2:7 |
+	cis2:m fis2:7 |
+	bes2:m ees2:7 |
+	aes1:maj7 | \myEndLine
+	a2:m d2:7 |
+	cis2:m fis2:7 |
+	bes1:maj7 |
+	s1 | \myEndLine
+	aes1:7 |
+	a1:maj7 |
+	f1:m7 |
+	ees1:7 | \myEndLine
+	f1:m7 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 4. a8 b8 d'8 |
+	\repeat volta 2 {
+		g'8 c''8 bes'8 g'8 f'8 g'8 a'8 f'8 |
+		gis'8\staccato c''8 b'8 gis'8 fis'8 gis'8 b'8 fis'8 |
+		f'8 ees'8 des'8 bes8 c'2 ~ |
+		c'1 |
+		r8 a8 b8 d'8 e'2 |
+		gis'8\staccato ais'8 d''2-> d''4 |
+		g''1 |
+		d''1 |
+		r8 ges'8 aes'8 bes'8 c''4\staccato ees''4 |
+		e''1 |
+		ees''2 bes'8 c''8 bes'8 aes'8 |
+		ges'8 aes'8 ges'8 ees'8 f'8 ees'8 f'8 g'8 ~ |
+		g'1 ~ |
+	} \alternative {
+		{
+			g'8 ees'8 f'8 des'8 c'8 b8 c'8 d'8 |
+		}
+		{
+			g'1 |
+		}
+	}
+
+	bes8 e'8 f'8 g'8 ~ g'2 |
+	g'4. f'8 ~ f'4 ees'8 d'8 |
+	ees'8 f'8 ges'8 ees'8 f'4 des'4 ~ |
+	des'2 ~ des'8 e'8 fis'8 a'8 ~ |
+	a'4. fis'8 ~ fis'2 |
+	d'8 e'8 f'8 d'8 e'4 c'4 ~ |
+	c'2 a'4. e'8 ~ |
+	e'2. fis'8 a'8 |
+	bes'2. ees'8 g'8 |
+	g'4 r4 r8 a8 b8 d'8 |
+
+	g'8 c''8 bes'8 g'8 f'8 g'8 a'8 f'8 |
+	gis'8\staccato c''8 b'8 gis'8 fis'8 gis'8 b'8 fis'8 |
+	f'8 ees'8 des'8 bes8 c'2 ~ |
+	c'1 |
+	r8 a8 b8 d'8 e'2 |
+	gis'8\staccato ais'8 d''2-> d''4 |
+	g''1 |
+	d''1 |
+	r8 ges'8 aes'8 bes'8 c''4\staccato ees''4 |
+	e''1 |
+	ees''2 bes'8 c''8 bes'8 aes'8 |
+	ges'8 aes'8 ges'8 ees'8 f'8 ees'8 f'8 g'8 ~ |
+	g'1 ~ |
+	g'1 |
+}
+{% endif %}

@@ -1,0 +1,115 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Bright Moments"
+style = "Jazz"
+composer = "Rahsaan Roland Kirk"
+piece = "Med. Bright Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "47012abb-32a5-496c-8337-6391774e9366"
+location = "rbk2:44"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 51, printed page 44 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 50).
+	- tempo is an editorial practice suggestion.
+	- bar 8 prints "(Eø7)" in parentheses above C7; C7 A7 is used here.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 5: check the rhythm of the first two notes (Bb4 C5) before the tied half note A4.
+	- 2nd ending bar 4: printed with a beat slash followed by an un-dotted white notehead A4; transcribed as r4 a'2.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+		a1:m7 |
+		a1:m7+ |
+		a1:m7 |
+		d1:7 | \myEndLine
+		g1:m7 |
+		g1:m7+ |
+		g1:m7 |
+		c2:7 a2:7 | \myEndLine
+		d1:m7 |
+		g1:7 |
+		e1:m7.5- |
+		a1:7 | \myEndLine
+	} \alternative {
+		{
+			fis1:m7.5- |
+			b1:7.5+ |
+			e1:maj7 |
+			e1:7.5+ | \myEndLineVoltaNotLast
+		}
+		{
+			a1:m7 |
+			des1:7/aes |
+			c1:maj7/g |
+			e1:7.5+ | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Bright Samba" 4 = 160
+	\time 4/4
+	\key c \major
+
+	\partial 8 a'8 |
+	\repeat volta 2 {
+		a'4 r4 r4 r8 a'8 |
+		a'4 r4 r4 r8 a'8 |
+		c''2 b'4 a'4 |
+		gis'4. a'8 r8 a'4. |
+
+		bes'8 c''4. a'2 ~ |
+		a'1 |
+		bes'2 a'8 g'8 f'8 e'8 ~ |
+		e'1 |
+
+		f'2. g'4 |
+		gis'4 a'4 b'4 c''4 |
+		d''2. c''4 |
+		gis'4 a'4 ais'4 b'4 |
+	} \alternative {
+		{
+			c''2. b'4 |
+			c''2 b'8 a'8 g'8 fis'8 |
+			gis'1 |
+			gis'4 a'2. |
+		}
+		{
+			r1 |
+			r1 |
+			r1 |
+			r4 a'2. |
+		}
+	}
+}
+{% endif %}

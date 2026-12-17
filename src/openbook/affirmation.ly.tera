@@ -1,0 +1,161 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Affirmation"
+style = "Jazz"
+composer = "Jose Feliciano"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "20315beb-2f56-44de-80a4-6489307dd26c"
+location = "rbk2:2"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 9, printed page 2, cross-checked against Real Book Vol 2 in Bb.pdf (PDF page 10).
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	- form as printed: 16-bar repeated A (with 6-bar 1st ending and 4-bar 2nd ending), 9-bar bridge modulating to Bb major with D.S. al Coda, and a repeated 4-bar Coda vamp (written out from the 2-bar repeat signs).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 3 and 7 (Bmi7): beat 3-4 rest and 3-sixteenth pickup (g'16 a'16 b'16) is unclear in the scan; transcribed as r4 r16 g'16 a'16 b'16.
+	- bars 8 and 9: rhythms around the Coda sign are slightly ambiguous in the scan; check against recording.
+	- bar 17 (2nd ending, GMaj7 / Gmi7): check exact beat placement of Gmi7 and Bb5.
+	- coda vamp (Bmi7/D): check exact syncopation and articulations against recording.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+		e1:m9 |
+		s1 |
+		b1:m7 |
+		s1 | \myEndLine
+		e1:m9 |
+		s1 |
+		b1:m7 |
+		s1 | \myEndLine
+		b1:m7 |
+		a2:m7 d2:7 |
+	} \alternative {
+		{
+			g1:maj7 |
+			s1 | \myEndLine
+			e1:7 |
+			s1 |
+			a1:7sus4 |
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			g2:maj7 g2:m7 |
+			fis2:m7 f2:7 |
+			e2:m7 ees2:7 |
+			d1:maj7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	s1 |
+	bes1:maj7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	bes1:maj7 |
+	s1 |
+	a1:7sus4 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	\repeat volta 2 {
+		b1:m7/d |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 4 b'16 cis''16 d''16 e''16 |
+	\repeat volta 2 {
+		\textMark \markup { \musicglyph "scripts.segno" }
+		fis''8. g''16 fis''8 a''16 ~ a''8 g''8 fis''16 e''8 r8 |
+		fis''8. g''16 fis''8 a''16 ~ a''8 g''8 fis''16 e''8 r8 |
+		d''8. e''16 d''8 e''8 r4 r16 g'16 a'16 b'16 |
+		d''8. e''16 d''8 e''8 d''8 r16 a'16 b'16 cis''16 d''16 e''16 |
+
+		fis''8. g''16 fis''8 a''16 ~ a''8 g''8 fis''16 e''8 d''8 |
+		fis''8. g''16 fis''8 a''8 b''8 a''8 g''8 fis''8 |
+		d''8. e''16 d''8 e''8 r4 r16 g'16 a'16 b'16 |
+		d''8. e''16 d''4 e''2 _\markup{ \musicglyph "scripts.coda" } |
+
+		fis''8. g''16 fis''8 e''8 r4 d''8 e''8 |
+		e''8. fis''16 e''8 d''8 ~ d''4 r8 d''16 e''16 |
+	} \alternative {
+		{
+			fis''8. g''16 fis''8 e''8 ~ e''2 |
+			r2 r4 a'16 b'16 cis''16 d''16 |
+			e''8. fis''16 e''8 fis''8 ~ fis''4 e''8 d''8 |
+			e''4 e''8. fis''16 e''8 fis''8 e''8 a''8 |
+			b''2. a''8 b''8 |
+			b''8 a''8 d'''8 cis'''8 b''8 a''8 g''8 fis''16 e''16 |
+		}
+		{
+			fis''8. g''16 fis''8 a''8 bes''4 r4 |
+			r8 e''16 fis''16 ~ fis''8 e''8 r4 r8 d''8 |
+			g''8 g''8 d''8 b'8 a'16 b'16 d''8 d''8 e''8 ~ |
+			e''1 |
+		}
+	}
+
+	r1 |
+	\key bes \major
+	f'1 |
+	r4 d''4 d''8 c''8 bes'8 a'8 |
+	f'1 |
+	r4 r8 g'8 bes'16 c''16 bes'8 g'8 f'8 |
+	f'1 ~ |
+	f'1 |
+	g'4-> a'8 g'8 ~ g'8 a'8 fis'4-> |
+	g'8 a'8 ~ a'8 g'8 f'4 e'8 cis'8 _\markup{ \bold\tiny { D.S. al Coda } } |
+
+	\key d \major
+	\textMark \markup { \musicglyph "scripts.coda" }
+	\repeat volta 2 {
+		d''8 b'8 r4 r16 fis'16 g'8 a'16 b'8 d''16 |
+		e''8 d''8 b'4-> r8 gis'16 a'16 b'8 r8 |
+		d''8 b'8 r4 r16 fis'16 g'8 a'16 b'8 d''16 |
+		e''8 d''8 b'4-> r8 gis'16 a'16 b'8 r8 |
+	}
+}
+{% endif %}

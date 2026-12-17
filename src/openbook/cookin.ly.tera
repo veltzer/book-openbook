@@ -1,0 +1,101 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Cookin'"
+style = "Jazz"
+composer = "Lou Donaldson"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ee14a82b-6dc6-4063-9534-10dd07c11349"
+location = "rbk2:66"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 73, printed page 66 (cross-checked with Real Book Vol 2 in Bb.pdf, PDF page 72).
+	- form as printed: 1/8 pickup into a 10-bar repeated section with a 2-bar 1st ending and a 2-bar 2nd ending (12 bars per chorus).
+	- no tempo is printed on the page; key signature is Bb major (2 flats).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 10 (F#m7 B7): the scan has a sharp sign before the 3rd eighth note (written here as E4 natural to match the pattern in bar 9 and the Bb book).
+	- 1st ending bars 1-2: the natural before D4 is cautionary; the flat before Eb4 is cautionary.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+		bes1 |
+		a2:m7 d2:7 |
+		g2:m7 c2:7 | \myEndLine
+		f2:m7 bes2:7 |
+		ees1 |
+		ees2:m7 aes2:7 |
+		d1:m7 | \myEndLine
+		g1:7 |
+		c2:m7 f2:7 |
+		fis2:m7 b2:7 | \myEndLine
+	} \alternative {
+		{
+			d2:m7 g2:7 |
+			c2:m7 f2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			bes1 |
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\partial 8 f'8 |
+	\repeat volta 2 {
+		c'8 d'8 f'8 bes8 r4 r8 f'8 |
+		c'8 d'8 f'8 a8 r4 r8 f'8 |
+		a8 bes8 c'8 des'8 bes8 g8 \times 2/3 { aes8 a8 d'8 } |
+		f'4 a'8 aes'8 r4 r8 bes'8 ~ |
+		bes'4 aes'8 ges'8 f'8 f'4 g'8 |
+		aes'4 g'8 f'8 ees'8 c'4 aes8 |
+		g4. a8 r8 bes8 r8 bes8 |
+		a8 g8 a8 b8 r2 |
+		c'8 d'8 f'8 g'8 r8 f'4. |
+		b8 cis'8 e'8 fis'8 r8 e'4. |
+	} \alternative {
+		{
+			d'4 r8 ees'8 r8 f'4. |
+			d'4 r8 ees'8 r8 f'4. |
+		}
+		{
+			d'4 r4 r2 |
+			r1 |
+		}
+	}
+}
+{% endif %}

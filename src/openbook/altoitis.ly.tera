@@ -1,0 +1,117 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Altoitis"
+style = "Jazz"
+composer = "Oliver Nelson"
+piece = "Up"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5c87dc74-64b4-4e6a-8cd8-827344689026"
+location = "rbk2:7"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 14, printed page 7 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 15).
+	- 32-bar AABA form: repeated 8-bar A with 1st and 2nd endings, 8-bar B, 8-bar A' (marked C).
+	- downward falls/glissandi at the end of B bars 1 and 5 are omitted from the LilyPond notation.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 3 and A' bar 3 (G7): the second eighth note of beat 3 has a natural sign in the scan; read as D5 (cautionary natural) followed by C5-D5.
+	- B bar 4 (G7 bar 2): the third note of the triplet has a sharp-like sign below the C4 ledger line; read as B3 natural by comparison with the Bb book.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+		bes2:maj7 b2:dim7 | c2:m7 cis2:dim7 | d2:m7 g2:7 | c2:m7 f2:7 | \myEndLine
+		bes1:7 | ees2:7 aes2:7 |
+	} \alternative {
+		{
+			bes2 g2:7 | c2:m7 f2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			bes1 | f2:7 bes2 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:7 | s1 | g1:7 | s1 | \myEndLine
+	c1:7 | s1 | f1:7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes2:maj7 b2:dim7 | c2:m7 cis2:dim7 | d2:m7 g2:7 | c2:m7 f2:7 | \myEndLine
+	bes1:7 | ees2:7 aes2:7 | bes1 | f2:7 bes2 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Up" 4 = 200
+	\time 4/4
+	\key bes \major
+
+	\partial 8 e''8 |
+	\repeat volta 2 {
+		f''8 bes'8 c''8 d''8 ees''8 f''8 r4 |
+		f''8 c''8 d''8 e''8 r4 f''8 ges''8 |
+		g''8 d''8 \times 2/3 { f''8 g''8 f''8 } ees''8 d''8 c''8 d''8 |
+		ees''8 bes'8 c''8 d''8 r8 ees''8 r8 d''8 |
+		des''8 c''8 bes'8 c''8 bes'4 f'4 |
+		bes'4. g'8 r8 aes'8 r8 bes'8 |
+	} \alternative {
+		{
+			d''8 bes'8 g'8 d'8 ~ d'2 ~ |
+			d'2. r8 e''8 |
+		}
+		{
+			d''8 bes'8 c''8 d''8 ~ d''2 |
+			\times 2/3 { des''8 c''8 bes'8 } a'8 bes'8 ~ bes'2 |
+		}
+	}
+
+	c''4 d''2 ~ d''8 d''8 |
+	r2 r4 r8 b'8 |
+	b'8 ais'8 b'8 c''8 gis'8 e'8 d'8 cis'8 |
+	\times 2/3 { d'8 c'8 b8 } d'8 e'8 ~ e'2 |
+	bes'4 c''2 ~ c''8 c''8 |
+	r2 r4 r8 b'8 |
+	ees''8 d''8 ees''8 d''8 c''4 a'8 fis'8 |
+	g'8 a'8 aes'2 ~ aes'8 e''8 |
+
+	f''8 bes'8 c''8 d''8 ees''8 f''8 r4 |
+	f''8 c''8 d''8 e''8 r4 f''8 ges''8 |
+	g''8 d''8 \times 2/3 { f''8 g''8 f''8 } ees''8 d''8 c''8 d''8 |
+	ees''8 bes'8 c''8 d''8 r8 ees''8 r8 d''8 |
+	des''8 c''8 bes'8 c''8 bes'4 f'4 |
+	bes'4. g'8 r8 aes'8 r8 bes'8 |
+	d''8 bes'8 g'8 d'8 ~ d'2 |
+	\times 2/3 { des''8 c''8 bes'8 } a'8 bes'8 ~ bes'2 |
+}
+{% endif %}

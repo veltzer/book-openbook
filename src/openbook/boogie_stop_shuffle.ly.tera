@@ -1,0 +1,133 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Boogie Stop Shuffle"
+style = "Jazz"
+composer = "Charles Mingus"
+piece = "Fast"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "01018e2c-d513-4586-a768-62f278ccbbfe"
+location = "rbk2:38"
+
+[versions.Real]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 45, printed page 38 (cross-checked with Real Book Vol 2 in Bb.pdf, PDF page 44).
+	- form: 12-bar Bb minor blues boogie line (Intro), followed by three 12-bar blues choruses (A, B, C).
+	- no full chord changes are printed (only "Bb minor Blues." and "(Ebm)" / "(Em)" harmonic cues), so doChords is false.
+	- ensemble chord hits in A and B, two-part "(dim. harmony)" in A and B, and the final 2-bar chord are transcribed using the top melody voice.
+	TODO:
+	- proofread every note, rhythm, and accidental against the scan and check by ear; this is an unverified transcription from a scan.
+	- C bar 6 (bar 42): beat 3-4 pitches (C4-Bb3-A3-G#3) are tight in the handwriting; check against recording.
+	- C bar 10 (bar 46): last two eighth notes before the final chord are read as F5-G5.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast" 4 = 200
+	\time 4/4
+	\key bes \minor
+
+	bes8 bes8 des'8 des'8 f'4 r4 |
+	bes8 bes8 des'8 d'8 f'4 r4 |
+	bes8 bes8 des'8 des'8 d'8 ees'8 e'8 f'8 |
+	ees'8 des'8 c'8 bes8 aes4 r4 |
+	ees'8 ees'8 ges'8 ges'8 bes'4 r4 |
+	ees'8 ees'8 ges'8 g'8 bes'4 r4 |
+	bes8 bes8 des'8 des'8 d'8 ees'8 e'8 f'8 |
+	ees'8 des'8 c'8 bes8 aes4 r4 |
+	f'8 f'8 g'8 aes'8 a'8 bes'8 f'8 f'8 |
+	ges'8 f'8 g'8 aes'8 ges'8 f'8 ges'8 aes'8 |
+	bes8 bes8 des'8 des'8 f'8 f'8 des'8 des'8 |
+	bes8 bes8 b8 b8 c'8 c'8 r4 |
+
+	r2 aes'4 r4 |
+	r2 g'4 r4 |
+	r1 |
+	r1 |
+	r2 aes'4 r4 |
+	r2 a'4 r4 |
+	r1 |
+	r1 |
+	f''2 g''2 |
+	aes''2 g''2 |
+	ges''2 g''2 |
+	f''4. f''8 r2 |
+
+	ees''4 r8 des''8 ~ des''2 |
+	r1 |
+	aes'8 bes'8 r8 des''8 ~ des''2 |
+	r1 |
+	e''8 des''8 r8 des''8 ~ des''2 |
+	r1 |
+	ees''4 r8 des''8 ~ des''2 |
+	r1 |
+	f''2 g''2 |
+	aes''2 g''2 |
+	ges''2 g''2 |
+	f''4. f''8 r4 r8 g'8 |
+
+	aes'8 f'8 ees'8 a8 bes4 des'4 |
+	r2 r4 r8 g'8 |
+	aes'8 f'8 ees'8 a8 bes8 f8 r4 |
+	r1 |
+	r8 g'8 aes'8 bes'8 c''8 bes'8 aes'8 des''8 |
+	c''8 bes'8 f'8 ees'8 c'8 bes8 a8 gis8 |
+	g1 ~ |
+	g1 |
+	r8 a8 bes8 c'8 des'8 ees'8 f'8 g'8 |
+	aes'8 bes'8 c''8 des''8 d''8 ees''8 f''8 g''8 |
+	f''1 ~ |
+	f''1 |
+}
+{% endif %}

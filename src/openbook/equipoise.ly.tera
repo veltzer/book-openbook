@@ -1,0 +1,107 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Equipoise"
+style = "Jazz"
+composer = "Stanley Cowell"
+piece = "Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1c201e2d-7d62-4e53-a0db-0e0b9cb81a2f"
+location = "rbk1:140"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/Real Book Vol 1.pdf, PDF page 148, printed page 140 (cross-checked against Real Book Vol 1 in Bb.pdf, PDF page 150).
+	- form as printed: eighth-note pickup into a repeated 12-bar section with a 1-bar first ending and a 5-bar second ending.
+	- no tempo is printed on the page; "(LATIN)" is marked at the top left.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 4: the second eighth note is smudged in the C scan; read as D5 (matching bar 2 and the Bb scan).
+	- bar 16: the first three notes are read as two sixteenths and an eighth (G-A-Bb) per the Bb scan, followed by a dotted half D5 (the C scan has a faint slur/tie mark over D5).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+		ees2:maj7 f2 |
+		g1:m7 |
+		ees2:maj7 f2 |
+		g1:m7 | \myEndLine
+		b2:7.5- c2:m7 |
+		b2:7.5- c2:m7 |
+		b2:7.5- c2:m7 |
+		d4:m7 s4 c4:m7 bes4:maj7 | \myEndLine
+		bes2:maj7 a4:m7 d4:7 |
+		g2.:m7 f4:6 |
+		f2:6 ees2:maj7 |
+	} \alternative {
+		{
+			ees2:maj7 g2:m7 | \myEndLineVoltaNotLast
+		}
+		{
+			ees2:maj7 g2:m7 |
+			aes1:maj7 |
+			aes1:maj7 |
+			aes1:maj7 |
+			g1:m | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Latin" 4 = 120
+	\time 4/4
+	\key g \minor
+
+	\partial 8 c''8 |
+	\repeat volta 2 {
+		d''2.. c''8 |
+		f''4 d''8 f''8 r8 c''8 d''4 ~ |
+		d''2.. c''8 |
+		f''4 d''8 f''8 r8 c''8 d''4 ~ |
+		d''2.. g'8 |
+		c''4 bes'8 d''8 r8 bes'8 c''4 ~ |
+		c''2.. g'8 |
+		f''4 d''8 f''8 r8 c''8 d''4 ~ |
+		d''2.. c''8 |
+		f''4 d''8 f''8 r8 c''8 d''4 |
+		bes'8 d''8 r8 c''8 d''4 c''4 |
+	} \alternative {
+		{
+			g'2.. c''8 |
+		}
+		{
+			g'2.. g'8 |
+			c''8 d''8 c''8 bes'8 ~ bes'4. g'8 |
+			c''8 d''8 c''8 bes'8 ~ bes'4. g'8 |
+			c''8 d''8 c''8 bes'8 ~ bes'4 a'4 |
+			g'16 a'16 bes'8 d''2. |
+		}
+	}
+}
+{% endif %}

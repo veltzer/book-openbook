@@ -1,0 +1,82 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Cork 'N' Bib"
+style = "Jazz"
+composer = "Lee Konitz"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cbd0cbbc-cb5e-4084-bd2a-2899e9f5c61a"
+location = "rbk2:70"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 77, printed page 70 (cross-checked with Real Book Vol 2 in Bb.pdf, PDF page 76).
+	- form as printed: 1/2 pickup into a 12-bar through-composed chorus.
+	- tempo printed as half = 126; key signature is Bb major (2 flats).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 1 beat 4 and bar 5 beat 4: the pickup eighth note (Ab5 / Bb5) is slurred into the following bar's downbeat C6.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	bes1:7 |
+	ees1:7 |
+	bes1 | \myEndLine
+	bes1:m |
+	ees1:7 |
+	s1 | \myEndLine
+	bes1 |
+	d2:m7 des2:m7 |
+	c1:m7 | \myEndLine
+	c2:m7.5- f2:7 |
+	bes1 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 2 = 126
+	\time 4/4
+	\key bes \major
+
+	\partial 2 r8 c''8 \times 2/3 { cis''8 d''8 f''8 } |
+	a''8 \times 2/3 { aes''16 g''16 f''16 } des''8. c''16 c''8 d''8 r8 aes''8 ( |
+	c'''8 ) \times 2/3 { c'''16 bes''16 a''16 } e''16 f''16 ees''8 r8 c''8 \times 2/3 { cis''8 d''8 f''8 } |
+	a''8 \times 2/3 { aes''16 g''16 f''16 } des''8. c''16 c''8 d''8 r8 b''8 ( |
+	c'''8 ) \times 2/3 { c'''16 bes''16 aes''16 } g''16 f''16 ges''8 r8 cis''8 \times 2/3 { d''8 ees''8 f''8 } |
+	aes''8 \times 2/3 { g''16 aes''16 g''16 } e''8. d''16 ees''8 c''8 r8 bes''8 ( |
+	c'''8 ) \times 2/3 { c'''16 bes''16 aes''16 } e''16 f''16 ges''8 r8 c''8 \times 2/3 { cis''8 d''8 f''8 } |
+	a''8 \times 2/3 { aes''16 g''16 f''16 } des''8. c''16 c''8 d''8 r8 a''8 ( |
+	a''8 ) \times 2/3 { g''16 f''16 e''16 } d''16 c''16 b'8 r8 c''8 \times 2/3 { d''8 ees''8 f''8 } |
+	a''8 \times 2/3 { g''16 f''16 ees''16 } d''8. b'16 g'8 a'8 \times 2/3 { c''8 d''8 ges''8 } |
+	a''8 \times 2/3 { aes''16 g''16 f''16 } ees''16 d''16 ees''8 r8 c''8 \times 2/3 { cis''8 d''8 f''8 } |
+	a''8 \times 2/3 { aes''16 g''16 f''16 } des''8. c''16 c''8 c''8 bes'8 c''8 ~ |
+	c''4 r4 r2 |
+}
+{% endif %}
