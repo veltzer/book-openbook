@@ -1,0 +1,131 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "A Little Chicago Fire"
+style = "Jazz"
+composer = "Frank Foster"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a850f685-a978-4890-a29e-e9938bb126f7"
+location = "rbk2:215"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 222, printed page 215, cross-checked against the Bb edition (Real Book Vol 2 in Bb.pdf, PDF page 221).
+	- form as printed: 32-bar A-A-B-A' (8-bar A repeated with 1st/2nd endings, 8-bar B, 8-bar A'). Cut time (2/2) with no tempo marking printed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 6 (Ebmi7/Ab) and A' bar 6: last two eighths read as c'8 bes8 (matching the Bb scan).
+	- A bar 7 and A' bar 7 beat 4: written as an X-notehead (ghost note) on c'4 tied into the following bar; transcribed as a regular notehead c'4.
+	- B bar 6 (Dbmi7 Gb13): last two eighths read as ces'8 bes8 (verify against recording).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes2:6.9 g2:7.9+.5+ |
+		c2:m9 f2:13.9- |
+		bes2:maj7 des2:9 |
+		ges2:maj7 f2:13.9- | \myEndLine
+		bes2:9 e2:13 |
+		ees2:6.9 ees2:m7/aes |
+		d2:m7 c2:m7 |
+	} \alternative {
+		{
+			f1:7.9+.5+ | \myEndLineVoltaNotLast
+		}
+		{
+			f2:9 bes2:6.9 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a1:m7 |
+	ees2:m7 aes2:13 |
+	g4:13 aes4:13 g2:13 |
+	g1:7.9-.5+ | \myEndLine
+	g1:m7 |
+	des2:m7 ges2:13 |
+	f4:13 ges4:13 f2:13 |
+	f1:13.9- | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes2:6.9 g2:7.5+ |
+	c2:m9 f2:13.9- |
+	bes2:maj7 des2:9 |
+	ges2:maj7 f2:7.9-.5+ | \myEndLine
+	b2:m7 e2:9 |
+	ees2:6.9 ees2:m7/aes |
+	d2:m7 g4:7.9+.5+ c4:m7 |
+	f2:9 bes2:6.9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 2 = 100
+	\time 2/2
+	\key bes \major
+
+	\repeat volta 2 {
+		f'8 g'8 bes'8 g'8 fis'8 f'8 d'8 b8 |
+		e'8 d'8 c'8 a8 des'8 c'8 bes8 a8 |
+		a8 bes8 a8 bes8 ees'8 d'8 f'8 ees'8 |
+		des'8 ees'8 f'8 des'8 c'8 d'8 e'8 c'8 |
+		d'8 f'8 ees'8 c'8 des'8 ees'8 d'8 b8 |
+		g8 c'8 bes8 g8 aes8 bes8 c'8 bes8 |
+		a8 gis8 a8 c'8 r4 c'4 ~ |
+	} \alternative {
+		{
+			c'8 d'8 fis'8 g'8 gis'4 r4 |
+		}
+		{
+			c'8 d'8 fis'8 gis'8 a'4 r4 |
+		}
+	}
+
+	\grace { d'8 } e'8 d'8 e'8 d'8 e'8 g'8 e'8 d'8 |
+	des'8 ees'8 des'8 ees'8 f'8 g'8 c'8 ees'8 |
+	b4. c'8 b2 ~ |
+	b8 d'8 e'8 g'8 aes'8 g'8 r4 |
+	r8 d'8 ees'8 d'8 f'8 ees'8 d'8 bes8 |
+	ces'8 des'8 ees'8 des'8 ees'8 des'8 ces'8 bes8 |
+	a4. bes8 a2 ~ |
+	a8 c'8 d'8 f'8 ges'8 f'8 r4 |
+
+	f'8 g'8 bes'8 g'8 fis'8 f'8 d'8 b8 |
+	e'8 d'8 c'8 a8 des'8 c'8 bes8 a8 |
+	a8 bes8 a8 bes8 ees'8 d'8 f'8 ees'8 |
+	des'8 ees'8 f'8 des'8 c'8 d'8 e'8 c'8 |
+	b8 cis'8 d'8 e'8 dis'8 e'8 fis'8 g'8 |
+	g8 c'8 bes8 g8 aes8 bes8 c'8 bes8 |
+	a8 gis8 a8 c'8 r4 c'4 ~ |
+	c'8 d'8 e'8 g'8 a'4 r4 |
+}
+{% endif %}

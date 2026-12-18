@@ -1,0 +1,79 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Contemplation"
+style = "Jazz"
+composer = "McCoy Tyner"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "48669978-047a-4ae9-b4ff-9d6201180c8d"
+location = "rbk1:app3"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book appendix page: real_books_archive.gi/The Real Book of Jazz Volume I.pdf, PDF page 500, printed appendix page 3.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 15: the last eighth note B4 has no natural sign in the scan (reads Bb4 from the 3-flat key signature); check whether B natural was intended over G7(alt).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c2.:m | s2. | s2. | s2. | \myEndLine
+		s2. | s2. | s2. | s2. | \myEndLine
+		aes2.:maj7 | s2. | s2. | s2. | \myEndLine
+		g2.:7.5+.9+ | s2. | s2. | s2. | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 132
+	\time 3/4
+	\key c \minor
+
+	\repeat volta 2 {
+		r4 c''4 ( d''8 ees''8 ) |
+		ees''2 ( d''8 c''8 ) |
+		g'2. ~ |
+		g'2. |
+		r4 c''4 ( d''8 ees''8 ) |
+		ees''2 ( d''8 c''8 ) |
+		g'4 ( aes'2 ~ ) |
+		aes'2. |
+		r4 c''4 ( d''8 ees''8 ) |
+		ees''2 ( d''8 c''8 ) |
+		bes'2. ~ |
+		bes'2. |
+		r4 c''4 ( d''8 ees''8 ) |
+		ees''2 ( d''8 c''8 ) |
+		d''2 ( c''8 bes'8 ) |
+		g'2. |
+	}
+}
+{% endif %}

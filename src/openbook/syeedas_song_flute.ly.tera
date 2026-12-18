@@ -1,0 +1,126 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Syeeda's Song Flute"
+style = "Jazz"
+composer = "John Coltrane"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "703a694b-dcf1-4689-aab7-6d55639de1ee"
+location = "rbk2:354"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol. 2 pages: real_books_archive.gi/realbk2.pdf, PDF pages 361-362, printed pages 354-355 (cross-checked low ledger-line notes against Real Book Vol 2 in Bb.pdf, PDF pages 360-361).
+	- form as printed: 8-bar "(PIANO BASS INTRO)" in bass clef (no chords), 8-bar A, 8-bar B, 16-bar C (8-bar A variant plus 8-bar tag). Page 355 also prints a separate 32-bar "(SOLO CHANGES:)" chord chart below the head, omitted here.
+	- no tempo is printed on the page; tempo is an editorial suggestion.
+	- A bar 8 prints "(F#)" in parentheses; encoded as F#.
+	- C bar 9 prints chord G on page 355 (where the parallel bar in C bar 13? no, C bar 9 had E on page 354 and C bar 13 has G on page 355; Bb book has A = sounding G).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro: half rests on beats 3-4 are written literally as printed.
+	- C bar 16: the second half of the bar after the tied half note D4 is empty on the scan (written as a half rest).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g1 | aes1 | g1 | f1 | \myEndLine
+	g1 | aes1 | g1 | fis1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g2:m aes2 | s1 | g2:m aes2 | s1 | \myEndLine
+	g2:m aes2 | s1 | g2:m d4.:7 g8:m6 | a2:m aes2 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1 | aes1 | g1 | f1 | \myEndLine
+	g1 | aes1 | g1 | fis1 | \myEndLine
+	e1 | b2 e2 | d1 | a2 d2 | \myEndLine
+	g1 | b2 e2 | fis1 | cis2 fis2 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\clef bass
+	r4 r8 d8 r2 |
+	r4 r8 ees8 r2 |
+	r4 r8 d8 r2 |
+	r4 r8 e8 r2 |
+	r4 r8 d8 r2 |
+	r4 r8 ees8 r2 |
+	r4 r8 d8 r2 |
+	r4 r8 d8 r2 |
+
+	\clef treble
+	b4 b4 b4 b8 g8 |
+	c'4 c'4 c'8 e'8 d'8 c'8 |
+	b4 b4 b4 b8 f8 |
+	a4 a4 a8 a8 b8 a8 |
+	b4 b4 b4 b8 g8 |
+	c'4 c'4 c'8 e'8 d'8 c'8 |
+	b4 r4 r4 g16 a16 b16 g16 |
+	bes4 r4 r4 a8 d'8 ~ |
+
+	d'1 ~ |
+	d'2 e'4 f'8 g'8 ~ |
+	g'1 ~ |
+	g'2 e'4 f'8 g'8 ~ |
+	g'1 ~ |
+	g'2 bes'8 r8 c''8 bes'8 ~ |
+	bes'2 a'4. d''8 |
+	r4 r8 g8 r8 ges8 r4 |
+
+	b4 b4 b4 b8 g8 |
+	c'4 c'4 c'8 e'8 d'8 c'8 |
+	b4 b4 b4 b8 f8 |
+	a4 a4 a8 a8 b8 a8 |
+	b4 b4 b4 b8 g8 |
+	c'4 c'4 c'8 e'8 d'8 c'8 |
+	b4 r4 r4 g16 a16 b16 g16 |
+	fis4 r4 r4 fis16 gis16 a16 fis16 |
+	gis1 ~ |
+	gis2 r8 gis8 c'8 a8 |
+	d'1 ~ |
+	d'2 r4 fis16 gis16 a16 fis16 |
+	gis1 ~ |
+	gis2 r8 gis8 c'8 a8 |
+	d'1 ~ |
+	d'2 r2 |
+}
+{% endif %}

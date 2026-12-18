@@ -1,0 +1,120 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Samba Du Bois"
+style = "Jazz"
+composer = "Phil Woods"
+piece = "Med-Up Latin or Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "afa717a2-b9e7-4df6-b1a4-e9f71c8b0d4d"
+location = "rbk2:311"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 318, printed page 311.
+	- form as printed: repeated 8-bar A, 8-bar B, 8-bar A', and 6-bar coda/tag (End).
+	- no tempo is printed on the page ("Med-Up Latin or Swing"); tempo is an editorial practice suggestion.
+	- parenthesized chord "(F7)" in B bars 3 and 5 is written as a standard chord.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bar 6: the dotted-quarter/eighth rhythm on Bb4-Ab4-F4-Eb4 is slightly ambiguous in the scan (written as dotted quarter Bb4, eighth Ab4, dotted quarter F4, eighth Eb4).
+	- End bar 1: the rhythm of beat 4 (D5) is written as dotted quarter to complete the 4/4 bar.
+	- End bars 3-6 (Amaj7 | Gmaj7 | Amaj7 | Gmaj7): the three diagonal tremolo/glissando slashes between the half notes B3 and D4 are omitted in the notation.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:m7 | aes1:maj7 | bes1:m7 | aes1:maj7 | \myEndLine
+		ees1:m7 | aes1:7 | e1:m7 | a1:7sus4 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c2:m7 f2:7 | bes1:maj7 | c2:m7 f2:7 | bes1:maj7 | \myEndLine
+	ees1:m7 | aes1:7 | d1:m7/g | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes1:m7 | aes1:maj7 | bes1:m7 | aes1:maj7 | \myEndLine
+	ees1:m7 | aes1:7 | e2:m7 a2:7 | f2:m7 bes2:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	d2:m7 g2:7 | s1 | a1:maj7 | g1:maj7 | \myEndLine
+	a1:maj7 | g1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med-Up Latin or Swing" 4 = 160
+	\time 4/4
+	\key aes \major
+
+	\repeat volta 2 {
+		f'4. aes'8 bes'4 aes'8 f'8 ~ |
+		f'1 |
+		r4 f'8 g'8 aes'8 bes'8 aes'8 bes'8 |
+		f'4 ees'8 aes8 ( bes2 ) |
+
+		ees'4. ges'8 aes'4 ges'8 ees'8 ~ |
+		ees'4 c'8 aes8 ~ aes4 r8 g'8 ~ |
+		g'1 ~ |
+		g'1 |
+	}
+
+	c''4. a'8 bes'4. c''8 ~ |
+	c''1 |
+	r4 a'8 bes'8 c''8 des''8 c''8 des''8 |
+	a'4 g'8 f'8 ~ f'2 |
+
+	c''4. bes'8 des''4. bes'8 ~ |
+	bes'4. aes'8 f'4. ees'8 ~ |
+	ees'1 ~ |
+	ees'1 |
+
+	f'4. aes'8 bes'4 aes'8 f'8 ~ |
+	f'1 |
+	r4 f'8 g'8 aes'8 bes'8 aes'8 bes'8 |
+	f'4 ees'8 aes8 ( bes2 ) |
+
+	ees'4. ges'8 aes'4 ges'8 ees'8 ~ |
+	ees'4 c'8 aes8 ~ aes4 r8 g'8 ~ |
+	g'1 |
+	aes'1 |
+
+	a'4. a'8 b'8 d''4. ( |
+	c''4 ) a'8 g'8 g'4 e'8 d'8 ( |
+	b2 d'2 ) |
+	b2 d'2 |
+
+	b2 d'2 |
+	b2 d'2 |
+}
+{% endif %}

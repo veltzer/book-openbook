@@ -1,0 +1,126 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Flim Flam"
+style = "Jazz"
+composer = "Mike Wofford"
+piece = "Med. Up Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f67df399-6e19-4781-9dc0-9cc668879a22"
+location = "rbk2:99"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 106, printed page 99 (also cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 105).
+	- form as printed: 4-bar repeated Intro (slashes in scan, written as rests in voice), followed by 24-bar repeated A in 3/4.
+	- tempo is an editorial practice suggestion; the page marks "(Med. Up Jazz Waltz)" and credits Bud Shank - "Bud Shank's Sunshine Express".
+	- A bar 8 (Db7) has two quarter rests and a wavy glissando into bar 9 in the scan; written here as a whole-bar rest.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 5 and bar 21 (G13): the first eighth note has a flat and sits near the second space/third line (read as bes'8; aes'8 is also possible in bar 5).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		g2.:13 |
+		aes2.:13 |
+		g2.:13 |
+		fis2.:13 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g2.:13 |
+		aes2.:13 |
+		g2.:13 |
+		aes2.:13 | \myEndLine
+		g2.:13 |
+		aes2.:13 |
+		g2.:13 |
+		des2.:7 | \myEndLine
+		g2.:m7/c |
+		f2.:m7/bes |
+		e2.:m7/a |
+		ees2.:m7/aes | \myEndLine
+		g2.:13 |
+		aes2.:13 |
+		g2.:13 |
+		f2.:13 | \myEndLine
+		e2.:7.9+ |
+		s2. |
+		ees2.:7 |
+		d2.:7.9+ | \myEndLine
+		g2.:13 |
+		aes2.:13 |
+		g2.:13 |
+		fis2.:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Up Jazz Waltz" 4 = 152
+	\time 3/4
+	\key c \major
+
+	\repeat volta 2 {
+		r2. |
+		r2. |
+		r2. |
+		r2. |
+	}
+
+	\repeat volta 2 {
+		f'8 d''8 ~ d''2 ~ |
+		d''2. ~ |
+		d''2. |
+		f'8 d''8 ~ d''2 |
+		bes'8 f'8 ~ f'2 ~ |
+		f'2. ~ |
+		f'2. |
+		r2. |
+		d''2. ~ |
+		d''2. |
+		cis''2. |
+		c''2. |
+		a'8 f'8 ~ f'2 ~ |
+		f'2. ~ |
+		f'2. ~ |
+		f'2. |
+		r4 b'8 e''8 ~ e''4 ~ |
+		e''2. |
+		\times 2/3 { ees''8 d''8 des''8 } c''2 ~ |
+		c''2. |
+		bes'8 f'8 ~ f'2 ~ |
+		f'2. ~ |
+		f'2. ~ |
+		f'2. |
+	}
+}
+{% endif %}

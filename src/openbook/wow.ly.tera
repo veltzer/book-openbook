@@ -1,0 +1,113 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Wow"
+style = "Jazz"
+composer = "Lennie Tristano"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8be39e58-bb9e-4bc8-9bbe-848bd42b6854"
+location = "rbk2:397"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 404, printed page 397.
+	- form as printed: 32-bar AABA form (A: 8 bars, A': 8 bars, B: 8 bars, A'': 8 bars).
+	- key signature of one flat (F), 4/4 meter, and editorial tempo.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A/A'' bar 4 (Ami7 AbMaj7): verify exact pitches of the descending eighth-note line.
+	- A' bar 9 (Gmi11): check rhythm of the opening Eb5 (written as half note to match 4/4 meter).
+	- B bars 18-23 (F7 through C7#11): verify exact 16th-note runs.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:m11 | c1:7 | f2:6 g2:m7 | a2:m7 aes2:maj7 | \myEndLine
+	g1:maj7 | ges1:m7 | f1:maj7 | fis1:dim7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g1:m11 | c1:7 | f2:6 g2:m7 | a2:m7 aes2:maj7 | \myEndLine
+	g1:maj7 | ges1:m7 | f1:maj7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:m7 | f1:7 | bes1:maj7 | s1 | \myEndLine
+	g1:7.11+ | s1 | c1:7.11+ | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g1:m11 | c1:7 | f2:6 g2:m7 | a2:m7 aes2:maj7 | \myEndLine
+	g1:maj7 | ges1:m7 | f1:maj7 | fis1:dim7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 180
+	\time 4/4
+	\key f \major
+
+	c'8 d'8 \tuplet 3/2 { r8 d'8 e'8 } f'4 g'8 c'8 ~ |
+	c'8 d'8 e'8 f'8 \tuplet 3/2 { g'8 a'8 bes'8 } b'4 |
+	c''8 f'8 g'8 d'8 ~ d'2 ~ |
+	d'8 e'8 g'8 a'8 c''8 bes'8 a'8 des''8 |
+	b'8 a'8 g'8 fis'8 g'8 a'8 bes'8 c''8 |
+	a'8 aes'8 ges'8 f'8 e'8 f'8 g'8 a'8 |
+	aes'8 g'8 f'8 e'8 \tuplet 3/2 { d'8 e'8 f'8 } \tuplet 3/2 { g'8 a'8 bes'8 } |
+	c''8 a'8 ges'8 f'8 \tuplet 3/2 { g'8 a'8 bes'8 } \tuplet 3/2 { c''8 d''8 e''8 } |
+
+	ees''2 d''8 c''8 bes'4 |
+	r4 c''8 d''8 e''8 f''8 e''4 ~ |
+	e''4 d''2. ~ |
+	d''8 ees''8 d''8 c''8 d''8 ees''8 c''8 d''8 ~ |
+	d''2 cis''8 b'8 ais'8 b'8 |
+	a'8 aes'8 ges'8 f'8 \tuplet 3/2 { g'8 a'8 b'8 } \tuplet 3/2 { c''8 des''8 ees''8 } |
+	d''4 c''8 a'8 b2 |
+	r1 |
+
+	g'16 a'16 bes'16 c''16 d''8 ees''8 c''16 d''16 ees''16 f''16 g''8 a''8 |
+	g''8 fis'8 gis'16 a'16 b'16 c''16 e''8 c''8 ees''8 c''8 |
+	ees''16 d''16 c''16 bes'16 a'16 g'16 f'16 ees'16 d'16 ees'16 f'16 g'16 a'16 bes'16 c''16 d''16 |
+	g'16 a'16 bes'16 c''16 d''16 ees''16 f''16 g''16 f''4 r4 |
+	f'16 g'16 a'16 b'16 c''16 b'16 a'16 g'16 f'16 e'16 d'16 c'16 d'16 e'16 f'16 g'16 |
+	gis'16 a'16 b'16 c''16 d''16 e''16 f''16 g''16 g''16 f''16 e''16 d''16 c''16 b'16 a'16 g'16 |
+	fis'16 g'16 a'16 b'16 c''16 d''16 e''16 f''16 d''8 ees''8 d''16 e''16 f''16 g''16 |
+	bes''4 r4 r2 |
+
+	c'8 d'8 \tuplet 3/2 { r8 d'8 e'8 } f'4 g'8 c'8 ~ |
+	c'8 d'8 e'8 f'8 \tuplet 3/2 { g'8 a'8 bes'8 } b'4 |
+	c''8 f'8 g'8 d'8 ~ d'2 ~ |
+	d'8 e'8 g'8 a'8 c''8 bes'8 a'8 des''8 |
+	b'8 a'8 g'8 fis'8 g'8 a'8 bes'8 c''8 |
+	a'8 aes'8 ges'8 f'8 e'8 f'8 g'8 a'8 |
+	aes'8 g'8 f'8 e'8 \tuplet 3/2 { d'8 e'8 f'8 } \tuplet 3/2 { g'8 a'8 bes'8 } |
+	c''8 a'8 ges'8 f'8 \tuplet 3/2 { g'8 a'8 bes'8 } \tuplet 3/2 { c''8 d''8 e''8 } |
+}
+{% endif %}

@@ -1,0 +1,103 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Serene"
+style = "Jazz"
+composer = "Eric Dolphy"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2cf922ba-9d6f-4f63-89b0-0e934a61f93f"
+location = "rbk2:315"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 322, printed page 315 (cross-checked with Real Book Vol 2 in Bb.pdf, PDF page 321).
+	- form as printed: 3-eighth pickup into a repeated 12-bar section with 2-bar first and second endings.
+	- no tempo is printed on the page.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 2: the curved line on the dotted quarter C is omitted; the final 16ths are read as D-E natural (confirmed by Bb scan E-F#).
+	- bar 4: the scan prints a 16th-note triplet (F-G-F) followed by two 8ths (E-D) after a half note Gb, which sums to 3.5 beats; written as an 8th-note triplet here so the bar sums to 4/4.
+	- bar 7: beat 2 is read as an 8th rest followed by two low 16ths (A-B) on two ledger lines.
+	- bar 9-10: the last 8th of bar 9 has a natural sign and ties into bar 10 beat 1-2; read as D (alternatively B natural).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+		ees1:maj7 |
+		aes1:7.11+ |
+		des1:7.9- |
+		ees1:7 | \myEndLine
+		aes1:7 |
+		d1:7.5- |
+		ees1:maj7 |
+		des2:m7 ges2:7 | \myEndLine
+		f1:m7.5- |
+		bes2:7 b4:m7 e4:7 | \myEndLine
+	} \alternative {
+		{
+			aes1:7.11+ |
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			aes1:7.11+ |
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 100
+	\time 4/4
+	\key ees \major
+
+	\partial 4. bes'8 c''8 d''8 |
+	\repeat volta 2 {
+		g'2 ~ g'8 f'8 g'8. aes'16 |
+		f'8 g'8 aes'8 bes'8 c''4. d''16 e''16 |
+		d''2 c''8 d''8 c''8 bes'8 |
+		ges'2 \times 2/3 { f'8 g'8 f'8 } e'8 d'8 |
+		c'8 d'8 ees'8 ges'8 ~ ges'4. f'8 ~ |
+		f'2 ~ f'8 g'8 aes'8 bes'8 |
+		d'4 r8 a16 b16 c'8 d'8 f'8 bes'8 |
+		bes'2 ~ bes'16 aes'16 ges'16 f'16 ees'4 |
+		e'2 ~ e'8 ees'8 d'8 d'8 ~ |
+		d'2 e'8 f'8 g'8 d'8 ~ |
+	} \alternative {
+		{
+			d'1 ~ |
+			d'2 r8 bes'8 c''8 d''8 |
+		}
+		{
+			d'1 ~ |
+			d'1 |
+		}
+	}
+}
+{% endif %}

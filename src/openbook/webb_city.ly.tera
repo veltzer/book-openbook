@@ -1,0 +1,112 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Webb City"
+style = "Jazz"
+composer = "Bud Powell"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4f7b4dc1-d998-4470-b6c7-657832f9b48a"
+location = "rbk2:414"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 421, printed page 414.
+	- form as printed: 32-bar AABA written out (16-bar AA', 8-bar B, 8-bar A''). Note that the scan has a forward repeat sign at bar 1 with no matching closing repeat sign; written out as printed.
+	- key signature of two flats (Bb), 4/4 meter, and editorial tempo.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Pickup: verify exact pitches of the triplet (read as Gb, A, Bb).
+	- A1/A2/A3 bar 6 (Eb7 Eb-6): check the middle pitches of the descending eighth-note line (read as Gb, F, Eb, Fb, Eb, Db, C).
+	- A2 bar 8 and A3 bar 8: check whether the single eighth note after the rest is Db or D.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4. s4. |
+
+	\myMark "A"
+	\startPart
+	bes2:6 b2:dim7 | c2:m7 cis2:dim7 | d2:m7 g2:7 | c2:m7 f2:7 | \myEndLine
+	bes2:7 bes2:7.9+ | ees2:7 ees2:m6 | bes4:6 g4:7 c4:m7 f4:7 | s1 | \myEndLine
+	bes2:6 b2:dim7 | c2:m7 cis2:dim7 | d2:m7 g2:7 | c2:m7 f2:7 | \myEndLine
+	bes2:7 bes2:7.9+ | ees2:7 ees2:m6 | bes1:6 | bes1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1:7 | s1 | bes1:7 | g1:7.5+ | \myEndLine
+	c1:7.11+ | s1 | f1:7.9-.5+ | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes2:6 b2:dim7 | c2:m7 cis2:dim7 | d2:m7 g2:7 | c2:m7 f2:7 | \myEndLine
+	bes2:7 bes2:7.9+ | ees2:7 ees2:m6 | bes4:6 g4:7 c4:m7 f4:7 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 180
+	\time 4/4
+	\key bes \major
+
+	\partial 4. f'8 \tuplet 3/2 { ges'8 a'8 bes'8 } |
+	cis''4. d''8 r4 r8 f''8 |
+	r8 ees''8 d''8 des''8 d''8 ees''8 d''4 |
+	f''4. fis''8 r4 r8 g''8 |
+	r8 g''8 r8 aes''8 r8 g''8 a''8 f''8 |
+	ges''8 r8 ges''8 r8 r4 r8 f''8 |
+	r8 ges''8 f''8 ees''8 fes''8 ees''8 des''8 c''8 |
+	d''4. ees''8 f''4. d''8 |
+	d''8 des''8 r4 r8 f'8 \tuplet 3/2 { ges'8 a'8 bes'8 } |
+
+	cis''4. d''8 r4 r8 f''8 |
+	r8 ees''8 d''8 des''8 d''8 ees''8 d''4 |
+	f''4. fis''8 r4 r8 g''8 |
+	r8 g''8 r8 aes''8 r8 g''8 a''8 f''8 |
+	ges''8 r8 ges''8 r8 r4 r8 f''8 |
+	r8 ges''8 f''8 ees''8 fes''8 ees''8 des''8 c''8 |
+	d''4. ees''8 f''2 |
+	r8 des''8 r4 r2 |
+
+	r8 a'8 \tuplet 3/2 { gis'8 a'8 bes'8 } c''8 d''8 c''8 bes'8 |
+	c''8 d''8 des''8 c''8 ges''8 f''8 r4 |
+	r8 ees''8 d''2 f''4 ~ |
+	f''8 f''8 ees''8 d''8 ees''8 des''8 r8 fis''8 |
+	g''4 g''8 fis''8 g''8 d''8 b'8 gis'8 |
+	c''4 bes'8 fis'8 r2 |
+	aes''4 g''4 f''8 c''8 a'8 f'8 |
+	f'4 r4 r8 f'8 \tuplet 3/2 { ges'8 a'8 bes'8 } |
+
+	cis''4. d''8 r4 r8 f''8 |
+	r8 ees''8 d''8 des''8 d''8 ees''8 d''4 |
+	f''4. fis''8 r4 r8 g''8 |
+	r8 g''8 r8 aes''8 r8 g''8 a''8 f''8 |
+	ges''8 r8 ges''8 r8 r4 r8 f''8 |
+	r8 ges''8 f''8 ees''8 fes''8 ees''8 des''8 c''8 |
+	d''4. ees''8 f''4. d''8 |
+	r8 des''8 r4 r2 |
+}
+{% endif %}

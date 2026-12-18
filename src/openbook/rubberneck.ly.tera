@@ -1,0 +1,123 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Rubberneck"
+style = "Jazz"
+composer = "Frank Rosolino"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5e9283fb-1dd5-4f91-a36e-c640b0429250"
+location = "rbk2:308"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 315, printed page 308.
+	- form as printed: 32-bar AABA with 1-eighth pickup into repeated 8-bar A (first and second endings), 8-bar B, and 8-bar A.
+	- tempo is printed as half = 126.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 4 and A3 bar 4: the manuscript has only an eighth rest before the pickup A4; transcribed with a quarter rest plus eighth rest to complete the 4/4 bar.
+	- B bar 1: the manuscript has an eighth rest after D5 leaving 7/8; transcribed with a quarter rest to complete the 4/4 bar.
+	- B bar 4: the tie from C6 in bar 3 and the following sixteenth/eighth rhythm (C6-B5-G#5-A5-G5-Eb5) is slightly ambiguous in the scan.
+	- B bar 8: the manuscript has an eighth rest after G5 leaving 7/8; transcribed with a quarter rest to complete the 4/4 bar.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1:m | bes2:7 a2:7 | s1 | d2:m a2:7 | \myEndLine
+		d1:m | bes2:7 a2:7 | a1:7 |
+	} \alternative {
+		{
+			d1:m | \myEndLineVoltaNotLast
+		}
+		{
+			a2:7 d2:m | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:m7 | c1:7 | f1 | s1 | \myEndLine
+	a1:7 | d1:m | bes1:7 | a1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	d1:m | bes2:7 a2:7 | s1 | d2:m a2:7 | \myEndLine
+	d1:m | bes2:7 a2:7 | s1 | d1:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 2 = 126
+	\time 4/4
+	\key d \minor
+
+	\partial 8 a'8 |
+
+	\repeat volta 2 {
+		gis'8 a'8 d''8 f''8 g''8 a''8 a''8 g''8 |
+		f''4. a''8-> r4 r8 f''8 |
+		f''4. a''8-> r4 r8 f''8 |
+		d''8 a'8 f'8 a'8 r4 r8 a'8 |
+
+		gis'8 a'8 d''8 f''8 g''8 a''8 a''8 g''8 |
+		f''4. a''8-> r4 r8 f''8 |
+		g''8 f''8 g''8 f''8 d''8 a'8 d''8 d''8-> ~ |
+	} \alternative {
+		{
+			d''4 gis'8 a'8 r4 r8 a'8 |
+		}
+		{
+			d''4 gis'8 a'8 r8 e''8 f''8 e''8 |
+		}
+	}
+
+	d''8 r4. cis''8 d''8 e''8 fis''8 |
+	g''8 r8 f''8 g''8 a''8 bes''8 bes''8 c'''8 ~ |
+	c'''1 ~ |
+	c'''8 b''8 gis''8 a''8 g''8 ees''4. |
+
+	e''8 f''8 fis''8 g''8 a''8 b''8 \times 2/3 { c'''8 d'''8 c'''8 } |
+	a''8 g''8 f''8 d''8 f''8 g''8 r4 |
+	r4 d''4 e''4 f''4 |
+	bes''8 a''8 g''8 f''8 g''8 r4 a'8 |
+
+	gis'8 a'8 d''8 f''8 g''8 a''8 a''8 g''8 |
+	f''4. a''8-> r4 r8 f''8 |
+	f''4. a''8-> r4 r8 f''8 |
+	d''8 a'8 f'8 a'8 r4 r8 a'8 |
+
+	gis'8 a'8 d''8 f''8 g''8 a''8 a''8 g''8 |
+	f''4. a''8-> r4 r8 f''8 |
+	g''8 a''8 a''8 g''8 f''8 d''8 d''4-> ~ |
+	d''4 gis'8 a'8 r2 |
+}
+{% endif %}

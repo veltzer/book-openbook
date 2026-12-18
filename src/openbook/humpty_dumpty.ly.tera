@@ -1,0 +1,121 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Humpty Dumpty"
+style = "Jazz"
+composer = "Chick Corea"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "29a4f0ba-6a0b-4094-9e05-2786f191eb52"
+location = "rbk2:148"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 155, printed page 148.
+	- form as printed: 8-bar A, 10-bar B (with To Coda at bar 8 and D.C. al Coda at bar 10), and 8-bar Coda.
+	- no tempo is printed on the page.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 3 (F#Maj7): verify the accidentals on the last three notes (read as Gb, F, Gb).
+	- B bar 2 (Bbmi7): verify the ascending 8th-note run (read as Bb, Db, Eb, F, G, Ab, Bb).
+	- B bar 5 (Abmi7): verify the middle notes and tie into bar 6.
+	- Coda bars 4-5 (F#7 BMaj7#11): verify the 8th-note line across the barline.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees1:maj7 |
+	d1:maj7 |
+	fis1:maj7 |
+	f1:maj7 | \myEndLine
+	a1:7.5+.9+ |
+	bes1:maj7 |
+	bes1:m7 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:m7 |
+	s1 |
+	d1:m7 |
+	b1:m7 | \myEndLine
+	aes1:m7 |
+	s1 |
+	f1:m7 |
+	aes1:m7 | \myEndLine
+	ges1:maj7 |
+	f2:m7 bes2:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	fis2:maj7 e2:maj7 |
+	s1 |
+	d2:m7 des2:m7 |
+	fis2:7 b2:maj7.11+ | \myEndLine
+	b1:maj7.11+ |
+	bes1:7.5+.9+ |
+	ees1:m7 |
+	c2:7sus4 g2/a | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 160
+	\time 4/4
+	\key c \major
+
+	r4 r8 ees''8 d''8 d''4 d''8 |
+	des''4. c''8 ( d''2 ) |
+	r2 ges''8 f''4 ges''8 |
+	e''4. c''8 ~ c''4 a'8 f'8 ~ |
+	f'1 |
+	r4 r8 g'8 a'4 c''8 des''8 ~ |
+	des''4. bes'8 des''8 c''8 bes'8 aes'8 |
+	bes'8 aes'8 g'8 aes'8 ~ aes'2 ~ |
+
+	aes'1 |
+	r8 bes8 des'8 ees'8 f'8 g'8 aes'8 bes'8 |
+	g'4. g'8 d'8 f'8 a'8 c''8 |
+	a'4. gis'8 ( a'4. ) g'8 |
+	e'8 g'8 bes'8 c''8 ~ c''8 bes'8 aes'4 ~ |
+	aes'2 ges'4 ees'8 ges'8 ( |
+	f'1 ) |
+	r8 e''8 ges''8 f''8 ees''8 des''8 bes'8 des''8 _\markup{ \bold\tiny {To Coda} } |
+	bes'1 ~ |
+	bes'1 _\markup{ \bold\tiny {D.C. al Coda} } |
+
+	bes'1 |
+	r4 r8 cis'8 dis'8 eis'8 fis'8 gis'8 |
+	bes'1 |
+	r8 ees''8 d''8 des''8 g'8 aes'8 a'8 g'8 ~ |
+	g'4 aes'8 a'8 bes'8 c''8 des''8 ees''8 |
+	f''8 ees''8 d''8 a'8 ees''8 des''8 bes'8 f'8 |
+	r8 aes'4 ges'8 f'8 bes'8 des''8 ees''8 |
+	f''2 r8 g''8 r4 |
+}
+{% endif %}

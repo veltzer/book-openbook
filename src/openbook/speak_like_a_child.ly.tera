@@ -1,0 +1,160 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Speak Like A Child"
+style = "Jazz"
+composer = "Herbie Hancock"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b16adb0b-07c6-417c-aecf-4133eae55466"
+location = "rbk2:336"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 343, printed page 336 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 342).
+	- corrected composer attribution from "Wayne Shorter" (printed on the scan) to "Herbie Hancock".
+	- form as printed: repeated 16-bar A with a 10-bar first ending and 10-bar second ending, followed by a 4-bar repeated vamp (Ami7 / E7sus).
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 3-4: a small cue figure (C4-D4-E4-G4) is printed below the main melody; omitted here.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		des1:7.9+.9- |
+		s1 |
+		aes1:7.5+ |
+		e2:7sus4 a2:m7 | \myEndLine
+		bes1:7 |
+		s1 |
+		bes1:m7 |
+		ees1:7 | \myEndLine
+		aes1:7sus4 |
+		aes1:7 |
+		g1:7.5+ |
+		s1 | \myEndLine
+		ges1:maj7.11+ |
+		s1 |
+		ges1:m7+ |
+		s1 | \myEndLine
+	} \alternative {
+		{
+			ees1:7sus4 |
+			ees1:7 |
+			ees1:m7 |
+			d1:7.9+ | \myEndLine
+			g2:m7 c2:7 |
+			f2:maj7 bes2:7 |
+			a1:m7 |
+			e1:7sus4 | \myEndLine
+			a1:m7 |
+			e1:7sus4 | \myEndLineVoltaNotLast
+		}
+		{
+			f1:maj7.5+ |
+			s1 |
+			fis1:maj7.11+/f |
+			s1 | \myEndLine
+			c2:maj7/cis bes2:maj7/c |
+			c2:maj7/b bes2:m7 |
+			a1:m7 |
+			e1:7sus4 | \myEndLine
+			a1:m7 |
+			e1:7sus4 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		a1:m7 |
+		e1:7sus4 |
+		a1:m7 |
+		e1:7sus4 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 132
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		b'1 |
+		e'2 c''2 |
+		e'1 ~ |
+		e'2. r4 |
+		g'1 ~ |
+		g'2 f'4 ees'4 |
+		f'1 |
+		aes'1 |
+		g'1 ~ |
+		g'1 ~ |
+		g'2 r2 |
+		r1 |
+		c''1 ~ |
+		c''2 bes'4 aes'4 |
+		a'4. ges'8 f'2 ~ |
+		f'1 |
+	} \alternative {
+		{
+			c''1 ~ |
+			c''2 bes'4 aes'4 |
+			a'4. ges'8 f'2 ~ |
+			f'1 |
+			f'2. e'4 |
+			f'2 g'2 |
+			c'4. a8 ~ a2 ~ |
+			a1 ~ |
+			a1 |
+			r1 |
+		}
+		{
+			c''1 ~ |
+			c''2 bes'4 aes'4 |
+			a'4. ges'8 f'2 ~ |
+			f'1 |
+			e'2 f'2 |
+			e'2 f'2 |
+			c'4. a8 ~ a2 ~ |
+			a1 ~ |
+			a1 ~ |
+			a2. r4 |
+		}
+	}
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	}
+}
+{% endif %}

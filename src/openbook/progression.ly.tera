@@ -1,0 +1,143 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Progression"
+style = "Jazz"
+composer = "Lee Konitz"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c745f664-171d-47ce-a384-3692ce048c4c"
+location = "rbk2:299"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 306, printed page 299.
+	- form as printed: 32 bars (AABA, 8+8+8+8) with a quarter-note pickup.
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 3 (Db+7): check exact high ledger-line pitches on beat 2 (read as B5 C6).
+	- A bar 6-7 and D bar 6-7: check exact high ledger-line pitches (read around Ab5-Db6).
+	- B bar 1-2: check exact pitches of the ascending dyads.
+	- B bar 7-8 (Gb69 Fb69 Ab9): check exact pitches and rhythms on the ledger lines.
+	- C bar 1-2 (Bbm7 Eb7): check exact pitches on beats 2-3 of bar 2.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	f2 g2:m |
+	ges2 aes2:m |
+	des2:7.5+ d4:7 des4:7 |
+	s1 | \myEndLine
+	ges1 |
+	c1:7 |
+	f1 |
+	c1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1 |
+	ges2. des4:7 |
+	ces1:7 |
+	a2:7 aes4:7 g4:7 | \myEndLine
+	ges1 |
+	c1:7 |
+	ges2:6.9 fes2:6.9 |
+	aes1:9 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes1:m7 |
+	ees1:7 |
+	f1:maj7.11+ |
+	a1:7 | \myEndLine
+	d1:m |
+	s1 |
+	g1:m7 |
+	c1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	f2 g2:m |
+	ges2 aes2:m |
+	des1:7.5+ |
+	d2:7 des2:7 | \myEndLine
+	ges1 |
+	c1:7 |
+	f1 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 160
+	\time 4/4
+	\key f \major
+
+	\partial 4 a'8 c'' |
+
+	d''8 f'' e'' d'' \times 2/3 { g''4 e'' d'' } |
+	bes''4 r aes''8 bes''4 b'8 |
+	bes'4 b''8 c''' a''4. r8 |
+	\times 2/3 { a''4 bes'' ees'' } a''8 g'' d''4 |
+	bes'8 ces'' bes' c'' c'''4 r |
+	\times 2/3 { c''4 d'' ees'' } f''8 e'' des'''4 |
+	r4 des''' c'''8 c''' c'''4 |
+	d''8 c'' b' a' g' f' e' d' |
+
+	r2 <c' f'>16 <d' g'> <f' a'>8 <g' bes'>8 <a' c''>8 |
+	<bes' d''>8 <ces'' ees''> <d'' f''> <f'' a''> c'''4 r8 des''' ~ |
+	des'''4 ces'''2 des'''4 |
+	d''4 a'' ees''8 aes'' f''4 |
+	bes'8 des''4. ees''8 f'' ees'' des'' |
+	b''8 c''' b'' c''' a''4 r |
+	\times 2/3 { r4 ees'' ges'' } bes''4 aes' |
+	dis''4 b'' \times 2/3 { des'''4 c''' b'' } |
+
+	bes''4 c'''8 r des'''4 des''' |
+	bes''4 f''8 ( ees'' ) f''4 b'' |
+	b''4 c''' \times 2/3 { g''4 cis'' a' ~ } |
+	a'4 r r2 |
+	r2 cis''8 d'' f'' a'' |
+	b''8 a'' b'' g'' g'' f'' e'' d'' |
+	ees''8 cis'' d'' e'' f'' g'' a'' b'' |
+	c'''8 b'' a''4 r f'8 g' |
+
+	a'8 c'' a' c'' \times 2/3 { d''4 c'' a' } |
+	bes''4 r aes''8 bes''4 bes'8 |
+	c''4 b''8 a''4. r4 |
+	\times 2/3 { a''4 bes'' ees'' } a''8 g'' d''4 |
+	bes'8 ces'' bes' c'' c'''4 r |
+	\times 2/3 { c''4 d'' ees'' } f''8 ( e'' ) des'''4 |
+	r4 des''' c'''8 a'' c'''4 |
+	d''4 <a' e''>8 <b' f''> <b' f''> <c'' g''> <gis' d''>4 |
+}
+{% endif %}

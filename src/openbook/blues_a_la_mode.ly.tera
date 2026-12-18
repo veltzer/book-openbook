@@ -1,0 +1,81 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Blues A La Mode"
+style = "Jazz"
+composer = "McCoy Tyner"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "02560181-f6f1-411a-af60-7009adcec9f0"
+location = "rbk2:32"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 39, printed page 32, cross-checked against Real Book Vol 2 in Bb.pdf (PDF page 40, printed page 32).
+	- form: 2-beat pickup into a repeated 12-bar blues in Bb (4/4).
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord and tie against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 12: the turnaround pickup (f'8 bes'8 c''8) is printed in parentheses.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2 s2 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:7 | ees1:7 | bes1:7 | g2:m7 f4:m7 e4:m7.5- | \myEndLine
+		ees1:7 | aes1:7 | bes1:7 | c2:m7 f4:m7 g4:7 | \myEndLine
+		des2:m7 ges2:7 | ges2:m7 b4:7 bes4:7 | g2:7 ges2:7 | f2:7 bes2 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\partial 2 r8 f'8 bes'8 c''8 ~ |
+
+	\repeat volta 2 {
+		c''2 c''8 bes'8 des''8 f''8 ~ |
+		f''2 f''8 g'8 bes'8 c''8 ~ |
+		c''2 c''8 bes'8 des''8 f''8 ~ |
+		f''4 ees''8 c''8 r8 g'8 a'8 bes'8 ~ |
+
+		bes'2 bes'8 c''8 des''8 f''8 ~ |
+		f''2 f''8 f'8 aes'8 bes'8 ~ |
+		bes'2 bes'8 c''8 des''8 f''8 ~ |
+		f''4 ees''8 c''8 r8 f'8 ges'8 g'8 ~ |
+
+		g'2 ges'8 g'8 a'8 b'8 ~ |
+		b'2 b'8 f'8 aes'8 bes'8 |
+		r8 c''8 bes'8 c''8 r8 c''8 bes'8 c''8 |
+		r8 c''8 bes'8 c''8 r8 \parenthesize f'8 \parenthesize bes'8 \parenthesize c''8 ~ |
+	}
+}
+{% endif %}

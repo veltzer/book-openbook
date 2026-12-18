@@ -1,0 +1,95 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Weekend Blues"
+style = "Jazz"
+composer = "Ed Kaiser"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2418e7a9-1e55-4cc3-99a6-ab0e4d015d8b"
+location = "rbk2:389"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 396, printed page 389 (using Real Book Vol 2 in Bb.pdf, PDF page 397, to verify unclear rhythms and accidentals).
+	- form as printed: 24-bar tune (16-bar A + 8-bar A') with a 1-beat pickup.
+	- key signature of four flats (F minor), 4/4 meter, and editorial tempo.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Bar 2 and bar 18 (Ab Dø7): check exact rhythm of the first four notes before the dotted half Ab.
+	- Bar 15 (Gø7 Fmi): check exact pitches and rhythm (read as Bb, A, G#, F., G, F).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	f2:m aes2:aug | aes2 d2:m7.5- | des2:7 c2:7 | a2:m7 d2:7 | \myEndLine
+	g2:m7 a2:m7 | g2:m7.5- f2:m | des2:7 c2:7.5+ | f2:m f2:7 | \myEndLine
+	bes2:m c2:7 | a2:m7 d2:7 | g2:m7 c2:7.5+ | f2:maj7 f2:7 | \myEndLine
+	bes2:m7 bes2:dim7 | a2:m7 d2:7 | g2:m7.5- f2:m | c2:7 c2:7.5+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f2:m aes2:aug | aes2 d2:m7.5- | des2:7 c2:7 | a2:m7 d2:7 | \myEndLine
+	g2:m7 a2:m7 | g2:m7.5- f2:m | bes2:m7 c2:7 | f1:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key f \minor
+
+	\partial 4 f'8 g'8 |
+	aes'4. b'8 des''4. c''8 |
+	b'16 c''16 c''16 bes'16 aes'2. ~ |
+	aes'8 bes'8 c''8 bes'8 f'4 f''4 ~ |
+	f''2 r8. e'16 f'8 a'8 |
+	c''8 b'8 c''8 bes'8 a'8 g'8 g'4 |
+	bes'8 a'8 bes'8 g'8 fis'8 g'8 f'4 |
+	c''8 b'8 c''16 b'16 aes'8 g'2 |
+	f'2. g'8 a'8 |
+	bes'4. c''8 des''8 c''4. |
+	\tuplet 3/2 { e'8 fis'8 g'8 } a'8 g'8 fis'8 e'8 r8 d'8 |
+	f'8 fis'8 g'8 a'8 bes'4. g'8 ~ |
+	g'2. f'8 g'8 |
+	aes'8 bes'8 \tuplet 3/2 { c''8 bes'8 aes'8 } g'4. fis'8 |
+	g'8 gis'8 a'8 b'8 c''8 a'8 b'8 g'8 |
+	bes'8 a'8 gis'8 f'4. g'8 f'8 ~ |
+	f'2 r4 r16 f'16 g'8 |
+
+	aes'4. b'8 des''4. c''8 |
+	b'16 c''16 c''16 bes'16 aes'2. ~ |
+	aes'8 bes'8 c''8 bes'8 f'4 f''4 ~ |
+	f''2 r8. e'16 f'8 a'8 |
+	c''8 b'8 c''8 bes'8 a'8 g'8 g'4 |
+	bes'8 a'8 bes'8 g'8 fis'8 g'8 f'4 |
+	f'8 g'8 aes'8 bes'8 c''4. f''8 ~ |
+	f''2. r4 |
+}
+{% endif %}

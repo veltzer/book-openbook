@@ -1,0 +1,135 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Jorgie's"
+style = "Jazz"
+composer = "Donald Byrd"
+piece = "Med. Slow Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ff432651-5738-4743-a0e3-97b594b54469"
+location = "rbk2:186"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol. 2 page: real_books_archive.gi/realbk2.pdf, PDF page 193, printed page 186 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 192).
+	- form as printed: 32-bar ABAC (four 8-bar sections).
+	- no metronome marking is printed on the page; marked "(Med. Slow Swing)".
+	- "(F7)" in B bar 4 is parenthesized in the scan.
+	TODO:
+	- proofread every note, rhythm, chord and form against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:m7/bes |
+	s1 |
+	f1:m7/bes |
+	s1 | \myEndLine
+	f1:m7/bes |
+	s1 |
+	f2:m7/bes bes2:7 |
+	bes2:m7 ees2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	aes1:maj7 |
+	d2:m7.5- g2:7 |
+	c1:m7 |
+	f1:7 | \myEndLine
+	a1:m7.5- |
+	d1:7 |
+	g2:maj7 c2:9.11+ |
+	f2:m7 bes2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f1:m7/bes |
+	s1 |
+	f1:m7/bes |
+	s1 | \myEndLine
+	f1:m7/bes |
+	s1 |
+	f2:m7/bes bes2:7 |
+	bes2:m7 ees2:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	aes1:maj7 |
+	d2:m7.5- g2:7 |
+	c1:m7 |
+	a2:m7.5- d2:7 | \myEndLine
+	g2:m7 ges2:7 |
+	f2:m7 bes2:7 |
+	ees1:maj7 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Slow Swing" 4 = 100
+	\time 4/4
+	\key ees \major
+
+	r8 ees'4. f'4 g'4 |
+	f'4 g'8 aes'8 ( g'2 ) |
+	r4 r8 g'8 f'4 g'4 |
+	f'4 g'8 aes'8 ( g'2 ) |
+	r4 r8 g'8 f'4 g'4 |
+	f'4 g'8 aes'8 g'4 bes'4 |
+	bes'4 c''4 d''4 ees''4 |
+	f''4 fis''4 g''4 aes''4 |
+
+	g''4 f''8 g''8 ~ g''2 ~ |
+	g''2. f''4 |
+	ees''4 d''8 ees''8 ~ ees''2 ~ |
+	ees''2. d''4 |
+	ees''4 d''8 ees''8 ~ ees''2 ~ |
+	ees''2. d''8 c''8 |
+	b'8 a'8 b'8 fis'8 g'8 a'8 g'8 a'8 |
+	bes'8 aes'8 bes'8 f'8 ( g'2 ) |
+
+	r8 ees'4. f'4 g'4 |
+	f'4 g'8 aes'8 ( g'2 ) |
+	r4 r8 g'8 f'4 g'4 |
+	f'4 g'8 aes'8 ( g'2 ) |
+	r4 r8 g'8 f'4 g'4 |
+	f'4 g'8 aes'8 g'4 bes'4 |
+	bes'4 c''4 d''4 ees''4 |
+	f''4 fis''4 g''4 aes''4 |
+
+	g''4 f''8 g''8 ~ g''2 ~ |
+	g''2. f''4 |
+	ees''4 d''8 ees''8 ~ ees''2 ~ |
+	ees''2. d''8 c''8 |
+	bes'4. f'8 ( g'2 ~ ) |
+	g'2 aes'2 |
+	g'4 r4 r2 |
+	r1 |
+}
+{% endif %}

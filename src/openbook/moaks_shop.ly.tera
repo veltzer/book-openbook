@@ -1,0 +1,116 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Moak's Shop"
+style = "Jazz"
+composer = "Wes Montgomery"
+piece = "Up"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "785707aa-09b9-4e6d-a5be-3bdbae78d55f"
+location = "rbk2:239"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 246, printed page 239.
+	- form as printed: 32-bar AABA (repeated 8-bar A with first and second endings, 8-bar B, 8-bar A') with an eighth-note pickup.
+	- no tempo is printed on the page; "(Up)" is used as the tempo text.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bar 2 (Ebm7 Ab7): the first dotted quarter is read as fis'4. (sharp in scan, enharmonic for ges').
+	- A bar 4 (Dbm7 Gb7) and parallel A' bar 4: the last two eighths are read as e''8 f''8.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+		aes1:maj7 | bes2:m7 ees2:7 | c1:m7 | des2:m7 ges2:7 | \myEndLine
+		g2:m7 f2:7 | bes2:m7 ees2:7.9- | aes1 |
+	} \alternative {
+		{
+			bes2:m7 ees2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			aes2:maj7 aes2:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	des1:maj7 | ees2:m7 aes2:7 | des1:maj7 | c2:m7 f2 | \myEndLine
+	f2:7.9- bes2:m | f1:7 | bes1:7 | ees1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	aes1:maj7 | bes2:m7 ees2:7 | c1:m7 | des2:m7 ges2:7 | \myEndLine
+	g2:m7 f2:7 | bes2:m7 ees2:7.9- | aes1 | aes1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Up" 4 = 200
+	\time 4/4
+	\key aes \major
+
+	\partial 8 g'8 ~ |
+	\repeat volta 2 {
+		g'8 ees'8 f'8 g'8 aes'8 bes'8 c''8 des''8 ~ |
+		des''8 f'8 g'8 aes'8 bes'8 c''8 des''8 ees''8 ~ |
+		ees''8 g'8 aes'8 bes'8 b'8 c''8 des''8 ees''8 ~ |
+		ees''8 aes'8 bes'8 b'8 des''8 ees''8 e''8 f''8 ~ |
+		f''4. ees''8 b'8 c''4. |
+		ees''4. des''8 a'8 bes'4. |
+		c''8 des''4 bes'8 aes'4 f'4-> ~ |
+	} \alternative {
+		{
+			f'4 r4 r4. g'8 |
+		}
+		{
+			f'4\repeatTie r4 r2 |
+		}
+	}
+
+	aes'4. c''8 ~ c''4 r8 f'8 |
+	fis'4. des''8 ~ des''4 r8 f'8 |
+	g'4 aes'4 bes'4 c''4 |
+	f'4. g'8 ( aes'4 ) r4 |
+	ees'8 f'8 r4 r2 |
+	a4 c'8 c'8 r2 |
+	d'4 f'8 f'8 r2 |
+	ees'4 ges'8 aes'8 r4. g'8 ~ |
+
+	g'8 ees'8 f'8 g'8 aes'8 bes'8 c''8 des''8 ~ |
+	des''8 f'8 g'8 aes'8 bes'8 c''8 des''8 ees''8 ~ |
+	ees''8 g'8 aes'8 bes'8 b'8 c''8 des''8 ees''8 ~ |
+	ees''8 aes'8 bes'8 b'8 des''8 ees''8 e''8 f''8 ~ |
+	f''4. ees''8 b'8 c''4. |
+	ees''4. des''8 a'8 bes'4. |
+	c''8 des''4 bes'8 aes'4 f'4-> ( |
+	ees'1 ) |
+}
+{% endif %}

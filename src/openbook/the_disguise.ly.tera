@@ -1,0 +1,88 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Disguise"
+style = "Jazz"
+composer = "Ornette Coleman"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "086d51a1-02c9-4713-af9a-928ad7c8660a"
+location = "rbk1:app4"
+
+[versions.Real]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody by eye from the scanned Real Book appendix page: real_books_archive.gi/The Real Book of Jazz Volume I.pdf, PDF page 501, printed appendix page 4 (top half of page, shared with "The Sphinx").
+	- no chord symbols are printed on the page, so doChords is false.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bar 1 and last bar of A: the sixteenth-like hook on D#4 after the eighth rest is read as eighth rest + eighth note (r8 dis'8); check rhythm.
+	- A bar 2: accidentals on G4/G#4 and C5/C#5 are hard to read in the scan.
+	- A bar 9 (line 4 bar 1): the scan has only 3 beats before the barline (E4 quarter, G4-C4 eighths, A4 eighth + B4-C#5 sixteenths); padded with a quarter rest to complete the 4/4 bar.
+	- A bar 10-11 (line 4 bars 2-3): dense sixteenth/eighth rhythms and high accidentals (A5, Bb5, C#6) are approximate; bar 11 has 4.5 beats in the scan and is adjusted to 4/4.
+	- A bar 12 (line 5 bar 1): Bb4-A4-G4 rhythm is slightly ambiguous in the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		s1 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 160
+	\time 4/4
+	\key a \major
+
+	r8 dis'8 \times 2/3 { e'8 b'8 b'8 } c''8 b'8 a'8 g'8 |
+
+	\repeat volta 2 {
+		g'8 a'8 b'8 b'8 c''4 a'8 fis'8 |
+		g'8 gis'8 a'8 a'8 ~ a'8 b'8 c''8 cis''8 |
+		r4 r8 b'8 ~ b'8 a'8 e'4 |
+		g'8 a'8 b'8 f'8 r4 r8 e'8 |
+		f'8 g'8 a'8 b'8 r4 r8 e'8 |
+		b'8 b'8 b'8 b'8 r4 r8 e'8 |
+		f'8 d''8 r4 r8 g'8 f'8 c'8 |
+		e'4 g'8 c'8 a'8 b'16 cis''16 r4 |
+		r8 d''8 ~ d''8 d''16 dis''16 e''8 ~ e''16 e''16 fis''8 g''8 ~ |
+		g''8 a''8 bes''8 cis'''8 a''8 r8 r8 g'8 |
+		bes'8 a'4. a'4 g'4 |
+		g'4 r8 g'8 a'8 b'8 c''8 d''8 |
+		r8 dis'8 \times 2/3 { e'8 b'8 b'8 } c''8 b'8 a'8 g'8 |
+	}
+}
+{% endif %}

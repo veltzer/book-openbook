@@ -1,0 +1,81 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Mr. Clean"
+style = "Jazz"
+composer = "Weldon Irvine"
+piece = "Slow Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4ecc51ff-a45f-43ae-b070-85d77ec2df9e"
+location = "rbk2:227"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 234, printed page 227 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 233).
+	- attributed to Weldon Irvine (printed as "F. Hubbard" in the Real Book, who popularized it on Straight Life).
+	- form as printed: 8-bar repeated section with a 16th-note pickup.
+	- tempo "(SLOW FUNK)" is printed on the page; metronome mark 4 = 80 is an editorial practice suggestion.
+	- "NO CHORD" in bar 7 is written as a spacer rest; bars 1-2 have no chord printed before F7 in bar 3 (written as F7 from bar 1).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 4: 16th-note beaming and tie on `f'16 ~ f'8` are difficult to read in the handwriting.
+	- bar 8: ghost/muted `x` noteheads under beats 1-2 are omitted.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 16 s16 |
+	\repeat volta 2 {
+		f1:7 |
+		s1 |
+		f1:7 |
+		s1 | \myEndLine
+		f1:7 |
+		s1 |
+		s1 |
+		c1:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Slow Funk" 4 = 80
+	\time 4/4
+	\key f \major
+
+	\partial 16 ees''16 |
+	\repeat volta 2 {
+		f''16 f''16 ees''16 f''16 r4 r4 g'16 f'16 ees'16 f'16 |
+		g'16 ees'16 c'16 bes16( c'2) r8. ees''16 |
+		f''16 f''16 ees''16 f''16 r8 bes''8 ~ bes''8 aes''16 ges''16 f''8 ees''8 |
+		des''16 c''16 bes'16 aes'16 g'16 f'16 ~ f'8 aes'16 g'16 f'8 d'16 f'16 g'16 a'16 |
+		f''16 f''16 ees''16 f''16 r4 r4 g'16 f'16 ees'16 f'16 |
+		g'16 ees'16 c'16 bes16( c'2.) |
+		c'16 ees'16 f'16 aes'16 bes'16 ees''16 c''16 bes'16 f'16 g'16 c''16 aes'16 ~ aes'4 |
+		ees'16 ees'8 ees'16 ~ ees'16 ges'16 f'8 r4 r8. ees''16 |
+	}
+}
+{% endif %}

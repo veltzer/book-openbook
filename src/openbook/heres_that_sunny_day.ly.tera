@@ -1,0 +1,177 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Here's That Sunny Day"
+style = "Jazz"
+composer = "Barney Kessel"
+piece = "Med. Bossa"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d1e25323-6a02-4d00-8d89-683f124b4f4d"
+location = "rbk2:138"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book pages: real_books_archive.gi/realbk2.pdf, PDF pages 145-146, printed pages 138-139 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 144).
+	- tempo is an editorial practice suggestion.
+	- slash-notation bars in the Intro are written using \improvisationOn.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bar 5-6 (Bø7 E+7): verify the rhythm of E+7 (read as c''4 c''8 c''4 c''8 c''4).
+	- Coda bar 7 (C#mi7): verify the dotted-quarter tie on a'4. g'8 ~.
+	- verify complete D.S. al Coda navigation and playback.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		a1/e | s1 | d1/e | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		a1:maj7/e | s1 | d1:maj7/e | s1 | \myEndLine
+		a1:maj7/e | s1 | c1:maj7/e | s1 | \myEndLine
+		f1:maj7 | s1 | bes1:maj7 | s1 | \myEndLine
+	} \alternative {
+		{
+			b1:m7 | e2:7 c4:m7 f4:7 | bes1:maj7 | bes2:maj7 e2:7.9- | \myEndLineVoltaNotLast
+		}
+		{
+			b1:m7 | e1:7 | e1:m7 | a1:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:m7 | g1:7 | c1:maj7 | f1:maj7 | \myEndLine
+	b1:m7.5- | e1:aug7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a1:maj7/e | s1 | d1:maj7/e | s1 | \myEndLine
+	a1:maj7/e | s1 | c1:maj7/e | s1 | \myEndLine
+	f1:maj7 | s1 | bes1:maj7 | s1 | \myEndLine
+	b1:m7 | e1:7 | cis2:m7 c2:7 | b2:m7 bes2:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	b1:m7 | e1:7 | c1:m7 | f1:7 | \myEndLine
+	b1:m7 | e1:7 | cis1:m7 | c1:7 | \myEndLine
+	b1:m7 | e1:7 | cis1:m7 | c1:7 | \myEndLine
+	b1:m7 | e1:7 | a1:maj7 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Bossa" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\repeat volta 2 {
+		\improvisationOn b4 b b b |
+		b4 b b b |
+		b4 b b b |
+		b4 b b b \improvisationOff |
+	}
+
+	\textMark \markup { \musicglyph "scripts.segno" }
+	\repeat volta 2 {
+		e'8 e'8 e'8 e'8 e'4 a'4 |
+		e'2 e'4 a'4 |
+		e'4. fis'8 ~ fis'2 ~ |
+		fis'1 |
+		e'8 e'8 e'8 e'8 e'4 e'8 e'8 ~ |
+		e'8 e'4 e'8 e'4 a'4 |
+		e'1 ~ |
+		e'1 |
+		e'8 e'8 e'8 e'8 e'4 f'8 g'8 ~ |
+		g'1 |
+		g'8 g'8 g'8 g'8 g'4 bes'8 c''8 ~ |
+		c''1_\markup { To Coda \musicglyph "scripts.coda" } |
+	} \alternative {
+		{
+			cis''8 cis''8 cis''8 cis''8 cis''4 d''8 e''8 ~ |
+			e''4. c''8 d''4 c''4 |
+			a'1 ~ |
+			a'1 |
+		}
+		{
+			cis''8 cis''8 cis''8 cis''8 cis''4 d''8 e''8 ~ |
+			e''2 d''4 c''8 b'8 ~ |
+			b'1 |
+			r2 r4 a'4 |
+		}
+	}
+
+	f''4. e''8 ~ e''2 ~ |
+	e''8 a'4 g'8 ~ g'4. g'8 |
+	g'4 c''8 d''8 ~ d''2 ~ |
+	d''2. d''4 |
+	d''4 d''8 d''8 d''8 d''4 d''8 |
+	c''4 c''8 c''4 c''8 c''4 |
+	r1 |
+
+	e'8 e'8 e'8 e'8 e'4 a'4 |
+	e'2 e'4 a'4 |
+	e'4. fis'8 ~ fis'2 ~ |
+	fis'1 |
+	e'8 e'8 e'8 e'8 e'4 e'8 e'8 ~ |
+	e'8 e'4 e'8 e'4 a'4 |
+	e'1 ~ |
+	e'1 |
+	e'8 e'8 e'8 e'8 e'4 f'8 g'8 ~ |
+	g'1 |
+	g'8 g'8 g'8 g'8 g'4 bes'8 c''8 ~ |
+	c''1 |
+	cis''8 cis''8 cis''8 cis''8 cis''4 d''8 e''8 ~ |
+	e''4. d''8 d''4 b'4 |
+	gis'1 |
+	r1_\markup { \bold\tiny { D.S. al Coda after Solos } } |
+
+	\textMark \markup { \musicglyph "scripts.coda" }
+	cis''8 cis''8 cis''8 cis''8 cis''4 d''8 e''8 ~ |
+	e''1 |
+	d''8 d''8 d''8 d''8 d''4 ees''8 f''8 ~ |
+	f''1 |
+	cis''8 cis''8 cis''8 cis''8 cis''4 d''8 e''8 ~ |
+	e''4. d''8 d''4 b'4 |
+	gis'4 gis'8 a'8 ~ a'4. g'8 ~ |
+	g'4. d''8 d''4 b'4 |
+	a'4 a'8 gis'8 ~ gis'2 ~ |
+	gis'4. d''8 d''4 b'4 |
+	a'4 a'8 gis'8 ~ gis'2 ~ |
+	gis'4. d''8 d''4 b'4 |
+	a'4 a'8 gis'8 ~ gis'2 ~ |
+	gis'4. d''8 d''4 b'4 |
+	a'1 ~ |
+	a'1 |
+}
+{% endif %}

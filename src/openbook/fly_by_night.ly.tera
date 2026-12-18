@@ -1,0 +1,168 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Fly By Night"
+style = "Jazz"
+composer = "Dave Grusin"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "983a2c38-5956-4879-b3c7-a1760d0adec5"
+location = "rbk2:102"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book pages: real_books_archive.gi/realbk2.pdf, PDF pages 109-110, printed pages 102-103 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 108).
+	- form as printed: 1-bar lead-in + 12-bar Intro (from Segno), repeated 13-bar A (with Coda jump before B), 12-bar B (marked "Octaves"), then "Solo over A & B then D.S. al Coda", and 2-bar repeated Coda fade ("End").
+	- no tempo is printed on the page; no key signature is printed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 1-6: the scan prints a bass/rhythm-section groove with rests in the melody staff; only the chord symbols and melody cues are transcribed.
+	- Intro bar 7 (bar 6 from Segno): the rest before the two 16th pickup notes is written as r2. r8. to fill 4/4.
+	- A bar 11 (Fmaj7 Bbmaj7): the middle notes are slightly ambiguous between F5/G5; written as d''8 e''8 f''8 g''8 ~ g''8 f''8 g''8 a''8 ~.
+	- B bars 2, 8: the triplet after r4 is written as an eighth-note triplet to fit 4/4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s2. g4:m7 |
+	g4:m7 a4:m7 bes2:maj7 |
+	s2. g4:m7 |
+	g4:m7 a4:m7 bes2:maj7 | \myEndLine
+	s2. g4:m7 |
+	g4:m7 a4:m7 bes2:maj7 |
+	s1 |
+	bes4/c c4/d d4/e e4/fis | \myEndLine
+	fis4/gis gis4/ais a4/b b4/cis |
+	c1/d |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1:m7 |
+		s1 |
+		bes1:maj7 | \myEndLine
+		bes4:maj7 a4:m7 g2:m7 |
+		d1:m7 |
+		s1 |
+		bes1:maj7 | \myEndLine
+		s1 |
+		g2:m7 a2:m7 |
+		bes2:maj7 c2:7sus4 |
+		d1:maj7 | \myEndLine
+		s1 |
+		g2:maj7 fis2:m7 |
+		f2:maj7 bes2:maj7 |
+		a2.:7sus4 g4/a | \myEndLine
+		g2/a f4/g g4/a |
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1:m9 |
+	s1 |
+	s1 | \myEndLine
+	ees1:m9 |
+	b1:7sus4 |
+	s1 |
+	c1:m9 | \myEndLine
+	f1:m7 |
+	c1:m9 |
+	f1:m7 |
+	cis1:7sus4 | \myEndLine
+	cis2.:7sus4 g4:m7 |
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		g1/a |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r1 |
+	r1 \segno |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r2. r8 g'16 a'16 |
+	c''4 c''4 b'4 c''4 |
+	cis''4 dis''4 e''4 fis''4 |
+	g''1 ~ |
+	g''1 ~ |
+	g''1 ~ |
+	g''2. d''8 e''8 |
+
+	\repeat volta 2 {
+		f''8 e''8 d''8 c''8 ~ c''4. a'8 |
+		f''8 e''8 d''8 c''8 ~ c''4 d''8 e''8 |
+		c''8 b'8 a'8 g'8 ~ g'4. g'16 a'16 |
+		c''8 b'8-. c''8 d''8-. ~ d''8 c''8 d''8 e''8 |
+		f''8 e''8 d''8 c''8 ~ c''4 d''8 e''8 |
+		f''8 e''8 d''8 c''8 ~ c''4. g'16 a'16 |
+		c''8 b'8 a'8 g'8 ~ g'4. g'16 a'16 |
+		c''8 b'8 a'8 g'8 ~ g'4. g'16 a'16 |
+		d''8 c''8 d''8 e''8 ~ e''8 f''8 g''8 aes''8 ~ |
+		aes''8 g''8 f''8 g''8 ~ g''8 f''8 gis'8 a'8 ~ |
+		a'1 ~ |
+		a'2. r8 a16 b16 |
+		d'8 e'8 fis'8 g'8 a'8 b'8 c''8 d''8 ~ |
+		d''8 e''8 f''8 g''8 ~ g''8 f''8 g''8 a''8 ~ |
+		a''2. r4 |
+		r1 _\markup { \bold \tiny { Coda } } |
+	}
+
+	d''4. cis''8 c''8 b'8 bes'8 c''8 ~ |
+	c''2 r4 \tuplet 3/2 { bes'8 c''8 d''8 } |
+	d''4. cis''8 c''8 b'8 bes'8 c''8 ~ |
+	c''2 bes'8 c''8 d''8 aes''8 ~ |
+	aes''1 ~ |
+	aes''1 |
+	d''4. cis''8 c''8 b'8 bes'8 c''8 ~ |
+	c''2 r4 \tuplet 3/2 { bes'8 c''8 d''8 } |
+	d''4. cis''8 c''8 b'8 bes'8 c''8 ~ |
+	c''2 bes'8 c''8 d''8 aes''8 ~ |
+	aes''1 ~ |
+	aes''2. r4 _\markup { \bold \tiny { D.S. al Coda } } |
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+	}
+}
+{% endif %}

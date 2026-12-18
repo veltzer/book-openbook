@@ -1,0 +1,119 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Gentle Wind And Falling Tear"
+style = "Jazz"
+composer = "Gary Burton"
+piece = "Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ce3c5f9b-4ca0-4129-a86c-0a8f20e48dcb"
+location = "rbk2:118"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 125, printed page 118.
+	- form as printed: 8-bar section A with 8-bar first ending and 8-bar second ending.
+	- no metronome marking is printed on the page; tempo is an editorial practice suggestion for "Ballad".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 5 (Dm7 C7): the second and third notes (D5-B4) have a smudge/dot near D5; transcribed as two sixteenth notes (d''16 b'16) to complete the 4/4 measure.
+	- first ending bar 8 (Gø7 C7): check exact pitches of the glissando notes (d'4. a'8 a'4. c''8).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2:m c2:7.9+ |
+		f2:m b2:13 |
+		d2:maj7 f2:maj7 |
+		ees2:maj7 e4:m7.5- a4:7 | \myEndLine
+		d2:m7 c2:7 |
+		f2:maj7 f4:13 a4:7 |
+		aes2 g2:7 |
+		ges2:maj7 f2:m | \myEndLine
+	} \alternative {
+		{
+			bes2:m7 aes2 |
+			ges2:maj7 f2:m |
+			bes2:m7 ges2 |
+			ees2:m7 c2:m7 | \myEndLine
+			des2:maj7 b2:7 |
+			bes2:m7 ees2:7 |
+			aes2:m7 des2:7 |
+			g2:m7.5- c2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			bes2:m7 ees2:m7 |
+			aes2:7 des2:maj7 |
+			g2:m7.5- c2:7 |
+			c2:m7.5- f2:7 | \myEndLine
+			bes2:m g4:m7.5- c4:7 |
+			f2 b2:7 |
+			d2 f2 |
+			e1:maj7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Ballad" 4 = 72
+	\time 4/4
+	\key f \minor
+
+	\repeat volta 2 {
+		c''4. ees''8\glissando des''4. bes'16 c'' |
+		c''4. d''8 c''4 aes'8 ges' |
+		a'4 b' c'' f'8 g' |
+		f'4 g' a'4. g'8 |
+		f'4. d''16 b' c''4. e'16 f' |
+		f'4 g' a'4. g'8 |
+		f'4 \times 2/3 { r8 f' g' } f'4 \times 2/3 { r8 f' g' } |
+		f'4 \times 2/3 { r8 f' g' } f'2 |
+	} \alternative {
+		{
+			r4 c''4 f''4 ees''8 f'' |
+			f''4 \times 2/3 { r8 bes' c'' } c''2 |
+			r4 c''4 f''4. bes'8 |
+			g'2 g'4. c''8 |
+			f'2. g'4 |
+			des''4. bes'8 des''4. bes'8 |
+			ees''4. ges'8 aes' f'4 g'8 |
+			d'4. a'8\glissando a'4. c''8\glissando |
+		}
+		{
+			r4 c''4\glissando des''4. bes'8 |
+			aes'4\glissando f'4 aes'2 |
+			f'2 \times 2/3 { c''4 des'' b' } |
+			ges'4 r8 c''16 des'' ges'4 f'4\glissando |
+			ees'2 f'8 bes' c'' des''\glissando |
+			a'4. d''8\glissando b'4. d''8 |
+			fis'4 fis'8 d'' c''4 a'4 |
+			gis'2. r4 |
+		}
+	}
+}
+{% endif %}

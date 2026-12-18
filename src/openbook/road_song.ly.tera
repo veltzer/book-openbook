@@ -1,0 +1,113 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Road Song"
+style = "Jazz"
+composer = "Wes Montgomery"
+piece = "Latin Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "6c0d83e4-740e-49b0-9d4c-bc6d1fd7df5e"
+location = "rbk1:app12"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book appendix page: real_books_archive.gi/The Real Book of Jazz Volume I.pdf, PDF page 509, printed appendix page 12.
+	- form as printed: 7-bar A with 1-bar first and second endings, followed by a 7-bar B section with a repeat barline at the end (written as `\repeat volta 2` for B).
+	- page notes: "LATIN FUNK" at top left, "(O.D.G.)", and "OPT. SWING AT || AFTER 2ND ENDING".
+	- key signature is G minor (2 flats).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 5-6: the exact rhythm of `g'8 a'8 bes'8 a'8 bes'4 c''8 d''8 ~ | d''4 c''8 bes'4 a'8 g'4` needs verification against the recording.
+	- B bar 5 (`Eb7`): `c''4. bes'8 aes'4 g'4` vs `bes'4 g'4` needs verification.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1:m7 |
+		s1 |
+		d1:m7 |
+		d1:7.9- | \myEndLine
+		g2:m7 f4:m7 bes4:7 |
+		ees2:maj7 c2:m7 |
+		e2:m7.5- c2:m7 |
+	} \alternative {
+		{
+			d2:7.9+ g2:m7 | \myEndLineVoltaNotLast
+		}
+		{
+			d1:7.9+ | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		c1:m7 |
+		f2:7 f2:7/ees |
+		d2:m7 d2:m/c | \myEndLine
+		bes1:m7 |
+		ees1:7 |
+		aes1:maj7 |
+		d1:7.5- | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Latin Funk" 4 = 120
+	\time 4/4
+	\key g \minor
+
+	\repeat volta 2 {
+		g'8 a'8 bes'8 a'8 g'4 g'4 |
+		r1 |
+		f'8 g'8 a'8 g'8 f'4 r4 |
+		r1 |
+		g'8 a'8 bes'8 a'8 bes'4 c''8 d''8 ~ |
+		d''4 c''8 bes'4 a'8 g'4 |
+		a'4. bes'8 ~ bes'4. g'8 |
+	} \alternative {
+		{
+			a'4 g'4\fermata r4 r8 d'8 |
+		}
+		{
+			a'8 g'8 r4 r2 |
+		}
+	}
+
+	\repeat volta 2 {
+		r2 \times 2/3 { d'4 ees'4 g'4 } |
+		c''4. bes'8 ~ bes'4 g'4 |
+		f'1 |
+		r2 \times 2/3 { des'4 ees'4 ges'4 } |
+		c''4. bes'8 aes'4 g'4 |
+		f'1 |
+		r1 |
+	}
+}
+{% endif %}

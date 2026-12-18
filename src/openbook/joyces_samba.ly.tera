@@ -1,0 +1,103 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Joyce's Samba"
+style = "Jazz"
+composer = "D. Fereira, M. Einhorn"
+piece = "Samba or Bossa"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8c777ef2-e78b-4af9-b0a9-90dddd8c4536"
+location = "rbk2:187"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 194, printed page 187.
+	- form as printed: 32-bar AB (or AA') without repeats, in cut time (\time 2/2).
+	- bottom annotation on scan: Cannonball Adderly - "Cannonball Adderly & The Bossa Rio Sextet".
+	- last bar turnaround chords (Ami7 Dmi7 G7) are in parentheses on the scan.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 2 and 18: C°Δ7 is written as c1:dim5maj7 (check chord symbol rendering).
+	- bars 29-30: verify the exact pitches of the chromatic eighth-note line.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:maj7 | c1:dim5maj7 | a1:m7 | d1:7 | \myEndLine
+	g1:m7 | c1:7 | f1:maj7 | s1 | \myEndLine
+	d1:m7 | g1:7 | c1:maj7 | s1 | \myEndLine
+	f1:m7 | bes1:7 | ees1:maj7 | d2:m7.5- g2:7.5+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:maj7 | c1:dim5maj7 | a1:m7 | d1:7 | \myEndLine
+	g1:m7 | c1:7 | f1:maj7 | s1 | \myEndLine
+	d1:m7 | g1:7 | e1:m7.5- | a1:7 | \myEndLine
+	d1:7 | g1:7 | c2 a2:m7 | d2:m7 g2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba or Bossa" 2 = 100
+	\time 2/2
+	\key c \major
+
+	r2 \times 2/3 { c'4 d'4 e'4 } |
+	c''2. d''4 |
+	b'8 bes'8 a'2. ~ |
+	a'1 ~ |
+	a'2 ~ a'8 c'8 d'8 f'8 |
+	c''2. a'4 |
+	a'8 aes'8 g'2. ~ |
+	g'1 ~ |
+	g'2 r8 e'8 f'8 g'8 |
+	a'4. f'8 ( g'8 ) a'4 g'8 ~ |
+	g'1 ~ |
+	g'1 ~ |
+	g'2 r8 aes'8 g'8 aes'8 |
+	bes'4. g'8 ( aes'8 ) g'4 bes'8 ~ |
+	bes'1 ~ |
+	bes'1 |
+
+	r2 \times 2/3 { c'4 d'4 e'4 } |
+	c''2. d''4 |
+	b'8 bes'8 a'2. ~ |
+	a'1 ~ |
+	a'2 ~ a'8 c'8 d'8 f'8 |
+	c''2. a'4 |
+	a'8 aes'8 g'2. ~ |
+	g'1 ~ |
+	g'2 r8 e'8 f'8 g'8 |
+	a'4. f'8 ( g'8 ) a'4 g'8 ~ |
+	g'1 ~ |
+	g'1 |
+	r4 r8 c''8 ( bes'8 ) c''4 b'8 |
+	b'4. b'8 ( bes'8 ) c''4 b'8 ( |
+	c''1 ) |
+	r1 |
+}
+{% endif %}

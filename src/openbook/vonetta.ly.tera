@@ -1,0 +1,169 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Vonetta"
+style = "Jazz"
+composer = "Earl Klugh"
+piece = "Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5f75486b-3d8b-4287-80d4-2103487e8ee5"
+location = "rbk2:379"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 386, printed page 379.
+	- form as printed: 4-bar Intro, repeated 8-bar A, 4-bar B1, repeated 4-bar B2 with 1st ending (1 bar) and 2nd ending (4-bar vamp), 8-bar A', and 4-bar Outro.
+	- 2-bar repeat signs in Intro, 2nd ending, and Outro are written out explicitly; the 1-bar repeat sign in A' bar 2 is written out explicitly.
+	- the "(SOLOS)" 4-bar vamp at the bottom of the page (||: Dmi7 | % | BbMaj7 | % :||) is omitted from the head.
+	- no tempo is printed on the page; editorial practice tempo 160.
+	TODO:
+	- proofread every note, rhythm, chord, and tie against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 1 (and A' bar 1): the double-beamed two-note figures are read as eighth-note pairs (d'8 f'8) to fill 4/4.
+	- A bar 6 (F#mi7 Bmi7): the rhythm of beats 1-2 is read as a quarter note a'4 after fis'8/g'8 (slightly ambiguous in the scan).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	d1:m7 |
+	bes1:maj7 |
+	d1:m7 |
+	bes1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1:m7 |
+		s1 |
+		bes1:maj7 |
+		g2:m7 a2:7.5- | \myEndLine
+		d2:6.9 g2:7 |
+		fis2:m7 b2:m7 |
+		bes1:maj7 |
+		ees2:maj7 aes2:maj7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:m7 |
+	bes1:maj7 |
+	d1:m7 |
+	bes1:maj7 | \myEndLine
+	\repeat volta 2 {
+		bes1:maj7 |
+		f2:maj7 f2:7 |
+		bes2:maj7 a2:m7 |
+	} \alternative {
+		{
+			d2:m7 b2:7.5- | \myEndLineVoltaNotLast
+		}
+		{
+			d1:m7 |
+			bes1:maj7 |
+			d1:m7 |
+			bes1:maj7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d1:m7 |
+	s1 |
+	bes1:maj7 |
+	g2:m7 a2:7.5- | \myEndLine
+	d2:6.9 g2:7 |
+	fis2:m7 b2:m7 |
+	bes1:maj7 |
+	ees2:maj7 aes2:maj7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	d1:m7 |
+	bes1:maj7 |
+	d1:m7 |
+	bes1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba" 4 = 160
+	\time 4/4
+	\key d \minor
+
+	d'8 f' a' c''16 d''( c''8) c'' c'' c'' |
+	a'8 c'' d'' g''( f'') d'' d'' c'' |
+	d'8 f' a' c''16 d''( c''8) c'' c'' c'' |
+	a'8 c'' d'' g''( f'') d'' d'' c'' |
+
+	\repeat volta 2 {
+		d'8 f' d' f' d' f' d' f' |
+		d'8 f' d' f' \times 2/3 { a8 bes c' } \times 2/3 { d'8 e' f' } |
+		d'2. f'8 g' |
+		a'4 g' ees'4. cis'8( |
+		d'2.) a'8 b' |
+		fis'8 a'4 cis'8 d'8 e' f' g' |
+		g'8 a' g' a' r2 |
+		g'8 a' g' f' d'4. c'16 d' |
+	}
+
+	g'8 a' f' g' d' f' g' a' |
+	bes'8 a' g' a' bes' c'' d'' c'' |
+	g'8 a' bes' a' g' a' bes' c'' |
+	d''8 c'' bes' a' g'4 r8 f' |
+	\repeat volta 2 {
+		g'8 f' d' f' g' f' d' f' |
+		r4 f'8 g' a' g' f' g' |
+		f'8 g' a' g' f' e' d' e' |
+	} \alternative {
+		{
+			d'4. d'8 d'4 r8 f' |
+		}
+		{
+			d'8 f' a' c''16 d''( c''8) c'' c'' c'' |
+			a'8 c'' d'' g''( f'') d'' d'' c'' |
+			d'8 f' a' c''16 d''( c''8) c'' c'' c'' |
+			a'8 c'' d'' g''( f'') d'' d'' c'' |
+		}
+	}
+
+	d'8 f' d' f' d' f' d' f' |
+	d'8 f' d' f' \times 2/3 { a8 bes c' } \times 2/3 { d'8 e' f' } |
+	d'2. f'8 g' |
+	a'4 g' ees'4. cis'8( |
+	d'2.) a'8 b' |
+	fis'8 a'4 cis'8 d'8 e' f' g' |
+	g'8 a' g'4 r4 r8 g' |
+	g'8 a' g' f' d'4. c'16 d' |
+
+	d'8 f' a' c''16 d''( c''8) c'' c'' c'' |
+	a'8 c'' d'' g''( f'') d'' d'' c'' |
+	d'8 f' a' c''16 d''( c''8) c'' c'' c'' |
+	a'8 c'' d'' g''( f'') d'' d'' c'' |
+}
+{% endif %}

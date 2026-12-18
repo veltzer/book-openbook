@@ -1,0 +1,97 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Lennie-Bird"
+style = "Jazz"
+composer = "Lennie Tristano"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "62d50f76-af57-45d0-8613-dde432dce373"
+location = "rbk2:227"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 234, printed page 227.
+	- form as printed: 16-bar single chorus with quarter-note pickup.
+	- no tempo is printed on the page.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 2 and 6: scan prints a quarter rest (leaving 3 beats in the bar); padded to a half rest r2 to complete the 4/4 bar.
+	- bar 3: last eighth note read as d''8 (could be e''8).
+	- bar 7: triplet read as aes'8 a'8 f'8 followed by f'8 ees'8; verify accidentals and pitches by ear.
+	- bar 8: beats 3-4 read as ges''8 f''8 ees''8 d''8; verify pitches by ear.
+	- bar 10: verify accidentals and pitches against recording.
+	- bar 16: scan prints three beamed eighth notes (fis''8 a''8 g''8) followed by a half rest; transcribed as fis''8 a''8 g''4 r2 to complete the 4/4 bar.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	g1:maj7 |
+	s1 |
+	cis1:m7 |
+	c1:7 | \myEndLine
+	f1:maj7 |
+	s1 |
+	f1:m7 |
+	bes1:7 | \myEndLine
+	aes2:m7 ees2:7 |
+	a1:m7 |
+	d1:7 |
+	s1 | \myEndLine
+	g1:maj7 |
+	e1:7.9+ |
+	a1:m7 |
+	d1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 180
+	\time 4/4
+	\key g \major
+
+	\partial 4 d''4 |
+
+	g'8 a'8 bes'8 b'8 ~ \times 2/3 { b'8 c''8 des''8 } d''8 d''8 |
+	e''8 g''8 ~ \times 2/3 { g''8 aes''8 a''8 } r2 |
+	\times 2/3 { fis''8 gis''8 fis''8 } cis''8 a'8 fis'8 a'8 cis''8 d''8 |
+	e''8 ees''8 d''8 des''8 c''8 b'8 a'8 g'8 |
+	f'8 g'8 aes'8 a'8 ~ \times 2/3 { a'8 bes'8 b'8 } c''8 c''8 |
+	d''8 f''8 ~ \times 2/3 { f''8 ges''8 g''8 } r2 |
+	\times 2/3 { aes'8 a'8 f'8 } f'8 ees'8 c'8 ees'8 g'8 bes'8 |
+	d''8 ees''8 e''8 f''8 ges''8 f''8 ees''8 d''8 |
+	des''8 c''8 bes'8 aes'8 g'8 bes'8 des''8 ees''8 |
+	bes'8 c''8 a'8 c''8 e''8 f''8 e''8 e''8 |
+	fis''8 g''8 a''8 b''8 a''8 gis''8 a''8 g''8 |
+	fis''8 e''8 d''8 c''8 a'8 fis'8 g'8 aes'8 |
+	g'8 a'8 b'8 c''8 d''8 r8 b'8 d''8 |
+	g'8 a'8 b'8 c''8 d''8 r8 c''8 d''8 |
+	e''8 c''8 a'8 b'8 c''8 d''8 e''8 g''8 |
+	fis''8 a''8 g''4 r2 |
+}
+{% endif %}

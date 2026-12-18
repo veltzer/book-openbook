@@ -1,0 +1,109 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Oye Como Va"
+style = "Jazz"
+composer = "Tito Puente"
+piece = "Latin Boogaloo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "10256ce2-f51e-4023-ae06-dfc11eb8bfb9"
+location = "rbk2:403"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol. 2 page: real_books_archive.gi/realbk2.pdf, PDF page 410, printed page 403 (bottom half).
+	- form as printed: 4-bar Intro, 4-bar repeated A, 2-bar B, and 2-bar repeated C (solo vamp); scan notes "Play [A] and [B] between solos" and "For coda - play Intro".
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bar 3: the scan has an eighth note B4 after an eighth rest on beat 3 (3 beats total in the bar); transcribed as a dotted quarter B4 (r8 b'4.) to fill 4/4.
+	- A bars 2 and 4: the scan prints small bass/percussion cue notes below the whole-rest bars; omitted from the melody staff.
+	- C bars 1-2: the scan prints 4 beat slashes per bar for the solo vamp; transcribed as whole rests.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	a1:m |
+	a2:m d4 a4:m/e |
+	a2.:m d4 |
+	d4 a2:m/e a4:m/e | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		a1:m |
+		d1:7 |
+		a1:m |
+		d1:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a1:m |
+	a2:m d4 a4:m/e |
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		a1:m |
+		d1:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Latin Boogaloo" 4 = 128
+	\time 4/4
+	\key g \major
+
+	% Intro
+	e'4 e'8 e'8 r8 e'8 e'8 e'8 |
+	r8 e'8 e'8 e'8 a'8 e'8 c''4 |
+	e'4 e'8 e'8 r8 b'4. |
+	r8 e'8 c''4 r4 c''4 |
+
+	% A
+	\repeat volta 2 {
+		e'8 a'8 c''8 d''8 a'4 r4 |
+		r1 |
+		e'8 a'8 c''8 d''8 a'4 r4 |
+		r1 |
+	}
+
+	% B
+	e'4 e'8 e'8 r8 e'8 e'8 e'8 |
+	r8 e'8 e'8 e'8 a'8 d'8 c''4 |
+
+	% C
+	\repeat volta 2 {
+		r1 |
+		r1 |
+	}
+}
+{% endif %}

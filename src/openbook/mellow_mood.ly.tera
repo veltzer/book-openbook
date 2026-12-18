@@ -1,0 +1,129 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Mellow Mood"
+style = "Jazz"
+composer = "Jimmy Smith"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "6c8015ef-3dd7-477a-b53f-29d4a4e36110"
+location = "rbk2:232"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 239, printed page 232 (cross-checked against real_books_archive.gi/Real Book Vol 2 in Bb.pdf, PDF page 238).
+	- form as printed: 4-bar Intro (written as top-voice rhythm of the grand-staff vamp), 16-bar A (four 4-bar phrases), 4-bar B (Ab7, G7), 4-bar C (A' ending).
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord and tie against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 1-4: the scan shows a grand-staff keyboard vamp with an apparent missing quarter rest/dot in the right hand; transcribed here as the top-voice C5 rhythm.
+	- A bars 1, 5, 9, 13 and C bar 1: the third note is printed as a filled notehead tied across the barline; transcribed as a half note to complete 4/4, matching bars 3, 7, 11, 15 and C bar 3.
+	- B bars 1-4 (Ab7, G7): verify the exact inner-voice dyads and accidentals.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	c1:m7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	c1:m7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	c1:m7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	f1:m7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	c1:m7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	aes1:7 |
+	s1 |
+	g1:7 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c1:m7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key c \minor
+
+	c''8 c''8 c''4 r8 c''4. |
+	c''8 c''8 c''4 r8 c''4. |
+	c''8 c''8 c''4 r8 c''4. |
+	c''8 c''8 c''4 r8 c''4. |
+
+	c'4. c'8 ~ c'2 ~ |
+	c'2 c'8 d'8 ees'8 f'8 |
+	c'4. c'8 ~ c'2 |
+	r2 r4 g4 |
+	c'4. c'8 ~ c'2 ~ |
+	c'2 c'8 d'8 ees'8 f'8 |
+	c'4. c'8 ~ c'2 |
+	r2 r4 g4 |
+	f'4. f'8 ~ f'2 ~ |
+	f'2 f'8 g'8 aes'8 bes'8 |
+	f'4. f'8 ~ f'2 |
+	r2 r4 c'4 |
+	c'4. c'8 ~ c'2 ~ |
+	c'2 c'8 d'8 ees'8 f'8 |
+	c'4. c'8 ~ c'2 ~ |
+	c'2. r4 |
+
+	r4 r8 <g c'>8 <aes des'>8 <g c'>8 <aes des'>8 <c' g'>8 |
+	<c' g'>4 <bes f'>8 <aes ees'>8 ~ <aes ees'>8 <aes des'>8 <g c'>4 |
+	r4 r8 <g b>8 <g c'>8 <g b>8 <g c'>8 <b f'>8 |
+	<b f'>4 <a e'>8 <g d'>8 ~ <g d'>8 <g c'>8 <g b>4 |
+
+	c'4. c'8 ~ c'2 ~ |
+	c'2 c'8 d'8 ees'8 f'8 |
+	c'4. c'8 ~ c'2 ~ |
+	c'2. r4 |
+}
+{% endif %}

@@ -1,0 +1,74 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Blue Seven"
+style = "Jazz"
+composer = "Sonny Rollins"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ac84f0f4-3b76-4ce7-852f-14f3ac4377fc"
+location = "rbk2:33"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 40, printed page 33, cross-checked against Real Book Vol 2 in Bb.pdf (PDF page 41, printed page 33).
+	- form: 12-bar blues in Bb (4/4).
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	- discography note on scan: Sonny Rollins - "Saxophone Colossus" Prestige 7079.
+	TODO:
+	- proofread every note, rhythm, chord and rest against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 9: beat 1-2 shows an eighth rest followed by two tied/slurred A4 eighths; check articulation against recording.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes1:7 | s1 | bes1:7.5- | s1 | \myEndLine
+	ees1:7 | s1 | bes1:7.5- | s1 | \myEndLine
+	f1:7 | ees1:7 | bes1:7.5- | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	bes'8 r8 aes'4 r2 |
+	r2 aes'8 e'8 f'8 g'8 |
+	aes'8 e'8 r4 f'8 r8 r4 |
+	r1 |
+
+	bes'8 des''8 g'8 r8 r2 |
+	r2 aes'8 e'8 f'8 g'8 |
+	aes'8 e'8 r4 f'8 r8 r4 |
+	r2 r4 r8 c''8 |
+
+	r8 a'8 ~ a'8 r8 r2 |
+	r2 aes'8 e'8 f'8 g'8 |
+	aes'8 e'8 r4 f'8 r8 r4 |
+	r1 |
+}
+{% endif %}

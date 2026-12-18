@@ -1,0 +1,126 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Sound Lee"
+style = "Jazz"
+composer = "Lee Konitz"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "149a88e4-56e5-443a-97fc-362a11639bc2"
+location = "rbk2:335"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 342, printed page 335 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 341).
+	- form as printed: 32-bar through-composed form (double barline at bar 25, marked B).
+	TODO:
+	- proofread every note, rhythm, chord and dyad against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 16 (G): the third eighth note is read as B5 natural (matching C#5 in the Bb edition); the scan has an unclear accidental before it.
+	- bar 22 (Db7): the seventh eighth note is read as Gb5/Ab5 (cautionary flat in the C scan).
+	- bars 30-32: dyad voicings in the final three bars should be double-checked against a recording.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:m7 |
+	bes1:7.9+ |
+	f1:m7 |
+	e1 | \myEndLine
+	ees1 |
+	f1:m7 |
+	g1:m7 |
+	e1 | \myEndLine
+	f1:m7 |
+	bes1:7 |
+	f1:m |
+	e1 | \myEndLine
+	ees1:maj9 |
+	aes1:maj7.11+ |
+	a2:m7 d2:7 |
+	g1 | \myEndLine
+	bes1:m7 |
+	ees1:7 |
+	ees1:7.9-.5+ |
+	ges2 g2 | \myEndLine
+	aes1 |
+	des1:7 |
+	ges1 |
+	e1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:m7 |
+	bes1:7.9+ |
+	ees1:7 |
+	c1:7.9- | \myEndLine
+	aes1 |
+	b1 |
+	e1 |
+	ees2 c2 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 184
+	\time 4/4
+	\key aes \major
+
+	r4 f'''8 ees'''8 c'''8 aes''8 f''8 aes''8 |
+	g''8 aes''8 bes''8 b''8 c'''8 des'''8 c'''8 ces'''8 |
+	bes''8 b''8 c'''8 g''8 ees''8 f''8 e''8 f''8 |
+	ges''8 f''8 ges''8 e''8 c'''8 b''8 c'''8 d'''8 |
+	r4 <ees'' g''>4\tenuto \times 2/3 { <f'' aes''>4 <g'' bes''>4 <aes'' c'''>4 } |
+	\times 2/3 { <g'' bes''>8 <aes'' c'''>8 <bes'' des'''>8 } <c''' ees'''>4 <ees'' g''>4\tenuto <f'' aes''>4\tenuto |
+	\times 2/3 { <f'' a''>4 <g'' bes''>4 <aes'' c'''>4 } <bes'' d'''>4 \times 2/3 { f''8 g''8 aes''8 } |
+	b''8 c'''8 des'''8 c'''8 aes''8 f''8 e''8 fis''8 |
+	\times 2/3 { g''8 aes''8 bes''8 } \times 2/3 { b''8 c'''8 d'''8 } f''4 r4 |
+	r1 |
+	r8 ees''8 \times 2/3 { f''8 g''8 aes''8 } bes''8 b''8 c'''8 cis'''8 |
+	d'''8 c'''8 bes''8 aes''8 ges''8 f''8 ees''8 des''8 |
+	c'''8 f''8 g''8 aes''8 b''4 r8 f''8 |
+	g''8 aes''8 c'''8 c'''8 bes''8 aes''8 aes''8 g''8 |
+	g''8 a''8 b''8 a''8 cis'''8 d'''8 e'''8 f'''8 |
+	d''8 g''8 b''8 cis'''8 d'''4 r4 |
+	r2 r4 f''8 g''8 |
+	aes''8 ees''8 f''8 g''8 aes''8 g''8 aes''8 f''8 |
+	\times 2/3 { e''8 f''8 g''8 } r4 e''8 g''8 aes''8 g''8 |
+	bes''4 \times 2/3 { des''8 ees''8 f''8 } g''4 \times 2/3 { d''8 e''8 f''8 } |
+	g''8 e''8 f''4 r2 |
+	bes''8 aes''8 aes''8 f''8 g''8 aes''8 ges''8 aes''8 |
+	f''8 des''8 ees''8 f''8 aes''8 f''8 ges''16 aes''16 bes''16 c'''16 |
+	b''8 a''8 ges''4 r2 |
+
+	r4 f'''8 ees'''8 c'''8 aes''8 f''8 aes''8 |
+	g''8 aes''8 bes''8 b''8 c'''8 des'''8 c'''8 b''8 |
+	bes''8 a''8 aes''8 g''8 e''8 f''8 ges''8 ees''8 |
+	d''8 ees''8 \times 2/3 { e''8 g''8 bes''8 } \times 2/3 { c'''8 d'''8 c'''8 } \times 2/3 { bes''8 a''8 aes''8 } |
+	\times 2/3 { g''8 aes''8 bes''8 } f'''4 r2 |
+	<ees'' g''>8 <des'' ges''>8 <ees'' g''>8 <des'' ges''>8 <aes'' c'''>4 ~ \times 2/3 { <aes'' c'''>8 <g'' bes''>8 <ges'' a''>8 } |
+	<aes'' c'''>4 <ges'' bes''>8 <f'' aes''>8 <ees'' ges''>4 <aes'' c'''>4 |
+	<ees'' g''>8 <f'' aes''>8 <ees'' g''>8 <aes'' c'''>8 <g'' bes''>8 <aes'' c'''>8 <a'' c'''>4\fermata |
+}
+{% endif %}

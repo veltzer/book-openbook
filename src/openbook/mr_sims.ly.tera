@@ -1,0 +1,116 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Mr. Sims"
+style = "Jazz"
+composer = "John Coltrane"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "35bc5ad4-e085-4bce-9f60-451fb02b498c"
+location = "rbk2:255"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 262, printed page 255 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 261).
+	- form as printed: 12-bar repeated A section (melody), followed by a 12-bar solo section (10 bars of slashes and 2 bars of chordal turnaround).
+	- no tempo is printed on the page; metronome mark 4 = 140 is an editorial practice suggestion.
+	- page marks "C PEDAL" across A bars 1-4 and 7-8, and "G PEDAL" across A bars 9-12; "%" signs in the solo section are written as held chords.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 3 beat 4: `d''4` over Db has no accidental printed (could be `des''4`).
+	- A bar 10 beat 3: `aes'2` over B7 (enharmonic G#) has no accidental printed (could be `a'2`).
+	- B (Solos) bars 11-12: printed as a two-staff chordal turnaround over bass C-D-Eb-F without chord symbols; written here as rests with `c2:m d2:m7.5- | ees2:maj7 f2:m7`.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		s2 c4:maj7 c4:7.5+ |
+		b2:maj7 g2:dim7 |
+		s2 c4 des4 | \myEndLine
+		bes2 g2:dim7 |
+		f1:m7 |
+		s1 | \myEndLine
+		s2 c4:maj7 c4:7.5+ |
+		b2:maj7 g2:dim7 |
+		g2:7 des2 | \myEndLine
+		aes2 b2:7 |
+		e2:maj7 g2:7.9- |
+		c4:m g4:m c2:m | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:m |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	f1:m7 |
+	s1 |
+	c1:m7 |
+	s1 | \myEndLine
+	d1:m7.5- |
+	g1:7 |
+	c2:m d2:m7.5- |
+	ees2:maj7 f2:m7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 140
+	\time 4/4
+	\key c \minor
+
+	\repeat volta 2 {
+		r2 g4 aes8 f8 |
+		bes'4. ees'8 r2 |
+		r4 r8 f'8 c''4 d''4 |
+		bes'4. ees'8 r2 |
+		r4 r8 f'8 c'4 c'4 |
+		c'4 d'16 c'16 bes16 aes16 g4 c'4 |
+		c'4 r4 g4 aes8 f8 |
+		bes'4. ees'8 r2 |
+		b'2 c''2 |
+		aes'2 aes'2 |
+		ees'2 d'2 |
+		g4 g8 g8 r2 |
+	}
+
+	r1^\markup { Solos } |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+}
+{% endif %}

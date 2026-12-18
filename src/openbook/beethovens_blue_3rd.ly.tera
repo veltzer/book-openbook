@@ -1,0 +1,81 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Beethoven's Blue 3rd"
+style = "Jazz"
+composer = "Ed Kaiser"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1c749e31-8ddb-4c32-a7af-4c170221e17e"
+location = "rbk2:20"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 27, printed page 20.
+	- form is a 16-bar chorus in G minor (4/4).
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord and tie against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 1 and 3: the scan writes 3 beats (r8 d''8~ d''4 d''8 bes'8~ / a'8~) in 4/4; transcribed with d''2 (tied half note) to complete the 4/4 bar—verify against recording.
+	- bar 11: the scan writes 3 beats (fis'4 g'4. a'8~) with D7 and Gmi; transcribed with fis'2 to complete the 4/4 bar—verify against recording.
+	- bar 14: the last two eighths are read as G4 tied to G4 in bar 15.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:m | s1 | a2:m7.5- d2:7 | s1 | \myEndLine
+	g1:m | c1:m | f1 | bes1 | \myEndLine
+	ees1 | s1 | d2:7 g2:m | fis1:7.9+ | \myEndLine
+	ees1:7 | s2 d2:7 | g1:m | a2:m7.5- d2:7.9+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key g \minor
+
+	r8 d''8 ~ d''2 d''8 bes'8 ~ |
+	bes'2. r4 |
+	r8 d''8 ~ d''2 d''8 a'8 ~ |
+	a'2. r4 |
+
+	d''4. d''8 d''4 d''4 |
+	ees''4 ees''8 d''8 c''8 bes'4. |
+	a'4. a'8 a'4 a'4 |
+	bes'4 bes'8 a'8 g'8 f'4. |
+
+	g'4. g'8 g'4 g'4 |
+	c''4 c''8 g'8 a'8 g'4. |
+	fis'2 g'4. a'8 ~ |
+	a'2. r4 |
+
+	d''4 d''4 des''4 c''8 bes'8 |
+	r2 a'8 fis'8 g'8 g'8 ~ |
+	g'2. r4 |
+	r1 |
+}
+{% endif %}

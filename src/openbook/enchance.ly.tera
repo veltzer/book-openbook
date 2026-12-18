@@ -1,0 +1,100 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Enchance"
+style = "Jazz"
+composer = "JoAnne Brackeen"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "33115f98-62a8-48b0-9107-ff1f2472d67c"
+location = "rbk2:86"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol. 2 page: real_books_archive.gi/realbk2.pdf, PDF page 93, printed page 86, cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 92.
+	- no tempo is printed on the page; 3/4 waltz tempo is an editorial suggestion.
+	- the last three bars are printed as a grand staff with chord hits and a bass line ending in a repeat barline; the top notes of the treble hits are given in the melody staff.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 3 beat 2: the C scan has both a flat and a natural near the A/Bb space; transcribed as Ab4 matching the Bb scan (Bb4).
+	- bar 6: chord is printed as "Ab/B7", written here as aes/b.
+	- bars 28-30: verify the exact voicings and bass line of the 3-bar grand-staff ending.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2.:sus4 | s2. | ges2.:aug/f | s2. | \myEndLine
+		bes2.:7.5+ | aes2./b | c2.:m7.5- | s2. | \myEndLine
+		e2.:m7.5- | d2.:m7 | bes2.:m7 | aes2.:m7 | \myEndLine
+		ges2./bes | f2./a | e2./gis | g2.:m | \myEndLine
+		e2.:m7.5- | s2. | a2.:m7 | s2. | \myEndLine
+		bes2.:m7 | aes2.:m7 | d2.:7.5+ | s2. | \myEndLine
+		des2.:maj7 | b2.:maj7/aes | a2.:maj7/aes | \myEndLine
+		e2:7 g4:7 | s2 ges4:7 | s4 a2:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 3/4
+	\key c \major
+
+	\repeat volta 2 {
+		f'4 g'8 a'8 r8 f'8 |
+		f'4 g'8 a'8 r8 f'8 |
+		ges'4 aes'8 f'8 ~ f'4 ~ |
+		f'2. |
+		bes'4 des''8 c''8 ~ c''4 |
+		c''4 d''8 c''8 ~ c''4 |
+		ees''4 \times 2/3 { d''4 ees''4 des''4 } |
+		c''2 bes'4 |
+		c''2. |
+		f'4 g'8 a'8 r8 f'8 |
+		bes'2. |
+		aes'2. |
+		des''4 bes'8 aes'8 r8 bes'8 |
+		bes'4 a'8 c''8 ~ c''4 ~ |
+		c''8 bes'8 aes'8 a'8 b'4 |
+		b'4 a'8 bes'8 r8 a'8 |
+		e'2. ~ |
+		e'2. |
+		a'4 \times 2/3 { b'4 a''4 c'''4 } |
+		c'''2 ~ c'''8 b''16 a''16 |
+		bes'2 ~ bes'8 aes'16 ges'16 |
+		aes'2 ~ aes'8 ges'16 f'16 |
+		d'2. ~ |
+		d'2. |
+		f'8. g'16 aes'8. bes'16 r8 des'8 |
+		r8 des'4 ees'4 des'8 |
+		r8 b4 cis'4 r8 |
+		r4 d''4 r8 f''8 |
+		r2 ees''4 |
+		r8 cis''8 r2 |
+	}
+}
+{% endif %}

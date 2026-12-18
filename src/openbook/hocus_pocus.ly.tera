@@ -1,0 +1,138 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Hocus Pocus"
+style = "Jazz"
+composer = "Lee Morgan"
+piece = "Med. Up Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a7568968-8827-4f5d-9e0c-c6e1de3d19b1"
+location = "rbk2:143"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 150, printed page 143.
+	- form as printed: 32-bar AABA.
+	- tempo is an editorial practice suggestion; the page marks "(Med-Up Swing)".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A1 bar 5 and A3 bar 5 (Ami7 Ab7): verify the second triplet (read as Gb, Gb, Gb).
+	- A1 bar 6 and A3 bar 6 (Gmi7 Gb7): verify the triplets (read as rest-Bb-D and Eb-Eb-Gb).
+	- A2 bar 5 (Ami7 Ab7): verify the 16th-note run (read as Gb, F, C, Ab, Bb).
+	- A2 bar 7 (F): verify the beat 2 pickup note (read as C#).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1 |
+	g2:m7 c2:7 |
+	f1 |
+	b2:m7.5- e2:7.9- | \myEndLine
+	a2:m7 aes2:7 |
+	g2:m7 ges2:7 |
+	f4 d4:7.5+ g2:m7 |
+	c1:7.5+ | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f1 |
+	g2:m7 c2:7 |
+	f1 |
+	b2:m7.5- e2:7.9- | \myEndLine
+	a2:m7 aes2:7 |
+	g2:m7 ges2:7 |
+	f1 |
+	c2:m7 f2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes2:maj7 g2:m7 |
+	c2:m7 f2:7.5+ |
+	bes1:maj7 |
+	bes2:maj7 aes2:7 | \myEndLine
+	g1:7 |
+	s1 |
+	g1:m7 |
+	c1:7.5+ | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f1 |
+	g2:m7 c2:7 |
+	f1 |
+	b2:m7.5- e2:7.9- | \myEndLine
+	a2:m7 aes2:7 |
+	g2:m7 ges2:7 |
+	f4 d4:7.5+ g2:m7 |
+	c1:7.5+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Up Swing" 4 = 160
+	\time 4/4
+	\key f \major
+
+	c'8 c''8 r4 r4 r8 cis'8 |
+	d'8 d''4 d''8 ~ d''4 c''4 |
+	d'8 c''8 r4 r4 r8 d'8 |
+	e'8 e''4 e''8 ~ e''4 d''4 |
+	e''8 gis'8 \times 2/3 { a'8 c''8 e''8 } \times 2/3 { ges''8 ges''8 ges''8 } r4 |
+	r8 g'8 \times 2/3 { r8 bes'8 d''8 } \times 2/3 { ees''8 ees''8 ges''8 } r4 |
+	d''4 r8 d''8 r4 a''4 |
+	r8 aes''4. ~ aes''4 r8 ges'8 |
+
+	c''8 c'8 r4 r4 r8 cis'8 |
+	d'8 d''4 d''8 ~ d''4 c''4 |
+	d'8 c''8 r4 r4 r8 d'8 |
+	e'8 e''4 e''8 ~ e''4 d''4 |
+	e''8 g'8 r8 c''8 ges''16 f''16 c''16 aes'16 bes'4 |
+	d''8 g'8 r8 c''8 ges''16 fes''16 des''16 b'16 bes'4 |
+	r4 r8 cis''8 d''8 a'4 g'8 |
+	r4 \times 2/3 { c''8 d''8 ees''8 } f''4 a'4 |
+
+	f''4 r8 a''8 r4 r8 ees''8 |
+	r4 r8 aes''8 r4 r8 f''8 |
+	r2 r4 r8 gis''8 |
+	a''4 f''8 d''8 r4 r8 f''8 |
+	r4 r8 f''8 r4 r8 f''8 |
+	r4 r8 f''8 r4 r8 e''8 ~ |
+	e''4. f''8 ( f''4. ) e''8 |
+	r8 g'8 c''8 d''8 r8 ees''8 ~ \times 2/3 { ees''8 des''8 ees''8 } |
+
+	c''8 c'8 r4 r4 r8 cis'8 |
+	d'8 d''4 d''8 ~ d''4 c''4 |
+	d'8 c''8 r4 r4 r8 d'8 |
+	e'8 e''4 e''8 ~ e''4 d''4 |
+	e''8 gis'8 \times 2/3 { a'8 c''8 e''8 } \times 2/3 { ges''8 ges''8 ges''8 } r4 |
+	r8 g'8 \times 2/3 { r8 bes'8 d''8 } \times 2/3 { ees''8 ees''8 ges''8 } r4 |
+	d''4 r8 d''8 r4 a''4 |
+	r8 aes''4. ~ aes''4 g'8 a'8 |
+}
+{% endif %}

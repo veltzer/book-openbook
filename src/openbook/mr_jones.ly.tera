@@ -1,0 +1,106 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Mr. Jones"
+style = "Jazz"
+composer = "Elvin Jones"
+piece = "Med. Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1168afe2-3014-4227-a88c-734b78656511"
+location = "rbk2:253"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 260, printed page 253, cross-checked against Real Book Vol 2 in Bb (PDF page 259, printed page 253).
+	- head is marked "(Bs. and Horns 8va Unison)" over "(Ami7)" with a 2/4 bar at bar 6 before returning to 4/4.
+	- tempo is an editorial practice suggestion for "Med. Swing".
+	- the page also prints a 12-bar "(Solos:" minor blues form at the bottom (4 bars Am7 | 2 bars Dm7 | Am7 | F7 | E7#9 | Am | Bm7b5 E7#9), not included in the head.
+	TODO:
+	- proofread every note, rhythm, chord, and bar against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	a1:m7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	\time 2/4
+	s2 |
+	\time 4/4
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Swing" 4 = 132
+	\time 4/4
+	\key c \major
+
+	\partial 8 a8 |
+	c'8 r8 d'8 c'8 ~ c'4 r8 g'8 |
+	e'8 r8 g'8 d'8 ~ d'4 r8 a8 |
+	c'8 r8 d'8 c'8 ~ c'4 r8 a8 |
+	c'8 a8 r8 a8 c'8 a8 r8 a8 |
+	d'8 e'4^> c'4^> a4^> g8 |
+	\time 2/4
+	a4 r8 a8 |
+	\time 4/4
+	c'8 r8 d'8 c'8 ~ c'4 r8 g'8 |
+	e'8 r8 g'8 d'8 ~ d'4 r8 a8 |
+	c'8 r8 d'8 c'8 ~ c'4 r8 g'8 |
+	e'8 r8 g'8 d'8 ~ d'4 r4 |
+	c''4 r4 b'4 r4 |
+	a'4 r4 g'4 r8 g'8 |
+	e'8 r8 g'8 d'8 ~ d'4 r8 a8 |
+	c'8 r8 d'8 c'8 ~ c'4 r8 g'8 |
+	e'8 r8 g'8 d'8 ~ d'4 r8 a8 |
+	c'8 r8 d'8 c'8 ~ c'4 r8 g'8 |
+	e'8 r8 g'8 d'8 ~ d'4 r4 |
+	r8 c''4.^> b'4 r4 |
+	a'4 r8 g'8^> ~ g'4 r8 g'8 |
+	e'8 r8 g'8 d'8 ~ d'4 r8 a8 |
+	c'8 r4 a8 c'8 r4 a8 |
+	c'8 \parenthesize a8 c'8 a8 ~ a2 |
+}
+{% endif %}

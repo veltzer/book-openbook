@@ -1,0 +1,84 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Opus De Funk"
+style = "Jazz"
+composer = "Horace Silver"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "59ee48e2-0a8e-481a-aab9-13846e8478d2"
+location = "rbk2:278"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol. 2 page: real_books_archive.gi/realbk2.pdf, PDF page 285, printed page 278 (top half), cross-checked against real_books_archive.gi/Real Book Vol 2 in Bb.pdf (PDF page 284).
+	- form as printed: 12-bar blues in Bb with a repeat barline at the end.
+	- tempo printed as quarter = 200.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 10: F7 is printed near the end of bar 10 (around beat 3/4); placed on beat 3 (half-bar Cm7 / F7) to match the Bb scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1 |
+		s1 |
+		s1 |
+		bes1:7 | \myEndLine
+		ees1:7 |
+		s1 |
+		bes1 |
+		s1 | \myEndLine
+		c1:m7 |
+		c2:m7 f2:7 |
+		bes1 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 200
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+		bes'8 f'8 r4 bes'8 bes'8 bes'8 c''8 |
+		d''8 f'8 r4 d''8 f'8 e''8 f''8 |
+		g''8 bes''8 e''4 ees''4 d''8 c''8 ~ |
+		c''2. r8 f'8 |
+		g'8 f'8 r4 bes'8 bes'8 bes'8 c''8 |
+		des''8 bes'8 f'8 ges'8 bes'8 f'8 g'8 bes'8 |
+		r8 d''8 cis''8 d''8 c''8 bes'8 g'8 f'8 |
+		f'4 r4 r8 c''8 \times 2/3 { cis''8 d''8 f''8 } |
+		f''8 f''8 f''8 f''8 ees''8 bes'8 f''8 f''8 |
+		f''8 f''8 ees''8 f''8 des''8 bes'8 c''8 bes'8 |
+		des''8 bes'8 c''8 bes'8 c''8 bes'8 g'8 f'8 |
+		r1 |
+	}
+}
+{% endif %}

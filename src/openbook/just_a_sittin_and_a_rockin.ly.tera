@@ -1,0 +1,119 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Just A-Sittin' And A-Rockin'"
+style = "Jazz"
+composer = "Duke Ellington, Billy Strayhorn, Lee Gaines"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d31c69e9-f46a-4a03-839a-70ea035a2efc"
+location = "rbk2:191"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 198, printed page 191.
+	- composer printed on scan as "Ellington-Strayhorn-Gaines"; expanded to full names.
+	- form as printed: 32-bar AABA with a 2-bar parenthesized turnaround at the end.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 22: verify the last three eighth notes (written as a'8 b'8 c''8).
+	- bar 28: verify the rhythm of the last two notes (written as r8 cis'4 d'8).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	f2. f4:7 | bes2 f4 f4:7.5+ | bes2 f2 | bes2 f4 f4:7.5+ | \myEndLine
+	bes2 f2 | bes2 b2:dim | f2 d2:m7 | bes4:m6 g4:m7 f4:6 f4:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes2 f2 | bes2 f4 f4:7.5+ | bes2 f2 | bes2 f4 f4:7.5+ | \myEndLine
+	bes2 f2 | bes2 b2:dim | f2 d2:m7 | bes4:m6 g4:m7 f4:6 e4:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a2:m a2:m7+ | a2:m7 a2:m6 | a1:m | a2:m d4:m6 e4:7 | \myEndLine
+	a1 | s1 | b2:m7 e2:9 | g2:m7 c2:9 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	f2. f4:7 | bes2 f4 f4:7.5+ | bes2 f2 | b2 f4 f4:7.5+ | \myEndLine
+	bes2 f2 | bes2 b2:dim | f2 d2:m | g4:m7 c4:7.9- f2 | \myEndLine
+	c2:m6/a d2:7 | des2:7 c2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\partial 4 b4 |
+
+	c'8 d'8 f'4 g'8 c'4. ~ |
+	c'2. r8 cis'8 |
+	d'8 f'8 g'4 a'8 c'4. ~ |
+	c'2. r8 cis'8 |
+	d'8 f'8 g'4 a'8 c''4. ~ |
+	c''2 r8 bes'4 a'8 |
+	f'8 g'8 f'8 des'8 d'8 d'4. ~ |
+	d'2. r8 cis'8 |
+
+	d'8 f'8 g'4 a'8 c'4. ~ |
+	c'2. r8 cis'8 |
+	d'8 f'8 g'4 a'8 c'4. ~ |
+	c'2. r8 cis'8 |
+	d'8 f'8 g'4 a'8 c''4. ~ |
+	c''2 r8 bes'4 a'8 |
+	f'8 g'8 f'8 des'8 d'8 d'4. ~ |
+	d'2. r4 |
+
+	e'8 a'8 b'4 c''8 b'8 c''4 |
+	c''8 b'8 b'8 c''8 ( d''8 ) a'4. |
+	\times 2/3 { b'4 c''4 d''4 } c''4. a'8 |
+	gis'8 a'4. ~ a'2 |
+	fis'2 f'8 e'8 f'8 d'8 ~ |
+	d'8 cis'8 d'8 e'8 gis'8 a'8 b'8 c''8 |
+	d''4. gis'8 ( a'4. ) b'8 ( |
+	b'8 ) c''4. g'8 a'4 b8 |
+
+	c'8 d'8 f'4 g'8 c'4. ~ |
+	c'2 r4 r8 cis'8 |
+	d'8 f'8 g'4 a'8 c'4. ~ |
+	c'2 r8 cis'4 d'8 |
+	d'8 d'8 d'8 d'8 f'8 c''4. ~ |
+	c''2 d''4. c''8 |
+	a'8 g'8 f'8 cis'8 d'8 d'4. |
+	f'4. g'8 ( f'2 ) |
+	r1 |
+	r1 |
+}
+{% endif %}

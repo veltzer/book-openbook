@@ -1,0 +1,151 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Moving Out"
+style = "Jazz"
+composer = "Sonny Rollins"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ee10545e-d617-420c-ae88-614f34d1fa1b"
+location = "rbk2:251"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 258, printed page 251 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 257).
+	- form as printed: 4-bar Intro (with pickup) followed by 32-bar ABAC form.
+	- no tempo is printed on the page; metronome mark 4 = 160 is an editorial practice suggestion.
+	- "%" signs in the chord line are written as held chords; "NO CHORD" in Intro bars 3-4 is written as spacer rests.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bar 1 beat 3-4 and bar 2: the hits are printed as eighth notes after rests; transcribed as dotted-quarter rest + eighth note to fill 4/4.
+	- Intro bar 4 beat 2-4: `c''8` on beat 2-and could be `cis''8` (no accidental printed).
+	- A bar 1 has a left repeat barline in the scan with no matching right repeat barline; omitted.
+	- A bar 6: beat 3 rest + beat 4 triplet written as quarter rest + eighth-note triplet to fill 4/4.
+	- B bar 6: printed `B7 alt.`, written as `b1:7.5+.9+`.
+	- C bar 10 beat 3: `des''4` could be `d''4` (Bb book shows natural on E5).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\partial 8 s8 |
+	f2:7 f2:7/a |
+	bes2 b2:dim7 |
+	c2:7sus4 s2 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f1:maj7 |
+	s1 |
+	s1 |
+	c1:7sus4 | \myEndLine
+	f2:maj7 a2:m7 |
+	d2:7 g2:m7 |
+	a2:m7 bes2:maj7 |
+	c2:7sus4 c4:7 b4:7.9- | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	e1:m7 |
+	a1:7 |
+	d1:m |
+	s1 | \myEndLine
+	fis1:m7 |
+	b1:7.5+.9+ |
+	g1:m7 |
+	c1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f1:maj7 |
+	s1 |
+	s1 |
+	c1:7sus4 | \myEndLine
+	f1:maj7 |
+	f1:7 |
+	bes1:7 |
+	c2:m7 f2:7 | \myEndLine
+	bes1:7 |
+	ges1:dim7 |
+	f1:maj7 |
+	d1:7.9- | \myEndLine
+	g1:m7 |
+	c1:7sus4 |
+	f2:maj7 bes2 |
+	b2:dim7 f2:6 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 160
+	\time 4/4
+	\key f \major
+
+	\partial 8 c''8 |
+	f''8 g''8 f''8 d''8 r4. f''8 |
+	r4. f''8 r4. f''8 |
+	r8 cis''8 \times 2/3 { d''8 e''8 f''8 } g''8 f''8 e''8 d''8 |
+	cis''8 d''8 e''8 c''8 d''8 ees''8 d''8 c''8 |
+
+	f'8 g'8 a'8 c''8 d''8 c''8 a'8 c''8 |
+	f'8 g'8 d''8 c''8 a'8 g'8 f'8 cis'8 |
+	d'4 a'4 d'2 |
+	r1 |
+	f'8 g'8 a'8 c''8 d''8 g'8 a'8 c''8 |
+	d'8 g'8 fis'8 cis''8 r4 \times 2/3 { c''8 d''8 c''8 } |
+	a'8 b'8 c''8 bes'8 c''8 d''8 e''8 f''8 |
+	g''8 f''8 e''8 d''8 c''8 c'''8 r4 |
+
+	r2 e'8 g'8 b'8 d''8 |
+	cis''8 d''8 e''8 g''8 fis''8 e''8 d''8 cis''8 |
+	d''8 a'8 r4 r2 |
+	r1 |
+	f''8 ees''8 f''8 ees''8 d''8 des''8 c''8 bes'8 |
+	a'8 bes'8 b'8 c''8 d''8 c''8 b'8 a'8 |
+	bes'8 a'8 bes'8 c''8 d''8 e''8 d''8 c''8 |
+	gis'8 a'8 c''8 e'8 f'8 g'8 a'8 c''8 |
+
+	f'4. a'16 g'16 f'4. a'16 f'16 |
+	c''4. ees''16 d''16 c''4. bes'8 |
+	a'4 r4 r2 |
+	r2 \acciaccatura fis''8 g''2 |
+	r8 c''8 d''8 ees''8 d''8 c''8 d''8 c''8 |
+	a'8 bes'8 a'8 g'8 ges'8 f'8 e'8 f'8 |
+	d''8 ees''8 e''8 f''8 e''8 ees''8 d''8 c''8 |
+	c''4 r4 r2 |
+	r8 d''8 ees''8 ges''8 g''8 f''8 ees''8 d''8 |
+	c''8 d''8 e''8 g''8 ~ g''2 |
+	r2 c''8 c''8 c''8 c''8 |
+	fis''8 fis'8 g'8 a'8 bes'8 c''8 d''8 c''8 |
+	d''8 d''8 d''8 d''8 ees''8 d''8 des''8 c''8 |
+	g'8 a'8 bes'8 c''8 des''4 \times 2/3 { bes'8 bes'8 a'8 } |
+	a'4 r4 g'4 r4 |
+	r4 r8 a'8 r2 |
+}
+{% endif %}

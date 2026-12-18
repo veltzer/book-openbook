@@ -1,0 +1,97 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Shutter Bug"
+style = "Jazz"
+composer = "J. J. Johnson"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5ae979ed-ee52-4602-85b5-d1989c34ea41"
+location = "rbk2:322"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 329, printed page 322 (cross-checked against real_books_archive.gi/Real Book Vol 2 in Bb.pdf, PDF page 328).
+	- form as printed: 20-bar tune (five 4-bar lines).
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	- "%" signs in the chord line are written as held chords.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 17-18: the rhythm of the two-note figures (r8 des''4. f'4 r4 and r8 c''4. d'4 r4) and the parenthesized flat on des'' in bar 17 should be verified against a recording.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:m9 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	g1:m9 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	c1:m9 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	g1:m9 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	bes2:m7 ees2:9 |
+	a2:m7.5- d2:7.5+.9- |
+	g1:m9 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key g \minor
+
+	g'8 r4 g'8 r4 r8 g'8 |
+	r4 r8 g'8 r4 r8 g'8 |
+	r4 r8 bes'8 r4 r8 bes'8 |
+	r4 r8 g'8 r2 |
+	g'8 r4 g'8 r4 r8 g'8 |
+	r4 r8 g'8 r4 r8 g'8 |
+	r4 r8 bes'8 r4 r8 bes'8 |
+	r1 |
+	g'8 r4 g'8 r4 r8 bes'8 |
+	r4 r8 bes'8 r4 r8 bes'8 |
+	r4 r8 bes'8 r4 r8 bes'8 |
+	r4 r8 g'8 r2 |
+	g'8 r4 g'8 r4 r8 g'8 |
+	r4 r8 g'8 r4 r8 g'8 |
+	r4 r8 bes'8 r4 r8 bes'8 |
+	r1 |
+	r8 des''4. ( f'4 ) r4 |
+	r8 c''4. ( d'4 ) r4 |
+	r2 g'4 r4 |
+	g'8 r4 g'8 ~ g'2 |
+}
+{% endif %}

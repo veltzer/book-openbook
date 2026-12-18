@@ -1,0 +1,123 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Petits Machins"
+style = "Jazz"
+composer = "Miles Davis"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2951fde0-58be-4806-a585-6b3f08b21d49"
+location = "rbk2:294"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 301, printed page 294.
+	- form as printed: 3-bar Intro (4/4, 4/4, 3/4), repeated 6-bar A (two identical 3-bar phrases in 4/4, 4/4, 3/4), and 10-bar B ("Solos: F-Pedal", 4/4).
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bar 1 (F): beat 2.5-4 is written on the scan as a dotted half note following a quarter and an eighth; written here as an eighth tied to a half note.
+	- B bar 3 (Bbm7/F): beat 2.5 is written as Bb4 (the scan has no flat on beat 2.5 and a flat on beat 3.5).
+	- B bar 7 (Fm7): check the exact pitches of the first two triplet dyads.
+	- B bars 9-10 (Fm7): verify the upper note of the dyad (read as Ab5).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s2. s8 c8:7.9+ |
+	s2. s8 des8:7.9+ |
+	\time 3/4
+	s8 d4:7.9+ ees4:7.9+ e8:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		\time 4/4
+		s2. s8 c8:7.9+ |
+		s2. s8 des8:7.9+ |
+		\time 3/4
+		s8 d4:7.9+ ees4:7.9+ e8:7.9+ | \myEndLine
+		\time 4/4
+		s2. s8 c8:7.9+ |
+		s2. s8 des8:7.9+ |
+		\time 3/4
+		s8 d4:7.9+ ees4:7.9+ e8:7.9+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\time 4/4
+	f1 |
+	e1:7.9+/f |
+	bes1:m7/f | \myEndLine
+	e1:7.9+/f |
+	d1:7.9+/f |
+	e1:7.9+/f | \myEndLine
+	f1:m7 |
+	f1:m7 |
+	f1:m7 |
+	f1:m7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r4 r8 bes'8 bes'4. ees'8 |
+	r4 r8 bes'8 bes'4. e'8 ~ |
+	\time 3/4
+	e'8 f'4 fis'4 g'8 |
+
+	\repeat volta 2 {
+		\time 4/4
+		r4 r8 bes'8 bes'4. ees'8 |
+		r4 r8 bes'8 bes'4. e'8 ~ |
+		\time 3/4
+		e'8 f'4 fis'4 g'8 |
+		\time 4/4
+		r4 r8 bes'8 bes'4. ees'8 |
+		r4 r8 bes'8 bes'4. e'8 ~ |
+		\time 3/4
+		e'8 f'4 fis'4 g'8 |
+	}
+
+	\time 4/4
+	<f' c''>4 <g' d''>8 <a' e''>8 ~ <a' e''>2 ~ |
+	<a' e''>2. r4 |
+	r4 aes'8 bes' c'' bes' aes' g' |
+	\times 2/3 { f'4 ges' f' } \times 2/3 { e'4 d' r4 } |
+	r8 <f' c''>2.. ~ |
+	<f' c''>1 |
+	\times 2/3 { r4 <des' aes'>4 <ees' bes'>4 } \times 2/3 { <f' c''>4 <f' c''>2 ~ } |
+	<f' c''>1 |
+	<bes' aes''>1 ~ |
+	<bes' aes''>1 |
+}
+{% endif %}

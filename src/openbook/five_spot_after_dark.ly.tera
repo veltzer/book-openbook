@@ -1,0 +1,80 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Five Spot After Dark"
+style = "Jazz"
+composer = "Benny Golson"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "aaeabd3e-5d3a-41d8-a70b-4f1178ec26d2"
+location = "rbk2:104"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 111, printed page 104 (also cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 110).
+	- form as printed: 12-bar minor blues in B minor, no repeats.
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	- bar 12 turnaround (C#mi7 F#7) is parenthesized on the scan and included directly.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	b1:m7 |
+	s1 |
+	s1 |
+	s2 dis2:dim7 | \myEndLine
+	e1:m7 |
+	s1 |
+	b1:m7 |
+	s1 | \myEndLine
+	g1:13 |
+	fis1:13 |
+	b1:m7 |
+	cis2:m7 fis2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key b \minor
+
+	r8 b8 d'8 fis'8 b'4-. b'4-. |
+	a'4 b'8 a'8 r2 |
+	r8 b8 d'8 fis'8 b'4 b'4 |
+	a'4 b'8 a'8 r2 |
+	r8 e'8 g'8 b'8 d''4 b'4 |
+	r8 e'8 g'8 b'8 d''4 b'4 |
+	r8 b8 d'8 fis'8 b'4 b'4 |
+	a'4 d''8 b'8 r4 r8 d'8 |
+	f'4. b'8 ( d''4 ) f'8 dis'8 |
+	e'4. b'8 ( d''4 ) e'8 cis'8 |
+	d'4. b'8 ( d''2 ~ ) |
+	d''2. r4 |
+}
+{% endif %}

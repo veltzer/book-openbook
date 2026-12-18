@@ -1,0 +1,120 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Wendy"
+style = "Jazz"
+composer = "Paul Desmond"
+piece = "Med. Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e882d560-52e5-4879-b5ec-7e7ee6902e8a"
+location = "rbk2:390"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 397, printed page 390 (using Real Book Vol 2 in Bb.pdf, PDF page 398, to verify noteheads and rhythms).
+	- form as printed: 32-bar ABAC form with a 1-eighth pickup and a 1-bar Coda ("Take Coda for out only").
+	- key signature of three flats (Eb), 4/4 meter, and editorial tempo matching "Med. Swing".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	ees1:maj7 | c2:7sus4 c2:7 | f1:m7 | bes1:7 | \myEndLine
+	g1:m7 | c1:7 | aes1:m7 | des1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:m7 | ges1:dim7.7+ | f1:m7 | d2:m7 g2:7.5+ | \myEndLine
+	c1:m7 | f1:7 | bes1:7sus4 | bes1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	ees1:maj7 | c2:7sus4 c2:7 | f1:m7 | bes1:7 | \myEndLine
+	g1:m7 | c1:7 | aes1:m7 | des1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	ees1:maj7 | a2:m7 d2:7 | g2:7sus4 g2:7 | c1:7 | \myEndLine
+	f1:m7 | bes2:7sus4 bes2:7 | b1:maj7 | e1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	ees1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Swing" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	\partial 8 bes8 |
+	f'8 g'8 ~ g'2 r8 bes8 |
+	g'8 bes4 f'8 bes8 f'4 bes8 |
+	f'8 g'8 ~ g'2. ~ |
+	g'1 |
+	a'8 bes'8 ~ bes'2. |
+	a'8 bes'4. a'8 bes'4. |
+	a'8 b'8 c''2. ~ |
+	c''2. r4 |
+
+	r4 d''2. |
+	d''4 ees''2 c''4 |
+	g'1 |
+	f'4 g'2 f'4 |
+	ees'2. d'4 |
+	ees'4 f'2 d'4 |
+	c'1 ~ |
+	c'2 r4 r8 bes8 |
+
+	f'8 g'8 ~ g'2 r8 bes8 |
+	g'8 bes4 f'8 bes8 f'4 bes8 |
+	f'8 g'8 ~ g'2. ~ |
+	g'1 |
+	a'8 bes'8 ~ bes'2. |
+	a'8 bes'4. a'8 bes'4. |
+	a'8 b'8 c''2. ~ |
+	c''2. r4 |
+
+	r4 bes'2 g'8 bes'8 |
+	c''4 c''4 b'4 a'4 |
+	d'1 |
+	f'4 g'4 a'4 bes'4 |
+	c'1 |
+	f'4 ees'4 d'4 f'4 |
+	ees'1 ~ |
+	ees'1^\markup { \musicglyph #"scripts.coda" } |
+
+	ees'1^\markup { "Take Coda for out only" } |
+}
+{% endif %}

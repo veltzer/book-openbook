@@ -1,0 +1,189 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Brazilian Beat"
+style = "Jazz"
+composer = "Barney Kessel"
+piece = "Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d062d286-2390-4960-b31a-e2106a6ab2c9"
+location = "rbk2:41"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 48, printed page 41.
+	- form as printed: 4-bar repeated Intro (2-bar rhythm pattern repeated), 16-bar repeated A (from Segno) with 1st/2nd endings, 16-bar B with "D.S. al 2nd End.", and 4-bar repeated Coda ("Coda Out Chorus Only") with 1st/2nd endings.
+	- no tempo is printed on the page; marked "(Samba)".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 1-4: printed as 2 bars of samba rhythm slashes plus a 2-bar repeat sign, with an optional 3-note pickup in bar 4.
+	- B bar 15 (Cø7): the printed rhythm (quarter, tied eighth, quarter/dotted-quarter?, eighth) appears to be 7/8 as written; transcribed as dotted-quarter, eighth, dotted-quarter, eighth to fit 4/4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		bes2:m7 ees2:7 |
+		bes2:m7 ees2:7 |
+		bes2:m7 ees2:7 |
+		bes2:m7 ees2:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes2:m7 ees2:7 |
+		bes2:m7 ees2:7 |
+		bes2:m7 ees2:7 |
+		bes2:m7 ees2:7 | \myEndLine
+		bes2:m7 ees2:7 |
+		bes2:m7 ees2:7 |
+		bes2:m7 ees2:7 |
+		bes2:m7 ees2:7 | \myEndLine
+		ees2:m7 aes2:7 |
+		des1:maj7 |
+		c2:m7.5- f2:7.5+ |
+		bes1:m7 | \myEndLine
+		c1:m7.5- |
+		c2:m7.5- f2:7.5+ |
+		bes1:m7 |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees2:m7 aes2:7 |
+	des1:maj7 |
+	c2:m7.5- f2:7.5+ |
+	bes1:m7 | \myEndLine
+	ees2:m7 aes2:7 |
+	des1:maj7 |
+	c2:m7.5- f2:7.5+ |
+	bes1:m7 | \myEndLine
+	ees2:m7 aes2:7 |
+	des1:maj7 |
+	c2:m7.5- f2 |
+	bes1:m7 | \myEndLine
+	des1:7 |
+	s1 |
+	c1:m7.5- |
+	f1:7.5+ | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		c1:m7.5- |
+		c2:m7.5- f2:7.5+ |
+		bes1:m7 |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba" 4 = 160
+	\time 4/4
+	\key bes \minor
+
+	\repeat volta 2 {
+		\improvisationOn
+		b'4. b'8 ~ b'4. b'8 ~ |
+		b'8 b'4 b'8 b'4 b'4 |
+		b'4. b'8 ~ b'4. b'8 ~ |
+		b'8 b'4 b'8 \improvisationOff r8 f'8 aes'8 bes'8 |
+	}
+
+	\repeat volta 2 {
+		c''4^\markup { \musicglyph #"scripts.segno" } des''8 ees''8 ~ ees''2 ~ |
+		ees''2. r8 bes'8 |
+		aes'4 bes'8 c''8 f'2 ~ |
+		f'2 r8 f'8 aes'8 bes'8 |
+		c''4 des''8 ees''8 ~ ees''2 ~ |
+		ees''2. r8 bes'8 |
+		ges'4 aes'8 bes'8 f'2 ~ |
+		f'1 |
+		des''2. c''4 |
+		bes'1 |
+		aes'2 g'2 |
+		f'2 r8 f'8 aes'8 bes'8 |
+		c''8 c''8 c''8 c''8 c''8 c''8 c''8 c''8 |
+		c''8 c''8 c''8 c''8 des''8 des''8 des''8 des''8 |
+		f'2 r2 |
+	} \alternative {
+		{
+			r2 r8 f'8 aes'8 bes'8 |
+		}
+		{
+			r1^\markup { To Coda \musicglyph #"scripts.coda" } |
+		}
+	}
+
+	des''2. c''4 |
+	bes'1 |
+	aes'2 g'2 |
+	f'1 |
+	des''2. c''4 |
+	bes'1 |
+	aes'2 des''8 des''8 des''8 des''8 |
+	f'1 |
+	des''2. c''4 |
+	bes'1 |
+	aes'2 g'2 |
+	f'2 r8 f'8 aes'8 bes'8 |
+	c''8 c''8 c''8 c''8 c''8 c''8 c''8 c''8 |
+	c''8 c''8 c''8 c''8 c''8 c''8 c''8 c''8 |
+	c''4. c''8 c''4. c''8 |
+	r2 r8 f'8 aes'8 bes'8^\markup { D.S. al 2nd End. } |
+
+	\repeat volta 2 {
+		c''8^\markup { \musicglyph #"scripts.coda" Coda Out Chorus Only } c''8 c''8 c''8 c''8 c''8 c''8 c''8 |
+		c''8 c''8 c''8 c''8 des''8 des''8 des''8 des''8 |
+		f'2 r2 |
+	} \alternative {
+		{
+			r2 r8 f'8 aes'8 bes'8 |
+		}
+		{
+			r1 |
+		}
+	}
+}
+{% endif %}

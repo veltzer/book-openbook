@@ -1,0 +1,139 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Harlequin"
+style = "Jazz"
+composer = "Wayne Shorter"
+piece = "Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "31dfe3f2-2bac-4a95-bc81-66675093978d"
+location = "rbk2:136"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 143, printed page 136 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 142).
+	- tempo is an editorial ballad practice suggestion.
+	- the 2-bar "%" repeat in the Intro is written out explicitly.
+	- slash-notation bars and rhythmic cues are written using \improvisationOn.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 1-2 (A4): the scan writes a single unbarred 7-beat figure (r8 d'8 e'8 d'4 e'8 d'8 d'4 e'8 d'8 d'4 e'8) without a middle barline; split into two 4/4 bars with an eighth rest at the end of each bar.
+	- A bar 4 (Ebmi7 Ebmi7/Db): the beamed group on beats 1-2 looks like two 16ths in the scan but would leave the bar short an eighth; transcribed as eighth notes (bes'4 aes'8 ges'8 aes'4 aes'8. bes'16).
+	- A bar 14 (Eb7(b9) Ab+7): the "-3-" over beat 4 is transcribed as \times 2/3 { c''4 f'8 } tied from beat 2.
+	- A bar 24 (E+7 A7(#9)): the 16th-note run up to c''' is read as d''16 f''16 g''16 c'''16 (verify middle pitches).
+	- verify complete D.S. al Coda navigation and playback.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	a1:sus4 | s1 | cis1:m7 | s1 | \myEndLine
+	ees2/aes des2/ees | e2/a bes4/c c4/bes | ees2/aes des2/ees | e2/a bes4/c c4/bes | \myEndLine
+	e1/fis | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	e1:7 | d1:m7/g | a2:maj7/b bes4:m7 a4:maj7 | ees2:m7 ees2:m7/des | \myEndLine
+	ees2/aes des2/ees | e2/a bes4/c c4/bes | e1:7 | d1:m7/g | \myEndLine
+	b2:m7 e2/fis | e2:m7 e2:aug7 | g1:maj7/a | s1 | \myEndLine
+	des2/f c2:m7/e | ees2:7.9- aes2:aug7 | aes2:m7.5- b4:m7 e4:7 | bes4:m7 ees4:7 a4:m7 d4:7 | \myEndLine
+	e1/fis | s1 | e1:7 | d1:m7/g | \myEndLine
+	a2:maj7/b bes4:m7 a4:maj7 | c2:maj7/d c2:13 | b1:m7 | e2:aug7 a2:7.9+ | \myEndLine
+	c1:m7/f | f1:13 |
+	\repeat volta 2 {
+		c1:m7/f | f1:13 |
+	} \myEndLine
+	cis1:m7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		ees2/aes des2/ees | e2/a bes4/c c4/bes |
+	}
+	ees2/aes des2/ees | e2/a bes4/c c4/bes | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Ballad" 4 = 65
+	\time 4/4
+	\key c \major
+
+	r8 d'8 ( e'8 ) d'4 e'8 ( d'8 ) r8 |
+	d'4 e'8 ( d'8 ) d'4 e'8 r8 |
+	\improvisationOn b4 b b b |
+	b4 b b b \improvisationOff |
+	g'4. aes'8 ~ aes'2 |
+	e'4. f'8 g'2 |
+	g'4. aes'8 ~ aes'2 |
+	e'4. f'8 g'2 |
+	\improvisationOn b4 b b b |
+	b4 b b \improvisationOff r8 gis'8 |
+
+	\textMark \markup { \musicglyph "scripts.segno" }
+	b'8 gis'8 b'2 r8 cis''8 |
+	d''2. r8 cis''8 |
+	cis''4 \times 2/3 { cis''8 b'8 a'8 } bes'4 \times 2/3 { r8 gis'8 a'8 } |
+	bes'4 aes'8 ges'8 aes'4 aes'8. bes'16 |
+	g'4. aes'8 ~ aes'2 |
+	e'4. f'8 g'2 |
+	b'8_\markup { To Coda \musicglyph "scripts.coda" } gis'8 b'2 r8 gis'8 |
+	d''2. r4 |
+	cis''4 \times 2/3 { cis''8 b'8 a'8 } gis'4 \times 2/3 { a'8 b'8 cis''8 } |
+	b'4 \times 2/3 { r8 e''8 d''8 } c''4 \times 2/3 { r8 g''8 f''8 } |
+	e''4 \improvisationOn b4 b b |
+	b4 b b \improvisationOff fis'8 a'8 |
+	g'2 bes'4. aes'8 |
+	g'4 c''2 ~ \times 2/3 { c''4 f'8 } |
+	aes'2 b'4. g'8 |
+	aes'4 g'4 g'4 fis'4 |
+	fis'1 |
+	r2 r4 r8 gis'8 |
+	b'8 gis'8 b'2 r8 gis'8 |
+	d''1 |
+	cis''4 \times 2/3 { cis''8 b'8 a'8 } bes'4 \times 2/3 { r8 gis'8 a'8 } |
+	e''4 \times 2/3 { e''8 d''8 c''8 } f''4 \times 2/3 { c''8 d''8 f''8 } |
+	d''1 |
+	c''2. ( d''16 f''16 g''16 c'''16 ~ |
+	c'''1 ) |
+	r1 |
+	\repeat volta 2 {
+		\improvisationOn b4^\markup { 3x } b b b |
+		b4 b b b \improvisationOff |
+	}
+	\improvisationOn b4 b b b |
+	b4 b b \improvisationOff r8 gis'8_\markup { \bold\tiny { D.S. al Coda } } |
+
+	\textMark \markup { \musicglyph "scripts.coda" }
+	\repeat volta 2 {
+		\improvisationOn b4.^\markup { Open Solos } b8 b2 |
+		b4. b8 b4 b |
+	}
+	b4. b8 b2 |
+	b4. b8 b4 b^\fermata \improvisationOff |
+}
+{% endif %}

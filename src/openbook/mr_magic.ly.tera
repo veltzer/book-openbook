@@ -1,0 +1,109 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Mr. Magic"
+style = "Jazz"
+composer = "Ralph MacDonald, William Salter"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "655197dc-7f3a-4cc6-843b-dd1aedba1c4d"
+location = "rbk2:254"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 261, printed page 254.
+	- attributed to Ralph MacDonald and William Salter (printed as "G. Washington" in the Real Book, for Grover Washington Jr., who popularized it).
+	- form as printed: 18-bar repeated chorus (8-bar A, 6-bar B, 4-bar C vamp) ending with a closing repeat sign.
+	- no tempo is printed on the page; metronome mark 4 = 100 is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 2: the first three notes are beamed as eighth notes followed by a quarter rest and two eighths (3.5 beats); transcribed as `c'8 c'8 c'4 r4 g'8 g'8` to complete 4/4.
+	- A bar 5 beat 3: `g'4` is written as a quarter note to complete 4/4 (looks slightly flagged/slurred in the handwriting).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		c1:m7 |
+		f1:7 |
+		bes1:7sus4 | \myEndLine
+		c1:m7 |
+		bes2:m7 ees2:7 |
+		aes2 g2:7 | \myEndLine
+		c1:m7 |
+		f1:7 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		ees1:maj7 |
+		aes1:maj7 |
+		ees1:maj7 | \myEndLine
+		aes1:maj7 |
+		ees1:maj7 |
+		d2:m7.5- g2:7.9- | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		c1:m7 |
+		f1:7 |
+		c1:m7 |
+		f1:7 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 100
+	\time 4/4
+	\key c \minor
+
+	\repeat volta 2 {
+		r8 c'8 c'8 c'8 ~ c'8 c'8 c'8 c'8 ~ |
+		c'8 c'8 c'4 r4 g'8 g'8 |
+		g'4 f'4 ees'4 c'16 c'16 c'16 c'16 ~ |
+		c'2 r8 ees'8 g'8 bes'8 |
+		aes'4. bes'8 g'4 bes'8 g'8 ~ |
+		g'8 ees'8 g'8 aes'8 g'8 r8 ees'8 g'8 |
+		f'4 g'4 aes'8 g'4 f'8 ~ |
+		f'2 g'4 aes'4 |
+
+		g'8 f'8( g'2.) |
+		g'4 f'8 g'8 ~ g'8 f'8 g'8 aes'8 |
+		g'8 f'8( g'2.) |
+		g'4 f'8 g'8 ~ g'8 f'8 g'8 aes'8 |
+		g'4. aes'8( g'2) |
+		r2 r8 c'16 c'16 c'8 c'8 ~ |
+
+		c'1 ~ |
+		c'1 |
+		r1 |
+		r1 |
+	}
+}
+{% endif %}

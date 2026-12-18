@@ -1,0 +1,106 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "On the Trail"
+style = "Jazz"
+composer = "Ferde Grofé"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cf63e049-cf6a-4c7f-9230-430993fe8d7c"
+location = "rbk2:270"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 277, printed page 270, cross-checked against Real Book Vol 2 in Bb (PDF page 276, printed page 270).
+	- form as printed: 4-bar Intro (written out from the 2-bar repeat sign) into a repeated 16-bar chorus.
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	- bar 16 turnaround chords "(D7#9 G7(#9) C7#9b5)" are written as beats 1-2, beat 3, and beat 4.
+	TODO:
+	- proofread every note, rhythm, chord, and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 9 (Abm7): verify whether the whole note is bes' (courtesy flat) or aes'.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:maj7 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		s1 |
+		a2:m7 d2:7 |
+		g1:m7 |
+		c1:7 | \myEndLine
+		aes1:m7 |
+		des1:7 |
+		aes1:m7 |
+		des1:7 | \myEndLine
+		g1:m7 |
+		c1:7 |
+		f1 |
+		d2:7.9+ g4:7.9+ c4:7.9+.5- | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r4 r8 <bes d'>8 <a c'>16 <bes d'>16 <a c'>16 <bes d'>16 <a c'>4 |
+	<a c'>4 <bes d'>4 <g c'>2 |
+	r4 r8 <bes d'>8 <a c'>16 <bes d'>16 <a c'>16 <bes d'>16 <a c'>4 |
+	<a c'>4 <bes d'>4 <g c'>4 \parenthesize f'4 |
+
+	\repeat volta 2 {
+		a'1 ~ |
+		a'2. f'4 |
+		c'1 ~ |
+		c'2. f'4 |
+		c''4 d''4 c''2 ~ |
+		c''4 d''4 \times 2/3 { f'4 g'4 d'4 } |
+		g'1 ~ |
+		g'2. a'4 |
+		bes'1 ~ |
+		bes'2. a'4 |
+		aes'1 ~ |
+		aes'2. g'4 |
+		a'1 ~ |
+		a'4 g'4 \times 2/3 { f'4 d'4 f'4 } |
+		f'1 ~ |
+		f'2. r4 |
+	}
+}
+{% endif %}

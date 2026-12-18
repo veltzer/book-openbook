@@ -1,0 +1,145 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Feels So Good"
+style = "Jazz"
+composer = "Chuck Mangione"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2c784991-f64e-48ec-b920-97e1db21f8b6"
+location = "rbk2:94-95"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol. 2 pages: real_books_archive.gi/realbk2.pdf, PDF pages 101-102, printed pages 94-95, cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 100.
+	- form: 2-bar Intro, 16-bar A, 16-bar B, 22-bar C (printed as grand staff from B onward, with separable melody in the treble staff and bass/comping omitted).
+	- no tempo is printed on the page; cut-time (2/2) tempo is an editorial suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bar 12 (EbAdd9): second eighth note is written as e''8 as printed (no flat accidental on the scan).
+	- C bar 6: rhythm is written as a''8 g''8 a''8 g''8 a''8 g''4. to fit 2/2.
+	- C bars 11 and 19 (Gmi7): half note on the scan without rest is written as a whole note g''1.
+	- C bars 21-22 (Gmi7/C): final held note is read as f''1 (could be e''1).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f1 | f2 c2/e | d1:m7 | s1 | \myEndLine
+	g1:m7 | s1 | c1:7 | c1:7/bes | \myEndLine
+	a1:m7 | s1 | d1:m7 | s1 | \myEndLine
+	g1:m7 | g2:m7 g2:m7/f | e1:m7.5- | a1:7.5+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:m | s1 | ees1:5.9 | s1 | \myEndLine
+	d1:m | s1 | ees1:5.9 | s1 | \myEndLine
+	f1 | s1 | ees1:5.9 | s1 | \myEndLine
+	d1:m | s1 | bes1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1:m7 | s1 | g2:m a2:m | bes2 b2:dim | \myEndLine
+	c1:sus4.7 | s1 | f1 | d1:7 | \myEndLine
+	d1:7/fis | s1 | g1:m7 | c1:7 | \myEndLine
+	c1:7 | s1 | f1 | d1:7 | \myEndLine
+	d1:7/fis | s1 | g1:m7 | g1:m7/c | \myEndLine
+	g1:m7/c | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 2 = 90
+	\time 2/2
+	\key f \major
+
+	a'1 |
+	a'1 |
+
+	a'1 ~ |
+	a'2 r8 c''8 r8 d''8 |
+	f''1 ~ |
+	f''4 r8 e''8 r8 d''8 r8 c''8 |
+	g'1 ~ |
+	g'2 r8 a'8 bes'8 c''8 |
+	d''2 c''2 |
+	g'2 a'4. f'8 ( |
+	e'1 ) ~ |
+	e'4. f'8 g'4. e'8 |
+	f''1 ~ |
+	f''4 r8 e''8 r8 d''8 r8 c''8 |
+	g'1 ~ |
+	g'2 r8 d''8 c''8 d''8 |
+	e''2. f'4 |
+	f''2. d''4 |
+
+	d''4 a'8 d''8 e''4 f''4 ~ |
+	f''1 ~ |
+	f''1 ~ |
+	f''1 ~ |
+	f''1 ~ |
+	f''1 ~ |
+	f''1 |
+	r2 r8 c''8 d''8 f''8 ~ |
+	f''1 ~ |
+	f''2 r8 c''8 d''8 f''8 |
+	g''1 ~ |
+	g''4 r8 f''8 r8 e''8 r8 d''8 |
+	d''1 |
+	r4 a'8 c''8 d''8 c''8 d''8 e''8 |
+	f''1 |
+	r2 r8 c''8 d''8 a''8 ~ |
+
+	a''2 g''2 |
+	f''2 a''8 g''4. ~ |
+	g''1 ~ |
+	g''1 ~ |
+	g''4 r4 r4 g''4 |
+	a''8 g''8 a''8 g''8 a''8 g''4. |
+	f''4 g''8 a''8 g''2 |
+	d''4 c''4 b'8 c''8 d''4 |
+	r4 ees''4 r4 d''4 |
+	r4 f''4 r4 g''4 ~ |
+	g''1 |
+	a'4 bes'4 c''4 d''4 |
+	r4 g'4 r4 a'4 |
+	r4 bes'4 r4 c''4 ( |
+	a'1 ) |
+	d''4 c''4 b'8 c''8 d''4 |
+	r4 ees''4 r4 d''4 |
+	r4 f''4 r4 g''4 ~ |
+	g''1 |
+	a'4 bes'4 c''4 d''4 ( |
+	f''1 ) ~ |
+	f''1 |
+}
+{% endif %}

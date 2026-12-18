@@ -1,0 +1,167 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Ezz-thetic"
+style = "Jazz"
+composer = "George Russell"
+piece = "Med. up"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0425295b-548c-4cbc-ad4a-d85593e09b7c"
+location = "rbk2:91"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol. 2 page: real_books_archive.gi/realbk2.pdf, PDF page 98, printed page 91, cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 97.
+	- form: 11-bar Intro (2 bars 4/4, 1 bar 2/4, 8 bars 3/4 with 5-bar drum solo vamp), repeated 16-bar A-B, 8-bar C, 8-bar D, and final 16-bar A-B (printed as E and F on the scan).
+	- scan footnote: "Note: 1st 8 bars could also be F7. If so, use bridge turnaround indicated in parentheses" — parenthesized alternates at B (Bbm7 Eb7 | Abm7 Db7) and D bars 5-8 (Am7b5 | D7 | Gm7b5 | C7) are omitted from the main chord track.
+	- no tempo BPM is printed on the page ("Med. up"); tempo BPM is an editorial suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bar 1: rhythm is written as d''4 ees''8 d''4. d''4 to complete 4/4 (missing dot on beat 2-and on the scan).
+	- A bar 7 (and final A bar 7, Cm+5): the scan prints a single half note F4 without a rest; written as a whole note f'1 slurred to g'2 in bar 8.
+	- C bar 4: last note has an eighth flag on the C scan; written as quarter note g'4 matching the Bb scan (a'4).
+	- D bar 6: rhythm written as r8 c''8 c''8 f'8 a'2 to fit 4/4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	c1:m9 | s1 | \time 2/4 s2 | \time 3/4 s2. | \myEndLine
+	s2. | s2. | s2. | s2. | s2. | s2. | s2. | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		\time 4/4 c1:m | c1:m7+ | c1:m7 | c1:m6 | \myEndLine
+		c1:m | c1:m6 | c1:m5+ | c1:m | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+		f1:m7 | bes1:7 | ees1:m7 | aes1:7 | \myEndLine
+		d1:m7.5- | g1:7 | c1:m | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f1:m7 | bes1:7 | ees1:maj7 | s1 | \myEndLine
+	f1:m7 | bes1:7 | ees1:maj7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	g1:m7.5- | c1:7.5- | f1:m7 | s1 | \myEndLine
+	d1:7.11+ | d1:7 | des1/g | c1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	c1:m | c1:m7+ | c1:m7 | c1:m6 | \myEndLine
+	c1:m | c1:m6 | c1:m5+ | c1:m | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:m7 | bes1:7 | ees1:m7 | aes1:7 | \myEndLine
+	d1:m7.5- | g1:7 | c1:m | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. up" 4 = 200
+	\time 4/4
+	\key c \minor
+
+	d''4 ees''8 d''4. d''4 |
+	r4 d'8 ees'8 f'8 g'8 a'8 b'8 |
+	\time 2/4 c''8 d''8 ees''8 f''8 |
+	\time 3/4 g''2 d''4 |
+	g''2 d''4 |
+	g''2 d''4 |
+	g''2 d''4 |
+	g''2. ~ |
+	g''2. ~ |
+	g''2. ~ |
+	g''2. |
+
+	\repeat volta 2 {
+		\time 4/4 g'1 ~ |
+		g'4. f'8 ees'4 bes'4 |
+		b'8 c''8 bes'8 aes'8 d'2 ~ |
+		d'2. des''8 c''8 |
+		aes'4 f'8 r8 g'8 a'8 b'8 d''8 ~ |
+		d''4 c''4 b'8 a'8 g'8 f'8 ( |
+		f'1 ) ( |
+		g'2 ) r2 |
+
+		r8 f'8 r4 \times 2/3 { c'4 ees'4 g'4 } |
+		\times 2/3 { aes'8 bes'8 aes'8 } ges'4 f'2 |
+		r8 ges'8 r4 ees'4 f'4 |
+		e'4 \times 2/3 { f'8 e'8 dis'8 } bes2 |
+		\times 2/3 { c'8 bes8 a8 } d'2. ~ |
+		d'2 e'8 f'8 d'8 c'8 |
+		c'1 ~ |
+		c'1 |
+	}
+
+	r4 r8 e'8 a'8 gis'8 g'8 fis'8 |
+	f'2 ~ f'8 d'8 ees'8 f'8 |
+	r8 g'8 c''4 bes'8 aes'8 g'8 f'8 |
+	ees'2. g'4 |
+	f'1 |
+	r8 g'8 fis'8 g'8 d''4 c''4 ~ |
+	c''4 bes'8 aes'8 g'8 f'8 d''8 c''8 ~ |
+	c''8 bes'8 g'2. |
+
+	r8 f'8 r4 e'4 f'4 |
+	\times 2/3 { bes'8 c''8 bes'8 } aes'4 g'4 ees'4 |
+	r8 c'8 d'8 r8 fis'8 g'8 a'8 c''8 ~ |
+	c''8 cis''8 d''8 c''8 bes'8 a'8 g'8 f'8 |
+	r8 c''8 c''4 c''8 c''8 c''4 |
+	r8 c''8 c''8 f'8 a'2 |
+	r8 des''8 c''4 bes'8 c''8 d''4 |
+	r8 c''8 bes'4 c''8 des''8 c''8 aes'8 |
+
+	g'1 ~ |
+	g'4. f'8 ees'4 bes'4 |
+	b'8 c''8 bes'8 aes'8 d'2 ~ |
+	d'2. des''8 c''8 |
+	aes'4 f'8 r8 g'8 a'8 b'8 d''8 ~ |
+	d''4 c''4 b'8 a'8 g'8 f'8 ( |
+	f'1 ) ( |
+	g'2 ) r2 |
+
+	r8 f'8 r4 \times 2/3 { c'4 ees'4 g'4 } |
+	\times 2/3 { aes'8 bes'8 aes'8 } ges'4 f'2 |
+	r8 ges'8 r4 ees'4 f'4 |
+	e'4 \times 2/3 { f'8 e'8 dis'8 } bes2 |
+	\times 2/3 { c'8 bes8 a8 } d'2. ~ |
+	d'2 e'8 f'8 d'8 c'8 |
+	c'1 ~ |
+	c'1 |
+}
+{% endif %}

@@ -1,0 +1,131 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Eclypso"
+style = "Jazz"
+composer = "Tommy Flanagan"
+piece = "Latin / Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "00afa031-2947-4bd7-b940-6affa8faed7b"
+location = "rbk2:83"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 90, printed page 83.
+	- form as printed: 8-bar repeated A (Latin) with first/second endings, 7-bar B (Swing, only one bar of AbMaj7 printed), 8-bar A' (Latin; solos in Swing).
+	- no tempo is printed on the page; 4/4 meter and 3-flat key signature are printed.
+	- last bar: parenthesized "(C7)" turnaround chord is included.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 4 (and A' bar 4): second note G4 lacks a flag in the handwriting but is read as an eighth note to complete the 4/4 bar.
+	- A bar 7 (and A' bar 7): second note G4 is read as a dotted quarter to complete the 4/4 bar (handwriting shows a flag on G4 and a beam on Ab4-G4).
+	- B bar 5 (F7): last four eighth notes are read as D5, F5, F5, F5.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2:m7 bes2:7 |
+		ees2:maj7 c2:7 |
+		f2:m7 bes2:7 |
+		g2:m7 c2:7 | \myEndLine
+		f2:m7 bes2:7 |
+		g2:m7 c2:7 |
+		f2:m7 bes2:7 |
+	} \alternative {
+		{
+			ees2 c2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			ees1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:m7 |
+	ees1:7 |
+	aes1:maj7 | \myEndLine
+	c1:m7 |
+	f1:7 |
+	f1:m7 |
+	bes2:7 c2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f2:m7 bes2:7 |
+	ees2:maj7 c2:7 |
+	f2:m7 bes2:7 |
+	g2:m7 c2:7 | \myEndLine
+	f2:m7 bes2:7 |
+	g2:m7 c2:7 |
+	f2:m7 bes2:7 |
+	ees2 c2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Latin / Swing" 4 = 140
+	\time 4/4
+	\key ees \major
+
+	\repeat volta 2 {
+		c'4^\markup{ \bold {Latin} } r8 d'8 r8 ees'8 d'4 |
+		r8 f'4 g'8 f'8 ees'8 d'8 e'8 |
+		f'4 r8 g'8 r8 aes'8 g'4 |
+		r8 g'8 aes'8 e'8 f'8 g'4. |
+		f'4 r8 g'8 r8 aes'8 g'4 |
+		r8 g'4 aes'8 e'8 f'4 g'8 |
+		f'4. g'4. aes'8 g'8 |
+	} \alternative {
+		{
+			ees'8 ees'8 ees'8 ees'8 r2 |
+		}
+		{
+			ees'8 ees'8 ees'8 ees'8 r2 |
+		}
+	}
+
+	bes2^\markup{ \bold {Swing} } c'8 d'8 r8 f'8 |
+	g'8 aes'8 bes'8 c''8 des''8 c''8 bes'8 aes'8 |
+	r1 |
+	g'2 a'8 b'8 r8 c''8 |
+	c''8 d''8 e''8 c''8 d''8 f''8 f''8 f''8 |
+	r1 |
+	r1 |
+
+	c'4^\markup{ \bold {Latin} } r8 d'8 r8 ees'8 d'4 |
+	r8 f'4 g'8 f'8 ees'8 d'8 e'8 |
+	f'4 r8 g'8 r8 aes'8 g'4 |
+	r8 g'8 aes'8 e'8 f'8 g'4. |
+	f'4 r8 g'8 r8 aes'8 g'4 |
+	r8 g'4 aes'8 e'8 f'4 g'8 |
+	f'4. g'4. aes'8 g'8 |
+	ees'8 ees'8 ees'8 ees'8 r2 |
+}
+{% endif %}

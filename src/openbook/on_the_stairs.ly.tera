@@ -1,0 +1,114 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "On the Stairs"
+style = "Jazz"
+composer = "Pat Martino"
+piece = "Fast Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "6d2ad158-5b43-4ea2-8a8b-5b76d7db3979"
+location = "rbk2:277"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 284, printed page 277, cross-checked against Real Book Vol 2 in Bb (PDF page 283, printed page 277).
+	- form as printed: repeated 24-bar chorus (last 5 bars marked "Solo Fill" over Bb7) with a 1-bar Coda ("Last time") taken from the end of bar 19.
+	- tempo is an editorial practice suggestion for "Fast Jazz".
+	TODO:
+	- proofread every note, rhythm, chord, and Coda jump against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1:m7 |
+		s1 |
+		g1:m7 |
+		s1 | \myEndLine
+		g1:m7 |
+		s1 |
+		g1:m7 |
+		s1 | \myEndLine
+		c1:m7 |
+		s1 |
+		c1:m7 |
+		s1 | \myEndLine
+		g1:m7 |
+		s1 |
+		g1:m7 |
+		s1 | \myEndLine
+		d1:7.9+ |
+		s1 |
+		d1:7.9+ |
+		s1 | \myEndLine
+		bes1:7 |
+		s1 |
+		bes1:7 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	d2.:7.9+ bes4:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast Jazz" 4 = 220
+	\time 4/4
+	\key g \minor
+
+	\repeat volta 2 {
+		d''4. bes'8 c''8 d''8 bes'8 g'8 ~ |
+		g'2 g''4. f''8 ~ |
+		f''2 c''4. d''8 ~ |
+		d''2. c''4^> |
+		d''4. bes'8 c''8 d''8 bes'8 g'8 ~ |
+		g'4. f'8 g'8 c''4^> g'8 |
+		f'1 ~ |
+		f'2. c''4^> |
+		d''4. bes'8 c''8 d''8 bes'8 g'8 ~ |
+		g'2 g''4. f''8 ~ |
+		f''2 c''4. d''8 ~ |
+		d''2 a'4^> c''4^> |
+		d''4. bes'8 c''8 d''8 bes'8 g'8 ~ |
+		g'4. f'8 g'8 c''4^> g'8 |
+		f'1 ~ |
+		f'2 c''8 bes'8 c''8 g'8 |
+		f'8 g'4 f'8 g'4 f'8 g'8 ~ |
+		g'4 r4 d''8 c''8 d''8 g'8 |
+		f'8 g'4 f'8 g'4 f'8 g'8 ^\markup { \musicglyph #"scripts.coda" } |
+		r1^\markup { "(Solo Fill)" } |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	}
+
+	r8^\markup { "Coda (Last Time)" \musicglyph #"scripts.coda" } f'8 g'8 a'8 r8 aes'8 bes'8 c''8^> |
+}
+{% endif %}

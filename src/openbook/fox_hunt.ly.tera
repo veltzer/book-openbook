@@ -1,0 +1,122 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Fox Hunt"
+style = "Jazz"
+composer = "J. J. Johnson"
+piece = "Up"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8054c11c-e5a3-4681-acfe-122c103e24ab"
+location = "rbk2:110"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 117, printed page 110.
+	- form as printed: 2-bar Intro, repeated 8-bar A with 2-bar 1st and 2nd endings, 8-bar B with "D.S. al 2nd End" back to A.
+	- Intro and A have a repeating 2-bar bass-clef ostinato (C3 dotted half tied to F3 quarter tied to whole) and no chord symbols; B has explicit chord symbols.
+	- "7(alt.)" chords are written as 7.5+.9+.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bars 2, 4, 6: the scan writes three flagged eighths plus a half note (7/8); the third note is written as a quarter note to fill 4/4.
+	- B bar 2: the last note is read as b'2 (or a'2); B bar 8: the dotted quarter after the tie is read as aes'4. (or bes'4.).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		s1 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		s1 |
+		s1 |
+	} \alternative {
+		{
+			s1 |
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			s1 |
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:7.5- |
+	s1 |
+	g1:7.5+.9+ |
+	s1 | \myEndLine
+	c1:m7.5- |
+	f1:7.5+.9+ |
+	e1:7.5+.9+ |
+	a1:7.5- | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Up" 2 = 110
+	\time 2/2
+	\key f \minor
+
+	r1 |
+	r2 r8 f'8 g'8 aes'8 |
+
+	\repeat volta 2 {
+		g'8 \segno f'8 f'8 g'8 bes'8 c''8 bes'8 c''8 |
+		des''4-- f''4-> r8 f'8 g'8 aes'8 |
+		g'8 f'8 f'8 g'8 bes'8 c''8 bes'8 c''8 |
+		ees''4 f''8 c''8 r8 f'8 g'8 aes'8 |
+		g'8 f'8 f'8 g'8 bes'8 c''8 bes'8 c''8 |
+		des''4-- f''4-> r2 |
+	} \alternative {
+		{
+			ees''8 g'4 c''8 bes'8 aes'8 g'8 f'8 |
+			g'8 aes'8 r4 r8 f'8 g'8 aes'8 |
+		}
+		{
+			ees''8 g'8 e'8 f'8 c''8 bes'8 aes'8 g'8 |
+			aes'8 f'8 r4 r2 |
+		}
+	}
+
+	d''4 d''4 aes'4. d''8 ~ |
+	d''8 c''8 d''4 b'2 |
+	ees''4 ees''4 des''4. ees''8 ~ |
+	ees''8 des''8 ees''4 c''2 |
+	c''4 c''4 bes'4. c''8 ~ |
+	c''8 b'8 c''4 a'2 |
+	bes'4 bes'4 a'4. b'8 ~ |
+	b'8 aes'4. r8 f'8 g'8 aes'8 _\markup { \bold \tiny { D.S. al 2nd End } } |
+}
+{% endif %}

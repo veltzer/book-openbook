@@ -1,0 +1,117 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Einbahnstrasse"
+style = "Jazz"
+composer = "Ron Carter"
+piece = "Up Tempo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "44155978-498c-4cfe-9e94-695e26d759b5"
+location = "rbk2:92"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 99, printed page 92.
+	- form as printed: 8-bar repeated A with 1-bar first ending and 5-bar second ending, followed by 7-bar B.
+	- "[UP TEMPO]" is printed; 4/4 meter and 2-flat key signature are printed.
+	- bar 4 of A and B (Edim F7): printed as slash notation; transcribed as whole rest in the melody.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 1 (and B bar 1): first two quarter notes are read as Bb3 (ledger line above).
+	- A 2nd ending bar 1 (Bb7(+9)): rhythm is read as four quarter notes (Bb3, Db4, C4, Bb3).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1 |
+		s1 |
+		ees1 |
+		e2:dim f2:7 | \myEndLine
+		d2:m g2:7 |
+		c2:m f2:7.5+ |
+		bes1 |
+	} \alternative {
+		{
+			b1:7 | \myEndLineVoltaNotLast
+		}
+		{
+			bes1:7.9+ |
+			d1 |
+			s1 |
+			bes1 |
+			fis2 f2:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1 |
+	s1 |
+	ees1 |
+	e2:dim f2:7 | \myEndLine
+	d2:m g2:7 |
+	c2:m f2:7.5+ |
+	bes2 ges2 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Up Tempo" 4 = 200
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+		bes4 bes4 d'8 f'8 ~ f'8 r8 |
+		r1 |
+		g'4 g'4 ees'8 bes'8 ~ bes'8 r8 |
+		r1 |
+		f'4 f'4 g'8 bes'8 ~ bes'8 r8 |
+		f'8 g'8 cis'8 d'8 r4 bes4 ~ |
+		bes1 |
+	} \alternative {
+		{
+			b1 |
+		}
+		{
+			bes4 des'4 c'4 bes4 |
+			r4 cis'8 d'8 e'8 f'8 d'4 |
+			d'1 |
+			d'1 |
+			d'2. r4 |
+		}
+	}
+
+	bes4 bes4 d'8 f'8 ~ f'8 r8 |
+	r1 |
+	g'4 g'4 ees'8 bes'8 ~ bes'8 r8 |
+	r1 |
+	f'4 f'4 g'8 bes'8 ~ bes'8 r8 |
+	f'8 g'8 cis'8 d'8 r4 bes4 ~ |
+	bes1 |
+}
+{% endif %}

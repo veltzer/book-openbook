@@ -1,0 +1,119 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Silver's Serenade"
+style = "Jazz"
+composer = "Horace Silver"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8ab427de-5b60-48e9-a229-a6b7130e598"
+location = "rbk2:320"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 327, printed page 320 (cross-checked against real_books_archive.gi/Real Book Vol 2 in Bb.pdf, PDF page 326).
+	- form as printed: 16-bar repeated A section with first and second endings, followed by a 2-bar Coda ("Coda on out chorus only", "To solos" after 2nd ending).
+	- no key signature is printed (accidentals written); tempo is quarter = 138.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 1: the C-concert scan shows a sharp before the G in the Emi dyad, which is omitted here (matching the Em harmony and the Bb scan's A-C# dyad).
+	- bar 14: the second of the three beamed eighth notes (g'8 aes'8 a'8) has a flat in the C-concert scan that is absent in the Bb scan; verify by ear.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		e1:m |
+		s1 |
+		bes1:m |
+		s1 | \myEndLine
+		a1:m |
+		s1 |
+		ees1:m |
+		s1 | \myEndLine
+		a1:m |
+		s1 |
+		c1:m |
+		f1:7 | \myEndLine
+		bes2 c2:m |
+		d2:m ees2 |
+		a1:m |
+	} \alternative {
+		{
+			d1:7 | \myEndLineVoltaNotLast
+		}
+		{
+			d1:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	s1 |
+	g1:maj7.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 138
+	\time 4/4
+	\key c \major
+
+	\partial 4 b'4 |
+
+	\repeat volta 2 {
+		<g' b'>1 ~ |
+		<g' b'>8 <ges' bes'>4. <g' b'>4 <ees' g'>8 <des' f'> ~ |
+		<des' f'>1 ~ |
+		<des' f'>1 |
+		<c' e'>1 ~ |
+		<c' e'>8 <b d'>4. <c' e'>4 <bes d'>8 <bes des'> ~ |
+		<bes des'>1 ~ |
+		<bes des'>2. r4 |
+		r8 c''4. c''8 r8 a'8 r8 |
+		e'8 g'8 r8 a'8 ( g'2 ) |
+		r8 d''4. c''8 r8 bes'8 c''8 ~ |
+		c''2 ~ c''8 d''8 cis''8 d''8 ~ |
+		d''1 |
+		r8 a'4. r8 g'8 aes'8 a'8 ~ |
+		a'1 ~ |
+	} \alternative {
+		{
+			a'2 r4 b'4 |
+		}
+		{
+			a'2. r4^\markup { To Coda \musicglyph #"scripts.coda" } |
+		}
+	}
+
+	\textMark \markup { \musicglyph "scripts.coda" }
+	r2 r4 r8 b'8\fermata |
+	fis''16 e''16 d''16 b'16 cis''16 b'16 a'16 e'16 fis'16 g'16 a'16 fis'16 fis'4\fermata |
+}
+{% endif %}

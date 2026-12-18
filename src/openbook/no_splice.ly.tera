@@ -1,0 +1,139 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "No Splice"
+style = "Jazz"
+composer = "Lee Konitz"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1becad76-e59c-4c8a-b613-359ad60be54d"
+location = "rbk2:268"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 275, printed page 268 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 274).
+	- 32-bar through-composed form (ABCD, 8 bars each) with a 3-eighth-note pickup; no tempo is printed on the page.
+	TODO:
+	- proofread every note, rhythm, and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 4: beat 2-3 g'' is transcribed as g''4. to complete the 4/4 bar before r8 a''8.
+	- A bar 6: beat 4 is written with a "4" bracket in the C edition and as four sixteenth notes in the Bb edition; transcribed as four sixteenth notes (bes''16 c'''16 bes''16 a''16).
+	- A bar 8: the final rest is transcribed as r4. to complete the 4/4 bar.
+	- D bar 1: the high ledger-line eighth-note pairs (c'''..e''') differ in register from the Bb edition; verify pitches by ear.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	g1:m |
+	a2:m7 d2:7 |
+	g1:m |
+	s1 | \myEndLine
+	g2:m f2:m7 |
+	bes1:7 |
+	ees1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:m |
+	d1:7.9-.11+ |
+	ees2:7 aes2:7 |
+	g1:m7.5- | \myEndLine
+	ees1:7 |
+	ees1:7.9- |
+	aes1 |
+	a2:m7 d2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g2:m f2:7.11+ |
+	ees2 d2:7 |
+	g1:m |
+	ees1 | \myEndLine
+	f1:m7 |
+	bes1:7 |
+	ees1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	bes2:dim b2:dim |
+	c2:m d2:7 |
+	g1:m |
+	s1 | \myEndLine
+	ees1:7 |
+	d1:7 |
+	g1:m |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 140
+	\time 4/4
+	\key g \minor
+
+	\partial 4. d''8 f''8-. g''8-. |
+	a''8 ( f''8 ) g''8 ( f''8 ) g''8 \times 2/3 { f''8 g''8 f''8 } g''8 |
+	b''8 a''8 b''8 a''8 b''8 \times 2/3 { a''8 b''8 a''8 } bes''8 |
+	r8 d''8 g''8 f''8 ees''8 f''8 e''8 f''8 |
+	fis''8 g''8 a''8 g''4. r8 a''8 ~ |
+	\times 2/3 { a''8 bes''8 a''8 } g''8 f''8 d''8 c''8 b'8 c''8 |
+	d''8 f''8 g''8 a''8 aes''8 a''8 bes''16 c'''16 bes''16 a''16 |
+	fis''8 g''8 \times 2/3 { d''8 e''8 f''8 } e''2 ~ |
+	\times 2/3 { e''8 dis''8 e''8 } g''8 \times 2/3 { a''4 g''8 } r4. |
+
+	r8 des''8 c''8 des''8 c''8 des''8 c''8 d''8 |
+	cis''4 d''4 a''4 bes''8 a''8 |
+	r8 d'8 ees'8 g'8 aes'8 bes'8 c''8 bes'8 |
+	fis'8 g'8 d''4 \times 2/3 { ees''8 d''8 c''8 } cis''8 d''8 ~ |
+	\times 2/3 { d''8 c''8 bes'8 } a'8 f'8 g'8 aes'8 g'8 ges'8 |
+	f'8 ges'8 g'8 gis'8 bes'16 c''16 des''16 d''16 ees''4 |
+	r8 ees'8 f'8 g'8 aes'8 bes'8 c''8 d''8 |
+	cis'8 d'8 dis'16 e'16 f'16 fis'16 g'8 a'8 r4 |
+
+	r4 r8 f'8 fis'8 g'8 a'8 bes'8 |
+	gis'8 a'8 b'8 c''8 bes'8 fis'4 g'16 a'16 |
+	\times 2/3 { bes'8 a'8 g'8 } f'8 d'8 ees'8 f'8 g'8 a'8 |
+	\times 2/3 { bes'8 a'8 g'8 } fis'8 g'8 a'8 g'8 a'8 bes'8 |
+	c''8 b'8 r4 r4 r8 d''8 |
+	ees''8 d''8 ees''8 f''8 ges''8 f''8 ees''8 d''8 |
+	e''8 f''8 g''4 r2 |
+	r2 \times 2/3 { r8 fis''8 g''8 } \times 2/3 { gis''8 a''8 b''8 } |
+
+	c'''8 a''8 d'''8 c'''8 ees'''8 d'''8 e'''8 d'''8 |
+	\times 2/3 { aes''8 bes''8 aes''8 } \times 2/3 { fis''8 g''8 a''8 } \times 2/3 { bes''8 c'''8 bes''8 } a''8 g''8 |
+	\times 2/3 { c'''8 bes''8 a''8 } g''8 a''8 \times 2/3 { gis''8 a''8 bes''8 } a''8 g''8 |
+	a''8 g''8 f''8 g''8 f''8 g''8 f''8 g''8 |
+	f''8 d''8 \times 2/3 { bes'8 g'8 ees'8 } aes'8 bes'8 \times 2/3 { c''8 d''8 ees''8 } |
+	\times 2/3 { d''8 e''8 f''8 } \times 2/3 { g''8 f''8 e''8 } fis''4 d'''4-- |
+	bes''8 g''8 r4 r2 |
+	r1 |
+}
+{% endif %}

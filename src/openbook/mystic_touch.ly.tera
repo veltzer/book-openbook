@@ -1,0 +1,92 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Mystic Touch"
+style = "Jazz"
+composer = "Joanne Brackeen"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f84d1abd-8d98-43ab-85c9-5ebdf0986028"
+location = "rbk2:243"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 250, printed page 243 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 249).
+	- 17-bar through-composed form (4+4+4+5); no tempo or key signature is printed on the page.
+	TODO:
+	- proofread every note, rhythm, chord, and dyad against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 2: the second triplet begins with a dyad (<cis'' fis''>4); the remaining notes are transcribed as single notes (e''4 d''4).
+	- bar 6: beat 2 eighth note is read as ges'8 (Bb edition has g'8, corresponding to f'8).
+	- bar 15: whole note is written as e'1 without a flat in the C edition (Bb edition has f'1, corresponding to ees'1).
+	- bar 16: beats 3-4 are read as bes'4. a'8 (handwriting on the natural sign is slightly cramped).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	b2:m7+ bes2:7 |
+	c1:7 |
+	a2:m7 ees2:7 |
+	s2 ees2:maj7 | \myEndLine
+	aes4:m7 des4:7/aes d2:7.5+/bes |
+	a2:7.5+ g2:7.5+ |
+	des1:m7/ges |
+	f2:7 bes2:m7 | \myEndLine
+	e2/gis f2/a |
+	bes2:m7.5- d2:7 |
+	aes1:m7/des |
+	b2:7 e2:m7 | \myEndLine
+	a2:m7 c4/d c4:dim/d |
+	b2/des c2:m7.5- |
+	ees1/f |
+	e2:7 b2:maj7 |
+	a2:7 c2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 100
+	\time 4/4
+	\key c \major
+
+	\times 2/3 { cis''4 d''4 e''4 } b'4 c''4 |
+	\times 2/3 { dis''4 fis''4 g''4 } \times 2/3 { <cis'' fis''>4 e''4 d''4 } |
+	<e' a'>4. g'8 a'2 ~ |
+	a'2 \times 2/3 { b'4 a'4 g'4 } |
+	f'4 g'4 ees''8 des''8 bes'8 f'8 |
+	g'4. ges'8 g'2 |
+	f'2. r8 aes'8 |
+	ees'8 g'8 bes'8 d''8 des''8 bes'8 f'8 e'8 |
+	e'8 g'8 a'8 e'8 dis'8 e'8 f'4 |
+	d'8 ees'8 f'8 g'8 fis'8 g'8 a'4 |
+	bes'1 |
+	\times 2/3 { b'4 d''4 f''4 } e''8 b'8 g'8 d''8 |
+	d''4. g'8 g'4 a'4 |
+	\times 2/3 { g'4 aes'4 g'4 } bes'4. bes'8 |
+	e'1 |
+	\times 2/3 { gis'4 ais'4 fis''4 } bes'4. a'8 |
+	c''4. bes'8 aes'2 |
+}
+{% endif %}

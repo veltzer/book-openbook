@@ -1,0 +1,154 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "A Walkin' Thing"
+style = "Jazz"
+composer = "Benny Carter"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a56fda14-984b-416d-907a-e683892f7523"
+location = "rbk2:381"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 388, printed page 381.
+	- form as printed: 8-bar Intro (in bass clef, no chord symbols), repeated 8-bar A with 1st and 2nd endings, 8-bar B, 8-bar A' (C).
+	- no tempo is printed on the page; editorial practice tempo 120.
+	TODO:
+	- proofread every note, rhythm, chord, and tie against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 1, bar 5, and C bar 1, bar 5: beats 3-4 are printed as two beamed eighth notes (e'8 d'8) leaving the bar a beat short; transcribed as e'4. d'8 to fill 4/4 and preserve the tie into the next bar.
+	- C bar 8: parenthesized turnaround chords (Eo A7) are included on beats 3-4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d2:m d2:m/c |
+		b2:m7.5- bes2:maj7 |
+		d2:m/a g2:m7 |
+		d2:m/f e4:m7.5- a4:7 | \myEndLine
+		d2:m d2:m/c |
+		b2:m7.5- bes2:maj7 |
+		d2:m/a g2:m7 |
+	} \alternative {
+		{
+			d2:m/f e4:m7.5- a4:7 | \myEndLineVoltaNotLast
+		}
+		{
+			d2:m g4:m d4:m | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c2:m7 f2:7 |
+	bes1:maj7 |
+	c2:m7 f2:7 |
+	bes1:maj7 | \myEndLine
+	c2:m7 f2:7 |
+	bes1:maj7 |
+	b2:m7 e2:7 |
+	a1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d2:m d2:m/c |
+	b2:m7.5- bes2:maj7 |
+	d2:m/a g2:m7 |
+	d2:m/f e4:m7.5- a4:7 | \myEndLine
+	d2:m d2:m/c |
+	b2:m7.5- bes2:maj7 |
+	d2:m/a g2:m7 |
+	d2:m e4:dim7 a4:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key d \minor
+
+	\clef bass
+	d2 c2 |
+	b,2 bes,2 |
+	a,2 g,2 |
+	f,2 e,4 a,4 |
+	d2 c2 |
+	b,2 bes,2 |
+	a,2 g,2 |
+	f,2 e,4 a,4 |
+
+	\clef treble
+	\repeat volta 2 {
+		a'4. f'16 e' e'4. d'8 ~ |
+		d'1 |
+		a'4. f'16 g' a'8 f' g' a' |
+		d'8 f' g' f' e'2 |
+		a'4. f'16 e' e'4. d'8 ~ |
+		d'4 e'8 f' g'8 f'4. |
+		r8 a' f' g' a' f' e' d' ~ |
+	} \alternative {
+		{
+			d'1 |
+		}
+		{
+			d'1 |
+		}
+	}
+
+	d'8 d' d' d' f'4 g'8 a' ~ |
+	a'1 |
+	d'8 d' d' d' f'4 g'8 a' ~ |
+	a'1 |
+	d'8 d' d' d' f'4 g'8 a' ~ |
+	a'1 |
+	d'8 d' d' d' e'4 g'8 a' ~ |
+	a'1 |
+
+	a'4. f'16 e' e'4. d'8 ~ |
+	d'1 |
+	a'4. f'16 g' a'8 f' g' a' |
+	d'8 f' g' f' e'2 |
+	a'4. f'16 e' e'4. d'8 ~ |
+	d'4 e'8 f' g'8 f'4. |
+	r8 a' f' g' a' f' e' d' ~ |
+	d'1 |
+}
+{% endif %}

@@ -1,0 +1,252 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "North Atlantic Run"
+style = "Jazz"
+composer = "Gerry Mulligan"
+piece = "Brite Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0e893bb1-96db-4d2e-8500-733ff8f09538"
+location = "rbk2:266-267"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book pages: real_books_archive.gi/realbk2.pdf, PDF pages 273-274, printed pages 266-267.
+	- form: Intro (repeated 4-bar vamp with 1st/2nd endings + 8-bar Latin vamp), A (repeated 16-bar Latin section from the Segno with 4-bar 1st/2nd endings), B (16-bar Swing section), C (16-bar To Latin section), D (8-bar Interlude ending at Fine). The solo-changes sheet at the bottom of p. 267 (which directs playing the Interlude after each solo and D.S. al Fine after the last solo) is omitted from the head chart.
+	- tempo is an editorial practice suggestion for the printed "(Brite Latin)".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 6 and 10: a' is transcribed as dotted quarter (a'4.) before g'8 ~ g'2 to complete 4/4.
+	- B bar 1 (Swing): rhythm of the 5-note phrase with "3" bracket is transcribed as c''4 b'4 \times 2/3 { a'4 g'4 a'4 }.
+	- C bars 13-14: rests/dotted values (r2 in bar 13, bes'4. in bar 14) adjusted slightly to complete 4/4; check against recording.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		g1:maj7 |
+		s1 |
+		a1:m7/d |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	g1:maj7 |
+	s1 |
+	a1:m7/d |
+	s1 | \myEndLine
+	g1:maj7 |
+	s1 |
+	a1:m7/d |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1:maj7 |
+		s1 |
+		a1:m7/d |
+		s1 | \myEndLine
+		g1:maj7 |
+		s1 |
+		a1:m7/d |
+		s1 | \myEndLine
+		g1:maj7 |
+		s1 |
+		a1:m7/d |
+		s1 | \myEndLine
+	} \alternative {
+		{
+			b1:m7 |
+			bes1:7 |
+			a1:m |
+			d1:7 | \myEndLineVoltaNotLast
+		}
+		{
+			b1:m7 |
+			ees1:7 |
+			d1:m7 |
+			g1:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:maj7 |
+	s1 |
+	b1:m7 |
+	bes1:7 | \myEndLine
+	a1:m7 |
+	d1:7 |
+	g1:maj7 |
+	des1:7 | \myEndLine
+	c1:maj7 |
+	f1:7.11+ |
+	b1:m7 |
+	bes1:7 | \myEndLine
+	a1:m7 |
+	d1:7 |
+	g1:maj7 |
+	c2:m7 f2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes1:maj7 |
+	s1 |
+	c1:m7/f |
+	s1 | \myEndLine
+	g1:maj7 |
+	s1 |
+	a1:m7/d |
+	s1 | \myEndLine
+	g1:maj7 |
+	aes1:dim |
+	a1:m7 |
+	f1:7.11+ | \myEndLine
+	g2:maj7 b2:m7 |
+	ees2:7 bes2:m7 |
+	a1:m7 |
+	d1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	g1:maj7 |
+	s1 |
+	a1:m7/d |
+	s1 | \myEndLine
+	g1:maj7 |
+	s1 |
+	a1:m7/d |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Brite Latin" 4 = 180
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+		R1 |
+		R1 |
+		R1 |
+	} \alternative {
+		{
+			R1 |
+		}
+		{
+			r2 r4 d'8 e'8 |
+		}
+	}
+	a'4. g'8 ~ g'2 ~ |
+	g'2. \times 2/3 { a'16 b'16 a'16 } g'8 |
+	g'4. b'8 ~ b'2 ~ |
+	b'2 r8 d'8 e'8 g'8 |
+	a'4. g'8 ~ g'2 ~ |
+	g'2. \times 2/3 { a'8 b'8 a'8 } |
+	g'4. d'8 ~ d'2 ~ |
+	d'2 r8 d'8 e'8 g'8 |
+
+	\repeat volta 2 {
+		a'8 g'8 ~ g'8 g'8 ~ g'8 g'8 ~ g'8 g'8 |
+		a'8 g'8 ~ g'8 g'8 ~ g'8 g'8 ~ g'8 g'8 |
+		a'8 g'8 ~ g'8 d'8 ~ d'2 ~ |
+		d'2 r8 d'8 e'8 g'8 |
+		a'8 g'8 ~ g'8 g'8 ~ g'8 g'8 ~ g'8 g'8 |
+		a'8 g'8 ~ g'8 g'8 ~ g'8 g'8 ~ g'8 g'8 |
+		a'4. b'8 ~ b'2 ~ |
+		b'2 r8 d'8 e'8 g'8 |
+		a'8 g'8 ~ g'8 g'8 ~ g'8 g'8 ~ g'8 g'8 |
+		a'8 g'8 ~ g'8 g'8 ~ g'8 g'8 ~ g'8 g'8 |
+		a'4. b'8 ~ b'2 ~ |
+		b'8 b'8 ~ b'8 b'8 b'8 d''8 c''8 b'8 |
+	} \alternative {
+		{
+			d''4. g'8 ~ g'2 ~ |
+			g'2 bes'8 g'4 a'8 |
+			a'4. d'8 ~ d'2 ~ |
+			d'2 r8 d'8 e'8 g'8 |
+		}
+		{
+			d''8 e''8 ~ e''2. |
+			d''2. \times 2/3 { r8 bes'8 c''8 } |
+			d''4. g'8 ~ g'2 ~ |
+			g'2 r8 g'8 a'8 b'8 |
+		}
+	}
+
+	c''4 b'4 \times 2/3 { a'4 g'4 a'4 } |
+	b'4. a'8 g'4 e'4 |
+	g'4. b'8 ~ b'2 |
+	r2 r8 f'4. |
+	e'8 g'8 e'8 g'8 e'8 g'8 e'8 g'8 |
+	r8 d'8 g'4 fis'2 |
+	e'2. ges'8 g'8 ~ |
+	g'1 |
+	r8 e'8 g'8 a'8 b'4 c''4 |
+	\times 2/3 { c''8 b'8 a'8 } g'8 a'8 b'8 fis'4. |
+	r8 d'8 g'8 a'8 b'4 f'4 |
+	e'1 |
+	e'4 e'8 e'8 e'8 g'8 e'8 g'8 |
+	r8 d'8 g'4 fis'2 |
+	e'1 |
+	r2 r8 f'8 f'8 f'8 |
+
+	f'8 f'8 ~ f'8 f'8 ~ f'8 f'8 ~ f'8 f'8 |
+	f'8 f'8 ~ f'8 f'8 ~ f'8 f'8 ~ f'8 f'8 |
+	f'8 f'8 ~ f'8 f'8 ~ f'8 f'8 ~ f'8 f'8 |
+	f'8 f'8 ~ f'8 f'8 ~ f'8 f'8 \times 2/3 { f'8 ees'8 d'8 } |
+	g'8 g'8 ~ g'8 g'8 ~ g'8 g'8 ~ g'8 g'8 |
+	g'8 g'8 ~ g'8 g'8 ~ g'8 g'8 ~ g'8 g'8 |
+	a'4. b'8 ~ b'2 ~ |
+	b'2 r8 d'8 e'8 g'8 |
+	a'8 g'8 ~ g'8 g'8 ~ g'8 g'8 ~ g'8 g'8 |
+	g'8 g'8 ~ g'8 g'8 ~ g'8 g'8 g'8 gis'8 |
+	a'4. b'8 ~ b'8 d''8 c''8 b'8 |
+	d''2 r8 d''4. |
+	r2 b'8 d''8 b'8 d''8 ~ |
+	d''8 bes'4. d''8 bes'4 d''8 ~ |
+	d''2 c''8 b'8 d''4 ~ |
+	d''8 c''8 b'8 d''8 ~ d''8 c''8 b'8 d''8 |
+
+	a'8 g'8 ~ g'2. ~ |
+	g'2. \times 2/3 { a'16 b'16 a'16 } g'8 |
+	g'4. b'8 ~ b'2 ~ |
+	b'2 r8 d'8 e'8 g'8 |
+	a'8 g'8 ~ g'2. ~ |
+	g'2. \times 2/3 { a'16 b'16 a'16 } g'8 |
+	g'4. d'8 ~ d'2 ~ |
+	d'1 _\markup{ \bold\tiny {Fine} } |
+}
+{% endif %}

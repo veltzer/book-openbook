@@ -1,0 +1,94 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Eye Of The Hurricane"
+style = "Jazz"
+composer = "Herbie Hancock"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "16c17506-c764-4d6a-908a-331c76dc93c0"
+location = "rbk2:90"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol. 2 page: real_books_archive.gi/realbk2.pdf, PDF page 97, printed page 90, cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 96.
+	- no tempo is printed on the page; tempo is an editorial suggestion.
+	- bar 4 is in 5/4 (unmarked on the C scan, marked "(5/4)" on the Bb scan) and bar 5 returns to 4/4 (marked "(4/4)" on the Bb scan).
+	- first ending bar 3 is in 6/4 as marked; second ending returns to 4/4.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 1: Fmi7 chord tones are written as F4 and A4 (no flat is printed on the scan).
+	- bars 7-9 (Fmi): two sharps appear before the 4-note chord on the scan; pitches are written as <g' c'' e'' g''> and need verification.
+	- second ending bars 1-2: verify the exact triplet placement on beats 1-4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2:m7 bes2:13 | ees2:m7 aes4.:13 des8:maj7 | s1 | \myEndLine
+		\time 5/4 b1:maj7.5- s4 | \time 4/4 e1:maj7.11+ | bes1:m9 | \myEndLine
+		f1:m | s1 | s1 | \myEndLine
+	} \alternative {
+		{
+			b4:7 c4:7 des4:7 c4:7 | b4:7 c4:7 f2:m7 | \time 6/4 s1. | \myEndLineVoltaNotLast
+		}
+		{
+			\time 4/4 b4:7 c4:7 des4:7 c4:7 | b4:7 c4:7 f2:m7 | s1 | s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 160
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		<f' a'>2 <d' g'>2 |
+		<ees' ges'>2 <bes ees'>4. <bes ees'>8 ( |
+		f8 ) g8 aes8 bes8 c'8 des'8 ees'8 f'8 |
+		\time 5/4 r4 ges8 aes8 g4 g8 a8 b8 ees'8 |
+		\time 4/4 << { e''1 } \\ { r8 bes'4. ~ bes'4. bes'8 } >> |
+		r8 c''8 cis''8 d''8 ees''8 d''8 des''8 c''8 |
+		<g' c'' e'' g''>4 <g' c'' e'' g''>2. ~ |
+		<g' c'' e'' g''>4 <g' c'' e'' g''>2. ~ |
+		<g' c'' e'' g''>4 <g' c'' e'' g''>2. |
+	} \alternative {
+		{
+			<dis' a'>8 <e' bes'>8 r4 <f' b'>8 <e' bes'>8 r4 |
+			<dis' a'>8 <e' bes'>8 r4 <f' f''>2 ~ |
+			\time 6/4 <f' f''>1. |
+		}
+		{
+			\time 4/4 \times 2/3 { <dis' a'>4 <e' bes'>8 } r4 \times 2/3 { <f' b'>4 <e' bes'>8 } r4 |
+			\times 2/3 { <dis' a'>4 <e' bes'>8 } r4 r4 \times 2/3 { r4 <f' f''>8 } ~ |
+			<f' f''>1 ~ |
+			<f' f''>1 |
+		}
+	}
+}
+{% endif %}

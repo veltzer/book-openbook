@@ -1,0 +1,78 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Limbo"
+style = "Jazz"
+composer = "Wayne Shorter"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4521509b-131e-495a-ae5d-2f0a2348b681"
+location = "rbk2:206"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 213, printed page 206 (top of page), cross-checked against the Bb edition (Real Book Vol 2 in Bb.pdf, PDF page 212).
+	- form as printed: 9-bar through-composed form (4/4, with bar 5 in 2/4). No tempo is printed on the page; no key signature is written (accidentals inline).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 3 (BbMaj7+11): quarter-note triplet read as c''4 d''4 fis''4 (sharp on the last note; Bb scan writes d''4 fis''4 gis''4).
+	- bar 7 (B+ D+ E+ Ebmi Db13b9): exact rhythmic placement of the five chords and pitch of the final triplet quarter note (c''4 with cautionary natural) should be verified against recording.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees2:m7 ges2:7sus4 |
+	c2:7.11+ aes2:maj7.11+ |
+	bes2:7sus4 bes2:maj7.11+ |
+	aes2:maj7 g2:7.9+.11- | \myEndLine
+	\time 2/4
+	g2:m7 |
+	\time 4/4
+	ges2:maj7 ges2:7sus4 |
+	b8:aug d8:aug e4:aug ees4:m des4:13.9- |
+	des2:m7 a2:7.5+ |
+	ees2:m7 aes2:7.5- | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r8 d'8 ( \times 2/3 { e'8 ges'8 aes'8 } ) des''2 |
+	r8 f''8 ~ \times 2/3 { f''8 e''8 b'8 } \times 2/3 { bes'8 ( c''4 ~ } c''4 ) |
+	r8 e'8 ( \times 2/3 { f'8 aes'8 bes'8 } ) \times 2/3 { c''4 d''4 fis''4 } |
+	r8 f''8 ~ \times 2/3 { f''8 e''8 b'8 } bes'2 |
+	\time 2/4
+	r2 |
+	\time 4/4
+	r8 d'8 ( \times 2/3 { e'8 ges'8 aes'8 } ) des''2 |
+	f''8 ges''8 \times 2/3 { a''8 ( f''8 b'8 ) } \times 2/3 { bes'4 e''4 c''4 } |
+	des''4 ~ \times 2/3 { des''8 a'8 gis'8 } a'8 b'4. |
+	bes'1 |
+}
+{% endif %}

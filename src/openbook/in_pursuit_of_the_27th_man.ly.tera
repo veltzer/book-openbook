@@ -1,0 +1,128 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "In Pursuit Of The 27th Man"
+style = "Jazz"
+composer = "Horace Silver"
+piece = "Fast Mambo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0d38bed1-323d-40bc-bbe2-1301181b305c"
+location = "rbk2:167"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 174, printed page 167, cross-checked with real_books_archive.gi/Real Book Vol 2 in Bb.pdf, PDF page 173, printed page 167.
+	- form as printed: 4-bar bass-ostinato Intro (omitted here; C minor ostinato continues under A and the final vamp), repeated 8-bar A (segno) with 1st and 2nd endings, 8-bar B (bridge) with chord symbols, and 4-bar "Vamp on Japanese Scale" (C Db F G Ab C) with "D.S. al Fine (last chorus repeat & fade)".
+	- no chord symbols are printed over A or the final vamp (only over B); empty chord bars use s1.
+	- tempo is an editorial practice suggestion for "Fast Mambo".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 7 and 1st/2nd endings: the treble-staff chord hits are read as <bes des' f'>; verify exact voicing pitches and whether a fourth lower note is present.
+	- End (vamp): represented as 4 bars of rests with text annotation for the Japanese scale (C Db F G Ab C) and D.S. al Fine.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		s1 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		s1 |
+		s1 |
+		s1 |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ges1:7 |
+	g1:7.5+.9+ |
+	c1:m |
+	s1 | \myEndLine
+	ges1:7 |
+	g1:7.5+.9+ |
+	aes1:7 |
+	g1:7.5+.9+ | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		s1 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast Mambo" 2 = 112
+	\time 2/2
+	\key c \minor
+
+	\repeat volta 2 {
+		r8 fis'16 g'16 c''4 ~ c''4. c''16 b'!16 |
+		g'2. f'8 g'8 |
+		aes'8 bes'16 aes'16 g'8 r8 r2 |
+		R1 |
+		r8 fis'16 g'16 c''4 ~ c''4. c''16 b'!16 |
+		g'2. f'8 g'8 |
+		r8 <bes des' f'>8 r4 <bes des' f'>4 r8 <bes des' f'>8 ~ |
+	} \alternative {
+		{
+			<bes des' f'>4 r2. |
+		}
+		{
+			<bes des' f'>4 r2 f'8 bes'8 ~ |
+		}
+	}
+
+	bes'2. f'8 bes'8 ~ |
+	bes'2. f'8 bes'8 ~ |
+	bes'1 ~ |
+	bes'2 r4 f'8 bes'8 ~ |
+	bes'2. f'8 bes'8 ~ |
+	bes'2. f'8 bes'8 ~ |
+	bes'1 ~ |
+	bes'1 |
+
+	\repeat volta 2 {
+		R1^\markup { \bold\tiny { "Vamp on Japanese Scale (C Db F G Ab C)" } } |
+		R1 |
+		R1 |
+		R1_\markup { \bold\tiny { "D.S. al Fine (last chorus repeat & fade)" } } |
+	}
+}
+{% endif %}

@@ -1,0 +1,129 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Menina Flor"
+style = "Jazz"
+composer = "Louis Bonfa, Maria Toledo"
+piece = "Bossa"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c458cde6-7423-4b3f-a469-b6236e5cff2f"
+location = "rbk2:234"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 241, printed page 234 (cross-checked with Real Book Vol 2 in Bb.pdf, PDF page 240).
+	- form as printed: 40-bar repeated section with a 1.5-beat pickup and a D.S./repeat jump from bar 38 (Bb7) to the 8-bar Coda.
+	- no tempo is printed on the page; "(Bossa)" is used as the tempo text.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 1, 2, 4 (and parallel bars 17, 18, 20, 40) have incomplete beat counts in the scan; dotted values were added so each bar sums to 4/4 (bar 1: bes'2. bes'8 g'8; bar 2: g'4. f'8 f'4. f'8; bar 4: f'2 r4. f'8; bar 40: f'2 r4. bes'8).
+	- bar 11 (Gmaj7): the scan's rhythm sums to 3.5 beats; g'4. was used on beat 1.5 to fill the bar.
+	- bar 24/25 and 30/31: the tie/slur across the barline into c''1 is written as a slur from f'8 to c''1.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+		ees1 | c1:7.5+ | f1:9 | s1 | \myEndLine
+		f1:m9 | bes1:7 | d1 | ees1 | \myEndLine
+		ees1 | f1:m7 | g1:maj7 | e1:m | \myEndLine
+		a1:m7 | d1:7 | g1 | f2:m7 bes2:7 | \myEndLine
+		ees1 | c1:7.5+ | f1:9 | s1 | \myEndLine
+		f1:m9 | bes1:7 | g1:m7 | c1:7 | \myEndLine
+		f1:m9 | des1:9 | g1:m7 | c1:m | \myEndLine
+		f1:m7 | bes1:7 | g1:m7 | c1:7 | \myEndLine
+		f1:m7 | des1:9 | g1:m7 | c1:m | \myEndLine
+		f1:m7 | bes1:7 | ees1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	bes1:7 | a1:m7.5- | aes1:m7 | ees1/g | \myEndLine
+	ges1:7 | f1:m7 | e1:maj7 | ees1:maj9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bossa" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	\partial 4. bes'4 bes'8 ~ |
+	\repeat volta 2 {
+		bes'2. bes'8 g'8 ~ |
+		g'4. f'8 f'4. f'8 ~ |
+		f'1 ~ |
+		f'2 r4. f'8 ~ |
+		f'2 f'8 g'4 f'8 ~ |
+		f'2 f'8 g'4 f'8 ( |
+		e'1 ) |
+		c'1 |
+		f'8 d'4 f'8 g'8 f'4. |
+		d'4 e'8 f'8 g'8 f'4. |
+		r8 g'4. fis'8 g'4 a'8 |
+		e'4 fis'8 g'8 a'8 g'4. |
+		e'4 fis'4 g'8 a'4 b'8 ~ |
+		b'2. a'4 |
+		g'8 f'4 g'8 a'8 g'4. |
+		f'8 g'4 f'8 ees'8 f'4 bes'8 ~ |
+		bes'2. bes'8 g'8 ~ |
+		g'4. f'8 f'4. f'8 ~ |
+		f'1 ~ |
+		f'2 r4. f'8 ~ |
+		f'2 f'8 g'4 f'8 ~ |
+		f'2 f'8 g'8 f'8 d''8 ( |
+		c''1 ) ~ |
+		c''1 |
+		r8 bes'4 c''8 bes'8 c''4. |
+		f'4. c''8 bes'2 |
+		r8 bes'4 c''8 bes'8 c''4. |
+		d'1 |
+		r8 bes'4 c''8 bes'8 c''4. |
+		d'4 d'4 g'8 g'4 f'8 ( |
+		c''1 ) ~ |
+		c''1 |
+		r8 bes'4 c''8 bes'8 c''4. |
+		f'4. c''8 bes'2 |
+		r8 bes'4 c''8 bes'8 c''4. |
+		d'1 |
+		r8 bes'4 c''8 bes'8 c''4. |
+		d'4 d'4 g'8 g'4 f'8 ~ |
+		f'1 ~ |
+		f'2 r4. bes'8 |
+	}
+
+	d'4 d'4 g'8 g'4 f'8 ~ |
+	f'4. ees'8 f'4. ees'8 ~ |
+	ees'4. d'8 d'4 d'4 |
+	d'4. c'8 d'8 c'4 bes8 ~ |
+	bes4. bes8 bes4 bes4 |
+	bes4. aes8 bes8 aes4 g8 ~ |
+	g4. f8 g4 g8 d'8 ( |
+	f'1 ) |
+}
+{% endif %}

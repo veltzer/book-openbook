@@ -1,0 +1,160 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Tomorrow's Destiny"
+style = "Jazz"
+composer = "Woody Shaw"
+piece = "Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f12896f1-b03f-42ef-b441-46d4bfff73cc"
+location = "rbk2:373"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 380, printed page 373.
+	- form as printed: 4-bar repeated A, 8-bar repeated B (with Coda sign at the end), 8-bar Swing bridge (C), 8-bar D ending with D.C. al Coda, and 8-bar Coda (End).
+	- no key signature is printed; accidentals are written as they appear.
+	- tempo is an editorial practice suggestion for the printed "(SWING)" marking at C.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and coda jump against the scan and check by ear; this is an unverified transcription from a scan.
+	- D bar 4 and Coda bar 4: scan shows dotted quarter Bb followed by eighth G (2 beats); padded with a tied half note G to complete the 4/4 bar.
+	- D bar 6: 16th-note turn/run and triplet rhythm are hard to read in the handwriting.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+		f1:m |
+		s1 |
+		des1:maj7.11+ |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f1:7.9-.5+ |
+		s1 |
+		des1:maj7.11+ |
+		des2:maj7.11+ ees2:7 | \myEndLine
+		ees1:maj7.11+ |
+		s1 |
+		f2:m bes2:m/ees |
+		bes1:m/ees | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f2:7 g2:7 |
+	b1:maj7 |
+	ees2:7 f2:7 |
+	a1:maj7 | \myEndLine
+	des2:7 ees2:7 |
+	g1:maj7 |
+	b2:7 des2:7 |
+	f1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	f1:m |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	c1:7.9+ | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	f1:m |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Swing" 4 = 144
+	\time 4/4
+	\key c \major
+
+	\partial 8 c''8 |
+	\repeat volta 2 {
+		f''4 c''2. ~ |
+		c''1 |
+		r4 aes8 bes8 c'8 des'8 ees'8 f'8 |
+		f'4 g'8 ees'8 des'4 r8 c''8 |
+	}
+
+	\repeat volta 2 {
+		f'4 g'2. ~ |
+		g'2. g'8 a'8 |
+		f'4 g'2 des'4 ~ |
+		des'2. g'8 aes'8 |
+		g'4 a'2. ~ |
+		a'2. f'8 g'8 |
+		f'8 g'8 aes'8 bes'8 f'2 ~ |
+		f'2. ees'8 f'8 |
+	}
+
+	g'2 fis'8 b'4. ~ |
+	b'2 a'8 fis'8 e'8 d'8 ~ |
+	d'2 e'4 gis'8 b'8 |
+	b'1 |
+	r4 f'4 bes8 c'8 des'8 g'8 ~ |
+	g'1 |
+	r4 r8 des'8 bes8 c'8 des'8 ees'8 |
+	e'2. e'8 f'8 |
+
+	c'8 bes8 c'2. ~ |
+	c'1 |
+	r4 aes8 b8 c'8 e'8 f'8 c''8 |
+	bes'4. g'8 ~ g'2 ~ |
+	g'1 |
+	r8 aes'16 bes'16 c''16 bes'16 aes'8 f'4 \times 2/3 { ees'8 d'8 ees'8 } |
+	aes'2 g'4 a'4 ~ |
+	a'1 _\markup{ \bold\tiny {D.C. al Coda} } |
+
+	c'8 bes8 c'2. ~ |
+	c'1 |
+	r4 aes8 b8 c'8 e'8 f'8 c''8 |
+	bes'4. g'8 ~ g'2 |
+	aes'8 g'8 aes'8 g'8 aes'2 ~ |
+	aes'4 aes'8 f'8 g'8 f'8 ees'8 des'8 |
+	ees'4. f'8 ~ f'2 ~ |
+	f'1 |
+}
+{% endif %}

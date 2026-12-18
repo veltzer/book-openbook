@@ -1,0 +1,91 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Sphinx"
+style = "Jazz"
+composer = "Ornette Coleman"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0a18be61-9ba7-4a7d-b463-dc2d2bef0507"
+location = "rbk1:app4"
+
+[versions.Real]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody by eye from the scanned Real Book appendix page: real_books_archive.gi/The Real Book of Jazz Volume I.pdf, PDF page 501, printed appendix page 4 (bottom half of page, shared with "The Disguise").
+	- no chord symbols are printed on the page, so doChords is false.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 5 is in 5/4, returning to 4/4 in bar 6.
+	- second ending is marked "(To Solos)" in the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		s1 | s1 | s1 | \myEndLine
+		s1 | s4*5 | s1 | \myEndLine
+		s1 |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 160
+	\time 4/4
+	\key a \major
+
+	\partial 8 fis'8 |
+
+	\repeat volta 2 {
+		gis'8 a'8 gis'8 b'8 a'8 b'8 r8 fis'8 |
+		gis'8 a'8 gis'8 b'8 c''8 b'8 r4 |
+		e''8 d''8 c''8 b'8 a'8 b'8 a'8 e''8-> |
+		gis'8 a'8 b'4 a'8 b'8 c''4 |
+		\time 5/4
+		gis'8 a'8 b'4 a'8 d''8 c''8 b'8 a'4 |
+		\time 4/4
+		gis'8 a'8 b'8 c''8 a'8 fis'8 a'8 b'8 |
+		e''8 d''8 c''8 b'8 e''4 d''8 fis''8 |
+	} \alternative {
+		{
+			r2 r4 r8 fis'8 |
+		}
+		{
+			R1 _\markup{ \bold\tiny {(To Solos)} } |
+		}
+	}
+}
+{% endif %}

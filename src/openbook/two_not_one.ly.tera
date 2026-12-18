@@ -1,0 +1,139 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Two Not One"
+style = "Jazz"
+composer = "Lennie Tristano"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cda04789-1f85-4384-8f9e-4f9e66a0b3f9"
+location = "rbk2:378"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 385, printed page 378.
+	- form as printed: 32-bar A-B-C-D (or A-B-C-A) through-composed form, four 8-bar sections.
+	- no tempo is printed on the page; editorial practice tempo 120.
+	- parenthesized passing chords in C (D7, Eb, E, G7, Ab, A, C7, Db, D) are included in the chord changes.
+	TODO:
+	- proofread every note, rhythm, chord, and accidental against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 5 has a parenthesized flat on Gb while D bar 5 (same phrase) has a natural on G; transcribed as Gb in A and G in D.
+	- A/D bar 6 beat 4: the two eighth notes after the quarter rest are read as B-natural and C.
+	- C bar 1 (bar 17): the accidental on beat 4 (G natural) is slightly smudged.
+	- C bar 7 (bar 23): the triplet grouping on beats 3-4 is slightly ambiguous in the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	des1:maj7 |
+	des1:m7+ |
+	aes1 |
+	f1:7.11+ | \myEndLine
+	bes1:m7 |
+	ees1:7 |
+	aes1:maj7 |
+	aes1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	des1:maj7 |
+	des1:m7+ |
+	aes1:maj7 |
+	f1:7 | \myEndLine
+	bes1:m7 |
+	ees1:7 |
+	aes1:7 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c2:7.11+ d2:7 |
+	ees2 e2 |
+	f2:7.11+ g2:7 |
+	aes2 a2 | \myEndLine
+	bes2:7.11+ c2:7 |
+	des2 d2 |
+	ees1:7 |
+	ees2:7 d2:7.9+ | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	des1:maj7 |
+	des1:m7+ |
+	aes1 |
+	f1:7.11+ | \myEndLine
+	bes1:m7 |
+	ees1:7 |
+	aes1:maj7 |
+	aes1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key des \major
+
+	r4 f'8( \times 2/3 { aes'16 bes' aes' ) } f'8 des' bes des' |
+	e'8 aes' \times 2/3 { bes'8 c'' bes' } aes'8 f' des' f' |
+	f'8 aes' \times 2/3 { bes'8 c'' bes' } aes'8 f' des' f' |
+	aes'8 bes' aes' bes' a' ges' f' ees' |
+	ges'8 f' ees' des' bes des' f' aes' |
+	g'8 aes' bes' g' r4 b8 c' |
+	f'8 aes' g' aes' f' r8 \times 2/3 { aes'8 bes' aes' } |
+	ges'8 f' r4 r2 |
+
+	c'8 d' ees' f' g' aes' a' bes' |
+	aes'8 ges' f' e' f' g' aes' bes' |
+	a'8 bes' b' c'' des'' d'' ees'' d'' |
+	c''8 bes' aes' ges' a' f' ees' des' |
+	bes'8 aes' ges' f' e' f' ges' aes' |
+	b'8 c'' bes' g' aes' bes' des'' c'' |
+	g'8 aes' bes' b' c'' bes' aes' bes' |
+	a'8 bes' des''4 r2 |
+
+	r4 bes'8 aes' ges' g' f' g' |
+	ees'8 f' ges' ees' b' c'' des'' c'' |
+	f'8 bes' a' bes' c'' b' g' bes' |
+	aes'8 g' aes' bes' a' bes' a' bes' |
+	c''8 d'' ees'' d'' c'' d'' ees'' c'' |
+	f'8 ees' des' ees' bes' d'' c'' d'' |
+	ees''8 des'' c'' bes' \times 2/3 { aes'8 g' aes' } f' g' ~ |
+	g'1 |
+
+	r4 f'8( \times 2/3 { aes'16 bes' aes' ) } f'8 des' bes des' |
+	e'8 aes' \times 2/3 { bes'8 c'' bes' } aes'8 f' des' f' |
+	f'8 aes' \times 2/3 { bes'8 c'' bes' } aes'8 f' des' f' |
+	aes'8 bes' aes' bes' a' ges' f' ees' |
+	g'8 f' ees' des' bes des' f' aes' |
+	g'8 aes' bes' g' r4 b8 c' |
+	f'8 aes' g' aes' f' r8 \times 2/3 { aes'8 bes' aes' } |
+	ges'8 f' r4 r2 |
+}
+{% endif %}

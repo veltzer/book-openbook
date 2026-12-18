@@ -1,0 +1,186 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Light As A Feather"
+style = "Jazz"
+composer = "Stanley Clarke"
+piece = "Latin / Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0bc86bc0-f7e9-46b0-ad77-4740636f0939"
+location = "rbk2:213"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 220, printed page 213, cross-checked against the Bb edition (Real Book Vol 2 in Bb.pdf, PDF page 219).
+	- form as printed: 12-bar repeated A section (11 bars + 1st/2nd endings), 7-bar B section, 4-bar repeated C section (Ab7 / F7), and 19-bar D section marked "(SOLO CHANGES)" with "(REPEAT LAST 22 BARS FOR SOLO)" at the bottom.
+	- "%" signs in the chord line are written as held chords; slash bars and rhythmic diamond cues (bar 5) are written as rests in the melody.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 1 and 3: scan writes quarter + eighth + half note (3.5 beats); transcribed as dotted quarter + eighth tied to half to fit 4/4.
+	- A bar 14 (E7#9,13): scan has a glissando/tremolo cue to high A5; transcribed as a whole note a''1.
+	- B bar 1 (Ami7): scan has an unclear sharp on B4/A4; transcribed as b'1 tied into D7.
+	- D (Solo Changes) last two melody bars (Gmi7, C7): high ledger-line whole notes read as a''1 and g''1; verify against recording.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c4/g aes2.:dim7/g |
+		aes1:dim7/g |
+		c4/g aes4:dim7/g c2/g |
+		s1 | \myEndLine
+		e1:7.9+.13- |
+		c1/e |
+		aes1:dim7 |
+		s1 | \myEndLine
+		c1 |
+		c1/g |
+		s1 |
+		s1 | \myEndLine
+		b2:m7 e2:7.9+.13- |
+		e1:7.9+.13 |
+		g1:7.9+.13 |
+	} \alternative {
+		{
+			c1/g | \myEndLineVoltaNotLast
+		}
+		{
+			e1:7.9+.13 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a1:m7 |
+	d1:7 |
+	aes1:7.9.13 |
+	s1 | \myEndLine
+	g2:m7 c2:7 |
+	g1:m7 |
+	c1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		aes1:7 |
+		s1 |
+		f1:7 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	aes1:13 |
+	s1 |
+	f1:7 |
+	s1 | \myEndLine
+	aes1:7 |
+	s1 |
+	f1:7 |
+	s1 | \myEndLine
+	aes1:7 |
+	f1:7 |
+	a1:m7 |
+	s1 | \myEndLine
+	aes1:7 |
+	s1 |
+	g1:m7 |
+	c1:7 | \myEndLine
+	g2:m7 c2:7 |
+	g2:m7 c2:7 |
+	g2:m7 c2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Latin / Rock" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		g'4. g'8 ~ g'2 ~ |
+		g'2 a'4 b'4 |
+		c''4. aes'8 g'2 ~ |
+		g'2. r4 |
+		r1 |
+		r1 |
+		f'2. g'8 f'8 ~ |
+		f'2 ees'8 ( g''4. ) |
+		g''4 e''8 d''8 g''2 ( |
+		c''2. ) r4 |
+		r1 |
+		r1 |
+		fis'2-> r8 g'8-> ~ g'4 ~ |
+		g'8 \glissando a''1*7/8 |
+		r1 |
+	} \alternative {
+		{
+			r1 |
+		}
+		{
+			r2 e''4 f''4 |
+		}
+	}
+
+	b'1 ~ |
+	b'2 c''4 d''4 |
+	ees''2. d''4 ~ |
+	d''8 c''8 ees''8 d''8 cis''8 d''4. ~ |
+	d''2 ~ d''4 r4 |
+	r1 |
+	r1 |
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+		r2 r4 r8 bes'8 |
+	}
+
+	f''8 ees''8 c''2. ~ |
+	c''4. bes'8 f''2 ~ |
+	f''4 ees''8 des''8 c''8 ees''4. ( |
+	c''1 ) |
+	f''8 ees''8 c''2. ~ |
+	c''2. r8 bes'8 |
+	f''8 ees''8 des''8 c''8 ees''2 ( |
+	c''1 ) |
+	ees''4 des''4 c''4. bes'8 |
+	f''8 ees''8 des''8 c''8 ees''4 d''8 c''8 |
+	b'1 ~ |
+	b'2. a'8 b'8 |
+	c''1 ~ |
+	c''2. c''8 bes'8 |
+	a''1 |
+	g''1 |
+	r1 |
+	r1 |
+	r1 |
+}
+{% endif %}

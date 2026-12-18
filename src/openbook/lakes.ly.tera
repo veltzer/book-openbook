@@ -1,0 +1,160 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Lakes"
+style = "Jazz"
+composer = "Pat Metheny"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9dbe7dad-dbc2-4894-81bf-f6b38fe7a805"
+location = "rbk2:202"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 209, printed page 202 (also consulted Real Book Vol 2 in Bb.pdf, PDF page 208, for low ledger-line notes).
+	- form as printed: 4-bar repeated Intro (slash notation), 24-bar section A, and two repeated Solos sections (4-bar D pedal vamp and 8-bar Maj7/7sus4 sequence).
+	- no tempo is printed on the page; the tune has no key signature (accidentals written). Bottom of scan notes: Pat Metheny - "Watercolors".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 1, 9, 17: the scan prints the opening A4 as a filled-in quarter notehead (leaving 3 beats in the bar); transcribed as a half note a'2 to complete the 4/4 bar.
+	- A bars 4, 12, 20: the scan has 4.5 beats (a'8 b'8 fis'4 bes4 d'4 e'8~); transcribed as a'8 b'8 fis'4 bes4 d'8 e'8~ to fit 4/4.
+	- A bar 24: the scan has 5 eighth notes + dotted quarter + eighth (4.5 beats); transcribed as g''8 d''8 fis''8 d''8 d''4. b'8~ to fit 4/4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		d1 |
+		a1/d |
+		g1/d |
+		a1/d | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	d2 a2/cis |
+	b2:m b2:m/a |
+	e2/gis g2/a |
+	d2 fis2:7 | \myEndLine
+	b1:m |
+	e2:m g4/a a4/g |
+	d2/fis e2:m9 |
+	g2/a bes2/a | \myEndLine
+	a2:7 bes2:dim7 |
+	b2:m d2/cis |
+	a2/cis c2/d |
+	g2 aes2:7 | \myEndLine
+	des2:m7 c2:9 |
+	b2:m d2:7 |
+	g2 fis2:m |
+	f1:maj7 | \myEndLine
+	e2:m7 fis2:m7 |
+	fis1/g |
+	e2/gis ees2/a |
+	d1/bes | \myEndLine
+	c2/bes bes2/c |
+	a2/cis c4/d d4/ees |
+	e4:m f4 fis4:m g4 |
+	g2/a d2 | \myEndLine
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	\repeat volta 2 {
+		d1 |
+		a1/d |
+		g1/d |
+		a1/d | \myEndLine
+	}
+	\repeat volta 2 {
+		d2:maj7 c2:7sus4 |
+		f2:maj7 aes2:7sus4 |
+		des2:maj7 b2:7sus4 |
+		e2:maj7 d2:7sus4 | \myEndLine
+		g2:maj7 f2:7sus4 |
+		bes2:maj7 des2:7sus4 |
+		ges2:maj7 g2:7sus4 |
+		c2:maj7 a2:7sus4 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 100
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		R1 |
+		R1 |
+		R1 |
+		R1 |
+	}
+
+	a'2 d'8 cis'8 ~ cis'8 b8 |
+	cis'4 ~ cis'4 cis'8 d'8 e'8 fis'8 ~ |
+	fis'4. g'8 ~ g'4. a'8 ~ |
+	a'8 b'8 fis'4 bes4 d'8 e'8 ~ |
+	e'4. fis'16 e'16 d'4. b'8 ~ |
+	b'8 ~ b'4 g'8 a'8 a'4. |
+	d'8 e'8 fis'8 g'8 a'8 e'4 a'8 ~ |
+	a'8 e'8 e'8 e'8 e'8 d'4. |
+	a'2 d'8 cis'8 ~ cis'8 b8 |
+	cis'4 ~ cis'4 cis'8 d'8 e'8 fis'8 ~ |
+	fis'4. g'8 ~ g'4. a'8 ~ |
+	a'8 b'8 fis'4 bes4 d'8 e'8 ~ |
+	e'4. fis'16 e'16 d'4. b'8 ~ |
+	b'8 ~ b'4 g'8 a'8 a'4. |
+	d'8 e'8 fis'8 g'8 a'8 e'4 a'8 ~ |
+	a'8 e'8 e'8 e'8 e'8 d'4. |
+	a'2 d'8 cis'8 ~ cis'8 b8 |
+	cis'4 ~ cis'4 cis'8 d'8 e'8 fis'8 ~ |
+	fis'4. g'8 ~ g'4. a'8 ~ |
+	a'8 b'8 fis'4 bes4 d'8 e'8 ~ |
+	e'4. fis'16 e'16 d'4. b'8 ~ |
+	b'8 ~ b'4 g'8 a'8 a'4. |
+	d''8 d''8 d''8 fis''8 ~ fis''8 d''4 g''8 ~ |
+	g''8 d''8 fis''8 d''8 d''4. b'8 ~ |
+
+	\repeat volta 2 {
+		b'1 |
+		R1 |
+		R1 |
+		R1 |
+	}
+	\repeat volta 2 {
+		R1 |
+		R1 |
+		R1 |
+		R1 |
+		R1 |
+		R1 |
+		R1 |
+		R1 |
+	}
+}
+{% endif %}

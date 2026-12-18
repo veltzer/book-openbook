@@ -1,0 +1,109 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Just A Few"
+style = "Jazz"
+composer = "Shorty Rogers"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a32d6dcc-2c0e-4d76-a4d0-4464c40e2dc8"
+location = "rbk2:190"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 197, printed page 190.
+	- form as printed: 32 bars (8-bar A, 8-bar B, 16-bar C), no repeats.
+	- tempo printed as half note = 126.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 4 and 16: verify the exact pitches of the opening triplet (written as Bb4-B4-Bb4).
+	- bars 9-10 and 21-22: verify the exact eighth-note pitches over Cmi7 F7.
+	- bar 24: verify the accidentals in the ascending eighth-note line over Bb.
+	- bar 26: scan has 7/8 as written (r8 f''8 des''8 + triplet + c''8 f''8); des'' is written as a quarter note to complete 4/4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2:m7 c2:7 | g2:m7 c2:7 | f2 g2:m7 | a2:m7 d2:7 | \myEndLine
+	g2:m c2:7 | g2:m7 c2:7 | f2 g2:m7 | f1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c2:m7 f2:7 | c2:m7 f2:7 | bes2 c2:m7 | bes1 | \myEndLine
+	d2:m7 g2:7 | d2:m7 g2:7 | g2:m7 c2:7 | a2:m7 d2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g2:m7 c2:7 | g2:m7 c2:7 | f2 g2:m7 | f1 | \myEndLine
+	c2:m7 f2:7 | c2:m7 f2:7 | bes2 c2:m7 | bes1 | \myEndLine
+	s1 | bes2:m7 ees2:7 | f2 a2:m7 | d1:7 | \myEndLine
+	g1:m7 | c1:7 | f1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 2 = 126
+	\time 4/4
+	\key f \major
+
+	d'4 f'8 f'8 g'8 bes'8 r4 |
+	r8 d'8 f'8 f'8 g'8 bes'8 r4 |
+	r8 c'8 d'8 f'8 f'8 g'8 a'8 bes'8 |
+	\times 2/3 { bes'8 b'8 bes'8 } a'8 g'8 fis'8 ees'8 d'8 c'8 |
+	d'4 f'8 f'8 g'8 bes'8 r4 |
+	r8 d'8 f'8 f'8 g'8 bes'8 r4 |
+	r8 c'8 d'8 f'8 f'8 g'8 a'8 bes'8 |
+	c''8 d''8 c''8 d''8 r8 a'8 a'8 bes'8 |
+
+	g'4 bes'8 g'8 bes'8 e''8 r4 |
+	r8 g'8 g'8 g'8 bes'8 e''8 r4 |
+	r8 f'8 g'8 bes'8 bes'8 c''8 d''8 ees''8 |
+	f''8 g''8 f''8 g''8 r8 d''8 d''8 dis''8 |
+	e''8 f''8 e''8 f''8 e''8 d''8 r4 |
+	f''4 e''8 d''8 r4 r8 g'8 |
+	c''8 c''8 b'8 c''8 a'4 g'8 r8 |
+	\times 2/3 { bes'8 b'8 bes'8 } a'8 g'8 fis'8 ees'8 d'8 c'8 |
+
+	d'4 f'8 f'8 g'8 bes'8 r4 |
+	r8 d'8 f'8 f'8 g'8 bes'8 r4 |
+	r8 c'8 d'8 f'8 f'8 g'8 a'8 bes'8 |
+	c''8 d''8 c''8 d''8 r8 a'8 a'8 bes'8 |
+	g'4 bes'8 g'8 bes'8 e''8 r4 |
+	r8 g'8 g'8 g'8 bes'8 f''8 r4 |
+	r8 f'8 g'8 bes'8 bes'8 c''8 bes'8 c''8 |
+	c''8 bes'8 c''8 dis''8 e''8 ges''8 e''8 f''8 |
+	g''4. d''8 \times 2/3 { ees''8 f''8 ees''8 } d''8 f''8 |
+	r8 g''8 des''4 \times 2/3 { ees''8 f''8 ees''8 } c''8 f''8 ~ |
+	f''4. bes'8 c''8 a'8 r4 |
+	r2 d''8 e''8 f''8 aes''8 ~ |
+	aes''8 g''8 aes''8 g''8 f''8 g''8 f''8 ees''8 ~ |
+	ees''8 d''8 ees''8 d''8 c''8 d''8 e''8 f''8 |
+	r1 |
+	r1 |
+}
+{% endif %}

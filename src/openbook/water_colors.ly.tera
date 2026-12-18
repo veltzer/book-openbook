@@ -1,0 +1,102 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Water Colors"
+style = "Jazz"
+composer = "Pat Metheny"
+piece = "Straight 8ths"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5f9a97b7-b7c2-4a9a-b6e2-ec67602bb2d4"
+location = "rbk2:385"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 392, printed page 385, cross-checked against Real Book Vol 2 in Bb.pdf (printed page 385).
+	- form as printed: 17-bar head in mixed meters (5/4, 6/4, 4/4, 3/4, 4/4) ending with the 2-bar 1st ending (AbMaj7).
+	- the "(SOLOS)" vamps at the bottom of the page (AbMaj7 | % | Gmi7 | % (4x's), DbMaj7 | % | Cmi7 | % (4x's), Bbmi7 Eb7(sus4), and LAST X Bbmi7 / Bmi7 E7) are omitted from the head.
+	- no tempo is printed on the page; editorial practice tempo 112.
+	TODO:
+	- proofread every note, rhythm, chord, and accidental against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 12 (A): the sharp/natural accidentals on the high ledger-line notes (b''4. a''8 a''4) differ slightly between the C and Bb scans; verify by ear.
+	- bars 10-11 (EMaj7): lower harmony cue notes are omitted.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees2:maj7 bes4:sus4.7 des2:6 |
+	bes1.:maj7.5+ |
+	ees2:maj7 g4:7 des4:maj7 | \myEndLine
+	des2:maj7 c2:7 |
+	b2:maj7 ges4:maj7 g4:sus4.7 |
+	c4:m7 des4:7 c2:m7 |
+	bes2:maj7 bes2:sus4.7 | \myEndLine
+	aes2:sus4.7 g2:maj7 |
+	ges2 f2:m7 |
+	e1:maj7 |
+	s1 | \myEndLine
+	a2. |
+	aes2.:m |
+	fis4. des4.:7/f |
+	b4.:maj7/ees bes4.:7.9-/d |
+	c4:m g2:m/bes | \myEndLine
+	aes1:maj7 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Straight 8ths" 4 = 112
+	\time 5/4
+	\key c \major
+
+	f'8 g' aes'' bes'' g'' bes'' des''4. bes'8 |
+	\time 6/4
+	aes'4 ges''8 aes'' f''4 des''2. |
+	\time 4/4
+	ges'8 aes' bes' b' d'' ees'' d'' des'' ~ |
+
+	des''4 c''8 d'' gis'' ais'' a'' bes'' ~ |
+	bes''8 ges'' ees'' bes' des'' ees'' f'' ees'' |
+	ees''8 d'' c'' d'' aes'' ges'' f''4 ~ |
+	f''8 ees'' c'' bes' a' ges'' f'' ees'' ~ |
+
+	ees''4 des''8 c'' bes'4. a'8 |
+	bes'8 aes' bes' des'' ees''4. aes''8 |
+	gis'8 b' dis'' fis'' gis''2 ~ |
+	gis''2.. b''8 |
+
+	\time 3/4
+	b''4. a''8 a''4 |
+	gis''2 r8 gis'' |
+	gis''4 a''8 a'' gis'' fis'' |
+	gis''8 fis'' dis'' f'' ees'' d'' |
+	c''4 \times 2/3 { d''4 ees'' bes' } |
+
+	\time 4/4
+	g'1 ~ |
+	g'2. r4 |
+}
+{% endif %}

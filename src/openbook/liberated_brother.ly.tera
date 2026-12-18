@@ -1,0 +1,143 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Liberated Brother"
+style = "Jazz"
+composer = "Horace Silver"
+piece = "Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "74f22ab4-4b0d-4ed5-a5cf-3487aecf816a"
+location = "rbk2:211"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 218, printed page 211, cross-checked with real_books_archive.gi/Real Book Vol 2 in Bb.pdf, PDF page 217, printed page 211.
+	- form as printed: 4-bar Intro, repeated 16-bar AB (segno at A, 1st/2nd endings at end of B), 16-bar C with "D.S. al Coda" (jumping from B bar 7 to Coda), and 3-bar Coda (marked "End" here).
+	- tempo is an editorial practice suggestion for "Latin".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Coda: no chord symbols are printed over the 3-bar Coda (represented as s1).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	g2:m7 c2:7 | g2:m7 c2:7 | g2:m7 c2:7 | g2:m7 c2:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g2:m7 c2:7 | g2:m7 c2:7 | g2:m c2:7 | g2:m7 c2:7 | \myEndLine
+		bes2:m7 ees2:7 | g2:m7 c2:7 | g1:m7 | e1:7.9+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+		bes2:m7 ees2:7 | g2:m7 c2:7 | a1:7.5+ | d1:7sus4 | \myEndLine
+		g2:m7 c2:7 | f2:m7 bes2 | a1:7.5+ |
+	} \alternative {
+		{
+			d1:7.9+ | \myEndLineVoltaNotLast
+		}
+		{
+			d1:7.9+ | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g2:m7 c2:7 | g2:m7 c2:7 | g2:m7 c2:7 | g2:m7 c2:7 | \myEndLine
+	g2:m7 c2:7 | bes2:m7 ees2:7 | g2:m7 c2:7 | g2:m7 c2:7 | \myEndLine
+	e1:7.9+ | bes2:m7 ees2:7 | g2:m7 c2:7 | a1:7.5+ | \myEndLine
+	d1:7.9+ | g4:m7 c4:7 f4:m7 bes4:7 | a1:7.5+ | d1:7.9+ | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Latin" 4 = 132
+	\time 4/4
+	\key f \major
+
+	R1 |
+	R1 |
+	R1 |
+	r2 r8 d'8 f'8 g'8 |
+
+	\repeat volta 2 {
+		f'1 |
+		r2 r4 d'8 f'8 |
+		g'4 f'8 d'8 r2 |
+		r2 r8 d'8 f'8 g'8 |
+		f'1 |
+		r2 r4 d'8 f'8 |
+		g'4 f'8 d'8 r2 |
+		R1 |
+
+		d''4 r8 c''8 ~ c''8 bes'8 r8 d''8 |
+		r8 c''8 r8 a'8 ~ a'8 g'8 a'4 |
+		d''4 r8 c''8 ~ c''8 bes'8 r8 c''8 |
+		r8 bes'8 r8 a'8 ~ a'8 g'8 r4 |
+		d''4 r8 c''8 ~ c''8 bes'8 r8 d''8 |
+		r8 c''8 r8 bes'8 ~ bes'8 a'8 bes'4 |
+		a'4.^\markup { \musicglyph #"scripts.coda" } g'8 f'4. f'8 ~ |
+	} \alternative {
+		{
+			f'2 r8 d'8 f'8 g'8 |
+		}
+		{
+			f'4 r4 d'8 f'8 g'8 f'8 ~ |
+		}
+	}
+
+	f'1 ~ |
+	f'2 d'8 f'8 g'8 f'8 ~ |
+	f'8 g'8 f'8 d'8 ~ d'2 ~ |
+	d'2 d'8 f'8 g'8 f'8 ~ |
+	f'2 d'8 f'8 g'8 f'8 ~ |
+	f'1 ~ |
+	f'2 d'8 f'8 g'8 f'8 ~ |
+	f'8 g'8 f'8 d'8 ~ d'2 ~ |
+	d'2 r8 g'8 r8 bes'8 ~ |
+	bes'8 c''8 bes'8 g'8 f'8 g'8 f'8 d'8 |
+	f'4. d'8 r8 d'8 r8 bes'8 ~ |
+	bes'8 c''8 bes'8 g'8 f'8 g'8 f'8 d'8 |
+	f'8 g'8 f'8 d'8 r2 |
+	d''4 c''4 r8 bes'8 r8 c''8 |
+	c''4 c''4 r8 c''4 bes'8 |
+	d''2 r8 d'8 f'8 g'8_\markup { \bold\tiny { "D.S. al Coda" } } |
+
+	\textMark \markup { \musicglyph #"scripts.coda" }
+	d''4 c''4 r8 bes'8 r8 c''8 |
+	r4 r8 c''8 r8 bes'8 c''4 |
+	d''4 c''4 r8 bes'8 r8 a'8 |
+}
+{% endif %}

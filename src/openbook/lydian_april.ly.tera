@@ -1,0 +1,163 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Lydian April"
+style = "Jazz"
+composer = "David Baker"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "79b230b8-5e4e-4b88-a5d7-5abff4c53010"
+location = "rbk2:226"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 233, printed page 226 (cross-checked against real_books_archive.gi/Real Book Vol 2 in Bb.pdf, PDF page 232).
+	- form as printed: 16-bar A, 16-bar B, 16-bar C (A' with turnaround chords G7 Cø7 in the last two bars).
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord and tie against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 10 (D7): verify whether the 2nd eighth note is B4 natural (as in the C book) or Bb4 (as in the Bb book).
+	- B bars 13-14 (F#mi7 B7): verify the accidentals on G4 (Gb4/F#4) and E4 (Eb4).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:maj7 |
+	s1 |
+	c1:7.11+ |
+	s1 | \myEndLine
+	g1:m7 |
+	s1 |
+	c1:7 |
+	s1 | \myEndLine
+	a1:m7 |
+	d1:7 |
+	b1:m7 |
+	e1:7 | \myEndLine
+	a1:m7 |
+	d1:7 |
+	g1:maj7 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:m7 |
+	f1:7 |
+	bes1:maj7 |
+	s1 | \myEndLine
+	c1:m7 |
+	f1:7 |
+	bes1:maj7 |
+	s1 | \myEndLine
+	a1:m7 |
+	d1:7 |
+	g1:maj7 |
+	s1 | \myEndLine
+	fis1:m7 |
+	b1:7 |
+	e1:maj7 |
+	a2:m7 d2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1:maj7 |
+	s1 |
+	c1:7.11+ |
+	s1 | \myEndLine
+	g1:m7 |
+	s1 |
+	c1:7 |
+	s1 | \myEndLine
+	a1:m7 |
+	d1:7 |
+	b1:m7 |
+	e1:7 | \myEndLine
+	a1:m7 |
+	d1:7 |
+	g2:maj7 g2:7 |
+	c1:m7.5- | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key g \major
+
+	d'2 ~ \times 2/3 { d'8 e'8 g'8 } \times 2/3 { a'8 b'8 c''8 } |
+	d''4 r8 a'8 ( b'2 ) |
+	a'4. b'8 ( a'2 ~ ) |
+	a'1 |
+	r4 \times 2/3 { d'8 e'8 f'8 } \times 2/3 { g'8 a'8 bes'8 } \times 2/3 { c''8 d''8 e''8 } |
+	d''4. f''8 ( d''4 ) g'4 |
+	r8 g'4. g'4. a'8 ( |
+	g'1 ) |
+	d'4 ~ \times 2/3 { d'8 e'8 f'8 } fis'8 g'8 gis'8 a'8 |
+	r8 b'8 r8 c''8 r8 b'8 a'4 |
+	d''8 c''8 bes'8 a'8 a'8 g'8 f'8 g'8 |
+	r8 b'8 r8 bes'8 r8 a'8 b'4 |
+	ees''4 \times 2/3 { d''8 c''8 bes'8 } \times 2/3 { a'8 g'8 f'8 } r8 f''8 ( |
+	f''4. ) d''8 ~ d''8 b'8 a'4 ( |
+	g'8 ) f'4. ees'2 ~ |
+	ees'1 |
+
+	d''8 c''8 bes'8 c''8 r8 ees''4. |
+	\times 2/3 { f''8 ees''8 d''8 } \times 2/3 { ees''8 d''8 c''8 } \times 2/3 { d''8 c''8 bes'8 } \times 2/3 { c''8 bes'8 a'8 } |
+	c''8 d''4. c''8 bes'4. |
+	R1 |
+	r8 bes'8 r8 c''8 r8 bes'8 c''4 |
+	r8 bes'8 r8 c''8 r8 bes'8 c''8 d''8 |
+	c''4 d''4 c''8 bes'4. |
+	R1 |
+	f'8 f'8 g'8 a'8 r8 c''8 ( d''4 ) |
+	d''8 d''8 d''8 c''8 bes'4 r4 |
+	bes'1 |
+	c''4 ees''4 c''4 r8 a'8 ( |
+	a'2 ) ges'4 f'8 ees'8 |
+	r8 ees'8 d'2. ~ |
+	d'1 ~ |
+	d'2 f'2 |
+
+	d'2 ~ \times 2/3 { d'8 e'8 g'8 } \times 2/3 { a'8 b'8 c''8 } |
+	d''4 r8 a'8 ( b'2 ) |
+	a'4. b'8 ( a'2 ~ ) |
+	a'1 |
+	r4 \times 2/3 { d'8 e'8 f'8 } \times 2/3 { g'8 a'8 bes'8 } \times 2/3 { c''8 d''8 e''8 } |
+	d''4. f''8 ( d''4 ) g'4 |
+	r8 g'4. g'4. a'8 ( |
+	g'1 ) |
+	d'4 ~ \times 2/3 { d'8 e'8 f'8 } fis'8 g'8 gis'8 a'8 |
+	r8 b'8 r8 c''8 r8 b'8 a'4 |
+	d''8 c''8 bes'8 a'8 a'8 g'8 f'8 g'8 |
+	r8 b'8 r8 bes'8 r8 a'8 b'4 |
+	ees''4 \times 2/3 { d''8 c''8 bes'8 } \times 2/3 { a'8 g'8 f'8 } r8 f''8 ( |
+	f''4. ) d''8 ~ d''8 b'8 a'4 ( |
+	g'8 ) f'4. ees'2 ~ |
+	ees'1 |
+}
+{% endif %}

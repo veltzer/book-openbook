@@ -1,0 +1,125 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Idol Gossip"
+style = "Jazz"
+composer = "Gerry Mulligan"
+piece = "Med. Up Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a9733bc5-68fa-4caa-8a63-0c8ddbb802ca"
+location = "rbk2:153"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 160, printed page 153 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 159).
+	- form as printed: AABA head (repeated 8-bar A with 1st and 2nd endings, 8-bar B, 14-bar A' with a 6-bar extension ending in a 2-bar rest). The page also prints a separate 32-bar AABA "(SOLOS)" chord chart below the head (Dmi7 | % | Bb7 | % | Dmi7 | A7 | Dmi7 | % |, etc.).
+	- tempo is an editorial practice suggestion; the page marks "(Med. Up Swing)".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 1 and 5, A' bars 1 and 5: the copyist beams the first three notes (F, D, A) together before the half note G; transcribed as f'8 d'8 a4 g2 (4 beats).
+	- A bar 6 and A' bar 6: the last eighth note before the D whole note is unclear (read as d'8 with a cautionary natural or c'8/b8).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1:m/a | s1 | bes1:7 | s1 | \myEndLine
+		d1:m/a | a1:7 | d1:m/a |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes2:maj7 b2:dim | c2:m7 f2:7 | bes2:maj7 b2:dim | c2:m7 f2:7 | \myEndLine
+	bes2:maj7 b2:dim | c2:m7 f2:7 | bes1:maj7 | a1:7.9- | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d1:m/a | s1 | bes1:7 | s1 | \myEndLine
+	d1:m/a | a1:7 | d1:m/a | s1 | \myEndLine
+	d1:m/a | s1 | s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Up Swing" 4 = 160
+	\time 4/4
+	\key d \minor
+
+	\repeat volta 2 {
+		f'8 d'8 a4 g2 ~ |
+		g2. a8 g8 |
+		bes8 a8 bes8 c'8 d'8 c'4 d'8 |
+		r2 r4 r8 gis8 |
+
+		f'8 d'8 a4 g2 ~ |
+		g2 r8 gis8 a8 d'8 ~ |
+		d'1 ~ |
+	} \alternative {
+		{
+			d'1 |
+		}
+		{
+			d'2. f'8 e'8 ~ |
+		}
+	}
+
+	e'2. f'8 ees'8 |
+	r2 r4 f'8 e'8 ~ |
+	e'2. f'8 ees'8 |
+	r2 r4 f'8 e'8 ~ |
+
+	e'2. f'8 ees'8 |
+	r4 \times 2/3 { f'8 f'8 f'8 } f'4 e'8 d'8 ~ |
+	d'2. a8 g'8 ~ |
+	g'1 |
+
+	f'8 d'8 a4 g2 ~ |
+	g2. a8 g8 |
+	bes8 a8 bes8 c'8 d'8 c'4 d'8 |
+	r2 r4 r8 gis8 |
+
+	f'8 d'8 a4 g2 ~ |
+	g2 r8 gis8 a8 d'8 ~ |
+	d'1 ~ |
+	d'2. f'8 e'8 ~ |
+
+	e'1 ~ |
+	e'2. f'8 e'8 ~ |
+	e'1 ~ |
+	e'2. f'8 e'8 |
+	r1 |
+	r1 |
+}
+{% endif %}

@@ -1,0 +1,88 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Kicker"
+style = "Jazz"
+composer = "Joe Henderson"
+piece = "Up"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2d037068-77ce-4518-8964-760ed40acdb0"
+location = "rbk2:198"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 205, printed page 198, and cross-checked unclear pitches against real_books_archive.gi/Real Book Vol 2 in Bb.pdf, PDF page 204.
+	- form as printed: 12-bar repeated form with an eighth-note pickup.
+	- piece tempo marking "(UP)" is printed at the top left; numeric BPM is an editorial practice suggestion.
+	- F+7 is written as F7#5.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:13 |
+		s1 |
+		s1 |
+		bes2:13 e2:m7 | \myEndLine
+		ees1:13 |
+		aes1:13 |
+		des1:maj7 |
+		s1 | \myEndLine
+		c1:m7.5- |
+		f1:7 |
+		bes1:m7 |
+		f1:7.5+ | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Up" 4 = 200
+	\time 4/4
+	\key bes \major
+
+	\partial 8 f'8 |
+
+	\repeat volta 2 {
+		d'8 f' r4 r d'8 f' |
+		ges'8 f' r4 c'8 d' c' c' |
+		d'8 c' r4 c'8 aes r4 |
+		R1 |
+		r8 ges' f' g' bes' g' ges' bes' |
+		aes'4 f'8 ees' ~ ees'4 ges'8 aes' |
+		c'8 bes r4 r aes8 g |
+		a8 f r4 r2 |
+		r8 c'' d'' ees'' f''4 d''8 ees'' |
+		c''8 a' c'' bes' a'4 f'8 g' |
+		f'8 c'' r4 r r8 f' |
+		\times 2/3 { aes'8 a' bes' } c''4 r r8 f' |
+	}
+}
+{% endif %}

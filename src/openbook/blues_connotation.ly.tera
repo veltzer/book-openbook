@@ -1,0 +1,99 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Blues Connotation"
+style = "Jazz"
+composer = "Ornette Coleman"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d6bfa882-fc29-4c12-98eb-9dde8c28d36a"
+location = "rbk2:32"
+
+[versions.Real]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 39, printed page 32, cross-checked against Real Book Vol 2 in Bb.pdf (PDF page 40, printed page 32).
+	- no chord symbols are printed on the page, so doChords is false.
+	- form: repeated 8-bar section with 2-bar first ending ("To Solos", including a 2/4 bar) and 1-bar second ending ("Last Time"), followed by a 4-bar outro.
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 8: "BEND" is printed between des''2. and bes'4; written as a slur with "bend" markup.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+		s1 |
+	} \alternative {
+		{
+			s1 | \time 2/4 s2 | \myEndLineVoltaNotLast
+		}
+		{
+			\time 4/4 s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+		r8 f'8 a'8 f'8 aes'8 f'8 g'8 f'8 |
+		bes'8 bes'8 bes'8 bes'8 ~ bes'8 f'8 bes8 bes8 |
+		des'4. des'8 r2 |
+
+		ees''8 d''4 d''8 f'8 d'8 aes'8 bes'8 |
+		c''4. bes'8 r2 |
+		f''4 f''8 des''8 f''8 f''8 ees''8 d''8 |
+		c''4. bes'8 r8 g''4 f''8 |
+
+		des''2. ( ^\markup { \italic "bend" } bes'4 ) |
+	} \alternative {
+		{
+			g''8 _\markup { \bold\tiny { To Solos } } f''4 des''8 c''4 r4 |
+			\time 2/4 c''4. bes'8 |
+		}
+		{
+			\time 4/4 g''8 _\markup { \bold\tiny { Last Time } } f''4 des''8 c''4 r4 |
+		}
+	}
+
+	c''4. bes'8 r2 |
+	c''4. bes'8 r2 |
+	c''4. bes'8 r2 |
+	a''4. a''8 r2 |
+}
+{% endif %}

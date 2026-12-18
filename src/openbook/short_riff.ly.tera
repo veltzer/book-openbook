@@ -1,0 +1,81 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Short Riff"
+style = "Jazz"
+composer = "Ed Kaiser"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d9d204ef-8125-4733-9b23-e42e7abbe1b0"
+location = "rbk2:356"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 363, printed page 356.
+	- form as printed: 12-bar blues in Bb (no repeat sign, double bar at end).
+	- no tempo is printed on the page.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 5: beats 3-4 are read as D-Eb-Eb-E natural.
+	- bar 10: beats 3-4 are read as Eb-C-B-Bb.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes1:7 |
+	s1 |
+	s1 |
+	bes1:7 | \myEndLine
+	ees1:7 |
+	e1:dim |
+	bes1 |
+	b1:dim | \myEndLine
+	c1:m7.9- |
+	f1:7 |
+	bes1 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	r2 f'8 g'8 bes'8 des''8 ~ |
+	des''4 c''8 bes'8 c''8 bes'8 r4 |
+	r2 f'8 g'8 bes'8 des''8 |
+	e''8 f''8 e''8 ees''8 d''8 bes'8 aes'8 g'8 |
+	f'4 g'8 bes'8 d''8 ees''8 ees''8 e''8 ~ |
+	e''4 ees''8 des''8 c''8 bes'8 aes'8 g'8 |
+	f'8 d'8 f'8 g'8 aes'8 bes'4 b'8 ~ |
+	b'8 r8 r4 r2 |
+	des''8 c''8 bes'8 aes'8 g'8 aes'8 bes'8 b'8 |
+	g'8 aes'8 g'8 ges'8 ees'8 c'8 b8 bes8 ~ |
+	bes1 ~ |
+	bes4 r4 r2 |
+}
+{% endif %}

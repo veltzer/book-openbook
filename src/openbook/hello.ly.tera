@@ -1,0 +1,116 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Hello"
+style = "Jazz"
+composer = "Milt Jackson"
+piece = "Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "dfcf1aba-96fd-40e9-82bb-cf17992ba769"
+location = "rbk2:140"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 147, printed page 140 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 146).
+	- tempo is an editorial practice suggestion.
+	- parenthesized alternate/turnaround chords in the scan ((Bmi7) in A/C bar 1, (E7) in C bar 5, (Cmi) (Bmi7) (E7) in C bars 7-8) are omitted in ChordsReal, keeping the main changes.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+		a1:m7 | a2:m7 d2:7 | g2 c2:7 | b2:m7 e2:m | \myEndLine
+		a2:m7 b2:m7 |
+	} \alternative {
+		{
+			a2:m7 d2:7.9- | g2 a2:m7 | b2:m7 e2:m | \myEndLineVoltaNotLast
+		}
+		{
+			a1:m7 | d1:7 | d2:m7 g2:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1 | g2 fis4:m7 b4:7 | e1:m | d2:m7 g2:7 | \myEndLine
+	c1 | g2 fis4:m7 b4:7 | e2:m a2:7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a1:m7 | a2:m7 d2:7 | g2 c2:7 | b2:m7 e2:m | \myEndLine
+	a1:m7 | a2:m7 d2:7 | g1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Ballad" 4 = 65
+	\time 4/4
+	\key g \major
+
+	\partial 4 b'4 |
+	\repeat volta 2 {
+		b'1 ~ |
+		b'2. d''4 |
+		e'1 ~ |
+		e'4 fis'4 g'4 a'4 |
+		g'2 a'4. b'8 |
+	} \alternative {
+		{
+			d''4. b'8 a'4. aes'8 |
+			e'1 ~ |
+			e'4 fis'4 g'4 b'4 |
+		}
+		{
+			d''4. b'8 d''4. b'8 |
+			d''4. b'8 d''4. b'8 |
+			a'2. ~ a'8 b'16 c''16 |
+		}
+	}
+
+	d''8 d''8 d''8 d''8 d''8 ees''8 d''4 |
+	b'8 b'8 b'8 b'8 b'8 c''8 a'4 |
+	g'4. a'8 g'4. e'8 |
+	a'2. ~ a'8 b'16 c''16 |
+	d''8 d''8 d''8 d''8 d''8 ees''8 d''4 |
+	b'8 b'8 b'8 b'8 b'8 c''8 a'4 |
+	g'4. a'8 b'4. d''8 |
+	a'2 ~ a'4 b'4 |
+
+	b'1 ~ |
+	b'2. d''4 |
+	e'1 ~ |
+	e'4 fis'4 g'4 a'4 |
+	d''4 c''4 a'4 e'4 |
+	fis'4 g'4 b'2 |
+	g'1 ~ |
+	g'2 r2 |
+}
+{% endif %}

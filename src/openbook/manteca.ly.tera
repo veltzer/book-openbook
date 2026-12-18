@@ -1,0 +1,184 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Manteca"
+style = "Jazz"
+composer = "Dizzy Gillespie, Gil Fuller"
+piece = "Latin Jazz (Montuna)"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "6d4b22d3-cffd-4d6f-a8a0-aa8ae7bf8044"
+location = "rbk2:410"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 417, printed page 410.
+	- form as printed: Intro (three 2-bar repeated bass-clef montuno riffs A, B, C, plus 4-bar repeated Bb7 blowing vamp D), 8-bar repeated A (printed E, Theme), 16-bar B (printed F: 8-bar melody + 8-bar Blow), 8-bar C (printed G, Theme reprise).
+	- page footer note: "The Intro is a Montuna, where different riffs are added - A B C D. For ending - fade over Montuna."
+	- tempo is an editorial practice suggestion for the printed "[Latin Jazz (Montuna)]" marking.
+	TODO:
+	- proofread every note, rhythm, chord and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro (printed C, bars 5-6): verify the rhythm of the third bass-clef montuno riff.
+	- A/C (printed E/G, bars 1-6): the bracketed horn-answer figure is written in the main line; the cue-sized turnaround chords (Bb7 Ab7 Db7 Gb7 F7) over bars 7-8 are omitted from ChordsReal (which keeps Bb7).
+	- B (printed F, bar 6, Eb9 A7): verify beat 3-4 rhythm and pitch (Bb4 half vs quarter + rest).
+	- verify source attribution (Chano Pozo is often co-credited), copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		bes1:7 |
+		s1 |
+	}
+	\repeat volta 2 {
+		bes1:7 |
+		s1 |
+	}
+	\repeat volta 2 {
+		bes1:7 |
+		s1 |
+	} \myEndLine
+	\repeat volta 2 {
+		bes1:7 |
+		s1 |
+		s1 |
+		s1 |
+	} \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:7 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		s1 |
+		s1 |
+		s1 |
+		s1 |
+	} \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	aes2:m7 des2:7.9- |
+	ges1:maj7 |
+	c2:m7.5- f2:7.5- |
+	bes1:7 | \myEndLine
+	ees2:9 a2:7 |
+	aes1:maj7 |
+	s1 |
+	s1 | \myEndLine
+	aes1:m7 |
+	des1:7.9+ |
+	ges1:maj7 |
+	fis2:m7.5- b2:7 | \myEndLine
+	f1:m7.5- |
+	bes1:7.9- |
+	c1:m7.5- |
+	f1:7.9- | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes1:7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Latin Jazz (Montuna)" 4 = 160
+	\time 4/4
+	\key bes \major
+
+	\clef bass
+	\repeat volta 2 {
+		r4 r8 bes,8 des8 bes,8 des8 f8 ~ |
+		f4 bes8 f8 ~ f4 r8 f,8 |
+	}
+	\repeat volta 2 {
+		f4 r8 f8 r8 bes4. ~ |
+		bes8 r8 r8 f8 f8 bes4. |
+	}
+	\repeat volta 2 {
+		f4 r8 bes8 r4 g8 f8 |
+		R1 |
+	}
+	\clef treble
+	\repeat volta 2 {
+		\improvisationOn
+		b'4^\markup { Blowing } b'4 b'4 b'4 |
+		b'4 b'4 b'4 b'4 |
+		b'4 b'4 b'4 b'4 |
+		b'4 b'4 b'4 b'4 |
+		\improvisationOff
+	}
+
+	\repeat volta 2 {
+		r4^\markup { Theme } f'4 ges'4 bes'8 g'8 |
+		bes'8 g'8 ges'8 f'8 ees'8 d'4. |
+		r4 f'4 ges'4 bes'8 g'8 |
+		bes'8 g'8 ges'8 f'8 ees'8 d'4. |
+		r4 f'4 ges'4 bes'8 g'8 |
+		bes'8 g'8 ges'8 f'8 ees'8 d'4. |
+		f'8 g'8 f'8 ees'8 f'8 g'8 f'8 ees'8 |
+		f'8 g'8 f'8 ees'8 d'2 |
+	}
+
+	aes'1 ~ |
+	aes'2 g'4 ges'4 |
+	f'1 ~ |
+	f'2 e'2 |
+	d'4 ees'4 f'4 ges'4 |
+	g'4 a'4 bes'2 |
+	c''1 ~ |
+	c''1 |
+	\improvisationOn
+	b'4^\markup { Blow } b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	\improvisationOff
+
+	r4 f'4 ges'4 bes'8 g'8 |
+	bes'8 g'8 ges'8 f'8 ees'8 d'4. |
+	r4 f'4 ges'4 bes'8 g'8 |
+	bes'8 g'8 ges'8 f'8 ees'8 d'4. |
+	r4 f'4 ges'4 bes'8 g'8 |
+	bes'8 g'8 ges'8 f'8 ees'8 d'4. |
+	f'8 g'8 f'8 ees'8 f'8 g'8 f'8 ees'8 |
+	f'8 g'8 f'8 ees'8 d'2 |
+}
+{% endif %}

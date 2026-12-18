@@ -1,0 +1,111 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Hi Beck"
+style = "Jazz"
+composer = "Lee Konitz"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e38a856d-61ac-4a7a-91c2-9dbb295d7363"
+location = "rbk2:141"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 148, printed page 141 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 147).
+	- tempo is taken from the printed metronome marking (quarter = 184).
+	- the page notes "(Harm. Prog. - 'Pennies From Heaven')".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bar 3 (Fmi): verify accidentals on beats 2-4 (read as dis''8 ais'8 aes'8 g'8 a'8).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 | c2 cis2:dim | d1 | des1 | \myEndLine
+	c2 c2:dim | c2 cis2:dim | d1 | des1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	des1:m | c1:7.9- | f1:m | s1 | \myEndLine
+	d1:7 | s1 | g1:7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c1 | c2 a2:7 | d1 | des1 | \myEndLine
+	c1:7 | s1 | f1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	s1 | bes1:7.9+.11+ | ees1 | des1 | \myEndLine
+	d1:m7 | g1:7 | c1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 184
+	\time 4/4
+	\key c \major
+
+	b''8 b''8 b''8 b''8 a''8 d'''8 a''8 b''8 |
+	c'''8 d'''8 a''8 b''8 bes''8 c'''8 des'''8 a''8 |
+	b''8 a''8 fis''8 d''8 e''8 e''8 d''8 e''8 |
+	ees''8 g''4. aes'8 c''8 ees''8 ges''8 |
+	g''8 c''8 d''8 g''8 aes''8 ees''8 des''8 g''8 |
+	g''4 r4 \times 2/3 { f''8 e''8 d''8 } \times 2/3 { ees''8 des''8 bes'8 } |
+	a'8 b'8 cis''8 d''8 \times 2/3 { b'8 gis'8 a'8 } \times 2/3 { g'8 ges'8 fis'8 } |
+	f'2 r2 |
+
+	ees''8 des''8 ees''8 ces''8 des''8 bes'8 c''8 a'8 |
+	g''8 g''8 aes''8 g''8 ges''8 f''8 d''8 c''8 |
+	a'8 c''8 f''8 dis''8 ais'8 aes'8 g'8 a'8 |
+	c''4 r4 r4 \times 2/3 { cis''8 d''8 e''8 } |
+	c'''8 b''8 c'''8 fis''8 g''8 a''8 b''8 c'''8 |
+	fis''8 g''8 b''8 c'''8 b''8 a''8 ees''8 f''8 |
+	\times 2/3 { a''4 b''4 c'''4 } b''4 r4 |
+	r1 |
+
+	gis''8 a''8 c'''8 d''8 e''8 e''8 e''8 dis''8 |
+	e''8 a''8 d''8 ees''8 e''8 c''8 d''8 e''8 |
+	cis''8 ais'8 b'8 d''8 a''8 bes''8 g''8 fis''8 |
+	f''8 ees''8 des''8 c''8 b'8 c''8 d''8 e''8 |
+	bes''8 c''8 ees''8 des''8 c''8 d''8 e''8 g''8 |
+	c'''8 bes''8 a''8 aes''8 g''8 ges''8 f''8 ees''8 |
+	d''8 b'8 c''8 d''8 e''8 bes'8 c''8 e''8 |
+	f''8 d''8 e''2 r4 |
+
+	d'''8 c'''8 ~ \times 2/3 { c'''8 b''8 a''8 } g''8 e''8 g''8 a''8 |
+	g'8 a'8 bes'8 b'8 des'''8 c'''8 bes''8 aes''8 |
+	g''8 f''8 ees''8 d''8 c'''8 bes''8 a''8 bes''8 |
+	ees''2 r2 |
+	d''8 e''8 f''8 e''8 d''8 des''8 c''8 b'8 |
+	\times 2/3 { aes'8 bes'8 d''8 } aes''8 g''8 ~ \times 2/3 { g''8 g''8 a''8 } bes''8 g''8 ~ |
+	\times 2/3 { g''8 a''8 b''8 } \times 2/3 { ais''8 b''8 c'''8 } \times 2/3 { d'''8 c'''8 d'''8 } r4 |
+	r1 |
+}
+{% endif %}

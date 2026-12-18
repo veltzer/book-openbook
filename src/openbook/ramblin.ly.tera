@@ -1,0 +1,102 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Ramblin'"
+style = "Jazz"
+composer = "Ornette Coleman"
+piece = "Med-Up Jivey"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e66aa572-c9c7-4e4d-b310-c9224845d424"
+location = "rbk2:307"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 314, printed page 307.
+	- form as printed: 1-beat pickup into a 21-bar repeated section (including two 3-bar "[BASS]" breaks and a Segno at bar 20), followed by "For Ending" (1 bar marked "Indefinite" on D7 (G7)) and a 3-bar "(unison)" ending.
+	- no tempo is printed on the page ("Med-Up Jivey"); tempo is an editorial practice suggestion.
+	- chord symbols in parentheses "(D7)" and "(G7)" are written as standard chords.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 1: beats 3-4 (B3-C4 vs C4-D4) and the accidental on beat 4 (G#3 vs A#3) are slightly cramped in the handwriting.
+	- A bar 15: rhythm of beats 2-4 (C#4, B3, A3/D4 dyad) is slightly unclear in the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1:7 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | s1 | \myEndLine
+		g1:7 | s1 | s1 | s1 | s1 | s1 | \myEndLine
+		d1:7 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 |
+	} \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	d1:7 | s1 | s1 | g1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med-Up Jivey" 4 = 160
+	\time 4/4
+	\key c \major
+
+	\partial 4 a8 b8 |
+
+	\repeat volta 2 {
+		d'8 cis'8 d'8 a8 b8 c'8 gis8 a8 |
+		d'4 r8 f'8 ~ f'4 e'8 cis'8 |
+		d'4. a8 cis'8 d'8 e'8 d'8 |
+		a8 g8 <f' fis''>4-> r2 |
+
+		R1*3^\markup { "[BASS]" } |
+		r4 a'8 g'8 e'8 d'8 e'8 d'8 |
+		cis'8 d'8 e'8 d'8 e'8 d'8 e'8 b8 |
+
+		a4 <f' d''>8 r8 r2 |
+		R1*3^\markup { "[BASS]" } |
+		d''4^\markup { "[UNIS]" } r8 c''8 ~ c''8 r8 a'4 |
+		r8 cis'8 r4 b4 <a d'>8 r8 |
+
+		a'4 <cis' a'>8 r8 a'4 <cis' a'>8 r8 |
+		a'4 cis'8 d'8 e'4 d'4 |
+		r8 f'8 d'4 r4 d'8 e'8 |
+		d'8 e'8 d'8 a8 c'8 a8 b8 a8 |
+
+		a4\segno r4 r2 |
+		r2 r4 a8 b8 |
+	}
+
+	R1^\markup { "For Ending: Indefinite" } |
+	r4^\markup { "(UNISON)" } a'8 g'8 e'8 d'8 e'8 d'8 |
+	cis'8 d'8 e'8 d'8 e'8 d'8 e'8 b8 |
+	a4 <f' d''>4-> r2 |
+}
+{% endif %}

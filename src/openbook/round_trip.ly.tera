@@ -1,0 +1,82 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Round Trip"
+style = "Jazz"
+composer = "Ornette Coleman"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5a32e158-f5c7-48db-8cf3-2fa3d147d802"
+location = "rbk2:307"
+
+[versions.Real]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 314, printed page 307.
+	- no chord symbols or tempo are printed on the page (doChords = false; tempo is an editorial practice suggestion).
+	- form as printed: 13-bar repeated melody (4/4, switching to 2/4 in bar 11 and back to 4/4 in bar 12).
+	TODO:
+	- proofread every note, rhythm, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 2: the tie/slur on C4 (eighth tied to quarter) is slightly cramped in the handwriting.
+	- bar 6: beat 1 (B4) is printed without a dot, though a dotted quarter is needed to complete the 4/4 bar.
+	- bar 12: rhythm of beats 2-4 (Bb4-Db5-C5-Bb4) is slightly ambiguous in the beaming.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		s1 | s1 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+		s1 | s2 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 160
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		g'4 ees'8 des'8 c'4 r4 |
+		f'4 des'8 c'8 ~ c'4 r4 |
+		a4 c'4 fis'4 d'4 |
+		g'4 fis'8 g'8 r2 |
+		a'4 fis'8 d'8 r2 |
+
+		b'4. fis'8 g'8 ~ g'8 f'8 d'8 |
+		fis'4 e''8 f'8 r2 |
+		e'4 c''8 aes'8 r2 |
+		r8 b'8 bes'8 d''8 aes'8 c''8 ges'4 |
+
+		g'4 ees'8 des'8 c'4 d'8 e'8 ( |
+		\time 2/4
+		f'4 ) r4 |
+		\time 4/4
+		ees'4 bes'8 des''8 c''4 bes'4 |
+		aes'8 g'8 ~ g'8 ges'8 ~ ges'8 f'4. |
+	}
+}
+{% endif %}

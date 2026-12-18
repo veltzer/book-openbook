@@ -1,0 +1,127 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Lies"
+style = "Jazz"
+composer = "Pat Metheny"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ee8c2fb1-12f0-4f8b-aa66-14d7b1a28432"
+location = "rbk2:212"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 219, printed page 212, cross-checked against the Bb edition (Real Book Vol 2 in Bb.pdf, PDF page 218).
+	- form as printed: 25-bar repeated section with 1-bar 1st ending and 2-bar 2nd ending; no tempo is printed on the page and no key signature is written (accidentals inline).
+	- "AMaj (LYD.)" and "AMaj7 (LYD.)" are written as a:maj7.11+.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 16 (GbMaj7): first note is written as D4 without a flat in both C and Bb (E4) scans; check if Db4 was intended.
+	- bar 18 (Gbmi7): final eighth note is written without an accidental after the earlier E natural and Eb; read as E4 (matching the Bb scan). Also the scan writes three eighths, a dotted quarter, and an eighth in 3/4; the first three eighths are transcribed as a triplet to fit 3/4 (check whether the dotted quarter is a quarter note instead).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		a1*3/4 |
+		a1*3/4/gis |
+		d1*3/4/fis |
+		s1*3/4 | \myEndLine
+		e1*3/4/fis |
+		b1*3/4:maj7 |
+		d1*3/4:7sus4 |
+		s1*3/4 | \myEndLine
+		d1*3/4:7sus4 |
+		s1*3/4 |
+		c1*3/4:7sus4 |
+		f1*3/4:maj7 | \myEndLine
+		e4:m7.5- a2:7 |
+		d1*3/4:m |
+		des1*3/4:maj7 |
+		ges1*3/4:maj7 | \myEndLine
+		g1*3/4:m7.5- |
+		ges1*3/4:m7 |
+		a1*3/4:maj7.11+ |
+		s1*3/4 | \myEndLine
+		b1*3/4:7sus4 |
+		s1*3/4 |
+		a1*3/4:maj7.11+ |
+		s1*3/4 | \myEndLine
+		b1*3/4:7sus4 |
+	} \alternative {
+		{
+			s1*3/4 | \myEndLineVoltaNotLast
+		}
+		{
+			s1*3/4 |
+			a1*3/4 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 100
+	\time 3/4
+	\key c \major
+
+	\repeat volta 2 {
+		e'8 e'8 e'8 e'8 ~ e'8 a'8 |
+		e'2 r8 cis'8 |
+		d'8 ( fis'8 ) g'2 ~ |
+		g'2. |
+		gis'8 gis'8 gis'8 gis'8 ~ gis'8 ais'8 |
+		fis'2 r8 dis'8 |
+		e'8 ( fis'8 ) g'2 ~ |
+		g'2. ~ |
+		g'2. ~ |
+		g'2 r8 a'8 |
+		bes'8 bes'8 bes'8 bes'8 ~ bes'8 c''8 |
+		a'2. |
+		r8 g'8 bes'8 g'8 ~ g'8 f'8 |
+		f'8 e'8 d'2 |
+		f'8 f'8 f'8 f'8 ~ f'8 ges'8 |
+		d'8 bes8 aes2 |
+		bes8 bes8 bes8 g'8 ~ g'8 f'8 |
+		\times 2/3 { e'8 ees'8 des'8 } bes4. e'8 |
+		cis'2. ~ |
+		cis'2. ~ |
+		cis'2. ~ |
+		cis'2 d'8 ees'8 |
+		cis'2. ~ |
+		cis'2. ~ |
+		cis'2. ~ |
+	} \alternative {
+		{
+			cis'2 cis'8 dis'8 |
+		}
+		{
+			cis'2 fis'8 gis'8 |
+			a'2.\fermata |
+		}
+	}
+}
+{% endif %}

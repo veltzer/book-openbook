@@ -1,0 +1,131 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Bill's Hit Tune"
+style = "Jazz"
+composer = "Bill Evans"
+piece = "Even 8ths"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c4db6e68-fdd6-4f6f-97bd-a563446cd658"
+location = "rbk2:405"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 412, printed page 405, cross-checked against Real Book Vol 2 in Bb.pdf (PDF page 413, printed page 405).
+	- form: 1-beat pickup, 8-bar A (starting at segno), 8-bar B (ending at Cmaj7, with coda jump before Cmaj7), 16-bar C (with D.S. al Coda), and 5-bar Coda (ending at Fine).
+	- no key signature or time signature is printed; 4/4 is implied and accidentals are written explicitly.
+	- no tempo BPM is printed; "(EVEN 8th's)" is printed at top left.
+	TODO:
+	- proofread every note, rhythm, chord, segno/coda jump and tie against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 2: last two notes read as aes'4 g'4 (matching the Bb edition's bes'4 a'4), though the C scan appears to show flats before both notes 3 and 4.
+	- bar 26: melody read as r4. des''8 ees''8 fes''8 ees''8 des''8 (matching the Bb edition); verify accidentals on beat 3.
+	- coda bars 4-5 (C-7): the C scan omits the barline before the final whole note c''1; added the barline to match the 4/4 meter and the Bb edition.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	d1:m7.5- | g2:7sus4.9- g2:7.9-.13- | c1:m7 | aes1:maj7 | \myEndLine
+	d1:m7.5- | g1:7.9-.13- | c1:m7 | c1:7.9+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:m7 | bes2:7sus4 bes2:7 | ees1:maj7 | aes1:maj7 | \myEndLine
+	d1:m7.5- | g2:7sus4 g2:7 | e1/c | c1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	b1:m7.5- | e1:7.9-.13 | a1:m7 | a1:m/g | \myEndLine
+	fis1:m7.5- | b1:7.9-.13- | e1:m7 | e1:m/d | \myEndLine
+	des1:m7.5- | ges1:7.9- | b1:m7 | b1:m/a | \myEndLine
+	gis1:m7.5- | cis1:7.9-.13- | fis1:maj7 | ees1:7.9+ | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	c1:maj7 | d1:m7.5- | g1:7.9- | c1:m7 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Even 8ths" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 4 d''4 |
+
+	\textMark \markup { \musicglyph "scripts.segno" }
+	\tuplet 3/2 { ees''4 d''4 c''4 } d''2 ~ |
+	d''4 a'4 aes'4 g'4 |
+	\tuplet 3/2 { d''4 ees''4 c''4 } d''2 ~ |
+	d''4 aes'4 ges'4 f'4 |
+
+	\tuplet 3/2 { ees''4 d''4 cis''4 } d''2 ~ |
+	d''4 aes'4 g'4 f'4 |
+	\tuplet 3/2 { ees''4 d''4 c''4 } c''2 ~ |
+	c''4 d''4 ees''4 f''4 |
+
+	\tuplet 3/2 { ges''4 aes''4 g''4 } g''2 ~ |
+	g''2 ees''4 d''4 |
+	\tuplet 3/2 { ees''4 d''4 bes'4 } d''2 ~ |
+	d''4 c''4 bes'4 aes'4 |
+
+	\tuplet 3/2 { e''4 d''4 bes'4 } e''2 |
+	r4 c''4 b'4 f''4 |
+	\tuplet 3/2 { e''4 d''4 c''4 } d''2 ~ _\markup{ \musicglyph "scripts.coda" } |
+	d''4 d''4 d''4 d''4 |
+
+	\tuplet 3/2 { c''4 b'4 a'4 } b'2 ~ |
+	b'4 r8 c''8 d''8 e''8 d''8 c''8 |
+	a'8 b'8 a'8 gis'8 a'2 ~ |
+	a'2 r4. g'8 |
+
+	g'8 a'8 fis'8 g'8 a'8 b'8 c''8 d''8 |
+	ees''4. d''8 b'8 c''8 b'8 a'8 |
+	gis'8 a'8 g'8 fis'8 g'2 ~ |
+	g'4 gis'4 a'8 b'8 c''8 e''8 |
+
+	ees''8 des''8 bes'8 ces''8 des''2 |
+	r4. des''8 ees''8 fes''8 ees''8 des''8 |
+	cis''8 d''8 b'8 ais'8 b'2 ~ |
+	b'2 r4. a'8 |
+
+	bes'8 a'8 gis'8 a'8 b'8 cis''8 d''8 e''8 |
+	f''4. e''8 cis''8 d''8 cis''8 b'8 |
+	ais'8 b'8 ais'8 gis'8 fis'4 g'4 |
+	aes'4 bes'4 ees''4 e''4 _\markup{ \bold\tiny {D.S. al Coda} } |
+
+	\textMark \markup { \musicglyph "scripts.coda" }
+	d''4 d''4 d''4 d''4 |
+	e''8 f''8 e''8 dis''8 e''2 ~ |
+	e''4 d''4 d''4 d''4 |
+	d''8 ees''8 c''4 d''2 |
+	c''1 _\markup{ \bold\tiny {Fine} } |
+}
+{% endif %}

@@ -1,0 +1,123 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Patterns"
+style = "Jazz"
+composer = "Oliver Nelson"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ddd94d61-8972-455a-ae85-b8d211cb8d95"
+location = "rbk2:284"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 291, printed page 284.
+	- form as printed: 27 bars in 3/4 (8-bar A, 8-bar B, 11-bar C). The scan has an opening repeat sign at bar 1 without a matching closing repeat sign; written without repeat.
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 5, 7 and B bar 5, 7 and C bar 2: the last eighth note is read as Fb4 from the flat sign on the first space; verify whether Gb4 was intended.
+	- C bar 6 (BbMaj7): the second eighth is read with a flat (Fb5) and the fourth as B4 natural as printed; verify against a recording or the Bb edition.
+	- C bar 8 (CMaj7): the first two eighths have natural signs on F5 and G5; verify if F#5 was intended.
+	- C bar 10 (BMaj7): the second eighth is read as G5 natural as printed.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees2.:maj7 |
+	s2. |
+	s2. |
+	ees2.:maj7 | \myEndLine
+	ges2.:maj7 |
+	s2. |
+	ges2.:maj7 |
+	s2. | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	des2.:maj7 |
+	des2.:maj7 |
+	s2. |
+	s2. | \myEndLine
+	e2.:maj7 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	ees2.:maj7 |
+	ges2.:maj7 |
+	f2.:maj7 |
+	aes2.:maj7 | \myEndLine
+	g2.:maj7 |
+	bes2.:maj7 |
+	a2.:maj7 |
+	c2.:maj7 | \myEndLine
+	d2.:maj7 |
+	b2.:maj7 |
+	aes2.:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 3/4
+	\key ees \major
+
+	bes'8 c'' bes' g' ees' f' |
+	g'4. f'8 g' bes' |
+	bes'8 c'' bes' g' ees' f' |
+	g'4. f'8 g' bes' |
+	d''8 ees'' d'' bes' g' fes' |
+	f'4. ges'8 aes' bes' |
+	d''8 ees'' d'' bes' g' fes' |
+	f'4. ges'8 aes' bes' |
+
+	c''8 des'' c'' aes' f' des' |
+	c'4. des'8 f' aes' |
+	c''8 des'' c'' aes' f' des' |
+	c'4. des'8 f' aes' |
+	d''8 ees'' d'' bes' g' fes' |
+	f'4. ges'8 aes' bes' |
+	d''8 ees'' d'' bes' g' fes' |
+	f'4. ges'8 aes' bes' |
+
+	bes'8 c'' bes' g' ees' f' |
+	d''8 ees'' d'' bes' g' fes' |
+	b'8 c'' b' g' e' f' |
+	d''8 ees'' d'' bes' g' aes' |
+	cis''8 d'' cis'' a' e'4 |
+	e''8 fes'' e'' b' g'4 |
+	dis''8 e'' dis'' b' gis'4 |
+	f''8 g'' f'' d'' b'4 |
+	gis''8 a'' gis'' e'' cis''4 |
+	fis''8 g'' fis'' cis'' ais' b' |
+	d''8 ees'' d'' bes' g' aes' |
+}
+{% endif %}

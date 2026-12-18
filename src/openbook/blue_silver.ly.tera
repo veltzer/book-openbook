@@ -1,0 +1,116 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Blue Silver"
+style = "Jazz"
+composer = "Horace Silver"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "98b96b5c-9f1d-4514-aa33-8b1d0af9bf07"
+location = "rbk2:35"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 42, printed page 35.
+	- form: 32-bar A-B-A' (12-bar A, 8-bar B, 12-bar A', labeled A, B, C) in Eb minor (6 flats, 4/4).
+	- composer printed as "H. SILVER"; expanded to "Horace Silver".
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	- "%" repeat signs in bars 10-12 and 30-32 are written out.
+	TODO:
+	- proofread every note, rhythm, chord, accidental and tie against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 1 and 21 (Emi7): melody read as ges'8 e'8~ e'2. (F#4-E4, though no natural is printed on E4 in bar 1); check against recording.
+	- bars 9-12 and 29-32: swing triplet figure on beats 1 and 3 written as \tuplet 3/2 { f'8 r4 } and \tuplet 3/2 { r4 f'8 }; check against recording.
+	- bar 16: pickup at end of bar read as r8 d'8 (natural).
+	- bar 20: scan writes aes'4 bes'8~ bes'2 (3.5 beats); transcribed with aes'4. to complete the 4/4 bar—check against recording.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e1:m7 | ees1:m | f1:m7.5- | aes1:m7 | \myEndLine
+	f2:m7.5- bes2:m7 | des4:m7 ges4:7 b2:maj7 | f2:m7.5- ges2:7 | aes2:7 bes2:7.9+ | \myEndLine
+	ees1:m | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes2:m7.5- ees2:7.9- | aes1:m | f2:m7.5- bes2:7 | ees1:m | \myEndLine
+	a2:m7 d2:7 | g1:maj7 | f2:m7.5- ges2:7 | aes2:7 bes2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	e1:m7 | ees1:m | f1:m7.5- | aes1:m7 | \myEndLine
+	f2:m7.5- bes2:m7 | des4:m7 ges4:7 b2:maj7 | f2:m7.5- ges2:7 | aes2:7 bes2:7.9+ | \myEndLine
+	ees1:m7 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key ees \minor
+
+	ges'8 e'8 ~ e'2. |
+	e'8 ees'8 ~ ees'2. |
+	f'8 ees'8 ~ ees'2 f'8 ges'8 |
+	aes'8 ees'8 ~ ees'2 g'8 aes'8 |
+
+	\tuplet 3/2 { f'8 ges'8 aes'8 } \tuplet 3/2 { f'8 ges'8 aes'8 } f'4 f'8 ees'8 ~ |
+	ees'4. f'8 ~ f'8 ges'8 \tuplet 3/2 { aes'8 bes'8 ces''8 } |
+	\tuplet 3/2 { des''8 ces''8 bes'8 } \tuplet 3/2 { aes'8 ges'8 f'8 } ges'4 aes'8 bes'8 ~ |
+	bes'4. ces''8 ~ \tuplet 3/2 { ces''8 bes'8 aes'8 } \tuplet 3/2 { g'8 aes'8 bes'8 } |
+
+	\tuplet 3/2 { f'8 r4 } r4 \tuplet 3/2 { r4 f'8 } \tuplet 3/2 { g'8 aes'8 bes'8 } |
+	\tuplet 3/2 { f'8 r4 } r4 \tuplet 3/2 { r4 f'8 } \tuplet 3/2 { g'8 aes'8 bes'8 } |
+	\tuplet 3/2 { f'8 r4 } r4 \tuplet 3/2 { r4 f'8 } \tuplet 3/2 { g'8 aes'8 bes'8 } |
+	\tuplet 3/2 { f'8 r4 } r4 r2 |
+
+	r8 aes'8 \tuplet 3/2 { ees''8 des''8 g'8 } ges'4 f'8 ees'8 ~ |
+	ees'1 |
+	r8 f'8 \tuplet 3/2 { aes'8 ges'8 d'8 } des'4 c'8 bes8 ~ |
+	bes2. r8 d'8 |
+
+	c''4 \tuplet 3/2 { b'8 a'8 g'8 } f'8 g'4. |
+	g'8 ges'8 g'8 e'8 ~ e'2 |
+	r8 f'8 \tuplet 3/2 { aes'8 ges'8 d'8 } ees'4 f'8 g'8 |
+	aes'4. bes'8 ~ bes'2 |
+
+	ges'8 e'8 ~ e'2. |
+	e'8 ees'8 ~ ees'2. |
+	f'8 ees'8 ~ ees'2 f'8 ges'8 |
+	aes'8 ees'8 ~ ees'2 g'8 aes'8 |
+
+	\tuplet 3/2 { f'8 ges'8 aes'8 } \tuplet 3/2 { f'8 ges'8 aes'8 } f'4 f'8 ees'8 ~ |
+	ees'4. f'8 ~ f'8 ges'8 \tuplet 3/2 { aes'8 bes'8 ces''8 } |
+	\tuplet 3/2 { des''8 ces''8 bes'8 } \tuplet 3/2 { aes'8 ges'8 f'8 } ges'4 aes'8 bes'8 ~ |
+	bes'4. ces''8 ~ \tuplet 3/2 { ces''8 bes'8 aes'8 } \tuplet 3/2 { g'8 aes'8 bes'8 } |
+
+	\tuplet 3/2 { f'8 r4 } r4 \tuplet 3/2 { r4 f'8 } \tuplet 3/2 { g'8 aes'8 bes'8 } |
+	\tuplet 3/2 { f'8 r4 } r4 \tuplet 3/2 { r4 f'8 } \tuplet 3/2 { g'8 aes'8 bes'8 } |
+	\tuplet 3/2 { f'8 r4 } r4 \tuplet 3/2 { r4 f'8 } \tuplet 3/2 { g'8 aes'8 bes'8 } |
+	\tuplet 3/2 { f'8 r4 } r4 r2 |
+}
+{% endif %}

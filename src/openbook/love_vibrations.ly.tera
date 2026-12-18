@@ -1,0 +1,115 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Love Vibrations"
+style = "Jazz"
+composer = "Horace Silver"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "56d60076-21b3-4f91-a445-fded4a72f63b"
+location = "rbk2:225"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 232, printed page 225 (cross-checked against real_books_archive.gi/Real Book Vol 2 in Bb.pdf, PDF page 231).
+	- form as printed: three 8-bar sections (A, B, C) separated by double barlines.
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	- "Db (lyd.)" is written as Dbmaj7#11.
+	TODO:
+	- proofread every note, rhythm, chord and tie against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bar 4 (Gmi7 C7): verify the triplet eighth-note rhythm tied to the dotted half note D4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1:m7.5- |
+	des1:maj7.11+ |
+	c1:m7 |
+	f2:13 f2:7.13- | \myEndLine
+	f1:m7 |
+	e1:7 |
+	ees2:maj7 a2:7 |
+	aes2:7 d2:7.9- | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:m |
+	g1:m5+ |
+	g1:m6 |
+	g2:m7 c2:7 | \myEndLine
+	f1:m7 |
+	g2:m7 c2:7 |
+	f1:m7 |
+	bes1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d1:m7.5- |
+	des1:maj7.11+ |
+	c1:m7 |
+	f2:7 fis2:dim7 | \myEndLine
+	g2:m7 c2:7.9- |
+	f2:m7 bes2:7 |
+	des2:maj7 d2:maj7 |
+	ees1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	f'2. r8 f'8 |
+	f'2. r8 f'8 |
+	f'8 ( bes'4. ) \times 2/3 { bes'4 bes'4 g'4 } |
+	f'2. r8 f'8 |
+	f'2. r8 f'8 |
+	g'2. r8 g'8 |
+	aes'1 |
+	aes'1 |
+
+	r2 r4 f'16 g'16 g'16 f'16 |
+	bes'2. r8 f'8 |
+	bes'2. r8 f'8 |
+	\times 2/3 { d'8 f'8 d'8 ~ } d'2. |
+	r2 r4 f'8 ees'8 |
+	g'8 ( bes'4. ~ ) bes'4 g'8 f'8 ( |
+	d'1 ) |
+	r8 f'4. g'4 aes'4 |
+
+	f'2. r8 f'8 |
+	f'2. r8 f'8 |
+	f'2 ~ f'8 c''8 b'8 c''8 |
+	ees''2. r8 bes'8 |
+	d''2. r8 bes'8 |
+	g'2 r4 r8 c'8 |
+	c'2 cis'2 |
+	d'1 |
+}
+{% endif %}

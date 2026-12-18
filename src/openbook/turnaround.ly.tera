@@ -1,0 +1,73 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Turnaround"
+style = "Jazz"
+composer = "Ornette Coleman"
+piece = "Med. Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c4daf777-fe72-46e3-a29b-26ce4adf3a8f"
+location = "rbk2:377"
+
+[versions.Real]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 384, printed page 377.
+	- 12-bar blues in C; the scan prints no chord symbols (a walking bass line is printed on a second staff, not transcribed here), so doChords is false.
+	- tempo is an editorial practice suggestion for the printed "(MED BLUES)" marking.
+	TODO:
+	- proofread every note, rhythm, and tie against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 11-12: the stacked dyads and sharp accidental in the bar 11 beat 4 triplet are hard to read in the low ledger lines.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Blues" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 8 c'8 |
+	d'8 c'8 \times 2/3 { e'8 c'8 e'8 } r4 r8 c'8 |
+	ees'8 c'8 \times 2/3 { e'8 c'8 e'8 } r4 r8 c'8 |
+	e'8 c'8 \times 2/3 { e'8 c'8 e'8 } r8 d'4 c'16 a16 |
+	\times 2/3 { bes4 a8 ~ } a4 r4 r8 c'8 |
+	d'8 c'8 \times 2/3 { ees'8 c'8 ees'8 } r4 r8 c'8 |
+	ees'8 c'8 \times 2/3 { ees'8 c'8 ees'8 } r4 r8 c'8 |
+	e'8 c'8 \times 2/3 { e'8 c'8 e'8 } r8 d'4 c'16 a16 |
+	\times 2/3 { bes4 a8 ~ } a4 r4 aes8 bes8 |
+	g8 c'8 des'8 ees'8 bes8 c'8 d'8 e'8 |
+	bes8 c'8 d'8 e'8 gis8 b8 \times 2/3 { ees'8 d'8 c'8 } |
+	<g c'>2. \times 2/3 { <gis cis'>8 <a d'>8 <g c'>8 ~ } |
+	<g c'>2. r8 \parenthesize c'8 |
+}
+{% endif %}

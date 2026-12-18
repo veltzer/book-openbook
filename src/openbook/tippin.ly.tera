@@ -1,0 +1,136 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Tippin'"
+style = "Jazz"
+composer = "Horace Silver"
+piece = "Med. Jump"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "95a40a3b-b2b4-4230-b0b3-1a478f06225d"
+location = "rbk2:372"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 379, printed page 372 (verified against Real Book Vol 2 in Bb.pdf, PDF page 378).
+	- 32-bar AABA form in Bb: repeated 8-bar A with first and second endings, 8-bar B, and 8-bar final A.
+	- tempo is an editorial practice suggestion for the printed "(MED JUMP)" marking.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A first ending bar 2 (Dmi7 G7(b9)): beats 1-2 read as eighth rest, quarter note D, eighth note C (drawn with a beam-like stroke between D and C).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+		bes2 g2:7.9- |
+		c2:m7 f2:7 |
+		d2:m7 g2:7 |
+		c2:m7 f2:7 | \myEndLine
+		bes1:7 |
+	} \alternative {
+		{
+			ees2 e2:dim |
+			d2:m7 g2:7.9- |
+			c2:7 f2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			ees2 e2:dim |
+			d2:m7 g2:7 |
+			g4:m7 f4:7 bes2 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a1:m7 |
+	d1:7 |
+	aes1:m7 |
+	des1:7 | \myEndLine
+	g1:m7 |
+	c1:7 |
+	c1:m7.5- |
+	f1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes2 g2:7.9- |
+	c2:m7 f2:7 |
+	d2:m7 g2:7 |
+	c2:m7 f2:7 | \myEndLine
+	bes1:7 |
+	ees2 e2:dim |
+	d2:m7 g2:7 |
+	c4:m7 f4:7 bes2 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Jump" 4 = 152
+	\time 4/4
+	\key bes \major
+
+	\partial 8 f'8 |
+	\repeat volta 2 {
+		r8 bes'8 c''8 d''8 des''8 c''8 b'8 d''8 |
+		c''8 d''8 ees''8 f''8 r8 f''4 d''8 |
+		d''8 d''8 d''8 d''8 d''8 c''8 b'8 c''8 |
+		bes'8 c''8 des''8 c''8 b'8 c''8 g'8 f'8 |
+		f'8 g'8 bes'8 d''8 f''8 ees''8 d''8 c''8 |
+	} \alternative {
+		{
+			g'8 bes'8 c''8 d''8 cis''8 r8 r4 |
+			r8 d''4 c''8 b'8 aes'8 g'8 f'8 |
+			e'8 g'8 bes'8 d''8 c''8 r8 r4 |
+		}
+		{
+			g'8 bes'8 c''8 d''8 cis''8 d''8 e''8 b'8 |
+			g'8 r8 c''8 bes'8 f'8 e'8 d'8 c'8 |
+			d'8 f'8 \acciaccatura { cis'8 } d'8 bes8 r2 |
+		}
+	}
+
+	r8 e'8 \times 2/3 { a'16 b'16 a'16 } g'8 a'8 b'8 c''8 d''8 |
+	b'4 a'8 c''8 r2 |
+	r8 ees'8 \times 2/3 { aes'16 bes'16 aes'16 } ges'8 aes'8 bes'8 c''8 ees''8 |
+	bes'4 aes'8 bes'8 r2 |
+	r8 d'8 \times 2/3 { g'16 a'16 g'16 } f'8 g'8 a'8 bes'8 c''8 |
+	a'4 g'8 a'8 r4 e'8 g'8 |
+	f'8 ges'8 a'8 bes'8 d''8 c''8 bes'8 aes'8 |
+	c''4 d''8 c''8 r2 |
+
+	r8 bes'8 c''8 d''8 des''8 c''8 b'8 d''8 |
+	c''8 d''8 ees''8 f''8 r8 f''4 d''8 |
+	d''8 d''8 d''8 d''8 d''8 c''8 b'8 c''8 |
+	bes'8 c''8 des''8 c''8 b'8 c''8 g'8 f'8 |
+	f'8 g'8 bes'8 d''8 f''8 ees''8 d''8 c''8 |
+	g'8 bes'8 c''8 d''8 cis''8 d''8 e''8 b'8 |
+	g'8 r8 c''8 bes'8 f'8 e'8 d'8 c'8 |
+	d'8 f'8 \acciaccatura { cis'8 } d'8 bes8 r2 |
+}
+{% endif %}

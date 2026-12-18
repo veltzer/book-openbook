@@ -1,0 +1,100 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Duff"
+style = "Jazz"
+composer = "Hampton Hawes"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9f0969f1-178a-4f93-aee4-0ddf065da09d"
+location = "rbk2:70"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 77, printed page 70.
+	- corrected obvious composer typo "Hapton Hawes" on the scan to "Hampton Hawes".
+	- form as printed: 12-bar blues with a 2-beat pickup and first/second endings; no tempo or meter is printed (4/4 assumed).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- pickup bar: the third eighth note has a sharp before A4 and a small grace note (read as C5) before the tied Bb4.
+	- bars 2 and 6: curved line between the last two eighth notes (Bb4 to D5) is written as a slur.
+	- bar 8: the parenthesized "(Db7)" chord is included on beats 3-4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	\repeat volta 2 {
+		bes1 |
+		ees1:7 |
+		bes1 |
+		bes1:7 | \myEndLine
+		ees1:7 |
+		s1 |
+		bes1 |
+		d2:m7 des2:7 | \myEndLine
+		c1:m7 |
+		f1:7 |
+		bes2 bes2:7 |
+	} \alternative {
+		{
+			ees2 ees2:m | \myEndLineVoltaNotLast
+		}
+		{
+			ees2 f2:7.9- | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\partial 2 f'8 g'8 ais'8 \grace { c''8 } bes'8 ~ |
+	\repeat volta 2 {
+		bes'4 g'8 f'8 g'8 a'8 g'8 f'8 |
+		g'8 bes'8 r4 f'8 g'8 bes'8 ( d''8 ~ |
+		d''4 ) g'8 f'8 g'8 a'8 aes'8 g'8 |
+		r2 f'8 g'8 bes'8 c''8 |
+		des''4 g'8 f'8 g'8 a'8 g'8 f'8 |
+		g'8 bes'8 r4 f'8 g'8 bes'8 ( d''8 ~ |
+		d''4 ) g'8 f'8 g'8 a'8 g'8 f'8 |
+		r2 f'8 g'8 bes'8 des''8 ( |
+		c''8 ) bes'4 g'8 c''4 g'8 r8 |
+		ges'4 f'8 r8 a'8-- r8 e'8 f'8 |
+		r1 |
+	} \alternative {
+		{
+			r2 f'8 g'8 bes'8 ( d''8 ) |
+		}
+		{
+			r1 |
+		}
+	}
+}
+{% endif %}

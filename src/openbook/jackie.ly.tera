@@ -1,0 +1,84 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Jackie"
+style = "Jazz"
+composer = "Hampton Hawes"
+piece = "Bright"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "111af770-81a5-4011-a515-f5949474c1e6"
+location = "rbk2:179"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol. 2 page: real_books_archive.gi/realbk2.pdf, PDF page 186, printed page 179 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 185).
+	- form as printed: 12-bar blues in Bb with repeat.
+	- no metronome marking is printed on the page; marked "(Bright)".
+	- turnaround chord "(G7)" in bar 11 and pickup eighth "(r8 f'8)" in bar 12 are parenthesized in the scan.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:7 |
+		ees1:7 |
+		bes1 |
+		s1 | \myEndLine
+		ees1:7 |
+		s1 |
+		bes1 |
+		g1:7 | \myEndLine
+		c1:m7 |
+		f1:7 |
+		bes2 g2:7 |
+		c2:m7 f2:7.9- | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright" 4 = 180
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+		bes'4 d'4 r4 f'8 d'8 |
+		r4 r8 e'8 ( f'4 ) g'8 d'8 |
+		f'8 d'8 f'8 d'8 f'8 g'8 bes'8 g'8 |
+		f'8 d'8 r4 r4 r8 ges'8 |
+		bes'4 des'4 r4 f'8 d'8 |
+		r4 r8 e'8 ( f'4 ) g'8 d'8 |
+		f'8 d'8 f'8 d'8 f'8 g'8 bes'8 g'8 |
+		g'8 d'8 r4 r4 r8 f'8 |
+		bes'4 d'4 r4 f'8 d'8 |
+		r4 r8 e'8 ( f'4 ) g'8 d'8 |
+		f'8 g'8 bes'8 d''8 c''8 bes'8 c''8 bes'8 |
+		r2 r4 r8 f'8 |
+	}
+}
+{% endif %}

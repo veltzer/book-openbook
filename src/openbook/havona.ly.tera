@@ -1,0 +1,164 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Havona"
+style = "Jazz"
+composer = "Jaco Pastorius"
+piece = "Bright Even 8ths Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1a18fce5-7576-4c30-88af-2d4d2ee68d95"
+location = "rbk2:134"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book pages: real_books_archive.gi/realbk2.pdf, PDF pages 141-142, printed pages 134-135.
+	- tempo is an editorial practice suggestion.
+	- the bass staff in the grand-staff Intro and End sections is omitted; the top (melody) staff and chord symbols are transcribed.
+	- repeats on the Intro (3x) and End (10x) vamps are marked with volta repeats.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bar 4: the scan omits the sharp on D#5 in the triplet; transcribed as dis''8 matching the identical bar in End.
+	- Section C and End vamp: the scan writes a quarter note plus tied quarter/half under a "3" bracket; transcribed as \times 2/3 { a'4 b'2 } ~ b'2.
+	- Section C bar 6 (unison 16th-note run): verify every pitch of the 16th-note run, especially the last four notes (read as b'16 g'16 a'16 e'16).
+	- verify form instruction ("Solos on A B C; after solos, repeat A B C thru End") and playback.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\partial 4 d4:sus4 |
+	c4.:sus4 b8:sus4 ~ b4:sus4 a4:sus4 |
+	gis2:sus4 fis4:sus4 b4:sus4 |
+	gis4.:sus4 fis8:sus4 ~ fis4.:sus4 b8:sus4 |
+	s2 e2:sus4 | \myEndLine
+	\repeat volta 2 {
+		\time 3/4 fis4.:sus4 gis4.:sus4 |
+		\time 4/4 e1:sus4 |
+		s1 |
+		s2. b4:sus4 | \myEndLine
+	}
+	fis4.:sus4 gis8:sus4 ~ gis4:sus4 a4:sus4 |
+	b2:sus4 e4:sus4 b4:sus4 |
+	\time 3/4 fis4.:sus4 gis4.:sus4 |
+	\time 4/4 e1:sus4 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	e1:maj7.5- | s1 | c1:maj7 | s1 | \myEndLine
+	b1:maj7.5- | s1 | g1:maj7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	e1:m11 | e1:maj7.5- | c1:maj7.5- | c1:maj7 | \myEndLine
+	b1:maj7.5- | s1 | g1:maj7.5- | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	b1:sus4.7 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		a4:sus4 b2.:sus4 | s1 |
+	}
+	a4:sus4 b2.:sus4 | s2. d4:sus4 | \myEndLine
+	c4.:sus4 b8:sus4 ~ b4:sus4 a4:sus4 |
+	gis2:sus4 fis4:sus4 b4:sus4 |
+	gis4.:sus4 fis8:sus4 ~ fis4.:sus4 b8:sus4 |
+	s2 e2:sus4 | \myEndLine
+	\time 3/4 fis4.:sus4 gis4.:sus4 |
+	\time 4/4 e1:sus4 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright Even 8ths Samba" 4 = 160
+	\time 4/4
+	\key c \major
+
+	\partial 4 d'''4 |
+	c'''4. b''8 ~ b''4 a''4 ~ |
+	a''8 gis''4. fis''4 b''4 |
+	gis''4. fis''8 ~ fis''4. b'8 ~ |
+	b'4 ~ \times 2/3 { b'8 cis''8 dis''8 } e''4 b'4 |
+	\repeat volta 2 {
+		\time 3/4 fis''4.^\markup { 3x } gis''4. |
+		\time 4/4 e''1 ~ |
+		e''1 ~ |
+		e''2 r8 b''4. |
+	}
+	fis''4. gis''8 ~ gis''4 a''4 ~ |
+	a''8 b''4. e''4 b''4 |
+	\time 3/4 fis''4. gis''4. |
+	\time 4/4 e''1^\fermata ~ |
+	e''2.^\markup { A tempo } r4 |
+	r1 |
+
+	gis'1 ~ |
+	gis'1 |
+	g'1 ~ |
+	g'1 |
+	fis'1 ~ |
+	fis'1 |
+	f'1 ~ |
+	f'2 r8 dis''8 \times 2/3 { r8 e''8 g''8 } |
+
+	fis''2. \times 2/3 { g'8 a'8 b'8 } |
+	dis''1 |
+	d''2.. b'8 ( |
+	b'1 ) |
+	ais'2 d''2 |
+	cis''2 fis''2 |
+	a''1 ~ |
+	a''1 |
+
+	\times 2/3 { a'4 b'2 } ~ b'2 ~ |
+	b'1 |
+	\times 2/3 { a'4 b'2 } ~ b'2 ~ |
+	b'1 |
+	\times 2/3 { a'4 b'2 } ~ b'2 |
+	b16^\markup { Unis. } d'16 fis'16 a'16 b'16 d''16 fis''16 a''16 b''16 a''16 g''16 e''16 b'16 g'16 a'16 e'16 |
+
+	\repeat volta 2 {
+		\times 2/3 { a'4^\markup { 10x } b'2 } ~ b'2 ~ |
+		b'1 |
+	}
+	\times 2/3 { a'4 b'2 } ~ b'2 ~ |
+	b'2. d'''4 |
+	c'''4. b''8 ~ b''4 a''4 ~ |
+	a''8 gis''4. fis''4 b''4 |
+	gis''4. fis''8 ~ fis''4. b'8 ~ |
+	b'4 ~ \times 2/3 { b'8 cis''8 dis''8 } e''4 b'4 |
+	\time 3/4 fis''4. gis''4. |
+	\time 4/4 e''1^\fermata |
+}
+{% endif %}

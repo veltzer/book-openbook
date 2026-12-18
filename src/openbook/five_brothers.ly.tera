@@ -1,0 +1,138 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Five Brothers"
+style = "Jazz"
+composer = "Gerry Mulligan"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4d834d10-9452-42a5-9828-1e3ad304c5a3"
+location = "rbk2:98"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 105, printed page 98 (also cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 104).
+	- form as printed: pickup into repeated 8-bar A with 1st and 2nd endings, 8-bar B, 8-bar C (reprise of A).
+	- tempo (half note = 108) taken from the page; bottom credits Stan Getz - New Jazz # NJLP 102.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 2 and 4 (and C bars 2 and 4): the first note lacks a dot in the scan; read as dotted quarter + eighth (a'4. g'8) to complete the 4/4 bar.
+	- A bar 6 (and C bar 6): the first note is read as a half note (a2) followed by f'8 d'4. to complete the 4/4 bar.
+	- B bar 6 (Ebm7 Ab7): the four eighths on beats 3-4 have somewhat crowded accidentals (read as fis'8 f'8 fis'8 ees'8).
+	- B bar 8 (Dm7 Db7): beats 3-4 are read as bes'4 r8 g'8 (looks like bes'8 r8 g'8 in the scan, missing half a beat).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1 |
+		d2:m g2:7 |
+		c1 |
+		d2:m7 g2:7 | \myEndLine
+		g2:m7 c2:7 |
+		f2 bes2:7 |
+	} \alternative {
+		{
+			c2 ees2:7 |
+			d2:m7 g2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			d2:m7 des2:7 |
+			c2 b2:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	e1 |
+	f2:m7 bes2:7 |
+	ees1 |
+	e2:m7 a2:7 | \myEndLine
+	d1 |
+	ees2:m7 aes2:7 |
+	des1 |
+	d2:m7 des2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c1 |
+	d2:m7 g2:7 |
+	c1 |
+	d2:m7 g2:7 | \myEndLine
+	g2:m7 c2:7 |
+	f2 bes2:7 |
+	d2:m7 des2:7 |
+	c1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 2 = 108
+	\time 4/4
+	\key c \major
+
+	\partial 8 g'8 |
+	\repeat volta 2 {
+		c''8 c''8 c''8 c''8 g'4 e'4 |
+		a'4. g'8 r4 r8 e'8 |
+		dis'8 e'8 e'8 e'8 e'4 c'4 |
+		a'4. g'8 r4 a8 g8 |
+		\times 2/3 { bes8 d'8 f'8 } f'4 \times 2/3 { f'8 d'8 bes8 } c'4 |
+		a2 f'8 d'4. |
+	} \alternative {
+		{
+			r8 e'8 g'8 bes'8 ~ bes'8 g'4 e'8 |
+			gis'8 a'8 g'8 f'8 ~ f'8 d'4 g'8 |
+		}
+		{
+			r8 fis'8 \times 2/3 { g'8 a'8 bes'8 } bes'8 aes'8 g'8 e'8 ~ |
+			e'2 a'4. fis'8 |
+		}
+	}
+
+	gis'1 ~ |
+	gis'2 g'8 fis'8 g'8 f'8 |
+	g'1 ~ |
+	g'2 a'4. g'8 |
+	fis'1 ~ |
+	fis'2 fis'8 f'8 fis'8 ees'8 |
+	f'1 |
+	r8 g'8 \times 2/3 { fis'8 g'8 a'8 } bes'4 r8 g'8 |
+
+	c''8 c''8 c''8 c''8 g'4 e'4 |
+	a'4. g'8 r4 r8 e'8 |
+	dis'8 e'8 e'8 e'8 e'4 c'4 |
+	a'4. g'8 r4 a8 g8 |
+	\times 2/3 { bes8 d'8 f'8 } f'4 \times 2/3 { f'8 d'8 bes8 } c'4 |
+	a2 f'8 d'4. |
+	r8 fis'8 \times 2/3 { g'8 a'8 bes'8 } bes'8 aes'8 g'8 e'8 ~ |
+	e'2 r2 |
+}
+{% endif %}

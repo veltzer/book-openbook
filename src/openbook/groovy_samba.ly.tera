@@ -1,0 +1,137 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Groovy Samba"
+style = "Jazz"
+composer = "Sergio Mendes"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "705eeaca-a3d8-45b4-9d8a-4496fbe0a40a"
+location = "rbk2:130"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 137, printed page 130.
+	- form as printed: 2-beat pickup into repeated 8-bar A (with 1st/2nd endings), 8-bar B, and 8-bar C (A').
+	- no tempo is printed on the page; time signature is cut time (2/2).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bar 2: the scan writes a solid notehead for f' (leaving 3 beats in the bar); transcribed as f'2 to complete the 2/2 measure.
+	- B bar 6: the scan writes three solid quarter-like noteheads (gis' a' ais'); transcribed as gis'4 a'4 ais'2 to complete the bar.
+	- B bar 7: f'1 has no sharp in the scan over Bmaj7 (possibly intended as fis'1).
+	- B bar 8: stray/high sharp markings appear above the staff at the end of the bar.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2 s2 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1:m7 |
+		aes1:7 |
+		g1:m6 |
+		s1 | \myEndLine
+		a1:m7.5- |
+		d1:7.5+ |
+		g1:m7 |
+	} \alternative {
+		{
+			a2:m7.5- d2:7.5+ | \myEndLineVoltaNotLast
+		}
+		{
+			g1:m7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:m7 |
+	f1:7 |
+	bes1:maj7 |
+	s1 | \myEndLine
+	cis1:m7 |
+	fis1:7 |
+	b1:maj7 |
+	a2:m7.5- d2:7.5+ | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1:m7 |
+	aes1:7 |
+	g1:m6 |
+	s1 | \myEndLine
+	a1:m7.5- |
+	d1:7.5+ |
+	g1:m7 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 2 = 100
+	\time 2/2
+	\key g \minor
+
+	\partial 2 d'8 f' g' d' |
+
+	\repeat volta 2 {
+		d''1 |
+		r4 c''16 des'' c'' bes' a'8 g' fis' g' |
+		e'1 |
+		r4 r8 d' f' g' a' bes' |
+		c''16 bes' a' g' a'2. |
+		r4 c''16 bes' a' g' a'8 g' f' g' |
+		g'1 |
+	} \alternative {
+		{
+			r4 r8 d' f' g' a'4 |
+		}
+		{
+			r2 r4 g4 |
+		}
+	}
+
+	c'1 |
+	r8 g'8 f'2 f'8 g' |
+	f'1 |
+	r2 r4 g4 |
+	gis'1 ~ |
+	gis'4 a' ais'2 |
+	f'1 |
+	r4 r8 d' f' g' a'4 |
+
+	d''1 |
+	r4 c''16 des'' c'' bes' a'8 g' fis' g' |
+	e'1 |
+	r4 r8 d' f' g' a' bes' |
+	c''16 bes' a' g' a'2. |
+	r4 c''16 bes' a' g' a'8 g' f' g' |
+	g'1 |
+	r1 |
+}
+{% endif %}

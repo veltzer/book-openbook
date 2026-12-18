@@ -1,0 +1,121 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Olinoqui Valley"
+style = "Jazz"
+composer = "Herbie Hancock"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "27ad0cfb-112e-4087-8663-08057e579146"
+location = "rbk1:app8"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book appendix page: real_books_archive.gi/The Real Book of Jazz Volume I.pdf, PDF page 505, printed appendix page 8 (titled "OLINOQUI VALLY").
+	- form as printed: 7-bar A with 5-bar first ending (12 bars total) and 1-bar second ending, followed by an 8-bar B section.
+	- no tempo is printed on the page; the tune has no key signature (accidentals written).
+	- "%" signs in the chord line are written as held chords (`s1`).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 8 (first ending): the rhythm of `bes'4. bes'8 r4 bes'8` (printed with a quarter rest and flagged eighth) is uncertain by half a beat.
+	- A bar 9: the 6-note eighth figure `c''8 bes'8 aes'8 g'8 f'8 f'8` is missing a beat as beamed in the scan; transcribed with `c''4` on beat 1.
+	- A bar 11: the middle beat pitches (`c'4` / `des'4` and triplet `ees'8 f'8 aes'8`) are somewhat cramped in the scan.
+	- B bar 4 (system 5 bar 1): the rhythm of `b'8 cis''4. b'8 a'8 g'8` is slightly ambiguous in the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:7sus4 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		ees1:7sus4 |
+		s1 |
+		s1 |
+	} \alternative {
+		{
+			s2 e2:7.5+ | \myEndLine
+			ees1:m7 |
+			s1 |
+			s1 |
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			ees1:7sus4 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	e1:m7 |
+	fis1:m7/e |
+	e1:m7 | \myEndLine
+	fis1:m/e |
+	e1:m7 |
+	fis1:m/e |
+	e1:m7 |
+	g2:m7 ges2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		bes'8 bes'8 ~ bes'2. ~ |
+		bes'1 |
+		bes'8 bes'8 ~ bes'2. ~ |
+		bes'1 |
+		bes'8 bes'8 ~ bes'2. ~ |
+		bes'2. aes'8 g'8 |
+		aes'8 bes'8 ~ bes'2. ~ |
+	} \alternative {
+		{
+			bes'4. bes'8 r8 r8 r8 bes'8 ~ |
+			bes'4 bes'8 aes'8 g'8 f'8 f'8 f'8 |
+			bes'8 c''8 bes'8 aes'8 ees'2 |
+			r8 bes8 c'4 \times 2/3 { ees'8 f'8 aes'8 } bes'8 bes'8 ~ |
+			bes'8 bes'8 ~ bes'2. |
+		}
+		{
+			bes'2 ~ bes'4. a'8 ~ |
+		}
+	}
+
+	a'4 a'8 g'8 e'8 fis'8 g'8 a'8 |
+	b'4 b'2 cis''8 b'8 ~ |
+	b'1 ~ |
+	b'8 cis''4. b'4 a'8 g'8 ~ |
+	g'1 ~ |
+	g'4 fis'4 g'4 e'8 d'8 |
+	e'1 |
+	r1 |
+}
+{% endif %}

@@ -1,0 +1,103 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Pursuance"
+style = "Jazz"
+composer = "John Coltrane"
+piece = "Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4089a182-ba25-416a-a5c7-56b94bb487f7"
+location = "rbk2:300"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 307, printed page 300.
+	- form as printed: repeated 12-bar blues in cut time with half-bar pickup and first/second endings.
+	- bars 9-11 (C#m7, BMaj7, Bb) are written as rhythm slashes on the scan; written here as rests in the voice part.
+	- bar 5 lists "Ab7 (Ebmi11)" on the scan; Ab7 is used in ChordsReal.
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 3 and 7: verify whether the last quarter note is G4 (as read) or Ab4.
+	- bar 5: beat 1 is read as D4 (no flat printed, though Eb4 in beat 4 has a courtesy flat); verify whether Db4 was intended.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2 s2 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		aes1:7 |
+		s1 |
+		bes1 |
+		s1 | \myEndLine
+		cis1:m7 |
+		b1:maj7 |
+		bes1 |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Blues" 2 = 120
+	\time 2/2
+	\key bes \major
+
+	\partial 2 bes4 f' |
+
+	\repeat volta 2 {
+		f'2. aes'4 |
+		bes'2 bes4 f' |
+		f'4 aes' f' g' |
+		bes'2 bes4 des' |
+		d'2. ees'4 |
+		ees'2 bes4 f' |
+		f'4 aes' f' g' |
+		g'1 |
+		r1 |
+		r1 |
+		r1 |
+	} \alternative {
+		{
+			r2 bes4 f' |
+		}
+		{
+			r1 |
+		}
+	}
+}
+{% endif %}

@@ -1,0 +1,144 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Katrina Ballerina"
+style = "Jazz"
+composer = "Woody Shaw"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9a10de19-810c-48cc-a60d-d1ab08de9a3d"
+location = "rbk2:197"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 204, printed page 197.
+	- form as printed: 3/4 jazz waltz, repeated 8-bar A with first and second endings, 16-bar B, 8-bar final A, and an 8-bar Interlude ("Interlude Before & After Solos") on Bb7(b9 +4).
+	- no key signature is printed on the page; accidentals are written in the melody.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- pickup bar: written as r4. r8 g'8 ( a'8 ) to fill the 3/4 bar.
+	- bar 17 (AMaj7): verify the exact pitches of the opening eighth-note figure.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2. s2. |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g2.:m | f2.:7 | ees2.:maj7 | f2.:7 | \myEndLine
+		aes2.:maj7.11+ | ges2.:maj7.11+ |
+	} \alternative {
+		{
+			ges4:m aes2:m | d2.:7.9+ | \myEndLineVoltaNotLast
+		}
+		{
+			a2:m7.5- d4:7.9+ | g2.:m | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	aes2.:maj7 | bes2.:7.11+ | aes2.:maj7 | bes2.:7.11+ | \myEndLine
+	aes2.:maj7 | bes2.:7.11+ | aes2.:maj7 | bes2.:7.11+ | \myEndLine
+	a2.:maj7 | b2.:7.11+ | a2.:maj7 | b2.:7.11+ | \myEndLine
+	d4:m c2:m | c4:m bes2:m | bes4:m aes2:m | d2.:7.9+ | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g2.:m | f2.:7 | ees2.:maj7 | f2.:7 | \myEndLine
+	aes2.:maj7.11+ | ges2.:maj7.11+ | a2:m7.5- d4:7.9+ | g2.:m | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	bes2.:7.9-.11+ | s2. | s2. | s2. | \myEndLine
+	s2. | s2. | s2. | s2. | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 3/4
+	\key c \major
+
+	\partial 2. r4. r8 g'8 ( a'8 ) |
+
+	\repeat volta 2 {
+		g'8 d''8 r8 d''8 ( e''8 ) d''8 |
+		c''2 ~ \times 2/3 { c''8 b'8 bes'8 } |
+		a'8 bes'4-. bes'4-. g'8 |
+		f'2 ~ \times 2/3 { f'8 f'8 g'8 } |
+		\times 2/3 { g'8 bes'8 aes'8 } g'4. ees'8 |
+		\times 2/3 { f'8 aes'8 ges'8 } f'2 |
+	} \alternative {
+		{
+			f'8 fis'8 gis'8 a'8 c''8 d''8 ~ |
+			d''2 ~ d''8 g'8 |
+		}
+		{
+			ees'8 f'8 bes'8 g'8 \times 2/3 { f'8 g'8 aes'8 } |
+			g'2. |
+		}
+	}
+
+	d'4. ees'4 f'8 |
+	g'2 \times 2/3 { g'8 a'8 bes'8 } |
+	aes'8 g'4 ees'4 c'16 d'16 |
+	d'2. |
+	r8 d'4 ees'4 f'8 |
+	g'2 \times 2/3 { g'8 a'8 bes'8 } |
+	g'2 f'8 ees'8 |
+	\times 2/3 { des'8 d'8 c'8 } c'2 |
+	r8 ees'8 f'8 g'8 aes'4 |
+	ges'2. ~ |
+	ges'2. ~ |
+	ges'2. |
+	e''8 d''8 c''2 |
+	ees''8 d''8 bes'2 |
+	des''8 bes'8 aes'4 f'8 g'8 ~ |
+	g'2 g'8 a'8 |
+
+	g'8 d''8 r8 d''8 ( e''8 ) d''8 |
+	c''2 ~ \times 2/3 { c''8 b'8 bes'8 } |
+	a'8 bes'4-. bes'4-. g'8 |
+	f'2 ~ \times 2/3 { f'8 f'8 g'8 } |
+	\times 2/3 { g'8 bes'8 aes'8 } g'4. ees'8 |
+	\times 2/3 { f'8 aes'8 ges'8 } f'2 |
+	ees'8 f'8 bes'8 g'8 \times 2/3 { f'8 g'8 aes'8 } |
+	g'2. |
+
+	r2. ^\markup { Interlude Before & After Solos } |
+	r2. |
+	r2. |
+	r2. |
+	r2. |
+	r2. |
+	r2. |
+	r2. |
+}
+{% endif %}

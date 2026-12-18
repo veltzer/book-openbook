@@ -1,0 +1,120 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Nutville"
+style = "Jazz"
+composer = "Horace Silver"
+piece = "Latin / Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "06bf3d9b-53a0-4296-b751-313ea7e9b5cc"
+location = "rbk2:269"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 276, printed page 269, cross-checked against Real Book Vol 2 in Bb (PDF page 275, printed page 269).
+	- form as printed: 2-beat pickup into a repeated 24-bar chorus (16 bars Latin, 6 bars Swing, 2 bars Latin) with the note "(Repeat Swing Section & Ritard End) For Out -".
+	- tempo is an editorial practice suggestion for "Latin / Swing".
+	TODO:
+	- proofread every note, rhythm, chord, and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 1, 5, 13 (Cm9 / Cm7): verify the appoggiatura dyad (<b d'>8 vs. <b dis'>8; the scan prints both a natural and a sharp).
+	- bar 22 beat 4: verify the pickup dyads (<gis b>8 <b d'>8) leading into C9.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	\repeat volta 2 {
+		c1:m9 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		c1:m9 |
+		s1 |
+		s1 |
+		g2:m7.5- c2:7.5+ | \myEndLine
+		f1:m9 |
+		s1 |
+		s1 |
+		des1:maj7 | \myEndLine
+		c1:m7 |
+		s1 |
+		c1:m7 |
+		s1 | \myEndLine
+		aes1:13 |
+		g1:13 |
+		ges1:13 |
+		s1 | \myEndLine
+		aes1:13 |
+		g1:13 |
+		c1:9 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Latin" 4 = 180
+	\time 4/4
+	\key c \minor
+
+	\partial 2 <aes c'>4-. <bes d'>4-. |
+	\repeat volta 2 {
+		<c' ees'>4. <b d'>8 <c' ees'>2 ~ |
+		<c' ees'>2 <ees' g'>2 ~ |
+		<ees' g'>1 ~ |
+		<ees' g'>2 <aes c'>4 <bes d'>4 |
+		<c' ees'>4. <b d'>8 <c' ees'>2 ~ |
+		<c' ees'>2 <ees' g'>4 <des' f'>4 |
+		<c' ees'>1 ~ |
+		<c' ees'>1 |
+		r4 r8 <f' aes'>8 <g' bes'>4 <aes' c''>4 |
+		<g' bes'>4 <f' aes'>4 <ees' g'>4 <f' aes'>4 |
+		<ees' ges'>4. <des' f'>8 <c' ees'>2 ~ |
+		<c' ees'>2 <aes c'>4 <bes d'>4 |
+		<c' ees'>4. <b d'>8 <c' ees'>2 ~ |
+		<c' ees'>2 <ees' g'>4 <des' f'>4 |
+		<c' ees'>1 ~ |
+		<c' ees'>2. r8 g8 |
+		<< {
+			ees'4^\markup{ \bold {Swing} } f'8 g'8 ~ g'8 r8 r8 f'8 ~ |
+			f'4 ees'8 f'8 ~ f'8 r8 r8 ees'8 ~ |
+			ees'4 fes'8 ees'8 ~ ees'8 r8 r8 des'8 ~ |
+			des'4 ees'8 f'8 ~ f'8 r8 r8 ees'8 ~ |
+			ees'4 f'8 g'8 ~ g'8 r8 r8 f'8 |
+			r4 ees'8 f'8 r4 <gis b>8 <b d'>8 |
+		} \\ {
+			g2. fis8 g8 ~ |
+			g2. f8 ges8 ~ |
+			ges2. f8 g8 ~ |
+			g2. f8 g8 ~ |
+			g2. fis8 g8 ~ |
+			g2 s2 |
+		} >>
+		<c' e'>1 ~^\markup{ \bold {Latin} } |
+		<c' e'>2 <aes c'>4 <bes d'>4 |
+	}
+}
+{% endif %}

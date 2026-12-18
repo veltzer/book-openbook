@@ -1,0 +1,88 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Serenity"
+style = "Jazz"
+composer = "Joe Henderson"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "762ea926-2548-4334-bf7e-b63c7b4d2c47"
+location = "rbk2:319"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 326, printed page 319 (cross-checked with Real Book Vol 2 in Bb.pdf, PDF page 325).
+	- form as printed: 3-eighth pickup into a 14-bar A section ending with a double bar (no repeat sign).
+	- no tempo is printed on the page.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 4: the second note of the quarter-note triplet is read as F natural as printed (the Bb scan has G#, which would transpose to F#).
+	- bar 10: the scan prints a half note Eb followed by five 8th notes (D-Eb-Db-C-Bb), which sums to 4.5 beats; written here as a dotted quarter Eb followed by the five 8ths so the bar sums to 4/4.
+	- bar 11: beat 3 is printed as an 8th note Eb (tied from beat 2.5) before the beat-4 triplet, summing to 3.5 beats; written as a quarter note Eb on beat 3 so the bar sums to 4/4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	d1:m7.5- |
+	g1:7.5+ |
+	aes2:maj7.5- ges2:maj7.5- |
+	e2:m7 a2:7 | \myEndLine
+	f2:m7 bes2:7 |
+	ees2:maj7 d4:m7.5- g4:7 |
+	c2:m7 c2:m7/bes |
+	aes2:m7 des2:7 | \myEndLine
+	g2:7.5+ ges2:7 |
+	f1:7 |
+	e1:maj7 |
+	f2:m7 bes2:7.5+ | \myEndLine
+	ees1:maj7 |
+	d2:m7.5- g2:7.5+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	\partial 4. g'8 ees'8 f''8 ~ |
+	f''2.. ees''8 |
+	d''2. b'8 d''8 ~ |
+	d''4 d''8 c''16 d''16 c''8 a'8 bes'8 ees''8 ~ |
+	ees''8 g'4. \times 2/3 { a'4 f'4 g'4 ~ } |
+	\times 2/3 { g'4 aes'4 bes'4 } c''4 d''8 ees''8 ~ |
+	ees''2 d''8 ees''8 f''4 ~ |
+	f''1 ~ |
+	f''4. ces''8 ees''8 f''8 ges''8 f''8 |
+	aes'8 ees''8 ~ ees''2. ~ |
+	ees''4. d''8 ees''8 des''8 c''8 bes'8 |
+	bes'4 c''8 ees''8 ~ ees''4 \times 2/3 { des''8 c''8 bes'8 } |
+	aes'2 ges''8 ees''8 bes'8 d''8 ~ |
+	d''1 |
+	f'4 g'2. |
+}
+{% endif %}

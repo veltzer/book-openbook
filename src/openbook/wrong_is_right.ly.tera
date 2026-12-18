@@ -1,0 +1,117 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Wrong Is Right"
+style = "Jazz"
+composer = "Pat Metheny"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "498f5c63-7d8a-427b-8c5f-9174a8ba7736"
+location = "rbk2:398"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 405, printed page 398 (cross-checked against real_books_archive.gi/Real Book Vol 2 in Bb.pdf, PDF page 406).
+	- form as printed: 32-bar A (20 bars, with "BREAK" over bar 20) and B (12 bars, starting at the double barline) with a backward repeat at the end of bar 32.
+	- no tempo is printed on the page; no key signature is printed (accidentals written).
+	- "E7alt." is written as e1:7.5+.9+.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 10: beat 4 is written as Cb5 (matching B4 in bar 11), whereas the Bb Real Book has D5 (sounding C5); check by ear.
+	- bar 19: beats 2-3 are read as G4 - Fb4 (matching A4 - Gb4 in the Bb Real Book); check by ear.
+	- bar 22 and 24: beat 3-4 eighths are read as Fb5 - Eb5 - Db5 - Bb4 (matching Gb5 - F5 - Eb5 - C5 in the Bb Real Book); check by ear.
+	- bars 29-30: the sustained E5 has no flat printed in the C Real Book (whereas the Bb Real Book has F5, sounding Eb5); check by ear.
+	- bar 20: the scan literally sums to 7/8 (r4 r8 g'8 b'4 aes'8 ~); b'4. is used here to complete the 4/4 bar—check by ear.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		a1 | s1 | b1/a | s1 | \myEndLine
+		g1 | s1 | a1 | s1 | \myEndLine
+		des1 | s1 | b1/des | s1 | \myEndLine
+		ges1 | s1 | g1:dim | s1 | \myEndLine
+		aes1:m | s1 | a1:dim | s1 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		bes1 | s1 | aes1/bes | s1 | \myEndLine
+		s1 | s1 | ees1:m7 | aes1:7.5+ | \myEndLine
+		des1:maj7 | s1 | e1:7.5+.9+ | s1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 100
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		a'1 ~ |
+		a'8 cis''8 ~ cis''4 a'4 cis''4 |
+		dis''8 e''4 dis''8 ~ dis''2 ~ |
+		dis''2 r8 cis''4. |
+
+		b'1 ~ |
+		b'8 cis''8 ~ cis''4 d''4 b'4 |
+		cis''8 d''4 cis''8 ~ cis''2 ~ |
+		cis''2 r8 a'4. |
+
+		aes'1 ~ |
+		\times 2/3 { aes'4 aes'4 aes'4 } bes'4 ces''4 |
+		b'4. aes''8 ~ aes''2 ~ |
+		aes''2. bes''4 |
+
+		bes''4. aes''8 ~ aes''2 ~ |
+		aes''4 r4 ges''8 f''8 ges''8 ees''8 |
+		e'1 |
+		e'8 ges'4 aes'8 ~ aes'8 f'4 ges'8 ~ |
+
+		ges'1 ~ |
+		ges'4. aes'8 a'4 cis''4 |
+		cis''4 g'8 fes'8 ~ fes'2 |
+		r4 r8^\markup{ \bold\tiny {BREAK} } g'8 b'4. aes'8 ~ |
+
+		aes'1 ~ |
+		aes'4 ges''4 fes''8 ees''8 des''8 bes'8 |
+		bes'2 r2 |
+		r4 ges''4 fes''8 ees''8 des''8 bes'8 ~ |
+
+		bes'2 r2 |
+		r4 r8 bes'8 bes'8 c''8 des''8 ees''8 |
+		ges'2 r2 |
+		r4 r8 ges'8 aes'8 bes'8 c''8 des''8 |
+
+		e''1 ~ |
+		e''4 e''4 ges''4 aes''4 |
+		c'''1 |
+		r1 |
+	}
+}
+{% endif %}

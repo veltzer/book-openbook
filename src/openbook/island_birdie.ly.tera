@@ -1,0 +1,110 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Island Birdie"
+style = "Jazz"
+composer = "McCoy Tyner"
+piece = "Calypso"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8c32334e-abab-465c-812f-a9064754e7a2"
+location = "rbk2:170"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol. 2 page: real_books_archive.gi/realbk2.pdf, PDF page 177, printed page 170 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 176).
+	- form as printed: repeated 8-bar A, repeated 8-bar B, and 2-bar ending tag (followed in the scan by two blank/squiggle bars and a separate solos chord sheet for AAB + tag).
+	- no tempo is printed on the page; marked "(Calypso)".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bars 3-4 (F#m7 | D7) and B bars 7-8 (Fm7 Bb7 | F#m7 B7): the scan writes the tied whole notes on the A space without a natural sign in the Eb major key signature; transcribed as A natural, verify whether Ab is intended on B bar 7.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees1 |
+		f2:m7 bes2:7 |
+		g2:m7 c2:7 |
+		f2:m7 bes2:7 | \myEndLine
+		d2:m7.5- g2:7 |
+		c2:m7 f2:7 |
+		f2:m7 bes2:7 |
+		ees1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		aes1:7 |
+		s1 |
+		fis1:m7 |
+		d1:7 | \myEndLine
+		aes1:7 |
+		s1 |
+		f2:m7 bes2:7 |
+		fis2:m7 b2:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	aes2.:7 bes4:7 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Calypso" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	\repeat volta 2 {
+		bes'4 g'8 f'8 r8 g'8 r8 bes'8 |
+		r1 |
+		bes'4 g'8 f'8 r8 g'8 r8 c''8 |
+		r8 f'8 r8 c'8 ~ c'2 |
+		f'4 g'8 fis'8 r8 g'8 r8 f'8 |
+		r8 g'8 r8 f'8 ~ f'4 r4 |
+		f'4 f'8 g'8 r8 d'8 r8 f'8 ~ |
+		f'4 r4 r2 |
+	}
+
+	\repeat volta 2 {
+		ges'2. r8 f'8 |
+		r8 bes'8 r8 ges'8 ~ ges'8 f'8 ees'4 |
+		a'1 ~ |
+		a'1 |
+		ges'2. r8 f'8 |
+		r8 bes'8 r8 ges'8 ~ ges'8 f'8 c''4 |
+		a'1 ~ |
+		a'1 |
+	}
+
+	f'4\marcato f'4\marcato r4 bes'4\accent ~ |
+	bes'1 |
+}
+{% endif %}

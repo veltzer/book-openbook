@@ -1,0 +1,106 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Incentive"
+style = "Jazz"
+composer = "Horace Silver"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "995f468f-5421-4eff-9b0e-1e8be85ffb4f"
+location = "rbk2:165"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 172, printed page 165 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 171).
+	- form as printed: 16-bar repeated form with a 1-beat pickup and 5-bar 1st and 2nd endings.
+	- tempo is an editorial practice suggestion; no tempo or style text is printed on the page.
+	- Db6/maj7 is written as des:6.7+; Eb9(sus) as ees:9sus4.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 5 beat 4: the C scan has c''8 d''8 (with a natural on D), while the Bb scan has cis''8 e''8.
+	- 2nd ending bar 1 (Bb13 B0): the high note is read as d'''2 (with 3 ledger lines drawn in the C scan, matching e'''2 in the Bb scan).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1:m7.5- | g1:7.9-.13 | c1:m7.5- | f1:7.9-.13 | \myEndLine
+		bes1:m7.5- | ees1:7.9-.13 | a1:m7 | d1:9 | \myEndLine
+		des1:6.7+ | c1:7.9-.13 | f2:m7 f2:m7/ees |
+	} \alternative {
+		{
+			d2:m11 g2:7 | \myEndLineVoltaNotLast
+			c2:maj7 a2:m7 | d2:m7 g2:13 | c1:6.9 | bes2:m7 ees2:9 | \myEndLineVoltaNotLast
+		}
+		{
+			bes2:13 b2:dim | c2:m7 f2:7.9- | \myEndLineVoltaLast
+			bes2:m7 ees2:9sus4 | g1:7.9-.13 | aes1:maj9 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 140
+	\time 4/4
+	\key aes \major
+
+	\partial 4 c''8 f''8 ~ |
+
+	\repeat volta 2 {
+		f''2. c''8 f''8 ~ |
+		f''2. ees''8 des''8 ~ |
+		des''2. bes'8 ges''8 ~ |
+		ges''2. bes'8 c''8 ~ |
+
+		c''2. c''8 d''8 ~ |
+		d''2. bes'8 aes'8 ~ |
+		aes'1 ~ |
+		aes'1 |
+
+		bes''2. aes''8 bes''8 ~ |
+		bes''2 r8 bes''4-> r8 |
+		aes''2 g''2 |
+	} \alternative {
+		{
+			f''2 d''2 |
+			e''2 c''2 |
+			e''2 b''2 |
+			a''1 |
+			r2 r4 c''8 f''8\laissezVibrer |
+		}
+		{
+			d'''2 d'''2 |
+			c'''2 c'''2 |
+			bes''2 bes''2 |
+			a''1 |
+			aes''1 |
+		}
+	}
+}
+{% endif %}

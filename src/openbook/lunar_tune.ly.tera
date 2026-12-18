@@ -1,0 +1,113 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Lunar Tune"
+style = "Jazz"
+composer = "Booker Ervin"
+piece = "Bright Tempo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "19fb5345-d102-4ed8-926b-09b56b4de722"
+location = "rbk2:408"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 415, printed page 408.
+	- form as printed: 4-bar Intro (2-bar grand-staff figure repeated once; transcribed as top-voice rhythm), 8-bar A (two 2-bar figures each repeated once), 4-bar B ("Free Up"), 4-bar C (reprise of A's first 4 bars).
+	- tempo is an editorial practice suggestion for the printed "[Bright Tempo]" marking.
+	TODO:
+	- proofread every note, rhythm, chord and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 1-4: no chord symbols are printed; transcribed with Fm7 and top-voice rhythm of the grand-staff hits (verify exact voicings and beat 4 rest).
+	- A bars 5-8 (Bbm7 Bmaj7): verify exact pitches of the Bbm7 triplet and Bmaj7 eighth notes.
+	- B bars 1 and 3 (E7, D7): the scan shows a quarter note followed by a quarter-note triplet (3 beats total); transcribed with an added quarter rest on beat 4 to complete 4/4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f1:m7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f2:m7 ges2:maj7 |
+	f2:m7 ges2:maj7 |
+	f2:m7 ges2:maj7 |
+	f2:m7 ges2:maj7 | \myEndLine
+	bes2:m7 b2:maj7 |
+	bes2:m7 b2:maj7 |
+	bes2:m7 b2:maj7 |
+	bes2:m7 b2:maj7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	e1:7 |
+	s1 |
+	d1:7 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f2:m7 ges2:maj7 |
+	f2:m7 ges2:maj7 |
+	f2:m7 ges2:maj7 |
+	f2:m7 ges2:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright Tempo" 4 = 200
+	\time 4/4
+	\key f \minor
+
+	c''4 r8 ees''8 ~ ees''4 r4 |
+	c''4 r8 ees''8 r2 |
+	c''4 r8 ees''8 ~ ees''4 r4 |
+	c''4 r8 ees''8 r2 |
+
+	c'8 f'8 \times 2/3 { g'8 aes'8 c''8 } bes'8 des''8 r4 |
+	c'8 f'8 \times 2/3 { g'8 aes'8 c''8 } f''4 r4 |
+	c'8 f'8 \times 2/3 { g'8 aes'8 c''8 } bes'8 des''8 r4 |
+	c'8 f'8 \times 2/3 { g'8 aes'8 c''8 } f''4 r4 |
+	bes8 ees'8 \times 2/3 { f'8 g'8 bes'8 } b'8 dis''8 r4 |
+	bes8 ees'8 \times 2/3 { f'8 g'8 bes'8 } b'4 r4 |
+	bes8 ees'8 \times 2/3 { f'8 g'8 bes'8 } b'8 dis''8 r4 |
+	bes8 ees'8 \times 2/3 { f'8 g'8 bes'8 } b'4 r4 |
+
+	g'4 \times 2/3 { b'4 d''4 f''4 } r4 |
+	e''1 |
+	f'4 \times 2/3 { a'4 c''4 ees''4 } r4 |
+	d''1 |
+
+	c'8 f'8 \times 2/3 { g'8 aes'8 c''8 } bes'8 des''8 r4 |
+	c'8 f'8 \times 2/3 { g'8 aes'8 c''8 } f''4 r4 |
+	c'8 f'8 \times 2/3 { g'8 aes'8 c''8 } bes'8 des''8 r4 |
+	c'8 f'8 \times 2/3 { g'8 aes'8 c''8 } f''4 r4 |
+}
+{% endif %}

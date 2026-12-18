@@ -1,0 +1,164 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Serenade To A Soul Sister"
+style = "Jazz"
+composer = "Horace Silver"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "df347619-da7e-4ce8-ad37-461e0948e47f"
+location = "rbk2:316"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 323, printed page 316 (cross-checked with Real Book Vol 2 in Bb.pdf, PDF page 322).
+	- form as printed: 2-beat pickup into a repeated 24-bar head (with 2-bar first and second endings) marked "(To Solos)", followed by a repeated 24-bar "Solos" chord section (written as Instr with rests in the voice).
+	- no tempo is printed on the page.
+	- 2-bar and 1-bar repeat signs in the Solos section are written out explicitly.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 12: the 16th-note triplet is read as C-Cb-Bb (confirmed by Bb scan D-Db-C).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	\repeat volta 2 {
+		ees2.:m7 |
+		s2. |
+		s2. |
+		s2. | \myEndLine
+		ees2.:m7 |
+		s2. |
+		s2. |
+		s2. | \myEndLine
+		aes2.:m7 |
+		s2. |
+		s2. |
+		s2. | \myEndLine
+		ees2.:m7 |
+		s2. |
+		s2. |
+		s2. | \myEndLine
+		s2. |
+		s2. |
+		s2. |
+		ees2.:m7 | \myEndLine
+		s2. |
+		s2. |
+	} \alternative {
+		{
+			s2. |
+			s2. | \myEndLineVoltaNotLast
+		}
+		{
+			s2. |
+			s2. | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	\repeat volta 2 {
+		ees2.:7.9+ |
+		e2.:7.9+ |
+		ees2.:7.9+ |
+		e2.:7.9+ | \myEndLine
+		ees2.:7.9+ |
+		e2.:7.9+ |
+		ees2.:7.9+ |
+		a2.:7.9+ | \myEndLine
+		aes2.:7.9+ |
+		a2.:7.9+ |
+		aes2.:7.9+ |
+		e2.:7.9+ | \myEndLine
+		ees2.:7.9+ |
+		e2.:7.9+ |
+		ees2.:7.9+ |
+		e2.:7.9+ | \myEndLine
+		b2.:7 |
+		c2:7 b4:7 |
+		bes2.:7.9+ |
+		s2. | \myEndLine
+		ees2.:7.9+ |
+		e2.:7.9+ |
+		ees2.:7.9+ |
+		e2.:7.9+ | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 3/4
+	\key ees \minor
+
+	\partial 2 ees'4 ges'4 |
+	\repeat volta 2 {
+		ges'2 ~ ges'8 aes'8 |
+		a'16 aes'16 ges'8 ees'8 ees'8 des'8 ees'8 |
+		des'2 ~ des'8 ees'8 |
+		ges'8 \times 2/3 { a'16 aes'16 ges'16 } ees'8 ees'8 des'8 ees'8 |
+		ges'2 ~ ges'8 aes'8 |
+		a'16 aes'16 ges'8 ees'8 ees'8 des'8 ees'8 |
+		ees'8 ges'8 ~ ges'2 |
+		r4 ees'4 ges'4 |
+		ces''2 ~ ces''8 ges'8 |
+		ces''16 bes'16 aes'8 ges'8 ges'8 f'8 ges'8 |
+		ges'2 ~ ges'8 ges'8 |
+		aes'8 \times 2/3 { c''16 ces''16 bes'16 } ges'8 ges'8 f'8 ges'8 |
+		ges'2 ~ ges'8 aes'8 |
+		a'16 aes'16 ges'8 ees'8 ees'8 des'8 ees'8 |
+		des'8 bes8 ~ bes2 |
+		bes2. |
+		r4 ees'8 ges'8 a'8 aes'8 |
+		ges'8 ees'8 r2 |
+		r2 ees'8 ges'8 |
+		ges'8 \times 2/3 { a'16 aes'16 ges'16 } ees'8 ees'8 des'8 ees'8 |
+		des'2 ~ des'8 ees'8 |
+		a'16 aes'16 ges'8 ees'8 ees'8 des'8 ees'8 |
+	} \alternative {
+		{
+			des'8 bes8 ~ bes2 |
+			r4 ees'4 ges'4 |
+		}
+		{
+			des'8 bes8 ~ bes2 ~ |
+			bes2 r4 |
+		}
+	}
+
+	\repeat volta 2 {
+		r2.^\markup { Solos } | r2. | r2. | r2. |
+		r2. | r2. | r2. | r2. |
+		r2. | r2. | r2. | r2. |
+		r2. | r2. | r2. | r2. |
+		r2. | r2. | r2. | r2. |
+		r2. | r2. | r2. | r2. |
+	}
+}
+{% endif %}

@@ -1,0 +1,146 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Minor Mood"
+style = "Jazz"
+composer = "Clifford Brown"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9dc7005e-488e-4f1b-8e38-733f75ede642"
+location = "rbk2:238"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 245, printed page 238 (cross-checked with Real Book Vol 2 in Bb.pdf, PDF page 244).
+	- form as printed: 12-bar repeated A with first and second endings (2 bars each), 12-bar repeated Solos section (written as Instr with rests in the voice), and 12-bar repeated "After Solos" section (B) with first and second endings (2 bars each).
+	- no tempo is printed on the page.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 8: the triplet is drawn with two beams in the scan, written here as an eighth-note triplet (1 beat) to sum to 4/4.
+	- A bar 12 (D7 C7b9): the first four eighths are read as ges''8 aes''8 ges''8 f''8.
+	- B bar 8 (After Solos, Fm): the second eighth note has a sharp in the scan (b' in Bb transposition's cis''); written here as b'8 natural matching the Bb transposition.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+		f1:m | g2:m7.5- c2:7.9- | f1:m | c2:m7.5- f2:7.9- | \myEndLine
+		bes1:m7 | ees2:7.5+ aes2:maj7 | g2:m7.5- c2:7.9- | f1:m | \myEndLine
+		g1:m7.5- | c1:7.9- |
+	} \alternative {
+		{
+			f2:m aes2:m7 | d2:7 c2:7.9- | \myEndLineVoltaNotLast
+		}
+		{
+			f2:m aes2:7 | des2:7 c2:7.9- | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	\repeat volta 2 {
+		f1:m | g2:m7.5- c2:7.9- | f1:m | c2:m7.5- f2:7.9- | \myEndLine
+		bes1:m7 | ees2:7.5+ aes2:maj7 | g2:m7.5- c2:7.9- | f1:m | \myEndLine
+		g1:m7.5- | c1:7.9- | f2:m aes2:m7 | des2:7 c2:7.9- | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f1:m | g2:m7.5- c2:7.9- | f1:m | c2:m7.5- f2:7.9- | \myEndLine
+		bes1:m | ees2:7.5+ aes2:maj7 | g2:m7.5-/c c2:7.9- | f1:m | \myEndLine
+		g1:m7.5- | c1:7 |
+	} \alternative {
+		{
+			f1:m | s1 | \myEndLineVoltaNotLast
+		}
+		{
+			f1:m | s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 140
+	\time 4/4
+	\key f \minor
+
+	\partial 4. bes'8 c''8 ees''8 ( |
+	\repeat volta 2 {
+		f''4. ) c''8 r4 r8 c''8 |
+		r8 c''4 bes'8 \times 2/3 { aes'8 bes'8 aes'8 } g'8 e'8 ( |
+		f'4 ) g'4 aes'8 bes'8 c''8 des''8 |
+		\times 2/3 { d''4 cis''4 d''4 } a'16 b'16 r8 c''8 ees''8 |
+		f''4. c''8 b'4 c''8 ees''8 ~ |
+		ees''4. des''8 ees''8 des''8 c''8 bes'8 |
+		bes'4 c''8 aes'8 ~ aes'16 bes'16 aes'16 g'16 g'8 f'8 ~ |
+		f'4 r8 c''8 \times 2/3 { bes'8 c''8 d''8 } ees''8 c''8 |
+		d''4. bes'8 r4 r8 bes'8 |
+		c''8 des''8 ees''8 d''8 ~ d''8 c''8 bes'8 g'8 ~ |
+	} \alternative {
+		{
+			g'2. r8 ges''8 ~ |
+			ges''8 aes''8 ges''8 f''8 r8 bes'8 c''8 ees''8 |
+		}
+		{
+			g'1 ~ |
+			g'2. r4 |
+		}
+	}
+
+	\repeat volta 2 {
+		R1 | R1 | R1 | R1 |
+		R1 | R1 | R1 | R1 |
+		R1 | R1 | R1 | R1 |
+	}
+
+	\repeat volta 2 {
+		c''8 c''8 c''8 bes'8 r8 g'4 aes'8 |
+		bes'8 c''8 bes'8 aes'8 \times 2/3 { g'8 aes'8 g'8 } f'8 f'8 ~ |
+		f'8 f'8 f'8 f'8 r4 r8 bes'8 |
+		r8 c''8 d''8 ees''8 des''8 c''8 b'8 c''8 |
+		des''8 des''8 c''8 bes'8 c''8 bes'8 r4 |
+		r8 c''8 c''8 bes'8 f'8 g'8 aes'8 f'8 ~ |
+		f'4. bes'8 ~ bes'4. c''8 ~ |
+		c''8 b'8 c''8 des''8 r2 |
+		c''8 bes'8 aes'8 bes'8 c''4. bes'8 |
+		r4 g'2 f'4 ( |
+	} \alternative {
+		{
+			f'1 ) ~ |
+			f'1 |
+		}
+		{
+			f'2. d''8 c''8 ( |
+			<a' c''>1\fermata ) |
+		}
+	}
+}
+{% endif %}

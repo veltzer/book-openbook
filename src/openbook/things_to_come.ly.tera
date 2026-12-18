@@ -1,0 +1,118 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Things To Come"
+style = "Jazz"
+composer = "Dizzy Gillespie"
+piece = "Fast"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9b888faa-5337-4ad9-b11d-2025ae9df4bd"
+location = "rbk2:366"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol. 2 page: real_books_archive.gi/realbk2.pdf, PDF page 373, printed page 366 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 372).
+	- form as printed: 32-bar AABA (repeated 8-bar A with 1st and 2nd endings, 8-bar B, 8-bar C/A'), with an eighth-note pickup.
+	- tempo is an editorial practice suggestion for "(FAST)".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 4 / C bar 4 (C7): the half-note dyad has cautionary flats on both Bb4 and Eb5.
+	- B bar 7 (DbMaj7): the last three eighth notes are dense in the handwriting (read as C4, C4, Bb3).
+	- B bar 8 (Gm7b5 C7): the scan prints C4, C4, Ab3 (quarter), then an eighth rest and F4 pickup; a quarter rest is added to complete the 4/4 measure.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2:m g2:dim | f2:m/aes g2:dim | f1:m | g2:m7.5- c2:7 | \myEndLine
+		f2:m g2:dim | f2:m/aes g2:dim | f1:m |
+	} \alternative {
+		{
+			g2:m7.5- c2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			f1:m | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:m9 | bes1:7.9- | ees1:maj7 | s1 | \myEndLine
+	ees1:m9 | aes1:7.9- | des1:maj7 | g2:m7.5- c2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f2:m g2:dim | f2:m/aes g2:dim | f1:m | g2:m7.5- c2:7 | \myEndLine
+	f2:m g2:dim | f2:m/aes g2:dim | f1:m | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast" 4 = 240
+	\time 4/4
+	\key f \minor
+
+	\partial 8 f'8 |
+	\repeat volta 2 {
+		aes'8 c'8 f'8 g'8 aes'8 g'8 f'8 g'8 |
+		aes'8 c'8 f'8 g'8 aes'8 g'8 e'8 c'8 |
+		f'8 d'8 r4 r2 |
+		bes8 c'8 des'8 c'8 <bes' ees''>2 |
+		aes'8 c'8 f'8 g'8 aes'8 g'8 f'8 g'8 |
+		aes'8 c'8 f'8 g'8 aes'8 g'8 e'8 c'8 |
+		\acciaccatura e'8 f'4 \acciaccatura e'8 f'4 r2 |
+	} \alternative {
+		{
+			c'8 d'8 e'8 f'8 r4 r8 f'8 |
+		}
+		{
+			c'8 d'8 e'8 f'8 r2 |
+		}
+	}
+
+	f'8 g'8 aes'8 bes'8 c''4 bes'8 aes'8 ~ |
+	aes'8 bes'8 aes'2 r4 |
+	ees'8 f'8 g'8 e'8 f'8 ees'8 d'8 c'8 |
+	f'8 d'8 r4 r2 |
+	ees'8 f'8 ges'8 aes'8 bes'4 aes'8 ges'8 ~ |
+	ges'8 aes'8 ges'2 r4 |
+	ges'8 e'8 f'8 d'8 ees'8 c'8 c'8 bes8 |
+	c'8 c'8 aes4 r4 r8 f'8 |
+
+	aes'8 c'8 f'8 g'8 aes'8 g'8 f'8 g'8 |
+	aes'8 c'8 f'8 g'8 aes'8 g'8 e'8 c'8 |
+	f'8 d'8 r4 r2 |
+	bes8 c'8 des'8 c'8 <bes' ees''>2 |
+	aes'8 c'8 f'8 g'8 aes'8 g'8 f'8 g'8 |
+	aes'8 c'8 f'8 g'8 aes'8 g'8 e'8 c'8 |
+	\acciaccatura e'8 f'4 \acciaccatura e'8 f'4 r2 |
+	c'8 d'8 e'8 f'8 r2 |
+}
+{% endif %}

@@ -1,0 +1,115 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Like Sonny"
+style = "Jazz"
+composer = "John Coltrane"
+piece = "Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "24487924-13d1-4338-9499-bc0af8e639ab"
+location = "rbk2:214"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 221, printed page 214, cross-checked against the Bb edition (Real Book Vol 2 in Bb.pdf, PDF page 220).
+	- form as printed: 24-bar A-B-A (three 8-bar sections separated by double bars).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 2 and A' bar 2 beat 4: last sixteenth note is unclear in the handwriting (read as c''16 in A and a'16 in A').
+	- B bar 5 (Ebmi7): accidental on the 4th sixteenth (eis''16 vs f''16) is unclear; read as f''16.
+	- B bar 6 (D7b9b5): accidentals on beats 3-4 (f'' vs fis'') are slightly ambiguous; verify against recording.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e1:m7 |
+	s1 |
+	g1:m7 |
+	s1 | \myEndLine
+	bes1:m7 |
+	c1:7 |
+	f1:maj7 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	b1:m7 |
+	s1 |
+	g1:m7 |
+	s1 | \myEndLine
+	ees1:m7 |
+	d1:7.9-.5- |
+	cis1:maj7 |
+	bes1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	e1:m7 |
+	s1 |
+	g1:m7 |
+	s1 | \myEndLine
+	bes1:m7 |
+	c1:7 |
+	f1:maj7 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Latin" 4 = 120
+	\time 4/4
+	\key f \major
+
+	d''16 ( e''16 d''16 cis''16 ) d''4. ( d''8 ) d''16 ( e''16 d''16 d''16 ~ |
+	d''4. ) cis''8 d''16 ( e''16-> d''16 c''16 ) d''8. ( c''16 ) |
+	f''16 ( g''16 f''16 e''16 ) f''4. ( f''8 ) f''16 ( g''16 f''16 f''16 ~ |
+	f''4. ) e''8 f''16 ( g''16-> f''16 e''16 ) f''8. ( g''16 ) |
+	aes''16 ( bes''16 aes''16 g''16 ) aes''4. ( aes''8 ) aes''16 ( bes''16 aes''16 aes''16 ~ |
+	aes''4. ) g''8 aes''16 ( bes''16-> aes''16 g''16 ) aes''16 ( bes''16-> aes''16 g''16 ) |
+	a''4. ( gis''8 ) a''4-- a''8-- a''8-> ~ |
+	a''4 r4 r2 |
+
+	b''16 ( c'''16 b''16 ais''16 ) b''4. ( b''8 ) b''16 ( c'''16 b''16 b''16 ~ |
+	b''4. ) ais''8 b''16 ( c'''16 b''16 a''16 ) b''16 ( c'''16 b''16 b''16 ) |
+	bes''16 ( c'''16 bes''16 a''16 ) bes''4. ( bes''8 ) bes''16 ( c'''16 bes''16 bes''16 ~ |
+	bes''4. ) a''8 bes''16 ( c'''16 bes''16 a''16 ) bes''16 ( c'''16 bes''16 a''16 ) |
+	fis''16 ( gis''16 fis''16 f''16 ) fis''4. ( fis''8 ) fis''16 ( gis''16 fis''16 fis''16 ) |
+	fis''4. f''8 f''16 ( g''16 f''16 e''16 ) f''16 ( g''16 f''16 dis''16 ) |
+	c''1 |
+	d''2 r2 |
+
+	d''16 ( e''16 d''16 cis''16 ) d''4. ( d''8 ) d''16 ( e''16 d''16 d''16 ~ |
+	d''4. ) cis''8 d''16 ( e''16-> d''16 c''16 ) d''8.-> ( a'16 ) |
+	f''16 ( g''16 f''16 e''16 ) f''4. ( f''8 ) f''16 ( g''16 f''16 f''16 ~ |
+	f''4. ) e''8 f''16 ( g''16-> f''16 e''16 ) f''8. ( g''16 ) |
+	aes''16 ( bes''16 aes''16 g''16 ) aes''4. ( aes''8 ) aes''16 ( bes''16 aes''16 aes''16 ~ |
+	aes''4. ) g''8 aes''16 ( bes''16-> aes''16 g''16 ) aes''16 ( bes''16-> aes''16 g''16 ) |
+	a''4. ( gis''8 ) a''4-- a''8-- a''8-> ~ |
+	a''4 r4 r2 |
+}
+{% endif %}

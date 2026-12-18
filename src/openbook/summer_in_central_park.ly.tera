@@ -1,0 +1,162 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Summer In Central Park"
+style = "Jazz"
+composer = "Horace Silver"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "709f77f5-6c21-44f8-84c0-0dbd323ca3b7"
+location = "rbk2:349"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 356, printed page 349 (checked against Real Book Vol 2 in Bb.pdf, PDF page 355).
+	- form as printed: 8-bar A section, 16-bar B section, 16-bar C section (with To Coda at bar 11 and D.C. al Coda at bar 16), and 5-bar End (Coda).
+	- no tempo is printed on the page; 3/4 jazz waltz.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bars 4, 7, 8, 11, 12 (Dmi9): the scan draws 16th-note double beams on the last two notes where 8th notes are needed to complete 3/4; written as 8th notes.
+	- C bar 8 (DMaj6/9): the scan has half note fis'2 followed by three beamed notes (f' ees' f') without a triplet bracket; written as \times 2/3 { f'8 ees'8 f'8 ~ }.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f2.:6.9 |
+	a2.:7.9-.5+ |
+	d2.:m9 |
+	g2.:13 | \myEndLine
+	des2.:6.9 |
+	ges2.:6.9 |
+	g2.:m9 |
+	a2.:7.9- | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d2.:maj9 |
+	s2. |
+	d2.:m9 |
+	s2. | \myEndLine
+	d2.:maj9 |
+	s2. |
+	d2.:m9 |
+	s2. | \myEndLine
+	d2.:maj9 |
+	s2. |
+	d2.:m9 |
+	s2. | \myEndLine
+	d2.:maj9 |
+	s2. |
+	g2.:m7 |
+	c2.:7.9- | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f2.:6.9 |
+	a2.:7.9-.5+ |
+	d2.:m9 |
+	g2.:13 | \myEndLine
+	des2.:6.9 |
+	ges2.:6.9 |
+	a2.:6.9 |
+	d2.:6.9 | \myEndLine
+	des2.:6.9 |
+	s2. |
+	g2.:m7 |
+	c2.:7.9- | \myEndLine
+	aes2.:6.9 |
+	ges2.:6.9 |
+	f2.:6.9 |
+	g4:m7 c2:7.9- | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	g2.:m7 |
+	c2.:7.9- |
+	aes2.:6.9 |
+	ges2.:6.9 |
+	f2.:6.9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 3/4
+	\key f \major
+
+	c''4 f''4 g''8 a''8 ~ |
+	a''2 g''8 f''8 ~ |
+	f''2 e''8 d''8 ~ |
+	d''2 c''8 ees''8 ~ |
+	ees''2 aes'8 bes'8 ~ |
+	bes'2 a'8 c''8 ~ |
+	c''2 g'8 fis'8 ~ |
+	fis'2 g'8 a'8 ~ |
+
+	a'2. ~ |
+	a'2. |
+	r4 a'4. g'16 f'16 |
+	e'2 e'8 fis'8 ~ |
+	fis'2. ~ |
+	fis'2. |
+	r4 d''8 c''8 a'8 f'8 |
+	e'2 e'8 fis'8 ~ |
+	fis'2. ~ |
+	fis'2. |
+	r4 a'4 g'8 f'8 |
+	e'2 e'8 fis'8 ~ |
+	fis'2. ~ |
+	fis'2 gis'4 |
+	a'4 a'4 bes'4 |
+	cis''4 d''4 ees''8 c''8 ~ |
+
+	c''4 f''4 g''8 a''8 ~ |
+	a''2 g''8 f''8 ~ |
+	f''2 e''8 d''8 ~ |
+	d''2 c''8 ees''8 ~ |
+	ees''2 aes'8 bes'8 ~ |
+	bes'2 a'8 b'8 ~ |
+	b'2 gis'8 fis'8 ~ |
+	fis'2 \times 2/3 { f'8 ees'8 f'8 ~ } |
+	f'2. ~ |
+	f'2. |
+	a'4^\markup { To Coda \musicglyph #"scripts.coda" } a'4 bes'4 |
+	cis''4 d''4 ees''8 c''8 ~ |
+	c''2. ~ |
+	c''2. ~ |
+	c''2. ~ |
+	c''4 r8 c''8 ~ c''4^\markup { \italic { D.C. al Coda } } |
+
+	a'4^\markup { \musicglyph #"scripts.coda" Coda } a'4 bes'4 |
+	cis''4 d''4 ees''8 c''8 ~ |
+	c''2. ~ |
+	c''2. ~ |
+	c''2. |
+}
+{% endif %}

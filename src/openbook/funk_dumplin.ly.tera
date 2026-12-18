@@ -1,0 +1,89 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Funk Dumplin'"
+style = "Jazz"
+composer = "Johnny Coles"
+piece = "Med. Up Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a681ef09-e11c-468a-a4b2-83f794ded842"
+location = "rbk2:104"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 111, printed page 104 (cross-checked against Real Book Vol 2 in Bb.pdf).
+	- form as printed: 16-bar form (no repeats).
+	- no metronome marking is printed on the page; tempo is an editorial practice suggestion for "Med Up Funk".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 14 (Eb7 D7): the scan beams five eighth notes (Gb5-F5-Eb5-Db5-C5) before c''8 a'4 bes'8 (4.5 beats in 4/4); the first three eighths are transcribed as an eighth-note triplet to fit 4/4. Verify against a recording.
+	- bar 16 (F7): the fourth note (F4) is written as a quarter note without an eighth flag in the scan; transcribed as an eighth note to complete the bar with the half rest.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:7 |
+	s1 |
+	g2:7 c2:7 |
+	f2:7 c2:7 | \myEndLine
+	f1:7 |
+	s1 |
+	g1:7 |
+	c1:7 | \myEndLine
+	f1:7 |
+	s1 |
+	bes1:7 |
+	b1:dim | \myEndLine
+	f2:7 e2:7 |
+	ees2:7 d2:7 |
+	g2:7 c2:7 |
+	f1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Up Funk" 4 = 140
+	\time 4/4
+	\key f \major
+
+	aes''8 aes'' aes'' aes'' g''4 c''8 aes'8~ |
+	aes'8 f'4. r4 f'8 aes' |
+	g'8 bes' aes'4 c''4 r4 |
+	r1 |
+	f'4. aes'16 bes' c''8 f' r4 |
+	r2 r4 f'8 aes' |
+	c''8 aes' f' ees' r2 |
+	r1 |
+	aes''8 aes'' aes'' aes'' g''4 c''8 aes'8~ |
+	aes'8 f'4. r4 f'8 aes' |
+	g'8 bes' aes'4 b'4 r4 |
+	r1 |
+	f'4 g'8 gis' a' c'' ees'' d'' |
+	\times 2/3 { fis''8 f'' ees'' } des''8 c''8~ c''8 a'4 bes'8 |
+	c''8 aes' f' ees'~ ees'8 f'4 bes'8~ |
+	bes'8 c'' f'8~ f'8 r2 |
+}
+{% endif %}

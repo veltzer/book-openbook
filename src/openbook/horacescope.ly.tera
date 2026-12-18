@@ -1,0 +1,116 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Horacescope"
+style = "Jazz"
+composer = "Horace Silver"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ed1df4d2-af80-4cc9-a0c1-281c755e12b7"
+location = "rbk2:146"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 153, printed page 146.
+	- form as printed: repeated 14-bar section with 2-bar first ending and 6-bar second ending (coda/tag).
+	- no tempo is printed on the page.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 1, 3, 5: verify the low pickup/eighth-note figures and ties into bars 2, 4, 6.
+	- A first ending bar 2 (Ab+7#9): verify the low triplet and eighth notes.
+	- 2nd ending bars 1-6: verify the alternating D-natural / E-natural riff and final dyad (read as D and F).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		des1:maj7 |
+		e2:m7 a2:7 |
+		ees1:m7 |
+		aes2:m7 des2:7 | \myEndLine
+		des1:m7 |
+		aes1:7.5+ |
+		g1:7 |
+		g2:7 ges2:7 | \myEndLine
+		f1:m7 |
+		bes1:m7 |
+		ees1:m7 |
+		aes1:7 | \myEndLine
+		des1:7.9+ |
+		bes1:7.5-.9+ |
+	} \alternative {
+		{
+			a1:7 |
+			aes1:7.5+.9+ | \myEndLineVoltaNotLast
+		}
+		{
+			a1:7 |
+			fis1:m7 | \myEndLine
+			bes2:7.5-.9+ a2:7 |
+			d1:maj7 |
+			des1:7.9+ |
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 160
+	\time 4/4
+	\key des \major
+
+	\repeat volta 2 {
+		aes8 r4 f'8 d'8 c'8 des'8 b8 ~ |
+		b1 |
+		aes8 r4 f'8 d'8 c'8 des'8 b8 ~ |
+		b1 |
+		aes8 r4 g'8 e'8 d'8 ees'8 c'8 ~ |
+		<c' e'>2. <b d'>4 ~ |
+		<b d'>2. <b d'>4 ~ |
+		<b d'>4 <b d'>8 <bes des'>8 r4 f'8 r8 |
+		c'4. f'8 r4. f'8 |
+		f'8 f'8 \times 2/3 { f'8 ges'8 aes'8 } c''8 b'8 c''8 b'8 |
+		bes'8 ges'8 ees'8 bes8 ees'8 f'8 r4 |
+		r2 r4 c'8 d'8 ~ |
+		d'8 d'8 e'2 d'8 e'8 ~ |
+		e'8 d'8 e'8 e'8 e'8 e'8 e'8 d'8 ~ |
+	} \alternative {
+		{
+			d'8 d'8 e'2 a8 e'8 ~ |
+			e'8 d'8 \times 2/3 { c'8 b8 a8 } b8 c'8 a8 a8 |
+		}
+		{
+			d'8 d'8 e'2 d'8 e'8 ~ |
+			e'8 d'8 e'8 e'8 e'8 e'8 e'8 d'8 ~ |
+			d'8 d'8 e'2 d'8 e'8 ~ |
+			e'8 d'8 e'8 d'8 d'8 d'8 d'8 <d' f'>8 ~ |
+			<d' f'>1 ~ |
+			<d' f'>1 |
+		}
+	}
+}
+{% endif %}

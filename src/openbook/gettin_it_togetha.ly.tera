@@ -1,0 +1,87 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Gettin' It Togetha'"
+style = "Jazz"
+composer = "Bobby Timmons"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8173bbf6-198c-4736-9ffa-219790434252"
+location = "rbk2:117"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 124, printed page 117, cross-checked against real_books_archive.gi/Real Book Vol 2 in Bb.pdf, PDF page 123.
+	- form as printed: repeated 8-bar A section followed by a 2-bar tag/B section (10 bars total); the page also shows an 8-bar "(Solos)" vamp (4 bars Gmi, 4 bars Cmi) at the bottom.
+	- no tempo is printed on the page.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 6: the tied chord on beats 2.5-3 is read as <c' ees' bes'> (cross-checked with the Bb book's <d' f' c''>).
+	- bar 7: the first four eighth notes are read as ees' d' ees' ees' from the C scan (the Bb scan has d' d' d' d' a major 2nd higher).
+	- bar 9: C7(#9) has ees'' from the key signature (no natural sign), whereas bar 10 has an explicit natural sign on e'' over C7.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g2:m c2 |
+		g2:m c2 |
+		g2:m c2 |
+		g2:m c4 g4:m | \myEndLine
+		c2:m7 c2:m7/bes |
+		a2:m7.5- aes2:maj7 |
+		c1:m7 |
+		c2:m7 d2:7.5+.9+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g4:m7 c4:7.9+ g2:m7 |
+	g4:m7 c4:7 g2:m7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key g \minor
+
+	\repeat volta 2 {
+		g'4 g'8 f' \times 2/3 { g'8 bes' g' } f'8 d' |
+		g'4 r4 r2 |
+		g'4 g'8 f' g'16 bes' g'8 f'8 g'8 ~ |
+		g'4 r4 r2 |
+		c'4 c'8 g c'8 c' c' d' |
+		ees'8 ees' ees' <c' ees' bes'> ~ <c' ees' bes'> g a bes |
+		ees'8 d' ees' ees' \times 2/3 { ees'8 c' a } bes8 c' ~ |
+		c'4 r4 r8 <f' bes'>8^\marcato r4 |
+	}
+
+	r8 g' <bes' d''> <bes' e''> ~ <bes' e''>4 <bes' d''> |
+	r8 g' <bes' d''> <bes' e''> ~ <bes' e''>4 <bes' d''> |
+}
+{% endif %}

@@ -1,0 +1,178 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Quicksilver"
+style = "Jazz"
+composer = "Horace Silver"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "283f418d-a43e-4c66-992f-bcb8d73d7ffe"
+location = "rbk2:301"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 308, printed page 301.
+	- form as printed: repeated 16-bar A (12 bars + 4-bar first/second endings), 16-bar B (written as rhythm slashes on the scan; rests in VoiceReal), 16-bar C.
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A 1st ending bar 4 (C7): the scan has a slur from the beat-4 D4 back to the Eb4 at bar 1.
+	- A 2nd ending bar 3 (Ab): check the exact rhythm on beats 3-4 (read as Eb5 quarter, D5 eighth, C5 eighth tied).
+	- C bar 7-8 (F7): verify the exact pitches in the triplet and following eighth notes.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		aes1 |
+		s1 |
+		g1:m7 |
+		c1:7 | \myEndLine
+		f1:m |
+		s1 |
+		bes1:7 |
+		a1:7 | \myEndLine
+		aes1 |
+		c2:m7 b2:m7 |
+		bes1:m7 |
+		ees1:7 | \myEndLine
+	} \alternative {
+		{
+			aes1 |
+			bes1:m7 |
+			g1:m7 |
+			c1:7 | \myEndLineVoltaNotLast
+		}
+		{
+			aes1 |
+			bes2:m7 aes2:dim7 |
+			aes1 |
+			g2:m7 c2:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:m |
+	s1 |
+	c1:7.9- |
+	f1:m | \myEndLine
+	g1:m7 |
+	c1:7 |
+	des1:7 |
+	c1:7 | \myEndLine
+	f1:m |
+	s1 |
+	c1:7.9- |
+	f1:m | \myEndLine
+	bes1:7 |
+	s1 |
+	bes1:m7 |
+	ees2.:7 aes4 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	aes1 |
+	s1 |
+	g1:m7 |
+	c1:7 | \myEndLine
+	f1:m |
+	s1 |
+	f1:7 |
+	s1 | \myEndLine
+	bes1:m7 |
+	s1 |
+	s1 |
+	ees1:7 | \myEndLine
+	aes1 |
+	bes2:m7 aes2:dim7 |
+	aes1 |
+	c1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 200
+	\time 4/4
+	\key aes \major
+
+	\partial 4 d'4-> ( |
+
+	\repeat volta 2 {
+		ees'4 ) d'8 ees' f' g' aes' bes' |
+		c''8 d'' ees'' c'' bes' c''4-> d''8 ~ |
+		d''4 ees''8 d'' ees'' d'' c'' bes' |
+		ges'8 aes' g' ees' d' g' r4 |
+		r8 d'' ees'' f'' ees'' bes' g' f' |
+		f'8 f' f' f' r8 g' aes' bes' |
+		c''8 bes' c'' bes' r8 bes' c'' d'' |
+		ees''8 des'' ees'' des'' r2 |
+		r4 ges'8 f' f' f' ees' des' |
+		c'8 f' r4 r2 |
+		r4 ges'8 f' f' f' ees' des' |
+		c'8 bes r4 r2 |
+	} \alternative {
+		{
+			r4 f'2-> g'8 r |
+			bes'8 c'' bes' ees'' ~ ees''8 bes' r4 |
+			bes'8 r bes' r bes' aes' g' bes' |
+			r2 r4 d'4-> |
+		}
+		{
+			r4 bes'8 r bes' r bes' r |
+			aes'4 bes'8 r f'4 g'8 r |
+			bes'8 c'' bes' ees'' ~ ees''4 d''8 c'' ~ |
+			c''4 r r2 |
+		}
+	}
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r2 r4 d'4 ( |
+
+	ees'4 ) d'8 ees' f' g' aes' bes' |
+	c''8 d'' ees'' c'' bes' c''4-> d''8 ~ |
+	d''4 ees''8 d'' ees'' d'' c'' bes' |
+	ges'8 aes' g' ees' d' g' r4 |
+	r8 d'' ees'' f'' ees'' c'' g' ees' |
+	f'8 f' f' f' r8 g' aes' bes' |
+	c''8 r \times 2/3 { d''8 ees'' d'' } b'8 c'' d'' f'' |
+	ges''8 f'' f'' d'' ~ d''4 c''8 r |
+	r4 ges'8 f' f' f' ees' des' |
+	c'8 bes r4 r2 |
+	r4 ges'8 f' f' f' ees' des' |
+	c'8 bes r4 r2 |
+	r4 ges'8 f' f' f' ees' des' |
+	c'8 f' r4 r2 |
+	r4 ges'8 f' f' f' ees' des' |
+	c'8 bes r4 r2 |
+}
+{% endif %}

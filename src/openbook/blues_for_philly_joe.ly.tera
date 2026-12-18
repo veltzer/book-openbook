@@ -1,0 +1,86 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Blues For Philly Joe"
+style = "Jazz"
+composer = "Sonny Rollins"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ea3d4126-972f-49ba-ad65-0589c06c9d77"
+location = "rbk2:34"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 41, printed page 34.
+	- form as printed: 12-bar blues in F, repeated.
+	- no tempo is printed on the page.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 5: second eighth of the four-note group (C4) has no clear ledger line in the scan, read as C4 by position.
+	- bar 8: second beat F4-D4 has a curved line underneath, written as a slur; last note read as Bb3 (cautionary flat in bar 9).
+	- bar 12: triplet and following two eighths are on low ledger lines (read as Bb3-A3-Bb3 and G3-C4).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:7 |
+		g2:m7 c2:7 |
+		f1:7 |
+		s1 | \myEndLine
+		bes1:7 |
+		s1 |
+		f1:maj7 |
+		d1:7.9+ | \myEndLine
+		g1:m7 |
+		c1:7 |
+		f1:7 |
+		g2:m7 c2:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+		d'8 c'4 d'8 f'8 d'8 c'8 b8 |
+		bes8 c'8 d'8 f'8 ~ f'4 d'8 c'8 |
+		r4 r8 c'8 f'8 f'8 g'8 f'8 |
+		r4 r8 c'8 f'8 ees'8 c'8 f'8 ~ |
+		f'8 f'4. d'8 c'8 d'8 f'8 |
+		r4 r8 ees'8 ( f'4 ) d'8 f'8 ~ |
+		f'4 \times 2/3 { d'8 f'8 g'8 } d'4 r4 |
+		\times 2/3 { d'16 e'16 d'16 } c'8 f'8 ( d'8 ) f'8 d'8 f'8 bes8 ~ |
+		bes8 a8 g8 a8 bes8 d'8 f'4 ~ |
+		f'8 \times 2/3 { e'16 f'16 e'16 } d'4 d'8 c'8 d'8 f'8 |
+		r4 r8 c'8 f'8 f'8 g'8 d'8 ~ |
+		d'4 \times 2/3 { bes8 a8 bes8 } g8 c'8 r4 |
+	}
+}
+{% endif %}

@@ -1,0 +1,104 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "You Better Leave It Alone"
+style = "Jazz"
+composer = "Clifford Jordan"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "405830a7-11d6-48be-b57b-de77a94cb375"
+location = "rbk2:399"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 406, printed page 399 (cross-checked against real_books_archive.gi/Real Book Vol 2 in Bb.pdf, PDF page 407).
+	- form as printed: 2.5-beat pickup into a repeated 16-bar chorus with 2-bar first and second endings.
+	- no tempo is printed on the page; key signature is two flats (Bb major).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- pickup, bar 8, and bar 16: the figure f''8 g''4 f''8 cis''8 sums to 5/8; in bars 8 and 16 it follows r4 r8 (exact 4/4), and the pickup is written as \partial 8*5. Check if g''4 is intended as g''8 (a 2-beat pickup).
+	- bar 2: beat 3 sixteenths are read as ges'16 g'16 aes'16 f'16 (matching aes'16 a'16 bes'16 g'16 in the Bb Real Book); check accidentals by ear.
+	- bar 12: beat 4 is written as bes'4 (no natural printed in the Bb major key signature), though b'4 (3rd of G+7) may be intended; check by ear.
+	- bar 14: beat 2 is written as d'4 to complete the 4/4 bar (the scan looks like a flag on the second d', which would sum to 7/8); check by ear.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8*5 s8*5 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:13 | s1 | s1 | s1 | \myEndLine
+		ees1:13 | s1 | s1 | ees1:7 | \myEndLine
+		bes1:13 | s1 | aes1:13 | g1:7.5+ | \myEndLine
+		c1:m9 | f1:13 | \myEndLine
+	} \alternative {
+		{
+			bes1:13 | f1:13 | \myEndLineVoltaNotLast
+		}
+		{
+			bes1:7 | s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 100
+	\time 4/4
+	\key bes \major
+
+	\partial 8*5 f''8 g''4( f''8) cis''8 |
+
+	\repeat volta 2 {
+		d''4 d''4 d''2 |
+		r2 ges'16 g'16 aes'16 f'16 d'8 cis'8 |
+		d'4 d'4 bes2 |
+		r2 f''4. fis''8 |
+
+		f''8 g''8( f''2.) ~ |
+		f''4. d''8( bes'4) aes'8 gis'8 |
+		g'8 f'8( d'2.) |
+		r4 r8 f''8 g''4( f''8) cis''8 |
+
+		d''4 d''4 d''2 |
+		\times 2/3 { r4 f'4 g'4 } \times 2/3 { d''4 c''4 d''4 } |
+		c''2. ~ c''8 g'8 |
+		r2 r8 gis'8 bes'4 |
+
+		g'8 d'8 ~ d'4 r2 |
+		r8 d'8 d'4 f'8 g'8 a'8 bes'8 |
+	} \alternative {
+		{
+			d''8 r8 r4 r2 |
+			r4 r8 f''8 g''4( f''8) cis''8 |
+		}
+		{
+			d''8 r8 r4 r2 |
+			r1 |
+		}
+	}
+}
+{% endif %}

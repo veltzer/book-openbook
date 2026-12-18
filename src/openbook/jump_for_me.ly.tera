@@ -1,0 +1,118 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Jump For Me"
+style = "Jazz"
+composer = "Count Basie"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8956dd37-3c51-4cdd-a89f-a30d1e8e4412"
+location = "rbk2:189"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 196, printed page 189.
+	- form as printed: AABA (repeated 8-bar A with first and second endings, 8-bar B written with rhythm slashes, 8-bar final A).
+	- tempo printed as half note = 142.
+	- parenthesized chords (Emi7) in A bar 7 and (D+7) on beat 4 of the first ending are included in ChordsReal.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g2 e2:m7 | a2:m7 d2:7 | g2 e2:m7 | a2:m7 d2:7 | \myEndLine
+		g1:7 | c2 c2:m | g2 e2:m7 |
+	} \alternative {
+		{
+			d2:7 g4 d4:7.5+ | \myEndLineVoltaNotLast
+		}
+		{
+			d2:7 g2 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:m7 | g1:7 | c1 | s1 | \myEndLine
+	e1:m7 | a1:7 | a1:m7 | d1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g2 e2:m7 | a2:m7 d2:7 | g2 e2:m7 | a2:m7 d2:7 | \myEndLine
+	g1:7 | c2 c2:m | g2 e2:m7 | d2:7 g2 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 2 = 142
+	\time 4/4
+	\key g \major
+
+	\partial 8 fis'8 |
+
+	\repeat volta 2 {
+		b'8 d''8 b'8 a'8 g'4 e'8 r8 |
+		g'4 e'8 g'8 ( a'8 ) r8 r8 fis'8 |
+		b'8 d''8 b'8 a'8 g'4 e'8 r8 |
+		g'4 e'8 g'8 ( a'8 ) r8 r8 fis'8 |
+		b'8 d''8 b'8 a'8 g'4 e'8 r8 |
+		g'4 e'8 g'8 ( a'8 ) r8 r8 fis'8 |
+		b'8 d''8 b'8 a'8 g'4 e'8 r8 |
+	} \alternative {
+		{
+			g'4 e'8 g'8 ( a'8 ) r8 r8 fis'8 |
+		}
+		{
+			g'4 e'8 g'8 ( a'8 ) r8 r4 |
+		}
+	}
+
+	\improvisationOn
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 \improvisationOff r8 fis'8 |
+
+	b'8 d''8 b'8 a'8 g'4 e'8 r8 |
+	g'4 e'8 g'8 ( a'8 ) r8 r8 fis'8 |
+	b'8 d''8 b'8 a'8 g'4 e'8 r8 |
+	g'4 e'8 g'8 ( a'8 ) r8 r8 fis'8 |
+	b'8 d''8 b'8 a'8 g'4 e'8 r8 |
+	g'4 e'8 g'8 ( a'8 ) r8 r8 fis'8 |
+	b'8 d''8 b'8 a'8 g'4 e'8 r8 |
+	g'4 e'8 g'8 ( a'8 ) r8 r4 |
+}
+{% endif %}

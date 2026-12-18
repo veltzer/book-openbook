@@ -1,0 +1,181 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Free Cell Block 'F', 'Tis Nazi U.S.A."
+style = "Jazz"
+composer = "Charles Mingus"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8179f1d7-ad2f-4203-995d-b0e316c1911f"
+location = "rbk2:112"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 pages: real_books_archive.gi/realbk2.pdf, PDF pages 119-120, printed pages 112-113 (cross-checked against Real Book Vol 2 in Bb.pdf).
+	- form as printed: 7-bar section A (5/4 and 4/4), 13-bar section B (4/4 and 5/4), 23-bar section C (marked "Latin", then "Swing", then 5/4 and 4/4).
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 6 (Emaj7): the middle notes of the four triplets are cramped in the handwriting; cross-check pitches against Bb scan and recordings.
+	- B bar 1 (Dmaj7): the fifth note of the bar (second triplet) could be D4 or E4.
+	- C bars 1-10 (Latin): the fourth note of each bar has an ink tick on the stem that could be read as a quarter or eighth; transcribed as a quarter note to complete the 4/4 measure.
+	- C bar 13 (Dbmaj7, 5/4): the first note C5 is missing a natural sign in the scan; transcribed as C-natural based on the Bb scan (D5 over Ebmaj7).
+	- C bar 19 (Dbmaj7 Eb9#11): parenthesized flats appear before the first two notes in the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\time 5/4
+	ges1:maj7 s4 |
+	\time 4/4
+	b1:7 |
+	s1 | \myEndLine
+	\time 5/4
+	ges1:maj7 s4 |
+	\time 4/4
+	b1:7 |
+	e1:maj7 |
+	a1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:maj7 |
+	g1:7 |
+	s1 |
+	c1:maj7 | \myEndLine
+	c1:m7 |
+	ees1:maj7.5- |
+	s1 |
+	bes1:maj7 | \myEndLine
+	a1:maj7 |
+	\time 5/4
+	ges1:maj7 s4 |
+	\time 4/4
+	b1:7 |
+	s1 | \myEndLine
+	\time 5/4
+	ges1:maj7 s4 |
+	\time 4/4
+	b1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	e1:maj7 |
+	s1 |
+	e1:m7 |
+	s1 | \myEndLine
+	d1:maj7 |
+	s1 |
+	d1:m7 |
+	s1 | \myEndLine
+	g1:7 |
+	s1 |
+	c1:maj7 |
+	s1 | \myEndLine
+	\time 5/4
+	des1:maj7 s4 |
+	\time 4/4
+	ges1:7 |
+	s1 | \myEndLine
+	\time 5/4
+	des1:maj7 s4 |
+	\time 4/4
+	ges1:7 |
+	ees2:m7.5- aes2:7.5+ | \myEndLine
+	des2:maj7 ees2:9.11+ |
+	ees2:m7 aes2:7 |
+	d2:maj7 e2:maj7 | \myEndLine
+	d2:maj7 des2:maj7 |
+	des1:7.5+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 5/4
+	\key ges \major
+
+	\times 2/3 { f'8 des' ees' } \times 2/3 { ees'8 ces' des' } \times 2/3 { des'8 bes ces' } \times 2/3 { ces'8 aes bes } \times 2/3 { bes8 ges aes } |
+	\time 4/4
+	a8 ees'8~ ees'2. |
+	a8 ees'8~ ees'2. |
+	\time 5/4
+	\times 2/3 { f'8 des' ees' } \times 2/3 { ees'8 ces' des' } \times 2/3 { des'8 bes ces' } \times 2/3 { ces'8 aes bes } \times 2/3 { bes8 ges aes } |
+	\time 4/4
+	a8 ees'8~ ees'2. |
+	\times 2/3 { ees'8 des' des' } \times 2/3 { des'8 bes ces' } \times 2/3 { a8 b ces' } \times 2/3 { a8 ges aes } |
+	g8 des'8~ des'2. |
+
+	\times 2/3 { d'4 c' cis' } \times 2/3 { c'4 e' d' } |
+	\times 2/3 { d'4 c' cis' } \times 2/3 { d'4 c' d' } |
+	\times 2/3 { d'4 c' cis' } \times 2/3 { d'4 c' d' } |
+	\times 2/3 { d'4 c' b } \times 2/3 { c'4 b c' } |
+	\times 2/3 { d'4 c' b } \times 2/3 { a4 b c'8 d' } |
+	g'8 d'' a' f' g' d'' a' f' |
+	g'8 d'' a' f' g' d'' a' f' |
+	g'8 d'' a' f' g' d'' a' f' |
+	g'8 d'' a' f' g' d'' a'4 |
+	\time 5/4
+	\times 2/3 { f'8 des' ees' } \times 2/3 { ees'8 ces' des' } \times 2/3 { des'8 bes ces' } \times 2/3 { ces'8 aes bes } \times 2/3 { bes8 ges aes } |
+	\time 4/4
+	a8 ees'8~ ees'2. |
+	a8 ees'8~ ees'2. |
+	\time 5/4
+	\times 2/3 { f'8 des' ees' } \times 2/3 { ees'8 ces' des' } \times 2/3 { des'8 bes ces' } \times 2/3 { ces'8 aes bes } \times 2/3 { bes8 ges aes } |
+	\time 4/4
+	a8 ees'8~ ees'2. |
+
+	cis'4.^"Latin" d'8~ d'4 e'4 |
+	cis'4. d'8~ d'4 e'4 |
+	cis'4. d'8~ d'4 e'4 |
+	cis'4. d'8~ d'4 e'4 |
+	cis'4. d'8~ d'4 e'4 |
+	cis'4. d'8~ d'4 e'4 |
+	c'4. d'8~ d'4 c'4 |
+	cis'4. d'8~ d'4 d'4 |
+	d'4. e'8~ e'4 d'4 |
+	d'4. e'8~ e'4 d'4 |
+	d'4^"Swing" c'4 b8 a b c' |
+	e'8 f' g' a' aes'2 |
+	\time 5/4
+	\times 2/3 { c''8 aes' bes' } \times 2/3 { bes'8 ges' aes' } \times 2/3 { aes'8 f' ges' } \times 2/3 { ges'8 ees' f' } \times 2/3 { f'8 des' ees' } |
+	\time 4/4
+	e'8 bes'8~ bes'2. |
+	e'8 bes'8~ bes'2. |
+	\time 5/4
+	\times 2/3 { c''8 aes' bes' } \times 2/3 { bes'8 ges' aes' } \times 2/3 { aes'8 f' ges' } \times 2/3 { ges'8 ees' f' } \times 2/3 { f'8 des' ees' } |
+	\time 4/4
+	e'8 bes'8~ bes'2. |
+	\times 2/3 { g'4 f' g' } \times 2/3 { f'4 a' g' } |
+	f'8 g' a' bes' c''4. c''8 |
+	a'8 bes' c'' des'' ees''4 f''4 |
+	e''1( |
+	d''1) |
+	r1 |
+}
+{% endif %}

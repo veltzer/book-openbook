@@ -1,0 +1,101 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Sippin' At Bell's"
+style = "Jazz"
+composer = "Charlie Parker"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a3985f92-112d-4c2c-bdb8-09ff3d60c2b7"
+location = "rbk2:325"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 332, printed page 325 (cross-checked against real_books_archive.gi/Real Book Vol 2 in Bb.pdf, PDF page 331).
+	- form as printed: 12-bar blues in F with 3-eighth-note pickup, repeated, with Coda jump at bar 11 ("D.S. al Coda" printed at bar 12; "Coda - last x" in the Bb scan) leading to the F6 Coda tag.
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 8: transcribed as ees'4 ges'4 r2 matching the Bb scan (f'4 aes'4 r2); the C-concert scan shows a flag-like mark on ees'.
+	- coda: barlines and final fermata duration are regularized to 4/4 (r2 r4 r8 g'8 | a'4-- a'4-- a'8-- a'8 ~ a'4-- | a'8-> ~ a'4.\fermata r2 |); verify phrasing against a recording.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4. s4. |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:maj7 |
+		bes1:7 |
+		f1:maj7 |
+		ges2:m7 ces2:7 | \myEndLine
+		bes1:maj7 |
+		bes2:m7 ees2:7 |
+		a1:m7 |
+		aes1:m7 | \myEndLine
+		g1:m7 |
+		c1:7 |
+		f1 |
+		g2:m7 ges2:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	s1 |
+	f1:6 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 160
+	\time 4/4
+	\key f \major
+
+	\partial 4. f'8 a'8 c''8 |
+
+	\repeat volta 2 {
+		f''8 e''8 d''8 des''8 c''8 a'8 c''8 d''8 |
+		g'8 bes'8 aes'8 bes'8 d''8 ees''8 d''8 f'8 |
+		gis'8 a'8 bes'8 c''8 cis''8 d''8 e''8 f''8 |
+		d''8 bes'8 aes'8 bes'8 ges'8 aes'8 r4 |
+		r16 g'16 bes'16 d''16 f''8 d''8 bes'8 g'8 bes'8 c''8 |
+		aes'8 f'8 d''4 c''4. aes'8 |
+		g'4 r4 r8 c''8 f'8 g'8 |
+		ees'4 ges'4 r2 |
+		c''8 bes'8 c''8 d''8 g'4 a'8 bes'8 |
+		des'8 f'8 g'8 aes'8 ges'8 d'8 f'8 g'8^\markup { To Coda \musicglyph #"scripts.coda" } |
+		a'4 r4 \tuplet 3/2 { f'8 g'8 a'8 } bes'8 aes'8 |
+		g'4 r4 g'8 aes'8 g'8 aes'8 |
+	}
+
+	\textMark \markup { \musicglyph "scripts.coda" }
+	r2 r4 r8 g'8 |
+	a'4-- a'4-- a'8-- a'8 ~ a'4-- |
+	a'8-> ~ a'4.\fermata r2 |
+}
+{% endif %}

@@ -1,0 +1,127 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Plain Jane"
+style = "Jazz"
+composer = "Sonny Rollins"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "25a961b5-fd3e-43a8-9c7c-c05386e13aeb"
+location = "rbk1:app9"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book appendix page: real_books_archive.gi/The Real Book of Jazz Volume I.pdf, PDF page 506, printed appendix page 9.
+	- form as printed: 6-bar A with 2-bar first and second endings, 6-bar B (slash notation, "D.C. al 3rd Ending"), and 4-bar 3rd ending ("End") finishing at Fine.
+	- no tempo is printed on the page; key signature is F major (1 flat).
+	- "%" signs in the chord line are written as held chords (`s1`).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 2: `e''4.` is written without a flat in the scan (possibly `ees''4.` over Abm7); `aes'8 e''4.` rhythm is slightly compressed in the scan.
+	- A bar 3: the rhythm of `r8 g'8 a'8 c''8 r8 g'8 c''4` is missing an eighth rest in the scan as beamed.
+	- A bar 4: the last two eighths (`ees'8 d'8`) are slightly smudged.
+	- A 1st ending bar 2: the last eighth (`d'8` vs `c'8` or `f'8`) is slightly ambiguous.
+	- End (3rd ending) bar 2: `r8 c'8 f'4` has no trailing rest printed in the scan; padded with `r2`.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+		g2:m7 c2:7 |
+		aes2:m7 des2:7 |
+		g2:m7 c2:7 |
+		g2:m7 c2:7 | \myEndLine
+		f2 f2:7 |
+		bes2 b2:dim |
+	} \alternative {
+		{
+			f2 f2:7 |
+			bes2 d2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			c1:m7 |
+			f1:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:m7 |
+	s1 |
+	d1:m7 |
+	g1:7 | \myEndLine
+	g1:m7 |
+	c1:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	f1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key f \major
+	\partial 8 f'8 |
+
+	\repeat volta 2 {
+		d'4 r8 d'8 c'4 r8 f'8 |
+		aes'8 e''4. r8 des''8 g'4 |
+		r8 g'8 a'8 c''8 r8 g'8 c''4 |
+		r8 g'8 a'4 r8 c''8 ees'8 d'8 |
+		c'4 r8 c'8 d'4 r8 c'8 |
+		c'8 f'4. r8 c'8 f'4 |
+	} \alternative {
+		{
+			r1 |
+			r8 c'8 f'4 r8 c'8 f'8 d'8 |
+		}
+		{
+			r1 |
+			r1 |
+		}
+	}
+
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1_\markup { \italic "D.C. al 3rd Ending" } |
+
+	r1 |
+	r8 c'8 f'4 r2 |
+	r1 |
+	c'1\fermata_\markup { \bold\tiny {Fine} } |
+}
+{% endif %}

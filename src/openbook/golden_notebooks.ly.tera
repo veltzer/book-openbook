@@ -1,0 +1,178 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Golden Notebooks"
+style = "Jazz"
+composer = "Gerry Mulligan"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ef9ddacc-093a-45d5-b7dc-6e65a81f525d"
+location = "rbk2:124"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 131, printed page 124.
+	- form as printed: 1-beat pickup into repeated 8-bar A (with 1st/2nd endings), repeated 8-bar B (with 1st/2nd endings), 8-bar C, and 8-bar D.
+	- no tempo is printed on the page.
+	- a segno sign appears at A and a coda sign appears after B bar 6, without explicit D.S. or Coda text/section on the page.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 2 and bar 3: small parenthesized cue notes appear under the beat-1 quarter rests (not included in the main melody).
+	- B bar 1 and B bar 5: the scan writes a solid quarter note for c'' on beat 3 (leaving 3 beats in the bar); transcribed as c''2 ~ to complete the 4/4 measure while preserving the tie.
+	- D bar 5: beat 3.5 note is read as d' (space below first line) before fis' g'.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:maj7 |
+		bes1:maj7 |
+		c1:maj7 |
+		s1 | \myEndLine
+		bes1:maj7 |
+		c1:maj7 |
+		bes1:maj7 |
+		a1 | \myEndLine
+	} \alternative {
+		{
+			g2 a2 | \myEndLineVoltaNotLast
+		}
+		{
+			g2 a2 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		d2:7 g2:7 |
+		c1 |
+		d4:sus4 g4:7 c2 |
+		s1 | \myEndLine
+		d4:7 g4:7 c2 |
+		f2:7 bes2:7 |
+	} \alternative {
+		{
+			ees1:maj7 |
+			d2:m7 g2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			ees1:maj7 |
+			d2:m7 a2:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d1:maj7 |
+	c1:maj7 |
+	d1:maj7 |
+	c1:maj7 | \myEndLine
+	d1:maj7 |
+	c1:maj7 |
+	b1 |
+	a2 b2 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	e4:7 a4:7 d2 |
+	s1 |
+	e4:sus4 a4:7 d2 |
+	s1 | \myEndLine
+	e4:7 a4:7 d2 |
+	g2 c2 |
+	f1:maj7 |
+	d2:m7 g2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 4 g'8 a' |
+
+	\repeat volta 2 {
+		c''4^\markup { \musicglyph #"scripts.segno" } c''8 d'' c''4 c''8 a' |
+		r4 a'8 c'' a'4 a'8 g' |
+		r4 g'8 a' g'8 g' g' g' |
+		r1 |
+		f'4 \times 2/3 { f'8 g' d' } f'8 g' ~ g'4 |
+		r4 g'8 a' g'4 g'8 f' |
+		f'4 f'8 g' ~ g'8 f' d'4 |
+		cis'1 ( |
+	} \alternative {
+		{
+			d'1 ) |
+		}
+		{
+			d'2 r8 g' a' b' |
+		}
+	}
+
+	\repeat volta 2 {
+		d''4. b'8 c''2 ~ |
+		c''2 r8 g' a' b' |
+		g'4. g'8 ( g'4 ) e'4 ~ |
+		e'2 r8 g' a' b' |
+		d''4. b'8 c''2 ~ |
+		c''8 a'4. bes'4 g'4^\markup { \musicglyph #"scripts.coda" } |
+	} \alternative {
+		{
+			g'2 f'8 ees' c' bes |
+			c'4. b8 ~ b8 c' cis' d' |
+		}
+		{
+			g'2 f'8 ees' c' bes |
+			c'4. cis'8 ~ cis'4. d'8 |
+		}
+	}
+
+	fis'4. g'8 a'4 e'8 fis' |
+	e'1 |
+	r4 fis'8 g' a'4 e'8 fis' |
+	e'4 fis'8 g' ~ g'4 fis'8 g' |
+	fis'4. g'8 a'4 e'8 fis' |
+	e'4 fis'8 g' ~ g'4 e'8 fis' |
+	dis'1 ( |
+	e'2 ) r8 b' b' c'' |
+
+	gis'8 a' d'' cis'' ~ cis''8 a' d''4 ~ |
+	d''2 r8 a' a' b' |
+	a'4 a'8 gis' ~ gis'8 fis' a'4 ~ |
+	a'2 r8 a' a' b' |
+	gis'8 a' d'' cis'' a'8 d' fis' g' |
+	d''8 b' g' d' e' g' c'' b' |
+	a'1 ~ |
+	a'1 |
+}
+{% endif %}

@@ -1,0 +1,100 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Whopper"
+style = "Jazz"
+composer = "Pat Metheny"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8db1feb9-18c6-4b52-8a10-8b4332d794a3"
+location = "rbk2:395"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 402, printed page 395 (using Real Book Vol 2 in Bb.pdf, PDF page 403, to verify unclear accidentals and rhythms).
+	- form as printed: 2-bar repeated Intro vamp, 13-bar melody from Segno with D.S. al Fine, and 2-bar repeated Fine vamp. Only the treble melody and chord symbols are transcribed (bass line omitted).
+	- no key signature (accidentals written as printed), 4/4 meter, and editorial tempo.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 2 (Ebmi7 Abmi7): verify exact rhythm and pitches (read as A, Bb, Bb, Ab, rest, Db, Eb, F).
+	- A bar 7 (F#mi7 EMaj7): the scan has seven eighth notes in the bar; check whether the B on beat 2& is a quarter note or tied eighth.
+	- A bar 10 (AMaj7): verify exact rhythm on beats 2-3.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	des1:7sus4 | ees2:m7 aes2:m7 | des1:m7 | bes4:m7 f4:m7 d2:m7 | \myEndLine
+	a1:m | g1:maj7 | fis2:m7 e2:maj7 | s1 | \myEndLine
+	a1:maj7 | b1/a | a1:maj7 | b1/a | \myEndLine
+	a1:m9 | d1:7sus4 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		bes1/c | aes1/bes | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		bes''1 ~ |
+		bes''4 r4 r2 |
+	}
+
+	r2^\markup { \musicglyph #"scripts.segno" } r8 des'8 ees'8 g'8 |
+	a'8 bes'8 ~ bes'8 aes'8 r8 des'8 ees'8 f'8 ~ |
+	f'4 e'2 r16 ees''16 des''16 c''16 |
+	bes'8 c''8 d''8 ees''8 ~ ees''8 f''8 d''8 c''8 |
+	b'8 c''8 d''8 e''8 ~ e''2 ~ |
+	e''8 r8 r8 fis''8 g''8 d''8 b'8 g'8 |
+	fis'8 gis'8 a'8 b'8 ~ b'8 gis'8 fis'8 e'8 |
+	dis'8 e'8 fis'8 gis'8 a'8 b'8 cis''8 d''8 |
+	gis'4 a'8 gis'8 e'8 fis'8 gis'8 a'8 ~ |
+	a'8 gis'8 dis'2. |
+	gis'8 a'8 gis'2 e'8 fis'8 ~ |
+	fis'8 dis'8 e'2 r8 e'16 fis'16 |
+	fis'2.. g'8 |
+	a'4 g'8 fis'8 ~ fis'8 e'8 ~ e'4_\markup { \bold\tiny { D.S. al Fine } } |
+
+	\repeat volta 2 {
+		g''1 ( |
+		f''1 )_\markup { \bold\tiny { Fine } } |
+	}
+}
+{% endif %}

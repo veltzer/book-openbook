@@ -1,0 +1,143 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Watersign"
+style = "Jazz"
+composer = "Jeff Lorber"
+piece = "Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a0f803c7-5711-44da-8ed5-8e0c245ea884"
+location = "rbk2:386-387"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book pages: real_books_archive.gi/realbk2.pdf, PDF pages 393-394, printed pages 386-387 (using Real Book Vol 2 in Bb.pdf, PDF pages 394-395, to verify unclear beams).
+	- form as printed: 4-bar repeated treble intro (top voice of the printed dyads), 6-bar bass/pickup intro, 4-bar repeated F9 funk vamp, 20-bar melody section ending at Fine, followed by the 4-bar F9 vamp and 29-bar solo changes.
+	- key signature of one flat (F) and 4/4 meter.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 1-4: printed as two-note dyads; only the top voice is transcribed.
+	- Intro bars 5-10: printed in bass clef for 5 bars then treble clef pickup; check exact rhythms in bar 5 and bar 10.
+	- Melody section: check 16th-note syncopations and ties in bars 1, 5, 9, 10, 14, 15, 16.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		s1 | s1 | s1 | s1 | \myEndLine
+	}
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:9 | s1 | s1 | s2 ees4:9 e8:9 f8:9 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:9 | s1 | s1 | s1 | \myEndLine
+	f1:9 | s1 | s1 | s1 | \myEndLine
+	aes2:maj7 g2:7.9-.5+ | c1:m7 | bes2:m7 ees2:7 | aes2:maj7 g2:7 | \myEndLine
+	c2:m7 bes4:m7 ees4:7 | aes2:maj7 g2:7.9-.5+ | c2:m7 bes4:m7 ees4:7 | aes2:maj7 g2:7.9-.5+ | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	\repeat volta 2 {
+		f1:9 | s1 | s1 | s1 | \myEndLine
+	}
+	f1:9 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	f1:9 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	aes2:maj7 g2:7.9-.5+ | c2:m7 bes4:m7 ees4:7 | aes2:maj7 g2:7.9-.5+ | c2:m7 bes4:m7 ees4:7 | \myEndLine
+	aes2:maj7 g2:7.9-.5+ | c2:m7 bes4:m7 ees4:7 | aes2:maj7 g2:7.9-.5+ | f1:9 | \myEndLine
+	f1:9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Funk" 4 = 108
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+		c''16 d'' e'' f'' e'' d'' c'' d'' r16 e''16 d''8 e''4 |
+		c''16 d'' e'' f'' e'' d'' c'' d'' r16 g''16 ges''8 \tuplet 3/2 { f''8 e'' d'' } |
+		c''16 d'' e'' f'' e'' d'' c'' d'' r16 e''16 d''8 e''4 |
+		e''8 d'' c'' d'' e''16 c'' cis'' d'' e''4 |
+	}
+	\clef bass
+	f16 f f f r8. f16 ees8 ges16 g r4 |
+	f16 f f f r8. f16 d16 d des c bes,4 |
+	f16 f f f r8. f16 ees8 ges16 g r4 |
+	f16 f f f r8. f16 d16 d des c bes,4 |
+	f16 f f f r8. f16 ees8 ges16 g r4 |
+	\clef treble
+	f16 g a bes c' d' e' f' g' a' bes' c'' c'' c'' d'' c'' |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r2 r4 r8. f''16 ~ |
+	}
+
+	f''16 e'' d''8 r8. c''16 d''8 e''16 d'' ~ d''4 |
+	c''16 d'' e'' d'' c'' d'' c'' r16 r16 a'8. \tuplet 3/2 { g'8 f' d' } |
+	cis'16 d' f' d' ~ d'2. ~ |
+	d'2. r8. e''16 ~ |
+	e''8 f''16 e'' r8. c''16 d''8 e''16 d'' ~ d''4 |
+	f''16 e'' d'' c'' d'' c'' a' r16 r16 c''16 a'8 \tuplet 3/2 { g'8 f' d' } |
+	cis'16 d' f' d' ~ d'2. ~ |
+	d'2 r2 |
+	r4 f'16 g' a' bes' c''8 d'' d'' e'' |
+	\tuplet 3/2 { ees''16 d'' c'' } bes'16 g' ~ g'8 c''8 ~ c''2 |
+	c''2 r8. ges'16 g'8 ees'8 ~ |
+	ees'4 ees'8 d'16 ees' f'4 \tuplet 3/2 { r8 d'8 e'8 } |
+	f'16 g' bes'8 c''2. |
+	r4 f'16 g' a'8 bes'8 c''8 c''8 d''8 |
+	\tuplet 3/2 { ees''16 d'' c'' } bes'16 g' c''2 g'16 f' ees'8 |
+	d'4 ees'16 f' g'8 ~ g'16 ees' f'8 ~ f'8 g'16 a' |
+	f'1 ~ |
+	f'1 |
+	r1 |
+	f16 g a bes c' d' e' f' g' a' bes' c'' d'' e'' f''8_\markup{ \bold\tiny {Fine} } |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r1 |
+}
+{% endif %}

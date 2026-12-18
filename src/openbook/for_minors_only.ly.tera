@@ -1,0 +1,111 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "For Minors Only"
+style = "Jazz"
+composer = "Jimmy Heath"
+piece = "Med. Up"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "235b6a3e-e446-4e9d-b27e-12f235ba34eb"
+location = "rbk2:108"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 115, printed page 108 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 114).
+	- form as printed: repeated 16-bar chorus with 4-bar 1st and 2nd endings (double bar at bar 9).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 1 and 5: the scan writes eighth-quarter-eighth-quarter-eighth (3.5 beats); the fifth note is written as a quarter note to fill 4/4.
+	- bar 12: the first note has a natural sign in the C scan (f'8 or e'8) where the Bb scan has G#4 (F#4 concert); written as f'8.
+	- 2nd ending bar 2: the scan writes an eighth tied from bar 1 plus half note plus two eighths (3.5 beats); the first note is written as a quarter note to fill 4/4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c2:m g2:7.9-/d |
+		c2:m g2:7.9- |
+		c1:m |
+		c2:m c2:7.5+ | \myEndLine
+		f2:m c2:7.9-/g |
+		f2:m c2:7.9- |
+		f1:m |
+		s1 | \myEndLine
+		d2:m7 g2:7 |
+		ees2:m7 aes2:7 |
+		d1:m7 |
+		g1:7 | \myEndLine
+	} \alternative {
+		{
+			c2:m7 a2:m7.5- |
+			aes2:7 g2:7.5+ |
+			c1:m7 |
+			g1:7.5+ | \myEndLineVoltaNotLast
+		}
+		{
+			c1:m7 |
+			aes2:7 g2:7 |
+			c1:m7 |
+			d2:m7.5- g2:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Up" 4 = 160
+	\time 4/4
+	\key c \minor
+
+	\repeat volta 2 {
+		c''8 g'4 c''8 g'4 c''4 ~ |
+		c''4 f''8 g'8 r2 |
+		c''4 c''4 c''8 b'8 c''8 c''8 |
+		r8 g'8 fis'8 g'8 r4 r8 f'8 |
+		f''8 c''4 f''8 c''4 f''4 |
+		aes''4 c'''8 aes''8 r2 |
+		g''4-. g''4-. \tuplet 3/2 { g''8 aes''8 g''8 } f''8 g''8 |
+		aes''8 g'8 gis'8 a'8 r2 |
+		bes'8 c''8 d''8 b'8 g'8 aes''4.-> ~ |
+		aes''4. ges''8 r8 f''8 e''8 f''8 |
+		r8 f''4 b'8 a'8 g'8 f'8 g'8 |
+		f'8 a'8 g'8 d'8 r8 c''4. |
+	} \alternative {
+		{
+			c''4 r4 g'8 f'8 ees'8 d'8 |
+			ees'8 f'8 g'8 aes'8 r8 ges'8 r8 fis'8 |
+			g'1 |
+			r2 r4 r8 g'8 |
+		}
+		{
+			c''4 r4 r8 g'8 c''8 ees''8 ~ |
+			ees''4 d''2 c''8 d''8 |
+			c''8 d''8 c''2. |
+			r1 |
+		}
+	}
+}
+{% endif %}

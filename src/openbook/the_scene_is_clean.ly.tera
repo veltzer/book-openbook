@@ -1,0 +1,124 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Scene Is Clean"
+style = "Jazz"
+composer = "Tadd Dameron"
+piece = "Latin / Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "646de84b-8888-4074-b85c-a50be5ad8c39"
+location = "rbk2:411"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 418, printed page 411.
+	- form as printed: 4-bar repeated Latin intro, 8-bar Swing A section with 1st ending into 4-bar B section (repeating back to A), and 8-bar 2nd ending / coda.
+	- no tempo is printed on the page ("Latin" / "Swing"); tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bar 4: the "2nd x" parenthesized F#4 on beat 4 is written as F#4 dotted quarter.
+	- A bar 4: the final rest is read as a quarter rest after G4-Ab4-G4.
+	- A 1st ending bar 4 (C7#5): the half note Ab4 followed by two quarter-rest-like marks and A4 is written as Ab2 r4 A4.
+	- A 2nd ending bar 1 (Bbm7): the parenthesized Db5 cue before the barline is omitted.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		des1:7 | s1 | s1 | s1 |
+	} \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c2:m7 f2:7.9- | bes2:m7 ees2:7 | aes2:m7 des2:7 | g2:m7.5- c2:7 | \myEndLine
+		bes2:m7 ees2:7 | c2:m7 f2:7.9- | bes2:m7 ees2:7 | c2:m7 f2:7.9- | \myEndLine
+	} \alternative {
+		{
+			bes1:m7 | des2:m7 ges2:7 | g1:m7 | c1:7.5+ | \myEndLineVoltaNotLast
+			f1:maj7 | c2:m7 f2:7 | bes2:maj7 ees2:maj7 | d2:m7.5- g2:7.9- | \myEndLineVoltaNotLast
+		}
+		{
+			bes1:m7 | des2:m7 ges2:7 | c1:m7 | f1:7.9- | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	bes1:m7 | ees1:7 | aes2:6 des2:maj7 | d2:m7.5- g2:7.9- | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Latin" 4 = 160
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		r8 c''8 r8 des''8 r8 bes'8 r8 des''8 |
+		d''4 e''8 aes'8 ~ aes'8 bes'8 aes'4 |
+		r8 b'8 r8 aes'8 des''8 bes'8 c''8 bes'8 |
+		d''4 aes'16 g'16 f'16 ees'16 des'8 fis'4. |
+	}
+
+	\repeat volta 2 {
+		c''4^\markup { "(SWING)" } d''8 ees''8 r8 des''4. |
+		c''4 d''8 ees''8 r8 des''4. |
+		bes'4 des''8 c''8 r8 bes'8 aes'8 g'8 ~ |
+		g'4 aes'4 g'4 r4 |
+
+		f'4 g'8 aes'8 g'4 f'8 g'8 |
+		f'4 g'8 aes'8 ges'4 r8 f'8 |
+		ees'8 f'8 g'8 aes'8 bes'8 c''8 d''8 dis''8 |
+		ees''4 \times 2/3 { f''8 ees''8 d''8 } des''4. c''8 |
+	} \alternative {
+		{
+			des''8 c''8 c''8 c''8 c''8 des''8 c''8 bes'8 |
+			des''8 c''8 c''8 c''8 c''8 des''8 c''8 bes'8 |
+			\times 2/3 { c''4 c''4 c''4 } \times 2/3 { c''4 bes'4 a'4 } |
+			aes'2 r4 a'4 |
+
+			a'4. bes'8 a'8 g'8 aes'8 a'8 |
+			c''4 d''8 ees''8 r8 c''8 bes'8 a'8 |
+			g'2 r8 fis'8 g'8 a'8 |
+			\times 2/3 { bes'8 c''8 bes'8 } a'8 r8 gis'2 |
+		}
+		{
+			bes'8 bes'8 bes'8 bes'8 bes'8 des''8 ees''8 des''8 |
+			d''4 d''4 des''4 c''4 |
+			e''8 g'8 g'8 g'8 aes'8 bes'8 c''8 d''8 |
+			ees''2. e''4 |
+		}
+	}
+
+	d''4 ees''8 d''8 c''4 bes'8 c''8 |
+	c''4 des''8 c''8 bes'8 ees'8 f'8 ges'8 ( |
+	f'1 ) |
+	r8 g'8 aes'8 g'8 d''4 ees''8 des''8 |
+}
+{% endif %}

@@ -1,0 +1,139 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Lady's Blues"
+style = "Jazz"
+composer = "Rahsaan Roland Kirk"
+piece = "Med. Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1772b713-53bb-40d2-92cd-3a225a2165ef"
+location = "rbk2:201"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 208, printed page 201.
+	- form as printed: 32-bar AABA with repeated A (1st and 2nd endings), 8-bar B, and 8-bar final A, plus a triplet pickup.
+	- piece tempo marking "(MED. BALLAD)" is printed at the top left; numeric BPM is an editorial practice suggestion.
+	- composer is printed as "R. KIRK" at the top right and "RAHSAAN ROLAND KIRK - \"LEFT & RIGHT\"" at the bottom.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- 2nd ending bar 2: chord rhythm for `F / Bø7 E7(b9)` is written as `f2 b4:m7.5- e4:7.9-`.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:maj7 |
+		c2:m7 f2:7 |
+		bes1:maj7 |
+		bes2:m7 ees2:7 | \myEndLine
+		a2:m7 d2:7 |
+		g2:m7 c2:7 |
+	} \alternative {
+		{
+			a2:m7 d2:7 |
+			g2:m7 c2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			f2 bes2:m7 |
+			f2 b4:m7.5- e4:7.9- | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a2:7 bes2:7 |
+	a1:7 |
+	d2:7 ees2:7 |
+	d1:7 | \myEndLine
+	g2:7 aes2:7 |
+	g1:7 |
+	c2:7 des2:7 |
+	g2:m7 c2:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f1:maj7 |
+	c2:m7 f2:7 |
+	bes1:maj7 |
+	bes2:m7 ees2:7 | \myEndLine
+	a2:m7 d2:7 |
+	g2:m7 c2:7 |
+	a2:m7 d2:7 |
+	g2:m7 c2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Ballad" 4 = 72
+	\time 4/4
+	\key f \major
+
+	\partial 4 \times 2/3 { r8 gis'8 a'8 }( |
+
+	\repeat volta 2 {
+		c''8 a') \times 2/3 { g'8 gis' a' } c''8 a' \times 2/3 { g'8 gis' a' } |
+		g'8 a' ~ a'2 \times 2/3 { r8 cis''8 d''8 } |
+		f''8 d'' \times 2/3 { c''8 cis'' d'' } f''8 d'' \times 2/3 { c''8 cis'' d'' } |
+		\times 2/3 { ees''8 f'' g'' ~ } g''2 r8 f''( |
+		a''8) a'' a'' c''' a'' f''4 d''8 |
+		g''8 g'' g'' a'' g'' e'' g'' c'' ~ |
+	} \alternative {
+		{
+			c''1 |
+			R1 |
+		}
+		{
+			c''1 |
+			R1 |
+		}
+	}
+
+	% B
+	e''8 a'4 e''8 f''4 d''8 f'' |
+	e''4 r r2 |
+	a'8 d'4 a'8 bes'4 g'8 bes' |
+	a'4 r r2 |
+	d'8 d' d' d' ees' ees' ees' ees' |
+	d'4 r r r8 d' |
+	g'8 g' g' g' aes' aes' g' f'( |
+	f'2.) \times 2/3 { r8 gis'8 a'8 }( |
+
+	% A3
+	c''8 a') \times 2/3 { g'8 gis' a' } c''8 a' \times 2/3 { g'8 gis' a' } |
+	g'8 a' ~ a'2 \times 2/3 { r8 cis''8 d''8 } |
+	f''8 d'' \times 2/3 { c''8 cis'' d'' } f''8 d'' \times 2/3 { c''8 cis'' d'' } |
+	\times 2/3 { ees''8 f'' g'' ~ } g''2 r8 f''( |
+	a''8) a'' a'' c''' a'' f''4 d''8 |
+	g''8 g'' g'' a'' g'' e'' g'' c'' ~ |
+	c''1 |
+	R1 |
+}
+{% endif %}

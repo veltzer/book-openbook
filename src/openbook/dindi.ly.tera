@@ -1,0 +1,132 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Dindi"
+style = "Jazz"
+composer = "Antonio Carlos Jobim"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "75cf42ed-94f4-4825-85f2-75f7d7ebe7a5"
+location = "rbk2:75"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 82, printed page 75.
+	- form as printed: 8-bar repeated A with first/second endings, 8-bar B, 8-bar A' (AABA' = 32 bars).
+	- no tempo is printed on the page; 4/4 meter and 3-flat key signature are printed.
+	- bar 24: parenthesized "(Bbmi7)" turnaround chord is included.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 2: cautionary "(b)" before the last eighth note is read as Ab4.
+	- bar 14: the quarter-note triplet after E4 is read as E4, Db4, E4 (first and third notes on E4).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees1:maj7 |
+		des1:maj7 |
+		ees1:maj7 |
+		bes2:m7 ees2:7 | \myEndLine
+		aes1:maj7 |
+		des1:9.11+ |
+		ees1:maj7 |
+	} \alternative {
+		{
+			bes1:m7 | \myEndLineVoltaNotLast
+		}
+		{
+			a2:m7.5- d2:7.5+.9- | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:m7 |
+	ees2:m7 aes2:7 |
+	g2:m aes2:7 |
+	g2:m7 c2:7.9- | \myEndLine
+	f1:m |
+	des2:m7 ges2:7 |
+	f2:m ges2:7 |
+	f2:m7 bes2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	ees1:maj7 |
+	des1:maj7 |
+	ees1:maj7 |
+	bes2:m7 ees2:7 | \myEndLine
+	aes1:maj7 |
+	des1:9.11+ |
+	ees1:maj7 |
+	bes1:m7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	\repeat volta 2 {
+		bes'2. g'8 f'8 ~ |
+		f'2. g'8 aes'8 |
+		bes'8 bes'4 bes'8 \times 2/3 { bes'4 c''4 bes'4 } |
+		des''4 c''8 bes'8 g'8 aes'4 g'8 |
+		g'8 f'4 g'8 f'2 |
+		g'8 f'4 g'8 f'2 |
+		g'8 f'4 g'8 f'2 |
+	} \alternative {
+		{
+			r1 |
+		}
+		{
+			r1 |
+		}
+	}
+
+	r4 r8 c''8 d''8 c''8 b'8 c''8 |
+	ges'2 ~ ges'8 f'4 ees'8 |
+	g'2 ~ g'8 f'4 fis'8 |
+	g'1 |
+	r4 r8 f'8 g'8 aes'8 g'8 f'8 |
+	e'2 ~ \times 2/3 { e'4 des'4 e'4 } |
+	f'2 ~ \times 2/3 { f'4 ees'4 e'4 } |
+	f'2 ~ \times 2/3 { f'4 g'4 aes'4 } |
+
+	bes'2. g'8 f'8 ~ |
+	f'2. g'8 aes'8 |
+	bes'8 bes'4 bes'8 \times 2/3 { bes'4 c''4 bes'4 } |
+	des''4 c''8 bes'8 g'8 aes'4 g'8 |
+	g'8 f'4 g'8 f'2 |
+	g'8 f'4 g'8 f'2 |
+	g'8 f'4 g'8 f'2 ~ |
+	f'1 |
+}
+{% endif %}

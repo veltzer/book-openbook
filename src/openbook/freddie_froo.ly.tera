@@ -1,0 +1,135 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Freddie Froo"
+style = "Jazz"
+composer = "Pepper Adams"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "6066341d-6a90-487d-bc2c-37db56cc6836"
+location = "rbk2:111"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 118, printed page 111.
+	- form as printed: AABA (32 bars): repeated 8-bar A with 2-bar 1st and 2nd endings, 8-bar B, and final 8-bar A (marked as C).
+	- no tempo is printed on the page.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 4 and C bar 4 (Cmi7 F7): beat 3 is written as c'4 (quarter) so the bar sums to 4/4.
+	- A 1st ending bar 1: the tied a' on beats 3-4 is written as a'2 to fill 4/4.
+	- B bars 1, 5, 6: beat durations adjusted slightly (g'4 in B1, b'4. in B5, d''4 in B6) to fill 4/4 where the scan's beams/dots are ambiguous.
+	- C bar 6 (Ebmaj7): beat 1-2 is written as d''4 \tuplet 3/2 { ees''8 d''8 c''8 } to fill 4/4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d2:m7 g2:7.9- |
+		fis2:7.9- f2:7.9- |
+		d2:m7 g2:7.9- |
+		c2:m7 f2:7 | \myEndLine
+		f2:m7 bes2:7.9- |
+		ees2:maj7 ees4:m7 aes4:7 |
+	} \alternative {
+		{
+			aes2:7.9- g2:7.9- |
+			fis2:7.9- f2:7.9- | \myEndLineVoltaNotLast
+		}
+		{
+			bes2:maj7 c2:m7 |
+			f2:7.9- b4:maj7 bes4:maj7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a1:m7 |
+	d1:7.9- |
+	bes1:m7 |
+	ees1:7 | \myEndLine
+	b1:m7 |
+	e1:7 |
+	c2:m7 f2:7 |
+	fis2:m7 b2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d2:m7 g2:7.9- |
+	fis2:7.9- f2:7.9- |
+	d2:m7 g2:7.9- |
+	c2:m7 f2:7 | \myEndLine
+	f2:m7 bes2:7.9- |
+	ees2:maj7 ees4:m7 aes4:7 |
+	bes2:maj7 c2:m7 |
+	f2:7.9- b2:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 140
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+		f'4. d''8 r4 r8 d''8 |
+		f'2 r4 r8 c''8 |
+		f'4 r4 aes'8 ges'8 g'8 a'8 |
+		b'4 c''8 f'8 c'4 ges'8 aes'8 |
+		f'8 ges'8 a'8 bes'8 b'4 c''4 |
+		d''8 ees''8 d''8 c''8 bes'8 ges'8 f'8 ees'8 |
+	} \alternative {
+		{
+			e'4 r8 a'8 ~ a'2 |
+			r8 fis'8 g'8 a'8 ~ a'8 g'8 f'8 d'8 |
+		}
+		{
+			e'4 r8 f'8 ~ f'4 \tuplet 3/2 { g'8 a'8 bes'8 } |
+			a'4-> b'4-> r2 |
+		}
+	}
+
+	r8 e'8 g'4 r8 a'8 c''8 bes'8 ~ |
+	bes'8 des''4 c''8 r8 c''8 r8 c''8 |
+	r8 f'8 aes'8 bes'8 des'8 ees'4. ~ |
+	ees'4 des'8 ees'8 f'8 g'8 aes'8 bes'8 |
+	b'4. r8 a'8 r8 b'8 d''8 ~ |
+	d''8 cis''8 c''8 d''2 ees''8 ~ |
+	ees''8 fis'8 g'8 a'8 bes'8 r8 r8 g'8 |
+	fis'8 r8 g'8 r8 a'8 b'8 g'8 a'8 |
+
+	f'4. d''8 r4 r8 d''8 |
+	f'2 r4 r8 c''8 |
+	f'4 r4 aes'8 ges'8 g'8 a'8 |
+	b'4 c''8 f'8 c'4 ges'8 aes'8 |
+	f'8 ges'8 a'8 bes'8 b'4 c''4 |
+	d''4 \tuplet 3/2 { ees''8 d''8 c''8 } bes'8 ges'8 f'8 ees'8 |
+	e'4 r8 f'8 ~ f'4 \tuplet 3/2 { g'8 a'8 bes'8 } |
+	a'4-> b'4-> r2 |
+}
+{% endif %}

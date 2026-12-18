@@ -1,0 +1,98 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Out Back Of The Barn"
+style = "Jazz"
+composer = "Gerry Mulligan"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f3728ec0-6144-4f8d-a939-4d6810774a87"
+location = "rbk2:280"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol. 2 page: real_books_archive.gi/realbk2.pdf, PDF page 287, printed page 280, cross-checked against real_books_archive.gi/Real Book Vol 2 in Bb.pdf (PDF page 286).
+	- form as printed: 18-bar tune in C with an eighth-note pickup.
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	- bottom annotation on scan: Gerry Mulligan - "Idol Gossip".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 7, 15, and 17: the scan prints an eighth rest followed by four ghosted (X-head) eighth notes (F# G A Bb) before two beats of melody (B A G E in bars 7 and 15; B A and triplet D E C in bar 17), which totals 4.5 beats; transcribed the first two ghosted notes as sixteenths (F#16 G16) so each bar sums to 4/4.
+	- bar 18: G7 is in parentheses on the scan, transcribed without parentheses.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	c1:7 |
+	f1:7 |
+	d2:7 g2:7 |
+	c4:7 fis4:dim g2:7 | \myEndLine
+	c1:7 |
+	f1:7 |
+	d1:7 |
+	g1:7 | \myEndLine
+	c1:7 |
+	s1 |
+	f1:7 |
+	aes1:7 | \myEndLine
+	c1:7 |
+	e2:m7.5- a2:7 |
+	d2:7 g2:7 |
+	c4:7 bes4:7 a2:7 | \myEndLine
+	d2:7 g2:7 |
+	c2:7 g2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 8 e'8 |
+
+	c'8 ( d'8 ) \times 2/3 { e'8 g'8 c'8 } d'4 r8 c'8 |
+	d'8 a'8 ( \times 2/3 { b'8 ) a'8 g'8 } c''4 r4 |
+	a'8 b'8 c''8 d''8 g'8 a'8 b'8 g'8 |
+	c'4 r4 r4 r8 c'8 |
+	c'8 ( d'8 ) \times 2/3 { e'8 g'8 c'8 } d'4 r8 c'8 |
+	d'8 a'8 ( \times 2/3 { b'8 ) a'8 g'8 } c''4 r4 |
+	r8 \xNotesOn fis'16 g'16 a'8 bes'8 \xNotesOff b'8 a'8 g'8 e'8 |
+	g'2. \times 2/3 { d'8 e'8 g'8 } |
+	a'4-> a'4-> a'4-> \times 2/3 { d'8 e'8 g'8 } |
+	a'4-> a'4-> a'4-> bes'16 a'16 g'16 e'16 |
+	a'4-> a'4-> a'4-> \times 2/3 { d'8 e'8 g'8 } |
+	c''8 f''4. ~ f''4 \times 2/3 { r8 c'8 d'8 } |
+	c'8 ( d'8 ) \times 2/3 { e'8 g'8 c'8 } d'4 r8 c'8 |
+	c'8 ( d'8 ) \times 2/3 { e'8 g'8 c'8 } d'4 e'4 |
+	r8 \xNotesOn fis'16 g'16 a'8 bes'8 \xNotesOff b'8 a'8 g'8 e'8 |
+	c'1 |
+	r8 \xNotesOn fis'16 g'16 a'8 bes'8 \xNotesOff b'8 a'8 \times 2/3 { d'8 e'8 c''8 ~ } |
+	c''2. r4 |
+}
+{% endif %}

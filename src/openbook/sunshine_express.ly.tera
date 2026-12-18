@@ -1,0 +1,195 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Sunshine Express"
+style = "Jazz"
+composer = "Bud Shank"
+piece = "Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a00a3f7a-f0a9-476d-9d59-e23ab82b8499"
+location = "rbk2:351"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 358, printed page 351 (checked against Real Book Vol 2 in Bb.pdf, PDF page 357).
+	- form as printed: repeated 4-bar Intro (Segno, slashes written as rests), 8-bar A section (two-note dyads), 4-bar repeated B section (4x's), 17-bar C section (9 bars melody with trill, 8 bars C7#9 with To Coda), D section (4-bar Vamp + 4-bar dyad riff), 2-bar repeated Instr (Solos, After solos D.S. al Coda), and 1-bar End (Coda).
+	- "(Samba)" is printed at top left; no metronome marking is given.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- C bars 10, 12, 14 (C7#9): the scan draws 16th-note double beams on some figures; written as 8th-note syncopations (d'8 ees'8 r8 c'8 d'8 bes8 r8 c'8) to complete 4/4.
+	- C bar 11 has parenthesized cue chords (Bb7#9 B7#9) and cue notes on beats 3-4; omitted in chords/voice here.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		f1:7 |
+		ees1:7 |
+		f1:7 |
+		ees1:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f1:7 |
+	ees1:7 |
+	f1:7 |
+	ees1:7 | \myEndLine
+	f1:7 |
+	ees1:7 |
+	f1:7 |
+	ees1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f1:7 |
+		ees1:7 |
+		f1:7 |
+		ees1:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f1:7 |
+	ees1:7 |
+	f1:7 |
+	ees1:7 | \myEndLine
+	f1:7 |
+	ees1:7 |
+	f1:7 |
+	ees1:7 |
+	s1 | \myEndLine
+	c1:7.9+ |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	c1:7.9+ |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		f1:7 |
+		ees1:7 |
+		f1:7 |
+		ees1:7 | \myEndLine
+	}
+	\repeat volta 2 {
+		f1:7 |
+		ees1:7 |
+		f1:7 |
+		ees1:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	\repeat volta 2 {
+		f1:7 |
+		ees1:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	c1:7.9+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+		R1^\markup { \musicglyph #"scripts.segno" } |
+		R1 |
+		R1 |
+		R1 |
+	}
+
+	<f' a'>8 <f' a'>16 <g' bes'>16 <g' bes'>16 <a' c''>8 <a' c''>16 ~ <a' c''>16 <a' c''>16 <bes' d''>8 <c'' ees''>16 <c'' ees''>8. |
+	<f' a'>8 <f' a'>16 <g' bes'>16 <g' bes'>16 <a' c''>8 <a' c''>16 ~ <a' c''>16 <a' c''>16 <bes' d''>8 <c'' ees''>16 <c'' ees''>8. |
+	<f' a'>8 <f' a'>16 <g' bes'>16 <g' bes'>16 <a' c''>8 <a' c''>16 ~ <a' c''>16 <a' c''>16 <bes' d''>8 <c'' ees''>16 <c'' ees''>8 <bes' d''>16 ~ |
+	<bes' d''>1 ~ |
+	<bes' d''>1 |
+	R1 |
+	R1 |
+	R1 |
+
+	\repeat volta 2 {
+		R1^\markup { \bold\tiny {4 x's} } |
+		R1 |
+		R1 |
+		R1 |
+	}
+
+	c'8 f'8 ~ f'2. |
+	c'8 g'8 ~ g'2. |
+	c'8 c''8 ~ c''2 bes'4 |
+	a'1 |
+	c'8 f'8 ~ f'2. |
+	c'8 g'8 ~ g'2. |
+	c'8 bes'8 ~ bes'2 d''4 |
+	a'1 ~ |
+	a'1\trill |
+	d'8 ees'8 r8 c'8 d'8 bes8 r8 c'8 |
+	g8 aes8 g8 aes8 g4. f8 |
+	d'8 ees'8 r8 c'8 d'8 bes8 r8 c'8 |
+	g8 aes8 g8 aes8 g4. f8 |
+	d'8 ees'8 r8 c'8 d'8 bes8 r8 c'8 |
+	g8^\markup { To Coda \musicglyph #"scripts.coda" } aes8 g8 aes8 g2 ~ |
+	g1\trill ~ |
+	g1 |
+
+	\repeat volta 2 {
+		R1^\markup { \bold\tiny {Vamp} } |
+		R1 |
+		R1 |
+		R1 |
+	}
+	\repeat volta 2 {
+		<f' a'>8 <f' a'>16 <g' bes'>16 <g' bes'>16 <a' c''>8 <a' c''>16 ~ <a' c''>16 <a' c''>16 <bes' d''>8 <c'' ees''>16 <c'' ees''>8 <bes' d''>16 ~ |
+		<bes' d''>1 |
+		<f' a'>8 <f' a'>16 <g' bes'>16 <g' bes'>16 <a' c''>8 <a' c''>16 ~ <a' c''>16 <a' c''>16 <bes' d''>8 <c'' ees''>16 <c'' ees''>8 <bes' d''>16 ~ |
+		<bes' d''>1 |
+	}
+
+	\repeat volta 2 {
+		R1^\markup { \bold\tiny {Solos} } |
+		R1^\markup { \italic { After solos D.S. al Coda } } |
+	}
+
+	g8^\markup { \musicglyph #"scripts.coda" Coda } aes8 g8 bes8\marcato r2 |
+}
+{% endif %}

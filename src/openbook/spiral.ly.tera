@@ -1,0 +1,174 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Spiral"
+style = "Jazz"
+composer = "John Coltrane"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e750ff54-00d8-45f3-8637-2b702f05830c"
+location = "rbk2:338"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 345, printed page 338 (checked against Real Book Vol 2 in Bb.pdf, PDF page 344).
+	- form as printed: repeated 12-bar A section (with 1st and 2nd endings), 8-bar B section (4 bars melody, 4 bars "Improvise" slashes written as rests in voice), 12-bar C section (A' with "1st time" bar), and 11-bar End ("For ending" tag ending with a fermata).
+	- no tempo is printed on the page; cut time (2/2) with "(Swing)" marked at bar 7.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 3 (FMaj/D) and bar 5 (EbMaj/D): the C scan omits the flat on B in the 16th-note pickup; Bb is used here based on the C' section and the Bb book.
+	- B bar 1 (G7#11): verify the triplet rhythm and tie on g4 b2 b4 a2.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1:maj7/d |
+		fis1/d |
+		f1/d |
+		e1/d | \myEndLine
+		ees1/d |
+		d1 |
+		ees1:maj7 |
+		fis1:7 | \myEndLine
+		b1:m |
+		cis2:m7.5- fis2:7 |
+		b1:m |
+	} \alternative {
+		{
+			e2:m7 a2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			e2:m7 a2:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:7.11+ |
+	s1 |
+	b1:m |
+	s1 | \myEndLine
+	e1:m7 |
+	a1:7 |
+	d2 e2:m7 |
+	f2 a2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1:maj7/d |
+	fis1/d |
+	f1/d |
+	e1/d | \myEndLine
+	ees1/d |
+	d1 |
+	ees1:maj7 |
+	fis1:7 | \myEndLine
+	b1:m |
+	cis2:m7.5- fis2:7 |
+	b1:m |
+	e2:m7 a2:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	gis2:m7.5- fis2:7 |
+	b1:m |
+	cis2:m7.5- fis2:7 |
+	b1:m | \myEndLine
+	fis1:7 |
+	b1:m |
+	cis2:m7.5- fis2:7 |
+	b1:m | \myEndLine
+	cis2:m7.5- fis2:m7 |
+	b1:m |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 2 = 100
+	\time 2/2
+	\key b \minor
+
+	\repeat volta 2 {
+		d''2. ~ d''8 c''16 b'16 |
+		ais'2. ~ ais'8 b'16 cis''16 |
+		a'2. ~ a'8 bes'16 c''16 |
+		gis'2. ~ gis'8 a'16 b'16 |
+		g'2. ~ g'8 aes'16 bes'16 |
+		fis'2 a'2 |
+		g'1 |
+		r4 \times 2/3 { cis'4 d'4 e'4 } b4 |
+		d'4. e'8 d'4 fis4 ~ |
+		\times 2/3 { fis4 b4 cis'4 } d'4 e'4 |
+		d'4. e'8 d'4 fis4 |
+	} \alternative {
+		{
+			R1 |
+		}
+		{
+			r2 \times 2/3 { r4 b4 e'4 } |
+		}
+	}
+
+	\times 2/3 { g'4 b'2 } \times 2/3 { a'4 g'2 } |
+	f'4. g'8 a'8 b'8 r8 g'8 |
+	d'2 \times 2/3 { e'4 fis'4 gis'4 } |
+	d''4. cis''8 b'4 a'4 |
+	R1^\markup{ \bold\tiny {Improvise} } |
+	R1 |
+	R1 |
+	R1 |
+
+	d''2. ~ d''8 c''16 b'16 |
+	ais'2. ~ ais'8 b'16 cis''16 |
+	a'2. ~ a'8 bes'16 c''16 |
+	gis'2. ~ gis'8 a'16 b'16 |
+	g'2. ~ g'8 aes'16 bes'16 |
+	fis'2 a'2 |
+	g'1 |
+	r4 \times 2/3 { cis'4 d'4 e'4 } b4 |
+	d'4. e'8 d'4 fis4 ~ |
+	\times 2/3 { fis4 b4 cis'4 } d'4 e'4 |
+	d'4. e'8 d'4 fis4 |
+	R1^\markup{ \bold\tiny {1st time} } |
+
+	r4^\markup{ \bold\tiny {For ending} } \times 2/3 { cis'4 d'4 e'4 } b4 |
+	d'4. e'8 d'4 fis4 ~ |
+	\times 2/3 { fis4 b4 cis'4 } d'4 e'4 |
+	d'4. e'8 d'4 fis4 |
+	\times 2/3 { r4 cis'4 d'4 } d''4 cis''4 |
+	b'1 |
+	a'2 g'4 fis'4 |
+	e'2 b2 ~ |
+	b2 a2 |
+	g1 ~ |
+	g1\fermata |
+}
+{% endif %}

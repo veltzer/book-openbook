@@ -1,0 +1,134 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Mrs. Miniver"
+style = "Jazz"
+composer = "Dexter Gordon"
+piece = "Med. Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5b3ca3ac-51da-404a-94d1-cc1389105719"
+location = "rbk2:256"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 263, printed page 256 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 262).
+	- form: 32-bar AABA (repeated 8-bar A with 2-bar first and second endings, 8-bar B, 8-bar final A).
+	- tempo is an editorial practice suggestion for the printed "(Med. Swing)".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 1-3 and C bars 1-3: beats 3-4 are written with two eighth rests before the pickup eighth note; transcribed as quarter rest + eighth rest (r4 r8) to fill 4/4.
+	- B bar 4: the tied A natural on beat 3 is written with an open notehead in the scan; transcribed as a quarter note (a'4) to fill 4/4.
+	- B bar 6: the pickup eighth note before B bar 7 has a flat sign on E (courtesy flat, ees''8).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes2:m7 ees2:7 |
+		bes2:m7 ees2:7 |
+		aes2:m7 des2:7 |
+		aes2:m7 des2:7 | \myEndLine
+		f2:m7 bes2:7 |
+		f2:m7 bes2:7 |
+	} \alternative {
+		{
+			ees1:maj7 |
+			f4:m7 bes4:7 fis4:m7 b4:7 | \myEndLineVoltaNotLast
+		}
+		{
+			ees1:maj7 |
+			d2:m7.5- g2:7.5+ | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:m7 |
+	d2:m7.5- g2:7.5+ |
+	c1:m7 |
+	c2:m7 f2:7 | \myEndLine
+	bes1:m7 |
+	c2:m7.5- f2:7.5+ |
+	bes2:m7 aes2:7 |
+	ges2:7 e2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes2:m7 ees2:7 |
+	bes2:m7 ees2:7 |
+	aes2:m7 des2:7 |
+	aes2:m7 des2:7 | \myEndLine
+	f2:m7 bes2:7 |
+	f2:m7 bes2:7 |
+	ees1:maj7 |
+	f4:m7 bes4:7 fis4:m7 b4:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Swing" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	\repeat volta 2 {
+		c''8 des''8 c''8 bes'8 r4 r8 bes'8 |
+		c''8 des''8 c''8 bes'8 r4 r8 bes'8 |
+		bes'8 ces''8 bes'8 aes'8 r4 r8 aes'8 |
+		bes'8 ces''8 bes'8 aes'8 r8 aes'8 r4 |
+		f'8 g'8 f'8 ees'8 f'8 f'8 r8 bes'8 |
+		f'8 g'8 f'8 ees'8 bes'8 g'4. |
+	} \alternative {
+		{
+			ees'4. f'8 ~ f'2 |
+			r2 r4 r8 bes'8 |
+		}
+		{
+			ees'4. f'8 ~ f'2 |
+			r2 r4 r8 g'8 |
+		}
+	}
+
+	bes'8 b'8 c''8 c''8 g'8 ees'8 d'8 c'8 |
+	g'4 c''8 g'8 b'8 g'8 r4 |
+	bes'8 b'8 c''8 c''8 g'8 ees'8 d'8 c'8 |
+	g'4. a'8 ~ a'4 r8 g'8 |
+	aes'8 bes'8 c''8 c''8 g'8 ees'8 d'8 c'8 |
+	f'4 c''8 g'8 a'8 g'8 r8 ees''8 |
+	f''8 ees''8 d''8 ees''8 d''8 c''8 bes'8 des''8 |
+	c''8 bes'8 g'8 bes'8 ( c''4. ) bes'8 |
+
+	c''8 des''8 c''8 bes'8 r4 r8 bes'8 |
+	c''8 des''8 c''8 bes'8 r4 r8 bes'8 |
+	bes'8 ces''8 bes'8 aes'8 r4 r8 aes'8 |
+	bes'8 ces''8 bes'8 aes'8 r8 aes'8 r4 |
+	f'8 g'8 f'8 ees'8 f'8 f'8 r4 |
+	f'8 g'8 f'8 ees'8 bes'8 g'4. |
+	ees'4. f'8 ~ f'2 |
+	r1 |
+}
+{% endif %}

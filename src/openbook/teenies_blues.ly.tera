@@ -1,0 +1,75 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Teenie's Blues"
+style = "Jazz"
+composer = "Oliver Nelson"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "679426ff-f91c-4032-8441-42118a21ed70"
+location = "rbk2:361"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol. 2 page: real_books_archive.gi/realbk2.pdf, PDF page 368, printed page 361 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 367).
+	- form as printed: 12-bar blues in F.
+	- composer is printed as "O. NELSON" on the C scan ("OLIVER NELSON" on the Bb scan).
+	- no tempo is printed on the page; tempo is an editorial suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 2 and 12 (D7(#9)): the last half note is written as Db4 as printed on the C scan (Bb scan has D4/E4).
+	- bar 9 (C7(#9)): beat 2.5 is written as G4 matching the Bb scan's A4; C scan has a flat-like mark next to it (could be Gb4 or Ab4).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:7.9+ | s2 d2:7.9+ | f1:7.9+ | s2. g4:7.9+ | \myEndLine
+	bes1:7.9+ | b2:7.9+ d2:7.9+ | f1:7.9+ | s2 a2:7 | \myEndLine
+	c1:7.9+ | cis2:7.9+ d2:7.9+ | f1:7.9+ | s2 d2:7.9+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r8 f8 a8 ees'8 ~ ees'4. f8 |
+	a8 ees'4. des'2 |
+	r8 f8 a8 ees'8 ~ ees'4. fis8 |
+	a8 c'4. \times 2/3 { g8 bes8 c'8 } f'4 |
+
+	r8 g8 c'8 aes'8 ~ aes'4. g8 |
+	gis8 e'4. d'2 |
+	r8 f8 a8 ees'8 ~ ees'4. fis8 |
+	a8 c'4. \times 2/3 { gis8 ees'8 c'8 } r4 |
+
+	r8 g8 c'8 g'8 ~ g'4. aes8 |
+	b8 e'4 b8 ais8 f'4. |
+	r8 f8 a8 ees'8 ~ ees'4. f8 |
+	a8 ees'4. des'2 |
+}
+{% endif %}

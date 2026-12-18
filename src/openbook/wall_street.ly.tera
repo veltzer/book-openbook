@@ -1,0 +1,153 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Wall Street"
+style = "Jazz"
+composer = "J. Knowlton"
+piece = "Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b6a28697-ff92-4f18-aeef-d9bc533a046d"
+location = "rbk2:383"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 390, printed page 383.
+	- form as printed: repeated 16-bar A, 8-bar B, 16-bar C (repeat of A).
+	- tempo printed on scan: "(J=184 SWING)".
+	- no key signature is printed; accidentals are written as printed.
+	TODO:
+	- proofread every note, rhythm, chord, and accidental against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 1-2, 5-6, 9-10, 13-14 (and C): the tied note on beat 1 of bar 2 is printed with a filled notehead but spaced as 2 beats (ees''2) to complete 4/4.
+	- A bars 4, 8 (and C): grace note before beat 3 is omitted; verify exact pitch.
+	- B bar 1 (Ebmi9): pitches on beats 3-4 are slightly smudged in the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees1:m7 |
+		s1 |
+		e1:6.9 |
+		s1 | \myEndLine
+		ees1:6.9 |
+		s1 |
+		e1:6.9 |
+		d1:6.9 | \myEndLine
+		ees1:m7 |
+		s1 |
+		e1:6.9 |
+		s1 | \myEndLine
+		ees1:6.9 |
+		des2:6.9 e4:6.9 ees4:6.9 |
+		s1 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1:m9 |
+	aes1:7 |
+	des1:maj7 |
+	s1 | \myEndLine
+	des1:m7 |
+	ges1:7 |
+	b1:6.9 |
+	bes1:7.5+ | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	ees1:m9 |
+	s1 |
+	e1:6.9 |
+	s1 | \myEndLine
+	ees1:6.9 |
+	s1 |
+	e1:6.9 |
+	d1:6.9 | \myEndLine
+	ees1:m7 |
+	s1 |
+	e1:6.9 |
+	s1 | \myEndLine
+	ees1:6.9 |
+	des2:6.9 e4:6.9 ees4:6.9 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Swing" 4 = 184
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		bes'8 des'' ees''2. ~ |
+		ees''2 f''4 ges''8 gis'' ~ |
+		gis''1 ~ |
+		gis''2 ees''4 fis''4 |
+		bes'8 des'' ees''2. ~ |
+		ees''2 f''4 ges''8 a'' ~ |
+		a''2 r2 |
+		fis''4 \times 2/3 { e''8 cis'' b' } gis'4. r8 |
+		bes'8 des'' ees''2. ~ |
+		ees''2 f''4 ges''8 gis'' ~ |
+		gis''1 ~ |
+		gis''2 ees''4 fis''4 |
+		bes'8 ees''4. \times 2/3 { f''4 ees'' bes' } |
+		aes'8 des''4. b'8 cis'' bes' c'' |
+		r1 |
+		r1 |
+	}
+
+	bes'8 bes' bes' cis'' dis'' ees'' f'' ges'' |
+	aes''8 r8 b'8 c'' ees''8 des''4. |
+	aes''1 |
+	r1 |
+	gis'8 gis' b' b' b' cis'' dis'' e'' |
+	ges''8 r8 b'8 c'' des''8 ais'4. |
+	dis''2. \times 2/3 { r8 b' cis'' } |
+	bes'1 |
+
+	bes'8 des'' ees''2. ~ |
+	ees''2 f''4 ges''8 gis'' ~ |
+	gis''1 ~ |
+	gis''2 ees''4 fis''4 |
+	bes'8 des'' ees''2. ~ |
+	ees''2 f''4 ges''8 a'' ~ |
+	a''2 r2 |
+	fis''4 \times 2/3 { e''8 cis'' b' } gis'4. r8 |
+	bes'8 des'' ees''2. ~ |
+	ees''2 f''4 ges''8 gis'' ~ |
+	gis''1 ~ |
+	gis''2 ees''4 fis''4 |
+	bes'8 ees''4. \times 2/3 { f''4 ees'' bes' } |
+	aes'8 des''4. b'8 cis'' bes' c'' |
+	r1 |
+	r1 |
+}
+{% endif %}

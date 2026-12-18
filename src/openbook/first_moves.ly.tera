@@ -1,0 +1,133 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "First Moves"
+style = "Jazz"
+composer = "Sonny Rollins"
+piece = "Med. Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "02145d54-12f2-4900-9a6b-e7871e52aa32"
+location = "rbk2:96"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 103, printed page 96 (also cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 102).
+	- form as printed: repeated 8-bar A with 1st and 2nd endings, 8-bar B, 8-bar C (reprise of A).
+	- tempo is an editorial practice suggestion; the page marks "(Med. Rock)" and credits Sonny Rollins - "The Cutting Edge".
+	- slash bars in B are written as whole-bar rests (and rest + pickup in B bar 4) in the voice part.
+	- A 1st ending and C bar 8 have a whole rest with a parenthesized cue figure (c'8 d'8 f'8 d'8 ~ d'4 r4) in the scan, written here as a whole rest.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 2 (and C bar 18): the quarter note on beat 3 sits low below the staff without a clear ledger line (read as a4; Bb edition has e'4).
+	- A bars 1 and 3: check the last two eighths (read as f'8 and e'8).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1:m7 |
+		s1 |
+		d1:m7 |
+		d1:m7 | \myEndLine
+		s1 |
+		d1:m7 |
+		d1:m7 |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:7 |
+	s1 |
+	g1:7 |
+	s1 | \myEndLine
+	g1:7 |
+	s1 |
+	g1:7 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d1:m7 |
+	s1 |
+	d1:m7 |
+	d1:m7 | \myEndLine
+	s1 |
+	d1:m7 |
+	d1:m7 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Rock" 4 = 112
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		f'4. e'8 r8 f'8 r8 e'8 |
+		r8 f'8 e'8 f'8 a4 r4 |
+		f'4. e'8 r8 f'8 r8 e'8 |
+		r8 f'8 d'8 c'8 d'8 c'8 d'8 c'8 |
+		f'8 c'8 d'8 c'8 d'4 r4 |
+		c'8 d'8 f'8 d'8 ~ d'4 c'8 d'8 |
+		f'8 c'8 d'8 c'8 d'4 r4 |
+	} \alternative {
+		{
+			r1 |
+		}
+		{
+			r2 r8 c'8 d'4 |
+		}
+	}
+
+	d'1 ~ |
+	d'1 |
+	r1 |
+	r2 r8 c'8 d'4 |
+	d'1 ~ |
+	d'1 |
+	r1 |
+	r1 |
+
+	f'4. e'8 r8 f'8 r8 e'8 |
+	r8 f'8 e'8 f'8 a4 r4 |
+	f'4. e'8 r8 f'8 r8 e'8 |
+	r8 f'8 d'8 c'8 d'8 c'8 d'8 c'8 |
+	f'8 c'8 d'8 c'8 d'4 r4 |
+	c'8 d'8 f'8 d'8 ~ d'4 c'8 d'8 |
+	f'8 c'8 d'8 c'8 d'4 r4 |
+	r1 |
+}
+{% endif %}

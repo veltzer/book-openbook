@@ -1,0 +1,91 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "One For Daddy-O"
+style = "Jazz"
+composer = "Nat Adderley"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d9476ada-dfc8-4f68-81ac-186174f9a498"
+location = "rbk2:278"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol. 2 page: real_books_archive.gi/realbk2.pdf, PDF page 285, printed page 278 (bottom half), cross-checked against real_books_archive.gi/Real Book Vol 2 in Bb.pdf (PDF page 284).
+	- corrected composer spelling from printed "Nat Adderly" to "Nat Adderley".
+	- form as printed: 1-bar pickup (marked Intro) into a 12-bar minor blues in Bb minor.
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	- bottom annotation on scan: Miles / Cannonball - "Something Else", Blue Note 1595.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 6: Eo is in parentheses on the scan; bar 7: F7 is in parentheses on the scan; transcribed without parentheses.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes1:m |
+	c2:m7.5- f2:7.5+ |
+	bes1:m |
+	bes1:7 | \myEndLine
+	ees1:m7 |
+	e1:dim |
+	bes2:m f2:7 |
+	bes1:m | \myEndLine
+	c1:m7.5- |
+	f1:7 |
+	bes1:m |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key bes \minor
+
+	% Intro (1-bar pickup)
+	r4 bes8 r8 des'8. f'16 f'8 r8 |
+
+	% A (12-bar minor blues)
+	bes8 r8 bes8 r8 des'8. f'16 f'8 r8 |
+	bes8 r8 bes8 r8 des'8. f'16 f'8 r8 |
+	f'8 r8 aes'8 r8 f'8 f'4-. des'8 |
+	bes8 r8 bes8 r8 des'8. f'16 f'8 r8 |
+	bes8 r8 bes8 r8 des'8. f'16 f'8 r8 |
+	bes8 r8 bes8 r8 des'8. f'16 f'8 r8 |
+	f'8 r8 aes'8 r8 f'8 f'4-. des'8 |
+	bes8 r8 bes8 r8 des'8. f'16 f'8 r8 |
+	ges'8. f'16 ges'8. f'16 ~ f'4 ges'8. f'16 |
+	ges'8 f'4. ges'8. f'16 a'8. c''16 |
+	r1 |
+	r1 |
+}
+{% endif %}

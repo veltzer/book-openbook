@@ -1,0 +1,140 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Happy Little Sunbeam"
+style = "Jazz"
+composer = "Russ Freeman"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3cd4b061-bcec-44d8-818f-c18d573dcecc"
+location = "rbk2:133"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 140, printed page 133, cross-checked against real_books_archive.gi/Real Book Vol 2 in Bb.pdf, PDF page 139.
+	- form as printed: 3-beat pickup into 32-bar AABA form (8-bar A, 8-bar B, 8-bar C/A', 8-bar D).
+	- tempo printed on the page as half = 126.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 2, bar 4, bar 6 (and C bar 2, bar 4, bar 6): syncopated quarter/eighth durations in the scan are slightly short of 4/4; dotted-quarter/quarter values are used to complete 4/4.
+	- D bar 5: a'4. is used on beats 3-4.5 to complete 4/4 before the tied a'8 into bar 6.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2. s2. |
+
+	\myMark "A"
+	\startPart
+	g1:m7 |
+	c1:7 |
+	f1 |
+	s2 aes2:m7 | \myEndLine
+	g1:m7 |
+	c1:7 |
+	c1:m7 |
+	f1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes2:m7 ees2:7 |
+	aes1 |
+	f1:m7 |
+	c1:m6 | \myEndLine
+	d2:m7 g2:7 |
+	c1 |
+	d2:m7 g2:7 |
+	c2 aes2:m7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1:m7 |
+	c1:7 |
+	f1 |
+	s2 aes2:m7 | \myEndLine
+	g1:m7 |
+	c1:7 |
+	c1:m7 |
+	f1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	b2:m7 e2:7 |
+	a2:m7 d2:7 |
+	g2:m7 c2:7 |
+	ees2:7 d2:7 | \myEndLine
+	g1:m7 |
+	c1:7 |
+	f1 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 2 = 126
+	\time 4/4
+	\key f \major
+
+	\partial 2. r8 d'8 f'8 a'8 gis'8 a'8 ~ |
+
+	a'1 |
+	r8 g'4. d'8 e' f' g' |
+	f'4 c'8 bes c'2 |
+	r8 d'8 f'8 a'4 gis'8 a'4 ( |
+	g'1 ) |
+	r8 g'4. e'8 f' \times 2/3 { d'8 d'' c'' ~ } |
+	c''1 |
+	r2 r8 d'8 ees'8 f'8 |
+
+	des''4 c''8 bes' ~ bes'8 g' bes' des'' ( |
+	c''2. ) des''8 bes' |
+	aes'2. g'8 ees' |
+	d'2. g'8 a' |
+	fis'8 g' a' g' ~ g'8 f' d' e' |
+	e'4. r8 r8 e' fis' g' |
+	fis'4 g'8 b' ~ b'8 g' g'4 ~ |
+	g'2 g'4 gis'8 a' ~ |
+
+	a'1 |
+	r8 g'4. d'8 e' f' g' |
+	f'4 c'8 bes c'2 |
+	r8 d'8 f'8 a'4 gis'8 a'4 ( |
+	g'1 ) |
+	r8 g'4. e'8 f' \times 2/3 { d'8 d'' c'' ~ } |
+	c''1 |
+	r2 r8 b'8 c''8 cis''8 |
+
+	d''8 dis'' e'' cis'' b' a' gis' fis' |
+	c''8 cis'' d'' b' d''4. b'8 |
+	bes'8 b' c'' a' bes' a' g' fis' |
+	g'2. r8 a'8 |
+	g'8 g' g' g' a'4. a'8 ~ |
+	a'8 a'4 a'8 aes' g' g' g' |
+	f'4 g'4-> g'2-> |
+	r1 |
+}
+{% endif %}

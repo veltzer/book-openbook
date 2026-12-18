@@ -1,0 +1,96 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Core"
+style = "Jazz"
+composer = "Freddie Hubbard"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f2ab9714-ce13-4066-b58d-fd82af604980"
+location = "rbk2:66"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 73, printed page 66.
+	- form as printed: 16-bar repeated form in Eb minor (6 flats) with a 3-eighth pickup.
+	- "%" signs in the chord line are written as held chords.
+	- no tempo is printed on the page.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 11: beat 1-2 read as r8 ees''4 des''8 to fit 4/4 (ees'' has no flag in scan).
+	- bar 16: scan prints 6 eighth notes (r8 bes8 ees'8 f'8 bes'8 des''8) with a cautionary flat on bes'8; added r4 on beat 4 to complete 4/4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+		ees1:m7 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		ees1:m7 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		ees1:m |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		ges1:7 |
+		f1:7 |
+		e1:maj7.5- |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 160
+	\time 4/4
+	\key ees \minor
+
+	\partial 4. bes8 ees'8 f'8 |
+	\repeat volta 2 {
+		bes'1 ~ |
+		bes'2. f'8 ges'8 |
+		bes'4. f'8 ~ f'2 ~ |
+		f'2 r8 bes8 ees'8 f'8 |
+		bes'4. des''8 ~ des''2 ~ |
+		des''2. f'8 ges'8 |
+		bes'4. f'8 ~ f'2 ~ |
+		f'2 r8 ges'8 bes'8 des''8 |
+		ees''4. des''8 ees''4. des''8 |
+		ees''8 des''8 bes'8 ges'8 ~ ges'2 |
+		r8 ees''4 des''8 ees''4. des''8 |
+		ees''8 des''8 bes'8 ges'8 ~ ges'4 ees'8 f'8 |
+		bes'4 r4 r8 bes8 \times 2/3 { ees'8 f'8 ges'8 } |
+		f'4 r4 r8 bes'4 f'8 |
+		ees'4 des'2 ees'8 f'8 |
+		r8 bes8 ees'8 f'8 bes'8 des''8 r4 |
+	}
+}
+{% endif %}

@@ -1,0 +1,85 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Seventeen West"
+style = "Jazz"
+composer = "Eric Dolphy"
+piece = "Bright"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0b4d419d-2cc7-4236-9b24-bbd46f6f0cd7"
+location = "rbk2:317"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 324, printed page 317 (cross-checked with Real Book Vol 2 in Bb.pdf, PDF page 323).
+	- form as printed: repeated 12-bar blues-derived form.
+	- tempo is an editorial practice suggestion matching the printed "(Bright)" marking.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 1: note 3 is written as B natural as printed (the Bb scan has C, which would transpose to Bb).
+	- bar 7-8: the tied note across the barline is read as D4/D5 (D5), and bar 8 beat 2 as Eb-C slurred to D2.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:7 |
+		b2:7 des2:7 |
+		d2:7.5+ b2:7.9-.13- |
+		aes2:7 a2:7.9- | \myEndLine
+		des1:7.11+ |
+		c2:7.11+ b2:7.5+ |
+		f2:7.9+ c2:7.11+ |
+		s2 aes2:7.11+ | \myEndLine
+		aes2:7.11+ b2:7.11+ |
+		bes2:7 b2:7 |
+		bes2:7 b2:7 |
+		bes2:7 b2:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright" 4 = 180
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		r4 d''8 c''8 b'8 aes'8 ges'8 f'8 |
+		aes'4 r4 f'4 aes'8 b'8 |
+		bes'4 g'8 aes'8 b'4 d''8 e''8 |
+		b'8 aes'8 ges'8 f'8 bes'4 r4 |
+		f'4 aes'8 f'8 f'8 ges'8 f'8 ees'8 |
+		r4 r8 f'8 e'8 f'8 ges'8 aes'8 |
+		bes'8 des''8 ees''8 des''8 d''2 ~ |
+		d''4 ees''8 c''8 ( d''2 ) |
+		d''4. c''8 \times 2/3 { e''8 f''8 ees''8 } d''8 c''8 |
+		b'1 ~ |
+		b'1 ~ |
+		b'1 |
+	}
+}
+{% endif %}

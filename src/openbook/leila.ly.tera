@@ -1,0 +1,131 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Leila"
+style = "Jazz"
+composer = "Wes Montgomery"
+piece = "Med. Up"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "67e3919b-f8fe-40df-b7f9-a4b737153ae6"
+location = "rbk2:207"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 214, printed page 207.
+	- form as printed: AABA (8-bar repeated A with 1st/2nd endings, 8-bar B, 8-bar C/A' ending on Fmaj7).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 4 and C bar 4: the last two eighth notes are read as d'8 ees'8 (flat sign before the last eighth).
+	- B bar 6: the third note of the triplet has no natural sign in the scan; transcribed as b'8 (B natural over Cmaj7).
+	- B bar 8: the quarter note on beat 3 has a natural sign in the scan; read as c''4 (could be b'4).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g2:m7 c2:7 |
+		a2:m7.5- d2:7.9- |
+		g2:m7 c2:7 |
+		f2:maj7 bes2:m7 | \myEndLine
+		bes2:m7 ees2:7 |
+		aes2:maj7 des2:maj7 |
+		g2:m7 c2:7.9+ |
+	} \alternative {
+		{
+			a2:m7.5- d2:7.9- | \myEndLineVoltaNotLast
+		}
+		{
+			a2:m g2:7.9- | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c2:m7 f2:7 |
+	bes1:maj7 |
+	c2:m7 f2:7 |
+	bes1:maj7 | \myEndLine
+	d2:m7 g2:7 |
+	c1:maj7 |
+	aes2:m7 des2:7 |
+	g2:m7 c2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g2:m7 c2:7 |
+	a2:m7.5- d2:7.9- |
+	g2:m7 c2:7 |
+	f2:maj7 bes2:m7 | \myEndLine
+	bes2:m7 ees2:7 |
+	aes2:maj7 des2:maj7 |
+	g2:m7 c2:7.9+ |
+	f1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Up" 4 = 160
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+		r8 f'8 d'8 f'8 g'4 f'4 |
+		c'8 c'8 d'8 ees'8 ~ ees'8 d'8 c'8 a8 |
+		r8 f'8 d'8 f'8 g'4 a'8 c''8 ~ |
+		c''2 a8 bes8 d'8 ees'8 |
+		f'4 \times 2/3 { des'8 c'8 bes8 } f'4 \times 2/3 { des'8 c'8 bes8 } |
+		g'4 \times 2/3 { ees'8 d'8 c'8 } g'4 \times 2/3 { ees'8 d'8 bes8 } |
+		a'4 \times 2/3 { e'8 d'8 c'8 } ees'4 e'8 f'8 ~ |
+	} \alternative {
+		{
+			f'1 |
+		}
+		{
+			f'1 |
+		}
+	}
+
+	r8 d'8 \times 2/3 { ees'8 g'8 bes'8 } c''4 r4 |
+	r8 cis'8 \times 2/3 { d'8 f'8 a'8 } bes'4 r4 |
+	r8 d'8 \times 2/3 { ees'8 c'8 a8 } a4 d'8 f'8 ~ |
+	f'1 |
+	r8 e'8 \times 2/3 { f'8 a'8 c''8 } b'4 r4 |
+	r8 dis'8 \times 2/3 { e'8 g'8 b'8 } c''4 r4 |
+	r8 ees''8 \times 2/3 { des''8 c''8 bes'8 } aes'4 r4 |
+	r8 d''8 \times 2/3 { bes'8 g'8 e'8 } c''4 r4 |
+
+	r8 f'8 d'8 f'8 g'4 f'4 |
+	c'8 c'8 d'8 ees'8 ~ ees'8 d'8 c'8 a8 |
+	r8 f'8 d'8 f'8 g'4 a'8 c''8 ~ |
+	c''2 a8 bes8 d'8 ees'8 |
+	f'4 \times 2/3 { des'8 c'8 bes8 } f'4 \times 2/3 { des'8 c'8 bes8 } |
+	g'4 \times 2/3 { ees'8 d'8 c'8 } g'4 \times 2/3 { ees'8 d'8 bes8 } |
+	a'4 \times 2/3 { e'8 d'8 c'8 } ees'4 e'8 f'8 ~ |
+	f'1 |
+}
+{% endif %}

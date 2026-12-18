@@ -1,0 +1,129 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "April"
+style = "Jazz"
+composer = "Lennie Tristano"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ede6caa2-ca78-4dd7-b2e9-7e523a39f0ff"
+location = "rbk2:10"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 17, printed page 10.
+	- form as printed: 28-bar through-composed tune (16-bar A in G major, 8-bar B in C minor, 4-bar C in G major).
+	- tempo printed at top left: quarter = 184.
+	TODO:
+	- proofread every note, rhythm, chord, accidental and key change against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 1-2: 16th-note dotted-8th figures (`g'16 e'8.` and `c'16 g'8.`) and `cis'4` need verification.
+	- A bar 9 (`Eb7`): `r2 f'8 g'8 bes'8 cis''8` (printed with quarter rest and 4 eighths) needs verification.
+	- A bar 12 (`E7`): `e''4 gis'8 b'8 <gis' b' e''>4 r4` rhythm and chord voicing need verification.
+	- A bar 14-15 (`Ab | G`): rhythm and accidentals need verification.
+	- B bar 18 (`C#dim`), 21 (`Cm`), 22 (`F7`): rapid triplet/ledger-line accidentals need verification.
+	- C bar 27-28 (`G`): low-register triplets and final bar rhythm need verification.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	s1 |
+	c1:7 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	ees1:7 |
+	d1:7 |
+	b1:m7.5- |
+	e1:7 | \myEndLine
+	a1:m |
+	aes1 |
+	g1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:m |
+	cis1:dim |
+	bes1 |
+	b1:dim | \myEndLine
+	c1:m |
+	f1:7 |
+	d1:m7 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a1:m |
+	d1:7.5+ |
+	g1 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 184
+	\time 4/4
+	\key g \major
+
+	r4 g'8 e'8 f'8 ees'8 g'16 e'8. |
+	cis'4 c'16 g'8. e'8 f'8 g'8 gis'8 |
+	a'8 b'8 c''8 d''8 \times 2/3 { e''8 f''8 e''8 } \times 2/3 { d''8 c''8 d''8 } |
+	c''8 g'8 r4 r2 |
+	r4 bes16 c'8. d'8 e'8 f'8 g'8 |
+	a'8 f'8 g'4-> r8 bes'8 g'8 a'8 |
+	a'8 g'8 \times 2/3 { g'8 a'8 g'8 } \times 2/3 { g'8 a'8 g'8 } c''4 |
+	r1 |
+	r2 f'8 g'8 bes'8 cis''8 |
+	gis'8 fis'8 e'8 fis'8 g'8 a'8 ais'8 b'8 |
+	c''8 b'8 c''8 d''8 c''8 a'8 e''4 ~ |
+	e''4 gis'8 b'8 <gis' b' e''>4 r4 |
+	r4 e'8 a'8 c''4. b'8 |
+	c''8 aes'8 bes'8 ees''8 c''2 |
+	gis'8 b'8 r4 r2 |
+	r1 |
+
+	\key c \minor
+	r2 des'8 ees'8 g'8 c''8 |
+	\times 2/3 { b'8 a'8 g'8 } f'8 cis'8 \times 2/3 { d''8 ees''8 d''8 } b'8 cis'8 |
+	ees'8 d'8 ees'8 cis'8 d'8 f'8 g'8 e'8 |
+	\times 2/3 { a8 b8 c'8 } \times 2/3 { b8 c'8 d'8 } cis'8 d'8 e'8 f'8 |
+	\times 2/3 { a'8 g'8 f'8 } ees'8 g'8 d''8 ees''8 \times 2/3 { f''8 ees''8 d''8 } |
+	\times 2/3 { ees''8 d''8 c''8 } d''8 fis''8 aes''8 g''8 \times 2/3 { aes''8 g''8 f''8 } |
+	e''4 r4 r2 |
+	r1 |
+
+	\key g \major
+	a'8 b'8 c''8 d''8 e''8 c''8 bes'8 gis'8 |
+	a'8 ais'8 \times 2/3 { c''8 bes'8 a'8 } fis''4 e''8 d''8 ~ |
+	\times 2/3 { d''8 b'8 a'8 } \times 2/3 { g'8 a'8 b'8 } \times 2/3 { b'8 a'8 g'8 } a'8 b'8 |
+	c''8 d''8 \times 2/3 { e''8 d''8 cis''8 } \times 2/3 { d''8 e''8 d''8 } b'8 r8 |
+}
+{% endif %}

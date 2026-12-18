@@ -1,0 +1,136 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Let's Cool One"
+style = "Jazz"
+composer = "Thelonious Monk"
+piece = "Med. Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0b362fbe-65b8-4587-96a5-09d181d209a5"
+location = "rbk2:210"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 217, printed page 210.
+	- corrected composer spelling from "Thelonius Monk" on the scan to "Thelonious Monk".
+	- form as printed: AABA (8-bar repeated A with 3-bar 1st/2nd endings, 8-bar B, 8-bar C/A').
+	- C bars 7-8: the scan prints a lower-register cue figure under the staff; transcribed the main melody line only.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bar 1: beats 3-4 read as des''8 c''8 des''4; verify rhythm and pitches by ear.
+	- B bar 2: beats 3-4 read as bes'8 aes'4 f'8~; verify rhythm and accidentals by ear.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees1:maj7 |
+		f2:m7 bes2:7 |
+		ees4:maj7 f4:m7 g2:m7 |
+		c1:7.9- | \myEndLine
+		f1:m7 |
+	} \alternative {
+		{
+			bes1:7 |
+			ees2 c2:7 |
+			f2:m7 bes2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			bes1:7 |
+			ees1 |
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:m7 |
+	ees1:7 |
+	aes1:maj7 |
+	s1 | \myEndLine
+	c1:m7 |
+	f1:7 |
+	f1:m7 |
+	bes1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	ees1:maj7 |
+	f2:m7 bes2:7 |
+	ees4:maj7 f4:m7 g2:m7 |
+	c1:7.9- | \myEndLine
+	f1:m7 |
+	bes1:7 |
+	ees1 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Swing" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	\repeat volta 2 {
+		ees'4 ees'4 ees'4 c'4 |
+		d'4 d'4 f'4 f'4 |
+		g'4 g'4 bes'4 c''8 des''8 ~ |
+		des''2. r8 c''8 |
+		c''4 b'8 c''8 ~ c''4 r4 |
+	} \alternative {
+		{
+			r2 a'8 b'8 c''8 d''8 |
+			c''2 r2 |
+			R1 |
+		}
+		{
+			r2 c''4 b'8 c''8 ~ |
+			c''2. r4 |
+			R1 |
+		}
+	}
+
+	ees''2 des''8 c''8 des''4 |
+	des''2 bes'8 aes'4 f'8 ~ |
+	f'2 f'8 a'8 \times 2/3 { bes'8 c''8 d''8 } |
+	ees''1 |
+	g'2. f'8 g'8 ~ |
+	g'4. a'8 d'4. c'8 ~ |
+	c'1 |
+	R1 |
+
+	ees'4 ees'4 ees'4 c'4 |
+	d'4 d'4 f'4 f'4 |
+	g'4 g'4 bes'4 c''8 des''8 ~ |
+	des''2. r8 c''8 |
+	c''4 b'8 c''8 ~ c''4 r4 |
+	r2 \times 2/3 { c''4 b'4 d''4 } |
+	\times 2/3 { g'4 f'4 ees'4 ~ } ees'4 r4 |
+	R1 |
+}
+{% endif %}

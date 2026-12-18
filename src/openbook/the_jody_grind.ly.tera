@@ -1,0 +1,89 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Jody Grind"
+style = "Jazz"
+composer = "Horace Silver"
+piece = "Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "295edf07-cc0e-4ec0-84e3-2d933f1534b0"
+location = "rbk2:183"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol. 2 page: real_books_archive.gi/realbk2.pdf, PDF page 190, printed page 183 (cross-checked against Real Book Vol 2 in Bb.pdf, PDF page 189).
+	- form as printed: 12-bar minor blues in Bbm with repeat and pickup.
+	- no metronome marking is printed on the page; marked "(Blues)".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 10 (B7+4): the second eighth note is read as Fb5 (written with a flat in front of F5/Eb5); verify against a recording whether Fb or F natural/Gb is intended.
+	- bar 12: the final pickup grace note and eighth note are parenthesized in the scan for repeats.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 \grace s8 s8 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:m |
+		s1 |
+		bes1:m |
+		s1 | \myEndLine
+		ees1:7 |
+		s1 |
+		bes1:m |
+		s1 | \myEndLine
+		a1:7.11+ |
+		b1:7.11+ |
+		bes1:m |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Blues" 4 = 120
+	\time 4/4
+	\key bes \minor
+
+	\partial 8 \acciaccatura a'8 bes'8 ~ |
+
+	\repeat volta 2 {
+		bes'8 des''8 bes'8 ees''8 des''4 f''4 |
+		r2 r4 r8 bes'8 |
+		des''8 ees''8 f''8 des''8 ees''4 r4 |
+		r2 r4 r8 bes'8 |
+		ees''8 f''8 ges''8 ees''8 f''8 des''8 r4 |
+		r2 r4 r8 bes'8 |
+		\times 2/3 { des''8 f''8 bes'8 } aes'8 f'8 r2 |
+		r1 |
+		r8 cis''8 b'8 cis''8 a'8 fis'8 g'8 e'8 |
+		b'8 fes''8 ees''8 des''8 ees''4 r4 |
+		r4 f''8 aes''4. r8 bes'8 |
+		d''8 des''8 bes'8 aes'8 f'8 r8 r8 \acciaccatura a'8 bes'8 ~ |
+	}
+}
+{% endif %}

@@ -1,0 +1,87 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Short Stop"
+style = "Jazz"
+composer = "Shorty Rogers"
+piece = "Med. Up"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "35d98add-c7c4-4dfd-a400-f49005103c6e"
+location = "rbk2:322"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 329, printed page 322.
+	- form as printed: 3-eighth pickup into a repeated 12-bar blues in Bb.
+	- tempo is an editorial practice suggestion matching the printed "Med. up" marking.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 2, 6, 10: the final three 8th notes are read as F-F-G.
+	- bar 12: beats 2.5-4 are read as F tied to F-Eb-D.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+		bes1 |
+		ees1:7 |
+		bes2 bes2:aug |
+		f2:m7 bes2:7 | \myEndLine
+		ees1:7 |
+		e1:dim |
+		bes1 |
+		g1:7 | \myEndLine
+		c1:m7 |
+		aes1:7 |
+		d2:m7 des2:maj7 |
+		ges2:maj7 b2:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Up" 4 = 160
+	\time 4/4
+	\key bes \major
+
+	\partial 4. f'8 g'4-. |
+	\repeat volta 2 {
+		bes'4. bes'8 r8 f'8 g'4-. |
+		bes'4. bes'8 r8 f'8 f'8 g'8 |
+		bes'8 bes'8 bes'8 bes'8 c''4-. c''4-. |
+		d''4 c''8 c''8 r8 des''4. |
+		bes'4. bes'8 r8 f'8 g'4-. |
+		bes'4. bes'8 r8 f'8 f'8 g'8 |
+		bes'8 bes'8 bes'8 bes'8 c''4-. c''4-. |
+		d''4 c''8 c''8 r8 f''4. |
+		bes'4. bes'8 r8 f'8 g'4-. |
+		bes'4. bes'8 r8 f'8 f'8 g'8 |
+		r8 bes'8 bes'8 bes'8 c''4-. c''4-. |
+		c''4 d''8 f''8 ~ f''8 ees''8 d''4 |
+	}
+}
+{% endif %}

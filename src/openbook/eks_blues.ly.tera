@@ -1,0 +1,82 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "E.K.'s Blues"
+style = "Jazz"
+composer = "Ed Kaiser"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "aa2a493b-4190-4c03-b332-2980ad422c89"
+location = "rbk2:92"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 99, printed page 92.
+	- form as printed: 12-bar blues in F; no tempo is printed on the page (4/4 meter and 1-flat key signature are printed).
+	TODO:
+	- proofread every note, rhythm, chord and tie against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 3 (F7): first C5 is read as an eighth note (missing flag in handwriting) to complete the 4/4 bar.
+	- bar 6 (G7): parenthesized "(Bdim)" alternate chord is noted on the scan; G7 is used here.
+	- bar 8 (Ami7 Ab7): first two notes (C5, Db5) are read as eighth notes to complete the 4/4 bar.
+	- bar 9 (Gmi7): Eb5 on beat 3 is written as a half note to complete the 4/4 bar (scan shows a dotted quarter).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:7 |
+	bes2:7 b2:dim |
+	f1:7 |
+	c2:m7 f2:7 | \myEndLine
+	bes1:7 |
+	g1:7 |
+	f1:7 |
+	a2:m7 aes2:7 | \myEndLine
+	g1:m7 |
+	fis1:7 |
+	f2:7 d2:7 |
+	g2:m7 c2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key f \major
+
+	c''4 c''8 c''8 c''8 c''8 r4 |
+	r8 c''8 aes'8 bes'8 ~ bes'8 g'8 r4 |
+	r4 c''8 c''8 c''8 c''8 r8 bes'8 ~ |
+	bes'1 |
+	r8 cis''8 d''8 aes''8 ~ aes''8 g''8 ~ g''4 |
+	r8 cis''8 d''8 a''8 ~ a''8 g''8 ~ g''4 |
+	r4 c''4 c''4 c''8 c''8 |
+	c''8 des''8 ~ des''4 ~ des''2 |
+	r8 c''8 cis''8 d''8 ees''2 |
+	r8 e''8 ees''8 d''8 e''8 d''4. ~ |
+	d''4. d''8 ~ d''4. d''8 ~ |
+	d''4. d''8 ~ d''8 d''4. |
+}
+{% endif %}

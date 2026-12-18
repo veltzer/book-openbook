@@ -1,0 +1,82 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Thumper"
+style = "Jazz"
+composer = "Jimmy Heath"
+piece = "Up Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "adb5cfac-99d6-47f3-825d-c4247fe5d9c7"
+location = "rbk2:356"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 363, printed page 356 (verified unclear notes against Real Book Vol 2 in Bb.pdf, PDF page 362).
+	- 12-bar blues in Bb, 4 systems of 3 bars each in the scan (engraved here as 3 lines of 4 bars).
+	- tempo is an editorial practice suggestion for the printed "(UP BLUES)" marking.
+	TODO:
+	- proofread every note, rhythm, chord, and tie against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 9: second beat beamed pair read as eighth notes F and E natural.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	bes2 bes2:7 |
+	ees2 ees2:dim |
+	bes1:7 |
+	f2:m7 bes2:7 | \myEndLine
+	ees1:9 |
+	e2.:dim bes4 |
+	aes2:7 g2:7.9- |
+	s2 f4:m6 g4:7 | \myEndLine
+	c1:m7.5- |
+	f1:7 |
+	bes1:7 |
+	f1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Up Blues" 4 = 200
+	\time 4/4
+	\key bes \major
+
+	\partial 8 aes'8 |
+	f'8 d'8 f'8 cis'8 d'8 f'8 bes'8 d''8 |
+	ees''8 des''8 c''16 bes'16 c''8 r4 r8 d'8 |
+	\times 2/3 { d'8 e'8 f'8 } \times 2/3 { fis'8 g'8 aes'8 } bes'8 f'8 d'8 aes8 |
+	f'8 c'8 f'8 c'8 r8 c''4 bes'8 |
+	g'8 ees'8 ges'8 f'8 f'8 ees'8 c'8 bes8 |
+	des'4 g'4 ~ g'8 f'8 g'8 f'8 |
+	r4 r8 bes'8 r4 r8 f'8 |
+	r8 cis'8 \times 2/3 { d'8 f'8 g'8 } aes'8. bes'16 aes'8. bes'16 |
+	ges'4 f'8 e'8 ees'8 c'8 aes8 bes8 |
+	c'8 f'8 c'8 bes8 r4 r8 g'8 |
+	c''8 d''8 des''8 d''8 ~ d''4. f'8 |
+	aes'8 f'8 g'8 f'8 ~ f'2 |
+}
+{% endif %}

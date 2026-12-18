@@ -1,0 +1,82 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Hummin'"
+style = "Jazz"
+composer = "Nat Adderley"
+piece = "Med. Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2e2fe4a2-fca2-4d79-a7b5-d575654a5a87"
+location = "rbk2:147"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book Vol 2 page: real_books_archive.gi/realbk2.pdf, PDF page 154, printed page 147.
+	- corrected composer spelling from printed "Nat Adderly" to "Nat Adderley".
+	- form as printed: 13-bar head on G7 (page notes "Solo on G blues"); the bass-clef ostinato is omitted.
+	- tempo is an editorial practice suggestion; the page marks "(Med. Rock)".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Rock" 4 = 120
+	\time 4/4
+	\key g \major
+
+	d''4. d''8 c''8 b'8 a'4 ~ |
+	a'2 d''4 d''4 |
+	c''8 b'8 a'2. ~ |
+	a'2. r8 d''8 |
+	c''8 b'8 a'2. |
+	d''4 b'2. ~ |
+	b'2 r2 |
+	a'8 b'8 c''8 d''8 d''4 g'4-^ |
+	d''4 b'4 g'4 g'4-^ |
+	a'8 b'8 c''8 d''8 d''4 g'4-^ |
+	d''4 b'4 g'4 d''4-> ~ |
+	d''1 ~ |
+	d''1 |
+}
+{% endif %}

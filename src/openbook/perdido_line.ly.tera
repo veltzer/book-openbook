@@ -1,0 +1,149 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Perdido Line"
+style = "Jazz"
+composer = "Jimmy Hamilton, Clark Terry"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "749843a3-5cef-4fb8-9311-55fb01fc92db"
+location = "rbk2:290"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 297, printed page 290.
+	- form as printed: 36 bars (8-bar A, 8-bar B, 8-bar C bridge, 12-bar D).
+	- no tempo is printed on the page; tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 2 (F7): low ledger-line eighth notes are hard to read in the handwriting; read as B3 C4 Bb3 A3 G#3 A3 C4 E4.
+	- A bar 4 (G7) and D bar 12 (Db0): check exact pitches of the last two eighths.
+	- C bar 6 (F7) and C bar 8 (F7): check exact pitches in the eighth-note runs.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	c1:m7 |
+	f1:7 |
+	bes1 |
+	g1:7 | \myEndLine
+	c1:m7 |
+	f1:7 |
+	bes1 |
+	g1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:m7 |
+	f1:7 |
+	bes1 |
+	g1:7 | \myEndLine
+	c1:m7 |
+	f1:7 |
+	bes1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d1:7 |
+	s1 |
+	g1:7 |
+	s1 | \myEndLine
+	c1:7 |
+	s1 |
+	f1:7 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	c1:m7 |
+	f1:7 |
+	bes1 |
+	g1:7 | \myEndLine
+	c1:m7 |
+	f1:7 |
+	bes1 |
+	g1:7 | \myEndLine
+	c1:m7 |
+	f1:7 |
+	bes1 |
+	des1:dim7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 160
+	\time 4/4
+	\key bes \major
+
+	\partial 8 c'8 |
+
+	d'8 f' r4 r8 f' d' c' |
+	b8 c' bes a gis a c' e' |
+	f'4. g'8 r4 r8 f' |
+	g'4 g' a'8 g' d'' c'' |
+	f'8 g' d' c' ~ c'2 |
+	r4 f'2 \times 2/3 { d'8 ees' d' } |
+	f'8 d' d'4 d'8 ( f'4. ) |
+	r8 f' d' g' ges' g' c'' d'' |
+
+	c''4. d''8 ( ees'' ) c'' a' f' |
+	aes'4 g'8 f' r2 |
+	c''4. d''8 ( ees'' ) c'' a' f' |
+	aes'4 g'8 f' r4 r8 c'' ~ |
+	c''1 ~ |
+	c''4 aes'8 f' e' ees' des' c' |
+	r1 |
+	r1 |
+
+	c''4 r b' r |
+	c''4. b'8 ( d'' ) cis'' d''4 |
+	b'8 a'4. g'4 fis'8 g' |
+	r1 |
+	bes'4 r c'' r |
+	c''4. d''8 ( ees'' ) cis'' d''4 |
+	ees''8 f''4. a'4 c''8 a' |
+	f'8 d' bes a c' c' r4 |
+
+	r8 g' r g' g' a' bes' c'' |
+	d''8 c'' bes' aes' g' f' c' c' |
+	d'8 f' r4 r2 |
+	r2 r8 f' g' a' |
+	f'8 g' f'4 d'8 f' c'4 |
+	bes8 c' d' f' a' d' f' a' |
+	r1 |
+	d'8 ees' d' d' c' f' g' a' |
+	f'8 b c' c' d'4 f'8 f' ~ |
+	f'8 f'4. g'8 a' bes' c'' |
+	f'8 d' r4 r2 |
+	r4 bes'4 ~ bes'4 g'8 ges' |
+}
+{% endif %}

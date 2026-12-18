@@ -1,0 +1,81 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Chasin' The Train"
+style = "Jazz"
+composer = "John Coltrane"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8856c70e-8712-4a35-bf24-aae6636a0a9f"
+location = "rbk2:62"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 69, printed page 62 (cross-checked with Real Book Vol 2 in Bb.pdf, PDF page 68).
+	- form as printed: 12-bar blues in F, cut time (2/2), no repeat.
+	- title is printed as "Chasin' The Train" in the Real Book scan (commonly spelled "Chasin' the Trane").
+	- no tempo is printed on the page.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 7: the scan prints only six eighth notes (missing one beat before the final two eighths); added a quarter rest on beat 3 to complete the bar.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1 |
+	c1:7 |
+	d1:m |
+	c2:m7 f2:7 | \myEndLine
+	bes1 |
+	f1:7 |
+	bes1 |
+	f1 | \myEndLine
+	g1:m7 |
+	c1:7 |
+	f1 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 2 = 100
+	\time 2/2
+	\key f \major
+
+	a'4 c''8 g'8 ~ g'4. f'8 |
+	g'4 bes'4 g'4 e'4 |
+	f'4 a'4 f'4 d'4 |
+	ees'4 g'4 f'4 c'4 |
+	d'8 f'4. d'4 c'4 |
+	c'4 ees'4 c'4 a4 |
+	bes8 c'8 a8 g8 r4 bes8 a8 ~ |
+	a4 g8 f8 r2 |
+	r8 g8 a8 g8 a8 g8 a8 bes8 |
+	g8 c'8 bes8 c'8 d'8 e'8 a8 c'8 |
+	f'4 r4 r2 |
+	R1 |
+}
+{% endif %}

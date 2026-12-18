@@ -1,0 +1,116 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Kary's Trance"
+style = "Jazz"
+composer = "Lee Konitz"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e6f6eefa-a531-423d-b188-5d2fac4fa550"
+location = "rbk2:196"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/realbk2.pdf, PDF page 203, printed page 196.
+	- form as printed: 32-bar ABAC (8-bar A, 8-bar B, 8-bar C, 8-bar D) with eighth-note pickup.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 1-2, 17-19, 21-22: verify exact accidentals in the fast eighth-note bebop lines.
+	- bars 9 and 11: scan has only 3 beats of rhythm as written; first note is written as a dotted quarter to complete 4/4.
+	- bar 29: verify the sixteenth-note subdivision on beat 3.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	a1:m6 | s1 | d1:m6 | s1 | \myEndLine
+	b1:m7.5- | e1:7.9-.5- | a1:m | a1:m6 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a1:m6 | s1 | d1:m6 | s1 | \myEndLine
+	b1:m7.5- | e1:7 | a1:m6 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1:7 | g1:7.9- | c2:maj7 des2:maj7 | c1:maj7 | \myEndLine
+	b1:7 | s1 | e1:7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	a1:m6 | s1 | d1:m6 | s1 | \myEndLine
+	e1:7 | s1 | a1:m6 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 8 gis'8 |
+
+	gis'8 g'8 fis'8 g'8 b'8 c''8 dis''8 e''8 |
+	f''8 d''8 b'8 gis'8 a'8 g'8 ees'8 f'8 |
+	d'8 f'8 a'8 cis''8 gis'8 a'8 b'4 |
+	r1 |
+	r4 \times 2/3 { f'8 a'8 c''8 } a'8 gis'8 a'8 g'8 |
+	fis'8 g'8 \times 2/3 { a'8 d''8 f''8 } \times 2/3 { e''8 c''8 gis'8 } d''8 dis''8 |
+	e''8 c''8 gis'8 a'8 b'4 r4 |
+	r2 r4 r8 d'''8 |
+
+	c'''4. b''8 \times 2/3 { c'''8 d'''8 c'''8 } b''8 d'''8 |
+	bes''8 c'''8 \times 2/3 { c'''8 d'''8 b''8 } gis''8 a''8 b''8 c'''8 |
+	d'''4. c'''8 \times 2/3 { c'''8 d'''8 c'''8 } b''8 c'''8 ~ |
+	c'''8 r8 r4 r2 |
+	g''8 f''8 e''8 ees''8 d''8 c''8 b'8 gis'8 |
+	a'8 b'8 c''8 d''8 e''8 f''8 gis''8 a''8 |
+	b'8 d''4. r2 |
+	r2 r8 e'8 f'8 g'8 |
+
+	gis'8 a'8 b'8 ees''8 d''8 cis''8 d''8 b'8 |
+	cis''8 d''8 b'8 c''8 e''8 aes''8 g''8 f''8 |
+	dis''8 e''8 c''8 g'8 aes'8 f'8 bes'8 g'8 |
+	c'8 d'8 e'8 gis'8 a'8 c''8 d''8 c''8 |
+	dis''8 e''8 fis''8 gis''8 a''8 ais''8 b''8 a''8 |
+	r8 b'8 c''8 d''8 dis''8 e''8 fis''8 e''8 |
+	d''8 dis''8 e''8 d''8 e''8 g''8 fis''8 d''8 |
+	e''8 dis''8 d''8 b'8 gis'8 a'8 b'8 c''8 ~ |
+
+	c''8 e'8 \times 2/3 { c''8 d''8 c''8 } b'8 c''4. |
+	r1 |
+	r4 r8 gis'8 a'8 fis'8 f'8 a''8 |
+	\times 2/3 { d''8 c''8 b'8 } c''8 bes''8 a''8 c'''8 \times 2/3 { b''8 a''8 g''8 } |
+	f''8 ees''8 d''8 c''8 c''16 b'16 a'8 g'8 bes'8 |
+	e''8 dis''8 d''8 g''8 a''8 c'''8 d'''8 c'''8 |
+	c'''8 b''8 c'''8 a''8 r2 |
+	r1 |
+}
+{% endif %}

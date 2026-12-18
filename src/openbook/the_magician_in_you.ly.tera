@@ -1,0 +1,110 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Magician In You"
+style = "Jazz"
+composer = "Keith Jarrett"
+piece = "Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a2365057-3448-4da3-8919-6cf0b89224d4"
+location = "rbk1:280"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book page: real_books_archive.gi/The Real Book of Jazz Volume I.pdf, PDF page 293, printed page 280, cross-checked against Real Book Vol 1 in Bb.pdf (PDF page 290).
+	- form as printed: 4-bar Intro (first 2 bars repeated 3x, then 2 bars), repeated 8-bar A, and 4-bar B (bar 2 in 2/4, then back to 4/4).
+	- tempo is an editorial practice suggestion; the page marks "(Rock)".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro: the bass riff in the lower staff is omitted; treble staff rests are written.
+	- A bar 1 beat 4: read as dotted eighth D5 + sixteenth E4 (cross-checked with Bb scan).
+	- B: the C scan ends with a heavy double barline without repeat dots, whereas the Bb scan has repeat dots around B.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 3 {
+		ees1:7sus4 |
+		s1 |
+	}
+	ees1:7sus4 |
+	s2. a4:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d2:maj7 b2:m7 |
+		fis4 g4 d2:7sus4 |
+		g2:maj7 d2/fis | \myEndLine
+		cis2:m7.5- c2:9sus4 |
+		f4:maj7 e4:m7 d4:m d4:m/c |
+		g2:7/b c2/bes | \myEndLine
+		a2:maj7 a2:7/g |
+		d2/fis d4:m7 c4:9sus4 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f2 fis4:m7 b4:7 |
+	bes2:maj7 |
+	ees1:7sus4 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Rock" 4 = 112
+	\time 4/4
+	\key c \major
+
+	\repeat volta 3 {
+		R1 |
+		R1 |
+	}
+	R1 |
+	R1 |
+
+	\repeat volta 2 {
+		r4 \times 2/3 { a'8 fis'8 g'8 } a'8 d''8 ~ d''8. e'16 |
+		\times 2/3 { fis'8 g'8 e'8 ~ } e'4 e'8 d''8 a'8 d''8 ~ |
+		d''8 a'8 d''4 a'4 ~ \times 2/3 { a'8 g'8 fis'8 } |
+		\times 2/3 { g'8 a'8 g'8 ~ } g'4 ~ g'8 e''8 d''8 e''8 |
+		\times 2/3 { c''8 d''8 f''8 ~ } f''8 e''8 ~ e''8 a'4 a'8 ~ |
+		\times 2/3 { a'8 g'8 e'8 } g'2. |
+		r8 d'8 ~ \times 2/3 { d'8 e'8 g'8 } gis'4. a'8 |
+		\times 2/3 { g'8 fis'8 e'8 ~ } e'4 ~ e'2 |
+	}
+
+	r8 c'8 ~ \times 2/3 { c'8 d'8 f'8 ~ } f'4 \times 2/3 { f'8 g'8 a'8 } |
+	\time 2/4
+	\times 2/3 { bes'8 a'8 g'8 ~ } g'4 |
+	\time 4/4
+	R1 |
+	R1 |
+}
+{% endif %}

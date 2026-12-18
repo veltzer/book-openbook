@@ -1,0 +1,124 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Reflections"
+style = "Jazz"
+composer = "Thelonious Monk"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cb4ba728-df56-4a89-8319-89aef484c0d4"
+location = "rbk1:app11"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Real Book appendix page: real_books_archive.gi/The Real Book of Jazz Volume I.pdf, PDF page 508, printed appendix page 11.
+	- form as printed: 6-bar A with 2-bar first and second endings (Coda sign at end of bar 6), 8-bar B ("D.C. al Coda"), and 2-bar Coda ("End") finishing at Fine.
+	- no tempo is printed on the page; key signature is Ab major (4 flats).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 1: the rhythm of `r8 ees'4 c''8 b'8 bes'8 aes'4` is slightly ambiguous in the scan.
+	- A bar 4: the rhythm of `ees'4 \times 2/3 { ees'8 f'8 c'8 } \times 2/3 { ees'8 f'8 c'8 } r4` (trailing rest added to complete 4/4) needs verification.
+	- A 2nd ending bar 2 (`C-7 F7`): `ees'1` vs `des'1` is slightly ambiguous.
+	- B bar 3 (`G-7b5 C7`): `r8 e'8 f'8 g'8 aes'8 c''8 aes'4` rhythm and accidental on `e'` need verification.
+	- B bar 8 (`Bb-7 Amaj7`): `ges'2` vs `g'2` accidental is slightly smudged.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		aes4:maj7 ges4:7 f4:m7.5- e4:7 |
+		bes2:7 ees2:7.9- |
+		aes2 bes2:m7.11 | \myEndLine
+		c2:m7 f2:m7 |
+		bes1:m |
+		bes2:m7 ees2:7 | \myEndLine
+	} \alternative {
+		{
+			aes2:maj7 f2:m7 |
+			bes2:m7 ees2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			aes1:maj7 |
+			c2:m7 f2:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes2:m7 ees2:7 |
+	aes2 des2:7 |
+	g2:m7.5- c2:7 |
+	f1:m7 | \myEndLine
+	bes1:7 |
+	f2:m7 bes2:7 |
+	bes1:m7 |
+	bes2:m7 a2:maj7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	aes2:maj7 des2:7 |
+	aes1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 80
+	\time 4/4
+	\key aes \major
+
+	\repeat volta 2 {
+		r8 ees'4 c''8 b'8 bes'8 aes'4 |
+		g'2 ges'4 f'4 |
+		ees'4 \times 2/3 { f'8 c'8 ees'8 } ees'2 |
+		ees'4 \times 2/3 { ees'8 f'8 c'8 } \times 2/3 { ees'8 f'8 c'8 } r4 |
+		des'4. ees'8 f'8 aes'8 c''8 bes'8 |
+		f'2 g'2^\markup { \musicglyph "scripts.coda" } |
+	} \alternative {
+		{
+			ees'4 \times 2/3 { f'8 g'8 aes'8 } ees'4 f'4 |
+			ees'4 \times 2/3 { f'8 g'8 aes'8 } f'2 |
+		}
+		{
+			ees'4 \times 2/3 { f'8 g'8 aes'8 } ees'2 ~ |
+			ees'1 |
+		}
+	}
+
+	ees'4 \times 2/3 { ees'8 f'8 g'8 } bes'4. g'8 |
+	aes'4 \times 2/3 { bes'8 c''8 des''8 } c''2 |
+	r8 e'8 f'8 g'8 aes'8 c''8 aes'4 ~ |
+	aes'1 |
+	r8 f'8 g'8 aes'8 bes'4 c''4 |
+	f'8 g'8 aes'2. |
+	bes'4 \times 2/3 { c''8 des''8 ees''8 } bes'4 aes'4 |
+	aes'2 ges'2_\markup { \italic "D.C. al Coda" } |
+
+	ees'4 \times 2/3 { f'8 g'8 aes'8 } f'4 \times 2/3 { g'8 aes'8 bes'8 } |
+	aes'1_\markup { \bold\tiny {Fine} } |
+}
+{% endif %}
