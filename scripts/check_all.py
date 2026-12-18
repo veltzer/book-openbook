@@ -30,7 +30,7 @@ JAZZ_PREFIX = "src/openbook/"
 # stray legacy attrs, replaced by the [[youtube]] array on 2026-09-27
 LEGACY_YOUTUBE = re.compile(r"^\s*(idyoutube\d+|idyoutuberemark\d+)\s*=")
 # a \myMark must name a song section
-MYMARK_SECTIONS = re.compile(r"A|B|C|D|Intro|End|Instr")
+MYMARK_SECTIONS = re.compile(r"A|B|C|D|E|F|Intro|End|Instr")
 # multiple authors are comma separated, never "X and Y"
 AUTHORS_AND = re.compile(r"(composer|poet)\s*=\s*\".* and .*\"")
 # tera part blocks, e.g. {% if part == "VoiceReal" %}
