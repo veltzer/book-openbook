@@ -1,0 +1,156 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Nothing Personal"
+style = "Jazz"
+composer = "Don Grolnick"
+piece = "Bright Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8bc3c003-601c-4f93-a48e-c80da909b12a"
+location = "New_Real_1:245"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book pages: real_books_archive.gi/newreal1.pdf, PDF pages 260-261, printed pages 245-246.
+	- form as printed: 2-bar repeated Intro (vamp till cue), 24-bar repeated A (Head is played twice before and after solos; D.C. al Coda), and 12-bar Coda (8-bar repeated vamp + 4-bar tag ending on Gm).
+	- optional solo chords in parentheses at A bar 9 (Cm7) and bar 16 / Coda bar 8 (F7 E7) are noted in TODO.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 2, 13, 14, 15: verify exact eighth/quarter rest placement and pickup rhythms.
+	- A bar 8, 11, 16: indeterminate pitches (accompanied by drum and piano punches) are notated with cross-head notes on F6.
+	- A bar 9: optional solo chord in parentheses is Cm7; A bar 16 and Coda bar 8: optional solo chords in parentheses are F7 E7.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		g1:m |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1:m |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		g1:m |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		c1:7 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		g1:m |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		ees1:7 |
+		s1 |
+		d1:7 |
+		s1 | \myEndLine
+		g1:m |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		ees1:7 |
+		s1 |
+		d1:7 |
+		s1 | \myEndLine
+		g1:m |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+	}
+	ees1:7 |
+	s1 |
+	d1:7 |
+	s2. g4:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright Swing" 4 = 240
+	\time 4/4
+	\key g \minor
+
+	\repeat volta 2 {
+		R1 |
+		R1 |
+	}
+
+	\repeat volta 2 {
+		r4 r8 c''8 d''8 a'8 f'8 g'8 |
+		r8 a'8 gis'8\staccato r8 r4 g'8 a'8 |
+		e'4. g'8 r2 |
+		R1 |
+		r2 d'4 a'8 g'8 |
+		e'4 g'8 a'8 r2 |
+		r8 d'8 e'8 fis'8 g'8 aes'8 a'8 bes'8 |
+		c''8 bes'8 a'8 c''8 a'8 c''8 a'8 \xNote f'''8\marcato |
+		R1 |
+		R1 |
+		r8 \xNote f'''8\marcato r4 r2 |
+		R1 |
+		r2 r4 r8 a'8 |
+		e'4 g'8 r8 r4 r8 g'8 |
+		fis'8 g'8 r4 r2 |
+		r8 \xNote f'''8\marcato r4 r2\coda |
+		R1 |
+		R1 |
+		R1 |
+		R1 |
+		R1 |
+		R1 |
+		R1 |
+		R1 |
+	}
+
+	\repeat volta 2 {
+		R1 |
+		R1 |
+		R1 |
+		R1 |
+		R1 |
+		R1 |
+		R1 |
+		R1 |
+	}
+	R1 |
+	R1 |
+	R1 |
+	r2. r4\marcato |
+}
+{% endif %}

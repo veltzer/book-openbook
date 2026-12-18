@@ -1,0 +1,160 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Let Me Be The One"
+style = "Jazz"
+composer = "Angela Bofill, Rick Suchow, Alan Palanker"
+piece = "Medium Funk Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b8628869-a5d6-4d27-bd3d-9c00cc70917c"
+location = "New_Real_1:183"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol 1: real_books_archive.gi/newreal1.pdf, PDF pages 198-199, printed pages 183-184.
+	- form as printed: 4-bar repeated Intro (with 1st and 2nd endings), repeated 16-bar AB (8-bar A, 8-bar B; D.C. al 2nd ending al Coda after 2nd verse), 2-bar Coda transition (4/4 then 6/4) into 8-bar repeated Vamp (scat & fade).
+	- Intro bars have bass/synth cues in the scan and are written with rests in the melody staff; Coda slash bars are written with \improvisationOn.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 7-8: verify the 16th-note syncopations on "All I wanna do is hold you tight."
+	- B bars 2 and 6: verify beat 4 (F4-G4-Ab4) and the tie into bar 3/7.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		f4:m7 c8:m7 f8:m7 s2 |
+		c1:m7 |
+		f4:m7 c8:m7 f8:m7 s2 |
+	} \alternative {
+		{
+			c2:m7 c2:7.9+.5+/ees | \myEndLineVoltaNotLast
+		}
+		{
+			c2:m7 c2:7.9+.5+/ees | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2:m9 g2:7.9+.5+ |
+		aes2:maj7 bes2/c |
+		f2:m9 g2:7.9+.5+ |
+		ges2/aes des4/ees c4:7.5+ | \myEndLine
+		f2:m9 g2:7.9+.5+ |
+		aes2:maj7 bes2/c |
+		f2:m9 g2:7.9+.5+ |
+		ges2/aes aes4/bes bes4/c | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+		d2:m7 a2:7.9+.5+ |
+		aes2:maj7 g2:7.9+.5+ |
+		ges2:maj7 f2:sus4.7 |
+		bes1/c | \myEndLine
+		d2:m7 a2:7.9+.5+ |
+		aes2:maj7 g2:7.9+.5+ |
+		ges2:maj7 f2:sus4.7 |
+		bes2./c c4:7.5+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	f2:m9 g2:7.9+.5+ |
+	ges2./aes aes4/bes ces4/des des4/ees | \myEndLine
+	\repeat volta 2 {
+		f2:m7 c2:7.9+.5+ |
+		ces2:maj7 bes2:7.9+.5+ |
+		a2:maj7 aes2:sus4.7 |
+		des1/ees | \myEndLine
+		f2:m7 c2:7.9+.5+ |
+		ces2:maj7 bes2:7.9+.5+ |
+		a2:maj7 aes2:sus4.7 |
+		des1/ees | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Funk Ballad" 4 = 77
+	\time 4/4
+	\key f \minor
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+	} \alternative {
+		{
+			r1 |
+		}
+		{
+			r1 |
+		}
+	}
+
+	\repeat volta 2 {
+		r8 c''16 c''16 c''8 c''16 c''16 ~ c''8 bes'16 aes'16 ~ aes'16 g'16 f'8 ~ |
+		f'16 g'16 f'8 ~ f'4 r2 |
+		r4 c''16 c''16 c''16 c''16 ~ c''8 bes'16 aes'16 ~ aes'16 g'16 f'16 g'16 ~ |
+		g'16 aes'16 g'8 ~ g'16 f'8. ~ f'4 r4 |
+		r4 r16 c''16 c''8 ~ c''16 c''16 bes'16 aes'16 ~ aes'16 g'16 f'16 g'16 ~ |
+		g'16 f'16 g'16 f'16 ~ f'4 r2^\markup { \musicglyph #"scripts.coda" } |
+		r4 c''8 c''8 c''8 aes'16 f'16 ~ f'16 g'16 c''8 ~ |
+		c''16 bes'16 c''8 ~ c''16 bes'16 c''16 bes'16 ~ bes'4 r4 |
+
+		a'2 a'8 g'16 f'16 ~ f'16 g'16 a'16 bes'16 ~ |
+		bes'4. aes'8 aes'16 g'16 f'8 ~ f'16 g'16 aes'8 ~ |
+		aes'2 aes'8 g'16 f'16 ~ f'16 g'16 aes'16 bes'16 ~ |
+		bes'2. r4 |
+		a'2 a'8 g'16 f'16 ~ f'16 g'16 a'16 bes'16 ~ |
+		bes'4. aes'8 aes'16 g'16 f'8 ~ f'16 g'16 aes'8 ~ |
+		aes'2 aes'8 g'16 f'16 ~ f'16 g'16 aes'16 bes'16 ~ |
+		bes'2. r4_\markup { \italic "D.C. al 2nd ending al Coda" } |
+	}
+
+	\improvisationOn
+	b'4^\markup { \musicglyph #"scripts.coda" } b'4 b'4 b'4 |
+	\time 6/4
+	b'4 b'4 b'4 b'4 b'4^\markup { \italic "(end solo)" } b'4 |
+	\improvisationOff
+	\time 4/4
+	\repeat volta 2 {
+		c''2 aes'8 g'16 f'16 ~ f'16 g'16 aes'16 bes'16 ~ |
+		bes'4. aes'8 aes'16 g'16 f'8 ~ f'16 g'16 aes'8 ~ |
+		aes'2 aes'8 g'16 f'16 ~ f'16 g'16 aes'16 bes'16 ~ |
+		bes'2. r4 |
+		c''2 aes'8 g'16 f'16 ~ f'16 g'16 aes'16 bes'16 ~ |
+		bes'4. aes'8 aes'16 g'16 f'8 ~ f'16 g'16 aes'8 ~ |
+		aes'2 aes'8 g'16 f'16 ~ f'16 g'16 aes'16 bes'16 ~ |
+		bes'2. r4_\markup { \italic "(Vamp, scat & fade)" } |
+	}
+}
+{% endif %}

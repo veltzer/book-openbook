@@ -1,0 +1,165 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Quintessence"
+style = "Jazz"
+composer = "Quincy Jones"
+piece = "Med. Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f0a74e25-303e-4a87-b72e-5a838a3d63c7"
+location = "New_Real_1:283"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 page: real_books_archive.gi/newreal1.pdf, PDF page 298, printed page 283.
+	- form as printed: 4-bar Intro, repeated 8-bar A with first and second endings, 8-bar B, 8-bar C (with To Coda at bar 6), and 7-bar Coda (after D.S. al Coda from end of C).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 1-4 and Coda bars 4-7: multi-instrument cue lines (French horn, muted trp., trb. 8va b., muted trb. 8va b.) overlap; transcribed as a single melodic line, and Intro bar 1 omits the initial half rest in the print.
+	- A bar 2 and C bar 2: the print has d'8 d'8 bes8~ bes2. (4.5 beats in 4/4); transcribed as d'8 d'8 bes4~ bes2 to fit 4/4.
+	- B bar 2: the parenthesized "(f')" on beat 3 is transcribed as f'4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 |
+	a2:7.9+.5+ d2:7.9+.9- |
+	ees2:6.9/g c2:sus4.7.9 |
+	s2 c2:9 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2:maj7 f2:7/a |
+		bes2:6 b2:dim7 |
+		f2/c b4:m7.5- e4:7/b |
+		a1:maj7 | \myEndLine
+		ees4:7sus4 ees4:7 aes2:maj7 |
+		d4:7sus4 d4:7 g2:m |
+	} \alternative {
+		{
+			c2:sus4.7.9 bes2:m6.9 |
+			a4:13 d4:7.9+ g4:9 c4:13 | \myEndLineVoltaNotLast
+		}
+		{
+			c2:sus4.7.9 c2:13 |
+			f1:6 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes2:m7 ees2:7 |
+	c2:m7 b2:dim7 |
+	bes2:m7 ees2:13 |
+	aes1:maj7 | \myEndLine
+	g2:m7.5- c2:7.9- |
+	f2:m7+ f2:m |
+	d2:m7.5- g2:13 |
+	c2:7sus4.9- c2:13 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f2:maj7 f2:7/a |
+	bes2:6 b2:dim7 |
+	f2/c b4:m7.5- e4:7/b |
+	a1:maj7 | \myEndLine
+	ees4:7sus4 ees4:7 aes2:maj7 |
+	d4:7sus4 d4:7 g2:m |
+	c2:sus4.7.9 c2:13 |
+	f2:6 g4:m7 c4:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	c2:sus4.7.9 e2:7.9+.5+ |
+	a2:7 d2:7.9- |
+	g2:m7 c2:13 |
+	s1 | \myEndLine
+	a2:7.9+.5+ d2:7.9+.9- |
+	ees2:6.9/g c2:sus4.7.9 |
+	f1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Ballad" 4 = 57
+	\time 4/4
+	\key f \major
+
+	r2 r8 c'8 e'8 g'8 |
+	f'2 d''2 ~ |
+	d''4 c'8 e'8 g'4 c'8 e'8 |
+	g'2 a'2 |
+
+	\repeat volta 2 {
+		r8^\markup { \musicglyph "scripts.segno" } c'8 e'8 g'8 f'4. e'16 f'16 |
+		d'8 d'8 bes4 ~ bes2 |
+		r4 c'16 d'16 f'16 a'16 g'4. f'8 |
+		gis'1 |
+		bes'4 g'4 c''4. gis'8 |
+		a'4 fis'4 g'2 |
+	} \alternative {
+		{
+			r8 c'8 e'8 g'8 f'4. e'16 g'16 |
+			e'1 |
+		}
+		{
+			a'4. g'8 g'4. c'8 |
+			d'16 f'16 d'8 ~ d'4 r4 r8 c'8 |
+		}
+	}
+
+	bes'4 ( aes'16 ges'16 f'16 ees'16 ) ees'4 f'16 g'16 bes'16 c''16 |
+	bes'4. d'16 ees'16 f'4 ees'8 d'8 |
+	c'4. bes'8 a'4. g'16 aes'16 |
+	bes'16 aes'16 f'16 ees'16 c'2 r8 c'8 |
+	bes'2 ~ bes'8 a'8 g'8 f'8 |
+	g'1 |
+	a'4. g'16 a'16 b'8 d''8 c''8 b'8 |
+	g'1 |
+
+	r8 c'8 e'8 g'8 f'4. e'16 f'16 |
+	d'8 d'8 bes4 ~ bes2 |
+	r4 c'16 d'16 f'16 a'16 g'4. f'8 |
+	gis'1 |
+	bes'4 g'4 c''4. gis'8 |
+	a'4 fis'4 g'2^\markup { "To Coda" \musicglyph "scripts.coda" } |
+	a'4. g'8 g'4. c'8 |
+	d'16 f'16 d'8 ~ d'4 r2^\markup { "D.S. al Coda" } |
+
+	a'4.^\markup { \musicglyph "scripts.coda" } g'16 a'16 g'4 g'8 g'8 |
+	e'1 |
+	a'4. g'8 g'2\fermata |
+	r2\fermata r8 c'8 e'8 g'8 |
+	f'2 d''2 ~ |
+	d''4 c'8 e'8 g'4 c'8 e'8 |
+	f'1\fermata |
+}
+{% endif %}

@@ -1,0 +1,100 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Nightlake"
+style = "Jazz"
+composer = "Richie Beirach"
+piece = "Med. Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7328b7e2-d0a3-4f12-82e0-6637c54e80b8"
+location = "New_Real_1:240"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book page: real_books_archive.gi/newreal1.pdf, PDF page 255, printed page 240.
+	- form as printed: 13-bar repeated A section ("Head is played twice before and after solos"), plus 3-bar Ending.
+	- alternate chord in bar 13 (Bmaj7/F in parentheses) is noted in TODO.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 5: first 4-tuplet is printed over 2 beats (after quarter rest) and second 4-tuplet over 3 beats in octave-doubled cues; transcribed as upper octave.
+	- bar 7-8: verify ties/slurs on the half notes in 6/4.
+	- bar 9: verify the final 8th-note triplet (Bb4, Eb4, G4 vs Gb4/Ab4).
+	- bar 13: alternate change in parentheses is Bmaj7/F.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		des1.:m7+.13- |
+		f1.:m9.7+ |
+		aes1./e | \myEndLine
+		des1.:maj7.11+ |
+		d1.:dim7 |
+		e1.:maj7/ees | \myEndLine
+		d1./ees |
+		des1.:maj7/ees |
+		fis2.:m7+ f2.:7.9+.5+ | \myEndLine
+		bes1.:m11 |
+		f1.:7.9+.5+ |
+		bes1.:m11 |
+		f1.:7.9+.5+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	bes1.:m11 |
+	f1.:7.9+.5+ |
+	d1.:m9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Swing" 4 = 124
+	\time 6/4
+	\key c \major
+
+	\repeat volta 2 {
+		bes''4 f''2 ~ f''2. |
+		e''4. g'4. ~ g'2. |
+		c''8 aes'8 ~ aes'2 aes'2 \times 2/3 { f'8 g'8 aes'8 } |
+		fis'8 g'8 ~ g'2 ~ g'2. |
+		r4 \times 2/4 { a'4 b'4 c''4 bes'4 } \times 3/4 { bes''4 a''4 aes''4 g''4 } |
+		f''4. gis'8 ~ gis'2. gis'8 a'8 |
+		gis'8 e''8 ~ e''2 e''2 e''8 b'8 |
+		bes'8 g'8 ~ g'2 ~ g'2 \times 2/3 { fis'8 gis'8 a'8 } |
+		g'4. cis'4. ~ cis'2 \times 2/3 { bes'8 ees'8 g'8 } |
+		c''1. |
+		R1. |
+		R1. |
+		R1. |
+	}
+
+	R1. |
+	r2 r4 \times 3/4 { bes'4 aes'4 ees'4 ges'4 } |
+	c''1.\fermata |
+}
+{% endif %}

@@ -1,0 +1,163 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Rio"
+style = "Jazz"
+composer = "Victor Feldman"
+piece = "Bright Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f346328d-16ff-44ed-8665-033b0440ef42"
+location = "New_Real_1:291"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 page: real_books_archive.gi/newreal1.pdf, PDF page 306, printed page 291.
+	- form as printed: 4-bar Intro (with 1.-3. / 4. endings), repeated 12-bar A with 1st ending (6 bars) and 2nd ending (2 bars), 18-bar B (in Eb major, ending with D.S. al 3rd ending), and 6-bar 3rd ending / piano solo vamp (End).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro: the print repeats the 4-bar vamp 3 times (1.-3.) before the 4. break ending; transcribed as a single volta repeat.
+	- A 1st ending bar 4 and B bar 16: the rhythmic slashes on beats 2-4 (F#13 F13 E7#9#5) are transcribed as rests in the melody.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		bes1:13.11+ | s1 |
+	} \alternative {
+		{
+			a1:m7 | s1 | \myEndLineVoltaNotLast
+		}
+		{
+			a1:m7 | s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:13.11+ | s1 | a1:m7 | s1 | \myEndLine
+		bes1:13.11+ | s1 | a1:m7 | s1 | \myEndLine
+		d1:sus4.7.9 | d1:9 |
+	} \alternative {
+		{
+			g1:sus4.7.9 | g1:13 | \myEndLine
+			c1:maj7 | s4 fis4:13 f4:13 e4:7.9+.5+ | a1:m7 | s1 | \myEndLineVoltaNotLast
+		}
+		{
+			g1:sus4.7.9 | g1:13 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:sus4.7.9 | bes1:9 | g1:m7 | c1:7.9- | \myEndLine
+	f1:m7 | bes2:9 aes2:9 | g1:m7 | c1:7.9- | \myEndLine
+	f1:m7 | bes1:9 | g1:m7 | c1:7.9- | \myEndLine
+	f1:m11 | ees1:m11 | g1:sus4.7.9 | s4 fis4:13 f4:13 e4:7.9+.5+ | \myEndLine
+	a1:m7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	g1:sus4.7.9 | g1:13 | bes1:sus4.7.13 | s1 | \myEndLine
+	g1:sus4.7.13 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright Samba" 2 = 142
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+		r1 | r1 |
+	} \alternative {
+		{
+			r1 | r1 |
+		}
+		{
+			r4 r8 e'8 g'4-. c''4-. |
+			d''4-. a'8 c''8 r8 g'8 r8 a'8 |
+		}
+	}
+
+	\repeat volta 2 {
+		r8^\markup { \musicglyph "scripts.segno" } d''8 r4 r2 |
+		r1 |
+		r4 r8 e'8 g'4-. c''4-. |
+		d''4-. a'8 c''8 r8 g'8 r8 a'8 |
+		r1 |
+		r1 |
+		r4 r8 e'8 g'4-. c''4-. |
+		d''4-. a'8 c''8 r8 g'8 r8 d''8 ~ |
+		d''4 c''4-. g'4-. d'8 c'8 |
+		r8 a4. r2 |
+	} \alternative {
+		{
+			r2 r8 a8 r8 c'8 |
+			\acciaccatura c'8 d'4 e'8 g'8 r8 a'8 r8 g'8 ~ |
+			g'1 |
+			r1 |
+			r4 r8 e'8 g'4-. c''4-. |
+			d''4-. a'8 c''8 r8 g'8 r8 a'8 |
+		}
+		{
+			r2 r8 a8 r8 c'8 |
+			\acciaccatura c'8 d'4 e'8 g'8 r8 a'8 r8 c''8 ~ |
+		}
+	}
+
+	\key ees \major
+	c''1 ~ |
+	c''2 r8 g'8 r8 f'8 |
+	g'4 c''4-. r2 |
+	r8 g'8 r8 f'8 g'4 a'8 c''8 ~ |
+	c''4. d''8 r2 |
+	r8 f'8 r8 g'8 bes'4 c''8 bes'8 ~ |
+	bes'4. f''8 r2 |
+	r2 f'8 g'8 a'!8 bes'8 |
+	c''1 ~ |
+	c''2 r8 g'8 r8 f'8 |
+	g'4 c''4-. r2 |
+	r2 f'8 g'8 a'!8 bes'8 |
+	c''4 d''8 c''8 r8 f'8 r8 g'8 ~ |
+	g'8 c''4. bes'4 g'4 |
+	f'1 |
+	r1 |
+	\key c \major
+	r4 r8 e'!8 g'4-. c''4-. |
+	d''4-. a'!8 c''8 r8 g'8 r8 a'!8^\markup { "D.S. al 3rd ending" } |
+
+	r2 r8 a8 r8 c'8 |
+	\acciaccatura c'8 d'4 e'8 g'8 r8 a'8 r8 c''8 ~ |
+	c''1 |
+	r1 |
+	r1 |
+	r1 |
+}
+{% endif %}

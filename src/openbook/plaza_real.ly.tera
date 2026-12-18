@@ -1,0 +1,139 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Plaza Real"
+style = "Jazz"
+composer = "Wayne Shorter"
+piece = "Medium Funk Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "39698f2f-c545-482d-a057-cc0512a7708e"
+location = "New_Real_1:267"
+
+[versions.Real]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody by eye from the scanned New Real Book Vol 1 pages: real_books_archive.gi/newreal1.pdf, PDF pages 282-283, printed pages 267-268 (attributed "As played by Weather Report").
+	- no chord symbols are printed on the scan, so doChords is false.
+	- form as printed: A (14 bars), B (11 bars), C (8 bars), D (8 bars, harmonized in bars 5-8 with "melody on bottom"), E (16 bars, whistling 8va then sop. loco), F (4-bar repeated vamp, 4x then 1.-5. / 6. endings, written here as a repeated 4-bar section with 1st/2nd endings), and G (8 bars, ending with fermata). Section marks E, F, G are grouped under Instr and End to match the allowed mark set.
+	TODO:
+	- proofread every note, rhythm, tie, and meter change against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 9: the scan prints a quarter rest at the end of a 4/4 bar (3 beats); written with a half rest to fill 4/4.
+	- B bar 2: the printed rhythm sums to 4.5 beats; adjusted beat 3 to eighth notes to fit 4/4.
+	- B bar 10: check the high ledger-line pitches (C#'''/D'''/E'''/C''').
+	- E bars 1-3 and 5-7: check the 16th-note pitches in the 8va whistling phrase.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 | s1 | s1 | \time 6/4 s1. | \myEndLine
+	\time 4/4 s1 | s1 | s1 | \time 6/4 s1. | \myEndLine
+	\time 4/4 s1 | s1 | s1 | s1 | \myEndLine
+	s1 | \time 6/4 s1. | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\time 4/4 s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	s1 | s1 | s1 | \time 6/4 s1. | \myEndLine
+	\time 4/4 s1 | s1 | s1 | \time 6/4 s1. | \myEndLine
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	\time 4/4 s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\repeat volta 2 {
+		s1 | s1 | s1 |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	s1 | s1 | s1 | \time 6/4 s1. | \myEndLine
+	\time 4/4 s1 | s1 | s1 | \time 6/4 s1. | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Funk Ballad" 4 = 92
+	\time 4/4
+	\key c \major
+
+	b'4 g'8 r8 a'4 d''4 ~ | d''4. a'8 g'8 a'8 r4 | b'4 r8 g'8 r8 a'8 d''4 ~ | \time 6/4 d''4. g'8 a'2 r2 |
+	\time 4/4 b'4 g'8 r8 a'4 d''4 ~ | d''4. a'8 g'8 a'8 r4 | b'4 r8 g'8 r8 a'8 d''4 ~ | \time 6/4 d''4. g'8 a'1 |
+	\time 4/4 b'4 r8 b'8 r2 | a'4 d''2 r4 | b'4 g'8 r8 a'4 d''4 ~ | d''4. a'8 g'8 a'8 r4 |
+	b'4 r8 g'8 r8 a'8 d''4 ~ | \time 6/4 d''4. g'8 a'1 |
+
+	\time 4/4 cis''4 a'8 r8 dis''4 e''4 ~ | e''4. ees''8 bes'8 b'8 f''4 | R1 |
+	r8 a4 bes8 ~ bes4. gis8 | a8 d'4 a'8 ~ a'4. a8 | d''4 ees''2 r8 a8 | d''2. r4 |
+	r8 gis8 \tuplet 3/2 { a8 cis'8 gis8 } \tuplet 3/2 { cis''4 a'4 d''4 } | \tuplet 3/2 { c''4 e''4 a'4 } bes''4. d''8 | cis'''4 d'''8( e'''8) c'''8 d''8 ~ d''4 | cis''2. r4 |
+
+	r8 ees''4. b'8 gis'8 r8 c''8 | g'4. b'8 g'4. a'8 | d''4 ees''2 r8 a'8 | d''2 d''2 |
+	gis'4 ~ \tuplet 3/2 { gis'8 ais'8 cis''8 } \tuplet 3/2 { dis''4 b'4 e''4 } | d''4 \tuplet 3/2 { r8 cis''8 e''8 } bes''4. g''8 | a''4. bes''8 g''8 bes'8 c''4 ~ | c''4. a'8 ~ a'4. r8 |
+
+	b'4 g'8 r8 a'4 d''4 ~ | d''4. a'8 g'8 a'8 r4 | b'4 r8 g'8 r8 a'8 d''4 ~ | \time 6/4 d''4. g'8 a'2 r2 |
+	\time 4/4 b'4 g'8 r8 a'4 d''4 ~ | d''4. a'8 g'8 a'8 r4 | b'4 r8 g'8 r8 a'8 d''4 ~ | \time 6/4 d''4. g'8 ~ g'2 r2 |
+
+	\time 4/4 r4 a''8 a''8 a''8. a''16 r16 a''16 a''16 a''16 ~ | a''8 a''8 a''16 a''16 a''16 gis''16 ~ gis''16 a''16 a''16 r16 r16 a''16 a''16 aes''16 ~ | aes''16 ees''16 bes''8 r4 r2 | R1 |
+	r4 a''8 a''8 a''8. a''16 r16 a''16 a''16 a''16 ~ | a''8 a''8 a''16 a''16 a''16 gis''16 ~ gis''16 a''16 a''16 r16 r16 a''16 a''16 aes''16 ~ | aes''16 ees''16 bes''8 r4 r2 | R1 |
+	r4 ees''8 ees''8 ees''8. d''16 r16 d''16 ees''16 d''16 | f''4. d''8 f''8 g'8 ~ g'4 | \tuplet 3/2 { r4 d''4 d''4 } d''8 g'8 d''16 c''16 f''8 ~ | f''2. r4 |
+	\tuplet 3/2 { r4 f''4 f''4 } f''8. c''16 f''16 e''16 a''8 ~ | a''4. g'8 ees''4 d''4 | \tuplet 3/2 { r4 dis''4 e''4 } e''8. b'16 e''16 d''16 g''8 ~ | g''2 r8 g'4. |
+
+	\repeat volta 2 {
+		ees'2 d''2 ~ | d''2 r8 ees''4. | d''4 \tuplet 3/2 { r8 aes'8 f'8 } ees''2 ~ |
+	} \alternative {
+		{
+			ees''2 r8 g'4. |
+		}
+		{
+			ees''1 |
+		}
+	}
+
+	b'4 g'8 r8 a'4 d''4 ~ | d''4. a'8 g'8 a'8 r4 | b'4 r8 g'8 r8 a'8 d''4 ~ | \time 6/4 d''4. g'8 ~ g'2 r2 |
+	\time 4/4 b'4 g'8 r8 a'4 d''4 ~ | d''4. a'8 g'8 a'8 r4 | b'4 r8 g'8 r8 a'8 d''4 ~ | \time 6/4 d''4. g'8 ~ g'2 r2\fermata |
+}
+{% endif %}

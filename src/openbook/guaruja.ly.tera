@@ -1,0 +1,141 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Guaruja"
+style = "Jazz"
+composer = "Randy Brecker"
+piece = "Medium Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d5317e95-746e-4268-af66-5bed79f766ff"
+location = "New_Real_1:129"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from The New Real Book Vol. 1: real_books_archive.gi/newreal1.pdf, PDF pages 144-145, printed pages 129-130 (printed title "Guarujá").
+	- form: 8-bar A, 10-bar B (bar 2 in 2/4, returning to 4/4 at bar 3), 8-bar C (with coda sign at bar 8; head played twice: 1st time rubato till C, 2nd time in tempo; solos on A, B, vamp on C, then D.C. al Coda), and 5-bar Coda (4-bar repeated vamp for trumpet solo + 1-bar cue).
+	- tempo (Medium Funk, quarter = 74 at C) and key signature (no sharps or flats) as printed.
+	TODO:
+	- proofread every note, rhythm, chord, meter change, repeat and coda against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 3-4 and 6-7: verify exact triplet/sixteenth-note rhythms and ornamentation (mordents/turns in A bar 8 and B bar 1).
+	- B bar 10: verify the exact rhythm and accidentals on beats 3-4 leading into C.
+	- C bars 1-8 and Coda: bass/piano rhythmic comping figures are omitted in VoiceReal during rests/vamp.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e2:m11 a2:3.5.9/cis |
+	c4:6/bes g2.:7.9-.4 |
+	c2:maj7.5+ f2:maj7 |
+	a2:7.9-.4 a4:7.5- a4:7 | \myEndLine
+	d2:m7 b2:7.5- |
+	g2:9.4 g2:7.9-.4 |
+	c2:maj7.5+ c2:maj7 |
+	ees2:m9 e4:m9 a4:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d2:maj7.5+ e2:m7 |
+	f2:dim7.7+ |
+	d1:maj7 |
+	d1:dim7.7+ | \myEndLine
+	d2:maj7 d2:9.4 |
+	s2 c4:13.4 g4:13.4 |
+	aes2:9.4 aes2:13.9- | \myEndLine
+	bes2:9.4 bes2:13.9- |
+	c2:9.4 c2:13.9- |
+	f4:m7 des4:m7 ges4:13 a4:13.4 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a2:13.4 a2:13.11+.9- |
+	a4.:13.4 a2:13.11+.9- aes8:13.4 |
+	g2:13.4 g2:13.11+.9- | \myEndLine
+	g2:13.4 g2:13.11+.9- |
+	a2:13.4 a2:13.11+.9- |
+	a4.:13.4 a2:13.11+.9- aes8:13.4 | \myEndLine
+	g2:13.4 g2:13.11+.9- |
+	g4.:13.4 g2:13.11+.9- a8:13.4 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		a2:13.4 a2:13.11+.9- |
+		a4.:13.4 a2:13.11+.9- aes8:13.4 |
+		g2:13.4 g2:13.11+.9- |
+		g4.:13.4 g2:13.11+.9- a8:13.4 | \myEndLine
+	}
+	a1:9.4 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Funk" 4 = 74
+	\time 4/4
+	\key c \major
+
+	fis'4 g'4. a'8 b'8. r16 |
+	c''4 cis''8 d''8 ~ d''8 c''8 b'8 c''8 |
+	b'4 \times 2/3 { c''8 b'8 a'8 } c''4 r16 a'16 gis'16 a'16 |
+	b'4 \times 2/3 { d''8 e''8 d''8 } \times 2/3 { c''8 d''8 c''8 } a'8 g'8 |
+	f'4 g'4 a'4 cis''4 |
+	d''4 \times 2/3 { r8 a'8 b'8 } d''4. r16 c''16 |
+	c''8 d''8 c''8 cis''8 b'4 \times 2/3 { r8 g'8 a'8 } |
+	bes'4 a'4 g'4 a'4 |
+
+	fis'4 gis'4 a'4 b'4 |
+	\time 2/4
+	\times 2/3 { r8 cis''8 d''8 } e''8. e''16 |
+	\time 4/4
+	cis''8 b'8 a'2. |
+	r4 r16 cis''16 d''16 e''16 ~ e''4.. e''16 |
+	fis'8 g'8 a'2. ~ |
+	a'2 r8 g''8 f''8 e''8 |
+	ees''4 \times 2/3 { d''8 c''8 bes'8 } ees''4. d''8 |
+	r4 \times 2/3 { r8 ees''8 d''8 } f''4. ees''8 |
+	r4 \times 2/3 { r8 f''8 ees''8 } g''4.\fermata f''8 |
+	f''4. ees''8 c''4 d''8. c''16 |
+
+	r4 r16 b'16 a'16 g'16 fis'8 a'8 r4 |
+	r16 a'16 gis'16 fis'16 \times 2/3 { d''8 c''8 b'8 } a'8 g'8 r4 |
+	r8. a'16 g'8 f'8 e'8 f'8 \times 2/3 { bes'8 a'8 g'8 } |
+	f'8\staccato e'8\staccato d'8\staccato e'8 r2 |
+	r8 r16 fis'16 g'8 a'8 b'8 cis''8 d''8 b'8 |
+	a'8 g'8 fis'8 g'8 a'8 g'8 r4 |
+	r8. a'16 g'8 f'8 e'8 f'8 \times 2/3 { bes'8 a'8 g'8 } |
+	f'8\staccato e'8\staccato d'8\staccato e'8\staccato d'2^\coda |
+
+	\repeat volta 2 {
+		r1^\coda _\markup{ \bold\tiny {Vamp & Solo till cue} } |
+		r1 |
+		r1 |
+		r1 |
+	}
+	r1 _\markup{ \bold\tiny {On Cue} } |
+}
+{% endif %}

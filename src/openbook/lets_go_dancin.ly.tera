@@ -1,0 +1,189 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Let's Go Dancin'"
+style = "Jazz"
+composer = "Victor Feldman"
+piece = "Bright Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e406c943-8a5f-49a4-919b-56a6203bab33"
+location = "New_Real_1:185"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol 1: real_books_archive.gi/newreal1.pdf, PDF pages 200-201, printed pages 185-186.
+	- form as printed: 2-beat pickup into repeated 14-bar A with 2-bar 1st and 2nd endings, 28-bar B (ending with D.S. al Coda), and 5-bar Coda (with Fine on bar 5).
+	- alternate solo chords printed in parentheses in the scan are omitted in ChordsReal.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 9: verify the chromatic line (D5, C#5, B4, A#4, B4) over F#m7.
+	- B bar 7: G4 is printed without a sharp over Emaj7; check whether G#4 is intended.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2
+	s2 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		a1:m7 |
+		d1:sus4.9 |
+		g1:maj7 |
+		e1:m7 | \myEndLine
+		a1:m7 |
+		d1:sus4.9 |
+		g1:maj7 |
+		s1 | \myEndLine
+		fis1:m7 |
+		b1:7 |
+		a2/e e2:maj7 |
+		s1 | \myEndLine
+		e1:m7 |
+		a1:7 |
+	} \alternative {
+		{
+			a1:m7 |
+			d1:sus4.9 | \myEndLineVoltaNotLast
+		}
+		{
+			a1:m7 |
+			a1:m9/g | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	fis1:m9 |
+	b1:9 |
+	a2:maj7/e e2:maj7 |
+	cis1:m7 | \myEndLine
+	fis1:m7 |
+	b2:sus4.9 b2:9 |
+	e1:maj7 |
+	bes1:9.5- | \myEndLine
+	a1:m7 |
+	d1:sus4.9 |
+	c2/g g2:maj7 |
+	e1:m7 | \myEndLine
+	f1:sus4.13 |
+	s1 |
+	ees1:sus4.13 |
+	s1 | \myEndLine
+	f1:sus4.13 |
+	s1 |
+	ees1:sus4.13 |
+	s1 | \myEndLine
+	d1:sus4.9 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	a1:m7 |
+	a2:m9 d2:7 |
+	f2:m9 bes2:7 |
+	d2:m9 g2:7 |
+	c1:6 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright Samba" 2 = 146
+	\time 2/2
+	\key g \major
+
+	\partial 2
+	b'4-. d''4-. |
+
+	\repeat volta 2 {
+		e''4^\markup { \musicglyph #"scripts.segno" } d''8 d''8 r8 c''8 r8 d''8 |
+		r2 g'4-. b'4-. |
+		c''4^\prall ( b'4-. ) r2 |
+		r2 b'4-. d''4-. |
+		e''4^\markup { \italic "(flute)" } d''8 d''8 r8 c''8 r8 d''8 |
+		r2 g'4-. b'4-. |
+		c''4^\prall ( b'4-. ) r2 |
+		r2 gis'4-. b'4-. |
+		d''4 cis''8 b'8 r8 ais'8 r8 b'8 |
+		r2 fis'4-. a'4-. |
+		b'4. gis'8 ~ gis'2 |
+		r2 e'4 g'4 |
+		g'4. g'8 ~ g'4 a'4 |
+		ais'4. b'8 ( c''4 ) d''4^\markup { \musicglyph #"scripts.coda" } |
+	} \alternative {
+		{
+			e''4. d''8 r2 |
+			r2 b'4-. d''4-. |
+		}
+		{
+			e''2 c''2 |
+			b'2 g'2 |
+		}
+	}
+
+	b'1 ~ |
+	b'2 fis'4 gis'4 |
+	a'4. gis'8 ~ gis'4 cis''4 |
+	b'2 gis'2 |
+	a'1 ~ |
+	a'2 e'2 |
+	g'1 ~ |
+	g'4 r4 b'2 |
+	e''1 ~ |
+	e''2 a'4 b'4 |
+	c''4. b'8 ~ b'4 d''4 |
+	c''2 a'2 |
+	g'2. d''4 ~ |
+	d''2 c''2 |
+	f'2. c''4 ~ |
+	c''2 bes'2 |
+	g'2. d''4 ~ |
+	d''2 c''2 |
+	f'2. c''4 ~ |
+	c''2 bes'2 |
+	a'1^\markup { \italic "tr." } ~ |
+	a'1 ~ |
+	a'1 ~ |
+	a'1 ~ |
+	a'1 ~ |
+	a'1 ~ |
+	a'1 |
+	r2 b'4-. d''4-._\markup { \italic "D.S. al Coda" } |
+
+	e''2^\markup { \musicglyph #"scripts.coda" } d''2 |
+	c''2 a'2 |
+	g'2 f'2 |
+	e'2 d'2 |
+	a'4->_\markup { \bold\tiny {(fine)} } r4 r2 |
+}
+{% endif %}

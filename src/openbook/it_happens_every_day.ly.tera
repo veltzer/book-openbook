@@ -1,0 +1,157 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "It Happens Every Day"
+style = "Jazz"
+composer = "Joe Sample"
+piece = "Med-Slow Funk/Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "fca78c60-724e-4e1f-bfc9-16240344406b"
+location = "New_Real_1:161"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1: real_books_archive.gi/newreal1.pdf, PDF pages 176-177, printed pages 161-162.
+	- form as printed for the head: 8-bar Intro (4-bar repeated solo piano figure + 4-bar vamp), repeated 9-bar A (8 bars with 1-bar 1st/2nd endings, Segno at A), repeated 5-bar B (4 bars with 1-bar 1st ending / 2-bar 2nd ending + 1-bar Eb9sus break to Coda), and 1-bar Coda (vamp/fade).
+	- the scan also includes a Piano Solo section C (A-section form with D.S. al Coda); omitted from this lead sheet.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 1-4: solo piano two-voice writing is reduced to the upper voice; bars 5-8: rhythmic chordal vamp is represented by its top/inner line.
+	- A bar 3 beat 4 and bar 6 beat 4: 16th-note melody figures are slightly crowded in the scan; verify exact pitches.
+	- B bar 5 (2nd ending bar 2) beat 4 and bar 6 break: verify exact 16th-note pickup into the Coda/vamp.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		aes2:maj7.5- g4:sus4 g4 |
+		aes2:maj7.5- g2 |
+		ges2:maj7.5- f4:sus4 f4 |
+		ges2:maj7.5- f2 | \myEndLine
+	}
+	bes4:m9 aes4:m9 ges4:9^7 a4/e |
+	s1 |
+	bes4:m9 aes4:m9 ges4:9^7 f4:7.9- |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes2:m7 f2:m7 |
+		aes1:m7 |
+		bes2:m7 c2:m7 |
+		aes2:m7 d2/e | \myEndLine
+		ces2:maj7 bes2:7.9+.5+ |
+		ees2:m7 aes4:9sus aes4:13.11+ |
+		des2.:9sus g4:9.11+ |
+	} \alternative {
+		{
+			ges2:maj7 f2:13.9- | \myEndLineVoltaNotLast
+		}
+		{
+			ges4:maj7 ges8:maj7 des8:maj9/f e8:m7.13 g8:maj7/a s4 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		aes4.:maj7 bes8:maj7 c2:maj7 |
+		fis4:m7 cis4:m7 d2:maj7 |
+		ges4.:maj7 aes8:maj7 bes2:maj7 |
+	} \alternative {
+		{
+			e4:m7 b4:m7 c2:maj7 | \myEndLineVoltaNotLast
+		}
+		{
+			gis4:m7 cis4:m7 fis4:m7 b4:m7 |
+			e2:m7 d2:9sus | \myEndLineVoltaLast
+		}
+	}
+	ees1:9sus | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	bes4:m7 f4:m7 aes4:m7 ees4/des | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med-Slow Funk/Latin" 4 = 62
+	\time 4/4
+	\key bes \minor
+
+	\repeat volta 2 {
+		g'8 d''8 r8 c''8 ~ c''8 d''8 d''8 b'8 |
+		g'8 d''8 r8 c''8 b'2 |
+		f'8 c''8 r8 bes'8 ~ bes'8 c''8 c''8 a'8 |
+		f'8 c''8 r8 bes'8 a'2 |
+	}
+	f'8 f'8 ~ f'8 ees'8 ~ ees'8 des'8 ~ des'8 e'8 |
+	e'8 r8 r2. |
+	f'8 f'8 ~ f'8 ees'8 ~ ees'8 des'8 ~ des'8 ees'8 |
+	ees'4 r2 r8. f'16 |
+
+	\repeat volta 2 {
+		f'16 bes'8 c''16 ~ c''16 f''8 f''16 ~ f''16 ees''8 aes'16 ~ aes'8. f'16 |
+		aes'8 ges'16 aes'16 ~ aes'16 aes'16 aes'8 ~ aes'4.. c'16 |
+		f'16 bes'8 c''16 ~ c''16 f''8 f''16 ~ f''16 ees''8 d''16 ~ d''16 ees''16 f''8 |
+		aes'8 ges'16 aes'16 ~ aes'16 aes'16 aes'16 fis'16 ~ fis'2 |
+		ees'16 ges'16 bes'16 ees''16 r16 f''16 r16 f''16 ~ f''8 d''8 aes'8 bes'8 |
+		ees'16 ees'16 ees'16 f'16 ges'16 aes'8 aes'16 ~ aes'16 aes'8 aes'16 ~ aes'16 ges'8 f'16 |
+		f'8 f'16 ges'16 ~ ges'16 f'16 f'8 ~ f'16 g'16 aes'16 a'16 bes'4 |
+	} \alternative {
+		{
+			f'2 r2 |
+		}
+		{
+			f'2 f'8 r16 fis'16 r16 gis'8. |
+		}
+	}
+
+	\key c \major
+	\repeat volta 2 {
+		aes'4. bes'8 ~ bes'2 |
+		cis''16 e''16 d''16 gis'16 a'8 b'8 a'2 |
+		ges'4. aes'8 bes'2 |
+	} \alternative {
+		{
+			g'16 b'16 a'16 g'16 fis'8 g'8 e'2 |
+		}
+		{
+			\times 4/6 { gis'8 cis''16 r16 b'16 a'16 } gis'4 \times 4/6 { fis'8 b'16 r16 a'16 g'16 } fis'4 |
+			\times 4/6 { g'8 c''16 r16 b'16 g'16 } e'4 ~ e'8 e'16 e'16 e'16 r16 r16 d'16 |
+		}
+	}
+	f'4. f'16 f'16 r4 r8. f'16 |
+
+	\key bes \minor
+	f'16 bes'8 c''16 ~ c''16 f''8 f''16 ~ f''16 ees''8 aes'16 ~ aes'8. f'16\fermata |
+}
+{% endif %}

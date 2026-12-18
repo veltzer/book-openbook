@@ -1,0 +1,168 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I Mean You"
+style = "Jazz"
+composer = "Thelonious Monk, Coleman Hawkins"
+piece = "Med. Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e60b8c74-6d0c-4d40-afb1-6ca6b7b59ed4"
+location = "New_Real_1:143"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1: real_books_archive.gi/newreal1.pdf, PDF pages 158-159, printed pages 143-144.
+	- form as printed for the head: 4-bar Intro (with 1-beat pickup), repeated 8-bar A with 1st and 2nd endings, 8-bar B, 8-bar C (with 2/4 bar at bar 8), and 4-bar D ending with fermata and "(fine)".
+	- the scan also includes solo chorus letters E, F, G (AABA form without the 2/4 bar and D outro) with instruction "Solo on EEFG; After solos, D.C. al fine"; omitted from this lead sheet.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bar 4 and D bar 4: high piano chord hit on beat 2-and is transcribed as top note bes''.
+	- A/C bars 1, 4, 5, 6 and 1st ending bar 2: inner-voice thirds/dyads and grace-note dyads are reduced to the top melody voice.
+	- B bar 1: "(Eb9)" is printed in parentheses above Db7.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "Intro"
+	\startPart
+	ees1:7sus |
+	s1 |
+	s1 |
+	ees1:13 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:6 |
+		s1 |
+		des1:7 |
+		d1:7 | \myEndLine
+		g1:m7 |
+		c1:7sus |
+	} \alternative {
+		{
+			a2:m7 d2:7 |
+			g2:m7 c2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			f1:6 |
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	des1:7 |
+	s1 |
+	f1:6 |
+	s1 | \myEndLine
+	des1:7 |
+	s1 |
+	ges1:7 |
+	g2:m7 c2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f1:6 |
+	s1 |
+	des1:7 |
+	d1:7 | \myEndLine
+	g1:m7 |
+	c1:7sus |
+	f1:6 |
+	\time 2/4
+	s2 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\time 4/4
+	ees1:7sus |
+	s1 |
+	s1 |
+	ees1:13 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Swing" 4 = 162
+	\time 4/4
+	\key f \major
+
+	\partial 4 f'8 aes'8 |
+
+	bes'8 c''8 d''8 c''8 d''8 c''8 d''8 bes'8 |
+	ees''4 d''8 c''8 r8 aes'4 bes'8 |
+	g'8 bes'8 c''8 d''8 ees''8 d''8 c''8 bes'8 |
+	r4 r8 bes''8 r4 r8 c''8 ~ |
+
+	\repeat volta 2 {
+		c''8 c''8 bes'8 a'8 f'8 d'8 c'4 |
+		d'4 r4 r8 c'8 d'4 |
+		f'4 r4 r8 ees'4 f'8 ~ |
+		f'8 ees'4 a'8 ~ a'4. f''8 ~ |
+		f''8 d''8 c''8 bes'8 g'8 f'8 d'4 |
+		f'4 r4 r8 c''8 c''4 |
+	} \alternative {
+		{
+			f'4 r4 r8 c'8 d'4 |
+			f'4 r4 r8 c'8 r8 c''8 |
+		}
+		{
+			f'4 r4 r8 c'8 d'4 |
+			f'4 r4 r8 c'8 d'4 |
+		}
+	}
+
+	f''1 ~ |
+	f''2 \times 2/3 { c''4 a'4 ges'4 } |
+	c'1 ~ |
+	c'2 r8 c'8 d'4 |
+	d'1 ~ |
+	d'2 aes'8 ges'8 f'8 des'8 |
+	b8 c'8 des'4 ees'2 ~ |
+	ees'2. r8 c''8 ~ |
+
+	c''8 c''8 bes'8 a'8 f'8 d'8 c'4 |
+	d'4 r4 r8 c'8 d'4 |
+	f'4 r4 r8 ees'4 f'8 ~ |
+	f'8 ees'4 a'8 ~ a'4. f''8 ~ |
+	f''8 d''8 c''8 bes'8 g'8 f'8 d'4 |
+	f'4 r4 r8 c''8 c''4 |
+	f'4 r4 r8 c'8 d'4 |
+	\time 2/4
+	f'4 r8 aes'8 |
+
+	\time 4/4
+	bes'8 c''8 d''8 c''8 d''8 c''8 d''8 bes'8 |
+	ees''4 d''8 c''8 r8 aes'4 bes'8 |
+	g'8 bes'8 c''8 d''8 ees''8 d''8 c''8 bes'8 |
+	r4 r8 bes''8 ~ bes''2\fermata _\markup{ \bold\tiny {Fine} } |
+}
+{% endif %}

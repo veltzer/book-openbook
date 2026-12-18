@@ -1,0 +1,249 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Not Ethiopia"
+style = "Jazz"
+composer = "Michael Brecker"
+piece = "Fast Samba/Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e4d57895-abb8-4408-a022-4f12c9a24c0b"
+location = "New_Real_1:243"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book pages: real_books_archive.gi/newreal1.pdf, PDF pages 258-259, printed pages 243-244.
+	- form as printed: Intro (6 bars + 16-bar F7sus vamp), A (16-bar repeated section with 1st and 2nd endings, Segno on 2nd ending), B (16-bar Half-Time Feel), C (16-bar Orig. Feel with Coda sign + 6-bar tag), D (32-bar solo vamp), E (32-bar solo changes, repeated), F (16-bar On Cue vamp), and 3-bar Coda.
+	- horn parts in Intro, A, B, and C are printed in two/three voices; top voice is transcribed here.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A/C bar 15 (1st ending of A / bar 15 of C): verify rhythm of beat 2-4 (Bb4-C5-Bb4-D5-F5).
+	- B bars 1-16: verify exact top-voice pitches and ties in the Half-Time Feel section.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	bes2:maj7 aes2:m7 |
+	des2/ges d2/e |
+	e2/d f4/c b4:maj7.5- |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	f1*16:7sus4 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:7sus4 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		f1:7sus4 |
+		s1 |
+		s2. f4 |
+		ees2:sus4/f f2 | \myEndLine
+		f1:7sus4 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		f1:7sus4 |
+		s1 |
+	} \alternative {
+		{
+			ees1:5.9 |
+			d1:m/ees | \myEndLineVoltaNotLast
+		}
+		{
+			bes1:9-.4 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1/des |
+	ees1:maj7.5- |
+	ces1:maj7.5- | \myEndLine
+	s1 |
+	des1/ces |
+	s1 |
+	f1/ees |
+	e2:maj7.5- des2/ees | \myEndLine
+	s1 |
+	des1/d |
+	s1 |
+	f2/des g2/aes |
+	ges1:maj7.5- | \myEndLine
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f1:7sus4 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	f1:7sus4 |
+	s1 |
+	s2. f4 |
+	ees2:sus4/f f2 | \myEndLine
+	f1:7sus4 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	f1:7sus4 |
+	s1 |
+	ees1:5.9 |
+	d1:m/ees | \myEndLine
+	bes2:maj7 aes2:m7 |
+	des2/ges d2/e |
+	e2/d f4/c b4:maj7.5- | \myEndLine
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		f1*32:7sus4 | \myEndLine
+	}
+	\repeat volta 2 {
+		bes1*4:7sus4 |
+		bes1*4:13sus4 |
+		ces1*4:maj7/bes |
+		bes1*4:m9 | \myEndLine
+		b1*4:maj7 |
+		bes1*4:13sus4 |
+		ces1*4:maj7/bes |
+		ges1*4:maj7.5- | \myEndLine
+	}
+	f1*16:7sus4 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	bes2:maj7 aes2:m7 |
+	des2/ges d2/e |
+	e2/d f4/c b4:maj7.5- | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast Samba/Funk" 2 = 152
+	\time 4/4
+	\key c \major
+
+	d'2 ees'2 |
+	f'2 fis'2 |
+	gis'2 a'4\staccato ais'4 ~ |
+	ais'1 ~ |
+	ais'1 ~ |
+	ais'1 |
+	R1*16 |
+
+	\repeat volta 2 {
+		r8 f''4\staccato e''8 ees''8 c''8 b'8 c''8 |
+		fis'8 gis'8 fis'8 f'8 g'8 bes'8 aes'8 g'8 |
+		f'8 d'8 f'8 bes'8 c''2 |
+		des''8 r8 c''2. |
+		r8 f''4\staccato e''8 ees''8 c''8 b'8 c''8 |
+		fis'8 gis'8 fis'8 f'8 g'8 bes'8 aes'8 g'8 |
+		f'8 d'8 f'8 bes'8 c''4. e''8 |
+		ees''8 r8 c''2. |
+		r8 f''4\staccato e''8 ees''8 c''8 b'8 c''8 |
+		fis'8 gis'8 fis'8 f'8 g'8 bes'8 aes'8 g'8 |
+		f'8 d'8 f'8 bes'8 c''2 |
+		des''8 r8 c''2. |
+		f''4 r4 fis'8 g'8 gis'8 fis'8 |
+		g'8 ais'8 cis''8 d''8 ees''8 des''8 c''8 bes'8 |
+	} \alternative {
+		{
+			bes'4. c''8 ~ c''8 bes'8 d''8 f''8 |
+			f''8 g''8 c''4 r2 |
+		}
+		{
+			ces''1\segno |
+		}
+	}
+
+	a'4. bes'8 a'2 ~ |
+	a'2 g'2 |
+	bes'1 ~ |
+	bes'2. aes'4 |
+	aes'1 |
+	R1 |
+	\times 2/3 { a'2 bes'2 a'2 } |
+	gis'2 fis'4 aes'4 ~ |
+	aes'2. ges'4 |
+	f'1 |
+	R1 |
+	a'4. bes'8 c''4 d''4 |
+	c''1 ~ |
+	c''1 ~ |
+	c''1 ~ |
+	c''1 |
+
+	r8 f''4\staccato e''8 ees''8 c''8 b'8 c''8 |
+	fis'8 gis'8 fis'8 f'8 g'8 bes'8 aes'8 g'8 |
+	f'8 d'8 f'8 bes'8 c''2 |
+	des''8 r8 c''2. |
+	r8 f''4\staccato e''8 ees''8 c''8 b'8 c''8 |
+	fis'8 gis'8 fis'8 f'8 g'8 bes'8 aes'8 g'8 |
+	f'8 d'8 f'8 bes'8 c''4. e''8 |
+	ees''8 r8 c''2. |
+	r8 f''4\staccato e''8 ees''8 c''8 b'8 c''8 |
+	fis'8 gis'8 fis'8 f'8 g'8 bes'8 aes'8 g'8 |
+	f'8 d'8 f'8 bes'8 c''2 |
+	des''8 r8 c''2. |
+	f''4 r4 fis'8 g'8 gis'8 fis'8 |
+	g'8 ais'8 cis''8 d''8 ees''8 des''8 c''8 bes'8 |
+	bes'4. c''8 ~ c''8 bes'8 d''8 f''8 |
+	f''8 g''8 c''4 r2\coda |
+	d'8 ees'8 f'8 aes'8 bes'8 des''8 ees''8 bes'8 |
+	des''8 ees''8 bes'8 des''8 fis'8 gis'8 a'8 cis''8 |
+	e''8 b'8 a''8 e''8 ais''2 ~ |
+	ais''1 ~ |
+	ais''1 ~ |
+	ais''1 |
+
+	\repeat volta 2 {
+		R1*32 |
+	}
+
+	\repeat volta 2 {
+		R1*32 |
+	}
+
+	R1*16 |
+
+	d'8 ees'8 f'8 aes'8 bes'8 des''8 ees''8 bes'8 |
+	des''8 ees''8 bes'8 des''8 fis'8 gis'8 a'8 cis''8 |
+	e''8 b'8 a''8 e''8 ais''4 r4 |
+}
+{% endif %}

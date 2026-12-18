@@ -1,0 +1,137 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Rush Hour"
+style = "Jazz"
+composer = "Russell Ferrante, Robben Ford"
+piece = "Med.-Up Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c962fb7a-a871-4b02-836f-5393926bf0e8"
+location = "New_Real_1:301"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody (guitar/organ upper line in A and Coda, upper staff melody in B) and chord changes by eye from the scanned New Real Book Vol. 1 pages: real_books_archive.gi/newreal1.pdf, PDF pages 316-317, printed pages 301-302.
+	- form as printed: 4-bar Intro, repeated 8-bar A with 1st and 2nd endings, repeated 8-bar B with 1st and 2nd endings (To Coda at end of 2nd ending), and 3-bar Coda (after D.S. al Coda).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro: rhythmic bass/piano vamp with chord hits; transcribed as rests in the melody staff.
+	- A: dense two-part guitar/organ dyads and glissandos; upper line transcribed, check exact 16th-note subdivisions and accidentals in bars 1-8.
+	- Coda bars 1-2: printed "(gtr., 8va b.)"; check exact pitches against the bass/guitar unison.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s4 e4:m7 e4/fis g4:7.9+.5+ |
+	cis4:sus4.7.13 dis4:sus4.7.9 cis2:sus4.7.13 |
+	s4 dis4:sus4.7.9 cis4:sus4.7.13 a4:maj7.5+ |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		cis1:13 | s1 | s1 | a1:maj7.5+ | \myEndLine
+		cis1:13 | s1 | s2. a4:maj7.5+ |
+	} \alternative {
+		{
+			s4 e4:m7 e4/fis g4:7.9+.5+ | \myEndLineVoltaNotLast
+		}
+		{
+			s4 e4:m7 e4/fis g4:7.9+.5+ | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		cis1:sus4.7.13 | cis1:7.9+.5+ | fis1:m7 | b1:13 | \myEndLine
+		c1:maj7 | b1:7.9+.5+ | e1:m11 |
+	} \alternative {
+		{
+			s4 e4:m7 e4/fis g4:7.9+.5+ | \myEndLineVoltaNotLast
+		}
+		{
+			s4 e4:m7 e4/fis g4:7.9+.5+ | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	cis4:sus4.7.13 dis4:sus4.7.9 cis2:sus4.7.13 |
+	dis2:sus4.7.9 cis2:sus4.7.13 |
+	a1:maj7.5+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med.-Up Funk" 4 = 122
+	\time 4/4
+	\key c \major
+
+	r1 | r1 | r1 | r1 |
+
+	\repeat volta 2 {
+		r2^\markup { \musicglyph "scripts.segno" } r16 ais''16 cis'''16 b''16 gis''16 a''16 gis''16 fis''16 |
+		gis''16 fis''16 e''16 dis''16 cis''16 dis''16 e''8 r16 cis''16 b'16 cis''16 dis''16 e''16 b'16 gis'16 |
+		fis'16 gis'8. fis'16 gis'8. a'4 r4 |
+		r8. e'16 fis'16 gis'16 a'16 b'16 cis''16 dis''16 e''16 fis''16 gis''16 a''16 gis''16 fis''16 |
+		gis'2 r16 ais''16 cis'''16 b''16 gis''16 a''16 gis''16 fis''16 |
+		gis''16 fis''16 e''16 dis''16 cis''16 dis''16 e''8 r16 cis''16 b'16 cis''16 dis''16 e''16 b'16 gis'16 |
+		fis'16 gis'8. fis'16 gis'8. ~ gis'8 r16 gis'16 r16 a'16 r16 b'16 |
+	} \alternative {
+		{
+			cis'16 dis'16 e'16 fis'16 a'4-> a'4-> a'4-> |
+		}
+		{
+			cis'16 dis'16 e'16 fis'16 a'4-> a'4 a'8 g'8 |
+		}
+	}
+
+	\repeat volta 2 {
+		gis''1 |
+		r4 \times 2/3 { r8 cis''8 b'8 } \times 2/3 { d''4 d''8 } \times 2/3 { cis''8 b'8 a'8 } |
+		fis'8 a'8 a'8 fis'8 ~ fis'2 |
+		fis'4 gis'4 \times 2/3 { a'4 b'8 ~ } \times 2/3 { b'8 cis''8 d''8 } |
+		e''1 |
+		r4 \times 2/3 { fis'8 gis'8 a'8 } \times 2/3 { b'4 b'8 ~ } \times 2/3 { b'8 a'8 g'8 } |
+		\times 2/3 { a'8 b'8 a'8 } g'2. |
+	} \alternative {
+		{
+			r2 r4 b'4 |
+		}
+		{
+			r1^\markup { "To Coda" \musicglyph "scripts.coda" } |
+		}
+	}
+
+	r16^\markup { \musicglyph "scripts.coda" } gis'16 a'8 r16 gis'16 a'8 r16 gis'16 a'8 b'8 a'8 |
+	gis'16 fis'16 e'16 dis'16 cis'16 dis'16 e'8 r16 cis'16 b16 cis'16 dis'16 e'16 dis'16 cis'16 |
+	cis''1\fermata |
+}
+{% endif %}

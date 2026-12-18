@@ -1,0 +1,110 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "E.S.P."
+style = "Jazz"
+composer = "Wayne Shorter"
+piece = "Fast Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1714c3e3-a798-4785-bcd1-31cde5826371"
+location = "New_Real_1:90"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book page: real_books_archive.gi/newreal1.pdf, PDF page 105, printed page 90.
+	- form as printed: 16-bar repeated A with 1st and 2nd endings (32-bar A-A' form).
+	- "Bass walks in 2 for head, 4 for solos. 'pn. tacet' sections are observed during the head only."
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- 2nd ending bar 3 (Dbm7 Gb7): verify exact rhythm of beats 2-4 (ees''4. c''4. bes'4 vs dotted-eighth/sixteenth syncopation).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		e1:7.9+.5+ |
+		s1 |
+		f1:maj7 |
+		s1 | \myEndLine
+		e1:7.9+.5+ |
+		s1 |
+		ees1:maj7.11+ |
+		s1 | \myEndLine
+		d1:7 |
+		ees1:maj7.11+ |
+		e1:7 |
+		f2:maj7 ees2:maj7 | \myEndLine
+	} \alternative {
+		{
+			d1:m9 |
+			g1:7 |
+			g1:m7 |
+			ges1:maj9 | \myEndLineVoltaNotLast
+		}
+		{
+			des1:9.11+ |
+			g1:m7 |
+			des2:m7 ges2:7 |
+			f1:maj7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast Swing" 4 = 268
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+		d''4. a'8 ~ a'4. f'8 ~ |
+		f'4. bes'8 ~ bes'8 d''8 c''8 a'8 ~ |
+		a'4. f'8 ~ f'4. d''8 |
+		c''8 a'8 ~ a'2 r4 |
+		r4 r8 d''8 ~ d''4 a'8 f'8 ~ |
+		f'4. bes'8 ~ bes'8 d''8 c''8 a'8 ~ |
+		a'4. f'8 ~ f'4. bes'8 ~ |
+		bes'8 a'8 ~ a'2 r4 |
+		d''2.. bes'8 |
+		a'2. g'8 f'8 |
+		e'4. a'8 ~ a'8 c''8 a'8 g'8 ~ |
+		g'2 a'4. g'8 ~ |
+	} \alternative {
+		{
+			g'2. b'!8 a'8 |
+			g'4 c''4\staccato b'!4 a'8 g'8 ~ |
+			g'4. d'8 ~ d'4 r4 |
+			r1 |
+		}
+		{
+			g'2 ges'4. f'8 ~ |
+			f'2 \tuplet 3/2 { a'4 c''4 d''4 } |
+			ees''4. c''4. bes'4 ~ |
+			bes'8 c''8 d''2. |
+		}
+	}
+}
+{% endif %}

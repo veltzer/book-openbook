@@ -1,0 +1,274 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Cubano Chant"
+style = "Jazz"
+composer = "Ray Bryant"
+piece = "Medium-Up Funky Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "886404ee-c78f-4d8b-a51f-946e04daa34f"
+location = "New_Real_1:59"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book page: real_books_archive.gi/newreal1.pdf, PDF pages 74-75, printed pages 59-60.
+	- form as printed: 1-eighth pickup into repeated 8-bar Intro (with 1st and 2nd endings), 16-bar A (Segno), 8-bar B, 14-bar C (with Coda sign at bar 13 and solo break at bar 14), solo sections D (repeated 12-bar blues with 1st/2nd endings), E (8 bars), F (8 bars) ("Solo on DDEF; After solos, D.S. al Coda"), and 7-bar Coda.
+	- where the scan prints piano voicings or octave doublings (Intro, A, C), the top melody line is transcribed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify the exact chord-change subdivisions in Intro bars 1-7 and C bars 9-13.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+		ees2:m f4.:m/bes ees8:m |
+		s2 f2:m/bes |
+		ees2:m7 aes4./bes bes8:m/ees |
+		s1 | \myEndLine
+		bes2:m/ees aes4./bes ees8:m7 |
+		s2 f2:m/bes |
+		ees2:m f4.:m/bes ees8:m |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			ees1:m | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	r1 |
+	s1 |
+	des2 ees4:m bes4:m7 |
+	ees1:m | \myEndLine
+	r1 |
+	s1 |
+	des2 aes4:m7 bes4:m7 |
+	ees1:m | \myEndLine
+	r1 |
+	s1 |
+	des2 ees4:m bes4:m7 |
+	ees1:m | \myEndLine
+	r1 |
+	s1 |
+	des2 aes4:m7 bes4:m7 |
+	ees1:m | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	aes2:m7 ges4.:7 f8:7 |
+	bes1:7.5+ |
+	aes2/ees ees2:m7 |
+	ees1:7 | \myEndLine
+	des4/aes aes4.:m7 ges4.:7 |
+	f1:7 |
+	bes2:7 f4 bes4:7 |
+	ges4:7 f4:7 e4:7 bes4 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	r1 |
+	s1 |
+	des2 ees4:m bes4:m7 |
+	ees1:m | \myEndLine
+	r1 |
+	s1 |
+	des2 aes4:m7 bes4:m7 |
+	ees1:m | \myEndLine
+	des2 aes4:m7 bes4:m7 |
+	ees4.:m aes8*5:7 |
+	des2:7 ges4.:7 b8:7 |
+	s4 e2:maj7.5- bes4:7sus4 | \myEndLine
+	ees4:m6 c4:m7.5- f8:7.5+ bes8:7 ees4:7 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		ees2:m7 c2:m7.5- |
+		f2:7 bes2:7 |
+		ees2:m7 c2:m7.5- |
+		f2:7 bes2:7 | \myEndLine
+		ees2:7 ees2:7/g |
+		aes2:7 a2:dim7 |
+	} \alternative {
+		{
+			ees2:7/bes c2:7 |
+			f2:7 bes2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			ees2:7/bes bes2:7 |
+			ees1:7 | \myEndLineVoltaLast
+		}
+	}
+	aes1:7 |
+	s1 |
+	ees1:7 |
+	s1 | \myEndLine
+	aes2:m7 ges2:7 |
+	f1:7 |
+	bes2:7 aes2:7 |
+	ges2:7 e2:7 | \myEndLine
+	ees2:m7 c2:m7.5- |
+	f2:7 bes2:7 |
+	ees2:m7 c2:m7.5- |
+	f2:7 bes2:7 | \myEndLine
+	ees2:7 ees2:7/g |
+	aes2:7 a2:dim7 |
+	ees2:7/bes c2:7 |
+	f2:7 bes2:7 | \myEndLine
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	r2. bes4:7sus4 |
+	ees4:m6 c4:m7.5- f8:7.5+ bes8:7 ees4:7 |
+	s2. aes4:7 |
+	des2:7 ges4.:7 b8:7 | \myEndLine
+	s4 e2:maj7.5- bes4:7sus4 |
+	ees4:m6 c4:m7.5- f8:7.5+ bes8:7 ees4:7 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium-Up Funky Latin" 4 = 192
+	\time 4/4
+	\key ees \minor
+
+	\partial 8 bes8 |
+	\repeat volta 2 {
+		ees'4 ees'8 ees'8 f'8 ees'4 ees'8 ~ |
+		ees'8 ees'4 f'8 f'4 f'8 f'8 |
+		bes'4 bes'8 ces''8 c''!8 c''4 des''8 |
+		r1 |
+		des''4 des''8 ees''8 c''!8 c''4 bes'8 ~ |
+		bes'8 bes'4 aes'8 aes'4 aes'8 aes'8 |
+		ees'4 ees'8 f'8 ees'8 f'4 ees'8 |
+	} \alternative {
+		{
+			r2. r8 bes8 |
+		}
+		{
+			ees'2. r8 bes8 |
+		}
+	}
+
+	ees'8^\markup { \musicglyph "scripts.segno" } ees'8 ees'8 ees'8 ~ ees'8 ees'4 ges'8 ~ |
+	ges'8 des'4. aes4 bes4 |
+	des'8 des'8 ees'8 des'8 bes4 ees'8 des'8 ~ |
+	des'4 ees'2. |
+	r8 ees'4 ges'8 ~ ges'8 ges'8 aes'8 ges'8 |
+	f'8 ges'8 f'4 ees'4 des'4 |
+	des'8 des'8 ees'8 des'8 bes4 ees'8 des'8 ~ |
+	des'4 ees'4\staccato r4 r8 bes8 |
+	ees'8 ees'8 ees'8 ees'8 ~ ees'8 ees'4 ges'8 ~ |
+	ges'8 des'4 aes8 ~ aes4 bes4 |
+	des'8 des'8 ees'8 des'8 bes4 ees'8 des'8 ~ |
+	des'4 ees'4 r8 ees'8 ges'8 aes'8 ~ |
+	aes'8 aes'4 a'!8 ~ a'!8 bes'8 aes'8 ges'8 |
+	f'8 ges'8 f'4 ees'4 des'4 |
+	des'8 des'8 ees'8 des'8 bes4 ees'8 des'8 ~ |
+	des'4 ees'4 r8 ees'16 ees'16 ees'8 ees'8 |
+
+	f'1 |
+	r4 r8 ees'8 f'8 ges'8 f'8 ees'8 |
+	ees'1 |
+	r8 ees'8 ges'4 \tuplet 3/2 { aes'8 bes'8 aes'8 } ges'8 ees'8 |
+	\tuplet 3/2 { f'8 ges'8 f'8 } ees'4 des'4 ees'4 |
+	r4 r8 des'8 c'!8 des'8 c'!8 bes8 |
+	bes4 a!8 bes8 c'!8 bes8 a!8 bes8 |
+	r2. r8 bes8 |
+
+	ees'8 ees'8 ees'8 ees'8 ~ ees'8 ees'4 ges'8 ~ |
+	ges'8 des'4 aes8 ~ aes4 bes4 |
+	des'8 des'8 ees'8 des'8 bes4 ees'8 des'8 ~ |
+	des'4 ees'4 r8 ees'8 ges'8 aes'8 ~ |
+	aes'8 aes'4 a'!8 ~ a'!8 bes'8 aes'8 ges'8 |
+	f'8 ges'8 f'4 ees'4 des'4 |
+	des'8 des'8 ees'8 des'8 bes4 ees'8 des'8 ~ |
+	des'4 ees'2. |
+	des'8 des'8 ees'8 des'8 bes4 ees'8 des'8 ~ |
+	des'4 ees'8 ees'8 ~ ees'8 des'8 ees'8 f'8 |
+	ges'8 ges'8 aes'8 ges'8 ees'4 ges'8 ees'8 ~ |
+	ees'4 ees'2 r8 ges'8 |
+	ees'4 ees'4 d'!4 ees'8^\markup { \musicglyph "scripts.coda" } r8 |
+	r1^\markup { \italic "solo break" } |
+
+	\repeat volta 2 {
+		r1^\markup { \italic "Solos" } |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	} \alternative {
+		{
+			r1 |
+			r1 |
+		}
+		{
+			r1 |
+			r1 |
+		}
+	}
+
+	r1^\markup { \bold \box "E" } |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+
+	r1^\markup { \bold \box "F" } |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1_\markup { \bold\tiny { Solo on DDEF; After solos, D.S. al Coda } } |
+
+	\textMark \markup { \musicglyph "scripts.coda" }
+	r2. r8 ges'8 |
+	ees'4 ees'4 d'!4 ees'8 r8 |
+	r2 r8 des'8 ees'8 f'8 |
+	ges'8 ges'8 aes'8 ges'8 ees'4 ges'8 ees'8 ~ |
+	ees'4 ees'2 r8 ges'8 |
+	ees'4 ees'4 d'!4 ees'4 ~ |
+	ees'1\fermata |
+}
+{% endif %}

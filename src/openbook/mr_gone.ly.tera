@@ -1,0 +1,196 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Mr. Gone"
+style = "Jazz"
+composer = "Josef Zawinul"
+piece = "Medium Swing/Shuffle"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cdb54377-8c66-4ac8-9654-a6e178bbee8b"
+location = "New_Real_1:225"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 pages: real_books_archive.gi/newreal1.pdf, PDF pages 240-241, printed pages 225-226.
+	- form as printed: 4-bar N.C. bass Intro, repeated 14-bar A (with 1st/2nd endings and 3-bar synth tag), 12-bar B (plus 3-bar synth tag), 4-bar repeated C (Solos) with Till Cue / On Cue endings and 2-bar synth tag (D.S. al Coda), and 4-bar Coda plus 4-bar F7sus vamp (marked End).
+	- no key signature is printed; accidentals are written as printed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 11: beat 3-4 rhythm and synth background cue alignment should be verified.
+	- A bars 13-14: beat counts in the scan are slightly ambiguous before the 1st ending; transcribed as c''8 d''8 r4 r8 c''8-. r4 | g'4 aes'8 f'8 ~ f'8 g'8 e'4 ~ |.
+	- B bar 4: printed with 3 beats; transcribed with a quarter rest on beat 2 to complete 4/4.
+	- Coda bar 3: the pitches and rhythm of the last two beats before the tied F7sus diamond should be verified.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		s1 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:7.9+.5+ |
+	des4:9 g4:13 aes2:13 |
+	c4:9 bes4:9 aes2:9 |
+	f1:7sus4 | \myEndLine
+	g1:7.9+.5+ |
+	des4:9 g4:13 aes2:13 |
+	c2:9 aes2:9 |
+	f1:7sus4 | \myEndLine
+	aes1:6 |
+	g2:13 aes2:13 |
+	c2:aug aes4:6 ces4 |
+	des2 ces2 | \myEndLine
+	s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		g2:7.9+.5+ b2:9 |
+		g2:13 aes2:13 |
+		c4:9 bes4:9 aes2:9 |
+	} \alternative {
+		{
+			f1:13 | \myEndLineVoltaNotLast
+		}
+		{
+			f1:13 | \myEndLineVoltaLast
+		}
+	}
+	s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	s2 g2:sus4 |
+	e2:sus4 ees2:sus4 |
+	g4:sus4 bes4:sus4 g4:sus4 bes8:sus4 f8:7sus4 |
+	s1 | \myEndLine
+	\repeat volta 2 {
+		f1:7sus4 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing/Shuffle" 4 = 137
+	\time 4/4
+	\key c \major
+
+	r1 ^ "N.C." |
+	r1 |
+	r1 |
+	r1 |
+
+	\repeat volta 2 {
+		d'4 ^ "N.C." r4 g'4 r8 bes'8-. |
+		c''4 g'8 e''8 ~ e''4 r8 e''8-. |
+		bes''4 r4 e''4-. ees''8 c''8 ~ |
+		c''4 r4 r2 |
+		f'4 r4 b'4-. f''8 aes''8 ~ |
+		aes''4 r4 r2 |
+		f'4 r8 b'8-. b'4 ( f''4 ) |
+		r1 |
+		g'4 r4 g'8 c''8 r4 |
+		\times 2/3 { r4 a'4 a'4 } \times 2/3 { bes'4 g'4 a'4 } |
+		\times 2/3 { a'4 g'4 d'4 } e'8 a'8 r4 _\markup{ \bold\tiny {to Coda} } |
+		g'4 ^ "N.C." r4 bes'4 b'8 d''8 |
+		c''8 d''8 r4 r8 c''8-. r4 |
+		g'4 aes'8 f'8 ~ f'8 g'8 e'4 ~ |
+	} \alternative {
+		{
+			e'4 r4 r2 |
+		}
+		{
+			e'4 r4 r2 |
+		}
+	}
+	r1 |
+	r1 |
+	r1 |
+
+	bes'2. r4 |
+	bes'4-. g'4 aes'4 r4 |
+	g'4-. ges'8 f'8 ~ f'2 |
+	g'4-. r4 r8 c''4. |
+	bes'2 r4 r8 bes'8 |
+	bes'4-. g'4 aes'4 r4 |
+	r8 ges'4. f'4 r8 f'8 ~ |
+	f'8 ~ f'8 r4 r2 |
+	aes'4-. r4 r8 bes'8 r4 |
+	r8 g'4. aes'4 r4 |
+	g'4 r4 f'4-. g'8 bes'8 ~ |
+	bes'4 c''4-. bes'4 r4 |
+	r1 |
+	r1 |
+	r1 |
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+	} \alternative {
+		{
+			r1 |
+		}
+		{
+			r1 |
+		}
+	}
+	r1 |
+	r1 _\markup{ \bold\tiny {D.S. al Coda} } |
+
+	f'4 ^ "N.C." r8 bes'8-. b'8 d''8 ~ d''8 c''8 |
+	b'4 bes'8 c''8 ~ c''8 r8 r8 g'8-. |
+	a'4 bes'8 g'8 ~ g'8 f'8 ~ f'8 f'8 ~ |
+	f'1 |
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	}
+}
+{% endif %}

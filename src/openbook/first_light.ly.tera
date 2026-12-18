@@ -1,0 +1,165 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "First Light"
+style = "Jazz"
+composer = "Freddie Hubbard"
+piece = "Medium Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "42bedc0b-4214-42a0-88d2-4dcee10b8f4b"
+location = "New_Real_1:98"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from The New Real Book Vol. 1: real_books_archive.gi/newreal1.pdf, PDF page 113, printed page 98.
+	- form: 4-bar Intro (first 2 bars repeated 7x's, then 2 bars with trumpet pickup), 16-bar A (with segno at start and coda at end) and 12-bar B repeated together, 2-bar C (indefinite vamp for solos), and 2-bar Coda (vamp, solo & fade).
+	- tempo (Medium Latin, quarter = 154) and key signature (6 flats, Gb major / Eb minor) as printed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, segno/coda against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 1-2 and C/Coda vamps: rhythmic comping hits are omitted in VoiceReal (rests used).
+	- B bars 1-12: rhythmic hits during flute solo/drum fills are omitted in VoiceReal (rests used); verify exact chord placement within bars 5-6 and 11-12.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 7 {
+		aes1:m7 |
+		bes1:m7 |
+	}
+	aes1:m7 |
+	bes1:m7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		aes1:m7 |
+		bes1:m7 |
+		aes1:m7 |
+		bes1:m7 | \myEndLine
+		aes1:m7 |
+		bes1:m7 |
+		aes1:m7 |
+		bes1:m7 | \myEndLine
+		aes1:m7 |
+		bes1:m7 |
+		aes1:m7 |
+		bes1:m7 | \myEndLine
+		aes1:m7 |
+		bes1:m7 |
+		aes1:m7 |
+		bes1:m7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+		c2:7.5+.9+ e2:maj7.5- |
+		c2:7.5+.9+ a2:maj7 |
+		c2:7.5+.9+ e2:maj7.5- |
+		g1:maj7.5- | \myEndLine
+		g2:maj7.5- bes2:maj7.5- |
+		ees2:maj7.5- aes2:maj7 |
+		c2:7.5+.9+ e2:maj7.5- |
+		c2:7.5+.9+ a2:maj7 | \myEndLine
+		a2:maj7 c2:7.5+.9+ |
+		e1:maj7.5- |
+		g2:maj7.5- bes2:maj7.5- |
+		ees2:maj7.5- aes2:maj7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		aes1:m7 |
+		bes1:m7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		aes1:m7 |
+		bes1:m7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Latin" 4 = 154
+	\time 4/4
+	\key ges \major
+
+	\repeat volta 7 {
+		r1 |
+		r1 |
+	}
+	r1 |
+	r2 r4 r8 aes'8 |
+
+	\repeat volta 2 {
+		ees''2..^\segno f''8 |
+		ees''2.. f''8 |
+		ees''2.. f''8 |
+		ees''2. f''8 ges''8 |
+		\times 2/3 { f''4 ees''4 des''4 } bes'2 ~ |
+		bes'1 ~ |
+		bes'1 ~ |
+		bes'2 r4 r8 aes'8 |
+		ees''2.. f''8 |
+		ees''2.. f''8 |
+		ees''2.. f''8 |
+		ees''2. f''8 ges''8 |
+		\times 2/3 { f''4 ees''4 des''4 } bes'2 ~ |
+		bes'1 ~ |
+		bes'1 ~ |
+		bes'1^\coda |
+
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	}
+
+	\repeat volta 2 {
+		r1 _\markup{ \bold\tiny {Indefinite vamp} } |
+		r1 |
+	}
+
+	\repeat volta 2 {
+		r1^\coda _\markup{ \bold\tiny {Vamp, solo & fade} } |
+		r1 |
+	}
+}
+{% endif %}

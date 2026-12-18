@@ -1,0 +1,171 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Boogie Down"
+style = "Jazz"
+composer = "Al Jarreau, Michael Omartian"
+piece = "Med. Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "427535bc-936c-41fd-93cd-318e4b056d99"
+location = "New_Real_1:29"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from New Real Book Vol. 1: real_books_archive.gi/newreal1.pdf, PDF pages 42 and 44, printed pages 29-30.
+	- form as printed: 8-bar drum/bass tacet omitted; 4-bar repeated Intro (piano cue, scat on D.C., skip to C on D.C.), 8-bar A (segno), 8-bar B, 8-bar C, 8-bar D ("D.C., play Intro, C, D, E"), 4-bar repeated E ("N.C.", "D.S., vamp & fade on A").
+	- bass note chord symbols in C bar 4 ("Bbbass Cbass Dbass") written as Bb, C, D.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- C bar 3: sixteenth-note grouping on "put-tin' on my real-ly for" is dense in the scan.
+	- C bar 8: rest/slash alignment on beats 3-4 ("and you're gon-na feel;") should be double-checked.
+	- E bars 1-2: triplet/sixteenth rhythm on "Now you go one and two and three, Here's a little step for you and me" should be double-checked.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		g4:7 f4:5.9/a g2:7/b |
+		g4:7 f4:5.9/a c4 g4:7/b |
+		g4:7 f4:5.9/a g2:7/b |
+		f4 g4:m7 bes4 f4/a | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g4:7 f4/a g2:7/b |
+	g4:7 f4/a c4 g4:7/b |
+	g4:7 f4/a g2:7/b |
+	f4 g4:m7 bes4 f4/a | \myEndLine
+	g4:7 f4/a g2:7/b |
+	g4:7 f4/a c4 g4:7/b |
+	g4:7 f4/a g2:7/b |
+	f4 g4:m7 bes4 f4/a | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g4:7 f4/a g2:7/b |
+	s4 g4:7 f4/a c8 g8:7/b |
+	g4:7 f4/a g2:7/b |
+	f4 g4:m7 bes4 f4/a | \myEndLine
+	g4:7 f4/a g2:7/b |
+	s4 g4:7 f4/a c8 g8:7/b |
+	g4:7 f4/a g2:7/b |
+	f4 g4:m7 bes4 f4/a | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	e1:m7 |
+	a1:13 |
+	c1/d |
+	bes4 c4 d4 b4:7.5+ | \myEndLine
+	e1:m11 |
+	c1:maj7 |
+	e2:m7 g4:maj7/d cis4:m7.5- |
+	bes4:maj7 a4:m7 g4:m7 c4/d | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	g4:7 f4/a g2:7/b |
+	g4:7 f4/a c4 g4:7/b |
+	g4:7 f4/a g2:7/b |
+	f4 g4:m7 bes4 f4/a | \myEndLine
+	g4:7 f4/a g2:7/b |
+	g4:7 f4/a c4 g4:7/b |
+	g4:7 f4/a g2:7/b |
+	f4 g4:m7 bes4 f4/a | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		s1 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk" 4 = 114
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+		R1 |
+		R1 |
+		R1 |
+		R1 |
+	}
+
+	b'4^\markup { \musicglyph #"scripts.segno" } a'8. g'16 r2 |
+	r8 b'8 r16 d''8. e''8 r16 d''16 ~ d''8 e''8 |
+	f''4 d''8. d''16 r4 c''8 bes'8 |
+	c''8 bes'8 d''8 c''16 g'16 ~ g'4 r4 |
+	b'4 a'8. g'16 r2 |
+	r8 b'8 r16 d''8. e''8 r16 d''16 ~ d''8 e''8 |
+	f''4 d''8. d''16 r4 c''8 bes'8 |
+	c''8 bes'8 d''8 c''16 g'16 ~ g'4 r4 |
+
+	b'4 a'8. g'16 r4 a'8 b'8 |
+	d''8( e''8) d''4 r8 r16 d''16 e''8 e''8 |
+	f''4 d''8. d''16 r4 c''8 bes'8 |
+	c''8 bes'8 d''8 c''16 g'16 ~ g'4 r4 |
+	b'4 a'8. g'16 r4 a'8 b'8 |
+	c''4 d''4 r4 r16 d''16 e''8 |
+	f''4 d''8. d''16 r4 c''8 bes'8 |
+	c''8 bes'8 d''8 c''16 g'16 ~ g'4 r4 |
+
+	r8 g'8 g'8 b'8 a'8 g'8 b'8 a'8 |
+	c''4 bes'16 a'8. ~ a'16 g'8. r4 |
+	r4 r8 g'16 g'16 bes'16 a'16 a'16 a'16 b'8 a'16 e'16 |
+	r8 a'16 a'16 ~ a'8 g'8 ~ g'2 |
+	r8. b'16 a'8 g'8 b'8 a'8 b'8 a'8 |
+	c''8 b'8 ~ b'8 a'8 r4 g'16 g'16 g'16 g'16 |
+	r8 a'16 a'16 ~ a'2 r4 |
+	r8 e'8 g'8 b'8 a'8 g'8 r4 |
+
+	b'4 a'8. g'16 r2 |
+	r8 b'8 r16 d''8. e''8 r16 d''16 ~ d''8 e''8 |
+	f''4 d''8. d''16 r4 c''8 bes'8 |
+	c''8 bes'8 d''8 c''16 g'16 ~ g'4 r4 |
+	b'4 a'8. g'16 r2 |
+	r8 b'8 r16 d''8. e''8 r16 d''16 ~ d''8 e''8 |
+	f''4 d''8. d''16 r4 c''8 bes'8 |
+	c''8 bes'8 d''8 c''16 g'16 ~ g'4 r4 |
+
+	\repeat volta 2 {
+		b'8^"N.C." b'8 b'4 \times 2/3 { b'4 a'8 } g'4 |
+		r8. g'16 ~ g'16 f'16 e'16 g'16 \times 2/3 { g'8 a'8 g'8 } r16 g'16 g'8 |
+		b'8 b'8 b'8 b'8 b'8 b'16 r16 b'8 b'8 |
+		d'8 d'8 d'8 d'16 d'16 f'8 fis'8 g'16 g'16 g'16 g'16 |
+	}
+}
+{% endif %}

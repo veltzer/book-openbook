@@ -1,0 +1,142 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Clockwise"
+style = "Jazz"
+composer = "Cedar Walton"
+piece = "Med. Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3fae4520-d278-4d98-8ca8-06c68338b0b9"
+location = "New_Real_2:55"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 page: real_books_archive.gi/newreal2.pdf, PDF page 67, printed page 55.
+	- form as printed: 8th-note pickup into repeated A (10 bars + 6-bar 1st ending / 6-bar 2nd ending), 4-bar B (marked 4x's), and 1-bar Ending ("Solo on A; After solos, D.C., play AB and ending.").
+	- performance notes printed on page: "At letter B, Fma7 may be played as F13. Melody is freely interpreted."
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 11 (1st ending bar 1): the scan prints a dot on the beat-3 quarter note F, which would make the bar 3.5 beats; transcribed as a quarter note tied to the following bar's half note.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		e2.:maj7 |
+		bes2.:13.9- |
+		ees2.:maj7 |
+		a2.:13.9- | \myEndLine
+		d2.:maj7 |
+		aes2.:13.9- |
+		des2.:maj7 |
+		f2:m7.5- bes4:7.5-.9- | \myEndLine
+		a2.:maj7 |
+		gis2.:7 |
+	} \alternative {
+		{
+			cis2.:m7 |
+			fis2.:13.9- | \myEndLine
+			f2.:maj7 |
+			ees2:m7 aes4:7 |
+			des2.:maj7 |
+			fis2:m7 b4:7 | \myEndLineVoltaNotLast
+		}
+		{
+			cis2:m cis4:m/b |
+			bes2:m7 ees4:7 |
+			a2.:m7.5- | \myEndLine
+			d2.:7 |
+			g2.:maj7 |
+			f2.:maj7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		e2.:maj7 |
+		f2.:maj7 |
+		e2.:maj7 |
+		f2.:maj7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	e2.:maj7.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Jazz Waltz" 4 = 140
+	\time 3/4
+	\key c \major
+
+	\partial 8 b'8 |
+
+	\repeat volta 2 {
+		dis''2( dis''8) b'8 |
+		b'2( b'8) bes'8 |
+		d''2( d''8) bes'8 |
+		bes'2( bes'8) a'8 |
+		cis''2( cis''8) a'8 |
+		a'2( a'8) aes'8 |
+		c''4. aes'4. |
+		aes'2. |
+		r4 r8 gis'8 a'16 gis'16 e'16 dis'16 |
+		fis'2 dis'4 |
+	} \alternative {
+		{
+			dis'4 cis'8 f'8 ~ f'4 ~ |
+			f'2 ~ f'8 e'8 |
+			d'2 \times 2/3 { a8 c'8 e'8 } |
+			f'2. |
+			aes'2 \times 2/3 { c'8 ees'8 aes'8 } |
+			a'2( a'8) b'8 |
+		}
+		{
+			e'2 gis'4 |
+			aes'2. |
+			d'4 ees'4 d'4 |
+			f'4 d'4 fis'4 |
+			g'4. fis'8 g'8 a'8 |
+			c''2. |
+		}
+	}
+
+	\repeat volta 2 {
+		b'2 \times 2/3 { b'8 e''8 gis''8 } |
+		a''8 c'''8 b''8 a''8 \times 2/3 { g''8 f''8 d''8 } |
+		e''2.\startTrillSpan ~ |
+		e''2.\stopTrillSpan |
+	}
+
+	b'2.\fermata |
+}
+{% endif %}

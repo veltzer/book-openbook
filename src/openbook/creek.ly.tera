@@ -1,0 +1,182 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Creek"
+style = "Jazz"
+composer = "Victor Brasil"
+piece = "Bright Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5bea2b97-d8e3-4997-a3b6-6f5d0deae8b7"
+location = "New_Real_1:56"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book page: real_books_archive.gi/newreal1.pdf, PDF page 71, printed page 56.
+	- form as printed: 2-beat pickup into repeated 4-bar bass Intro, repeated 22-bar section A (with Segno at bar 1 and Coda at bar 21), repeated 16-bar solo section B ("after solos, D.S. al Coda"), and 2-bar repeated Coda vamp.
+	- where the scan prints two-voice piano/horn harmony (A bars 3-4 lower line, bars 13-16 upper line), the main melody line is transcribed.
+	- bars 7-8 and 15-16 of A have "piano fill" markings over held notes.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 18: verify exact pitches of beats 1-2 (e''8\prall b'!8 des''8 c''8) against the recording.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\partial 2 s2 |
+	\repeat volta 2 {
+		f1:13 |
+		f1:13sus4 |
+		f1:13 |
+		f1:13sus4 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:7 |
+		bes1 |
+		f1:7 |
+		s1 | \myEndLine
+		f1:7 |
+		bes1 |
+		f1:7 |
+		s1 | \myEndLine
+		bes1:7 |
+		s1 |
+		ees1:7 |
+		s1 | \myEndLine
+		c1:7 |
+		s1 |
+		f1:7 |
+		s1 | \myEndLine
+		f1:7 |
+		s1 |
+		f1:13 |
+		f1:13sus4 |
+		f1:13 |
+		f1:13sus4 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f1:7 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		s1 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		bes1:7 |
+		s1 |
+		ees1:7 |
+		s1 | \myEndLine
+		c1:7 |
+		s1 |
+		f1:7 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	\repeat volta 2 {
+		f1:13 |
+		f1:13sus4 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright Samba" 2 = 272
+	\time 4/4
+	\key f \major
+
+	\clef bass
+	\partial 2 f2 |
+	\repeat volta 2 {
+		f4 r8 f8 ~ f2 |
+		f4 r8 f8 ~ f2 |
+		f4 r8 f8 ~ f2 |
+		f4 r8 f8 ~ f2 |
+	}
+
+	\clef treble
+	\repeat volta 2 {
+		f'8^\markup { \musicglyph "scripts.segno" } a'8 c''8 a''8 f''8 c''8 a'8 f'8 |
+		d'8 f'8 bes'8 d''8 f''8 d''8 a''8 g''8 |
+		c''2. d''4 ~ |
+		d''8 d''8 c''8 bes'8 a'8 g'8 g'8 f'8 |
+		f'8 a'8 c''8 a''8 f''8 c''8 a'8 f'8 |
+		d'8 f'8 bes'8 d''8 f''8 d''8 a''8 g''8 |
+		c''1 ~ |
+		c''1 |
+		r8 f'8 bes'8 des''8 c''8 bes'8 a'8 g'8 |
+		g'8 f'8 e'8 des'8 e'8 f'8 g'8 a'8 |
+		b'!8 g'8 d'2. ~ |
+		d'1 |
+		g'8 a'8 bes'8 d''8 c''8 c''8 d''8 d''8 |
+		e''8 g''8 f''8 e''8 d''8 c''8 a''8 c'''8 |
+		a''8 a''8 g''2. ~ |
+		g''1 |
+		e''8( f''8 g''8 e''8 d''8 c''8 b'!8 c''8) |
+		e''8\prall b'!8 des''8 c''8 a'8 g'8 a'8 f'8 |
+		f'1 ~ |
+		f'1 |
+		r1^\markup { \musicglyph "scripts.coda" } |
+		r1 |
+	}
+
+	\repeat volta 2 {
+		r1^\markup { \italic "Solos" } |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1_\markup { \bold\tiny { after solos, D.S. al Coda } } |
+	}
+
+	\clef bass
+	\textMark \markup { \musicglyph "scripts.coda" }
+	\repeat volta 2 {
+		f4 r8 f8 ~ f2 |
+		f4 r8 f8 ~ f2 |
+	}
+}
+{% endif %}

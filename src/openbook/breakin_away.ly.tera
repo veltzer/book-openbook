@@ -1,0 +1,232 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Breakin' Away"
+style = "Jazz"
+composer = "Al Jarreau, Tom Canning, Jay Graydon"
+piece = "Half-time Funk Shuffle"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b37e8fbb-659a-40a0-8daf-231f1b19a4c5"
+location = "New_Real_1:41"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from New Real Book Vol. 1: real_books_archive.gi/newreal1.pdf, PDF pages 56-58, printed pages 41-43.
+	- form as printed: 8-bar Intro, repeated A (12 bars + 4-bar 1st ending + 6-bar 2nd/3rd ending), 9-bar B in Db major ("D.C. 3rd verse al 2nd ending al Coda"), End (Coda: 8-bar repeated Intro motif in A major with 2-bar 2nd ending, then 10-bar repeated Vamp & Fade in Db major).
+	- trombone melody in Intro and Coda written in treble clef (sounding/written pitch).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 16 (2nd/3rd ending): pitches on "School-in' me" should be double-checked against the scan.
+	- Coda Vamp & Fade bars 7-8: lower trumpet harmony line omitted; vocal melody transcribed.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f1:13sus4 |
+	s1 |
+	e1:13sus4 |
+	s1 | \myEndLine
+	f1:13sus4 |
+	s1 |
+	e1:13sus4 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		a1:maj9 |
+		s1 |
+		d1:maj9 |
+		fis2:m7 fis2:m7/e | \myEndLine
+		a1:maj9 |
+		s1 |
+		d1:maj9 |
+		fis2:m7 fis2:m7/e | \myEndLine
+		d1:maj7 |
+		a1:maj7/cis |
+		b1:m7 |
+		s2. a4:5.9/cis | \myEndLine
+	} \alternative {
+		{
+			d1:maj7 |
+			a1:maj7/cis |
+			b1:m7 |
+			e1:9sus4 | \myEndLineVoltaNotLast
+		}
+		{
+			d1:maj7 |
+			a2:maj7/cis c2:dim7 |
+			b1:m7 |
+			gis2:m7.11 g2:7.5- | \myEndLine
+			fis2:m7 fis2:7sus4 |
+			fis1:m7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees2:m7 aes2:m7 |
+	des1:m7 |
+	f2:m7 bes2:7.9- |
+	ees1:maj7 | \myEndLine
+	ees2:maj7 ees2:7.9- |
+	aes2:m9 aes2:m7 |
+	ees1:m7 |
+	ges1:9sus4 |
+	ges1/fes | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		f1:13sus4 |
+		s1 |
+		e1:13sus4 |
+		s1 | \myEndLine
+		f1:13sus4 |
+		s1 |
+	} \alternative {
+		{
+			e1:13sus4 |
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			e1:13sus4 |
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\repeat volta 2 {
+		ees2:m7 aes2:m7 |
+		des1:m7 |
+		f2:m7 bes2:7.9- |
+		ees1:maj7 | \myEndLine
+		ees2:maj7 ees2:7.9- |
+		aes2:m9 aes2:m7 |
+		ees1:m7 |
+		ges1:9sus4 | \myEndLine
+		ges1/fes |
+		g1:m7 |
+		c2:m7 c2:7.9- |
+		aes2:m9 aes2:m7 |
+		ees1:m7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Half-time Funk Shuffle" 4 = 144
+	\time 4/4
+	\key a \major
+
+	c'4 r4 r8 f'8 g'8 f'8 |
+	r1 |
+	c'4 d'4 f'8 e'8 d'8 c'8 ~ |
+	c'4 d'4 r2 |
+	c'4 r4 r8 f'8 g'8 f'8 |
+	r1 |
+	c'4 d'4 f'8 e'8 d'8 c'8 ~ |
+	c'4 r2. |
+
+	\repeat volta 2 {
+		r1 |
+		r8 e'8 e'8 fis'8 gis'8 a'8 b'8 a'8 ~ |
+		a'4 fis'8 r8 r2 |
+		r1 |
+		r1 |
+		r8 e'8 e'8 fis'8 gis'8 a'8 ~ a'4 |
+		r4 a'8 b'8 ~ b'4 r4 |
+		r1 |
+		r4 b'8 cis''8 ~ cis''4 b'4 |
+		r4 a'8 b'8 ~ b'8 a'8 ~ a'4 |
+		r1 |
+		r1 |
+	} \alternative {
+		{
+			r4 b'8 cis''8 ~ cis''4 b'4 |
+			r4 a'8 b'8 ~ b'8 a'8 ~ a'4 |
+			r1 |
+			r1 |
+		}
+		{
+			r4 b'8 cis''8 ~ cis''4 b'4 |
+			r4 a'8 b'8 ~ b'8 c''8 ~ c''4 |
+			r1 |
+			b2 b8 cis'8 d'8 cis'8 ~ |
+			cis'4 r8 \times 2/3 { d'16 e'16 fis'16 } \times 2/3 { gis'8 a'8 b'8 } \times 2/3 { cis''8 d''8 e''8 } |
+			fis''4 r4 r8 a'8 b'8 e''8 |
+		}
+	}
+
+	\key des \major
+	c''8 r8 r4 r2 |
+	r2 r8 bes'8 c''8 des''8 ~ |
+	des''4 c''8 des''8 ~ des''4 f''8 ees''8 ~ |
+	ees''4 des''8 c''8 ~ c''4 r4 |
+	r2 r8 aes'8 bes'8 ees''8 |
+	c''8 r8 r4 r2 |
+	r2 r8 ees''8 f''8 ges''8 ~ |
+	ges''4 f''8 ees''8 ~ ees''8 des''8 ~ des''4 |
+	r8 ees''8 f''8 ges''8 f''8 ees''8 des''8 c''8_\markup { \musicglyph #"scripts.coda" } |
+
+	\key a \major
+	\repeat volta 2 {
+		c'4^\markup { \musicglyph #"scripts.coda" } r4 r8 f'8 g'8 f'8 |
+		r1 |
+		c'4 d'4 f'8 e'8 d'8 c'8 ~ |
+		c'4 d'4 r2 |
+		c'4 r4 r8 f'8 g'8 f'8 |
+		r1 |
+	} \alternative {
+		{
+			c'4 d'4 f'8 e'8 d'8 c'8 ~ |
+			c'4 r2. |
+		}
+		{
+			e'8 fis'8 g'8 a'8 g'8 fis'8 e'8 b8 ~ |
+			b4 r4 r8 a'8 b'8 e''8 |
+		}
+	}
+
+	\key des \major
+	\repeat volta 2 {
+		c''8 r8 r4 r2 |
+		r2 r8 bes'8 c''8 des''8 |
+		des''4 c''8 des''8 ~ des''4 f''8 ees''8 ~ |
+		ees''4 des''8 c''8 ~ c''4 r4 |
+		r2 r8 aes'8 bes'8 ees''8 |
+		c''8 r8 r4 r2 |
+		r2 r8 ees''8 f''8 ges''8 ~ |
+		ges''4 f''8 ees''8 ~ ees''8 des''8 ~ des''4 |
+		r8 ees''8 f''8 ges''8 f''8 ees''8 des''8 c''8 ~ |
+		c''8 r8 r4 r2 |
+		r2 r8 aes'8 bes'8 ees''8 |
+		c''8 r8 r4 r2 |
+		r2 r8 bes'8 c''8 des''8 |
+	}
+}
+{% endif %}

@@ -1,0 +1,242 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Endangered Species"
+style = "Jazz"
+composer = "Wayne Shorter, Joseph Vitarelli"
+piece = "Medium Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1079c747-8ff4-480a-b275-6e5c6fc4b507"
+location = "New_Real_1:83"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from The New Real Book Vol. 1: real_books_archive.gi/newreal1.pdf, PDF pages 98-99, printed pages 83-84.
+	- form: 5-bar Intro (with 4x vamp on bar 5), repeated A with 1st/2nd endings, B (with segno at start and 8-bar sample solo), C (with coda sign at bar 14), D (D.S. al Coda), and Coda (with vamp & fade).
+	- tempo and key signature (1 flat) as printed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, segno/coda, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 1: final rest printed as a half rest despite 3 beats of prior notes/rest; written as quarter rest to fit 4/4.
+	- A 2nd ending bar 4: beat 3 rhythm (eighth + sixteenth/eighth rest) is tight in the scan.
+	- B bar 16: beat 3 thirty-second-note subdivision in the sample solo is dense; check against recording.
+	- C bars 8-13 and D bars 9-16: verify exact sixteenth-note syncopations and chord placements against the piano part.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	\repeat volta 4 {
+		d1:5.9 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		fis4:13 e4:13 fis2:7 |
+		s1 |
+		ees2:6.9 b4:/cis fis4:7 |
+		s1 | \myEndLine
+		g4:/f f4:/a c4:/d fis4:maj7.4.5- |
+		g4:/f f4:/a c4:/d fis4:maj7.4.5- |
+	} \alternative {
+		{
+			d2:/e e2:/fis |
+			ees2:3.5.9/g c2:3.5.9/e |
+			a1:3.5.9/cis | \myEndLineVoltaNotLast
+		}
+		{
+			a4.:m/g aes8:5.11+/g fis2:dim7 |
+			b2:maj9 g2:/bes |
+			bes2:/c ees4:m9 f8:7.5+.9- b8:m9 | \myEndLineVoltaLast
+		}
+	}
+	s1 | \myEndLine
+	b1:m9.7+ |
+	e2:3.5.9/gis f2:/g |
+	fis4:m/e c2:/d aes4:7/d | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c2:7.4/d a2:7.9-/d |
+	d2:6.9 d4:9.4 aes4:7/d |
+	f4:3.5.11/d c4:7/d a2:7.9-/d |
+	d2:6.9 d4:9.4 aes4:7/d | \myEndLine
+	c2:7.4/d a2:7.9-/d |
+	d2:6.9 d4:9.4 aes4:7/d |
+	f4:3.5.11/d c4:7/d a2:7.9-/d |
+	d2:6.9 e2:aug/g | \myEndLine
+	c1:maj9 |
+	b2:7.5+.9+ b2:7.9- |
+	e1:m9 |
+	a2:13 a2:13.5- | \myEndLine
+	g1:m9 |
+	a2:7.5+.9+ a2:7.9- |
+	d1:m9 |
+	g2:13 g2:13.5- | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s2. g4:6.9 |
+	ees4:/b c4:maj7/f e2:3.5.9/gis |
+	g4:6.9 bes8:/b f8:6.9 e4:3.5.9/gis d4:/g | \myEndLine
+	bes4:/b ees4:/f a4:7.5+.9+ a4:/d |
+	f4:/fis c4:m7 ees4:7.5- e4:/d |
+	f4:/d fis4 g4:/c f4:aug/ees |
+	d4:6.9 bes4:/fis c4:6.9 b8:3.5.9/dis a8:/d | \myEndLine
+	f4:/fis g4:/c ees2:maj7/f |
+	c4:/f a4:dim7 bes4:/ees g4:13.9- |
+	a4:m7 f4:7.9- ees4:maj9 ges4:/aes |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	des4:7 bes4:6.9 ges2:/aes |
+	des1:7 |
+	s2 bes4:6.9 ges4:/aes |
+	des1:7 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	g4:6.9 ees4:/b e4:m/f aes4:9.5+ |
+	g4:6.9 bes4:/b f4:6.9 aes8:9.5+ d8:/g |
+	bes4:/b ees2:/f aes4:13 |
+	g4:6.9 ees8:/b ees8:maj7.5+/f a4:7.5+.9- d4:6.9 | \myEndLine
+	ges4:maj7.5- g4:/c b2:3.5.9/dis |
+	d4:6.9 c8:4/fis c8:6.9 b2:3.5.9/dis |
+	a4:/d f4:/fis bes4:/c ees4:7.5+ |
+	d4:6.9 f4:/fis c4:6.9 ees4:maj7/f | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	a4:m7 f4:7.9- bes8:m7 b8:m9.5- a4:m7 |
+	f4:7.9- b4:m9 des4:/ees c4:/d |
+	d1:5.9 |
+	\repeat volta 2 {
+		d1:5.9 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Funk" 4 = 110
+	\time 4/4
+	\key f \major
+
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	\repeat volta 4 {
+		r4 r8 d'8 ~ d'2 |
+	}
+
+	\repeat volta 2 {
+		cis'4. cis'8 ~ cis'4. r8 |
+		r1 |
+		r2 f'4 fis'4 |
+		r1 |
+		r8. bes'16 ~ bes'8 a'8 c''4 bes'4 |
+		r8. bes'16 ~ bes'8 a'8 c''8 bes'8 a'8. aes'16 |
+	} \alternative {
+		{
+			g'4 r8 cis''8 r2 |
+			r8. ees''16 ~ ees''4 r8. d''16 ~ d''4 |
+			r8. a'16 ~ a'2. |
+		}
+		{
+			g'4. a'8 ~ a'4 bes'4 |
+			cis''4. c''8 ~ c''4 d''4 ~ |
+			d''4 f'4 ges'4 aes'4 |
+		}
+	}
+	cis''16 r8 cis'16 d'16 g'16 a'8 ~ a'8 r8 r16 d'16 g'16 a'16 |
+	cis''8. d''16 ~ d''4 r8. cis'16 a'16 fis'16 f'16 e'16 |
+	d'8 b16 c'16 ~ c'2 r8. b16 |
+	fis'8 a16 d'16 ~ d'2 c'4 |
+
+	f'4^\segno g'4 a'4 bes'4 |
+	b'4 fis'8. d'16 d'4 r8. a16 |
+	f'4 g'4 a'4 bes'4 |
+	b'8 a'16 fis'16 ~ fis'16 g'16 a'16 a16 b'4 fis'4 |
+	f'4 g'4 a'4 bes'4 |
+	b'4 fis'8. d'16 d'4 r8. a16 |
+	f'4 g'4 a'4 bes'4 |
+	b'4 fis'4 r2 |
+	r4 r8 a8 d'8 c''8 c''8 c''8 |
+	\acciaccatura c''8 d''4. c''8 d''4 e''8 c''8 ~ |
+	c''8 r8 r4 r4 c''4\staccato |
+	a'4 r8. gis'16 b'8 \acciaccatura c''8 d''4 b'8 |
+	d''8. b'16 r4 r4 r16 c''8 r16 |
+	bes'4 r4 r8. a'16 d''16 b'16 g'16 e'16 |
+	d'8. f'16 ~ f'4 r4 r8 g'16 f'16 |
+	e'16 f'16 g'16 gis'16 a'16 d''8. e''16. f''32 fis''16 g''16 g''16 e''16 c''16 a'16 |
+
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r2 r4 r8. c''16 ~ |
+	c''4 bes'4 f'4 r16 g'16 r8 |
+	r8 c''8\staccato bes'4 f'8. c''16 ~ c''8 cis''16 d''16 ~ |
+	d''8 c''8 bes'8 ~ bes'8 aes'16 g'16 ~ g'8. c''16 cis''8 |
+	d''16 f''8. ~ f''8 ees''4. r16 g''8 fis''16 ~ |
+	fis''16 f''8 r16 fis''16 g''8. a''16 g''8. gis''16 a''8. |
+	r16 d'''8 r16 c'''4 c'''8 r16 b''16 ~ b''8 cis'''8 |
+	d'''8. c'''16 ~ c'''4 g'8 f'8 ~ f'4 |
+	g'4 a'4 bes'8. d''16 ~ d''8. c''16 ~ |
+	c''4^\coda a'4 bes'8. ees''16 d''4 ~ |
+	d''1 |
+
+	r2 c''4 des''4 |
+	r1 |
+	r2 c''4 des''4 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	c''4 bes'4 r16 g'8 r16 r16 aes'8 r16 |
+	r16 c''8. bes'4 r16 f'8 r16 r16 c''16 cis''16 d''16 ~ |
+	d''16 c''8 bes'16 ~ bes'8 aes'16 g'16 ~ g'4 r16 aes'8. |
+	r16 c''8. bes'4 g'8. d''16 ~ d''8. c''16 ~ |
+	c''8. bes'16 bes'8 r16 c''16 r16 b'8. r16 b'8. |
+	d''4 c''8. b'16 ~ b'8. r16 r16 b'8 r16 |
+	\times 2/3 { r8 cis''8 d''8 } \times 2/3 { c''8 b'8 bes'8 } bes'8. r16 r16 d''8 d''16 ~ |
+	d''8. d''16 c''4 b'8. c''16 ~ c''8. r16 _\markup{ \bold\tiny {D.S. al Coda} } |
+
+	a'4^\coda f'4 f'4 f'8. d''16 ~ |
+	d''16 c''16 b'16 a'16 f''4 d''8. a'16 ~ a'8 g'8 ~ |
+	g'4. d'8 ~ d'2 |
+	\repeat volta 2 {
+		r4 r8 d'8 ~ d'2 _\markup{ \bold\tiny {Vamp & fade} } |
+	}
+}
+{% endif %}

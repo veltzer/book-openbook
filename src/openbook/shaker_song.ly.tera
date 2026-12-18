@@ -1,0 +1,167 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Shaker Song"
+style = "Jazz"
+composer = "Jay Beckenstein, David Lasley, Allee Willis"
+piece = "Med. Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a75e9d02-486e-49b1-ba41-e33720a0c74e"
+location = "New_Real_1:315"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 pages: real_books_archive.gi/newreal1.pdf, PDF pages 330-331, printed pages 315-316.
+	- form as printed: 14-bar Intro (2-bar piano vamp repeated 4x, 8-bar tenor/piano section, 4-bar vamp with 1st and 2nd endings), repeated 16-bar A, 22-bar B (with To Coda at bar 14 and D.S. al Coda at bar 22), and 2-bar repeated Coda.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 1-2 and 11-14: piano/bass vamp accompaniment; transcribed as rests in the melody staff.
+	- A: bars 5-8 have alternate rhythms for verses 2-4 printed at the bottom of page 316; transcribed verse 1 here.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		g2:6 f2:6.9 | g2:6 f2:6.9 |
+	}
+	g4:6 f4:6.9 g2:6 | f1:6.9 | \myEndLine
+	g4:6 f4:6.9 g2:6 | f1:6.9 | g4:6 f2:6.9 g4:6 | s4 f2.:6.9 | \myEndLine
+	s1 | s1 | \myEndLine
+	\repeat volta 2 {
+		c4:maj7 c4:6 f2/g | g1:9 | c4:maj7 c4:6 f2/g |
+	} \alternative {
+		{
+			g1:9 | \myEndLineVoltaNotLast
+		}
+		{
+			f1/g | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c2.:maj7 f4:maj7 | s1 | c2.:maj7 f4:maj7 | s1 | \myEndLine
+		c2.:maj7 f4:maj7 | s1 | c2.:maj7 f4:maj7 | s1 | \myEndLine
+		aes2.:maj7/bes ees4:maj7 | s1 | ges2.:maj7/aes des4:maj7 | s1 | \myEndLine
+		aes2.:maj7/bes ees4:maj7 | s1 | g1:sus4.7.9 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f2.:maj7 e4:7.9+ | s1 | a2.:m7 g4:m7 | s2 c2:sus4.7.9 | \myEndLine
+	f2.:maj7 g4:sus4.7.9 | s1 | c1:maj7 | c2:sus4.7.13 c2:9 | \myEndLine
+	f2.:maj7 e4:7.9+ | s1 | a2.:m7 g4:m7 | s2 c2:sus4.7.9 | \myEndLine
+	f2.:maj7 g4:sus4.7.9 | s1 | c4:maj7 c4:6 f2/g | g1:9 | \myEndLine
+	c4:maj7 c4:6 f2/g | g1:9 | c4:maj7 c4:6 f2/g | g1:9 | \myEndLine
+	c4:maj7 c4:6 f2/g | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		c1:maj7 | g1:sus4.7.9 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Samba" 2 = 97
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+		r1 | r1 |
+	}
+	d'8 d'8 e'8 d'8 ~ d'4 r8 d'8 |
+	d'8 d'8 e'8 d'8 c'8 b8 a8 b8 |
+	d'8 d'8 e'8 d'8 r8 e'8 g'8 a'8 |
+	b'8 b'8 a'8 g'8 g'4-. a'4-. |
+	d'8 d'8 e'8 d'8 ~ d'4 r8 d'8 |
+	d'8 e'8 g'8 a'8-. b'8 a'8 g'8 e'8 |
+	d''4-. c''4 b'8 c''8 ~ c''8 b'8 |
+	b'4 a'4 g'4 e'4 |
+	\repeat volta 2 {
+		r1 | r1 | r1 |
+	} \alternative {
+		{
+			r1 |
+		}
+		{
+			r2 r4 r8 g'8 |
+		}
+	}
+
+	\repeat volta 2 {
+		e'4^\markup { \musicglyph "scripts.segno" } r4 d'8 c'8 ~ c'8 a8 ~ |
+		a4 r4 r8 e'8 g'8 a'8 |
+		e'4 e'4 e'4 g'8 e'8 ~ |
+		e'4 r4 r8 e'8 g'8 g'8 |
+		e'4 e'8 e'8 e'4 d'8 c'8 ~ |
+		c'4 r4 r4 g'8 g'8 |
+		a'8 g'8 g'8 g'8 a'8 g'8 g'8 g'8 |
+		a'8 g'8 g'8 g'8 a'8 g'8 g'8 g'8 |
+		g'4 g'8 ees'8 ~ ees'8 g'4 f'8 ~ |
+		f'4 ees'2 r8 g'8 |
+		f'4 f'8 des'8 ~ des'8 f'4 ees'8 ~ |
+		ees'4 des'4 ees'8 des'8 ees'8 f'8 |
+		g'4 g'8 ees'8 ~ ees'8 g'4 f'8 ~ |
+		f'4 ees'4 r4 f'8 d'!8 |
+		f'1 ~ |
+		f'2. r8 g'8 |
+	}
+
+	e'4 g'8 e'8 r8 c'8 r8 e'8 ~ |
+	e'8 e'8 g'8 r8 e'8 g'4 g'8 |
+	e'4 g'8 e'8 r8 c'8 r8 e'8 ~ |
+	e'4. d'8 e'4 g'4 |
+	a'4 g'8 e'8 ~ e'4. d'8 ~ |
+	d'4 r8 d'8 c''8 d''4. |
+	e''4 d''8 c''8 ~ c''4. d''8 ~ |
+	d''4. g'8 ~ g'2 |
+	e'4 g'8 e'8 r8 c'8 r8 e'8 ~ |
+	e'8 e'8 g'8 r8 e'8 g'4 g'8 |
+	e'4 g'8 e'8 r8 c'8 r8 e'8 ~ |
+	e'8 e'8 e'8 e'8 e'4 g'4 |
+	a'4 g'8 e'8 ~ e'4. d'8 ~ |
+	d'4. d'8 g'4 gis'4^\markup { "To Coda" \musicglyph "scripts.coda" } |
+	c''4. g'8 ~ g'4. f'8 ~ |
+	f'8 d'4. g'4 gis'4 |
+	c''4. g'8 ~ g'4. f''8 ~ |
+	f''8 e''8 d''8 c''8 g'4 g'4 |
+	e'4 g'4 r4 r8 g'8 |
+	a'8 b'8 a'8 g'8 e'8 e'8 d'8 e'8 |
+	g'8 e'8 g'8 g'8 e'8 d'8 c'8 a8 |
+	a'4 a'8 a'8 ~ a'4 r4^\markup { "D.S. al Coda" } |
+
+	\repeat volta 2 {
+		c''4.^\markup { \musicglyph "scripts.coda" } g'8 ~ g'4. f'8 ~ |
+		f'8 d'4. g'4 gis'4 |
+	}
+}
+{% endif %}

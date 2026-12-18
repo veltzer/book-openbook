@@ -1,0 +1,172 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Keep That Same Old Feeling"
+style = "Jazz"
+composer = "Wayne Henderson"
+piece = "Med. Funk (sixteenths swing)"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "067b117b-00d4-4eab-939f-2c569b2afa48"
+location = "New_Real_1:167"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1: real_books_archive.gi/newreal1.pdf, PDF pages 182-183, printed pages 167-168.
+	- form as printed for the head: repeated 4-bar guitar Intro, 8-bar A (Segno vocal chorus in the scan), repeated 7-bar B (letter A in the scan, 6 bars + 1-bar 1st/2nd endings), repeated 5-bar C (letter B in the scan, 4 bars + 1-bar 1st/2nd endings with Coda sign), and 4-bar End (Coda vamp).
+	- the scan also includes solo chorus letters C and D ("Solo on CCD; After solos, D.S. al Coda"); omitted from this lead sheet.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- C (letter B in scan) bars 4-5: two-part horn writing (tenor & trombone) is reduced to the upper voice.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		bes1:9sus |
+		s1 |
+		ees1:maj7 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes1:9sus |
+	s1 |
+	ees1:maj7 |
+	s1 | \myEndLine
+	bes1:9sus |
+	s1 |
+	ees1:maj7 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		bes1:9sus |
+		s1 |
+		ees1:maj7 |
+		s2 bes2:9sus | \myEndLine
+		s1 |
+		ees1:maj7 |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			ees2.:maj7 a4:7.5- | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		aes2:maj7 des2:maj9 |
+		ges2:maj7 bes2:m7 |
+		e1:maj7 |
+		ees4:maj7.11+ des4:maj7.11+ ees8:maj7.11+ des8:maj7.11+ ees8:maj7.11+ des8:maj7.11+ | \myEndLine
+	} \alternative {
+		{
+			ees2.:maj7.11+ a4:7.5- | \myEndLineVoltaNotLast
+		}
+		{
+			des4:maj7.11+ ees2.:maj7.11+ | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		bes1:9sus |
+		s1 |
+		ees1:maj7 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk" 4 = 100
+	\time 4/4
+	\key ees \major
+
+	\repeat volta 2 {
+		r16 f16 f8 r16 f16 f8 r8 f8 r8 g16 aes16 |
+		f8 f8 r16 f16 f8 r8 f8 r8 g16 aes16 |
+		f8 f8 r16 f16 f8 r8 f8 r8 g16 aes16 |
+		f8 f8 r16 f16 f8 r8 f8 r8 g16 aes16 |
+	}
+
+	r4 f'8. ees'16 ( ees'8 ) f'8 r4 |
+	r2 ees'8 c'8 d'8 c'8 |
+	ees'8. c'16 ~ c'8 r8 r2 |
+	r2 r4 f'8. ees'16 ( |
+	ees'8 ) f'8 r4 r2 |
+	r2 ees'8 c'8 d'8 c'8 |
+	ees'8. c'16 ~ c'8 r8 r2 |
+	r2 r4 f'8. ees'16 ~ |
+
+	\repeat volta 2 {
+		ees'8 f'8 r4 r2 |
+		r2 ees'8 c'8 d'8 c'8 |
+		ees'8. c'16 ~ c'8 r8 r2 |
+		r4 f'8. ees'16 ~ ees'8 f'8 r4 |
+		r2 ees'8 c'8 d'8 c'8 |
+		ees'8. c'16 ~ c'8 r8 r2 |
+	} \alternative {
+		{
+			r2 r4 f'8. ees'16 |
+		}
+		{
+			r1 |
+		}
+	}
+
+	\repeat volta 2 {
+		r8. g'16 g'16 d'16 c'16 d'16 ~ d'4 r16 b'16 c''16 d''16 |
+		des''4 bes'16 c''16 r16 bes'16 ~ bes'8. aes'16 bes'16 aes'16 ges'16 aes'16 ~ |
+		aes'2. r4 |
+		g'8. aes'16 r16 g'16 aes'8 ~ aes'16 g'16 r16 aes'16 r16 g'16 r16 aes'16 |
+	} \alternative {
+		{
+			r16 g'8 g'16 ~ g'2 r4 |
+		}
+		{
+			r16 aes'8 aes'16 ~ aes'4 r4 f'8. ees'16 |
+		}
+	}
+
+	\repeat volta 2 {
+		ees'8 f'8 r4 r2 |
+		r2 ees'8 c'8 d'8 c'8 |
+		ees'8. c'16 ~ c'8 r8 r2 |
+		r2 r4 f'8. ees'16 |
+	}
+}
+{% endif %}

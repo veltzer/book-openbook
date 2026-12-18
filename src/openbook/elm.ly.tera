@@ -1,0 +1,173 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Elm"
+style = "Jazz"
+composer = "Richie Beirach"
+piece = "Med.-Slow Straight-Eighths"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d4e86951-68d5-4200-86c6-fd838c616e7c"
+location = "New_Real_1:81"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book page: real_books_archive.gi/newreal1.pdf, PDF pages 96-97, printed pages 81-82.
+	- form as printed: repeated 4-bar Intro (with 1st and 2nd endings), repeated 16-bar A (Segno at bar 1, Coda at bar 12), 4-bar Coda (modulating to G major at bar 3), and 16-bar B. "Play head twice, then solo on A. After solos, D.S. al Coda."
+	- top staff melody of the piano grand staff is transcribed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 16 and B bar 11: verify exact triplet/pickup pitches against the recording.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		fis1:dim7/g |
+		s1 |
+		g1:m |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			g1:m | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		fis1:dim7/g |
+		s1 |
+		g1:m |
+		s1 | \myEndLine
+		fis1:dim7/g |
+		s1 |
+		g1:m |
+		s1 | \myEndLine
+		aes1/c |
+		d1:7/c |
+		bes2:maj9.5+ e2:7.9+ |
+		ees1:maj9.11+ | \myEndLine
+		a1:m7.5-.11 |
+		aes1:maj9.11+ |
+		e1:m11 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	a1:m7.5-.11 |
+	aes1:maj9.11+ |
+	g1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:maj7/g |
+	fis1:dim7/g |
+	g1:5.9 |
+	g1 | \myEndLine
+	fis1:dim7/g |
+	s1 |
+	g1:sus4.9 |
+	g1 | \myEndLine
+	f1:maj7/c |
+	d1:7/c |
+	g2/b b2:aug |
+	ees1:maj7/bes | \myEndLine
+	a1:m7.5-.11 |
+	aes1:maj9.11+ |
+	g1:sus4.9 |
+	g2:5.9 g2:9.13- | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med.-Slow Straight-Eighths" 4 = 110
+	\time 4/4
+	\key g \minor
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+	} \alternative {
+		{
+			r1 |
+		}
+		{
+			r2 r4 g'8 bes'8 |
+		}
+	}
+
+	\repeat volta 2 {
+		d''2^\markup { \musicglyph "scripts.segno" } f''2 |
+		a'2. ~ a'8 bes'8 |
+		c''8 d''8 d''2. ~ |
+		d''2 r4 g'8 bes'8 |
+		fis''2. cis''8 d''8 |
+		f''!2. e''8 c''8 |
+		a'1 ~ |
+		a'2 r4 g'8 bes'8 |
+		d''2 f''2 |
+		a'2. ~ a'8 bes'8 |
+		c''8 d''8 d''2 ~ \tuplet 3/2 { d''8 e''!8 f''8 } |
+		g''2( \tuplet 3/2 { f''4) g''4 d''4^\markup { \musicglyph "scripts.coda" } } |
+		d''2 c''8 b'!8 a'8 g'8 |
+		g'2. \tuplet 3/2 { a'8 bes'8 g'8 } |
+		b'!1 ~ |
+		b'!2_\markup { \bold\tiny { Play head twice, then solo on A. After solos, D.S. al Coda. } } r4 aes'8 bes'8 |
+	}
+
+	\textMark \markup { \musicglyph "scripts.coda" }
+	d''2 c''8 b'!8 a'8 g'8 |
+	g'2. \tuplet 3/2 { a'8 bes'8 g'8 } |
+	\key g \major
+	b!1 ~ |
+	b!2 r4 g'8 a'8 |
+
+	b'2 e''2 |
+	g'2. a'8 bes'8 |
+	b'!8 d''8 d''2. ~ |
+	d''2 r8 d''8 c''8 b'8 |
+	a'2. cis''8 d''8 |
+	f''!2. ees''8 d''8 |
+	c''1( |
+	b'2) r4 g'8 a'8 |
+	d''2 f''!2 |
+	a'2. ~ a'8 b'8 |
+	c''8 d''8 d''2 \tuplet 3/2 { d''8 ees''8 e''!8 } |
+	g''2( \tuplet 3/2 { f''!4) g''4 ees''4 } |
+	d''2 c''8 b'8 a'8 g'8 |
+	g'2\fermata g'8 a'8 g'8 fis'8 |
+	c'1\fermata |
+	b1\fermata |
+}
+{% endif %}

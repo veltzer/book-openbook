@@ -1,0 +1,160 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "My Attorney Bernie"
+style = "Jazz"
+composer = "Dave Frishberg"
+piece = "Med. Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9ef17e75-f26d-49a1-ab69-927fdbc49bb1"
+location = "New_Real_1:227"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 pages: real_books_archive.gi/newreal1.pdf, PDF pages 242-243, printed pages 227-228.
+	- form as printed: 10-bar Intro (4-bar piano riff + 4-bar piano vamp + 2-bar G(add9) break), 18-bar A, 18-bar B, 12-bar C (with 4-bar repeated piano vamp, 3x's, 3rd x take Coda), and 3-bar Coda (marked End).
+	- cut time (2/2) with half-note = 92; key signature of G minor (two flats).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 1-8 and C bars 9-12: top line of the written piano riff is transcribed in the melody staff.
+	- A bars 9, 11 and B bars 9, 11: the first note is printed with an eighth flag (giving 3.5 beats in the bar); transcribed as a quarter note to complete the 2/2 measure.
+	- B bars 15-16: rhythm is adjusted to complete 2/2 measures ("av-'rage guy might need a law-yer").
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	g1:m | f2:m9 bes2:13 | ees1 | d1:7.9+ | \myEndLine
+	g1:m | f2:m9 bes2:13 | ees1 | d1:7.9+ | \myEndLine
+	g1:5.9 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	d1:m7.5-/g | s1 | s1 | s1 | \myEndLine
+	d1:m7.5-/g | s1 | cis1:dim7 | s1 | \myEndLine
+	f1:m7 | bes1:9 | ees1:m7 | aes1:9 | \myEndLine
+	des1:maj7 | ges1:maj9 | c1:m7 | f1:7.9- | \myEndLine
+	a2:m7 d2:7 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:m7.5-/g | s1 | s1 | s1 | \myEndLine
+	d1:m7.5-/g | s1 | cis1:dim7 | s1 | \myEndLine
+	f1:m7 | bes1:9 | ees1:m7 | aes1:9 | \myEndLine
+	des1:maj7 | ges1:maj9 | c1:m7 | f1:7.9- | \myEndLine
+	aes1:9.11+ | g1:9 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f2:9sus4 bes2:maj7 | s1 | d2:9sus4 g2:maj7 | s1 | \myEndLine
+	f2:9sus4 bes2:maj7 | s1 | d1:9sus4 | d1:7.5+ | \myEndLine
+	\repeat volta 2 {
+		g1:m | f2:m9 bes2:13 | ees1 | d1:7.9+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	ees1 | d1:7.9- | g1:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Samba" 2 = 92
+	\time 2/2
+	\key g \minor
+
+	r8 d''8 cis''8 d''8 c''8 d''8 b'8 d''8 ~ |
+	d''8 f''8 g''4 f''4 g''4 |
+	r8 bes'8 a'8 bes'8 aes'8 bes'8 g'8 bes'8 ~ |
+	bes'8 f''8 f''4 f''4 f''4 |
+	r8 g'8 fis'8 g'8 f'8 g'8 e'8 g'8 ~ |
+	g'8 bes'8 c''4 bes'4 c''4 |
+	r8 g'8 fis'8 g'8 f'8 g'8 e'8 g'8 ~ |
+	g'8 c''8 c''4 c''4 c''4 |
+	r1 |
+	r2 r4 g'8 aes'8 |
+
+	a'4 r4 r4 r8 d'8 |
+	f'8 g'8 a'8 d'8 ~ d'2 |
+	r1 |
+	r2 r4 g'8 aes'8 |
+	f'4 r4 r8 f'8 f'4 |
+	f'4 f'8 g'8 ( a'8 ) a'4. |
+	f'4 r4 r2 |
+	r2 g'4 g'4 |
+	aes'4 f'4 g'4 aes'8 bes'8 ~ |
+	bes'8 bes'4. bes'4 aes'4 |
+	ges'4 ees'4 f'4 ges'8 aes'8 ~ |
+	aes'8 aes'4. aes'4 ges'4 |
+	f'4 des'4 ees'4 f'8 ges'8 ~ |
+	ges'8 ges'4. ges'4 f'4 |
+	ees'4 c'4 d'4 ees'8 f'8 ~ |
+	f'8 f'4. f'4 ees'4 |
+	d'2 r2 |
+	r2 g'4 aes'4 |
+
+	a'4 r4 r4 r8 d'8 |
+	f'8 g'8 a'8 d'8 ~ d'2 |
+	r1 |
+	r2 r4 g'8 aes'8 |
+	f'4 r4 r8 f'8 f'4 |
+	f'4 f'8 g'8 ( a'8 ) a'4. |
+	f'4 r4 r2 |
+	r2 g'4 g'4 |
+	aes'4 f'4 g'4 aes'8 bes'8 ~ |
+	bes'8 bes'4. bes'4 aes'4 |
+	ges'4 ees'4 f'4 ges'8 aes'8 ~ |
+	aes'8 aes'4. aes'4 ges'4 |
+	f'4 des'4 ees'4 f'8 ges'8 ~ |
+	ges'8 ges'4. ges'4 f'4 |
+	ees'4 c'2 d'4 |
+	ees'4 des'8 c'8 c'4 c'4 |
+	c'2 r2 |
+	r4 g'8 a'8 g'4 f'4 |
+
+	ees'4. d'8 ~ d'2 |
+	r8 g'8 g'8 f'8 ees'4 d'4 |
+	c'4. b8 ~ b2 |
+	r4 e'8 e'8 d'4 c'4 |
+	ees'4. d'8 ~ d'2 |
+	r8 g'8 g'8 f'8 ees'4 d'4 |
+	c'2 r2 |
+	r2 r8 c'8 ~ c'4 |
+	\repeat volta 2 {
+		r8 d''8 cis''8 d''8 c''8 d''8 b'8 d''8 ~ |
+		d''8 f''8 g''4 f''4 g''4 _\markup{ \bold\tiny {to Coda} } |
+		r8 bes'8 a'8 bes'8 aes'8 bes'8 g'8 bes'8 ~ |
+		bes'8 f''8 f''4 f''4 f''4 |
+	}
+
+	r1 |
+	r8 f'8 ees'4 d'4 c'4 |
+	d'2 r2 |
+}
+{% endif %}

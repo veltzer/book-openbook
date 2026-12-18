@@ -1,0 +1,131 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Your Mind Is On Vacation"
+style = "Jazz"
+composer = "Mose Allison"
+piece = "Med. Swing (Blues)"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "321f5e60-995c-4a45-816b-a39c32d1d2e1"
+location = "New_Real_1:411"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol 1 pages: real_books_archive.gi/newreal1.pdf, PDF pages 426-427, printed pages 411-412.
+	- form as printed: 1-bar Intro, 11-bar A (verse 1), 15-bar B (verse 2, with Segno at start and Coda sign at bar 14), 12-bar repeated C (Solos, after solos D.S. 3rd verse al Coda), and 2-bar Coda.
+	- optional turnaround chord (Bb7) in B bar 15 is included in the chord line.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 5 ("silence was golden"): the scan prints a "3" bracket over beats 1-2 (two quarter notes G4); transcribed as straight quarters G4 G4 to fill the 4/4 bar.
+	- B bar 9 ("talk was criminal"): verify the triplet rhythm on beat 3 ("criminal").
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s2. des4 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	ees2.:7 des4 | ees2.:7 des4 | ees2.:7 des4 | ees1:7 | \myEndLine
+	aes1:7 | s1 | ees1:7 | s1 | \myEndLine
+	bes1:7 | aes1:7 | ees2.:7 des4 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees2.:7 des4 | ees2.:7 des4 | ees2.:7 des4 | ees2.:7 des4 | \myEndLine
+	ees2.:7 des4 | ees2.:7 des4 | ees2.:7 des4 | ees1:7 | \myEndLine
+	aes1:7 | s1 | ees1:7 | s1 | \myEndLine
+	bes1:7 | aes1:7 | ees2:7 bes2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		ees1:7 | s1 | s1 | s1 | \myEndLine
+		aes1:7 | s1 | ees1:7 | s1 | \myEndLine
+		b1:7 | bes1:7 | ees1:7 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	ees2:7 aes2:7 | bes2:7 ees2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Swing (Blues)" 4 = 112
+	\time 4/4
+	\key ees \major
+
+	% Intro
+	R1 |
+
+	% A
+	r8 des'8 ees'8 ees'8 ees'8 ees'8 \times 2/3 { f'8 ees'8 des'8 } |
+	r8 des'8 ees'4 ges'8 ees'8 r4 |
+	ees'8 ges'8 ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 |
+	r8 des'8 ees'8 ees'8 ees'4 ees'8 ees'8 |
+	g'4 g'4 ges'8 ees'8 ees'4 |
+	r8 ees'8 des'8 c'8 bes4 aes8 g8 ~ |
+	g4 r4 r2 |
+	r2 r8 ees'8 ees'8 ees'8 |
+	ges'8 ees'8 ees'8 des'8 c'8 bes8 c'8 bes8 |
+	bes8 bes8 bes8 aes8 \times 2/3 { des'8 bes8 g8 ~ } g4 |
+	R1 |
+
+	% B
+	r8^\markup { \musicglyph #"scripts.segno" } des'8 ees'4 ges'8 ees'8 r4 |
+	r8 des'8 \times 2/3 { ees'8 ees'8 ges'8 ~ } ges'4 r4 |
+	r8 des'8 ees'4 ges'8 ees'8 r4 |
+	r8 des'8 ees'4 ges'8 ees'8 r4 |
+	r8 des'8 ees'8 ees'8 ees'8 ees'8 r4 |
+	r8 des'8 ees'4 \times 2/3 { ees'8 ges'8 ees'8 } r4 |
+	r8 des'8 ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 |
+	g'4 ees'4 \times 2/3 { ges'8 ees'8 des'8 } ees'8 ees'8 |
+	g'4 g'4 \times 2/3 { ges'8 ees'8 ees'8 } r4 |
+	r8 ees'8 des'8 c'8 bes4 aes8 g8 ~ |
+	g4 r4 r2 |
+	r2 r8 ees'8 ees'8 ees'8 |
+	ges'8 ees'8 ees'8 des'8 c'8 bes8 c'8 bes8 |
+	bes8 bes8 bes8 aes8 \times 2/3 { des'8 bes8 g8 ~ } g4^\markup { \musicglyph #"scripts.coda" } |
+	R1 |
+
+	% C (Solos)
+	\repeat volta 2 {
+		R1*4 |
+		R1*4 |
+		R1*3 |
+		R1_\markup{ \bold\tiny {D.S. (3rd verse) al Coda} } |
+	}
+
+	% End (Coda)
+	r1^\markup { \musicglyph #"scripts.coda" } |
+	r1\fermata |
+}
+{% endif %}

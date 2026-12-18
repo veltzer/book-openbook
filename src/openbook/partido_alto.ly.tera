@@ -1,0 +1,111 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Partido Alto"
+style = "Jazz"
+composer = "Jose Bertrami"
+piece = "Med. Latin/Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3713b435-4364-4b81-a078-66b5f559be85"
+location = "New_Real_1:261"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol 1 pages: real_books_archive.gi/newreal1.pdf, PDF pages 276-277, printed pages 261-262 (attributed "As played by Airto").
+	- form as printed: 4-bar Segno vamp (Intro) preceded in the book by a 5x electric bass vamp (omitted here), repeated A (16 bars) + B (12 bars) with 4-bar 1st and 2nd endings, and 18-bar Coda (marked End); solo sections C and D and vamp E (D.S. al Coda) are omitted here.
+	- left repeat barline at A is confirmed from the accompanying bass part on printed page 263.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 1, 5, 9, 13: check the glissando/fall between G and D.
+	- Coda bar 14: check the four eighth-note fill pitches on beats 3-4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	g1:m11 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1:m11 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | ees2/des c2:m7 | \myEndLine
+		s2 c4.:m7 bes8:m7 | s1 | s2 a2:m7.11 | d4.:9sus4 d8:7.5+/fis g2:m11 | \myEndLine
+		s1 | s1 | s1 | ees2/des c2:m7 | \myEndLine
+		s2. bes4:m7 | s2 bes4:m7 a4:m7.11 | s4 d2.:9sus4 | d4.:9sus4 d8:7.5+/fis g2:m11 | \myEndLine
+	} \alternative {
+		{
+			s1 | s1 | g1:m11 | s1 | \myEndLineVoltaNotLast
+		}
+		{
+			g1:m11 | s1 | s1 | s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	s2 c4.:m7 bes8:m7 | s1 | a2:m7.11 s2 | d4.:9sus4 d8:7.5+/fis g2:m11 | \myEndLine
+	g1:m11 | s1 | ees2/des c2:m7 | s2. bes4:m7 | \myEndLine
+	s2 a2:m7.11 | s2. d4:9sus4 | d4.:9sus4 d8:7.5+/fis g2:m11 | g1:m11 | \myEndLine
+	s1 | s1 | ees2/des c2:m7 | s2. bes4:m7 | \myEndLine
+	s2 a2:m7.11 | s4 d2.:9sus4 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Latin/Funk" 4 = 172
+	\time 4/4
+	\key g \minor
+
+	R1^\markup { \musicglyph #"scripts.segno" } | R1 | r2 r8 d'8 r8 f'8 | g'8 bes'8 r8 g'8 r8 f'8 r8 g'8 ~ |
+
+	\repeat volta 2 {
+		g'2\glissando d'2 ~ | d'1 ~ | d'2 r8 d'8 r8 f'8 | g'8 c''8 r8 g'8 r8 f'8 r8 g'8 ~ |
+		g'2\glissando d'2 ~ | d'1 ~ | d'2 r8 d'8 r8 f'8 | g'8 g'8 r8 g'8 r8 f'8 r8 g'8 ~ |
+		g'2\glissando d'2 ~ | d'1 ~ | d'2 r8 d'8 r8 f'8 | g'8 c''8 r8 g'8 r8 f'8 r8 g'8 ~ |
+		g'2\glissando d'2 ~ | d'1 ~ | d'2 r8 d'8 r8 f'8 | g'8 g'8 r8 g'8 r8 f'8 r8 g'8^\markup { \musicglyph #"scripts.coda" } |
+		r2 r8 bes'8 r8 f'8 | r2 r8 f'8 r8 f'8 | r8 d''8 r4 r2 | c''4. bes'8 ~ bes'4 g'4 ~ |
+		g'1 ~ | g'1 ~ | g'2 r8 d'8 r8 f'8 | g'8 g'8 r8 g'8 r8 f'8 r8 g'8 |
+		r2 r8 bes'8 r8 f'8 | r2 r8 f'8 r8 f'8 | r8 d''8 r4 r2 | c''4. bes'8 ~ bes'4 g'4 ~ |
+	} \alternative {
+		{
+			g'1 ~ | g'1 ~ | g'2 r8 d'8 r8 f'8 | g'8 g'8 r8 g'8 r8 f'8 r8 g'8 ~ |
+		}
+		{
+			g'1 ~ | g'1 ~ | g'1 ~ | g'2 r2_\markup{ \bold\tiny {D.S. al Coda} } |
+		}
+	}
+
+	r2^\markup { \musicglyph #"scripts.coda" } r8 bes'8 r8 f'8 | r2 r8 f'8 r8 f'8 | r8 d''8 r4 r2 | c''4. bes'8 ~ bes'4 g'4 ~ |
+	g'1 ~ | g'2 r8 d'8 r8 f'8 | g'8 g'8 r8 g'8 r8 f'8 r8 g'8 | r2 r8 bes'8 r8 f'8 |
+	r2 r8 f'8 r8 f'8 | r8 d''8 r4 r2 | c''4. bes'8 ~ bes'4 g'4 ~ | g'1 ~ |
+	g'1 ~ | g'2 f'8 g'8 bes'8 g'8 | g'8 g'8 r8 g'8 r8 f'8 r8 g'8 | r2 r8 bes'8 r8 f'8 |
+	r2 r8 f'8 r8 f'8 | r8 d''8 r4 r2 |
+}
+{% endif %}

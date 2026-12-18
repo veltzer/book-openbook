@@ -1,0 +1,226 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Both Sides Of The Coin"
+style = "Jazz"
+composer = "Michael Brecker"
+piece = "Bright Latin/Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "6e6d76e2-a611-49cc-bd99-c11431939a12"
+location = "New_Real_1:35"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from New Real Book Vol. 1: real_books_archive.gi/newreal1.pdf, PDF pages 50-51, printed pages 35-36.
+	- form as printed: 8-bar Intro, 8-bar A (segno), 14-bar repeated B with 1st/2nd endings (Coda 1 sign in 1st ending), 12-bar repeated C with 4-bar 1st ending and 5-bar 2nd ending (D.S. al Coda One), 8-bar End (Coda 1). Solo vamps D (16 bars), E (Samba, 16 bars), and Coda 2 (same as Coda 1, vamp & fade) are omitted from the lead sheet.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bar 2: final triplet note read as D natural.
+	- B bar 15 (2nd ending): upper tenor melody line transcribed (F# G# A A).
+	- C bars 1-8: upper melody line extracted from the grand-staff tremolo/trill notation.
+	- C bar 15 (both endings): printed as an eighth note D# slurred to a whole note B; written as D#4 B2. to fill 4/4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	fis4:13.9- fis4:5.9 f4/fis g4:maj7.5+/fis |
+	s1 |
+	fis4:13.9- fis4:5.9 f4/fis s4 |
+	s1 | \myEndLine
+	fis4:13.9- fis4:5.9 f4/fis g4:maj7.5+/fis |
+	s1 |
+	fis4:13.9- fis4:5.9 f4/fis s4 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	fis4:13.9- fis4:5.9 f4/fis g4:maj7.5+/fis |
+	s1 |
+	fis4:13.9- fis4:5.9 f4/fis s4 |
+	s1 | \myEndLine
+	fis4:13.9- fis4:5.9 f4/fis g4:maj7.5+/fis |
+	s1 |
+	fis4:13.9- fis4:5.9 f4/fis s4 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		cis2:7.9-/fis b2:maj7sus4/fis |
+		s1 |
+		cis2:7sus4 a2/b |
+		s1 | \myEndLine
+		cis2:7.9-/fis b2:maj7sus4/fis |
+		s1 |
+		g2:maj7.5+ gis2:m7 |
+		s1 | \myEndLine
+		d1/c |
+		gis1:m7 |
+		s2 d2:maj7.5+ |
+		d2/cis cis2:5.9- | \myEndLine
+		c4/fis dis4/fis fis2:5.9 |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		b1 |
+		s4 f2:maj7.5- f4:6.9 |
+		b1:6.9 |
+		s4 c2.:5.11+/e | \myEndLine
+		b1:5.9 |
+		s4 f2:maj7.5- f4:6.9 |
+		b1:6.9 |
+		s4 g2./dis | \myEndLine
+		e1:m9 |
+		c1:9.11+ |
+		e1:m9 |
+	} \alternative {
+		{
+			ees1:7.9+ | \myEndLine
+			gis1:m7 |
+			ais4.:m7 a4.:13sus4 gis4:m7 |
+			s1 |
+			cis1:9sus4 | \myEndLineVoltaNotLast
+		}
+		{
+			g1:maj7.5+ | \myEndLine
+			gis1:m7 |
+			ais4.:m7 a4.:13sus4 gis4:m7 |
+			s1 |
+			cis1:9sus4 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	fis4:13.9- fis4:5.9 f4/fis g4:maj7.5+/fis |
+	s1 |
+	fis4:13.9- fis4:5.9 f4/fis s4 |
+	s1 | \myEndLine
+	fis4:13.9- fis4:5.9 f4/fis g4:maj7.5+/fis |
+	s1 |
+	fis4:13.9- fis4:5.9 f4/fis s4 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright Latin/Rock" 4 = 118
+	\time 4/4
+	\key fis \major
+
+	gis'8 d'8 c'8 b8 \times 2/3 { cis'8 d'8 cis'8 } b8 fis'8 |
+	r8 eis'8 dis''2. |
+	gis'8 d'8 c'8 b8 \times 2/3 { cis'8 d'8 cis'8 } d'8 d'8 ~ |
+	d'1 |
+	gis'8 d'8 c'8 b8 \times 2/3 { cis'8 d'8 cis'8 } b8 fis'8 |
+	r8 eis'8 b'8 dis''8 ~ dis''2 |
+	gis'8 d'8 c'8 b8 \times 2/3 { cis'8 d'8 cis'8 } b8 dis''8 ~ |
+	dis''1 |
+
+	gis'8^\markup { \musicglyph #"scripts.segno" } d'8 c'8 b8 \times 2/3 { cis'8 d'8 cis'8 } b8 fis'8 |
+	r8 eis'8 dis''2. |
+	gis'8 d'8 c'8 b8 \times 2/3 { cis'8 d'8 cis'8 } d'8 d'8 ~ |
+	d'1 |
+	gis'8 d'8 c'8 b8 \times 2/3 { cis'8 d'8 cis'8 } b8 fis'8 |
+	r8 eis'8 b'8 dis''8 ~ dis''2 |
+	gis'8 d'8 c'8 b8 \times 2/3 { cis'8 d'8 cis'8 } b8 dis''8 ~ |
+	dis''2 r8 eis'8 fis'8 gis'8 |
+
+	\repeat volta 2 {
+		fis'1 |
+		r8 fis'8 gis'8 ais'8 b'4 \times 2/3 { b'8 gis'8 d'8 } |
+		cis'1 ~ |
+		cis'2 r8 eis'8 fis'8 gis'8 |
+		fis'1 |
+		r8 fis'8 gis'8 ais'8 b'4 r8 eis'8 |
+		fis'1 |
+		r8 eis'8 fis'8 gis'8 ais'8 b'8 cis''8 dis''8 |
+		e''2. b'8 r8 |
+		dis''2 e''8 dis''8 cis''8 b'8 |
+		cis'8 d'8 e'8 fis'8 g'8 fis'8 e'8 cis'8 |
+		d'4. cis'8 ~ cis'4 r4 |
+		c'4. d'8 r4 b4 ~ |
+	} \alternative {
+		{
+			b1_\markup { \musicglyph #"scripts.coda" } |
+		}
+		{
+			fis'4 gis'4 a'4 a'4 |
+		}
+	}
+
+	\repeat volta 2 {
+		dis''1 |
+		r4 f''4 f''4. f''8 |
+		dis''1 |
+		r4 e''4 r8 e'8 fis'8 g'8 |
+		dis''1 |
+		r4 f''4 f''4. f''8 |
+		dis''1 |
+		r4 d''2. |
+		e'4. fis'8 r8 g'8 r8 b8 |
+		e'1 |
+		e'4. fis'8 r8 g'8 r8 b8 |
+	} \alternative {
+		{
+			e'1 |
+			dis'2 r8 dis'4. |
+			eis'4. fis'8 ~ fis'4. dis'8 |
+			dis'4 b2. |
+			r2 r8 c'8 dis'8 e'8 |
+		}
+		{
+			e'1 |
+			dis'2 r8 dis'4. |
+			eis'4. fis'8 ~ fis'4. dis'8 |
+			dis'4 b2. |
+			r1 |
+		}
+	}
+
+	gis'8^\markup { \musicglyph #"scripts.coda" } d'8 c'8 b8 \times 2/3 { cis'8 d'8 cis'8 } b8 fis'8 |
+	r8 eis'8 dis''2. |
+	gis'8 d'8 c'8 b8 \times 2/3 { cis'8 d'8 cis'8 } d'8 d'8 ~ |
+	d'1 |
+	gis'8 d'8 c'8 b8 \times 2/3 { cis'8 d'8 cis'8 } b8 fis'8 |
+	r8 eis'8 b'8 dis''8 ~ dis''2 |
+	gis'8 d'8 c'8 b8 \times 2/3 { cis'8 d'8 cis'8 } b8 dis''8 ~ |
+	dis''1 |
+}
+{% endif %}

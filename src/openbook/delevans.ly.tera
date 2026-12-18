@@ -1,0 +1,232 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Delevans"
+style = "Jazz"
+composer = "Jeff Lorber"
+piece = "Med. Funk Shuffle"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b0a24b67-2245-4d6a-85e8-59c8cad21096"
+location = "New_Real_1:63"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book page: real_books_archive.gi/newreal1.pdf, PDF pages 78-79, printed pages 63-64.
+	- form as printed: 3-bar repeated Intro (4x's, with 1.-3. and 4. endings), repeated 8-bar A (Segno at bar 1, Coda at 2nd ending), 10-bar B (with solo break at bar 10 leading to D.S. al Coda after solos), solo sections C (repeated 8-bar with 1st/2nd endings) and D (12 bars) ("Solo on CCD; after solos play letter B, then D.S. al Coda"), and repeated 8-bar Coda vamp.
+	- printed feel is "Med. Funk Shuffle (16th notes swing)".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify exact 16th-note subdivisions in Intro bar 2, A bar 1, and B bars 7-8 against the recording.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 4 {
+		ees2.:m7 aes4:m7 |
+	} \alternative {
+		{
+			f2:7.9+.5+ bes8:7.9+.5+ bes8:7.9-.5+ ees4:m7 | \myEndLineVoltaNotLast
+		}
+		{
+			aes2:m7 bes2:7.9+.5+ | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees2.:m7 a8:13 aes8:m7 |
+		s2 bes8:7.9+.5+ bes8:7.9-.5+ ees4:m7 |
+		s2. a8:13 aes8:m7 |
+		s2 bes8:7.9+.5+ bes8:7.9-.5+ ees4:m7 | \myEndLine
+		s2. a8:13 aes8:m7 |
+		s2 bes8:7.9+.5+ bes8:7.9-.5+ ees4:m7 |
+		s2. a8:13 aes8:m7 |
+	} \alternative {
+		{
+			s2 bes4.:7.9+.5+ ees8:m7 | \myEndLineVoltaNotLast
+		}
+		{
+			aes2:m7 bes2:7.9+.5+ | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ces2:maj9 aes2:m7 |
+	bes2:7.9+.5+ ees4:m7 c4:13 |
+	ces2:maj9 aes2:m7 |
+	bes2:7.9+.5+ ees4:m7 c4:13 | \myEndLine
+	ces4:maj9 bes8:m7 a8:m7 aes2:m7 |
+	bes2:7.9+.5+ ees8:m7 a8:13 aes4:13sus4 |
+	s2 a4:13sus4 aes4:13sus4 |
+	s2. d8:13.11+ des8:13sus4 | \myEndLine
+	s2 d4:13sus4 des4:13sus4 |
+	s2. ees4:m7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		ees2.:m7 a8:13 aes8:m7 |
+		s2 bes8:7.9+.5+ bes8:7.9-.5+ ees4:m7 |
+		s1 |
+		s1 | \myEndLine
+		ees1:m7 |
+		s2. a8:13 aes8:m7 |
+	} \alternative {
+		{
+			s2 bes4.:7.9+.5+ ees8:m7 |
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			aes2:m7 bes2:7.9+.5+ |
+			s2. aes4:13sus4 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	s1 |
+	s2 a4:13sus4 bes8:13sus4 b8:13sus4 |
+	s1 |
+	s1 | \myEndLine
+	s2 a4:13sus4 aes4:13sus4 |
+	s1 |
+	s2. ges4:13sus4 |
+	f1:13sus4 | \myEndLine
+	s2 ges4:13sus4 g8:13sus4 aes8:13sus4 |
+	bes1:7.9+.5+ |
+	ees1:m7 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "Coda"
+	\startPart
+	\repeat volta 2 {
+		ees1:m7 |
+		aes1:m7 |
+		bes4:7.9+.5+ bes4:7.9-.5+ ees2:m7 |
+		s1 | \myEndLine
+		s1 |
+		ees1:m7 |
+		aes1:m7 |
+		bes2.:7.9+.5+ ees4:m7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk Shuffle" 4 = 98
+	\time 4/4
+	\key ees \minor
+
+	\repeat volta 4 {
+		ees'16 f'16 ges'16 f'16 ees'16 des'16 r16 ees'16 f'8 ees'8\staccato f'8 ees'8 ~ |
+	} \alternative {
+		{
+			ees'8 ees'8\staccato f'16 ees'16 des'16 bes16 ~ bes16 c'!16 d'!8\staccato ees'16 ges'16 f'8 ~ |
+		}
+		{
+			f'8 ees'8\staccato ees'16 ees'16 ees'16 ees'16 r4 \tuplet 3/2 { a'!16 g'!16 ges'16 } ges'16 aes'16 |
+		}
+	}
+
+	\repeat volta 2 {
+		r16^\markup { \musicglyph "scripts.segno" } des'8\staccato bes16 ~ bes16 des'8\staccato bes16 des'8\staccato des'16 bes16 des'16 ees'16 ges'16 r16 |
+		r16 des'8. r4 r4 \tuplet 3/2 { a'!16 g'!16 ges'16 } ges'16 aes'16 |
+		r16 des'8\staccato bes16 ~ bes16 des'8\staccato bes16 des'8\staccato des'16 bes16 des'16 ees'16 ges'16 r16 |
+		r16 des'8. r4 r4 \tuplet 3/2 { a'!16 g'!16 ges'16 } ges'16 aes'16 |
+		r16 des'8\staccato bes16 ~ bes16 des'8\staccato bes16 des'8\staccato des'16 bes16 des'16 ees'16 ges'16 r16 |
+		r16 des'8. r4 r4 \tuplet 3/2 { a'!16 g'!16 ges'16 } ges'16 aes'16 |
+		r16 des'8\staccato bes16 ~ bes16 des'8\staccato bes16 des'8\staccato des'16 bes16 des'16 ees'16 ges'16 r16 |
+	} \alternative {
+		{
+			r16 des'8. r4 r4 \tuplet 3/2 { a'!16 g'!16 ges'16 } ges'16 aes'16 |
+		}
+		{
+			r1^\markup { \musicglyph "scripts.coda" } |
+		}
+	}
+
+	r4 \tuplet 3/2 { ees'8 ges'8 aes'8 } bes'4 ees''4 ~ |
+	ees''8 \tuplet 3/2 { a'!16 g'!16 ges'16 } f'8 ees'8 des'4. r8 |
+	r4 ees'8 ges'8 aes'8 bes'8 ees''4 ~ |
+	ees''8 \tuplet 3/2 { a'!16 g'!16 ges'16 } f'8 ees'8 des'4. r8 |
+	r4 \tuplet 3/2 { ees'8 ges'8 aes'8 } bes'4 aes'4 ~ |
+	aes'8 \tuplet 3/2 { a'!16 g'!16 ges'16 } f'8 ees'8 des'4. r8 |
+	r4 ees''8 des''4. c''!8 bes'8 ~ |
+	bes'8 des''8 bes'8 aes'8 ges'8 f'8 ees'8 des'8 ~ |
+	des'4 r8 r16 ees'16 ges'16 aes'16 bes'16 des''16 \tuplet 3/2 { ees''16 des''16 ces''16 } \tuplet 3/2 { bes'16 aes'16 ges'16 } |
+	f'4 r2 \tuplet 3/2 { a'!16 g'!16 ges'16 } ges'16 aes'16 |
+
+	\repeat volta 2 {
+		r1^\markup { \italic "Solos" } |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	} \alternative {
+		{
+			r1 |
+			r1 |
+		}
+		{
+			r1 |
+			r1 |
+		}
+	}
+
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1_\markup { \bold\tiny { Solo on CCD; after solos play B, then D.S. al Coda } } |
+
+	\textMark \markup { \musicglyph "scripts.coda" }
+	\repeat volta 2 {
+		r1^\markup { \italic "Synth. solo" } |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1_\markup { \bold\tiny { Vamp, solo & fade } } |
+	}
+}
+{% endif %}

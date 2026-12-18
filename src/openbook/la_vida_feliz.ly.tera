@@ -1,0 +1,136 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "La Vida Feliz"
+style = "Jazz"
+composer = "McCoy Tyner"
+piece = "Medium Latin/Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "db880935-f207-4e24-9689-e123cfc0cc56"
+location = "New_Real_1:173"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1: real_books_archive.gi/newreal1.pdf, PDF pages 188-189, printed pages 173-174 (subtitle "(The Happy Life)").
+	- form as printed for the head: 20-bar A, 6-bar B, and 8-bar C ending at "(fine)".
+	- the scan also includes an 8-bar Intro vamp (4-bar solo piano + 4-bar G9sus/A9sus vamp repeated 4x's), a 4-bar piano solo interlude D, and solo chorus letters E, F, G, H ("Solo on EFGH; After solos, D.C. al fine"); omitted from this lead sheet.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 7-9: vibes/horn 2nd-time-only countermelody is omitted (rests in 1st time).
+	- A bars 14, 17-18 and B bar 6: multi-part horn voicings are reduced to the upper melody line.
+	- C bars 1-6: piano/vibes bass-register ostinato is transcribed; C bars 7-8: upper trumpet/flute melody is transcribed.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes1:maj9.11+ |
+	a2:9sus g2:9sus4.13 |
+	g1:9sus |
+	a1:9sus | \myEndLine
+	g2:9sus a2:9sus |
+	s1 |
+	g1:9sus |
+	a1:9sus | \myEndLine
+	g2:9sus a2:9sus |
+	s1 |
+	a4 bes4:13 c2 |
+	s1 | \myEndLine
+	f1:9sus |
+	d1:9sus |
+	f1:9sus |
+	d1:9sus | \myEndLine
+	f1:9sus |
+	d1:9sus |
+	f1:9sus |
+	r1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:13 |
+	a1:13 |
+	c1:13 | \myEndLine
+	d1:9sus |
+	f1:9sus |
+	g1:9sus | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	des4 ees4 a2 |
+	b1 |
+	des4 ees4 a2 |
+	g2 f2 | \myEndLine
+	des4 ees4 a2 |
+	b1 |
+	des4 ees4 a2 |
+	g2 f2 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Latin/Rock" 4 = 162
+	\time 4/4
+	\key c \major
+
+	c''1 |
+	c''4 r8 d''8 e''4 \times 2/3 { g'8 a'8 g'8 } |
+	g'1 ~ |
+	g'1 |
+	g'1 ~ |
+	g'1 |
+	r1 |
+	r1 |
+	r1 |
+	r2 r8 gis'8 \times 2/3 { a'8 g'8 f'8 } |
+	d''2 ~ d''8 d''8 d''8 d''8 |
+	d''8 e''8 d''8 c''8 r8 e'8 g'8 a'8 |
+	\times 2/3 { a'16 bes'16 a'16 } f'8 g'2. |
+	r2 a'8 c''8 d''4 |
+	r1 |
+	r1 |
+	a''8 d''8 ~ d''8 d''8 d''8 ~ d''4. ~ |
+	d''1\trill |
+	r1 |
+	e'8 g'8 a'8 c''8 d''4 r8 g'8 |
+
+	d''2.. c''8 |
+	a'2.. c''8 |
+	d''2 ~ \times 2/3 { d''4 e''4 d''4 } |
+	a'2.\trill r8 g'8 |
+	d''2 ~ d''8 e''8 ~ e''8 g''8 |
+	g''4 b'8 c''8 d''8 e''8 f''8 g''8 |
+
+	f4. g8 ~ g4. gis8 ~ |
+	gis4. ais8 ~ ais2 |
+	f4. g8 ~ g4. gis8 ~ |
+	gis4. g8 ~ g8 f4. |
+	f4. g8 ~ g4. gis8 ~ |
+	gis4. ais8 ~ ais2 |
+	r8 des'8 ees'8 f'8 \times 2/3 { ees'16 f'16 ees'16 } des'8 ees'8 fis'8 ~ |
+	fis'8 f'8 e'8 e'8 ~ e'8 d'8 cis'8 c'8 _\markup{ \bold\tiny {Fine} } |
+}
+{% endif %}

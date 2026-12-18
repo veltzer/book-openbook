@@ -1,0 +1,227 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "La Samba"
+style = "Jazz"
+composer = "Ray Obiedo"
+piece = "Medium-Slow Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "bd6352ed-8626-4abc-8fc4-619a50d032e2"
+location = "New_Real_1:171"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1: real_books_archive.gi/newreal1.pdf, PDF pages 186-187, printed pages 171-172.
+	- form as printed: 16-bar A + 18-bar B (13 bars + 5-bar 1st ending / 5-bar 2nd ending, repeating back to A), 16-bar C, and repeated 6-bar D (4 bars + 2-bar 1st ending / 2-bar 2nd ending marked "(fine)").
+	- the scan also marks an 8-bar percussion break after D and "Solo on AB (use 2nd ending each time). After solos, D.C. al fine."; omitted from this lead sheet.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B 1st ending bar 5: verify exact tied/held note over C/D.
+	- B 2nd ending bar 1: verify octave of the descending scale into c'1.
+	- C: piano/steel drum chordal accompaniment is omitted, keeping only the stems-up melody line.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1:m7 |
+		a1:m7 |
+		d1:9sus |
+		s1 | \myEndLine
+		g1:m7 |
+		a1:m7 |
+		d1:9sus |
+		s1 | \myEndLine
+		g1:m7 |
+		a1:m7 |
+		d1:9sus |
+		s1 | \myEndLine
+		g1:m7 |
+		a1:m7 |
+		d1:9sus |
+		s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+		bes1:maj7 |
+		a1:7.9-.5+ |
+		d1:m7 |
+		g1:7.5- | \myEndLine
+		g1:m7 |
+		a1:7.9-.5+ |
+		d1:m7 |
+		g1:7.5- | \myEndLine
+		g1:m7 |
+		a1:7.9-.5+ |
+		d1:m7 |
+		g1:7.5- |
+		g1:m7 | \myEndLine
+	} \alternative {
+		{
+			a1:7.9-.5+ |
+			ees1:maj7.5- |
+			s1 |
+			r2 c2/d |
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			a1:7.9-.5+ |
+			ees1:maj7.5- |
+			s1 |
+			s1 |
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d1:m |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	bes1:maj7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	d1:m |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	bes1:maj7 |
+	s1 |
+	s1 |
+	a2:sus4 bes4:6.9 g4:sus4 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		g1:sus4 |
+		g1:7.5- |
+		g2:m7 a2:7.9-.5+ |
+		d1:9sus | \myEndLine
+	} \alternative {
+		{
+			d1:9sus |
+			a2:sus4 bes4:6.9 g4:sus4 | \myEndLineVoltaNotLast
+		}
+		{
+			d1:9sus |
+			d1:5.9 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium-Slow Samba" 2 = 90
+	\time 2/2
+	\key g \minor
+
+	\repeat volta 2 {
+		d''2 ~ d''8 c''8 r8 d''8 ~ |
+		d''2 ~ d''8 c''8 r8 a'8 ~ |
+		a'1 ~ |
+		a'2. r4 |
+		d''2 ~ d''8 c''8 r8 d''8 ~ |
+		d''2 ~ d''8 c''8 r8 e''8 ~ |
+		e''1 ~ |
+		e''2. r4 |
+		d''2 ~ d''8 c''8 r8 d''8 ~ |
+		d''2 ~ d''8 c''8 r8 a'8 ~ |
+		a'1 ~ |
+		a'2. r4 |
+		d''2 ~ d''8 c''8 r8 d''8 ~ |
+		d''2 ~ d''8 c''8 r8 f''8 ~ |
+		f''1 ~ |
+		f''4 r8 cis''8 d''8 cis''8 d''8 e''8 ~ |
+
+		e''2 ~ e''8 d''8 r8 e''8 ~ |
+		e''2 ~ e''8 d''8 r8 f''8 ~ |
+		f''2 ~ f''8 e''8 r8 f''8 ~ |
+		f''2 ~ f''8 e''8 r8 d''8 ~ |
+		d''2 ~ d''8 c''8 r8 d''8 ~ |
+		d''2 ~ d''8 c''8 r8 a''8 ~ |
+		a''1 |
+		g''2. r4 |
+		d''2 ~ d''8 c''8 r8 d''8 ~ |
+		d''2 ~ d''8 c''8 d''8 e''8 ~ |
+		e''2 ~ e''8 d''8 r8 e''8 ~ |
+		e''2 ~ e''8 d''8 e''8 f''8 ~ |
+		f''2 ~ f''8 e''8 r8 f''8 ~ |
+	} \alternative {
+		{
+			f''2 ~ f''8 e''8 f''8 g''8 ~ |
+			g''1 ~ |
+			g''2.. a'8 |
+			b'8 c''8 d''8 e''8 r8 e''4. |
+			d''1 |
+		}
+		{
+			a'2 g'8 f'8 e'8 d'8 |
+			c'1 ~ |
+			c'1 ~ |
+			c'1 ~ |
+			c'2. r4 |
+		}
+	}
+
+	a'1 ~ |
+	a'1 |
+	r1 |
+	g''4 f''8 g''8 r8 f''8 r8 f''8 ~ |
+	f''1 ~ |
+	f''1 |
+	r1 |
+	g''4 f''8 g''8 r8 f''8 r8 e''8 ~ |
+	e''1 ~ |
+	e''1 |
+	r1 |
+	g''4 f''8 g''8 r8 f''8 r8 f''8 ~ |
+	f''1 ~ |
+	f''1 |
+	r1 |
+	g''4 f''8 g''8 r8 f''8 r8 g''8 ~ |
+
+	\repeat volta 2 {
+		g''1 ~ |
+		g''1 ~ |
+		g''2 r2 |
+		a''1 ~ |
+	} \alternative {
+		{
+			a''2 r2 |
+			r1 |
+		}
+		{
+			a''1 ~ |
+			a''2 r8 d'''8 r8 d'''8\fermata _\markup{ \bold\tiny {Fine} } |
+		}
+	}
+}
+{% endif %}

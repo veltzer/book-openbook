@@ -1,0 +1,192 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Modadji"
+style = "Jazz"
+composer = "Dave Grusin"
+piece = "Med.-Slow Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "24e119ac-d8e7-4a24-95b0-96811d8914b7"
+location = "New_Real_1:209"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 pages: real_books_archive.gi/newreal1.pdf, PDF pages 224-225, printed pages 209-210.
+	- form as printed: 4-bar repeated Intro with 1-beat pickup and 1st/2nd endings; repeated AB form (8-bar A + 14-bar B with 1st/2nd endings, segno at B); 4-bar repeated C (Solos) vamp with Till Cue / On Cue endings and D.S. al Coda (repeat to A before taking Coda); 3-bar Coda (marked End).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bars 1 and 3: the descending ornamental turn (Bb-A-G-F#) is engraved with three beams on four notes; transcribed as sixteenth notes to complete the 4/4 measure.
+	- B bar 4: the first beat A is transcribed as a dotted quarter to match the bass alignment and complete the 4/4 measure.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\partial 4 d8 e8:m |
+	\repeat volta 2 {
+		s2. e4:m11 |
+		s1 |
+		s1 |
+	} \alternative {
+		{
+			e1:m7 | \myEndLineVoltaNotLast
+		}
+		{
+			e1:m7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		e2:m7 fis2:m7 |
+		s1 |
+		d2:9sus4 e2:m7 |
+		s1 | \myEndLine
+		e2:m7 fis2:m7 |
+		s1 |
+		d2:9sus4 e2:m7 |
+		s1 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		a2:m7 b2:m7 |
+		d2:9sus4 e2:m7 |
+		c2:maj7 c8:7 b4.:m7 |
+		g2:9sus4 e4.:7.9+ cis8:7.9+ | \myEndLine
+		s1 |
+		c1:9sus4 |
+		b2..:9sus4 c8/bes |
+		s1 | \myEndLine
+		a2:9sus4 g2:9sus4 |
+		d2:9sus4 e2:m7 |
+		s1 |
+		e1:m7 | \myEndLine
+		s1 |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		e1:m7 |
+		s1 |
+		s1 |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	e1:m7 |
+	a2:9sus4 g2:9sus4 |
+	d2:9sus4 e2:m7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med.-Slow Funk" 4 = 83
+	\time 4/4
+	\key e \minor
+
+	\partial 4 r4 |
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+	} \alternative {
+		{
+			r1 |
+		}
+		{
+			r2 r8 e'8 \times 2/3 { g'16 a'16 g'16 } e'8 |
+		}
+	}
+
+	\repeat volta 2 {
+		b'4 r8 a'8 ~ a'2 ~ |
+		a'2 r8 b8 \times 2/3 { e'16 fis'16 e'16 } d'8 |
+		d'4-. r8 e'8 ~ e'2 ~ |
+		e'2 r8 b8 \times 2/3 { e'16 fis'16 e'16 } d'8 |
+		b'4. d''8 a'2 ~ |
+		a'2 r8 b8 \times 2/3 { e'16 fis'16 e'16 } d'8 |
+		d'4-. r8 e'8 ~ e'2 ~ |
+		e'2 r4 b'8 d''8 |
+
+		c''4-. r8 c''8 ~ c''8 bes'16 a'16 g'16 fis'16 g'8-. |
+		a'4 b'8-. a'8 ~ a'4. b'8 |
+		d''4 e''8 d''8 ~ d''8 bes'16 a'16 g'16 fis'16 g'8-. |
+		a'4. b'8 g'8 a'8 g'8 e'8 ~ |
+		e'2.. d'8 ~ |
+		d'2 \tuplet 5/4 { bes'16 a'16 g'16 fis'16 d'16 } e'8-. d'8 ~ |
+		d'2.. c'8 ~ |
+		c'2 r8 b8 \times 2/3 { e'16 fis'16 e'16 } d'8 |
+		d'4-. r8 e'8 ~ e'8 b8 \times 2/3 { e'16 fis'16 e'16 } d'8 |
+		d'4-. r8 e'8 ~ e'2 ~ |
+		e'1 |
+		r1 |
+		r1 _\markup{ \bold\tiny {to Coda} } |
+	} \alternative {
+		{
+			r2 r8 e'8-. \times 2/3 { g'16 a'16 g'16 } e'8-. |
+		}
+		{
+			r1 |
+		}
+	}
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+	} \alternative {
+		{
+			r1 |
+		}
+		{
+			r2 r4 b'8 d''8 _\markup{ \bold\tiny {D.S. al Coda} } |
+		}
+	}
+
+	r2 r8 b8 \times 2/3 { e'16 fis'16 e'16 } d'8 |
+	d'4-. r8 e'8 ~ e'8 b8 \times 2/3 { e'16 fis'16 e'16 } d'8 |
+	d'4-. r8 e'8 ~ e'2\fermata |
+}
+{% endif %}

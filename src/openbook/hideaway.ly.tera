@@ -1,0 +1,179 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Hideaway"
+style = "Jazz"
+composer = "Dave Sanborn"
+piece = "Med. Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "acc28b2a-cfd0-41fe-866d-0c795c33d750"
+location = "New_Real_1:139"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from The New Real Book Vol. 1: real_books_archive.gi/newreal1.pdf, PDF pages 154-155, printed pages 139-140.
+	- form: 12-bar Intro (4-bar repeated electric piano/bass vamp + 8-bar alto intro), 15-bar A (with segno at start, coda sign at bar 14, 1-bar 1st ending, 2nd ending into B), B (key change to E major, 4-bar E9 vamp played 3x + 4th-time turnaround, D.S. al Coda), and 4-bar Coda (E9 vamp & solo till cue).
+	- tempo (Med. Funk, quarter = 132) and key signatures (4 flats / 4 sharps) as printed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, ending, key change and coda against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 1-4, B, and Coda: electric piano/bass comping patterns are omitted in VoiceReal (rests used).
+	- A bars 2, 6, 8, 10, 12: verify exact syncopated rhythms and pitches in the alto melody against the recording.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		aes2:7.4 aes2:7 |
+		aes2:7.4 aes2:7 |
+		ges2:7.4 ges2:7 |
+		ges2:7.4 ges2:7 | \myEndLine
+	}
+	aes2:7.4 aes2:7 |
+	aes2:7.4 aes2:7 |
+	ges2:7.4 ges2:7 |
+	ges2:7.4 ges2:7 | \myEndLine
+	aes2:7.4 aes2:7 |
+	aes2:7.4 aes2:7 |
+	ges2:7.4 ges2:7 |
+	ges4:7.4 ges2:7 aes4:7.4 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		aes1:7.4 |
+		s2 d2:9.11+ |
+		des1:9 |
+		e4:7 ees2:7 aes4:7.4 | \myEndLine
+		aes2:7.4 aes2:7 |
+		s2 d2:9.11+ |
+		des1:9 |
+		des4:/ees d2:9.11+ des4:9 | \myEndLine
+		des1:9 |
+		des4:9 e2.:7 |
+		aes2:7.4 aes2:7 |
+		s2 d4:9.11+ des4:9 | \myEndLine
+		des4:9 c4:7.5+ b2:13 |
+		bes1:7.5^ |
+	} \alternative {
+		{
+			e4:7 ges4:7 g4:7 aes4:7.4 | \myEndLineVoltaNotLast
+		}
+		{
+			e1:9 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 4 {
+		s1 |
+		s1 |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			e4:7 ees2:7.5+ aes4:7.4 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		e1:9 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk" 4 = 132
+	\time 4/4
+	\key aes \major
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+	r4 r8 c''8 bes'8 c''8 bes'8 c''8 |
+	f''4 ees''8 c''8 ~ c''4. bes'8 |
+	c''8 r8 ees'8\staccato f'8\staccato ges'8 aes'8 bes'8 des''8 ~ |
+	des''8 c''8 des''8 bes'8 ~ bes'4 r4 |
+	r4 r8 c''8 bes'8 c''8 bes'8 c''8 |
+	f''4 ees''8 c''8 ~ c''4. bes'8 |
+	c''8 r8 ees'8\staccato f'8\staccato ges'8 aes'8 bes'8 des''8 ~ |
+	des''8 c''8 des''8 bes'8 ~ bes'4 r8 ees''8 ~ |
+
+	\repeat volta 2 {
+		ees''2^\segno r8 ees'8\staccato f'8\staccato aes'8\staccato |
+		f'4 g'8 aes'8 b'8 c''8 des''8 ees''8 ~ |
+		ees''8 f''8 r2. |
+		r8 g''8\staccato aes''4. f''8 ees''8 ees''8 ~ |
+		ees''4 r8 aes'8 r8 bes'8 c''8 des''8 |
+		c''8 bes'8 c''8 des''8 r2 |
+		f''4 r4 r2 |
+		r8 g''8\staccato aes''4. f''8 ees''8 ees''8 ~ |
+		ees''4 r4 r2 |
+		r8 g''8\staccato aes''4. f''8 ees''8 ees''8 ~ |
+		ees''8 c''8 ees''4 r8 aes'8 r8 bes'8 |
+		c''8 bes'8 c''8 des''8 r2 |
+		f''4. ees''8 des''4 ees''8 des''8 ~ |
+		des''8 c''8 bes'4 r2^\coda |
+	} \alternative {
+		{
+			r8 e''8\staccato ges''8\staccato aes''8\staccato a''8\staccato bes''8\staccato b''8\staccato c'''8\staccato |
+		}
+		{
+			\key e \major
+			r1 |
+		}
+	}
+
+	\repeat volta 4 {
+		r1 |
+		r1 |
+	} \alternative {
+		{
+			r1 |
+		}
+		{
+			r1 _\markup{ \bold\tiny {D.S. al Coda} } |
+		}
+	}
+
+	\key e \major
+	\repeat volta 2 {
+		r1^\coda _\markup{ \bold\tiny {Vamp & solo till cue} } |
+		r1 |
+		r1 |
+		r1 |
+	}
+}
+{% endif %}

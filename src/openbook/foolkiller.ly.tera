@@ -1,0 +1,145 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Foolkiller"
+style = "Jazz"
+composer = "Mose Allison"
+piece = "Medium-Up Funky Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0eb94fbb-cb3f-46aa-8326-51d619444843"
+location = "New_Real_1:99"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from The New Real Book Vol. 1: real_books_archive.gi/newreal1.pdf, PDF page 114, printed page 99.
+	- form: 12-bar repeated Intro (piano solo) with 1st/2nd endings, 16-bar A (vocal) with 1st ending (1 bar) and 2nd ending leading into 9-bar B (piano solo, D.C. al 2nd ending al Coda), and 2-bar Coda.
+	- tempo (Medium-Up Funky Latin, quarter = 174) and key signature (3 flats, Eb major) as printed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, ending and coda against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 4: verify the low note on beat 3 ("right,"), read as Gb3.
+	- A bars 11-12: "get-tin' clos-er ev-'ry day." has 7 eighth notes + quarter note spanning bars 11-12 in the scan; check phrasing against recording.
+	- A 1st ending and B: lyrics/pickup for 2nd/3rd verses and piano solo rhythmic hits are omitted.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		ees1:7 | s1 | s1 | s1 | \myEndLine
+		aes1:7 | s1 |
+		ees1:7 | s1 | \myEndLine
+		bes1:7 | s1 |
+		ees1:7 |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			ees1:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees1:7 | s1 | s1 | ees1:7 | \myEndLine
+		s1 | s1 | ees1:7 | a1:7.5- | \myEndLine
+		aes1:7 | s1 | ees1:7 | s1 | \myEndLine
+		aes1:7 | s1 | f1:7 | bes2:7 ees2:7 | \myEndLine
+	} \alternative {
+		{
+			ees2:7 bes2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			ees1:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	s1 | s1 | s1 | aes2:7 bes2:7 | \myEndLine
+	aes2:7 bes2:7 | s1 | s1 | ees2:7 bes2:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	ees1:7 |
+	bes2:7 ees2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium-Up Funky Latin" 4 = 174
+	\time 4/4
+	\key ees \major
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 |
+	} \alternative {
+		{
+			r1 |
+		}
+		{
+			r2 r4 g'8 g'8 |
+		}
+	}
+
+	\repeat volta 2 {
+		g'8 ges'8 ~ ges'8 f'8 g'4 ees'4 |
+		g'8 ges'8 ~ ges'8 f'8 ~ f'4 r8 ees'8 |
+		g'8 ges'8 ~ ges'8 f'8 ~ f'8 ees'8 f'8 g'8 |
+		f'4 des'4 ges4 r8 g'8 |
+		g'8 ges'8 f'8 f'8 g'8 ees'4. |
+		r4 g'8 ges'8 f'4 ees'8 f'8 |
+		bes'8 aes'8 g'8 aes'8 ges'8 ees'8 f'4 |
+		ees'2 r2 |
+		r4 r8 ees'8 c''4 aes'8 c''8 |
+		ges'8 f'4. r2 |
+		g'8 g'8 ges'8 des'8 ~ des'8 c'8 a4 ~ |
+		a4 r4 r8 ees'8 f'8 ees'8 |
+		ces''4 g'8 aes'8 ges'8 f'4. |
+		r2. r8 ees'8 |
+		f'8 f'8 f'8 f'8 g'4 ees'4 |
+		r8 bes8 bes8 bes8 ~ bes2^\coda |
+	} \alternative {
+		{
+			r1 |
+		}
+		{
+			r1 |
+		}
+	}
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 _\markup{ \bold\tiny {D.C. al 2nd ending al Coda} } |
+
+	r1^\coda |
+	r1\fermata |
+}
+{% endif %}

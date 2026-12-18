@@ -1,0 +1,127 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Laurie"
+style = "Jazz"
+composer = "Bill Evans"
+piece = "Medium Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2146ff1d-256e-4d33-86a9-43d5d8f01f01"
+location = "New_Real_1:182"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol 1: real_books_archive.gi/newreal1.pdf, PDF page 197, printed page 182.
+	- form as printed: 16-bar repeated section with 4-bar 1st ending and 10-bar 2nd ending (with Fine on bar 7 of the 2nd ending and 3 bars of piano fill turnaround after Fine).
+	- note on page: "Melody is freely interpreted rhythmically."
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 6: verify Gb4 and C#5 pitches over C7(#9#5) and whether the last eighth is Gb4 or G4.
+	- bar 15 (1st ending bar 3): verify B4 natural vs C5 on beat 2 over C9sus.
+	- bar 16 (1st ending bar 4): verify the 16th-note descent (A#5, A5, G5, F#5, E#5, D5) and beat 1 (G#4 vs A#4).
+	- bar 19 (2nd ending bar 3): printed with a natural sign on F5 over Bm11 (possibly editorial/typo for F#5); verify by ear.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:maj7 |
+		e2:sus4.7.9- e2:7.9+.5+ |
+		a4:m9^7 a4:m a2:m7+ |
+		a2:m9 d2:7.9-.5+ | \myEndLine
+		g1:m9.5- |
+		c1:7.9+.5+ |
+		c4:m9^7 c4:m c2:m7+ |
+		c2:m9 f2:7.9+.5+ | \myEndLine
+		f1:m9 |
+		bes1:7.9-.5+ |
+		ees1:m9 |
+		aes1:7.9+.5+ | \myEndLine
+	} \alternative {
+		{
+			d1:m7.5- |
+			des2:sus4.9 des2:9 |
+			c2:sus4.9 c2:9 |
+			b1:9 | \myEndLineVoltaNotLast
+		}
+		{
+			g2:m11 g4:m11 gis4:m11 |
+			a2:m11 a4:m11 bes4:m11 |
+			b2:m11 b4:m11 c4:m11 |
+			cis2:m11 cis2:dim7 | \myEndLineVoltaLast
+		}
+	}
+	c1:m7.5- |
+	f1:7.9+.5+ |
+	bes1:sus4.13 |
+	aes1:sus4.13 | \myEndLine
+	ges1:sus4.13 |
+	f2.:sus4.13 f4:13 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Ballad" 4 = 76
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+		f'4 f'4 c''4. f'8 |
+		e'4 e'4 b'4. e'8 |
+		e'4 e'4 a'4 e''4 |
+		b'2 bes'2 |
+		g'4 g'4 d''4. g'8 |
+		ges'4 ges'4 cis''4. ges'8 |
+		g'4 g'4 c''4 g''4 |
+		d''2 des''2 |
+		c''4 c''4 g''4. c''8 |
+		bes'4 bes'4 ges''4. bes'8 |
+		bes'4 bes'4 ges''4. bes'8 |
+		b'4 b'4 e''2 |
+	} \alternative {
+		{
+			c''4 c''4 a''4. c''8 |
+			ees''4 ees''4 aes''4. ees''8 |
+			r4 b'4 c'''4. b'8 |
+			gis'4 ais''4 ~ ais''8 a''8 g''16 fis''16 eis''16 d''16 |
+		}
+		{
+			d''4 d''2 d''8 dis''8 |
+			e''4 e''2 e''8 f''8 |
+			f''4 f''2 f''8 g''8 |
+			gis''4 gis''4 ~ gis''8 cis'8 d'8 e'8 |
+		}
+	}
+	ges'8 ees''2 f'8 e'8 f'8 |
+	ges'8 des''2 ees'8 e'8 f'8 |
+	c''4 f''2._\markup { \bold\tiny {(Fine)} } |
+	\improvisationOn
+	b'4^\markup { \italic "pn. fill" } b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	b'4 b'4 b'4 b'4 |
+	\improvisationOff
+}
+{% endif %}

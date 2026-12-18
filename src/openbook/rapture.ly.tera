@@ -1,0 +1,134 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Rapture"
+style = "Jazz"
+composer = "Harold Land"
+piece = "Medium Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ba4d91d5-b0a4-4908-a846-0c74760b7ea1"
+location = "New_Real_1:284"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody (trumpet upper line, as directed by the print) and chord changes by eye from the scanned New Real Book Vol. 1 page: real_books_archive.gi/newreal1.pdf, PDF page 299, printed page 284.
+	- form as printed: 9-bar Intro (8 bars N.C. bass/piano vamp + 1-bar pickup), repeated 8-bar A with first and second endings, 19-bar B (including 2-bar solo break / Till Cue / On Cue ending with D.S. al Coda), and 8-bar Coda (4 bars Cmaj9 + 4 bars N.C. vamp & fade).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bar 17-19: the print has a "Till Cue" repeat bar before the "On Cue" bar; transcribed sequentially as 1 bar Till Cue + 1 bar On Cue.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	f4.:3.5.9 e8:7sus4 s4 c4:maj7/d | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		des1:maj7 | s1 | s1 | s1 | \myEndLine
+		f1:maj7 | s1 | s1 |
+	} \alternative {
+		{
+			f4.:3.5.9 e8:7sus4 s4 c4:maj7/d | \myEndLineVoltaNotLast
+		}
+		{
+			f1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a1:13.9- | d1:7.9+.5+ | g1:13.9- | c1:7.9+.5+ | \myEndLine
+	f1:m9 | s1 | bes1:7sus4.9.13 | s1 | \myEndLine
+	f1:m9 | s1 | bes1:13.9- | s1 | \myEndLine
+	ees1:maj9 | g1:7.9-.5+ | c1:maj9 | s1 | \myEndLine
+	c1:7.9+.9- | s1 | f4.:3.5.9 e8:7sus4 s4 c4:maj7/d | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	c1:maj9 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Latin" 4 = 122
+	\time 4/4
+	\key c \major
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	c'4. d'8 ~ d'4 e'4 |
+
+	\repeat volta 2 {
+		f'1^\markup { \musicglyph "scripts.segno" } ~ |
+		f'1 ~ |
+		f'1 ~ |
+		f'2 r8 f'8 \times 2/3 { g'8 a'8 g'8 } |
+		e'4. g'8 ~ g'2 ~ |
+		g'1 ~ |
+		g'1 |
+	} \alternative {
+		{
+			c'4. d'8 ~ d'4 e'4 |
+		}
+		{
+			c'4. d'8 ~ d'4 g'4 |
+		}
+	}
+
+	g'2 \times 2/3 { f'4 g'4 a'4 } |
+	f'2 ~ f'8 e'4. |
+	f'2 \times 2/3 { e'4 f'4 g'4 } |
+	e'2 \times 2/3 { r4 d'4 c'4 } |
+	c'1 ~ |
+	c'2 \times 2/3 { r4 ees'4 f'4 } |
+	f'1 ~ |
+	f'2 ~ f'8 ees'4.-> |
+	c'1 ~ |
+	c'2 \times 2/3 { r4 ees'4 f'4 } |
+	f'1 ~ |
+	f'2 r8 ees'4.-> |
+	g'2 ~ \times 2/3 { g'4 f'4 d'4 } |
+	aes'2 ~ \times 2/3 { aes'4 g'4 f'4^\markup { "To Coda" \musicglyph "scripts.coda" } } |
+	g'1 ~ |
+	g'1 |
+	r1 |
+	r1 |
+	c'4. d'8 ~ d'4 e'4^\markup { "D.S. al Coda" } |
+
+	g'1^\markup { \musicglyph "scripts.coda" } ~ |
+	g'1 ~ |
+	g'1 ~ |
+	g'1 |
+	r1 | r1 | r1 | r1 |
+}
+{% endif %}

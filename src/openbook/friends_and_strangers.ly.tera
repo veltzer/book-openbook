@@ -1,0 +1,175 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Friends And Strangers"
+style = "Jazz"
+composer = "William Jeffrey"
+piece = "Med. Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "666ca14e-2bbd-44ed-9647-e2095d12d2b8"
+location = "New_Real_1:105"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from The New Real Book Vol. 1: real_books_archive.gi/newreal1.pdf, PDF pages 120-121, printed pages 105-106.
+	- form: 12-bar Intro, 16-bar A (8-bar bass/drums vamp + 8-bar melody from segno), 17-bar B (13-bar melody with coda sign at bar 13 + 4-bar vamp, D.S. al Coda), and 8-bar Coda (tempo change to Med.-Slow Funk quarter = 98 at bar 3, vamp & fade on bars 7-8).
+	- tempo (Med. Funk, quarter = 106) and key signature (no sharps or flats) as printed.
+	- two-part harmony in Intro bars 7-10, A segno bars 5-8, and B bars 7-13 is reduced to the top melody voice.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, segno and coda against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 1-6: bass riff is transcribed at written treble-clef pitch; bar 6 synth pickup rhythm is tight in the scan.
+	- A bars 1-8 and B bars 14-17: bass/piano vamp patterns are omitted in VoiceReal (rests used).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	d4:m7 e4.:m7 f8:maj7 s4 |
+	s1 |
+	d4:m7 e4.:m7 f8:maj7 s4 |
+	s1 | \myEndLine
+	d4:m7 e4.:m7 f8:maj7 s4 |
+	s1 |
+	c2 e4:m7 a4:4 |
+	a1 | \myEndLine
+	f2:maj7 g4 a4:4 |
+	a1 |
+	f4:maj7 e8:m7 d8:m9 g4:4 bes4:maj7 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:maj7 |
+		e2:m7 a2:m7 |
+		s1 |
+		s1 | \myEndLine
+	}
+	f1:maj7 |
+	e2:m7 a2:m7 |
+	s1 |
+	s1 | \myEndLine
+	f1:maj7 |
+	e2:m7 a2:m7 |
+	f1:maj7 |
+	e2:m7 a2:m7 | \myEndLine
+	f1:maj7 |
+	e2:m7 a2:m7 |
+	f1:maj7 |
+	e2:m7 a2:m7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d4:m7 e2:m7 f4:maj7 |
+	s1 |
+	d4:m7 e2:m7 f4:maj7 |
+	s1 | \myEndLine
+	d4:m7 e2:m7 f4:maj7 |
+	s1 |
+	c2 e4:m7 a4:4 |
+	s2 a4 a4:/g | \myEndLine
+	f2:maj7 g4 a4:4 |
+	s2 a4 a4:/g |
+	f2:maj7 g2 |
+	a1:4 |
+	a1:/g | \myEndLine
+	f1:maj7 |
+	e2:m7 a2:m7 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	f4:maj7 e8:m7 d8:m9 g4:4 bes4:maj7 |
+	s1 |
+	bes1:maj7.11+ |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\repeat volta 2 {
+		bes1:maj7.11+ |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk" 4 = 106
+	\time 4/4
+	\key c \major
+
+	d'8\staccato d'8 e'8\staccato e'8 f'4. f'8 ~ |
+	f'8 g'8 f'2. |
+	d'8\staccato d'8 e'8\staccato e'8 f'4. f'8 ~ |
+	f'8 g'8 f'2. |
+	d'8\staccato d'8 e'8\staccato e'8 f'4. f'8 ~ |
+	f'8 g'8 f'8 r8 r4 e'16 f'16 g'16 a'16 |
+	c''4 c''4 c''4 b'8 a'8 ~ |
+	a'2 cis'2 |
+	a'4 a'4 a'4 g'8 a'8 ~ |
+	a'2 cis'2 |
+	d''4 d''4 f''8. d''16 ~ d''4 |
+	c''1 |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+	r1 | r1 | r1 | r1 |
+	a'8^\segno g'8 c'8 c''8 b'4 g'16 a'16 r8 |
+	g'8. a'16 r16 e'16 g'16 a'16 ~ a'4. g'16 a'16 |
+	c''16 c''16 c''8 c'8 c''8 b'8 a'8 g'16 a'16 r8 |
+	g'16 a'16 g'16 e'16 g'16 a'8. ~ a'4. g'16 a'16 |
+	c''8 a'8 d'8 c''8 b'8 a'8 g'16 a'16 r8 |
+	g'8 r16 g'16 r16 e'16 g'16 a'16 ~ a'4. g'16 a'16 |
+	a'16 b'16 a'8 d'8 c''8 b'8 a'8 g'16 a'16 r8 |
+	g'16 a'16 g'16 e'16 g'16 a'8. ~ a'2 |
+
+	a'4 a'8 e'8 a'4 g'16 a'16 c''8 ~ |
+	c''8 d''8 c''2. |
+	a'4 a'8 e'8 a'4 g'16 a'16 c''8 ~ |
+	c''8 d''8 c''2. |
+	a'4 a'8 e'8 a'4 g'16 a'16 c''8 ~ |
+	c''8 d''8 c''2. |
+	c''4 c''4 c''4 b'8 c''8 ~ |
+	c''2 cis''2 |
+	a'4 a'4 a'4 g'8 a'8 ~ |
+	a'2 cis''2 |
+	g'16 a'16 c''8 c''4 c''4 b'8 c''8 ~ |
+	c''1 |
+	cis''1^\coda |
+	r1 | r1 | r1 | r1 _\markup{ \bold\tiny {D.S. al Coda} } |
+
+	d''4^\coda d''4 f''8. d''16 ~ d''4 |
+	c''1\fermata |
+	r1^\markup{ \bold {Med.-Slow Funk (♩ = 98)} } | r1 | r1 | r1 |
+	\repeat volta 2 {
+		r1 _\markup{ \bold\tiny {Vamp & fade} } |
+		r1 |
+	}
+}
+{% endif %}
