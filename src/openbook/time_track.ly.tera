@@ -1,0 +1,249 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Time Track"
+style = "Jazz"
+composer = "Chick Corea"
+piece = "Med. Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b97eff3c-eea1-4cf6-9c9e-8ad48166966a"
+location = "New_Real_2:379"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 391-392, printed pages 379-380.
+	- note: source title is "Time Track" (singular).
+	- form: A (25 bars, with Coda 2 sign at bar 23), B (8-bar repeated section in Db/Bbm with 1st and 2nd endings), C (8-bar repeated section with 1st and 2nd endings), D (8 bars with segno at bar 1 and Coda 1 sign at end), E (4-bar repeated synth solo 3x's + 4-bar transition to D.S. al Coda One), F (Coda One: 4-bar solo vamp 7x's + 6-bar 8th ending to D.C. al Coda Two), Coda Two (4 bars), I (12-bar outro/interlude).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 16: printed rhythms total 3 beats (c''4. bes'8 c''8. d''16); padded with r4 on beat 3 to complete 4/4.
+	- C, D, F (8th ending), and I: verify exact 16th-note syncopations, grace notes, and harmonized ensemble voicings (top line transcribed).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e1:m7 | c1:maj7 | cis1:m7 | c1:7 | \myEndLine
+	f1:m7 | des1:maj7 | d1:m7 | cis1:7 | \myEndLine
+	fis1:m7 | d1:maj7.5- | b2:m7 b2:m7/a | g1:maj7 | \myEndLine
+	s1 | d2/fis bes2/f | s1 | s1 | \myEndLine
+	e1:m7 | s2 e2:maj7.5-/ees | s1 | s1 | \myEndLine
+	d1:m7 | s1 | des1:9sus4 | s1 | \myEndLine
+	s2 c4:9.5- b8.:9.5- bes16:m11 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		bes1:m11 | s2 ees4/f ges8:maj7.5- ges8/aes | bes2:m11 des2:9sus4 |
+	} \alternative {
+		{
+			s2 c4:9.5- b8.:9.5- bes16:m11 | \myEndLineVoltaNotLast
+		}
+		{
+			c4:9.5- b4:9.5- bes2:m11 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		bes1:m11 | s4. ees8/f ges4:maj7.5- ges8/aes bes8:m11 | des2:9sus4 c4:9.5- b8.:9.5- bes16:m11 | bes1:m11 | \myEndLine
+	} \alternative {
+		{
+			s4. ees8/f ges4:maj7.5- ges8/aes bes8:m11 | des2:9sus4 c4:9.5- b8.:9.5- bes16:m11 | \myEndLineVoltaNotLast
+		}
+		{
+			s4. ees8/f ges2:maj7.5- | ges8/aes bes8:m11 s4 aes2:m7 | ges2:maj7 f4:7.9+ b4:m7/e | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	b1:m7/e | e1:m7.5- | b1:m7/e | a2:m7/e a2:maj7 | \myEndLine
+	c1:maj7 | bes1:7/f | cis2:m11 ees4:m11 f4:m11 | s4. ges8:maj7 aes8:m7 bes4.:m11 | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	\repeat volta 3 {
+		bes1:m11 | s2 ees4/f ges8:maj7.5- ges8/aes | bes2:m11 des2:9sus4 | s2 c4:9.5- b8.:9.5- bes16:m11 | \myEndLine
+	}
+	bes1:m11 | s2 ees4/f ges8:maj7.5- ges8/aes | bes2:m11 aes2:m7 | ges2:maj7 f4:7.9- b4:m7/e | \myEndLine
+	\endPart
+
+	\myMark "F"
+	\startPart
+	\repeat volta 8 {
+		bes1:m11 | s4. ees8/f ges4:maj7.5- ges8/aes bes8:m11 |
+	} \alternative {
+		{
+			des1:9sus4 | s2 c4:9.5- b8.:9.5- bes16:m11 | \myEndLineVoltaNotLast
+		}
+		{
+			bes2:m11 aes2:m7 | fis1:m7 | b2:m7 bes2:9sus4 | s1 | \myEndLine
+			c1/b | s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	des1:9sus4 | s1 | s1 | s2 c4:9.5- b8.:9.5- bes16:m11 | \myEndLine
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	bes1:m11 | s2 ees4/f ges8:maj7.5- ges8/aes | bes2:m11 des4:sus4 e4:sus4 | g2:sus4 bes2:sus4 | \myEndLine
+	des1:sus4 | s1 | c1:sus4 | s1 | \myEndLine
+	bes4:maj7.5+ c4:maj7.5- aes4:sus4 e4:maj7.5+/c | d4:maj7.5+ aes2.:sus4 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk" 4 = 121
+	\time 4/4
+	\key c \major
+
+	fis'2 ~ \tuplet 3/2 { fis'8 a'8 g'8 } e'8. a'16 |
+	g'1 ~ |
+	g'4. gis'8\staccato a'4 ~ \tuplet 3/2 { a'8 g'8 gis'8 } |
+	b'4. ees'8 e'4 c'8. g'16 ~ |
+	g'2 ~ \tuplet 3/2 { g'8 aes'8 g'8 } f'8. bes'16 |
+	aes'1 ~ |
+	aes'4. a'8 a'4 ~ \tuplet 3/2 { a'8 gis'8 a'8 } |
+	gis'4. eis'8 fis'4 cis'8. gis'16 ~ |
+	gis'2 ~ \tuplet 3/2 { gis'8 a'8 gis'8 } fis'8. b'16 |
+	a'2. \tuplet 3/2 { a'8 b'8 c''8 } |
+	d''2. b'8 e'8 |
+	fis'4 ~ \tuplet 3/2 { fis'8 g'8 aes'8 } g'4 fis'8. dis''16 |
+	d''2. b'8 e'8 |
+	fis'4 ~ \tuplet 3/2 { fis'8 g'8 aes'8 } f'4 e'8. f''16 |
+	d''2. e''8 d''8 |
+	c''4. bes'8 r4 c''8. d''16 |
+	e''1 |
+	dis''4. b'8 ais'4 b'8. ees''16 |
+	e''2. d''8 c''8 |
+	bes'4. aes'8 aes'4 f'8 f''8 ~ |
+	f''2. e''8 d''8 |
+	c''4. a'8 gis'4 a'8. d''16 |
+	\textMark \markup { \musicglyph "scripts.coda" }
+	e''1 ~ |
+	e''1 ~ |
+	e''2 r2 |
+
+	\key des \major
+	\repeat volta 2 {
+		r2 bes'8\staccato bes'8\staccato f'8. ges'16 ~ |
+		ges'4 c'4 des'4 ees'8. f'16 ~ |
+		f'4 r4 aes'2 |
+	} \alternative {
+		{
+			ges'2 f'4. f'8 |
+		}
+		{
+			ges'2 f'4 r16 f'16 g'16 aes'16 |
+		}
+	}
+
+	\repeat volta 2 {
+		r4 bes'8\staccato bes'8\staccato c''8. des''16 ~ des''8 f'8 ~ |
+		f'4 r16 f'16 g'16 aes'16 bes'8. c''16 des''4 |
+		r1 |
+		r2. f'16 g'16 aes'16 bes'16 |
+	} \alternative {
+		{
+			r4 r16 f'16 g'16 aes'16 bes'8. c''16 des''4 |
+			r2. f'16 g'16 aes'16 bes'16 |
+		}
+		{
+			r4 r16 f'16 g'16 aes'16 bes'4 c''8. des''16 ~ |
+			des''4\staccato des''8 des''8 ~ des''4. bes'8 |
+			des''8 ees''8 ~ ees''2 e''8 fis''8 |
+		}
+	}
+
+	\key c \major
+	\textMark \markup { \musicglyph "scripts.segno" }
+	d''2 ~ d''16 b'16 d''16 e''16 r4 |
+	c''2 ~ c''16 a'16 c''16 d''16 r4 |
+	d''2 ~ d''16 b'16 d''16 e''16 r4 |
+	a'4. b'8 ~ b'4 c''16 d''16 e''16 f''16 |
+	e''4. d''8\staccato e''4. f''8 ~ |
+	f''2. g''4 |
+	a''2 ~ a''8 b''8 c'''8 d'''8 |
+	r16 b''16 c'''16 d'''16 e'''4 f'''4\fermata r4 |
+
+	\key des \major
+	\repeat volta 3 {
+		r1 |
+		r4 c'4 des'4 ees'8. f'16 ~ |
+		f'4 r4 aes'2 |
+		ges'2 f'4. f'8 |
+	}
+	r1 |
+	r4 c'4 des'4 ees'8. f'16 ~ |
+	f'4 r2. |
+	r2 e''4 fis''4 _\markup{ \bold\tiny {D.S. al Coda 1} } |
+
+	\textMark \markup { \musicglyph "scripts.coda" }
+	\repeat volta 8 {
+		r1 |
+		r1 |
+	} \alternative {
+		{
+			r1 |
+			r1 |
+		}
+		{
+			r16 c'16 r16 c'8.\staccato r16 c'16 ~ c'8 des'16 ees'16 f'16 ges'16 aes'16 bes'16 ~ |
+			bes'8 fis'8 gis'8 a'8 b'8 cis''8 d''8 e''16 f''16 ~ |
+			f''4 r16 c'16 d'16 e'16 f'16 g'16 a'16 bes'16 c''16 d''16 e''16 f''16 ~ |
+			f''2. \tuplet 6/4 { c''16 d''16 e''16 f''16 g''16 a''16 } |
+			b''4.\staccato c'''8 ~ c'''4 \tuplet 3/2 { b''8 a''8 g''8 } |
+			r1 _\markup{ \bold\tiny {D.C. al Coda 2} } |
+		}
+	}
+
+	\textMark \markup { \musicglyph "scripts.coda" }
+	f'''2. \tuplet 3/2 { ees'''8 des'''8 c'''8 } |
+	bes''4 \tuplet 3/2 { aes''8 ges''8 f''8 } ees''4 des''8 bes'8 |
+	c''16 des''16 ees''16 f''16 ~ f''2. |
+	ges''2 f''4. f''8 |
+
+	r2 bes'8\staccato bes'8\staccato f'8. ges'16 ~ |
+	ges'4 c'4 des'4 ees'8. f'16 ~ |
+	f'4 r16 des'16 ees'16 f'16 ges'16 aes'16 bes'16 c''16 des''8 e''8 |
+	f''8 g''8 a''8 b''8 c'''4 d'''4 |
+	e'''1 |
+	f'''1 |
+	g'''1 |
+	a'''1 |
+	bes'''4 c'''4 aes'''4 e'''4 |
+	d'''4 aes'''2. |
+}
+{% endif %}

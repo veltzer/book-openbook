@@ -1,0 +1,130 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Friday Night at the Cadillac Club"
+style = "Jazz"
+composer = "Bob Berg"
+piece = "Med.-Up Shuffle"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "23299e01-4ecb-4e03-b66c-09851f51d696"
+location = "New_Real_2:111"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the New Real Book Vol. 2 scan: real_books_archive.gi/newreal2.pdf, PDF pages 123-124, printed pages 111-112.
+	- form: 1-quarter pickup into 4-bar repeated Intro (4x, organ/bass vamp), then repeated 24-bar A (segno at start, solos on A, D.S. al Fine).
+	- shuffle note in the scan: figures written as dotted-eighth + sixteenth are played as shuffle quarter + eighth triplets.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, and D.S. al Fine against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 8: check the four triplet groups (beats 1-4) for exact pitches and accidentals.
+	- A bars 11-12 and 24: check the middle-bar rhythms and accidentals against the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 c4:13sus4 |
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		c1:13 |
+		bes2:13sus4 bes2:13 |
+		c2:13sus4 c2:13 |
+		bes4:13sus4 bes4:13 c2:13sus4 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:13 |
+		bes2:13sus4 bes2:13 |
+		c2:13sus4 c2:13 |
+		des2:13sus4 des4:13 c4:13sus4 | \myEndLine
+		c1:13 |
+		bes2:13sus4 bes2:13 |
+		c2:13sus4 c2:13 |
+		ges2:13sus4 ges4:13 f4:13sus4 | \myEndLine
+		f1:13 |
+		ees2:13sus4 ees2:13 |
+		d2:13sus4 d2:13 |
+		des2:13sus4 des4:13 c4:13sus4 | \myEndLine
+		c1:13 |
+		b2:13sus4 b2:13 |
+		bes2:13sus4 bes2:13 |
+		a1:7.9+.5+ | \myEndLine
+		f1:maj7/g |
+		s1 |
+		aes1:maj7.5+/g |
+		s2. g8:7.9+.5+ c8:13 | \myEndLine
+		s1 |
+		bes2:13sus4 bes2:13 |
+		ees2:13sus4 ees2:13 |
+		des2:13sus4 des4:13 c4:13sus4 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med.-Up Shuffle" 4 = 190
+	\time 4/4
+	\key c \major
+
+	\partial 4 r4 |
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	}
+
+	\repeat volta 2 {
+		r8^\segno e'8 g'8. c''16 c''8 g'8 f'8 d'8 |
+		aes'8 bes'8 ~ bes'4 r2 |
+		r8 e'8 g'8. c''16 c''8 g'8 f'8 e'8 |
+		aes'8 bes'8 f'8 aes'8 bes'8 g'8 g'8 g'8 |
+		r8 e'8 g'8. c''16 c''8 g'8 f'8 d'8 |
+		aes'8 b'8 d''8 ees''8 r2 |
+		r8 e'8 g'8. c''16 c''8 g'8 f'8 e'8 |
+		\times 2/3 { r8 bes'8 c''8 } \times 2/3 { des''8 ees''8 f''8 } \times 2/3 { ees''8 f''8 g''8 } \times 2/3 { ges''8 f''8 ees''8 } |
+		r8 f''8 ees''8. c''16 bes'8 aes'8 g'4 |
+		aes'8 bes'8 r4 r8 c''8 ~ c''4 |
+		\times 2/3 { c''8 des''8 c''8 } gis'8 b'8 a'4 a'4 |
+		aes'8 bes'8 aes'4 f'8 ees'8 aes'8 b'8 |
+		r8 e'8 g'8. c''16 c''8 g'8 f'8 d'8 |
+		g'8 a'8 ais'8 b'8 r4 r8 aes'8 ~ |
+		\times 2/3 { aes'8 bes'8 aes'8 } g'8 aes'8 g'8 f'8 ees'4 |
+		r8 gis'8 a'8 c''8 d''8 e''8 f''8 g''8 ~ |
+		g''4. f''8 \times 2/3 { g''8 f''8 e''8 } d''4 ~ |
+		d''4 \times 2/3 { e''8 f''8 e''8 } \times 2/3 { d''8 c''8 a'8 } r4 |
+		\times 2/3 { r8 bes'8 c''8 } \times 2/3 { bes'8 c''8 d''8 } \times 2/3 { ees''8 f''8 ees''8 } r4 |
+		r4 \times 2/3 { des''8 c''8 bes'8 } r8 ges''8\marcato r8 f''8\marcato |
+		r8 e'8 g'8. c''16 c''8 g'8 f'8 d'8 |
+		aes'8 bes'8 r4 r8 aes'8 ~ aes'4 |
+		\times 2/3 { aes'8 bes'8 aes'8 } g'8 aes'8 g'8 f'8 ees'4 |
+		aes'8 bes'8 aes'4 f'8 ees'8 aes'8 b'8 _\markup{ \bold\tiny {Fine} } |
+	}
+}
+{% endif %}

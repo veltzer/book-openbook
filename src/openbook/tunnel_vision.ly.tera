@@ -1,0 +1,196 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Tunnel Vision"
+style = "Jazz"
+composer = "Gary Willis"
+piece = "Med. Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b1ebf126-3855-45a0-86d6-e9a5500ab88e"
+location = "New_Real_2:391"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 403-404, printed pages 391-392.
+	- form as printed: repeated 9-bar A (with Coda jump after bar 4 on repeat), 12-bar B (10-bar melody + 2-bar bass fills), 12-bar C (Gtr. solo), repeated 8-bar D (with 1st/2nd endings; 1st x solo continues, 2nd x play line), 7-bar E (mallets, D.C. al Coda), and 4-bar Coda (End).
+	- no key signature is printed; accidentals are written as in the scan.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, segno/coda, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 1: printed rhythm totals 17 sixteenths; beat 3 A4 is written as an 8th tied from the preceding 16th to complete 4/4.
+	- B bar 2: beat 4 G#4 is written as a quarter tied across the barline to complete 4/4.
+	- B bar 6: beat 1 Bb4 is written as a quarter (tied from bar 5) before the dotted 8th rest.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f4:m11 ges4:maj13 cis4:m9 c4:7.9+.5+ |
+		a4:m9 cis4:7.9+.5+ des4:7.5+/g c8:7.9+.5+ aes16:13sus4 des16:maj13 |
+		s4 f4:7.9+.5+ e4:maj7/fis a4:maj7/b |
+		a4:m9 d4:m9 des4:maj9 e8:m9 ees8:maj9 | \myEndLine
+		s4 g4:7.9+.5+ aes4:m9 a4:m9 |
+		aes4:m9 cis4:m9 e4:m9 c8:maj7.5+/d c8:13 |
+		s4 aes4:7.9+.5+ g4:m9 f4:m9 |
+		s1 | \myEndLine
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f2:m9 g4:maj13 d8:m9 cis8:7.9+.5+ |
+	d2.:7.9+.5+ fis4/gis |
+	s4 cis4:7.9+.5+ a2:13sus4 |
+	d2:maj13 fis8:7.9+.5+ f8:maj7/g bes4:maj7/c | \myEndLine
+	bes2:m11 ees2:m9 |
+	d4:maj9 f4:m7 e8:maj9 gis8:7.9+.5+ a4:m9 |
+	s4 bes4:m9 a4:m9 bes4:m9 |
+	d2:m9 f2:m9 | \myEndLine
+	s4 ees4:maj13 des4:maj13.11+ a4:7.9+.5+ |
+	ges1:maj7/aes |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	aes4:6.9^3 ees4:13/aes ees4:13.9-/bes aes4:13^3 |
+	aes2:7.9+.5+ fis2:m11 |
+	s2 fis2:m9 |
+	aes4:6.9^3 ees4:13/aes aes4:13.9- aes4:13^3 | \myEndLine
+	s4 aes4:7.9+.5+ c4:5.9/e g4:maj7/a |
+	gis2:m/a bes4:m9 fis4:m9 |
+	s1 |
+	des4:6.9 bes4:m6.9 aes4:13.9- des4:6.9.11 | \myEndLine
+	s4 d4:13 g4:13 c4:6.9 |
+	c1:maj7.11+.13 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		b4:7sus4.9- e4:m7.11 b4:7sus4.9+.9- e4:13^3 |
+		ees4:maj13 d4:maj9 b2:m11 |
+		s4 b4:7sus4.9- e4:m11 d4:m11 |
+		b2:m11 b2:7sus4.9- | \myEndLine
+		e2:m11 d2:m11 |
+	} \alternative {
+		{
+			g1:m11 | \myEndLineVoltaNotLast
+			s1 | \myEndLineVoltaLast
+		}
+		{
+			g1:m11 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "E"
+	\startPart
+	bes2:maj7.5-/d e4:maj7.5- g4:9 |
+	d4:5.9.11+ bes4:m7.11 e4:7sus4 f4:m7.5-.11 |
+	b4:m/bes e4:13/d ees4:maj7.5-/g f4:13 |
+	bes4:7sus4/e a4:13.9- d4:7.9+.5+ fis4:m13/gis | \myEndLine
+	s4 aes4:9sus4 des2:maj7.5+ |
+	fis2:m9.13.7+ bes2:m7.11^5 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	s4 g4:7.9+.5+ aes4:m9 a4:m9 |
+	bes4:7.9+.5+ c4:m11/g des4:maj7.5-/f d8:maj13 ees8:maj7.5+/g |
+	s4 e2:m7.11^5 b4:7sus4 |
+	c1:maj7.5- | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk" 4 = 102
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		bes'8 r8 bes'16 r16 aes'16 r16 a'16 ~ a'8 c''16 r16 g'16 r16 a'16 ~ |
+		a'8. b'16 r16 g'16 r16 a'16 r16 c''8 r16 b'8 d''8 ~ |
+		d''8. ges'16 r16 bes'16 r16 g'16 a'16 e'16 g'16 c''16 ~ c''8. b'16 |
+		r8. c''16 r16 g'16 r16 a'16 r16 c''8 r16 b'8 d''8 ~ ^\markup { \musicglyph #"scripts.coda" } |
+		d''8 g'8 bes'8 bes'16 ges'16 aes'16 ~ aes'8. b'16 ( a'16 ) g'16 bes'16 ~ |
+		bes'8 g'16 ees''16 b'8 a'16 b'16 a'16 fis'16 ~ fis'8. b'16 a'16 d''16 ~ |
+		d''16 c''8. f'16 b'8 ~ b'16 a'16 fis'16 g'16 ~ g'16 r16 d'16 g'16 f'16 ~ |
+		f'1 |
+		r1 |
+	}
+
+	r8. bes'16 c''16 g'16 aes'16 bes'16 ~ bes'16 ges'16 aes'16 b'16 ~ b'16 f'16 g'16 a'16 |
+	b'16 e'16 c''16 d''16 ~ d''16 r8. c''16 d''16 aes'16 fis'16 gis'4 ~ |
+	gis'8 g'16 ais'16 ~ ais'16 b'8. r16 g'16 f'16 b16 fis'16 g'16 a'16 b'16 ~ |
+	b'16 c''16 gis'16 a'16 ~ a'8. r16 r4 r16 g'16 b'16 d''16 |
+	bes'8. ges'16 ~ ges'16 c''16 f'16 ges'16 ~ ges'16 c''16 a'16 d''16 cis''8 g'16 bes'16 ~ |
+	bes'4 r8. gis'16 fis'8 dis'8 e'8 b'8 ~ |
+	b'8 dis'16 e'16 ~ e'16 g'16 f'16 d'16 ~ d'16 f'16 ees'16 c'16 ~ c'16 d'16 bes'16 b'16 ~ |
+	b'16 c''16 a'16 c''16 ~ c''8 r16 c''16 b'16 a'16 d''16 g'16 f'16 e'16 ees'8 ~ |
+	ees'4 \tuplet 3/2 { f'8 ees'8 d'8 } c'8 bes8 c'8 des'8 |
+	ees'4 r2. |
+	r1 |
+	r1 |
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+
+	\repeat volta 2 {
+		e''16 ~ e''8. g''16 ~ g''8. a''16 ~ a''8. g''16 ~ g''8. |
+		f''16 ~ f''8. e''16 ~ e''8. b''2 ~ |
+		b''8 a''16 ~ a''8. g''16 ~ g''8. f''16 ~ f''8. b''8 ~ |
+		b''16 ~ b''4.. g''16 ~ g''4.. |
+		f''16 ~ f''8. e''16 ~ e''8. d''16 ~ d''8. c''4 ~ |
+	} \alternative {
+		{
+			c''1 ~ |
+			c''1 |
+		}
+		{
+			c''1 _\markup{ \bold\tiny {End solo} } |
+		}
+	}
+
+	d''8. e''16 ~ e''4 cis''8. c''16 ~ c''4 |
+	d''8. bes'16 ~ bes'4 e''8. f''16 ~ f''4 |
+	d''8. cis''16 ~ cis''8 r8 d''8. c''16 ~ c''4 |
+	r16 d''8. c''16 ~ c''8 r16 e''8. d''16 ~ d''8 e''8 ~ |
+	e''2 ~ e''16 ees''8. f''8. e''16 ~ |
+	e''8 r16 ees''8. f''8 c'''2 ~ |
+	c'''1 _\markup{ \bold\tiny {D.C. al Coda} } |
+
+	d''8 ^\markup { \musicglyph #"scripts.coda" } g'8 bes'8 bes'16 ges'16 aes'16 ~ aes'8. b'16 a'16 g'16 bes'16 ~ |
+	bes'8 a'16 d''16 g'8 fis'16 g'16 f'16 b'16 ~ b'8. d''16 c''16 ees''16 ~ |
+	ees''16 d''8. b'2 r4 |
+	r1 |
+}
+{% endif %}

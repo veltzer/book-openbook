@@ -1,0 +1,136 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Sudden Samba"
+style = "Jazz"
+composer = "Neil Larsen"
+piece = "Medium Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2c429636-a0ea-47c9-873e-3ad56f2363b6"
+location = "New_Real_1:348"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol 1: real_books_archive.gi/newreal1.pdf, PDF page 363, printed page 348.
+	- form: 8-bar Intro (first 4 bars repeated 3x, 4-bar break), repeated A (16 bars with segno at start) + B (16 bars with 1st ending "break" and 2nd ending "solo break", Fine on bar 15/16, "Solo on form (AB); After solos, D.S. al fine (no repeat)").
+	- cut time (2/2) at half note = 115; key signature of C minor (3 flats).
+	TODO:
+	- proofread every note, rhythm, chord, repeat, segno, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 8-10 and B: only the top voice of the organ/horn dyads is transcribed.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		r1 | s1 | s1 | s1 | \myEndLine
+	}
+	r1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:m7 | s1 | ees1:maj7 | aes1:maj7 | \myEndLine
+		g1:m7 | s1 | s1 | s1 | c1:m7 | s1 | \myEndLine
+		ees1:maj7 | aes1:maj7 | g1:m7 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+		ees1:maj7 | d1:m7 | ees1:maj7 | d1:m7 | \myEndLine
+		ees1:maj7 | d1:m7 | ees1:maj7 | d1:m7 | \myEndLine
+		ees1:maj7 | d1:m7 | ees1:maj7 | f1 | \myEndLine
+		ees1:maj7 | d1:m7 | c1:m7 |
+	} \alternative {
+		{
+			f1 | \myEndLineVoltaNotLast
+		}
+		{
+			f1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Samba" 2 = 115
+	\time 2/2
+	\key c \minor
+
+	\repeat volta 2 {
+		f'4-. g'8 c''8 r8 d''8 r8 c''8 ~ |
+		c''4. bes'8 g'4-. f'4-. |
+		f'8 g'8 bes'8 c''8 ~ c''8 d''8 r8 c''8 ~ |
+		c''8 d''8 r8 g'8 ~ g'8 f'4.-. |
+	}
+	f'4-. ees''8 g'8 ~ g'8 f'8 r8 ees'8 ~ |
+	ees'4 d''4-. g'4-. e'4-. |
+	ees'4-. g'8 c''8 r8 d''8 r8 c''8 |
+	r2 d''4-. c''4-. |
+
+	\repeat volta 2 {
+		bes'4.^\segno g'8 r4 f'4 ~ |
+		f'2 d''4-. c''4-. |
+		g'4. f'8 ~ f'4 f'4 |
+		r4 ees'4 ~ \times 2/3 { ees'8 g'8 f'8 } c'4 |
+		d'1 ~ |
+		d'2 r2 |
+		r1 |
+		r4 d''4-. r8 c''8 r4 |
+		g'4. f'8 r4 f'4 ~ |
+		f'2 d''4-. c''4-. |
+		g'4. f'8 ~ f'4 f'4 |
+		r4 ees'4 ~ \times 2/3 { ees'8 g'8 f'8 } c'4 |
+		d'1 ~ |
+		d'2 r2 |
+		r1 |
+		r1 |
+
+		g'4-. bes'8 c''8 r8 c''8 r8 c''8 ~ |
+		c''4 a'4-. f'4-. d'4-. |
+		g'4-. bes'8 c''8 r8 c''8 r8 c''8 ~ |
+		c''8 d''8 r8 c''8 ~ c''2 |
+		g'4-. bes'8 c''8 r8 c''8 r8 c''8 ~ |
+		c''4 a'4-. f'4-. d'4-. |
+		g'4-. bes'8 c''8 r8 c''8 r8 c''8 ~ |
+		c''8 d''8 r8 c''8 ~ c''2 |
+		g'4-. bes'8 c''8 r8 c''8 r8 c''8 ~ |
+		c''4 a'4-. f'4-. d'4-. |
+		g'4-. bes'8 c''8 r8 c''8 r8 c''8 ~ |
+		c''8 d''8 r8 c''8 ~ c''2 |
+		g'4-. bes'8 c''8 ~ c''4 d''4-. |
+		r8 c''8 r8 c''8-. d'4-. e'4-. |
+		f'4-. g'8 c''8 ~ c''8 d''8 r8 c''8 ~ |
+	} \alternative {
+		{
+			c''4_\markup{ \bold\tiny {Fine} } r4 d''4-. c''4-. |
+		}
+		{
+			c''4 r4 r2 |
+		}
+	}
+}
+{% endif %}

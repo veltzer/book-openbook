@@ -1,0 +1,139 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Dancing in the Street"
+style = "Jazz"
+composer = "William Stevenson, Marvin Gaye, Ivy Hunter"
+piece = "Medium Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3614a1cb-36cc-4296-b3f7-67eff7fef72c"
+location = "New_Real_3:97-98"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 pages: real_books_archive.gi/newreal3.pdf, PDF pages 107-108, printed pages 97-98.
+	- form as printed: 4-bar Intro, repeated 15-bar A, 7-bar B, 12-bar C (with coda sign at bar 11 and repeat back to A at bar 12), and 5-bar Coda (bar 1 then 4-bar repeated vamp/fade).
+	- lyrics and sample bass line from the scan are omitted.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- C bar 10: beat 3-4 rhythm (e''4 e''8 fis''8~) should be checked against the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	d2:/e e2 | d2:/e e2 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d2:/e e2 | s1 | s1 | s1 | \myEndLine
+		d2:/e e2 | s1 | s1 | \myEndLine
+		d2:/e e2 | s1 | s1 | s1 | \myEndLine
+		d2:/e e2 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a1 | s1 | s1 | \myEndLine
+	d2:/e e2 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	gis1:7 | s1 | s2 cis2:m | s1 | \myEndLine
+	fis1:m | s1 | b1:sus4.7 | b1:7 | \myEndLine
+	d2:/e e2 | d2:/e e2 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	d2:/e e2 | \myEndLine
+	\repeat volta 2 {
+		d2:/e e2 | s1 | d2:/e e2 | s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Rock" 4 = 126
+	\time 4/4
+	\key e \major
+
+	r8 e''8\staccato d''8\staccato c''!16 d''16 e''8\staccato b'4. ~ |
+	b'2. r4 |
+	r8 e''8\staccato d''8\staccato c''!16 d''16 e''8\staccato b'4. ~ |
+	b'2. r8 e''8 ~ |
+
+	\repeat volta 2 {
+		e''4 d''8 d''8 ~ d''4 c''!8 d''8 ~ |
+		d''8 c''!8 b'8 e''8 ~ e''4 d''8 b'8 |
+		d''8 c''!8 d''8 b'8 d''8 d''4 e''8 ~ |
+		e''4 r4 r2 |
+		e''8 d''4 d''8 ~ d''4 c''!8 b'8 |
+		d''4 c''!8 e''8 ~ e''4 r8 b'8 |
+		d''4 d''8 c''!8 d''8 d''4 e''8 ~ |
+		e''2. r8 e''8 |
+		d''8 d''8 c''!8 d''8 ~ d''4 r4 |
+		r2 r4 d''8 c''!8 |
+		d''8 d''8 c''!8 d''8 ~ d''4 r4 |
+		r4 r8 b'8 d''4 d''4 ~ |
+		d''4 c''!4 r4 r8 e''8 ~ |
+		e''4 d''4 r4 c''!4 |
+		d''8 c''!8 ~ c''4 r8 b'8 d''8 e''8 ~ |
+	}
+
+	e''4 r8 e''8 e''8 e''8 d''4 |
+	r4 \tuplet 3/2 { r8 d''8 e''8 } e''4 d''8 c''!8 |
+	c''8 d''4. r8 cis''8 dis''4 |
+	e''4 d''8 d''8 ~ d''8 b'8 r8 c''!8 |
+	d''8 d''8 c''!8 d''8 ~ d''4 r4 |
+	d''8 d''8 c''!8 d''8 ~ d''4 r8 d''8 |
+	e''4 d''4 e''2 |
+
+	r8 e''8 e''8 e''8 e''8 e''8 ~ e''8 d''8 |
+	e''8 e''8 e''8 e''8 r8 e''8 e''8 e''8 |
+	e''8 d''8 d''4 d''8 d''8 d''8 e''8 ~ |
+	e''16 d''16 cis''8 r8 b'8 e''8 e''4. |
+	e''8 d''8 d''8 d''8 ~ d''4 r4 |
+	fis''4 e''8 d''8 ~ d''4 r4 |
+	e''4 e''4 d''16 cis''16 b'8 a'8 e''8 ~ |
+	e''4 e''8 d''!8 ~ \tuplet 3/2 { d''4 c''!4 b'4 } |
+	d''8 d''8 ~ d''4 r2 |
+	r8 c''!8 d''8 d''8 e''4 e''8 fis''8 ~ |
+	fis''4 r4 r2^\coda |
+	r2 r8 e''8 e''8 e''8 |
+
+	r4^\coda d''8 e''8 d''8 c''!8 b'8 d''8 ~ |
+	\repeat volta 2 {
+		d''4 r4 r4 d''8 e''8 |
+		d''8 d''8 c''!8 d''8 ~ d''4 r8 d''8 |
+		e''4 r4 r2 |
+		r8 d''8 d''8 d''8 d''8 d''8 d''8 e''8 |
+	}
+}
+{% endif %}

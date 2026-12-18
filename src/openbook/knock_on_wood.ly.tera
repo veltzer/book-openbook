@@ -1,0 +1,159 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Knock On Wood"
+style = "Jazz"
+composer = "Eddie Floyd, Steve Cropper"
+piece = "Medium"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "95b491b4-1821-447f-b418-8f041a0bc389"
+location = "New_Real_3:199"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 pages: real_books_archive.gi/newreal3.pdf, PDF pages 209-210, printed pages 199-200.
+	- form as printed: 4-bar Intro (instrumental with vocal pickup in bar 4), repeated 20-bar A with 1st and 2nd endings (segno at A bar 1, coda sign at end of 2nd ending), 4-bar B (D.S. al Coda, no repeat), and 4-bar Coda (with repeated 2-bar Vamp & fade).
+	- tempo is an editorial practice suggestion; the page marks "Medium".
+	- instrumental horn/bass figures in Intro, A, B, and Coda are omitted from the vocal melody staff (rests used); lyrics are omitted.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, segno/coda, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bar 2 and A bar 19: Bb chord is anticipated on beat 1.5 in the scan, written on beat 1 here.
+	- A bar 21 (2nd ending): C, Bb, Ab hits are on beats 1.5, 2.5, 3.5.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f2.. aes8 |
+	bes1 |
+	c2.. ees8 |
+	c1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:7.13 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		f1:7 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		bes1:7.13 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		f1 |
+		bes1:7 |
+		f1 |
+		bes1:7 | \myEndLine
+		f1:7 |
+		f2.. aes8 |
+		bes1 |
+		c2.. ees8 | \myEndLine
+	} \alternative {
+		{
+			c1 | \myEndLineVoltaNotLast
+		}
+		{
+			s8 c4 bes4 aes4. | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:7 |
+	a1:7 |
+	bes1:7 |
+	bes2:7 a2:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	f1:7 |
+	bes1:7 |
+	\repeat volta 2 {
+		f1:7 |
+		bes1:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium" 4 = 108
+	\time 4/4
+	\key f \major
+
+	r1 |
+	r1 |
+	r1 |
+	r2 f'8 f'8 g'8 a'8 |
+
+	\repeat volta 2 {
+		bes'4^\segno r4 r4 g'8 g'8 ~ |
+		g'8 f'4. r2 |
+		r2 g'8 g'4 f'8 ~ |
+		f'4 r8 d'8 f'8 g'8 f'8 d'8 ~ |
+		d'4 r4 r4 f'8 g'8 |
+		a'4 f'4 r2 |
+		r4 a'8 a'8 g'8 f'8 d'8 f'8 ~ |
+		f'4 r4 r8 f'8 f'8 g'8 |
+		f'4 r4 r4 f'8 g'8 ~ |
+		g'8 f'8 r4 r2 |
+		r8 f'8 g'8 a'8 bes'8 a'8 g'8 f'8 ~ |
+		f'4 r4 r8 f'8 f'8 g'8 ~ |
+		g'8 f'8 r4 r4 r8 a'8 |
+		g'8 f'8 r4 r2 |
+		r8 c'8 a'8 g'8 f'8 f'8 f'8 f'8 |
+		g'8 f'8 r4 r8 f'8 f'8 g'8 |
+		f'4 r4 r4 f'8 g'8 |
+		a'8 f'8 r4 r4 r8 aes'8 ~ |
+		aes'8 bes'8 r4 r2 |
+		r1 |
+	} \alternative {
+		{
+			r2 f'8 f'8 g'8 a'8 |
+		}
+		{
+			r1^\coda |
+		}
+	}
+
+	r1 |
+	r1 |
+	r1 |
+	r2 r8 a'4. _\markup{ \bold\tiny {D.S. al Coda (no repeat)} } |
+
+	r2^\coda r8 a'8 g'8 f'8 ~ |
+	f'4 r4 f'8 g'8 f'8 g'8 |
+	\repeat volta 2 {
+		a'4 ( a'4 a'8 ) g'8 f'4 |
+		f'4 r4 bes'8 bes'8 a'8 g'8 _\markup{ \bold\tiny {"Vamp & fade"} } |
+	}
+}
+{% endif %}

@@ -1,0 +1,167 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Will You Say You Will"
+style = "Jazz"
+composer = "Vince Mendoza"
+piece = "Med. Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "fa72768a-491d-4b0d-8de7-29de241dbd82"
+location = "New_Real_2:423"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 435-436, printed pages 423-424.
+	- form as printed: 4-bar repeated Intro, 12-bar A (with Segno at bar 1 and 5/4 at bar 12), 15-bar B (with 2/4 at bar 15, Fine on last x), and 12-bar C (Solos, repeated; "After solos, D.S. al fine").
+	- page notes: "Final chord may be played Gsus/B. Final fermata is short on recording. Bass line is played with some variation."
+	TODO:
+	- proofread every note, rhythm, chord, repeat, segno/fine, and time signature against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 2: the three eighth notes at the end of the bar are written as a triplet after the dotted half E5 to complete 4/4 (matching B bar 2).
+	- A bar 5: printed rhythm totals 3 beats; written with quarter B4 + half A4 tied to bar 6 to complete 4/4.
+	- B bar 1: verify pickup/beat 1 rhythm (written as E5 + G5 tied across).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		d1/e |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:maj9/e |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		c1:maj9/e |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		c2:m9 bes2:5.9/d |
+		ees1:m9^7 |
+		f2:m/aes ees2:maj7/bes |
+		g1*5/4:6.9^3/b | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	e1:m11 |
+	s1 |
+	c1:maj9/e |
+	s1 | \myEndLine
+	c1:maj9/e |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	ees2:maj7/bes c2:m11 |
+	d2:aug ees2:m9^7 |
+	f1:m/aes |
+	bes2:5.9 ees2:maj7/bes | \myEndLine
+	ees2:maj7/bes ees2/b |
+	s1 |
+	g2:5.9^3/b | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		c1:maj9/e |
+		s1 |
+		e1:m9 |
+		s1 | \myEndLine
+		c1:maj9/e |
+		s1 |
+		e1:m9 |
+		s1 | \myEndLine
+		c2:m9 bes2:5.9/d |
+		ees1:m9 |
+		aes1:5.9 |
+		bes2:5.9 b2:m9 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk" 4 = 114
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	}
+
+	\repeat volta 2 {
+		r4^\segno b'8 e''8 ~ e''2 ~ |
+		e''2. \tuplet 3/2 { g''8 d''8 e''8 ~ } |
+		e''8 d''8 e''4 e''2 |
+		d''4. a'8 g'4. a'8 ~ |
+		\tuplet 3/2 { a'8 b'8 c''8 } b'4 a'2 ~ |
+		a'4. a'8 g'4. e'8 ~ |
+		e'4. g'16 a'16 b'16 a'16 g'8 ~ g'4 ~ |
+		g'4 e'2 a'16 b'16 c''16 d''16 |
+		d''4. c''8 ~ c''8 b'8 a'8 g'8 ~ |
+		g'8 aes'16 bes'16 d''2 r8 ees''8 ~ |
+		ees''8 d''8 bes'8 c''8 ees''8 d''8 c''8 d''8 |
+		\time 5/4
+		\tuplet 3/2 { ees''4 d''4 c''4 } d''2 g''8 fis''8 |
+	}
+
+	\time 4/4
+	e''8 g''8 ~ g''2. ~ |
+	g''2 \tuplet 3/2 { d''4 e''4 g''4 } |
+	g''8 e''16 d''16 e''4 ~ e''4 d''4 |
+	d''4 e''2 d''16 e''16 g''16 a''16 |
+	a'4. b'8 c''4 b'8 a'8 |
+	a'4. r8 a'8 g'8 a'8 e''8 ~ |
+	e''8 d''8 e''8 g''8 ~ g''8 e''8 d''8 e''8 ~ |
+	e''8 d''8 c''4 \tuplet 3/2 { b'4 c''4 b'4 } |
+	a'4. bes'8 ~ bes'8 c''8 des''8 bes'8 |
+	c''8. d''16 ~ d''8 ees''8 ~ ees''4 r8 bes'8 |
+	ees''8 d''8 ~ d''8 c''8 d''8 ees''8 ~ ees''8 d''8 |
+	ees''8 d''8 ~ d''8 c''8 d''8 ees''8 ~ ees''8 d''8 |
+	bes'4. \acciaccatura c''8 d''8 ~ d''4 g''16 f''16 ees''16 d''16 |
+	ees''4 bes'4 ~ bes'8 ees''16 d''16 c''16 bes'16 c''16 d''16 |
+	\time 2/4
+	d''4\accent g''4\accent\fermata _\markup{ \bold\tiny {Fine} } |
+
+	\time 4/4
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 |
+		r1 _\markup{ \bold\tiny {After solos, D.S. al fine} } |
+	}
+}
+{% endif %}

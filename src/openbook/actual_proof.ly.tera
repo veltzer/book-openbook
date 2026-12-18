@@ -1,0 +1,112 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Actual Proof"
+style = "Jazz"
+composer = "Herbie Hancock"
+piece = "Medium Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "58a3105f-21d1-43c1-8eef-70201d5b203a"
+location = "New_Real_3:1"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 11, printed page 1.
+	- form as printed: repeated 2-bar Intro vamp (Cm7), repeated 15-bar A (4/4, then 5/4, 4/4, 3/4 with coda sign at bar 15; solo on A, D.C. al Coda), and End/Coda (repeated 2-bar flute solo vamp + 6-bar ending).
+	TODO:
+	- proofread every note, rhythm, chord, repeat, meter change, and coda against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 4: the scan places a barline after f''2 and shows ees''8 r16 f''16 g''2 in the next bar (2 + 3 beats); adjusted to 4/4 here.
+	- A bar 7 (A13sus) and bar 9 (Ebm7(b5)): verify exact rhythmic durations against a recording (scan rhythms sum to 3.5 and 5.5 beats respectively).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		c1:m7 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:m7 | s1 | s1 | s1 | \myEndLine
+		s2 ges2:maj7.11+/bes | a2:7.9+.5+ a2:13 | a1:13sus | s1 | \myEndLine
+		s2. ees4:m7.5- | ees4:m7.5- b8:7sus cis8:7sus/bes d4:m7 e4:m7 | a1:maj9 | s2. ees4:maj7.11+/d | \myEndLine
+		s1*5/4 | f1:7 | s2. | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		c1:m7 | s1 |
+	}
+	b2:9sus a2:maj9 | f2:maj7/e g2:maj7/d | s1 | \myEndLine
+	s2. ees4:maj7.11+/d | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Funk" 4 = 130
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		r1 | r1 |
+	}
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r2 r8 e'8 g'8 bes'8\staccato |
+		f''2 ees''8 r16 f''16 g''4 |
+		f''2. r4 |
+		r1 |
+		r4 r8 bes'8 ~ bes'16 b'16 dis''4. |
+		e''4 dis''8 r16 e''16 ~ e''2 |
+		g''4. bes'8 ees''4 d''8 ees''8 ~ |
+		ees''8 r16 cis''16 cis''8 r16 d''8 r16 e''4. |
+		a'1 ~ |
+		a'2. c''16 d''16 r16 e''16 |
+		\time 5/4
+		r4 r8 r16 c''16 d''16 c''16 d''8\staccato c''8\staccato bes'8 g'4 |
+		\time 4/4
+		r16 f'8. r16 ges'8. f'8 ges'16 f'16 ees'16 des'16 r8 |
+		\time 3/4
+		r16 f'8. r16 ges'8. f'8 ges'16 f'16^\coda |
+	}
+
+	\time 4/4
+	\repeat volta 2 {
+		r1 | r1 |
+	}
+	r4 r16 gis'8. a'8 r16 b'16 r4 |
+	c''8 r16 b'16 a'4 r2 |
+	r1 |
+	r2 d''8 e''8 r16 d''16 e''8 ~ |
+	e''2 r2 |
+}
+{% endif %}

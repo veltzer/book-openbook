@@ -1,0 +1,180 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "That Girl"
+style = "Jazz"
+composer = "Stevie Wonder"
+piece = "Med. Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4436fab2-afa1-4e35-b9db-76d204d357e0"
+location = "New_Real_3:375"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 pages: real_books_archive.gi/newreal3.pdf, PDF pages 385-386, printed pages 375-376.
+	- form as printed: 4-bar Intro (1-bar pickup + 3-bar repeated vamp), 16-bar A (with 1st/2nd endings, segno at A), 8-bar B, 16-bar C, with instruction "D.S., solo on A, sing A (fourth verse), vamp & fade on B (voice ad lib.)".
+	- second and fourth verse lyrics are printed on page 376.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, ending, and tie against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bar 1: the synth line has four eighth notes followed by four quarter-like noteheads in one 4/4 bar; written here as eighths to fit 4/4.
+	- C bars 4, 6, 10, 12 (over G/B): no natural sign is printed on the 4th-line D in the scan (written as dis'' from the key signature, though D natural may be intended).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s2 gis4:sus4/ais dis4:7.5+.9+ |
+	\repeat volta 2 {
+		gis1:m9 |
+		gis1:m6.9 |
+		e2:maj7/gis cis8:m7 e8:maj7 dis4:m7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		gis1:m9 |
+		gis1:m6.9 |
+		e1:maj7/gis |
+		cis4:m7 e4:maj7 s8 dis4.:m7 | \myEndLine
+		gis1:m9 |
+		gis1:m6.9 |
+		e1:maj7/gis |
+		cis4:m7 e4:maj7 s8 dis8:m7 cis4:m7 | \myEndLine
+		fis1 |
+		cis1:m7 |
+		gis2:sus4/ais dis2:7.5+.9+ |
+		gis1:m7 | \myEndLine
+		g1:maj7/a |
+		d1:maj9 |
+		g2:maj7 c2/fis |
+	} \alternative {
+		{
+			d2./fis e4/fis | \myEndLineVoltaNotLast
+		}
+		{
+			d2./fis e4/fis | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	cis2 b2:maj7/cis |
+	gis2 ais2:m7/gis |
+	cis2 gis2:m7/cis |
+	fis2:maj7/gis fis2:m7.5-/gis | \myEndLine
+	cis2 b2:maj7/cis |
+	gis2 ais2:m7/gis |
+	cis2 gis2:m7/cis |
+	fis2:maj7/gis fis2:m7.5-/gis | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	cis1:m9 |
+	gis2:sus4/ais dis2:7.5+.9+ |
+	cis1:m7.5- |
+	g1/b | \myEndLine
+	cis1:m7.5- |
+	g1/b |
+	gis1:m7 |
+	s1 | \myEndLine
+	cis1:m7.5- |
+	g1/b |
+	cis1:m7.5- |
+	g1/b | \myEndLine
+	gis1:m7 |
+	s1 |
+	gis1:sus4/ais |
+	a1:13 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk" 4 = 106
+	\time 4/4
+	\key gis \minor
+
+	gis'8 ais'8 b'8 cis''8 dis''8 cis''8 dis''8 fis''8 |
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+	}
+
+	\repeat volta 2 {
+		r4 dis''4 dis''4 cis''8 b'8 |
+		cis''8 dis''4 cis''8 ~ cis''2 |
+		r8 gis'8 b'8 gis'8 cis''8 dis''8 gis'4 ~ |
+		gis'2 r2 |
+		r4 dis''4 dis''4 cis''8 b'8 |
+		cis''8 dis''4 cis''8 ~ cis''2 |
+		r8 gis'8 b'8 gis'8 cis''8 dis''8 gis'4 ~ |
+		gis'2 r2 |
+		r4 dis''4 dis''4 r8 gis'8 |
+		cis''8 dis''4 cis''8 r8 gis'8 b'8 cis''8 |
+		dis''4 cis''8 cis''8 ~ cis''8 dis''8 cis''16 b'16 gis'8 ~ |
+		gis'2 r2 |
+		r8 d'8 gis'8 a'8 gis'8 g'8 f'8 e'8 ~ |
+		e'8 e'8 e'8 e'8 e'8 g'8 a'8 b'8 ~ |
+		b'8 b'8 c''8 d''8 e''2 ~ |
+	} \alternative {
+		{
+			e''4 r4 r2 |
+		}
+		{
+			e''8 dis''8 e''8 dis''8 c''8 b'8 a'8 fis'8 |
+		}
+	}
+
+	b'4 gis'4 r8 fis'8 gis'8 b'8 |
+	cis''8 b'8 ~ b'8 gis'8 r4 fis'8 gis'8 |
+	cis''4 r8 b'8 ~ b'8 cis''8 b'8 fis'8 |
+	gis'8 fis'4 fis'8 gis'8 b'8 gis'8 fis'8 |
+	b'4 gis'4 r8 fis'8 gis'8 b'8 |
+	cis''8 b'8 ~ b'8 gis'8 r4 fis'8 gis'8 |
+	cis''8 cis''8 dis''8 dis''8 ~ dis''8 cis''8 b'8 fis'8 |
+	gis'8 fis'4 gis'16 fis'16 gis'8 b'8 gis'8 fis'8 ~ |
+
+	fis'2 gis'8 ais'8 b'8 cis''8 |
+	dis''4 \grace { cis''16 dis''16 } cis''4 dis''4 fis''4 |
+	r4 cis''8 cis''8 e''8 e''8 e''8 cis''8 |
+	dis''4 dis''4 ~ dis''4 r4 |
+	r4 cis''8 cis''8 e''8 e''8 e''8 cis''8 |
+	dis''4 dis''4 ~ dis''4 r8 b'8 |
+	b'8 gis'8 gis'4 b'8 cis''8 b'16 gis'8. ~ |
+	gis'2 r2 |
+	r4 cis''8 cis''8 e''8 e''8 e''8 cis''8 |
+	dis''4 dis''4 ~ dis''4 r4 |
+	r8 g'8 cis''8 cis''8 e''8 e''8 e''8 cis''8 |
+	dis''4 dis''4 ~ dis''4 r8 b'8 |
+	b'4 b'8 cis''8 ~ cis''8 b'8 b'16 gis'8. ~ |
+	gis'2 r4 b'8 b'8 |
+	b'4 fis'8 gis'8 ~ gis'8 gis'8 fis'4 ~ |
+	fis'4 r4 r2 |
+}
+{% endif %}

@@ -1,0 +1,187 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Never Alone"
+style = "Jazz"
+composer = "Michael Brecker"
+piece = "Slow Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "87dd6b9f-fe56-4ed0-bdca-7ab280ae4568"
+location = "New_Real_2:251"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 263-264, printed pages 251-252.
+	- form as printed: 4-bar Intro (Ab bass pedal with keyboard inner voice), 16-bar A (with 5/4 bar at bar 11, Segno at bar 12, Coda sign at bar 16) + 4-bar interlude, 18-bar B (Tenor Solo, ending in 5/4 with D.S. al Coda), and 7-bar Coda (including 6/4 bar and 2-bar repeated vamp & fade).
+	- tempo marked "Slow Ballad (1/16's swing)", quarter = 49.
+	TODO:
+	- proofread every note, rhythm, chord, meter change, segno/coda, and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 12 (Segno): verify ornament symbols (mordent/\prall) and exact tuplet beaming on beat 3.
+	- A bar 13: optional parenthesized chord (A7(b5)) and bass 8va b. cue on beats 3-4 are omitted from the single-line lead sheet.
+	- Coda bar 5 (6/4): keyboard/tenor chord voicings are represented by the top melody voice and chord symbols.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	aes1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	aes1 |
+	bes2:/aes c2:/aes |
+	ges2:9^7/bes ees2:9^7/g |
+	c2:/aes f2:m/aes | \myEndLine
+	aes2:sus4.9 a2:maj7.5-/aes |
+	aes2:13.9- des2:m6.9.11/aes |
+	ges2:13sus4 ees4:m11 e4:m11 |
+	des2:13sus4 g2:13.9+ | \myEndLine
+	c2:m11 g2:13 |
+	c2:m11 g2:13 |
+	\time 5/4
+	ees2.:m7+ d2:7.9+.5+ |
+	\time 4/4
+	g2:m13 g4:9^7/b ges4:maj7.5-/bes | \myEndLine
+	ees4:9^7/g c4:/g a2:7.5- |
+	aes2 des2:/aes |
+	g2:/aes f2:/aes |
+	ees2:m11 e4:maj7.11+ e4:7.11+ | \myEndLine
+	aes1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	aes1 |
+	bes2:/aes c2:/aes |
+	ges2:9^7/bes ees2:9^7/g |
+	c2:/aes f2:m/aes | \myEndLine
+	aes2:sus4.9 a2:maj7.5-/aes |
+	aes2:13.9- des2:m6.9.11/aes |
+	ges2:13sus4 ees4:m11 e4:m11 |
+	des2:13sus4 g2:13.9+ | \myEndLine
+	c2:m11 g2:13 |
+	c2:m11 g2:13 |
+	ees2:m7+ bes2:7.9+ |
+	ees2:m7+ d2:7.9+.5+ |
+	g2:m11 d2:7.9+.5+ | \myEndLine
+	g2:m11 g2:7.9+.5+ |
+	c2:m11 g2:13 |
+	c2:m11 g2:13 |
+	ees2:m7+ bes2:7.9+ |
+	\time 5/4
+	ees2.:m7+ d2:7.9+.5+ | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\time 4/4
+	aes1 |
+	s2. ees4:9^7/g |
+	ees4:m6/ges f4:m7 aes8:/ees d4.:7.5- |
+	c2:/des e4.:/c c8:7.9+.5+ | \myEndLine
+	\time 6/4
+	a4:maj7.11+ ges4:5.11+/bes des2:maj13 ees2:m7 |
+	\time 4/4
+	\repeat volta 2 {
+		aes1 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Slow Ballad (1/16's swing)" 4 = 49
+	\time 4/4
+	\key aes \major
+
+	r1 |
+	r1 |
+	r1 |
+	r2 r4 r8. ees'16 |
+
+	c'4. aes'16 ees'16 ~ ees'4. d'16 aes'16 ~ |
+	aes'4. bes'16 ees'16 ~ ees'4.. ees'16 |
+	f'4 \tuplet 3/2 { f'4 ees'16 f'16 } ees'4 \tuplet 3/2 { ees'4 ees'16 f'16 } |
+	g'2. r8 ees'16 c'16 ~ |
+	c'4. aes'16 ees'16 ~ ees'4. d'16 aes'16 ~ |
+	aes'4 \tuplet 3/2 { aes'8 a'8 ges'8 } fes'4.. des'16 |
+	ees'4. \tuplet 3/2 { bes16 des'16 ees'16 } ges'2 |
+	f'2 ~ f'16 c''16 g'8 ~ g'4 |
+	f'4 \tuplet 3/2 { f'4 g'16 aes'16 } e'2 |
+	r4 \tuplet 3/2 { f'4 g'16 aes'16 } e'4.. bes'16 |
+	\time 5/4
+	bes'4 r8 a'8 g'8 f'8 g'2 |
+	\time 4/4
+	d''4^\segno\prall \tuplet 3/2 { d''8\prall c''8 f'8 } \tuplet 3/2 { e'8 d'8 c'8 ~ } c'8. b16 |
+	g'4 ees'4 \tuplet 3/2 { aes'8 b'8 cis''8 } \tuplet 3/2 { d''4 f''8\fermata } |
+	c'4. aes'16 ees'16 ~ ees'4. d'16 aes'16 ~ |
+	aes'4. bes'16 ees'16 ~ ees'4. ees'16 ees'16 ~ |
+	ees'4 \tuplet 3/2 { f'4 g'16 aes'16 } c'4. bes8^\coda |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	\time 5/4
+	r1 r4 _\markup { \bold\tiny {D.S. al Coda} } |
+
+	\time 4/4
+	r1^\coda |
+	r2 r4 r8 ees'8 |
+	c'4. d'8 e'8 f'8 g'8 aes'8 |
+	g'8 f'8 e'8 d'8 g'4.\fermata g'16 aes'16 |
+	\time 6/4
+	cis''4 c''4 \tuplet 3/2 { r8 bes'4 ~ } bes'2 g'4 |
+	\time 4/4
+	\repeat volta 2 {
+		aes'4^\markup { \bold (tenor fills) } r4 r2 |
+		r1 _\markup { \bold\tiny {Vamp, fill & fade} } |
+	}
+}
+{% endif %}

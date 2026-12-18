@@ -1,0 +1,163 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Illuminados"
+style = "Jazz"
+composer = "Ivan Lins"
+piece = "Med. Pop Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b7280dc5-cc30-4486-99dc-58cb5dd8531d"
+location = "New_Real_2:151"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 163-164, printed pages 151-152.
+	- form as printed: 4-bar Intro (synth cue), repeated 8-bar A (with segno at start), repeated 8-bar B with 1st/2nd endings followed by 6 bars ("voice scats") to D.S. al Coda, and 6-bar Coda (with 2-bar vamp & fade).
+	- "voice scats" / rhythmic chord-slash bars without written melody are represented as rests in VoiceReal to preserve bar alignment.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, segno/coda, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bar 2: the D5 on beat 1.5 has no natural accidental in the scan (written in E major key signature as D#5 over Em7); verify whether D natural was intended.
+	- A bar 8: F#7(11)sus is written as F#7sus4.
+	- B bar 7: C#m7 and F#7(11)sus are written as C#m7 and F#7sus4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	b4.:maj7 gis8:m7 s2 |
+	e4.:m7 fis8:7sus4 s2 |
+	b4.:maj7 gis8:m7 s2 |
+	e4.:m7 fis8:7sus4 s2 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		b4.:maj7 gis8:m7 s2 |
+		e4.:m7 fis8:7sus4 s2 |
+		b4.:maj7 gis8:m7 s2 |
+		e4.:m7 fis8:7sus4 s2 | \myEndLine
+		b4.:maj7 gis8:m7 s2 |
+		cis2:m7 e8/fis s8 fis8/e s8 |
+		dis4.:m11 e8:m11 s2 |
+		cis4.:m7.11 fis8:7sus4 s2 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		fis4.:m7 b8:7 s2 |
+		e4.:maj7 cis8:m7 s2 |
+		e4.:m7 a8:7 s2 |
+		d4.:maj7 b8:m7 s2 | \myEndLine
+		d4.:m7 g8:7 s2 |
+		c1:maj7 |
+		cis4.:m7 fis8:7sus4 s2 |
+	} \alternative {
+		{
+			b4 fis4/cis b2/dis | \myEndLineVoltaNotLast
+		}
+		{
+			b4.:maj7 gis8:m7 s2 |
+			e4.:m7 fis8:7sus4 s2 | \myEndLineVoltaLast
+		}
+	}
+	s8 b8:7 bes8:7 a8:7 s8 gis4.:7 |
+	cis4.:9 fis8:13sus4 s2 |
+	b4.:maj7 gis8:m7 s2 |
+	e4.:m7 fis8:7sus4 s2 | \myEndLine
+	b4.:maj7 gis8:m7 s2 |
+	e4.:m7 fis8:7sus4 s2 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	s8 b8:7 bes8:7 a8:7 s8 gis4.:7 |
+	cis4.:9 fis8:13sus4 s2 |
+	s8 b8:7 bes8:7 a8:7 s8 gis4.:7 |
+	cis4.:9 fis8:13sus4 s2 | \myEndLine
+	\repeat volta 2 {
+		b4.:maj7 gis8:m7 s2 |
+		e4.:m7 fis8:7sus4 s2 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Pop Ballad" 4 = 97
+	\time 4/4
+	\key e \major
+
+	r8 fis'8 cis''8 b'8 dis''8 e''8 ~ e''4 |
+	e''8 dis''8 ~ dis''8 b'8 ~ b'8 a'8 b'8 cis''8 |
+	dis''4 e''8 dis''8 ~ dis''8 b'8 e''4 |
+	r8 b'8 dis''8 b'8 ~ b'8 a'8 b'8 cis''8 |
+
+	\repeat volta 2 {
+		r4^\segno \times 2/3 { r8 fis'8 fis'8 } fis'8 fis'16 fis'16 ~ fis'16 fis'16 fis'8 ~ |
+		fis'8 e'8 r4 r2 |
+		r4 \times 2/3 { r8 fis'8 fis'8 } fis'8 fis'16 fis'16 ~ fis'16 fis'16 fis'8 ~ |
+		fis'8 e'8 r4 r2 |
+		r4 \times 2/3 { r8 fis'8 fis'8 } fis'8 fis'16 fis'16 ~ fis'16 b'16 a'8 ~ |
+		a'8 gis'8 r4 r2 |
+		r4 \times 2/3 { r8 fis'8 fis'8 } fis'8 fis'16 fis'16 ~ fis'16 dis''16 cis''8 ~ |
+		cis''8 dis''8 r4 r2 |
+	}
+
+	\repeat volta 2 {
+		r4 \times 2/3 { r8 a'8 a'8 } a'8 a'16 a'16 ~ a'16 d''16 cis''8 ~ |
+		cis''8 b'8 r4 r2 |
+		r4 \times 2/3 { r8 g'8 g'8 } g'8 g'16 g'16 ~ g'16 c''16 b'8 ~ |
+		b'8 a'8 r4 r2 |
+		r4 \times 2/3 { r8 g'8 g'8 } g'8 g'16 g'16 ~ g'16 a'16 g'8 ~ |
+		g'4 \times 2/3 { r8 g'8 g'8 } g'8 g'16 g'16 ~ g'16 c''16 a'8 ~ |
+		a'4 \times 2/3 { r8 fis'8 fis'8 } fis'8 gis'16 ais'16 b'16 cis''16 dis''8 ~ |
+	} \alternative {
+		{
+			dis''8 cis''4. r2 |
+		}
+		{
+			dis''8 cis''4. r2 |
+			r1^\coda |
+		}
+	}
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 _\markup{ \bold\tiny {D.S. al Coda} } |
+
+	r1^\coda |
+	r1 |
+	r1 |
+	r1 |
+	\repeat volta 2 {
+		r1 |
+		r1 _\markup{ \bold\tiny {Vamp, fill & fade} } |
+	}
+}
+{% endif %}

@@ -1,0 +1,162 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Nowhere to Run"
+style = "Jazz"
+composer = "Eddie Holland, Lamont Dozier, Brian Holland"
+piece = "Medium Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f65e5d99-be04-46e5-9c17-7f427296213a"
+location = "New_Real_3:267"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from New Real Book Vol. 3: real_books_archive.gi/newreal3.pdf, PDF pages 277-278, printed pages 267-268.
+	- form as printed: 2-bar Intro (snare and bass), 8-bar A, repeated 24-bar B+C (12-bar B + 12-bar C, taking Coda from C bar 12 to end), and 4-bar Coda (vamp & fade).
+	- rhythmic anticipations on F/G and C/G (beat 4-and / beat 2) are approximated on beats 4 and 2 in ChordsReal for standard chord-chart alignment.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 1-2: snare rhythm and bass line omitted in VoiceReal (written as rests).
+	- B bar 11-12 and C bar 9-12: verify exact eighth-note pitches and ties against the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g2. f4:/g |
+	s4 c4:/g g2 |
+	g2. f4:/g |
+	s4 c4:/g g2 | \myEndLine
+	g2. f4:/g |
+	s4 c4:/g g2 |
+	g2. f4:/g |
+	s4 c4:/g s2 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "B"
+		\startPart
+		g2. f4:/g |
+		s4 c4:/g g2 |
+		g2. f4:/g | \myEndLine
+		s4 c4:/g g2 |
+		g2. f4:/g |
+		s4 c4:/g g2 | \myEndLine
+		g2. f4:/g |
+		s4 c4:/g g2 |
+		g1 | \myEndLine
+		g1 |
+		g1 |
+		g1 | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		g2. f4:/g |
+		s4 c4:/g g2 |
+		g2. f4:/g |
+		s4 c4:/g g2 | \myEndLine
+		g2. f4:/g |
+		s4 c4:/g g2 |
+		g2. f4:/g |
+		s4 c4:/g s2 | \myEndLine
+		a1:7 |
+		s1 |
+		d1:7 |
+		d2:7 c2 | \myEndLine
+		\endPart
+	}
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		g2. f4:/g |
+		s4 c4:/g g2 |
+		g2. f4:/g |
+		s4 c4:/g g2 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Rock" 4 = 130
+	\time 4/4
+	\key g \major
+
+	r1 |
+	r1 |
+
+	r2 d'8 g' d' bes' ( |
+	f'4 ) f' g' a' |
+	r2 d'8 g' d' bes' ~ |
+	bes'16 ( g' d'8 ) r4 r2 |
+	r4 bes' a'8 g' g' a' ( |
+	f'4 ) f' a'8 g' g'4 |
+	r2 d'8 g' d' bes' ~ |
+	bes'16 ( g' f'8 ) r4 r2 |
+
+	\repeat volta 2 {
+		r8 g' bes'4 g' g'8 f' |
+		f'4 g' g'8 ( d' ) r4 |
+		r4 g'8 g' g'4 g'8 f' |
+		f'4 g' g'2 |
+		r8 g' bes'4 bes' g'8 f' |
+		f'8 g' g'4 g'8 ( d' ) r4 |
+		r8 g' a' bes' g'4. g'8 |
+		f'4 g'8 g' ~ g'4 bes' |
+		bes'4 g' g'4. f'8 |
+		a'4. g'8 g'4 bes' |
+		bes'4 g' g'4 g'8 r8 |
+		bes'4 a'8 g' g'4 a'8 g' ~ |
+
+		g'4 r4 d'8 g' d' bes' ( |
+		f'4 ) f' g' a' |
+		r2 d'8 g' d' bes' ~ |
+		bes'16 ( g' d'8 ) r4 r2 |
+		r4 bes' a'8 g' g' a' ( |
+		f'4 ) f' a'8 g' g'4 |
+		r2 d'8 g' d' bes' ~ |
+		bes'16 ( g' f'8 ) r4 r2 |
+		r8 a' a' g' a'4 a'8 fis' |
+		g'4 e'8 g' ~ g'4 r4 |
+		r8 a' a' a' a'4 r8 d' |
+		bes'4 a'8 g' ~ g'4 a'8 g' |
+	}
+
+	\repeat volta 2 {
+		r4 bes' a'8 g' g' a' ( |
+		f'4 ) f' a'8 g' g'4 |
+		r2 d'8 g' d' bes' ~ |
+		bes'16 ( g' f'8 ) r4 r2 |
+	}
+}
+{% endif %}

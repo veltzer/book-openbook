@@ -1,0 +1,172 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Soul Sauce (Wachi Wara)"
+style = "Jazz"
+composer = "Dizzy Gillespie, Chano Pozo"
+piece = "Med. Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "15a62ae6-8e0a-42ee-b82c-a90e4f4fe8c4"
+location = "New_Real_1:335"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol 1: real_books_archive.gi/newreal1.pdf, PDF page 350, printed page 335.
+	- form: 16th-note pickup, repeated 8-bar A (with Coda 1 & 2 sign at bar 8), repeated 4-bar B (bass riff), repeated 2-bar + 2-bar C (vibes, 3x), repeated 2-bar + 2-bar D (3x, D.C. al Coda One), Coda 1 (2-bar Solos vamp, continue to E), E (2-bar + 2-bar 3x, D.C. al Coda Two), and Coda 2 (2-bar Vamp & fade).
+	- 4/4 at quarter note = 152; no key signature (accidentals written).
+	TODO:
+	- proofread every note, rhythm, chord, repeat, coda, and D.C. against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 3-4 and 7-8 ("Wachi Wara"): only the top voice of the harmonized horn/vocal hits is transcribed.
+	- B (bass riff) and E (vamp): bass-clef lines are written at concert pitch (or octave-adjusted) in treble clef.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8
+	s8 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		r1 | s1 | s2. c4:7 | s1 | \myEndLine
+		r1 | s1 | s2. c4:7 | s2 c2:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		r1 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		r1 | s1 |
+	}
+	\repeat volta 2 {
+		r1 | s1 |
+	} \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		c4:13 bes4:13 aes4:13 des4:13.11+ | c2:13 aes4:13 g4:m7 |
+	}
+	\repeat volta 2 {
+		c4:13 bes4:13 aes4:13 des4:13.11+ | c2:13 aes4:13 g4:m7 |
+	} \myEndLine
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	\repeat volta 2 {
+		g2:m7 c2:7 | g2:m7 c2:7 |
+	} \myEndLine
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	\repeat volta 2 {
+		r1 | s1 |
+	}
+	\repeat volta 2 {
+		r1 | s1 |
+	} \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		c4:13 bes4:13 aes4:13 des4:13.11+ | c2:13 aes4:13 g4:m7 |
+	} \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Latin" 4 = 152
+	\time 4/4
+	\key c \major
+
+	\partial 8
+	g'16 bes'16 |
+
+	\repeat volta 2 {
+		c''16 d''16 c''16 bes'16 g'16 bes'16 g'16 bes'16 c''16 d''16 c''16 bes'16 g'16 bes'16 g'16 bes'16 |
+		c''16 d''16 c''16 bes'16 g'16 bes'16 g'16 bes'16 c''16 d''16 c''16 bes'16 g'16 bes'16 g'16 bes'16 |
+		c''16 c''16 r8 r8 g'8 r4 d''8 e''8 |
+		e''8 d''8 r8 g'8 r4 r8 g'16 bes'16 |
+		c''16 d''16 c''16 bes'16 g'16 bes'16 g'16 bes'16 c''16 d''16 c''16 bes'16 g'16 bes'16 g'16 bes'16 |
+		c''16 d''16 c''16 bes'16 g'16 bes'16 g'16 bes'16 c''16 d''16 c''16 bes'16 g'16 bes'16 g'16 bes'16 |
+		c''16 c''16 r8 r8 g'8 r4 d''8 e''8 |
+		e''8 d''8 r8 c'8 c'4 c'4^\coda |
+	}
+
+	\repeat volta 2 {
+		g4 bes16 aes16 g16 bes16 ~ bes8 c'4 bes8 ~ |
+		bes4. aes8 aes8 g8 g4 |
+		g4 bes16 aes16 g16 bes16 ~ bes8 c'4 bes8 ~ |
+		bes4. aes8 aes8 g8 g4 |
+	}
+
+	\repeat volta 2 {
+		c'''4 d'''16 c'''16 bes''16 d'''16 ~ d'''8 g''4 g''8 ~ |
+		g''4. g''8 g''8 a''8 bes''8 aes''8 |
+	}
+	\repeat volta 2 {
+		c'''4 d'''16 c'''16 bes''16 d'''16 ~ d'''8 g''4 g''8 ~ |
+		g''4. g'8 c''16 d''16 c''16 bes'16 g'8 bes'8 |
+	}
+
+	\repeat volta 2 {
+		g'4 f'8 ees'8 ~ ees'8 f'8 c'4 ~ |
+		c'4. d'8 ees'16 f'16 g'16 aes'16 g'4 |
+	}
+	\repeat volta 2 {
+		g'4 f'8 ees'8 ~ ees'8 f'8 c'4 ~ |
+		c'4. d'8 ees'16 f'16 g'16 aes'16 g'4 _\markup{ \bold\tiny {D.C. al Coda 1} } |
+	}
+
+	\repeat volta 2 {
+		g4^\coda bes4 c'8 c'4 g8 |
+		g4 bes4 c'8 bes8 c'4 |
+	}
+
+	\repeat volta 2 {
+		g'2 g'4 e''8 g''8 ~ |
+		g''4 g'4 e''8 g''4 g'8 |
+	}
+	\repeat volta 2 {
+		g'2 g'4 e''8 g''8 ~ |
+		g''4 g'4 e''8 g''4 g'8 _\markup{ \bold\tiny {D.C. al Coda 2} } |
+	}
+
+	\repeat volta 2 {
+		g'4^\coda f'8 ees'8 ~ ees'8 f'8 c'4 ~ |
+		c'4. d'8 ees'16 f'16 g'16 aes'16 g'4 |
+	}
+}
+{% endif %}

@@ -1,0 +1,131 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Veils"
+style = "Jazz"
+composer = "Richie Beirach"
+piece = "Med. Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2d3f4936-786c-4483-a887-c2d1d197d49f"
+location = "New_Real_2:402"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 page: real_books_archive.gi/newreal2.pdf, PDF page 414, printed page 402.
+	- form as printed: repeated 10-bar A (6 bars + 4-bar 1st ending / 4-bar 2nd ending), 14-bar B ("last time: rit. to end").
+	- no metronome marking or key signature is printed; accidentals are written as in the scan.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bar 13: the dotted half note on the 4th line has no sharp printed (written as D natural, vs. D#9 of C#mi(add 11, add 9)).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees2.:m7.5- |
+		aes2./e |
+		f2.:7.9+.5+ |
+		fis2.:m7+.11+ | \myEndLine
+		aes2.:7sus4.9- |
+		f2.:7.9-/a |
+	} \alternative {
+		{
+			bes2.:m9.11^7 |
+			c2.:7.9+.5+ | \myEndLineVoltaNotLast
+			f2.:m9.11^7 |
+			e2.:7.9+.5+ | \myEndLineVoltaLast
+		}
+		{
+			bes2.:m9.11^7 |
+			c2.:7.9+.5+ | \myEndLineVoltaNotLast
+			f2.:m9.11^7 |
+			s2. | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a2.:maj7/cis |
+	cis2.:m9^7 |
+	a2.:maj7/cis |
+	cis2.:m7+ | \myEndLine
+	a2.:maj7.11+ |
+	f2.:maj9.11+/a |
+	a2.:maj7.11+ |
+	f2.:maj9.11+ | \myEndLine
+	fis2.:m7+.11+ |
+	gis2.:7sus4.9- |
+	fis2.:dim7/cis |
+	s2. | \myEndLine
+	cis2.:m9.11^7 |
+	s2. | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Jazz Waltz" 4 = 120
+	\time 3/4
+	\key c \major
+
+	\repeat volta 2 {
+		\tuplet 4/3 { r4 aes'4 g'4 bes'4 } |
+		\tuplet 4/3 { aes'4 g'4 bes'2 ( } |
+		c''2. ) ~ |
+		c''2. |
+		r2 \tuplet 3/2 { r8 c''8 bes'8 } |
+		\tuplet 4/3 { aes'4 g'4 r4 aes'8 bes'8 } |
+	} \alternative {
+		{
+			bes'2 \tuplet 3/2 { r8 aes'8 d'8 } |
+			bes'2 r8 bes'8 |
+			g'2 \tuplet 3/2 { r8 ees'8 des'8 } |
+			g'2. |
+		}
+		{
+			bes'2 \tuplet 3/2 { r8 aes'8 d'8 } |
+			bes'2 \tuplet 3/2 { f'8 aes'8 des''8 } |
+			c''2. ( |
+			c''2 ) \tuplet 3/2 { des''8 c''8 b'8 } |
+		}
+	}
+
+	\tuplet 4/3 { fis'4 g'4 cis''4 c''4 } |
+	dis''2 r8 cis''8 |
+	\tuplet 4/3 { e'4 fis'4 b'4 cis''4 } |
+	c''2 r8 cis''8 |
+	dis''2 r8 cis''8 |
+	b'2 r8 d''8 |
+	dis''2 r8 cis''8 |
+	b'2 \tuplet 3/2 { g'8 a'8 g'8 } |
+	\tuplet 4/3 { fis'4 f'4 fis'4 g'4 } |
+	\tuplet 4/3 { ais'4 a'4 cis''4 dis''4 } |
+	dis''2. ~ |
+	dis''2 \tuplet 3/2 { r8 dis''8 cis''8 } |
+	d''2. ~ |
+	d''2. |
+}
+{% endif %}

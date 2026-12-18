@@ -1,0 +1,205 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "34 Skidoo"
+style = "Jazz"
+composer = "Bill Evans"
+piece = "Medium Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c27d1805-27bb-44b6-8df6-bdbe47a343c0"
+location = "New_Real_3:385"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 395, printed page 385.
+	- form as printed: A (12 bars, 3/4), B (repeated 4/4 section with 1st/2nd endings, B pedal for 16 bars), C (10 bars, 3/4, Coda sign at bar 10), D (repeated 4/4 Piano Solo section on E pedal with 1st/2nd endings), and End/Coda (Abm11 vamp and fermata).
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm, chord, repeat, coda, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bars 9-10 (2nd ending) and D bars 10-11 (2nd ending): verify exact inner-voice pitches of the piano arpeggios.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d2.:m7 |
+	b2.:m7.5- |
+	e2.:7.5+ |
+	a2.:m7 | \myEndLine
+	bes4.:m11 aes4.:m11 |
+	g2.:m7.5- |
+	c2.:7.5+ |
+	f2.:m7 | \myEndLine
+	fis2.:m7 |
+	ees2.:m7.5- |
+	aes2.:7.5+ |
+	cis2.:m7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		c1:maj7/b |
+		b1:7.9-.5- |
+		e1:m9^7/b |
+		g2:13/b c2:maj7/b | \myEndLine
+	} \alternative {
+		{
+			b1:7.9-.5- |
+			e1:m9^7/b |
+			g1:13/b | \myEndLineVoltaNotLast
+		}
+		{
+			b1:7.9-.5- |
+			b1:m9^7 |
+			b2:m9.5+ b2:m6.9 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a2.:m7 |
+	fis2.:m7.5- |
+	b2.:7.5+ |
+	e2.:m7 | \myEndLine
+	c4.:m11 bes4.:m11 |
+	a2.:m7.5- |
+	d2.:7.5+ |
+	g2.:m7 | \myEndLine
+	ees2.:m7 |
+	c2.:m7.5- |
+	f2.:7.5+ |
+	bes2.:m7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		f1:maj7/e |
+		e1:7.9-.5- |
+		a1:m9^7/e |
+		c1:7/e |
+		f1:maj7/e | \myEndLine
+	} \alternative {
+		{
+			e1:7.9-.5- |
+			a1:m9^7/e |
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			e1:7.9-.5- |
+			e1:m9^7 |
+			e2:m9.5+ e2:m6.9 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		aes1:m11 |
+	}
+	aes1:m11 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Jazz Waltz" 4 = 132
+	\time 3/4
+	\key c \major
+
+	a'4. g'4. |
+	f'4. e'4. |
+	d'4. gis4. |
+	c'4. a4. |
+	r8 bes'4 r8 des''4 |
+	d''4. bes'4. |
+	gis'4. e'4. |
+	g'4. e'4. |
+	r8 a'4 r8 gis'4 |
+	bes'4. aes'4. |
+	e'4. c'4. |
+	dis'4. cis'4. |
+
+	\time 4/4
+	\repeat volta 2 {
+		r4 r8 b'8 c''8 e'8 b'8 e'8 |
+		f'4. e'8 a'8 b'8 e'8 c'8 |
+		fis'4. e'8 g'8 b'8 e'8 b'8 |
+		fis'8 a'8 f'8 a'8 e'8 c''8 e'8 g'8 |
+	} \alternative {
+		{
+			r8 f'8 a'8 b'8 e'8 c'8 e'8 c'8 |
+			fis'8 b'8 e'8 b'8 fis'8 b'8 e'8 b'8 |
+			fis'8 a'8 f'8 a'8 f'8 b'8 e'8 b'8 |
+		}
+		{
+			f'8 a'8 e'8 c'8 e'8 c'8 e'8 c'8 |
+			fis'8 cis''8 d'8 e'8 a'8 b'8 e'8 a'8 |
+			g'8 d''8 a'8 e'8 gis'8 dis''8 a'8 e'8 |
+		}
+	}
+
+	\time 3/4
+	c''4. b'4. |
+	a'4. g'4. |
+	f'4. dis'4. |
+	fis'4. e'4. |
+	r8 c''4 r8 des''4 |
+	c''4. a'4. |
+	bes'4. fis'4. |
+	g'4. f'4. |
+	r8 ees''4 r8 des''4 |
+	c''4. bes'4. |
+	gis'4. fis'4. |
+	c''4. bes'4.^\coda |
+
+	\time 4/4
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	} \alternative {
+		{
+			r1 |
+			r1 |
+			r1 |
+		}
+		{
+			r1 |
+			r8 fis'8 b'8 fis''8 e'8 a'8 e'8 a'8 |
+			c''8 fis''8 b'8 g'8 cis''8 fis''8 b'8 g'8 |
+		}
+	}
+
+	\repeat volta 2 {
+		r1 |
+	}
+	r1\fermata |
+}
+{% endif %}

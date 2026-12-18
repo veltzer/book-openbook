@@ -1,0 +1,151 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Theme For Ernie"
+style = "Jazz"
+composer = "Fred Lacey"
+piece = "Medium Jazz Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "70b5216c-b3b7-4819-b0a5-b5cd36b6becd"
+location = "New_Real_1:354"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 page: real_books_archive.gi/newreal1.pdf, PDF page 369, printed page 354.
+	- form as printed: repeated 8-bar A with 1st and 2nd endings, 8-bar B, 11-bar C (with jump to Coda after bar 9), and 3-bar Coda.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A/C bar 5 & A bar 7: wavy slide/vibrato ornament between Db4 and C4 is omitted in notation.
+	- B bar 3 beat 4: chromatic 16th-note figure written as g'16 ges'16 f'16 ees'16; verify accidentals against recording.
+	- B bar 4 to B bar 5: wavy slide up from A3 to F4 is omitted.
+	- C bar 7 beat 3-4: printed dot on Cb5 with three following notes (two 16ths and an 8th); transcribed as ces''4 aes'16 bes'16 c''8 to fit 4/4.
+	- C bar 10 & Coda bar 1: beat 2 three-16th-note figure written as a 16th-note triplet to fit 4/4.
+	- Coda bars 2-3: tenor fill slashes written as half/whole rests with fermata.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2:m7 bes2:7.9- |
+		ees2:m7 aes2:7 |
+		des2:maj7 g2:7 |
+		c2:m7 f2:7 | \myEndLine
+		bes2:m7 ees2:7.9- |
+		aes2:maj7 f2:m7 |
+		bes2:m7 ees2:7.9- |
+	} \alternative {
+		{
+			aes2:6 g4:m7 c4:7 | \myEndLineVoltaNotLast
+		}
+		{
+			aes2:6 bes4:m7 c4:m7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	des2:m7 ges2:7 |
+	ces1:maj7 |
+	b2:m7 e2:7 |
+	a1:maj7 | \myEndLine
+	fis2:m7 gis2:7 |
+	d4:m7 g4:7 cis4:m7 fis4:7 |
+	bes2:7 bes2:7.9+ |
+	bes2:m7 ees2:7.9- | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f2:m7 bes2:7.9- |
+	ees2:m7 aes2:7 |
+	des2:maj7 g2:7 |
+	c2:m7 f2:7 | \myEndLine
+	bes2:m7 ees2:7.9- |
+	aes2:maj7 f2:m7 |
+	bes2:m7 ees2:7.5+ |
+	des2:m7 ges2:7 | \myEndLine
+	ces2:maj7 e2:9.11+ |
+	a2:maj7 ees2:7 |
+	aes2:m7 g4:m7 c4:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	a2:maj7 ees2:7 |
+	aes1:m7 |
+	des1:9.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Jazz Ballad" 4 = 61
+	\time 4/4
+	\key aes \major
+
+	\repeat volta 2 {
+		aes8 bes8 c'8 ees'8 ces''4. bes'8 |
+		ges'4 ( f'4 ) r16 ees'16 f'16 aes'16 g'8 aes'8 |
+		f'2 r8 gis16 a16 ees'8 f'8 |
+		des'1 |
+		r4 c'16 bes16 aes16 bes16 des'4. c'8 |
+		c'8 aes8 ( c'2. ) |
+		r4 c'16 bes16 aes16 bes16 des'4. c'8 |
+	} \alternative {
+		{
+			aes4. aes16 g16 aes2 |
+		}
+		{
+			aes2 r4 r8 aes8 |
+		}
+	}
+
+	f'4 ~ \times 2/3 { f'8 f'8 f'8 } f'4 ~ \times 2/3 { f'8 f'8 f'8 } |
+	ges'4 f'2 r8 a8 |
+	fis'4 ~ \times 2/3 { fis'8 fis'8 fis'8 } gis'4 ( g'16 ) ges'16 f'16 ees'16 |
+	e'2. r8 a8 |
+	f'4. fis'8 fis'4. eis'8 |
+	f'2 dis'8 r8 r8 ees'8 |
+	bes'4 ( \times 2/3 { des''8 ) c''8 bes'8 } f''4. des''8 |
+	bes4 ~ bes16 c'16 des'16 ees'16 des'4. c'8 |
+
+	aes8 bes8 c'8 ees'8 ces''4. bes'8 |
+	ges'4 ( f'4 ) r16 ees'16 f'16 aes'16 g'8 aes'8 |
+	f'2 r8 gis16 a16 ees'8 f'8 |
+	des'1 |
+	r4 c'16 bes16 aes16 bes16 des'4. c'8 |
+	c'8 aes8 ( c'2. ) |
+	r4 c'16 bes16 aes16 bes16 ces''4 aes'16 bes'16 c''8 |
+	aes'2. r8 bes'16 des''16 |
+	aes'2. r8 bes'16 c''16^\coda |
+	ees'4. \times 2/3 { aes'16 ges'16 f'16 } ees'4. f'16 g'16 |
+	aes'2 r2 |
+
+	ees'4.^\coda \times 2/3 { aes'16 ges'16 f'16 } ees'4. f'16 g'16 |
+	aes'2\fermata r2 |
+	r1\fermata |
+}
+{% endif %}

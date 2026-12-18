@@ -1,0 +1,204 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Waltse for Dave"
+style = "Jazz"
+composer = "Chick Corea"
+piece = "Med. Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "394b307d-4347-4f8d-9e0b-130b2ce98b6a"
+location = "New_Real_2:407"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 419-420, printed pages 407-408.
+	- form as printed: A (16-bar repeated section with 1st/2nd endings), B (16 bars), C (22 bars including 4-bar solo turnaround with Coda jump after bar 18, "Solo on form (AABC)"), and 3-bar Coda (End).
+	- page notes: "Flute sounds one octave higher than written. Melody is somewhat freely interpreted. Bass plays downbeat at bar 8 of letter C."
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 15, B bar 4, and C bar 3: the scan prints a quarter followed by a dotted quarter (2.5 beats in 3/4); written as quarter + half to complete the bar.
+	- B bar 8: the scan prints dotted quarter E4 with a wavy line to eighth A4 (2 beats); written as half E4 + eighth rest + eighth A4.
+	- B bar 14: the 3 eighth notes over beats 2-3 are written as a triplet (matching bars 13 and 15).
+	- C bar 12 (Ebmi7): ornaments/wavy lines are simplified to dotted quarters.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes2.:9.11+ |
+		a2.:7.5+ |
+		d2.:m7 |
+		aes2.:9.11+ | \myEndLine
+		g2.:m7 |
+		e2.:7.9+.5+ |
+		a2.:m7 |
+		a2.:7 | \myEndLine
+		f2.:maj7 |
+		e2.:m7 |
+		dis2.:dim7 |
+		c2.:maj7/e | \myEndLine
+		f2.:maj7 |
+		f2.:13 |
+		e2.:7.9+ |
+	} \alternative {
+		{
+			a2.:7.5+ | \myEndLineVoltaNotLast
+		}
+		{
+			a2.:7.5+ | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d2.:maj7 |
+	a2.:m7 |
+	d2.:maj7 |
+	a2.:m7 | \myEndLine
+	d2.:maj7 |
+	a2.:m7 |
+	d2.:maj7 |
+	a2.:m7 | \myEndLine
+	aes2.:m7 |
+	des2.:7 |
+	g2.:m7.5- |
+	c2.:7 | \myEndLine
+	f2.:m7.5- |
+	bes2.:13.9- |
+	e2.:m7.5- |
+	a2.:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d2.:m7 |
+	des2.:maj7 |
+	c2.:m7 |
+	b2.:m7 | \myEndLine
+	bes2.:maj7 |
+	a2.:m7 |
+	aes2.:maj7 |
+	g2.:m7.11 | \myEndLine
+	fis2.:m7.5- |
+	f2.:m6.9 |
+	e2.:7.9+.5+ |
+	ees2.:m7 | \myEndLine
+	d2.:m7.5- |
+	g2.:7.9- |
+	c2.:m7 |
+	f2.:m/c | \myEndLine
+	c2.:m7 |
+	f2.:m/c |
+	c2.:m7 |
+	f2.:m/c | \myEndLine
+	c2.:m7 |
+	b2.:7.9+.5+ | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	c2.:m7 |
+	f2.:m/c |
+	c2.:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Jazz Waltz" 4 = 140
+	\time 3/4
+	\key c \major
+
+	\repeat volta 2 {
+		e'2. |
+		f'2. |
+		g'4 \tuplet 3/2 { g'4 a'4 b'4 } |
+		g'2. ( |
+		g'2 ) \tuplet 3/2 { a'8 fis'8 g'8 } |
+		d''2. |
+		c''4 \tuplet 3/2 { c''4 b'4 c''4 } |
+		g'2. ( |
+		g'4. ) a'4 b'8 |
+		c''2. ( |
+		c''4. ) b'4 a'8 |
+		g'4. e'4. |
+		g'4. a'4 b'8 |
+		d''2. ( |
+		c''4 ) b'2 |
+	} \alternative {
+		{
+			f'2. |
+		}
+		{
+			f'2. ( |
+		}
+	}
+
+	g'2 ) a'8 d''8 |
+	e''2. ~ |
+	e''2. ~ |
+	e''4 dis''2 |
+	cis''4 c''4 b'4 |
+	e'2. ~ |
+	e'2. ~ |
+	e'2 r8 a'8 |
+	ges'2 f'8 ges'8 |
+	bes'2 a'4 |
+	bes'4. aes'4. |
+	b'2 \tuplet 3/2 { r8 d'8 ees'8 } |
+	bes'2 \tuplet 3/2 { d'8 fis'8 g'8 } |
+	b'2 \tuplet 3/2 { d'8 fis'8 g'8 } |
+	bes'2 \tuplet 3/2 { d'8 fis'8 g'8 } |
+	g'2 a'8 g'8 |
+
+	f'2. |
+	f'2. |
+	g'4 c''2 |
+	a'2. |
+	f'4. g'4 a'8 |
+	e'2. |
+	g'2. |
+	r8 d''8\marcato r8 d''4.\accent |
+	c''2 \tuplet 3/2 { e'8 f'8 g'8 } |
+	c''2 \tuplet 3/2 { e'8 f'8 g'8 } |
+	b'2. |
+	b'4. bes'4. |
+	a'2. |
+	f'4 ees'4 a'4 |
+	g'2. ( |
+	g'2. ) |
+	g'2. ( |
+	g'2. ) |
+	r2. ^\markup { \musicglyph #"scripts.coda" } |
+	r2. |
+	r2. |
+	r2. _\markup{ \bold\tiny {Solo on form (AABC)} } |
+
+	r2. ^\markup { \musicglyph #"scripts.coda" } |
+	r2. |
+	c''2.\fermata |
+}
+{% endif %}

@@ -1,0 +1,219 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Geraldine"
+style = "Jazz"
+composer = "Russell Ferrante"
+piece = "Rubato / Med. Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4aa38e64-599e-48ac-9a31-aa5c2fd9dfa9"
+location = "New_Real_2:115"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the New Real Book Vol. 2 scan: real_books_archive.gi/newreal2.pdf, PDF pages 127-128, printed pages 115-116.
+	- form: repeated 8-bar A (Rubato, 4/4, with 1st/2nd endings), 4-bar Instr interlude (Med. Latin, 3/2, Ebm), repeated 17-bar B (3/2), 24-bar C (3/2), and 4-bar repeated D vamp & fade (3/2).
+	TODO:
+	- proofread every note, rhythm, chord, key change, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 1-8: check low ledger-line notes and inner-bar chord placements in the Rubato section.
+	- C bars 17-18: check parenthesized sample fill notes against the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		aes4:maj7/c bes4:13 aes4 ees4/g |
+		f2:m9 ees4:5.9/g aes8:maj7.11+ f8:m/aes |
+		des4:maj7/f c4:5.9/f g4:7/f e8:m/e c8/e |
+		fis4:sus4/ees f4:sus4/ees f8:7.5+/ees f8:7/ees d8:m7/d bes8/d | \myEndLine
+		aes4:maj7/c d4:5.11/c ees4:maj7/g bes4:5.9/d |
+		c4:maj7/e aes4:maj7/c b4:m9 a4:5.9/cis |
+		d4:aug b8:m/d e8:m7 f2:maj7/a |
+	} \alternative {
+		{
+			ees4:maj7/g ees4:maj7.5+/g aes2/bes | \myEndLineVoltaNotLast
+		}
+		{
+			ees4:maj7/g ees4:maj7.5+/g aes2/bes | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	ees1.:m |
+	s1. |
+	s1. |
+	s1. | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		aes1.:m11 |
+		s1. |
+		ees1.:m9 | \myEndLine
+		s1. |
+		aes1.:m11 |
+		s1. | \myEndLine
+		ees1.:m9 |
+		s1. |
+		aes1.:m11 | \myEndLine
+		bes1.:13.9-/aes |
+		fis1.:m9.7+ |
+		b1.:13.11+ | \myEndLine
+		ees1.:m9 |
+		s1. |
+		s1. |
+		s1. |
+		s1. | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	aes2:maj7/c ees2/g aes2:5.9 |
+	f2:m11 bes2/d ees2 |
+	aes1.:m11 | \myEndLine
+	bes1.:13.9-/aes |
+	des2:maj7/f c2:5.9/f g2:7/f |
+	fis2:sus4/ees f2:sus4/ees f2:7.5+/ees | \myEndLine
+	bes1.:m11 |
+	aes4.:maj7/c d4.:5.11/c ees4.:maj7/g bes4.:5.9/d |
+	c2:maj7/e aes2:maj7/c b2:m9 | \myEndLine
+	b2.:m9 a2.:5.9/cis |
+	d2:aug b4:m/d e4:m7 f2:maj7.5-/a |
+	f1:maj7/a ees2:maj7/g | \myEndLine
+	ees2:maj7/g ees2:maj7.5+/g aes2/bes |
+	aes2:maj7/c ees2/g aes2:5.9 |
+	f2:m11 bes2/d ees2 | \myEndLine
+	aes1.:m11 |
+	bes1.:13.9-/aes |
+	fis1.:m9.7+ | \myEndLine
+	b1.:13.11+ |
+	ees1.:m9 |
+	s1. | \myEndLine
+	s1. |
+	s1. |
+	s1. | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		aes1.:m11 |
+		s1. |
+		ees1.:m9 |
+		s1. | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Rubato" 4 = 56
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		ees'8 f'8 g'8 f'8 bes8 aes8 g4 |
+		c'8 bes8 aes8 bes8 c'8 ees'8 des'8 c'8 |
+		bes8 aes8 g8 bes8 c'8 b8 a8 g8 |
+		r8 ees'8 des'8 c'8 bes8 aes8 g8 bes8 |
+		r8 bes8 b8 cis'8 d'8 ees'8 f'8 g'8 |
+		f'8 e'8 gis8 a8 b8 c'8 d'8 e'8 |
+		f'8 e'8 fis8 g8 a8 b8 c'8 d'8 |
+	} \alternative {
+		{
+			e'8 fis'8 g'8 a'8 d'8 e'8 f'8 g'8 |
+		}
+		{
+			e'8 fis'8 g'8 a'8 d'8 c'8 bes8 a8\fermata |
+		}
+	}
+
+	\tempo "Med. Latin" 2 = 91
+	\time 3/2
+	\key ees \minor
+	r1 r2 |
+	r1 r2 |
+	r1 r2 |
+	r2 ges4 aes8 bes8 ~ bes4 ges'4 |
+
+	\repeat volta 2 {
+		f'1. ~ |
+		f'1. ~ |
+		f'2 ges4 aes8 bes8 ~ bes4 ges'4 ~ |
+		ges'1. ~ |
+		ges'2 r4 ges4 aes8 bes8 ~ bes4 |
+		f'1. ~ |
+		f'1. ~ |
+		f'1. ~ |
+		f'2 r4 ges4 aes8 bes8 ~ bes4 |
+		ges'1. ~ |
+		ges'2 r4 ges4 aes8 bes8 ~ bes4 |
+		f'1. ~ |
+		f'1. ~ |
+		f'1. ~ |
+		f'1. ~ |
+		f'2 r4 r8 ges'8 ~ ges'4 f'4 |
+		ees'1. |
+	}
+
+	\key c \major
+	ees'4. f'8 ees'4 bes4 c'4 bes4 ~ |
+	bes4 c'4 bes4 ees'4 f'4 g'8 bes'8 ~ |
+	bes'1. ~ |
+	bes'1. |
+	bes'2. r4 r8 bes8 ees'4 |
+	f'4. ees'8 des'4 c'4 bes4 aes4 |
+	f'1. ~ |
+	f'1. |
+	r8 ees'8 f'4 g'4 a'4 f'4 g'4 |
+	e'4 g'4 aes'4 c''4 bes'4 a'4 |
+	a'2. r8 gis'8 a'4 b'4 |
+	cis''4 d''4 e''4 d''4 c''4 b'4 |
+	a'2. r8 g'8 a'4 bes'4 |
+	g'4 a'4 b'4 c''4 d''4 bes'4 |
+	ees'4. f'8 ees'4 bes4 c'4 bes4 ~ |
+	bes4 c'4 bes4 ees'4 f'4 g'8 bes'8 ~ |
+	bes'4 r4 r1 |
+	r2 r4 r8 c''8 bes'4 aes'4 |
+	gis'2. r4 r8 fis'8 gis'4 |
+	r8 eis'8 fis'4 gis'4 r8 ees'8 f'4 ges'4 |
+	f'1. ~ |
+	f'1. |
+	r1 r2 |
+	r2 ges'4 aes'8 bes'8 ~ bes'4 ges''4 |
+
+	\key ees \minor
+	\repeat volta 2 {
+		f''1. ~ |
+		f''1. ~ |
+		f''2 ges'4 aes'8 bes'8 ~ bes'4 ges''4 ~ |
+		ges''1. |
+	}
+}
+{% endif %}

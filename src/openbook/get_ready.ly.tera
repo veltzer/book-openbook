@@ -1,0 +1,149 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Get Ready"
+style = "Jazz"
+composer = "Smokey Robinson"
+piece = "Medium Motown Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cf20f7fe-4de9-48ca-900f-068b85326ece"
+location = "New_Real_3:129"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from The New Real Book Vol. 3: real_books_archive.gi/newreal3.pdf, PDF pages 139-140, printed pages 129-130.
+	- form as printed: 8-bar Intro (4 bars N.C. bass/low horns riff in bass clef + 4 bars strings cue over D / D G F), 8-bar A (segno at start), 4-bar B (modulating to F major), 12-bar C (8 bars in F with Coda sign at bar 8, then key change to D major and 4-bar repeated vamp), 8-bar D (Sax solo with D.S. al Coda), and 4-bar repeated End (Coda, vamp & fade).
+	TODO:
+	- proofread every note, rhythm, chord, key change, segno/coda, and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 1-4: bass clef riff notes (C natural vs D on beat 3.5) should be verified against the recording.
+	- A bar 7, B bars 1-4, and Coda: verify background vocal cues and exact syncopations against the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	d1 | d2 g4 f4 | d1 | d2 g4 f4 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	d1 | d2 g4 f4 | d1 | d2 g4 f4 | \myEndLine
+	d1 | d2 g4 f4 | d1 | d2 g4 f4 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1 | d2 g4 f4 | d1 | d2 g4 f4 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f1 | bes1 | g1:m7 | c1:7 | \myEndLine
+	f1 | bes1 | g1:m7 | c1:7 | \myEndLine
+	\repeat volta 2 {
+		d1 | d2 g4 f4 | d1 | d2 g4 f4 | \myEndLine
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	d1 | d2 g4 f4 | d1 | d2 g4 f4 | \myEndLine
+	g4 a2. | s1 | g4 a4 g4 bes4 | a4 g2. | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		d1 | d2 g4 f4 | d1 | d2 g4 f4 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Motown Rock" 4 = 132
+	\time 4/4
+	\key d \major
+	\clef bass
+
+	d8_"N.C." d8 c8 d8 ~ d8 c4 d8 |
+	d8 d8 c8 d8 ~ d8 c4 d8 |
+	d8 d8 c8 d8 ~ d8 c4 d8 |
+	d8 d8 c8 d8 ~ d8 c4 d8 |
+	\clef treble
+	r1 |
+	r8 d'16 e'16 g'8-> a'8 r8 a'4.-> ~ |
+	a'1 |
+	r8 d'16 e'16 g'8-> a'8 r8 a'4.-> |
+
+	\key c \major
+	f'8^\segno d'8 f'8 f'8 d'4 c'8 d'8 ~ |
+	d'4 f'8 g'8 ~ g'8 f'8 d'8 c'8 |
+	d'4 cis'4 r2 |
+	r2 r8 f'8 d'8 f'8 |
+	f'4 d'2 c'8 d'8 ~ |
+	d'8 f'8 g'8 g'8 ~ g'8 f'8 d'8 c'8 |
+	f'8 d'8 c'4 r2 |
+	r2 r4 r8 c'8 |
+
+	f'8 d'8 c'4 r2 |
+	r4 r8 c'8 f'8 d'8 c'4 |
+	d'8 c'8 f'8 d'8 ~ d'8 c'8 r8 c'8 |
+	f'8 d'8 c'4 r4 r8 c'8 |
+
+	\key f \major
+	r8 a'8 bes'8 c''8 d''8 c''8 a'8 bes'8 |
+	c''8 a'8 g'8 f'8 ~ f'8 d'8 f'8 g'8 |
+	a'8 f'8 r8 f'8 g'8 f'8 r8 f'8 |
+	g'8 f'8 f'8 g'8 ~ g'8 f'8 d'8 c'8 |
+	r8 a'8 bes'8 c''8 d''8 c''8 a'8 bes'8 |
+	c''8 a'8 g'8 f'8 ~ f'8 d'8 f'8 g'8 |
+	a'8 f'8 r8 f'8 g'8 f'8 r8 f'8 |
+	g'8 f'8 f'8 g'8 f'8 d'8 c'8 d'8^\coda |
+	\key d \major
+	\repeat volta 2 {
+		d''1 ~ |
+		d''4 r8 d''8 c''8 a'8 g'8 a'8 ~ |
+		a'4. r8 r2 |
+		r2 r4 r8 d'8 |
+	}
+
+	r4 f'8 d'8 ~ d'8 c'8 r4 |
+	r1 |
+	r1 |
+	r1 |
+	g'4 a'8 r8 r8 d'16 e'16 g'16 a'16 b'16 cis''16 |
+	r1 |
+	g'4 a'4 g'4 bes'4 |
+	r8 d''8 a'4_\markup{ \bold\tiny {D.S. al Coda} } g'4 r4 |
+
+	\repeat volta 2 {
+		d''1^\coda ~ |
+		d''4 r8 d''8 c''8 a'8 g'8 a'8 ~ |
+		a'4. r8 r2 |
+		r1 |
+	}
+}
+{% endif %}

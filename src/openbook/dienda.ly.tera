@@ -1,0 +1,128 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Dienda"
+style = "Jazz"
+composer = "Kenny Kirkland"
+piece = "Medium-Slow Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "14712293-219c-4dcf-a6f9-1ce25fe8d4e0"
+location = "New_Real_3:104"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 114, printed page 104.
+	- form as printed: 5-bar Intro, 17-bar A (segno at start), 17-bar B (coda sign at bar 13; D.S. al Coda after solos on AB), and 5-bar Coda (4-bar repeated vamp, then final fermata bar on cue).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 6 and B bar 6: the wavy glissando/shake following Eb4 (ees'4) is omitted.
+	- A bar 1 and B bar 1: parenthesized solo chords (G13sus, Fmi9) are omitted; main head chords are used.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	g4.:m7.11.5^ f4.:5.9/a | ges2.:maj7.5- | g4.:m7.11.5^ f4.:5.9/a | f2.:/des | s2. | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f2.:/g | f4.:/des bes4.:m/des | d2.:m9 | g2.:13.11+ | ges2.:maj9.11+ | \myEndLine
+	f2.:m11 | c2.:5.9/e | f2.:/ees | d2.:m11 | bes2.:maj7/d | a2.:sus4.9 | \myEndLine
+	f4.:m9/bes bes4.:/ges | s2. | f4.:m9 f4.:m9/ees | d2.:m7.5- | e4.:7.9+/c c4.:6 | c2.:7.5+.9+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f2.:m5.9 | des2.:6.9.11+ | d2.:m9 | d2.:m9/c | ges4.:/bes bes4.:m | \myEndLine
+	f2.:m/aes | g4.:m7.11.5^ ges4.:maj7.5- | s2. | bes2.:maj7.5+/a | bes2.:maj7.11+/d | c2.:/aes | \myEndLine
+	des2.:maj7 | g4.:m7.11.5^ f4.:5.9/a | ges2.:maj7.5- | g4.:m7.11.5^ f4.:5.9/a | f2.:/des | s2. | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		g4.:m7.11.5^ f4.:5.9/a | ges2.:maj7.5- | g4.:m7.11.5^ f4.:5.9/a | f2.:/des | \myEndLine
+	}
+	f2.:/des | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium-Slow Jazz Waltz" 4 = 96
+	\time 3/4
+	\key c \major
+
+	d'4. f'4. |
+	f'2. |
+	d'4. f'4. |
+	f'2. ~ |
+	f'2. |
+
+	r4^\segno r8 c'8 ~ \tuplet 3/2 { c'8 f'8 g'8 } |
+	f'2 ~ \tuplet 3/2 { f'8 g'8 a'8 } |
+	g'2 ~ \tuplet 3/2 { g'8 f'8 e'8 } |
+	f'2. |
+	c''2 \tuplet 3/2 { c''8 bes'8 aes'8 } |
+	bes'4 g'4 ees'4 |
+	c'2. ~ |
+	c'4 r4 \tuplet 3/2 { r8 f'8 g'8 } |
+	g'2 ~ \tuplet 3/2 { g'8 f'8 e'8 } |
+	f'4 d'2 |
+	r8 e'4. ~ \tuplet 3/2 { e'8 f'8 e'8 } |
+	f'4. e'4. ~ |
+	e'2 r4 |
+	c'4. f'4. |
+	\tuplet 4/3 { f'4 g'4 aes'4 bes'4 } |
+	g'2 r8 c'8 |
+	aes'2.\fermata |
+
+	r4 r8 c'8 ~ \tuplet 3/2 { c'8 f'8 g'8 } |
+	f'2 ~ \tuplet 3/2 { f'8 g'8 a'8 } |
+	g'2 ~ \tuplet 3/2 { g'8 f'8 e'8 } |
+	f'2 r8 f'8 |
+	c''2 ~ \tuplet 3/2 { c''8 bes'8 aes'8 } |
+	bes'4 g'4 ees'4 |
+	c'2. ~ |
+	c'4 r4 \tuplet 3/2 { r8 f'8 g'8 } |
+	a'4 c''4 d''4 |
+	d''2 ~ \tuplet 3/2 { d''8 c''8 bes'8 } |
+	g'4 c''4 c''4 |
+	c''2 \tuplet 3/2 { r8 aes'8 ges'8 } |
+	d'4.^\coda f'4. |
+	f'2. |
+	d'4. f'4. |
+	f'2. ~ |
+	f'2. |
+
+	\repeat volta 2 {
+		d'4.^\coda f'4. |
+		f'2. |
+		d'4. f'4. |
+		f'2. ~ |
+	}
+	f'2.\fermata |
+}
+{% endif %}

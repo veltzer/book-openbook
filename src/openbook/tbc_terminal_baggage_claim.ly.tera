@@ -1,0 +1,272 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "T.B.C. (Terminal Baggage Claim)"
+style = "Jazz"
+composer = "Chick Corea"
+piece = "Med. Straight 1/8's"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "638ac061-afd0-4511-8344-43a70d41e0b3"
+location = "New_Real_2:361"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 373-374, printed pages 361-362.
+	- form: 4-bar repeated Intro (pn. only), 4-bar repeated A (8x's, segno at start), 12-bar B, 16-bar C (with Coda sign at bar 16), 4-bar repeated D (1st-3rd and 4th endings), 16-bar repeated E ("Play melody at E twice, solo indef. on E, then play letter E once & continue"), 4-bar F7sus piano fill + 4-bar repeated G9sus piano fill ("On cue, D.S. al Coda"), and 4-bar repeated Coda ("Vamp, fill & fade").
+	- piano chord voicings in Intro, A, B, and C are transcribed using their top melody notes; bass cue staff and sample bass fills at C are omitted.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, ending, and coda against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro, A, B, C: verify top notes of harmonized piano voicings.
+	- B bar 11 & C bar 8: C/D Emi7 F6/9 Gmi11 four-chord turnaround is simplified to beat positions in ChordsReal; verify exact eighth-note placements.
+	- C bar 13: A/B Db6/9(add#11) Dbma7/Eb rhythmic hits are simplified to quarter-note positions in ChordsReal.
+	- E bar 16: lower-voice 15ma b. cue is omitted; top voice written as e''4. r8 f''4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		aes2.:m7 |
+		des2.:maj7/aes |
+		aes2.:m7 |
+		aes2.:maj7 | \myEndLineVoltaLast
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		aes2.:m7 |
+		des2.:maj7/aes |
+		aes2.:m7 |
+		aes2.:maj7 | \myEndLineVoltaLast
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes2./g |
+	c2./g |
+	bes2./g |
+	c2./g | \myEndLine
+	bes2./g |
+	c2./g |
+	bes2./g |
+	e2.:m11 | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	c8/d e8:m7 f4:6.9 g4:m11 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g2.:m11 |
+	s2. |
+	s2. |
+	c8/d e8:m7 f4 s4 | \myEndLine
+	ees2.:maj7/g |
+	s2. |
+	s2. |
+	c8/d e8:m7 f4:6.9 g4:m11 | \myEndLine
+	g2.:m11 |
+	s2. |
+	s2. |
+	g2./a | \myEndLine
+	a4/b des4:6.9.11+ des4:maj7/ees |
+	e2.:maj7.11+ |
+	s2. |
+	g2./a | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		f2.:maj7/a |
+		e2.:m7/a |
+	} \alternative {
+		{
+			d2.:m7/a |
+			e2.:m7/a | \myEndLineVoltaNotLast
+		}
+		{
+			f2./a |
+			g2./b | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	\repeat volta 2 {
+		c2. |
+		bes2./c |
+		c2. |
+		f2./c | \myEndLine
+		c2. |
+		bes2./c |
+		aes2./c |
+		bes2./c | \myEndLine
+		c2. |
+		bes2./c |
+		c2. |
+		f2. | \myEndLine
+		d2. |
+		ees2. |
+		e2. |
+		f2 f4:7sus4 | \myEndLineVoltaLast
+	}
+	f2.:7sus4 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	\repeat volta 2 {
+		g2.:9sus4 |
+		s2. |
+		s2. |
+		s2. | \myEndLineVoltaLast
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		f2.:maj7/a |
+		e2.:m7/a |
+		d2.:m7/a |
+		e2.:m7/a | \myEndLineVoltaLast
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Straight 1/8's" 4 = 160
+	\time 3/4
+	\key c \major
+
+	% Intro
+	\repeat volta 2 {
+		bes'2.^\markup { \italic "pn. only" } |
+		c''2. |
+		bes'2. |
+		g'2. |
+	}
+
+	% A
+	\repeat volta 2 {
+		bes'2.^\segno^\markup { \italic "add drums; 8x's" } |
+		c''2. |
+		bes'2. |
+		g'2. |
+	}
+
+	% B
+	d''2. |
+	e''2. |
+	d''2. |
+	c''2. |
+	d''2. |
+	e''2. |
+	d''2 r8 e'8 ~ |
+	e'2. ~ |
+	e'2. ~ |
+	e'2. ~ |
+	e'2. |
+	e'8 g'8 r8 c''4 bes'8 ~ |
+
+	% C
+	bes'2. ~ |
+	bes'2. ~ |
+	bes'2. |
+	e'8 g'8 r8 c'4 bes8 ~ |
+	bes2. ~ |
+	bes2. ~ |
+	bes2. |
+	e'8 g'8 r8 c''4 bes'8 ~ |
+	bes'2. ~ |
+	bes'2. ~ |
+	bes'2. |
+	d'2. |
+	e'8 g'4 aes'4 bes'8 ~ |
+	bes'2. ~ |
+	bes'2. |
+	d'2.^\coda |
+
+	% D
+	\repeat volta 2 {
+		c'2^\markup { \italic "bass fills" } e'8 g'8 ~ |
+		g'2. |
+	} \alternative {
+		{
+			b2 d'8 e'8 ~ |
+			e'2. |
+		}
+		{
+			c''2.^\markup { \italic "end bs. fills" } |
+			d''2. |
+		}
+	}
+
+	% E
+	\repeat volta 2 {
+		g'8 e''4 e''8 ~ e''8 d''8 ~ |
+		d''4. r4 g'8 ~ |
+		g'4 g'4 g'8 a'8 ~ |
+		a'8 c''8 ~ c''2 |
+		g'8 e''4 e''8 ~ e''8 d''8 ~ |
+		d''4. r4 c'8 ~ |
+		c'8 bes8 c'8 ees'8 ~ ees'8 d'8 ~ |
+		d'4. r4. |
+		g'8 e''4 e''8 ~ e''8 d''8 ~ |
+		d''4. r8 r8 g'8 ~ |
+		g'4 g'4 g'8 a'8 ~ |
+		a'8 c''8 ~ c''2 |
+		fis'8 a'4 d''8 ~ d''8 c''8 ~ |
+		c''8 bes'8 ~ bes'4 r4 |
+		b'8 \acciaccatura ees''8 e''8 ~ e''8 d''8 b'8 e''8 ~ |
+		e''4. r8 f''4 |
+	}
+	\improvisationOn
+	b'4^\markup { \italic "piano fill" } b' b' |
+	b'4 b' b' |
+	b'4 b' b' |
+	b'4 b' b' |
+	\repeat volta 2 {
+		b'4^\markup { \italic "On cue - piano fill" } b' b' |
+		b'4 b' b' |
+		b'4 b' b' |
+		b'4 b' b'^\markup { \italic "D.S. al Coda" } |
+	}
+	\improvisationOff
+
+	% Coda
+	\repeat volta 2 {
+		c'2^\coda e'8 g'8 ~ |
+		g'2. |
+		b2 d'8 e'8 ~ |
+		e'2.^\markup { \italic "Vamp, fill & fade" } |
+	}
+}
+{% endif %}

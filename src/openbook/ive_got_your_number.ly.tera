@@ -1,0 +1,121 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I've Got Your Number"
+style = "Jazz"
+composer = "Cy Coleman"
+poet = "Carolyn Leigh"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "db1e741b-4790-4ef9-9a32-1ac15114478a"
+location = "New_Real_2:169"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 181-182, printed pages 169-170.
+	- form as printed: A (16 bars), B (16 bars), C (10 bars, including turnaround bar).
+	- no metronome mark is printed; tempo is an editorial Medium Swing suggestion.
+	- primary chord changes are used; parenthesized alternate changes in the scan (A bar 15: F#m7 B9sus; B bar 12: Ab7; B bar 13: Dbmaj7; B bar 15: Fm7; B bar 16: Bb7) are omitted.
+	TODO:
+	- proofread every note, rhythm, and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify whether lyrics should be added in a future LyricsReal part.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2:7 d2:m7 | g2:7 d2:m7 | g2:7 d2:m7 | g1:7 | \myEndLine
+	c2:7 g2:m7 | c2:7 g2:m7 | c2:7 g2:m7 | c2:7 bes2:7 | \myEndLine
+	aes1:7 | des1:maj7 | bes2:m7 ees2:9sus4 | aes1:6 | \myEndLine
+	e1:7 | a1:maj7 | d1:9.11+ | bes2:m7.11 ees2:9 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g2:7 d2:m7 | g2:7 d2:m7 | g2:7 d2:m7 | g1:7 | \myEndLine
+	c2:7 g2:m7 | c2:7 g2:m7 | c2:7 g2:m7 | c2:7 bes2:7 | \myEndLine
+	aes1:7 | des1:maj7 | bes2:m7 ees2:9sus4 | c2:m7 f2:7 | \myEndLine
+	bes2:m7 ees2:9sus4 | aes1:6 | bes2:m7 ees2:9sus4 | ees2:m7.11 aes2:9 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g2:7 d2:m7 | g2:7 d2:m7 | g2:7 d2:m7 | g2:7 d2:m7 | \myEndLine
+	g2:7 d2:m7 | g2:7 d2:m7 | g2:7 d2:m7 | g1:7 | \myEndLine
+	c1:6 | d2:m7 g2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r8 e'4. d'4 g'4 |
+	d'4. e'8 ~ e'4 d'4 |
+	r8 e'4. d'4 g'4 |
+	d'4. e'8 ~ e'4 d'4 |
+	r8 a'4. g'4 c''4 |
+	g'4. a'8 ~ a'4 bes'4 |
+	r8 a'4. g'4 c''4 |
+	g'1 |
+	r8 aes'4. g'4 bes'4 |
+	aes'4. f'8 ~ f'2 |
+	f'4. ees'8 ~ ees'4 f'4 |
+	ees'4. c'8 ~ c'2 |
+	r8 fis'4. e'4 g'4 |
+	fis'4. e'8 ~ e'2 |
+	r8 fis'4. e'4 fis'4 |
+	ees'2 f'2 |
+
+	r8 e'4. d'4 g'4 |
+	d'4. e'8 ~ e'4 d'4 |
+	r8 e'4. d'4 g'4 |
+	d'4. e'8 ~ e'4 d'4 |
+	r8 a'4. g'4 c''4 |
+	g'4. a'8 ~ a'4 bes'4 |
+	r8 a'4. g'4 c''4 |
+	g'1 |
+	r8 aes'4. g'4 bes'4 |
+	aes'4. f'8 ~ f'2 |
+	f'4. ees'8 ~ ees'4 f'4 |
+	ees'4. c'8 ~ c'2 |
+	r8 ees'4. f'4 g'4 |
+	ees'4. c'8 ~ c'2 |
+	r8 ees'4. f'4 g'4 |
+	ees'2 ges'2 |
+
+	r8 e'4. d'4 g'4 |
+	d'4. e'8 ~ e'4 d'4 |
+	r8 e'4. d'4 g'4 |
+	d'4. e'8 ~ e'4 g'4 |
+	r8 e'4. d'4 g'4 |
+	d'4. e'8 ~ e'4 d'4 |
+	r8 e'4. d'4 g'4 |
+	d'4. e'8 ~ e'4 a'4 |
+	g'1 |
+	r1 |
+}
+{% endif %}

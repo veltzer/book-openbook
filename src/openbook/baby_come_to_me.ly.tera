@@ -1,0 +1,197 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Baby, Come To Me"
+style = "Jazz"
+composer = "Rod Temperton"
+piece = "Medium Pop Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "6cfa924f-f3ac-42d3-9f0d-62637659d8e3"
+location = "New_Real_3:33"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from New Real Book Vol. 3: real_books_archive.gi/newreal3.pdf, PDF pages 43-44, printed pages 33-34.
+	- form as printed: 7-bar Intro (3-bar synth cue + 4-bar guitar cue), repeated AB (12-bar A in G major, 7-bar B in Eb major with 2-bar 1st ending and 3-bar 2nd ending), 9-bar C, and 8-bar D (vamp and fade).
+	- Second verse lyrics printed at the bottom of page 34 are omitted (doLyrics = false).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 4-7: guitar cue voicing simplified to top voice (C5/D5).
+	- A bars 1-2, 5-6: verify exact 16th-note syncopation on "time," / "mind," / "chance," / "mance, don't let it".
+	- B 1st ending bar 2: string cue omitted, melody rest kept.
+	- C bar 3 (Bb9sus): verify exact 16th-note pitches on "to ev-'ry eve-ning when you're".
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	a1:m7 |
+	d2:m7 e2:m7 |
+	s1 |
+	a4.:m7 d8/a s2 | \myEndLine
+	a4.:m7 d8/a s2 |
+	a4.:m7 d8/a s2 |
+	a4.:m7 d8/a s2 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		a4.:m7 d8/a s2 |
+		a4.:m7 d8/a s2 |
+		f4./g g8 s2 |
+		f4./g g8 s4 e4:7.9+.5+ | \myEndLine
+		a4.:m7 d8/a s2 |
+		a4.:m7 d8/a s2 |
+		f4./g g8 s2 |
+		f4./g g8 s4 a4:m7 | \myEndLine
+		bes1:maj7 |
+		a1:m7 |
+		aes1:maj7 |
+		f2/g g2 | \myEndLine
+		\endPart
+
+
+		\myMark "B"
+		\startPart
+		c1:m7 |
+		f2:m7 aes4/bes f4:m7 |
+		g1:m7 |
+		ees2:maj7 g2:7.9- | \myEndLine
+		c1:m7 |
+		f2:m7 aes4/bes f4:m7 |
+		g1:m7 |
+	} \alternative {
+		{
+			d2:m7 g2:7.9- |
+			c1:m7 | \myEndLineVoltaNotLast
+		}
+		{
+			d2:m7 g2:7.9- |
+			c1:9sus4 |
+			c1:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	aes1:maj7 |
+	c1:m7 |
+	bes1:9sus4 |
+	ees1:maj7 | \myEndLine
+	bes1:m7 |
+	f1:m7 |
+	aes1:maj7 |
+	f1/g |
+	g1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		c1:m7 |
+		f2:m7 aes4/bes f4:m7 |
+		g1:m7 |
+		ees2:maj7 g2:7.9- | \myEndLine
+		c1:m7 |
+		f2:m7 aes4/bes f4:m7 |
+		g1:m7 |
+		d2:m7 g2:7.9- | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Pop Ballad" 4 = 90
+	\time 4/4
+	\key c \major
+
+	c''4 b'8 a'16 g'16 ~ g'4. a'16 b'16 |
+	c''8 c''8 c''8 c''8 d''8 c''8 b'4 ~ |
+	b'8 g'8 e'2. |
+	c''4. d''8 ~ d''2 |
+	c''8 d''8 c''8 d''8 ~ d''2 |
+	c''4. d''8 ~ d''2 |
+	c''8 d''8 c''8 d''8 ~ d''2 |
+
+	\key g \major
+	\repeat volta 2 {
+		e'8 e'8 e'8 e'16 g'16 ~ g'8 b8 d'8 e'8 |
+		e'8 e'8 e'8 e'16 g'16 ~ g'8 e'8 e'8 d'16 d'16 ~ |
+		d'2. r4 |
+		r1 |
+		e'8 e'8 e'8 e'16 g'16 ~ g'8 b8 d'8 e'8 |
+		e'8 e'8 e'8 e'16 g'16 ~ g'8 e'8 e'16 d'8. |
+		d'2. r4 |
+		r2 r4 e'8 e'8 |
+		f'8 f'8 f'8 f'8 ~ f'8 d'8 d'8 d'16 e'16 |
+		c'2 r8 ees'8 ees'8 d'8 |
+		ees'8 ees'8 ees'8 ees'8 ~ ees'8 c'8 c'8 c'16 d'16 |
+		d'2 r4 g'8 f'8 |
+
+		\key ees \major
+		ees'4 c'8 c'8 ~ c'4 r8 g16 bes16 |
+		c'8 c'8 c'8 c'16 ees'16 ~ ees'8 c'8 bes8 c'8 |
+		bes4. c'8 ~ c'4 r8 g16 bes16 |
+		d'8 d'8 d'8 d'8 d'8 c'8 b8 d'8 |
+		c'8 c'8 c'16 g16 ~ g8 ~ g8 r8 g8 bes8 |
+		c'8 c'8 c'8 c'16 ees'16 ~ ees'8 c'8 bes8 c'8 |
+		bes4. c'8 ~ c'4 r8 g16 bes16 |
+	} \alternative {
+		{
+			d'8 d'8 d'8 d'8 d'8 c'8 b8 g8 |
+			c'2. r4 |
+		}
+		{
+			d'8 d'8 d'8 d'8 d'8 c'8 b8 g8 |
+			c'1 ~ |
+			c'2 r4 g'4 |
+		}
+	}
+
+	f'2 \tuplet 3/2 { g'4 aes'4 f'4 } |
+	g'2 r4 r8 g16 bes16 |
+	c'4. d'16 ees'16 f'16 g'16 aes'16 g'16 f'16 ees'16 d'16 c'16 |
+	ees'4 d'4 ees'2 |
+	f'2 \tuplet 3/2 { g'4 aes'4 f'4 } |
+	f'2 r4 r8 g16 bes16 |
+	c'8 c'8 c'8 c'16 ees'16 ~ ees'8 c'8 bes8 c'8 |
+	c'1 ~ |
+	c'4 r4 r4 g'8 f'8 |
+
+	\repeat volta 2 {
+		ees'4 c'8 c'8 ~ c'4 r8 g16 bes16 |
+		c'8 c'8 c'8 c'16 ees'16 ~ ees'8 c'8 bes8 c'8 |
+		bes4. c'8 ~ c'4 r8 g16 bes16 |
+		d'8 d'8 d'8 d'8 d'8 c'8 b8 d'8 |
+		c'8 c'8 c'16 g16 ~ g8 ~ g8 r8 g8 bes8 |
+		c'8 c'8 c'8 c'16 ees'16 ~ ees'8 c'8 bes8 c'8 |
+		bes4. c'8 ~ c'4 r8 g16 bes16 |
+		d'8 d'8 d'8 d'8 d'8 c'8 b8 g8_\markup { "vamp and fade" } |
+	}
+}
+{% endif %}

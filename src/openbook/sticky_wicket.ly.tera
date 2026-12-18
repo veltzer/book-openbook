@@ -1,0 +1,170 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Sticky Wicket"
+style = "Jazz"
+composer = "Al Jarreau, Jay Graydon, Greg Phillinganes"
+piece = "Med. Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5ba8a64a-545c-4b6b-aa06-10e600321d1a"
+location = "New_Real_1:341"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol 1: real_books_archive.gi/newreal1.pdf, PDF pages 356-357, printed pages 341-342.
+	- form: 14-bar Intro (6-bar synth intro + 8-bar groove), repeated A (16 bars) + B (4 bars) + C (8 bars, with segno at start and 1st/2nd endings), D (indef. solo vamp on D7), and E (8-bar On Cue section with 2/4 bar 6 and 4/4 break bar 7, "D.S., vamp & fade on letter C (take 2nd ending each time)").
+	- 4/4 at quarter note = 114; key signature of C minor (3 flats).
+	TODO:
+	- proofread every note, rhythm, chord, repeat, segno, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 1-6: only the top voice of the bass-clef synth chords is transcribed in treble clef.
+	- Intro bars 7-14: only the top voice of the synth figures is transcribed.
+	- B bar 1: horn/vocal polyphony is simplified to the vocal melody line.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	aes2:7 g2:7.5+ | ges4:13 f4:7 ges4:13 g4:7.5+ | aes2:7 g2:7.5+ | \myEndLine
+	ges4:13 f4:7 ges4:13 g4:7.5+ | aes2:7 g2:7.5+ | ges2:13 c4:m7 d4:m7 | \myEndLine
+	c1:m7 | s1 | s1 | ees2 f2:7 | \myEndLine
+	c1:m7 | s1 | s1 | ees4 e4 f2:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:m7 | s1 | s1 | ees2 f2:7 | \myEndLine
+		c1:m7 | s1 | s1 | ees4 e4 f2:7 | \myEndLine
+		c1:m7 | s1 | s1 | ees2 f2:7 | \myEndLine
+		c1:m7 | s1 | s1 | ees4 e4 f2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+		d1:7 | s1 | s1 | s1 | \myEndLine
+		aes2:7 g2:7.5+ | ges2:13 c2:m7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+		c1:m7 | s1 | ees2 f2:7 | c1:m7 | \myEndLine
+		s1 | c1:m7 |
+	} \alternative {
+		{
+			r2 c2:m7 | \myEndLineVoltaNotLast
+		}
+		{
+			ees4 e4 f2:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	d1:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	aes2:7 g2:7.5+ | ges4:13 f4:7 ges8:13 g8:7.5+ s4 | aes2:7 g2:7.5+ | \myEndLine
+	ges4:13 f4:7 ges8:13 g8:7.5+ s4 | aes2:7 g2:7.5+ | \time 2/4 ges2:13 | \myEndLine
+	\time 4/4 c1:m7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk" 4 = 114
+	\time 4/4
+	\key c \minor
+
+	r8 f'8-. r8 f'8-. r8 f'8-. r8 f'8-. |
+	r8 f'8-. r8 f'8-. r8 f'16 f'16 r8 f'8-. |
+	r8 f'8-. r8 f'8-. r8 f'8-. r8 f'8-. |
+	r8 f'8-. r8 f'8-. r8 f'16 f'16 r8 f'8-. |
+	r8 f'8-. r8 f'8-. r8 f'8-. r8 f'8-. |
+	r8 f'8-. r8 f'8-. r8 c'8 d'4 |
+
+	r4 r8 g'16 c''16 r4 \times 2/3 { d''8 c''8 bes'8 } |
+	r4 r8 g'16 c''16 r4 r4 |
+	r4 r8 g'16 c''16 r4 r4 |
+	r2 r4 c''4-> |
+	r4 r8 g'16 c''16 r4 \times 2/3 { d''8 c''8 bes'8 } |
+	r4 r8 g'16 c''16 r4 r4 |
+	r4 r8 g'16 c''16 r4 r4 |
+	r4 c''8 d''8 ees''4 c''4-> |
+
+	\repeat volta 2 {
+		ees''16 d''16 c''8 r4 r8. c''16 bes'8 c''8 |
+		bes'8 c''8 r4 r8 g'8 bes'8 c''8 ~ |
+		c''2 ~ c''8 g'8 bes'8 c''8 ~ |
+		c''4 r4 r2 |
+		ees''16 d''16 c''8 r4 r8. c''16 bes'8 c''8 |
+		bes'8 c''8 r4 r8 bes'8 bes'8 c''8 |
+		bes'8 c''8 r4 r8 bes'8 bes'8 c''8 ~ |
+		c''2. r8 c''8 |
+		ees''16 d''16 c''8 r4 r8 c''16 bes'16 c''8 bes'16 c''16 ~ |
+		c''8 c''16 bes'16 c''8 bes'8 ~ bes'8 g'8 bes'8 c''8 ~ |
+		c''2 ~ c''8 g'8 bes'8 c''8 ~ |
+		c''4 r4 r2 |
+		ees''4 c''8 bes'8 ~ bes'4 r8 c''16 bes'16 |
+		c''8 bes'8 c''8 bes'8 c''8 bes'8 c''8 bes'8 |
+		c''8 bes'8 r4 r2 |
+		r2 r8 c''8 bes'8 c''8 |
+
+		r4 r8 d''8 ~ d''8 c''8 d''8 c''8 |
+		r4 r8 d''8 ~ d''8 c''8 d''8 c''8 |
+		r4 r8 d''8 ~ d''8 c''8 d''8 c''8 |
+		r4 r8 d''8 ~ d''8 c''8 d''8 c''8 |
+		r8 c''8 c''8 c''8 ~ c''8 bes'8 c''8 des''8 ~ |
+		des''4 c''8 bes'8 c''4 r4 |
+
+		c''16^\segno bes'16 c''8 r4 r8 g'8 bes'8 c''8 ~ |
+		c''2 ~ c''8 g'8 bes'8 c''8 ~ |
+		c''4 r4 r8 c''8 bes'8 c''8 |
+		bes'8 c''8 r4 r8 g'8 bes'8 c''8 ~ |
+		c''2 ~ c''8 g'8 bes'8 c''8 ~ |
+		c''4 r4 r2 |
+	} \alternative {
+		{
+			r8 c''8 bes'8 c''8 r2 |
+		}
+		{
+			ees''4 d''8 c''8 ~ c''4 r4 |
+		}
+	}
+
+	r1 |
+
+	ees''8 d''16 c''16 ~ c''8 b'8 c''2 |
+	ees''8 d''16 c''16 ~ c''8 b'8 c''2 |
+	ees''8 d''16 c''16 ~ c''8 b'8 c''2 |
+	ees''8 d''16 c''16 ~ c''8 b'8 c''2 |
+	r8 c''8 c''8 c''8 ~ c''8 bes'8 c''4 |
+	\time 2/4
+	des''8 c''8 bes'8 b'8 |
+	\time 4/4
+	c''4-. r4 r2 _\markup{ \bold\tiny {D.S., vamp & fade on C} } |
+}
+{% endif %}

@@ -1,0 +1,119 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Close Your Eyes"
+style = "Jazz"
+composer = "Bernice Petkere"
+piece = "Medium"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c72fddc8-5f04-49d6-a02e-3ff83818745f"
+location = "New_Real_3:89"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol 3 page: real_books_archive.gi/newreal3.pdf, PDF page 99, printed page 89.
+	- form as printed: 2-beat pickup into 16-bar A, 8-bar B, and 8-bar C.
+	- tempo is an editorial practice suggestion; lyrics are omitted.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 14: the scan prints a cautionary natural in parentheses on the second triplet quarter (g'4); verify whether ges'4 (as in A bar 6) or g'4 is intended.
+	- A bar 16: the scan prints both Ebmaj9 and parenthesized (Ebmi6) over bar 15-16.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2 s2 |
+
+	\myMark "A"
+	\startPart
+	f1:m7.5- | bes1:7.9- | f1:m7.5- | bes2:7.9- bes2:7.5+.9- | \myEndLine
+	ees2:m6 c2:7.9+ | f2:m7.5- bes2:7.9- | ees1:m6 | s1 | \myEndLine
+	f1:m7.5- | bes1:7.9- | f1:m7.5- | bes2:7.9- bes2:7.5+.9- | \myEndLine
+	ees2:m6 c2:7.9+ | f2:m7.5- bes2:7.9- | ees1:maj9 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:m7 | ees1:7 | bes1:m7 | ees1:7 | \myEndLine
+	aes1:7 | s1 | ces1:7 | bes1:7.9- | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f1:m7.5- | bes1:7.9- | f1:m7.5- | bes2:7.9- bes2:7.5+.9- | \myEndLine
+	ees2:m6 c2:7.9+ | f2:m7.5- bes2:7.5+ | ees1:m6 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium" 4 = 120
+	\time 2/2
+	\key ees \major
+
+	\partial 2 aes'4. g'8 |
+
+	% A
+	f'1 ~ |
+	f'2 bes'4. aes'8 |
+	\times 2/3 { f'4 g'4 aes'4 } \times 2/3 { f'4 g'4 f'4 } |
+	d'2 ges'4. f'8 |
+
+	ees'1 ~ |
+	ees'4 f'4 \times 2/3 { f'4 ges'4 aes'4 } |
+	bes'1 ~ |
+	bes'2 aes'4. g'8 |
+
+	f'1 ~ |
+	f'2 bes'4. aes'8 |
+	\times 2/3 { f'4 g'4 aes'4 } \times 2/3 { f'4 g'4 f'4 } |
+	d'2 ges'4. f'8 |
+
+	ees'1 ~ |
+	ees'4 f'4 \times 2/3 { f'4 g'4 aes'4 } |
+	bes'1 ~ |
+	bes'2 f''4. ees''8 |
+
+	% B
+	des''1 ~ |
+	des''2 c''4. bes'8 |
+	\times 2/3 { des''4 c''4 bes'4 } \times 2/3 { g'4 bes'4 aes'4 } |
+	\times 2/3 { f'4 g'4 f'4 } \times 2/3 { ees'4 f'4 g'4 } |
+
+	\times 2/3 { ges'4 f'4 ees'4 } f'2 ~ |
+	f'2 \times 2/3 { f'4 g'4 aes'4 } |
+	ges'2 f'2 |
+	f'2 aes'4. g'8 |
+
+	% C
+	f'1 ~ |
+	f'2 bes'4. aes'8 |
+	\times 2/3 { f'4 g'4 aes'4 } \times 2/3 { f'4 g'4 f'4 } |
+	d'2 ges'4. f'8 |
+
+	ees'1 |
+	\times 2/3 { f'4 ges'4 aes'4 } bes'4 c''4 |
+	bes'1 |
+	r1 |
+}
+{% endif %}

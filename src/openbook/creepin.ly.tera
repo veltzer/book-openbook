@@ -1,0 +1,185 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Creepin'"
+style = "Jazz"
+composer = "Stevie Wonder"
+piece = "Medium Pop Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "40efda20-fc73-41a3-8235-0ad2497a53bb"
+location = "New_Real_3:91"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol 3 pages: real_books_archive.gi/newreal3.pdf, PDF pages 101-102, printed pages 91-92.
+	- form as printed: 4-bar repeated Intro (1st/2nd endings), repeated 12-bar A (Segno at bar 1, 1st/2nd endings, 2/4 bar at bar 6), 12-bar B (key change to Bb), 12-bar C (key change back to Gb, 2/4 bar at bar 6, Coda sign at bar 8, "D.S. al 2nd ending al Coda"), and 4-bar repeated End/Coda ("Vamp & fade").
+	- synth and bass vamp figures and lyrics are omitted.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 10: the 2nd-time vocal cue ("In my dreams.") is omitted; transcribed as a rest matching the 1st time.
+	- B bar 8: verify the tie/slur on beat 3 (g'8 a'8).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		b1:sus4/ges | bes1:sus4/ges | b1:sus4/ges |
+	} \alternative {
+		{
+			bes1:sus4/ges | \myEndLineVoltaNotLast
+		}
+		{
+			bes2:sus4/f ges2:5.9/bes | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees1:m7 | s1 | ces1:maj7 | s1 | \myEndLine
+		ges2/des ees2:7/g | aes4:m d4:maj7.13 | s1 | des1:m7 | \myEndLine
+		b1:sus4/ges | bes1:sus4/ges | b1:sus4/ges |
+	} \alternative {
+		{
+			bes2:sus4/f ges2:5.9/bes | \myEndLineVoltaNotLast
+		}
+		{
+			bes2:sus4/f f2:7.5+.9- | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes2:maj7 c8:m7 d8:m7 ees4:maj7 | s1 | ees1:m6 | bes1/d | \myEndLine
+	bes2:maj7 c8:m7 d8:m7 ees4:maj7 | s1 | ees1:m6 | bes1/d | \myEndLine
+	f1:m7.11 | bes1:m7 | e1/bes | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	ees1:m7 | s1 | ces1:maj7 | s1 | \myEndLine
+	ges2/des ees2:7/g | aes4:m d4:maj7 | s1 | des1:m7 | \myEndLine
+	b1:sus4/ges | bes1:sus4/ges | b1:sus4/ges | bes2:sus4/f ges2:5.9/bes | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		b1:sus4/ges | bes1:sus4/ges | b1:sus4/ges | bes1:sus4/ges | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Pop Ballad" 4 = 92
+	\time 4/4
+	\key ges \major
+
+	% Intro
+	\repeat volta 2 {
+		r1 | r1 | r1 |
+	} \alternative {
+		{
+			r1 |
+		}
+		{
+			r1 |
+		}
+	}
+
+	% A
+	\repeat volta 2 {
+		r4^\markup { \musicglyph #"scripts.segno" } bes'8 ges'8 ~ ges'8 ees'8 f'8 ges'8 ~ |
+		ges'4 bes'8 aes'8 ~ aes'4 ges'4 |
+		r4 bes'8 ges'8 ~ ges'8 ees'8 f'8 ges'8 ~ |
+		ges'4 aes'8 f'8 ~ f'4 ees'4 |
+
+		ges'8 aes'8 bes'8 des''8 ~ des''4 r8 ees'8 |
+		\time 2/4
+		ges'16 aes'8. bes'8 cis''8 ~ |
+		\time 4/4
+		cis''4. c''8 ~ c''8 b'8 bes'8 a'16 bes'16 |
+		bes'2 ges'8 f'8 ges'8 aes'8 ~ |
+
+		aes'1 |
+		r1 |
+		r1 |
+	} \alternative {
+		{
+			r1 |
+		}
+		{
+			r1 |
+		}
+	}
+
+	% B
+	\key bes \major
+	r8 f'8 g'8 g'8 a'8 bes'8 bes'4 ~ |
+	bes'8 g'16 f'16 ~ f'4 r2 |
+	r8 ees''8 des''8 c''8 bes'8 aes'8 ges'8 f'8 |
+	f'8 g'8 ~ g'4 g'8 f'8 ~ f'8 r8 |
+
+	r8 f'8 g'8 g'8 a'8 bes'8 bes'4 ~ |
+	bes'8 g'16 f'16 ~ f'4 r2 |
+	r8 ees''8 des''8 c''8 bes'8 aes'8 ges'8 f'8 |
+	f'8 g'8 ~ g'4 g'8 a'8 r8 f'8 |
+
+	f'8 g'8 ~ g'4 r8 f'8 f'8 g'8 ~ |
+	g'4 r8 f'8 f'8 g'8 f'8 ees'8 |
+	des''4 c''8 bes'8 ~ bes'8 c''8 des''8 c''8 ~ |
+	c''2 r2 |
+
+	% C
+	\key ges \major
+	r4 bes'8 ges'8 ~ ges'8 ees'8 f'8 ges'8 ~ |
+	ges'4 bes'8 aes'8 ~ aes'4 ges'4 |
+	r4 bes'8 ges'8 ~ ges'8 ees'8 f'8 ges'8 ~ |
+	ges'4 aes'8 f'8 ~ f'4 ees'4 |
+
+	ges'8 aes'8 bes'8 des''8 ~ des''4 r8 ees'8 |
+	\time 2/4
+	ges'16 aes'8. bes'8 cis''8 ~ |
+	\time 4/4
+	cis''4. c''8 ~ c''8 b'8 bes'8 a'16 bes'16 |
+	bes'2 ges'8 f'8 ges'8 aes'8 ~^\markup { \musicglyph #"scripts.coda" } |
+
+	aes'1 |
+	r2 r8 ges'8 f'8 aes'8 ~ |
+	aes'1 |
+	r1_\markup { \bold\tiny {D.S. al 2nd ending al Coda} } |
+
+	% End (Coda)
+	\repeat volta 2 {
+		r1^\markup { \musicglyph #"scripts.coda" } |
+		r2 r8 ges'8 f'8 aes'8 ~ |
+		aes'1 |
+		r2 r4 \times 2/3 { r8 ges'8 f'8 } |
+	}
+}
+{% endif %}

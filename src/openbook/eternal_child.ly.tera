@@ -1,0 +1,181 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Eternal Child"
+style = "Jazz"
+composer = "Chick Corea"
+piece = "Med. Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "10ea4e33-84ae-45c3-9bea-558495e9d1d6"
+location = "New_Real_2:95"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 107-108, printed pages 95-96.
+	- form as printed: repeated AB (A 12 bars with 2/4 at bar 11, B 8 bars; "Solo on AB. After solos, D.C. al Coda"), followed by Coda (marked End: 12 bars with 2/4 at bar 11), C (10 bars), and D (19 bars).
+	- tempo as printed: quarter = 128.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A is printed as a piano grand staff; the top melody voice is extracted throughout.
+	- A bar 2 beat 4: 4 sixteenth notes in top voice read as g'16 f'16 d'16 b16.
+	- A bar 8 / Coda bar 2: read as r8. d'16 g'8. g'16 e'8. f'16 g'16 f'16 g'8 (16th-note subdivisions in A bar 8 are slightly crowded in the grand staff).
+	- D bars 17-19: printed as a grand staff ritardando tag; top voice transcribed in VoiceReal and bass-note chord changes (G/Ab, E, F#, G, A, Bb, C, Dm(maj7)) in ChordsReal.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d2:m bes2/d |
+		d4:m7 bes4:maj7 a2:9sus4 |
+		a4:7 a4:7/g d2:m/f |
+		d2:m/f a2:7/e | \myEndLine
+		bes4/d f4:maj7/c e2:7/b |
+		s1 |
+		g4:m/bes a4:7 bes2:7/aes |
+		g2:m7 gis2:dim7 | \myEndLine
+		f2:maj7/a bes2:m |
+		g2:7/b bes2:m/des |
+		g2:7/d |
+		a2:7/g ees2:7/g | \myEndLine
+
+		\myMark "B"
+		d2:m/f a2:7/e |
+		c2:m/ees g2/d |
+		g2:m/d a2:7/cis |
+		f2:m7+/c g2/b | \myEndLine
+		g1:m/bes |
+		a1:7 |
+		d1:m |
+		bes1:m/d | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	g4:m/bes a4:7 bes2:7/aes |
+	g2:m7 gis2:dim7 |
+	f2:maj7/a bes2:m |
+	g2:7/b bes2:m/des | \myEndLine
+	g2:7/d |
+	bes2:m ees2:7/g | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d2:m/f a2:7/e |
+	c2:m/ees g2/d |
+	g2:m/d a2:7/cis |
+	f2:m7+/c g2/b | \myEndLine
+	g1:m/bes |
+	a1:7 |
+	g1:m7 |
+	gis2:dim7 b2:dim7 | \myEndLine
+	g1:m/bes |
+	a1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	d1:m | s1 | bes1:maj7/d | s1 | \myEndLine
+	d1:m | s1 | c1:maj7/d | s1 | \myEndLine
+	d1:m | s1 | bes1:maj7/d | s1 | \myEndLine
+	d1:m | s1 | aes2:maj7.5+ a2/bes | s1 | \myEndLine
+	g4/aes e4 fis8 g8 a4 | bes2 c2 | d1:m7+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Latin" 4 = 128
+	\time 4/4
+	\key d \minor
+
+	\repeat volta 2 {
+		\times 2/3 { r8 a'8 gis'8 } \times 2/3 { a'8 a'8 g'8 ~ } g'8 fis'16 g'16 ~ g'8 g'16 a'16 |
+		g'8 f'16 g'16 ~ g'8 a'16 bes'16 ~ bes'8 gis'16 a'16 g'16 f'16 d'16 b16 |
+		cis'4. ees'8 d'4 a8. g'16 ~ |
+		g'8. fis'16 ~ \times 2/3 { fis'8 g'8 a'8 } g'8. fis'16 ~ fis'8 g'16 f'16 ~ |
+		f'8. e'16 ~ \times 2/3 { e'8 f'8 g'8 } f'8. dis'16 ~ dis'8 e'16 d'16 ~ |
+		d'2. \times 2/3 { g'8 a'8 fis'8 } |
+		g'2 g'8 \times 2/3 { g'16 a'16 g'16 } f'4 |
+		r8. d'16 g'8. g'16 e'8. f'16 g'16 f'16 g'8 |
+		f'16 d'16 f'8 ~ f'8 g'16 a'16 ~ a'8 ees'16 ees'16 ~ ees'16 f'16 g'16 a'16 |
+		g'8 d'16 g'16 ~ g'8. f'16 e'8. g'16 bes'16 c''16 des''8 |
+		\time 2/4
+		\times 4/5 { e'8 g'8 a'8 b'8 c''8 } |
+		\time 4/4
+		b'2 bes'2 |
+
+		\times 2/3 { r8 a'8 a'8 } gis'8 a'16 a'16 ~ a'8 a'8 bes'8 a'8 |
+		g'8. a'16 ~ a'8 gis'16 a'16 ~ \times 2/3 { a'8 gis'8 a'8 } g'8 d'8 |
+		f'8. g'16 ~ \times 2/3 { g'8 fis'8 g'8 } a'8 a'16 a'16 ~ a'8 bes'16 a'16 ~ |
+		\times 2/3 { a'4 aes'4 g'4 } f'4 e'4 ~ |
+		e'8 f'16 fis'16 ~ fis'8 g'16 g'16 ~ g'8 a'16 a'16 ~ \times 2/3 { a'8 bes'8 a'8 } |
+		g'8 g'16 fis'16 ~ fis'8 g'16 a'16 ~ a'8. g'16 ~ g'8 a'16 bes'16 |
+		d'1 |
+		d'4 d'4 d'4 d'4 |
+	}
+
+	g'2 g'8 \times 2/3 { g'16 a'16 g'16 } f'4 |
+	r8. d'16 g'8. g'16 e'8. f'16 g'16 f'16 g'8 |
+	f'16 d'16 f'8 ~ f'8 g'16 a'16 ~ a'8 ees'16 ees'16 ~ ees'16 f'16 g'16 a'16 |
+	g'8 d'16 g'16 ~ g'8. f'16 e'8. g'16 bes'16 c''16 des''8 |
+	\time 2/4
+	\times 4/5 { e'8 g'8 a'8 b'8 c''8 } |
+	\time 4/4
+	des''4 ~ \times 2/3 { des''8 c''8 des''8 } bes'2 |
+
+	\times 2/3 { r8 a'8 a'8 } \times 2/3 { gis'8 a'8 a'8 ~ } \times 2/3 { a'8 r8 a'8 } \times 2/3 { r8 bes'8 a'8 } |
+	g'16 a'16 g'8 ~ g'8 a'16 g'16 ~ g'8. d'16 ~ d'8 d'8 |
+	\times 2/3 { r8 g'8 g'8 } fis'16 g'16 r16 a'16 ~ a'8. bes'16 ~ \times 2/3 { bes'8 a'8 bes'8 } |
+	\times 2/3 { a'4 aes'4 g'4 } \times 2/3 { f'4 g'4 e'4 } |
+	r8. d'16 \times 2/3 { r8 fis'8 g'8 } g'8 a'16 a'16 ~ a'8 bes'16 c''16 |
+	c''16 a'16 r8 \times 2/3 { r8 fis'8 g'8 } a'8. e'16 ~ e'8 d'16 c'16 ~ |
+	c'4 \times 2/3 { r4 d'8 } \times 2/3 { fis'8 g'8 a'8 } f'8. g'16 ~ |
+	g'8 a'16 a'16 ~ a'8. c''16 ~ c''8. bes'16 ~ bes'8. a'16 |
+	r8. d'16 \times 2/3 { r8 fis'8 g'8 } g'8 a'16 a'16 ~ a'8 bes'16 c''16 ~ |
+	c''16 a'16 r8 \times 2/3 { r8 fis'8 g'8 } a'8 e'8 ~ e'8 a'16 bes'16 |
+
+	a'2 \times 2/3 { g'8 a'8 g'8 } f'4 ~ |
+	f'2 r4 r8 d''8 |
+	d''4. d''8 ~ d''2 ~ |
+	d''1 ~ |
+	d''1 |
+	r4 r8 c''8 f''4. e''16 d''16 |
+	cis''4. d''8 ~ d''2 ~ |
+	d''1 ~ |
+	d''1 |
+	r4 r8 a'8 f''4. e''16 d''16 |
+	d''4. d''8 ~ d''2 ~ |
+	d''1 ~ |
+	d''1 |
+	r2 d''4. d''16 d''16 |
+	c''4. d''8 ~ d''4 a'8 a'8 |
+	a'1 ~ _\markup{ \italic {rit.} } |
+	a'4. a'8 ~ a'2 |
+	b'2 c''2 |
+	cis''1\fermata |
+}
+{% endif %}

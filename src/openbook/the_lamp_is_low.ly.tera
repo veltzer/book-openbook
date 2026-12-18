@@ -1,0 +1,136 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Lamp Is Low"
+style = "Jazz"
+composer = "Peter De Rose, Bert Shefter"
+piece = "Ballad or Medium (or Latin)"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3a5e6faf-a79e-4f8c-bd97-2e3f49fd3088"
+location = "New_Real_3:202"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 212, printed page 202.
+	- subtitle as printed: "(Based on Maurice Ravel's \"Pavane\")"; lyricist printed as Mitchell Parish.
+	- form as printed: 16-bar A, 8-bar B, 10-bar C (34 bars total).
+	- parenthesized alternate chords printed on the scan: A bars 1-4 (D13sus), A bar 7 (G6), A bars 9-12 (D13sus), B bars 7-8 (Cm7 F7 Bbm7 Eb7), C bars 1-4 (D13sus), C bar 7 (Ebmaj7), C bar 10 (Bm7 E7).
+	TODO:
+	- proofread every note, rhythm, chord, and tie against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bar 4: no natural sign is printed before the quarter-note F (reads F# from key signature, though F natural may be intended over G9).
+	- C bar 10: turnaround chords (Bm7 E7) are printed in parentheses; written here as b2:m7 e2:7.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a1:m9 |
+	s1 |
+	d1:13sus4 |
+	d1:7 | \myEndLine
+	g1:6.9 |
+	c1:9 |
+	b1:m7 |
+	e1:7 | \myEndLine
+	a1:m9 |
+	s1 |
+	d1:13sus4 |
+	d1:7 | \myEndLine
+	g1:6.9 |
+	c1:9 |
+	g1:6.9 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:m7 |
+	s1 |
+	g1:7sus4 |
+	g1:9 | \myEndLine
+	c1:maj7 |
+	s1 |
+	f1:7 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a1:m9 |
+	s1 |
+	d1:13sus4 |
+	c1:7 | \myEndLine
+	b1:m7 |
+	e1:7 |
+	a1:m7.5- |
+	d1:7.9- | \myEndLine
+	g1:6 |
+	b2:m7 e2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Ballad or Medium" 4 = 100
+	\time 2/2
+	\key g \major
+
+	b'1 ~ |
+	b'2 a'4 g'4 |
+	b'2 a'2 |
+	g'2 fis'2 |
+	e'1 ~ |
+	e'4 fis'4 g'4 e'4 |
+	d'1 ~ |
+	d'2 r2 |
+	b'1 ~ |
+	b'4 a'4 g'4 fis'4 |
+	b'2 a'2 |
+	g'2 fis'2 |
+	e'1 ~ |
+	e'4 fis'4 g'4 a'4 |
+	g'1 ~ |
+	g'2 r2 |
+
+	c''1 ~ |
+	c''4 b'4 a'4 g'4 |
+	b'2 a'2 |
+	g'2. fis'4 |
+	e'2 c''2 ~ |
+	c''4 b'4 a'4 g'4 |
+	bes'1 ~ |
+	bes'2 r2 |
+
+	b'1 ~ |
+	b'4 a'4 g'4 fis'4 |
+	b'2 a'2 |
+	g'2 fis'2 |
+	g'1 |
+	r4 e'4 fis'4 g'4 |
+	a'2 bes'2 |
+	r4 a'4 g'4 fis'4 |
+	g'1 ~ |
+	g'1 |
+}
+{% endif %}

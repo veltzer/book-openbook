@@ -1,0 +1,153 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "When All Is Said and Done"
+style = "Jazz"
+composer = "Billy Childs"
+piece = "Med. Funk Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "88720b40-ef14-40cd-a6ed-27b7b66b638b"
+location = "New_Real_2:413"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 page: real_books_archive.gi/newreal2.pdf, PDF pages 425-426, printed pages 413-414.
+	- form as printed: 8-bar Intro (sample piano comping in bass clef, switching to treble clef), 13-bar A, 7-bar B (with segno at bar 1), 6-bar C, repeated 3-bar Till cue section (with Fine at bar 2), and 1-bar On cue ending (D.S. al fine).
+	TODO:
+	- proofread every note, rhythm, chord, repeat, segno/fine, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 2 and 6: in the scan, the barlines appear after 3 beats (2 beats of DbMA7(#11) + 1 beat of Dmaj7(#11) / Fmaj7(#11)); written as 4/4 bars here.
+	- Intro bars 7-8: verify exact rhythm and ties of the treble-clef pickup into A.
+	- A bar 1: scan prints r8 a'4 before the 16th-triplet figure; adjusted to r8 a'8. to fit 4/4 (compare C bar 1).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	des1:maj7.11+ |
+	des2:maj7.11+ d2:maj7.11+ |
+	des1:maj7.11+ |
+	s1 | \myEndLine
+	des1:maj7.11+ |
+	des2:maj7.11+ f4:maj7.11+ e4:m11.5- |
+	a1:7.9+.5+ |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes2:maj7/d bes2:m7+/des |
+	aes2:maj7/c ees2:9/b |
+	bes2:maj9.5+ a2:13.9- |
+	aes2:m6.9.7+ des2:7/g | \myEndLine
+	ges2:maj7.11+ f2:7.9+ |
+	bes2:m11 g4:m11.5- c4:7.9+.5+ |
+	f1:maj9.5+ |
+	e2:m11.5- ees2:7/a | \myEndLine
+	aes2:maj7.13 g2:13sus |
+	ges2:maj7.11+ f2:13sus |
+	ees2:m9.11+.7+ d2:7.9+.5+ |
+	des2:13.11+ b2:13.11+ | \myEndLine
+	c1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f2:m9 bes2:/c |
+	f2:m9 bes8:/c d8:m7 e4:m11 |
+	s2. fis4:m11 |
+	g2:m9 c2:/d | \myEndLine
+	g2:m9 bes8:maj7.11+ e4.:7.9+ |
+	a1:13sus |
+	ees1:7/a | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes2:maj7/d bes2:m7+/des |
+	aes2:maj7/c ees2:9/b |
+	bes2:maj9.5+ a2:13.9- |
+	aes2:m6.9.7+ ges2:m6.9.7+ | \myEndLine
+	des2:maj7.11+ d2:maj7.11+ |
+	des1:maj7.11+ | \myEndLine
+	\repeat volta 2 {
+		s1 |
+		s2 f4:maj7.11+ e4:m11.5- |
+		a1:7.9+.5+ |
+	}
+	des1:maj7.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk Ballad" 4 = 58
+	\time 4/4
+	\key c \major
+	\clef bass
+
+	<g c'>8 f8 <g c'>8 <g c'>8 f8 <g c'>8 f8 ees8 |
+	<g c'>8 f8 <g c'>8 <g c'>8 f16 <gis cis'>8. ~ <gis cis'>4 |
+	<g c'>8 f8 <g c'>8 <g c'>8 f8 <g c'>8 f8 ees8 |
+	<g c'>8 f8 <g c'>8 <g c'>8 f8 <g c'>8 <g c'>8 f8 |
+	<g c'>8 f8 <g c'>8 <g c'>8 f8 <g c'>8 f8 ees8 |
+	<g c'>8 f8 <g c'>8 <g c'>8 r16 \clef treble <a' c'' f''>8. g'4 |
+	b'2 ~ b'8. bes'16 ~ bes'4 |
+	r2 c''8 d'8 a'16 b'16 r8 |
+
+	r8 a'8. r16 \times 2/3 { d'16 e'16 g'16 } a'8 c''8 \times 2/3 { d''8 c''8 a'8 } |
+	g'8 c''4. bes'8 c''8 \times 2/3 { d''8 aes'8 g'8 } |
+	f'4. ees'8 f'8 g'8 f'8 e'8 |
+	ees'8 f'4 \times 2/3 { ees'16 des'16 c'16 } b2 |
+	r4 r16 \times 2/3 { bes16 des'16 ees'16 } f'16 aes'8 bes'8 \times 2/3 { aes'8 ges'8 f'8 } |
+	bes'4. aes'8 f'8 g'8 f'8 ees'8 |
+	a'1 |
+	g'4 \times 2/3 { g'8 f'8 ees'8 } d'2 |
+	r4 r16 \times 2/3 { c'16 d'16 e'16 } f'16 g'8 a'8 \times 2/3 { b'8 a'8 g'8 } |
+	a'8 b'4. a'8 b'8 \times 2/3 { c''8 bes'8 g'8 } |
+	a'4 ~ a'8. ges'16 g'8 a'8 g'8 e'8 |
+	ees'4 ~ \times 2/3 { ees'8 des'8 c'8 } bes4. a16 b16 |
+	e'1 |
+
+	c'4.^\segno ees'16 d'16 ~ d'2 |
+	r4 r8. g16 ees'16 f'8. g'16 a'8. ~ |
+	a'1 |
+	d'4. f'16 e'16 ~ e'2 |
+	r4 r8. a16 f'8 e'16 g'16 a'16 g'8. ~ |
+	g'1 ~ |
+	g'1 |
+
+	r4 r16 \times 2/3 { c'16 d'16 e'16 } g'16 a'8 c''8 \times 2/3 { d''8 c''8 a'8 } |
+	g'8 c''4. bes'8 c''8 \times 2/3 { d''8 aes'8 g'8 } |
+	f'4. ees'8 f'8 g'8 f'8 e'8 |
+	ees'8 f'4 \times 2/3 { ees'16 des'16 c'16 } b4. a16 b16 |
+	c'1 ~ |
+	c'1 |
+	\repeat volta 2 {
+		r1 |
+		r4 r8. f'16 g'4\fermata _\markup{ \bold\tiny {Fine} } b'4 ~ |
+		b'8. bes'16 ~ bes'8 c''8 d'8 a'16 b'16 r4 |
+	}
+	r1 _\markup{ \bold\tiny {D.S. al fine} } |
+}
+{% endif %}

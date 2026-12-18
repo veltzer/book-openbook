@@ -1,0 +1,276 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Ode to the Doo Da Day"
+style = "Jazz"
+composer = "Jim Beard"
+piece = "Med. Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "608e07c8-9dad-4c7d-ae3c-29aeff3a19cb"
+location = "New_Real_2:269"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 281-282, printed pages 269-270.
+	- form as printed: 8-bar Intro, repeated 8-bar A (Segno at bar 1, Coda sign at bar 7 on repeat), 8-bar B (D.S. al Coda, repeat before taking Coda), 1-bar Coda pickup into 8-bar C, repeated 11-bar D (Piano solo with 1./3. and 2./4. endings), 8-bar E, repeated 9-bar F (Tenor solo with Till cue / On cue endings), and 8-bar G (labeled End; D.S., vamp & fade on B).
+	- tempo marked "Med. Funk", quarter = 112.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, segno/coda, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bar 1-2: arpeggiated guitar chord with fermata is represented by its top melody pitch (d''1\fermata~ | d''1).
+	- A bar 3: verify pitches b8 bes8 d'8.
+	- C bar 1: verify b'16 des''16 vs a'16 bes'16 on beat 4.
+	- E bar 1 and bar 3: verify f'8 f''8~ f''16 ees''8. and c''8. ees''16 d''2. against the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 |
+	g1:m7.11 |
+	c1:m7.11/g |
+	c1:m7.11/g | \myEndLine
+	g1:m7.11 |
+	g1:m7.11 |
+	c1:m7.11/g |
+	c2:m7.11/g fis2:7.9+/d | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1:m7.11 |
+		s1 |
+		c1:m7.11/g |
+		s1 | \myEndLine
+		g1:m7.11 |
+		s1 |
+		c1:m7.11/g |
+		s2 fis2:7.9+/d | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:7.9+ |
+	g1:7.9+ |
+	fis1:7.9+/g |
+	fis1:7.9+/g | \myEndLine
+	g1:7.9+ |
+	g1:7.9+ |
+	aes1:7.9+/g |
+	aes2:7.9+/g fis2:7.9+/d | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c2:m7.11 fis2:7.9+/c |
+	e1:dim7 |
+	des1:maj9 |
+	aes1:m6.9 | \myEndLine
+	ces2 des2 |
+	d2:dim7 b2:dim7 |
+	aes1:maj9.11+ |
+	fis1:m6.9 |
+	s2. d4:7.9+.5+ | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		g1:m7.11 |
+		ges1:9^7/bes |
+		ees1:m11 |
+		g1:m7.11 | \myEndLine
+		aes1:13.11+.9- |
+		des1:maj9 |
+		g1:m7.11 |
+	} \alternative {
+		{
+			a1:13 |
+			d1:maj9 |
+			g1:m7.11 |
+			s2 fis2:7.9+/d | \myEndLineVoltaNotLast
+		}
+		{
+			b1:13 |
+			e1:maj9 |
+			aes1:m7.11 |
+			g2:7.9+/ees fis2:7.9+/d | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "E"
+	\startPart
+	bes1:maj7/d |
+	des1:m7+ |
+	ces1:maj7/ees |
+	s1 | \myEndLine
+	des1:13 |
+	g1:9.11+ |
+	a1:maj9 |
+	aes2:13 d2:/cis | \myEndLine
+	\endPart
+
+	\myMark "F"
+	\startPart
+	\repeat volta 2 {
+		ees1:maj9 |
+		ees1:m9 |
+		bes1:dim7.7+ |
+		fis1:m11 | \myEndLine
+		ees1:maj9 |
+		ees1:m9 |
+		bes2:dim7.7+ bes2:maj9 |
+	} \alternative {
+		{
+			bes1:maj9 |
+			c2:m7 bes2:/d | \myEndLineVoltaNotLast
+		}
+		{
+			bes1:maj9 |
+			ees2 d2:m | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	g1:7.9+ |
+	g1:7.9+ |
+	fis1:7.9+/g |
+	fis1:7.9+/g | \myEndLine
+	g1:7.9+ |
+	g1:7.9+ |
+	aes1:7.9+/g |
+	aes2:7.9+/g fis2:7.9+/d | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk" 4 = 112
+	\time 4/4
+	\key bes \major
+
+	d''1\fermata ~ |
+	d''1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+
+	\repeat volta 2 {
+		r4^\segno d'4-. r8 fis8 g8 c'8 |
+		r1 |
+		r8 g'8 r4 r8 b8 bes8 d'8 |
+		r4 r8 g'8 r8 g'8 a'8 b'8 |
+		r4 d''2. ~ |
+		d''2 r4 r8 bes'8 |
+		r8 c''8 d''2.^\coda ~ |
+		d''8 ees''8 r4 cis''8.. d''32 g'8 a'8 |
+	}
+
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 _\markup { \bold\tiny {D.S. al Coda} } |
+
+	d''8^\coda ees''8 r4 cis''8.. d''32 g'8 a'8 |
+	g'2.. b'16 des''16 |
+	ees''2.. bes'16 aes'16 |
+	f'8. ges'16 f'2. ~ |
+	f'1 ~ |
+	f'2. \tuplet 3/2 { f'8 g'8 aes'8 } |
+	bes'2. ~ \tuplet 3/2 { bes'8 g'8 f'8 } |
+	cis''1 ~ |
+	cis''4. cis''8 d''2 |
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	} \alternative {
+		{
+			r1 |
+			r1 |
+			r1 |
+			r1 |
+		}
+		{
+			r1 |
+			r1 |
+			r1 |
+			r1 |
+		}
+	}
+
+	f'2 ~ f'8 f''8 ~ f''16 ees''8. |
+	ees''2.. c''8 |
+	c''8. ees''16 d''2. ~ |
+	d''1 |
+	c''2. ~ \tuplet 3/2 { c''8 des''8 c''8 } |
+	cis''8. e''16 d''2 \tuplet 3/2 { d''8 c''8 g'8 } |
+	b'2 a'8 fis'8 ~ fis'16 e'8. |
+	c''2 bes'2 |
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	} \alternative {
+		{
+			r1 |
+			r1 _\markup { \bold\tiny {Vamp & solo till cue} } |
+		}
+		{
+			r1 |
+			r1 |
+		}
+	}
+
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 _\markup { \bold\tiny {D.S., vamp & fade on B} } |
+}
+{% endif %}

@@ -1,0 +1,137 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Loxodrome"
+style = "Jazz"
+composer = "Eddie Gomez"
+piece = "Bright Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7791018e-cf12-45ce-8d56-7e75fb89c36b"
+location = "New_Real_2:194"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol 2 page: real_books_archive.gi/newreal2.pdf, PDF page 206, printed page 194 ("As played by Steps Ahead").
+	- form as printed: 35-bar A section (head, with two 7-bar fill rests and Fine at the end), followed by repeated 35-bar B section (Solos, "After solos, D.C. al fine").
+	- footnote on scan: "Intro on record is one chorus played rubato (bass plays fills). Bass plays one note per change on head (except for 8-bar fill sections, where bass walks). Bass walks for solos."
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 19 beat 4: small cue note (looks like d'' tied into Gmaj7(b5) in bar 20) is omitted from the main melody voice.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:m7 | e1:7.5+ | e1:/f | b1:/g | \myEndLine
+	b1:/c | c1:maj7 | bes1:7sus4.9- | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | bes1:3.5.9/d | e1:maj7.5- | \myEndLine
+	b1:3.5.9/dis | fis2..:7.5+.9+/d b8:/g | b1:/g | g1:maj7.5- | \myEndLine
+	c1:m7 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	a1:m7.5- | c2:m7 f2:7.5+ | b1:m7 | c2:m7 f4.:7.5+ bes8:m7+ | \myEndLine
+	bes2:m7+ bes4.:m7 g8:/aes | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		g1:m7 | e1:7.5+ | f1:maj7 | b1:/g | \myEndLine
+		c1:maj7 | s1 | bes1:7sus4.9- | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | d1:m7 | e1:maj7.5- | \myEndLine
+		b1:3.5.9/dis | fis1:7.5+.9+/d | g1:maj7 | s1 | \myEndLine
+		c1:m7 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+		a1:m7.5- | c2:m7 f2:7.5+ | b1:m7 | c2:m7 f2:7.5+ | \myEndLine
+		bes2..:m7 g8:/aes | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright Swing" 4 = 248
+	\time 4/4
+	\key c \major
+
+	% Section A
+	bes'2 \times 2/3 { a'4 f'4 b'4 } |
+	e''2 fis'4. d''8 ~ |
+	d''2 r4 r8 c''8 |
+	fis'2 \times 2/3 { r4 f'4 g'4 } |
+
+	g'1 ~ |
+	g'2 r4 r8 bes'8 ~ |
+	bes'2 r2 |
+	r1 |
+
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+
+	r1 |
+	r1 |
+	bes'2 ~ bes'8 a'8 g'8 fis'8 ~ |
+	fis'4. cis''8 ~ cis''2 |
+
+	b'2 r4 fis'8 g'8 ~ |
+	g'2. g'8 fis'8 ~ |
+	fis'1 ~ |
+	fis'2 r4 r8 f'8 ~ |
+
+	f'4 r4 r2 |
+	r1 |
+	r1 |
+	r1 |
+
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+
+	ees'2. c'8 d'8 |
+	f'4 ees'4 ees'4 c'8 e'8 ~ |
+	e'2. c'8 d'8 |
+	f'4 ees'4 ees'4 c'8 d'8 ~ |
+
+	d'2. c'8 d'8 ~ |
+	d'1 ~ |
+	d'1 _\markup{ \bold\tiny {Fine} } |
+
+	% Section B (Solos)
+	\repeat volta 2 {
+		r1^\markup { Solos } | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 _\markup{ \bold\tiny {After solos, D.C. al fine} } |
+	}
+}
+{% endif %}

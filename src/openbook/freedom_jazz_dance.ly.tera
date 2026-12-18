@@ -1,0 +1,105 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Freedom Jazz Dance"
+style = "Jazz"
+composer = "Eddie Harris"
+piece = "Med. Funk/Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "873e02c9-fc04-4984-856f-6c0bb4410255"
+location = "New_Real_2:110"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the New Real Book Vol. 2 scan: real_books_archive.gi/newreal2.pdf, PDF page 122, printed page 110.
+	- form: 2-eighth pickup into repeated 16-bar A (coda sign at bar 16, D.C. al Coda after solos), and 1-bar Coda.
+	- no tempo is printed on the page; 4 = 100 is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, and coda against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 9-11: check accidentals on fast fourth-based eighth-note lines (especially bar 9 beat 4 e''/g'' and bar 10 beat 4 aes'/des').
+	- bar 12: optional parenthesized high des''' accent on beat 4 is omitted from the single-voice melody.
+	- bars 13-16: check optional parenthesized horn hits against the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		s1 |
+		s2 bes2:7 |
+		s1 |
+		s1 | \myEndLine
+		s1 |
+		s2 bes2:7 |
+		s1 |
+		s1 | \myEndLine
+		s1 |
+		s1 |
+		s1 |
+		s2. bes4:7.9+ | \myEndLine
+		s1 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	bes1:7.9+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk/Rock" 4 = 100
+	\time 4/4
+	\key bes \major
+
+	\partial 4 f'8 bes'8 |
+
+	\repeat volta 2 {
+		f''8 bes'8 g''8 c''8 f''8 bes'8 d''8 g'8 |
+		ees''8 bes'8 des''8 aes'8 r2 |
+		r1 |
+		r1 |
+		r8 f''8 bes'8 ees''8 aes'8 des''8 aes'8 bes'8 |
+		des''8 aes'8 g'8 c'8 r2 |
+		r1 |
+		r2 r4 r8 f'8 |
+		aes'8 f'8 bes'8 f''8 cis''8 gis'8 e''8 g''8 |
+		d''8 g'8 c''8 f'8 bes'8 des''8 aes'8 des'8 |
+		c'8 f'8 bes'8 f'8 g'8 des''8 ees''8 f''8 |
+		\times 2/3 { g''8 f''8 des''8 } bes'8 aes'8 bes'4-. r4 |
+		r2 bes'8 bes'8 r4 |
+		bes'4. r8 r2 |
+		r1 |
+		bes'4.^\coda r8 r4 f'8 bes'8 |
+	}
+
+	bes'4.^\coda r8 r2 |
+}
+{% endif %}

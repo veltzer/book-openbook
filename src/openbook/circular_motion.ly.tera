@@ -1,0 +1,121 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Circular Motion"
+style = "Jazz"
+composer = "Phil Markowitz"
+piece = "Med. Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "871f7227-802d-41da-8ac0-b21d11275e10"
+location = "New_Real_3:81"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol 3 pages: real_books_archive.gi/newreal3.pdf, PDF pages 91-92, printed pages 81-82.
+	- form as printed: repeated 18-bar A (with Coda sign at bar 18), repeated 18-bar Solos B ("After solos, D.C. al Coda"), and 3-bar End/Coda.
+	- parenthesized chords in A bars 4, 5, 7 are included; N.C. bars (A bars 1-3, 16, and Coda bar 1) are left without chord symbols.
+	- piano/bass inner voices are omitted; top voice is transcribed as the melody.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 12: verify the inner dyad pitches and whether beat 4 is c''8 or ces''8 (natural sign printed).
+	- A bar 17: verify the final two sixteenth notes (read as g'16 f'16).
+	- Coda bar 2-3: verify the slur and top pitches (read as a''4 bes''4 c'''2 | d'''1).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		s1 | s1 | s1 | ges1:maj7.11+ | \myEndLine
+		f1:maj7.11+ | s1 | ges1:maj7.11+ | s1 | \myEndLine
+		b1:m11 | s2. s8 d8:m11 | s1 | \myEndLine
+		f2.:m9 s8 aes8:m9 | s1 | g1:maj7.11+ | \myEndLine
+		ges1:maj7.5- | s1 | bes1:maj7.6 | fis1:5/e | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		g1:m9.5- | s1 | s1 | ges1:maj9.11+ | \myEndLine
+		f1:maj9.11+ | s1 | ges1:maj9.11+ | s1 | \myEndLine
+		b1:m9 | s1 | d1:m9 | f1:m9 | \myEndLine
+		aes1:m9 | g1:maj9.11+ | ges1:maj9.11+ | s1 | \myEndLine
+		bes1:maj9 | e1:m9.5- | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	s1 | s2. des4:maj7.5+.5-/c | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Swing" 4 = 202
+	\time 4/4
+	\key c \major
+
+	% A
+	\repeat volta 2 {
+		d''4 ees''4 f''4 g''4 |
+		d''4 ees''8 f''8 ~ f''2 |
+		r8 d''8 ees''4 f''4 g''4 |
+		a'4 bes'4 des''4 a'4 |
+
+		c''4. g'8 ~ g'2 |
+		r8 g'4. a'4 b'4 |
+		c''4. g'8 ~ g'2 |
+		r2 \times 2/3 { f'4 aes'4 c''4 } |
+
+		cis''8 e''8 ~ e''2. |
+		r8 cis''4. \times 2/3 { cis''8 e''8 d''8 } b'8 g'8 ~ |
+		g'2. g'4 |
+
+		g'4 aes'8. bes'16 des''4 c''8 bes'8 ~ |
+		bes'4. bes'8 ~ bes'4. aes'8 |
+		fis'4 g'4 b'4 ais'8 b'8 ~ |
+
+		b'1 |
+		g'8 ges'8 r8 ees'8 d'4 des'8 c'8 ~ |
+		c'2. r8 g'16 f'16 |
+		gis'4. a'8 b'4 bes'4^\markup { \musicglyph #"scripts.coda" } |
+	}
+
+	% B (Solos)
+	\repeat volta 2 {
+		r1^\markup { Solos } | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1_\markup { \bold\tiny {After solos, D.C. al Coda} } |
+	}
+
+	% End (Coda)
+	d''4^\markup { \musicglyph #"scripts.coda" } ees''4 f''4 g''4 |
+	a''4 bes''4 c'''2 ( |
+	d'''1\fermata ) |
+}
+{% endif %}

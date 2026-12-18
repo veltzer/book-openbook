@@ -1,0 +1,238 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Pyramid"
+style = "Jazz"
+composer = "Horace Silver"
+piece = "Med. Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0620c3e0-b515-4c8a-b603-3ec56be7dd01"
+location = "New_Real_3:299"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 pages: real_books_archive.gi/newreal3.pdf, PDF pages 309-310, printed pages 299-300.
+	- form as printed: 11-bar Intro (stop time / Eb pedal), repeated 16-bar A (Segno at start, Coda sign at bar 12, 4-bar 1st and 2nd/3rd endings), 8-bar B (Rumba; D.S. al 3rd ending al fine, skip B), Solos on C (repeated 12+4 bars with 4-bar 2nd/3rd ending, Swing) and D (8 bars, Rumba), after solos D.C. al Coda (no repeats), and 8-bar Coda (End).
+	- harmonized horn/piano lines are reduced to the top melody voice; solo sections C and D use rests for the melody.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, segno/coda, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bar 1 beat 3: verify A#4 vs B4 accidental.
+	- A bar 2 beat 2: verify Cb5 vs C5 natural on first note of triplet.
+	- A 2nd/3rd ending bar 4: optional cue pickup "(omit on D.S.)" omitted.
+	- B bar 1 and 5: verify pitches of the 16th-note triplet ornament.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\once \override Score.RehearsalMark.self-alignment-X = #LEFT
+	aes4.:m7.5- des8:7.9+ ~ des4:7.9+ ges4:maj7 |
+	s1 |
+	f2:m7.5- bes2:7.9+.5+ |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		e1:/bes |
+		s1 |
+		ees1:dim7.9 |
+		s1 | \myEndLine
+		e1:/bes |
+		s1 |
+		aes1:m7 |
+		s1 | \myEndLine
+		aes4.:m7 g4.:m7 fis4:m7 |
+		f2:m7.5- e2:/bes |
+		ees2:m bes2/d |
+		c1:m7.5- | \myEndLine
+	} \alternative {
+		{
+			c2:m7.5- f2:7.9-.5+ |
+			s1 |
+			f2.:m7.5- e4:/bes |
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			c2:m7.5- f2:7.9-.5+ |
+			f1:m7.5-/bes |
+			ees1:m7+.9 |
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f2:m7.5- bes2 |
+	ees1:m6 |
+	f2:m7.5- bes2 |
+	ees1:m6 | \myEndLine
+	f2:m7.5- bes2 |
+	ees4:m ees4:m/ges c2:m7.5- |
+	fis4:m7 b4:7 f2:m7.5- |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		f1:m7.5- |
+		bes1:7.9+.5+ |
+		ees1:m7+ |
+		aes1:9 | \myEndLine
+		f1:m7.5- |
+		bes1:7.9+.5+ |
+		aes1:m7 |
+		s1 | \myEndLine
+		f1:m7.5- |
+		bes1:7.9+.5+ |
+		ees1:m7+ |
+		aes1:9 | \myEndLine
+	} \alternative {
+		{
+			c1:m7.5- |
+			f1:7 |
+			f1:m7.5- |
+			bes1:7.9+.5+ | \myEndLineVoltaNotLast
+		}
+		{
+			c2:m7.5- f2:7 |
+			f2:m7.5- bes2:7.9+.5+ |
+			ees1:m6.9 |
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	f2:m7.5- bes2 |
+	ees1:m7+ |
+	f2:m7.5- bes2 |
+	ees1:m7+ | \myEndLine
+	f2:m7.5- bes2 |
+	ees4:m ees4:m/ges c2:m7.5- |
+	fis4:m7 b4:7 f2:m7.5- |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	c2:m7.5- f2:7.9-.5+ |
+	f1:m7.5-/bes |
+	ees2:m7 aes2:7 |
+	des2:m7 ges2:7 | \myEndLine
+	ces2:maj7 e2:13.11+ |
+	ees1:dim7.9 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Swing" 4 = 159
+	\time 4/4
+	\key ees \minor
+
+	r8 f''8 \times 2/3 { ees''8 d''8 c''8 } ais'4 aes'8 bes'8 ~ |
+	bes'1 |
+	r8 des''8 \times 2/3 { ces''8 bes'8 aes'8 } ges'4 g'8 ges'8 ~ |
+	ges'2 r4 f'8 ges'8 ~ |
+	ges'2 r4 f'8 ges'8 ~ |
+	ges'2 r4 e'8 ges'8 ~ |
+	ges'2 r4 f'8 ges'8 ~ |
+	ges'2 r4 f'8 ges'8 ~ |
+	ges'2 r4 f'8 ges'8 ~ |
+	ges'2 r4 e'8 ges'8 |
+	r2 \times 2/3 { f'8 ges'8 f'8 } ees'8 ges'8 ~ |
+
+	\repeat volta 2 {
+		ges'1^\segno |
+		r4 r8 bes'8 \times 2/3 { ces''8 d''8 des''8 } ces''8 bes'8 ~ |
+		bes'8 a'4. ~ a'2 |
+		r2 \times 2/3 { f'8 ges'8 f'8 } ees'8 aes'8 ~ |
+		aes'1 |
+		r4 r8 f'8 bes'8 ces''8 des''8 ees''8 |
+		f''1 |
+		r4 r8 f'8 f''8 ees''8 des''8 ces''8 |
+		bes'1 |
+		r4 ces''8 des''8 g'8 e'8 c'8 d'8 |
+		ees'1 |
+		r2 c'8 bes8 ees'8 f'8 ~^\coda |
+	} \alternative {
+		{
+			f'1 |
+			r4 r8 f'8 \times 2/3 { aes'16 bes'16 aes'16 } ges'8 f'8 ees'8 |
+			des'1 |
+			r2 \times 2/3 { f'8 ges'8 f'8 } ees'8 ges'8 |
+		}
+		{
+			f'1 |
+			r2 c'8 d'8 ees'8 f'8 ~ |
+			f'1 |
+			r1 |
+		}
+	}
+
+	aes'4. bes'8 \times 2/3 { a'16 bes'16 a'16 } ges'8 f'8 ges'8 |
+	f'2 r8 ees'8 f'8 ges'8 |
+	f'2 ees'8 d'8 ees'8 f'8 |
+	ees'2 r4 bes8 aes'8 ~ |
+	aes'4. bes'8 \times 2/3 { a'16 bes'16 a'16 } ges'8 f'8 ges'8 |
+	f'2 r8 des'8 ees'8 f'8 ~ |
+	f'2. ges'8 f'8 |
+	r2 \times 2/3 { f'8 ges'8 f'8 } ees'8 aes'8 |
+
+	\repeat volta 2 {
+		R1^\markup { Solos } | R1 | R1 | R1 |
+		R1 | R1 | R1 | R1 |
+		R1 | R1 | R1 | R1 |
+	} \alternative {
+		{ R1 | R1 | R1 | R1 | }
+		{ R1 | R1 | R1 | R1 | }
+	}
+
+	R1^\markup { Rumba } | R1 | R1 | R1 |
+	R1 | R1 | R1 | R1 |
+
+	f'1^\coda |
+	r2 c'8 d'8 ees'8 f'8 ~ |
+	f'2. d'8 ees'8 ~ |
+	ees'1 |
+	r8 ges''8 f''8 ees''8 des''4 bes'8 c''8 ~ |
+	c''1 ~ |
+	c''1 ~ |
+	c''1 |
+}
+{% endif %}

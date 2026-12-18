@@ -1,0 +1,162 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Can't Stop The Wind"
+style = "Jazz"
+composer = "Paul McCandless"
+piece = "Medium Straight 8th's"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "51d18078-c1da-43f6-a198-ab8ef5c3c5f6"
+location = "New_Real_3:67"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from New Real Book Vol. 3: real_books_archive.gi/newreal3.pdf, PDF page 77, printed page 67.
+	- form as printed: 4-bar piano Intro, repeated 10-bar A (Segno at A1) with 12-bar 1st ending, 4-bar 2nd ending (with D.S. al 3rd ending), and 9-bar 3rd ending.
+	- bracketed "1st x only" chords over A (Ab(add9 omit 3), F(add9 omit 3), Eb(add9 omit 3)) are omitted in ChordsReal, keeping the main changes; standalone "(add9 omit 3)" chords in the 1st ending are written as :5.9, and Bb(add9) as bes1.:3.5.9.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 1-4: piano voicings simplified to top melody line.
+	- A bars 3-4, 6-8: verify exact rhythms where whole/half notes appear without stems in the scan.
+	- Ending 1-3: verify exact eighth-note runs in Ending 1 bars 2-4, 6 and Ending 3 bars 2-6.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1. |
+	s1. |
+	s1. |
+	s1. | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 3 {
+		aes1.:maj7 |
+		g1.:m7 |
+		ees1.:/aes |
+		bes1.:3.5.9 | \myEndLine
+		f1.:m11 |
+		g1.:m7 |
+		ees2.:/aes aes4:maj7 bes4 bes4:13 |
+		c1.:m9 | \myEndLine
+		bes2./aes aes2.:6.9 |
+		f1.:m7 |
+	} \alternative {
+		{
+			ees1.:5.9 |
+			aes1.:5.9 | \myEndLine
+			f1.:5.9 |
+			aes1.:5.9 |
+			ees1.:5.9 |
+			aes1.:5.9 | \myEndLine
+			f1.:5.9 |
+			ees2.:5.9 f2.:5.9 |
+			ees1.:5.9 |
+			aes1.:maj9/c | \myEndLine
+			aes1.:maj9.11+ |
+			f1.:m11 |
+			ees1.:maj9/g | \myEndLineVoltaNotLast
+		}
+		{
+			aes1/bes bes2:7 |
+			aes1.:maj7/des |
+			bes1.:/c |
+			aes1:13sus4 bes4:13sus4 bes4:13 | \myEndLineVoltaNotLast
+		}
+		{
+			aes1/bes bes2:7 |
+			aes1.:m11 |
+			des1.:13sus4 |
+			ces1.:maj9 | \myEndLine
+			des1.:9sus4 |
+			f1.:m9 |
+			c1.:m7 |
+			f1.:m9 |
+			c1.:m11 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Straight 8th's" 2 = 95
+	\time 3/2
+	\key ees \major
+
+	f''8 g''8 c'''4 ~ c'''1 |
+	f''8 g''8 c'''2 g'8 aes'8 d''2 |
+	f''8 g''8 c'''4 ~ c'''1 |
+	g'8 aes'8 d''4 ~ d''1 |
+
+	\textMark \markup { \musicglyph "scripts.segno" }
+	\repeat volta 3 {
+		bes'1. ~ |
+		bes'1 c''4 r8 d''8 |
+		ees''2 d''4 c''8 bes'8 r8 aes'8 g'8 f'8 ~ |
+		f'1 f'8 g'8 aes'8 f'8 |
+		ees'1. ~ |
+		ees'2. g'8 aes'8 bes'8 c''8 d''8 f''8 |
+		ees''2 d''4 c''4 r8 bes'8 c''8 d''8 |
+		ees''2 d''4 c''8 bes'8 r8 aes'8 g'8 f'8 |
+		ees''2. r8 f'8 g'8 aes'8 g'8 f'8 |
+		ees'1.^\markup { \musicglyph #"scripts.coda" } |
+	} \alternative {
+		{
+			ees'1 r4 g''8 f''8 |
+			g''4 ees''8 d''8 c''4 d''8 r8 g'8 bes'8 c''8 d''8 ~ |
+			d''4 c''8 bes'8 aes'4 g'8 r8 f'8 ees'8 d'4 |
+			ees'1 ees'8 f'8 g'8 ees'8 |
+			f'1 g'4 aes'4 |
+			bes'2 g''8 f''8 ees''8 d''8 c''8 g'8 bes'8 g'8 |
+			r8 f'8 ~ f'4 f'1 ~ |
+			f'1. ~ |
+			f'1 r2 |
+			f'8 g'8 c''4 ~ c''1 |
+			f'8 g'8 c''4 ~ c''1 |
+			f'8 g'8 c''4 ~ c''1 |
+			f'8 g'8 c''4 ~ c''1 |
+		}
+		{
+			ees'1 r4 bes'8 c''8 |
+			g''4 ees''8 d''8 c''4 d''8 r8 g'8 bes'8 c''8 d''8 ~ |
+			d''4 c''8 bes'8 aes'4 g'8 r8 f'8 ees'8 d'4 |
+			d'8 ees'8 ~ ees'4 r8 ees'8 f'2._\markup { "D.S. al 3rd ending" } |
+		}
+		{
+			ees'1 r4 bes'8 c''8 |
+			ees''4 des''8 ces''8 bes'4 aes'8 r8 f'8 ees'8 f'8 g'8 ~ |
+			g'4 f'8 ees'8 des'4 c'8 r8 bes8 des'8 ees'8 f'8 ~ |
+			f'2 ges'4 aes'4 bes'4 ces''4 ~ |
+			ces''1 des''8 ees''8 f''8 ges''8 |
+			aes''2 f''4 c''4 bes'8 aes'8 g'8 f'8 |
+			r8 bes'8 c''4 ~ c''1 ~ |
+			c''1. ~ |
+			c''1. |
+		}
+	}
+}
+{% endif %}

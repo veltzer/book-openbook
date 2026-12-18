@@ -1,0 +1,158 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Sail Away"
+style = "Jazz"
+composer = "Tom Harrell"
+piece = "Medium Bossa"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "908d5019-6890-4fd6-87b9-165263c122cd"
+location = "New_Real_3:329"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol 3 pages: real_books_archive.gi/newreal3.pdf, PDF pages 339-340, printed pages 329-330.
+	- form as printed: 24-bar A, 16-bar B, 16-bar C (with coda jump at bar 12 and D.C. al Coda after bar 16), and 9-bar Coda (End).
+	- A7(alt.) is written as a1:7.5+.9-, B7(alt.) as b2:7.5+.9-, G7(alt.) as g2:7.5+.9-.
+	- B bars 15-16 (gtr./flug. two-voice harmony) and Coda bars 5-8 (rising bass/chord hits): the upper melody line is transcribed.
+	TODO:
+	- proofread every note, rhythm, chord, and coda jump against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bar 9: optional "(Bbm7)" above Eb9sus is omitted from the main chord track.
+	- B bars 15-16: verify exact pitches of the lower harmony voice (e'2 d'2 | c'2 bes2) if adding a second voice.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e1:m7 | a1:7.5+.9- | d1:m7.11 | g1:7.4.9- | \myEndLine
+	f1:dim7/c | a2.:m7 g4 | d1/fis | g2.:4.9- f4 | \myEndLine
+	e1:m7 | bes2:m7 ees2:9 | d1:m7.11 | g1:7.4.9- | \myEndLine
+	f1:dim7/c | a1:m7 | f1:m7.11 | bes2.:7.4.9- aes4 | \myEndLine
+	g1:m7 | c1:7.9-.5- | f1:m7.11 | bes1:7.4.9- | \myEndLine
+	aes1:dim7/ees | c2:m7 c2:m7/bes | a1:m7.11 | d1:7.9-.5- | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:maj7/d | d1:m7 | a1/cis | a2/b b2:7.5+.9- | \myEndLine
+	e1:maj7.5+ | a1:maj7 | dis1:m7.11 | gis2:13.4 b2:13.4 | \myEndLine
+	ees1:9.4 | ees1:7.9-.5- | e1:9.4 | e2:9.4 e2:7.9+ | \myEndLine
+	a2:maj7 a2:maj7/gis | fis1:m7 | c2:maj7/d bes2:maj7/c | aes2:maj7/bes g2:7.5+.9- | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	e1:m7 | a1:7.5+.9- | d1:m7.11 | g1:7.4.9- | \myEndLine
+	c1:6.9 | a2:m7 g2 | fis1:m7 | b1:7.9+.5+ | \myEndLine
+	c1:3.5.9/bes | a1:7.5+.9- | d1:m7.11 | g2:9.4 g2:13.9- | \myEndLine
+	c1:maj7/g | g1:13.4 | c1:maj7/g | g2.:13.4 f4 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	c1:maj7/g | g1:13.4 | c1:maj7/g | g1:13.4 | \myEndLine
+	f2 d2/fis | e2:m/g e2/gis | f2/a bes2:maj7 | g1/b | c1:m9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Bossa" 4 = 139
+	\time 4/4
+	\key c \major
+
+	% Section A
+	r2 \times 2/3 { r4 g'4 g'4 } |
+	g'2 \times 2/3 { r4 g'4 g'4 } |
+	f'4. e'8 d'4 g'8 f'8 ~ |
+	f'2. r8 d'8 |
+	f'4. e'8 d'4 g'8 f'8 ~ |
+	f'2 c'4. d'8 ~ |
+	d'1 ~ |
+	d'2 r2 |
+	r2 \times 2/3 { r4 g'4 g'4 } |
+	g'2. r8 f'8 |
+	f'4. e'8 d'4 g'8 f'8 ~ |
+	f'2. e'4 |
+	f'4. e'8 d'4 g'8 f'8 ~ |
+	f'2. c'4 |
+	aes'1 |
+	g'2 aes'2 |
+	bes'2.. g'8 |
+	bes'2. r8 g'8 |
+	bes'4. aes'8 f'4 bes'8 aes'8 ~ |
+	aes'2. r8 f'8 |
+	aes'4. g'8 f'4 bes'8 aes'8 ~ |
+	aes'2 ees'4. d''8 ~ |
+	d''1 ~ |
+	d''2. r4 |
+
+	% Section B
+	d''2.. b'8 |
+	c''4 b'8 a'8 ~ a'8 b'4 a'8 ~ |
+	a'1 ~ |
+	a'2. fis'4 |
+	fis'2. fis'4 |
+	fis'4 fis'8 g'8 ~ g'8 a'4 e'8 ~ |
+	e'1 ~ |
+	e'2 \times 2/3 { r4 f'4 g'4 } |
+	bes'2 ~ \times 2/3 { bes'4 bes'4 bes'4 } |
+	bes'4. aes'8 ges'4 ees'4 |
+	e'1 ~ |
+	e'2 r2 |
+	r2 r4 r8 a'8 |
+	a'4 g'4 fis'4 e'4 |
+	c''2 b'2 |
+	a'2 aes'2 |
+
+	% Section C
+	g'1 ~ |
+	g'2 r4 f'4 |
+	f'4. e'8 d'4 g'8 f'8 ~ |
+	f'2 r4 f'4 |
+	f'4. e'8 d'4 g'4 |
+	f'2. b4 |
+	a'4. g'8 fis'4 a'4 |
+	g'2. fis'4 |
+	g'1 ~ |
+	g'2 r4 f'4 |
+	f'4. e'8 d'4 f'4 |
+	d'2 f'2^\coda |
+	c'1 ~ |
+	c'1 |
+	r1 |
+	r1 _\markup{ \bold\tiny {D.C. al Coda} } |
+
+	% End (Coda)
+	c'1^\coda ~ |
+	c'4. d'8 ~ d'4 e'4 ~ |
+	e'8 f'4 g'8 ~ g'4. a'8 ~ |
+	a'4 r4 r2 |
+	a2 d'2 |
+	b2 e'2 |
+	c'2 f'2 |
+	d'2 g'2 _\markup{ \italic {rit.} } |
+	g'1\fermata |
+}
+{% endif %}

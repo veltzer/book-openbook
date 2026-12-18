@@ -1,0 +1,178 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Moontide"
+style = "Jazz"
+composer = "Randy Brecker"
+piece = "Med. Straight 8th's/Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "6e012f84-21c0-46b0-9e65-2822d566a648"
+location = "New_Real_2:219-220"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 231-232, printed pages 219-220.
+	- form as printed: 8-bar A (with 8th-note pickup), 8-bar B, 12-bar C, 8-bar D (Coda sign at end), then Solos on E (8 bars, repeated), F (8 bars), G (8 bars) ("Solo on EEFG, After solos, D.C. al Coda"), and 2-bar repeated Coda (Vamp, fill & fade).
+	- footnote on scan: "Suggested scales for soloing: C#7(omit 5)/B -- B Locrian #2 | B9(#5) -- B Mixolydian b6".
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 3: scan prints a double-dotted half note (3.5 beats) with no trailing 8th rest; written here with a trailing 8th rest to complete the 4/4 bar.
+	- B bar 3-4 and D bar 3-4: scan prints a double-dotted half note in bar 3 and places the barline before the pickup 8th note (D/E) into bar 4; the 8th note is placed at the end of bar 3 here so both bars sum to 4/4.
+	- C bar 9-12: lower harmony/cue notes (d'1 in bars 9-10, gis'2.. in bar 11, e'2/g'2 in bar 12) are omitted from the main melody voice.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 b8:1.3-.5.9 |
+
+	\myMark "A"
+	\startPart
+	s2 c4:1.3-.5.9/b cis4:7^5/b | c1:maj7^5/b | b1:3.5.9 | g2..:maj7.5-/b gis8:/a | \myEndLine
+	s1 | s1 | b1:3.5.9 | s2.. b8:1.3-.5.9 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	s2 c4:1.3-.5.9/b cis4:7^5/b | c1:maj7^5/b | b2..:3.5.9 d8:/e | ees1:m11 | \myEndLine
+	fis1:sus4/d | fis1:/g | b1:3.5.9 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d1:maj7.5+ | s2.. g8:/fis | s2. fis4:/c | s1 | \myEndLine
+	d1:3.5+.9 | s1 | e1:maj7.5- | s1 | \myEndLine
+	bes1:7.5-.9- | s1 | a1:maj7.5- | d1:/ees | \myEndLine
+	d1:maj7/aes | s1 | cis2:/a c4.:maj7.5- g8:maj13.11+ | s2.. b8:1.3-.5.9 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	s2 c4:1.3-.5.9/b cis4:7^5/b | c1:maj7^5/b | b2..:3.5.9 d8:/e | ees1:m11 | \myEndLine
+	fis1:sus4/d | fis1:/g | b1:3.5.9 | s1 | \myEndLine
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	\repeat volta 2 {
+		b1:m9 | cis1:7^5/b | b1:m9 | s1 | \myEndLine
+		b1:m9 | cis1:7^5/b | b1:3.5.9 | b1:9.5+ | \myEndLine
+	}
+
+	d1:maj7.5+ | s1 | s1 | s1 | \myEndLine
+	bes1:7.9- | a1:maj7.5- | d1:/e | e2:/fis ges2:/aes | \myEndLine
+
+	b1:m9 | cis1:7^5/b | b1:m9 | s1 | \myEndLine
+	b1:m9 | cis1:7^5/b | b1:3.5.9 | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		b1:3.5.9 | s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Straight 8th's/Latin" 4 = 144
+	\time 4/4
+	\key c \major
+
+	\partial 8 fis'8 ~ |
+
+	% Section A
+	fis'2 g'8 a'4 b'8 |
+	r8 c''4. b'8 a'4 fis'8 ~ |
+	fis'2.. r8 |
+	fis'8 g'2 g'8 a'8 fis'8 ~ |
+
+	fis'2.. b16 cis'16 |
+	\times 2/3 { dis'4 e'4 fis'4 } \times 2/3 { gis'4 ais'4 b'8 cis''8 } |
+	dis''8 g'8 fis'8 gis'8 g'2 ~ |
+	g'2.. fis'8 ~ |
+
+	% Section B
+	fis'2 g'8 a'4 b'8 |
+	r8 c''4. b'8 a'4 fis'8 ~ |
+	fis'2.. fis'8 |
+	r4 ees'2 b8 d'8 |
+
+	fis'8 dis'8 b8 cis'8 ~ cis'8 b8 c'8 e'8 |
+	fis'8 dis'8 b8 e'8 ~ e'8 g'8 e'8 g'8 |
+	fis'16 gis'16 dis'8 ~ dis'2. ~ |
+	dis'2 r8 dis'8 fis'8 b'8 |
+
+	% Section C
+	cis''1 ~ |
+	cis''2 ~ cis''8 c''4 b'8 ~ |
+	b'4. gis'16 fis'16 g'16 a'16 g'8 ~ g'4 ~ |
+	g'2 r8 dis'8 fis'8 gis'8 |
+
+	ais'1 ~ |
+	ais'2.. fis'8 |
+	dis'8 gis'8 ais'2. ~ |
+	ais'2. r4 |
+
+	bes'2.. aes'8 |
+	\times 2/3 { bes'4 aes'4 bes'8 c''8 } \times 2/3 { bes'4 aes'4 ges'4 } |
+	b'4. ~ b'8 fis'8 gis'8 g'8 gis'8 ~ |
+	gis'2 r2 |
+
+	cis''2 \times 2/3 { b'4 a'4 d''4 } |
+	\times 2/3 { d''4 cis''4 b'4 } \times 2/3 { c''4 f'4 g'4 } |
+	fis'4. fis'8 ~ fis'4. d''8 ~ |
+	d''2. r8 fis'8 ~ |
+
+	% Section D
+	fis'2 g'8 a'4 b'8 |
+	r8 c''4. b'8 a'4 fis'8 ~ |
+	fis'2.. fis'8 |
+	r4 ees'2 b8 d'8 |
+
+	fis'8 dis'8 b8 cis'8 ~ cis'8 b8 c'8 e'8 |
+	fis'8 dis'8 b8 e'8 ~ e'8 g'8 e'8 g'8 |
+	fis'16 gis'16 dis'8 ~ dis'2. ~ |
+	dis'2. r4^\markup { \musicglyph #"scripts.coda" } |
+
+	% Section E (Solos)
+	\repeat volta 2 {
+		r1^\markup { Solos } | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+	}
+
+	% Section F
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+
+	% Section G
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 _\markup{ \bold\tiny {Solo on EEFG, After solos, D.C. al Coda} } |
+
+	% Coda
+	\repeat volta 2 {
+		r1^\markup { \musicglyph #"scripts.coda" "Vamp, fill & fade" } |
+		r1 |
+	}
+}
+{% endif %}

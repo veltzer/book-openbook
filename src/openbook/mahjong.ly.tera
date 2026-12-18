@@ -1,0 +1,129 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Mahjong"
+style = "Jazz"
+composer = "Wayne Shorter"
+piece = "Med. Afro/Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0bc57176-21f7-4a2e-acdd-78e6de72372f"
+location = "New_Real_2:196"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol 2 page: real_books_archive.gi/newreal2.pdf, PDF page 208, printed page 196.
+	- form as printed: 2-bar repeated Intro (8x's, sample bass line), 28-bar repeated A section (Afro/Latin 16 bars, Swing 4 bars, Afro/Latin 8 bars; "Solo on A", "After solos, D.S. al Coda"), and 2-bar repeated Coda (Vamp, fill & fade).
+	- footnote on scan: "Head is played twice before and after solos."
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro: scan prints a 2-bar sample bass line in bass clef (repeated 8x's); omitted from the melody voice.
+	- A bar 20: rhythmic cue hits above the staff (d''4. d''8 ~ d''2) are omitted from the main melody voice.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		f1:7sus4 | ees1:6.9 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:7sus4 | ees1:6.9 | f1:7sus4 | ees1:6.9 | \myEndLine
+		f1:7sus4 | ees1:6.9 | f1:7sus4 | ees1:6.9 | \myEndLine
+		des1:maj13 | ees1:6.9 | des1:maj13 | ees1:6.9 | \myEndLine
+		des1:maj13 | ees1:6.9 | des1:maj13 | ees1:6.9 | \myEndLine
+		d1:7.9+ | ees2:m7 aes2:7.9- | des1:maj7 | cis2:m7 fis2:7 | \myEndLine
+		f1:7sus4 | ees1:6.9 | f1:7sus4 | ees1:6.9 | \myEndLine
+		f1:7sus4 | ees1:6.9 | f1:7sus4 | ees1:6.9 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		f1:7sus4 | ees1:6.9 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Afro/Latin" 4 = 164
+	\time 4/4
+	\key f \minor
+
+	% Intro
+	\repeat volta 2 {
+		r1^\markup { "(sample bass line, 8x's)" } |
+		r1 |
+	}
+
+	% Section A
+	\repeat volta 2 {
+		f'8^\markup { \musicglyph #"scripts.segno" } ees'8 f'8 c'8 ees'8 c'8 bes8 c'8 |
+		ees'4 ees'4 f'4 d'4 |
+		d'4. c'8 ~ c'2 ~ |
+		c'1 ~ |
+
+		c'1 ~ |
+		c'1 |
+		r1 |
+		r1 |
+
+		f'8 ees'8 f'8 c'8 ees'8 c'8 bes8 c'8 |
+		ees'4 ees'4 f'4 d'4 |
+		d'4. c'8 ~ c'2 ~ |
+		c'1 ~ |
+
+		c'1 ~ |
+		c'1 |
+		r1 |
+		r1 |
+
+		f'4.^\markup { Swing } f'8 ~ f'4. g'8 ~ |
+		g'4 aes'8 f'8 ~ f'4 f'8 ees'8 ~ |
+		ees'4 r8 f'8 ees'8 f'8 ees'8 c'8 |
+		cis'4. b8 ~ b4 r4 |
+
+		f'8^\markup { Afro/Latin } ees'8 f'8 c'8 ees'8 c'8 bes8 c'8 |
+		ees'4 ees'4 f'4 d'4 |
+		d'4. c'8 ~ c'2 ~ |
+		c'1 ~ |
+
+		c'1 ~ |
+		c'1 |
+		r1 |
+		r1 _\markup{ \bold\tiny {D.S. al Coda} } |
+	}
+
+	% Coda
+	\repeat volta 2 {
+		r1^\markup { \musicglyph #"scripts.coda" "Vamp, fill & fade" } |
+		r1 |
+	}
+}
+{% endif %}

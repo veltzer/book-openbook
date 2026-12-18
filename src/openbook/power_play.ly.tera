@@ -1,0 +1,210 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Power Play"
+style = "Jazz"
+composer = "Eddie Gomez, LeeAnn Ledgerwood"
+piece = "Med. Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "bf915364-5828-4236-8e7f-b31ecef975da"
+location = "New_Real_2:289"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 301-302, printed pages 289-290.
+	- form as printed: 4-bar repeated Intro (4x's), 22-bar A (Segno at bar 1, Coda sign at bar 9, drum fills and horn hits), 14-bar B (8-bar Sax solo vamp, 2-bar On cue Piano solo vamp, 4-bar On cue D.S. al Coda), and 16-bar Coda (labeled End; including 2/4 bars and 2-bar repeated Bass solo Vamp, solo & fade).
+	- tempo marked "Med. Funk", quarter = 120.
+	TODO:
+	- proofread every note, rhythm, chord, meter change, segno/coda, and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 2 and bar 7: verify 16th-note pickup figure (b16 d'16 e'16 g'16 bes'16 g'8 r16) and rhythmic anticipation of slash chords.
+	- Coda bar 3 and bar 9: verify b'8 e''8-. d''8 g'16 bes'16~ bes'2 against the scan.
+	- Coda bar 4 and bar 10 (2/4): verify g'16 g'16 g'16 g'16 g'8 b'16 a'16.
+	- bass line, bass overdub at B, and drum fill cues are omitted from the single-line lead sheet.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		e1:m9 |
+		s1 |
+		a1:9^7/e |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	ges2:/g ees2:/d |
+	f2:/g g2:/a |
+	aes2:maj7/bes c2:9sus4 |
+	e1:7sus4 |
+	s1 | \myEndLine
+	ges2:/g ees2:/d |
+	f2:/g g2:/a |
+	aes2:maj7/bes c2:9sus4 |
+	e1:7sus4 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	c2:/bes des2:9.5- |
+	ges4:/a ees4:/a e2:m7 |
+	s1 |
+	s1 | \myEndLine
+	c2:/bes des2:9.5- |
+	aes1:maj7/bes |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		e1:m9 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		bes1:13sus4 |
+		s1 |
+		bes1:13 |
+		s1 | \myEndLine
+	}
+	\repeat volta 2 {
+		a1:13sus4 |
+		s1 | \myEndLine
+	}
+	e1:m9 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	e2:m7 f2:sus4.7+ |
+	fis2:7.5- f2:maj7/g |
+	gis2:7.9+.5+ g2:7.9+.5+ |
+	\time 2/4
+	fis4:7.9+.5+ b8:7.9+ e8:m7 | \myEndLine
+	\time 4/4
+	e2:m7 f2:sus4.7+ |
+	fis2:7.5- f2:maj7/g |
+	e2:m7 f2:sus4.7+ |
+	fis2:7.5- f2:maj7/g | \myEndLine
+	gis2:7.9+.5+ g2:7.9+.5+ |
+	\time 2/4
+	fis4:7.9+.5+ b8:7.9+ e8:m7 |
+	\time 4/4
+	e2:m7 f2:sus4.7+ |
+	fis2:7.5- f2:maj7/g | \myEndLine
+	e2:m7 f2:sus4.7+ |
+	fis2:7.5- f2:maj7/g |
+	\repeat volta 2 {
+		e2:m7 f2:sus4.7+ |
+		fis2:7.5- f2:maj7/g | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+		r2 r16 b16 d'16 e'16 g'16 aes'8 r16 |
+	}
+
+	bes'4.^\segno a'8 ~ a'2 |
+	f'4. e'8 b16 d'16 e'16 g'16 bes'16 g'8 r16 |
+	bes'4. a'8 a'2\glissando |
+	g'1 |
+	r2 r16 b16 d'16 e'16 g'16 bes'8 r16 |
+	bes'4. a'8 ~ a'2 |
+	f'4. e'8 b16 d'16 e'16 g'16 bes'16 g'8 r16 |
+	bes'4. a'8 a'2\glissando |
+	g'1^\coda |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	c''4 b'4 e'4 f'4 |
+	bes'4 e'4 d'2 |
+	r1 |
+	r1 |
+	c''4 b'4 e'4 f'4 |
+	bes'1 |
+	r1 |
+	r1 |
+
+	\repeat volta 2 {
+		r1^\markup { \bold (Sax solo) } |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 _\markup { \bold\tiny {Vamp & solo till cue} } |
+	}
+	\repeat volta 2 {
+		r1^\markup { \bold (Piano solo) } |
+		r1 |
+	}
+	r1^\markup { \bold (On cue) } |
+	r1 |
+	r1 |
+	r2 r16 b16 d'16 e'16 bes'16 g'8 r16 _\markup { \bold\tiny {D.S. al Coda} } |
+
+	g'1^\coda |
+	r1 |
+	b'8 e''8-. d''8 g'16 bes'16 ~ bes'2 |
+	\time 2/4
+	g'16 g'16 g'16 g'16 g'8 b'16 a'16 |
+	\time 4/4
+	r16 e'8. ~ e'2. |
+	r1 |
+	r1 |
+	r2 r4 r16 e'16 g'16 a'16 |
+	b'8 e''8-. d''8 g'16 bes'16 ~ bes'2 |
+	\time 2/4
+	g'16 g'16 g'16 g'16 g'8 b'16 a'16 |
+	\time 4/4
+	r16 e'8. ~ e'2. |
+	r1 |
+	r1 |
+	r2 r4 r16 e'16 g'16 a'16 |
+	\repeat volta 2 {
+		d''4^\markup { \bold (Bass solo) } e''8 d''8 ~ d''2 |
+		r2 r4 r16 e'16 g'16 a'16 _\markup { \bold\tiny {Vamp, solo & fade} } |
+	}
+}
+{% endif %}

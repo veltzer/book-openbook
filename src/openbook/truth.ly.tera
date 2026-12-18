@@ -1,0 +1,199 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Truth"
+style = "Jazz"
+composer = "Bob Mintzer"
+piece = "Med. Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a6cdee82-dbf5-4484-b1df-2b9972ae07af"
+location = "New_Real_2:387"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 399-400, printed pages 387-388.
+	- form: 1-bar N.C. intro, A (15 bars), B (15 bars, including 7-bar "Tenor fill" / bass rhythm and 1-bar "Freely" in 2/2), C (12 bars, in 2/2 returning to 4/4 at bar 12), D (12 bars, with segno at bar 1 and Coda sign at bar 11), E (19-bar repeated solo section + 4-bar "On cue" to D.S. al Coda), Coda (3 bars with fermatas).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 11 and D bar 4: verify exact rhythms of the eighth/quarter figures over F#mi7 Gmi7 Ami7 D9sus.
+	- B bars 8-14 (Tenor fill): bass rhythm cue is not separately notated; rests are used in VoiceReal.
+	- C bar 12 and E "On cue" bar 4: verify exact pitches of the "(trps.)" eighth-note pickup figures.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes2:maj7/c f2:3-.5-.7+/c | f1:5.9/c | bes2:maj7/c gis2:3-.5-.7+/c | f2:maj9/c d2:m9 | \myEndLine
+	bes2:maj7/c f2:3-.5-.7+/c | a4:7.5+.9+ ges8:maj7/aes f8:maj7/g bes4:5.9/d c4:5.9/des | s2 c2/d | bes2:maj7/c f2:3-.5-.7+/c | \myEndLine
+	f1:5.9/c | bes2:maj7/c gis2:3-.5-.7+/c | f2:maj9/c fis8:m7.5- g8:m7 a8:m7 d8:9sus4 | bes2:maj7/c f2:3-.5-.7+/c | \myEndLine
+	a2:7.5+.9+ d2:m9 | g2:5.9/b bes2:maj7/c | f2:5.9 bes2:13sus4 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees2:maj9/bes b2:5.11+/bes | ees2:maj7/bes d2/bes | ees2:maj9 c2:7.9+ | c2/aes g2:7.5+ | \myEndLine
+	c2:m7 b4:13sus4 b4:13 | e2:maj9 cis2:m7 | fis2:m7 b2:13.9- | c2/d d2:6.9 | \myEndLine
+	c2/d d2:6.9 | c2/b b2:m7 | a2:m9/b b2:m7 | ees1/b | \myEndLine
+	b2:m7 b2:m7.11 | e2:sus4 e2:m | bes1:5.9/d | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c2:5.9/e ges4/a a4:7.5+ | d2:7.9+ g4:7.5+ bes4/c | s1 | c2:5.9/e ges4/a a4:7.5+ | \myEndLine
+	d2:m7 des2:7.5+.9+ | b2:13.11+ aes2:13.11+ | bes2:5.9/d c2:5.9/e | d2:m7 b2:13.11+ | \myEndLine
+	bes2:13 a2:7.5+.9+ | d2:m7 g4:13sus4 g4:13 | bes2/c c2:7 | s2 c2/d | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	bes2:maj7/c f2:3-.5-.7+/c | f1:5.9/c | bes2:maj7/c gis2:3-.5-.7+/c | f2:maj9/c fis8:m7.5- g8:m7 a8:m7 d8:9sus4 | \myEndLine
+	bes2:maj7/c f2:3-.5-.7+/c | a2:7.5+.9+ d4:m7 a4:m7 | g2/b bes2:13.11+ | a2:m7 d2:7.5+.9+ | \myEndLine
+	g2:m11 a2:7.5+ | d2:m7 g2:13 | ges2:maj7.5-/f f2:5.9 | aes2:maj7/bes bes2:13.9- | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	\repeat volta 2 {
+		ees2:maj9/bes b2:5.11+/bes | ees2:maj7/bes d2/bes | ees2:maj9 c2:7.9+ | c2/aes g2:7.5+ | \myEndLine
+		c2:m7 a2:maj7/b | e2:maj9 cis2:m9 | fis2:m9 b2:13.9- | c2/d d2:6.9 | \myEndLine
+		s1 | s1 | c2/d d2:7.9+ | bes2:maj7/c f2:3-.5-.7+/c | \myEndLine
+		f1:maj7/c | bes2:maj7/c gis2:3-.5-.7+/c | f2:maj7/c d2:7.9+ | bes2:maj7/c f2:3-.5-.7+/c | \myEndLine
+		a2:7.5+.9+ d2:m7 | g2/b bes2/c | f2:5.9 aes2:maj7/bes | \myEndLine
+	}
+	c2/d d2:6.9 | s1 | s1 | c2/d s2 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	ges1:maj7.5-/f | s1 | f1:5.9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Ballad" 4 = 56
+	\time 4/4
+	\key f \major
+
+	r4 f'8 g'8 a'4 a4 |
+
+	c'4. a16 c'16 d'8 ~ d'16 f'16 g'16 c'8. |
+	f'8. d'16 c'4 r4 \tuplet 3/2 { r8 f'8 d'8 } |
+	c'4. a16 c'16 dis'8 f'16 e'16 ~ e'8 d'8 |
+	c'4. d'16 e'16 f'8 g'8 a'4 |
+	c'4. a16 c'16 d'4. e'16 f'16 |
+	g'4 a'16 bes'16 c''8 a'8. f'16 f'4 ~ |
+	f'4 g'8 r8 f'8 g'8 a'8 c'8 |
+	c'4. a16 c'16 d'8 f'8 r8 f'8 |
+	d'4 c'4 f'4 d'4 |
+	c'2 r8 a16 c'16 e'8 d'8 |
+	c'4. d'16 e'16 f'8 g'8 c'4 |
+	c'2 d'2 |
+	e'4. f'16 g'16 f'8. r16 a16 c'16 d'16 e'16 |
+	f'2 d'2 |
+	d'2 f'4. ges'8 |
+
+	bes'4. ges'16 f'16 f'4. ees'8 |
+	f'4. ees'16 des'16 c'4. a8 |
+	g2 ees'4 g'4 |
+	g'2.. f'16 ees'16 |
+	ees'4. f'16 g'16 gis'4. a'8 |
+	b'4. e'8 dis'4. eis'16 fis'16 |
+	a'2 fis'4. dis'8 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1\fermata |
+	\time 2/2
+	r2 d'4 f'4 |
+
+	g'4. f'16 e'16 e'4 cis'4 |
+	d'2 d'4 c'4 ~ |
+	c'2\fermata d'4 f'4 |
+	g'4. f'16 e'16 e'4 cis'4 |
+	d'2 a'2 |
+	a'2 f'4 e'4 |
+	f'2\fermata f'4 g'4 |
+	a'2 gis'2 |
+	bes'2 a'4 g'4 |
+	f'2 e'4 d'4 |
+	d'2 c'4.\fermata c'8 |
+	\time 4/4
+	c'8 d'8 f'8 g'8 a'4 g'8 d'8 |
+
+	\textMark \markup { \musicglyph "scripts.segno" }
+	c'2 d'2 |
+	f'4 c'4 g'4 d'4 |
+	c'2 g'2 |
+	c'2 f'8 g'8 c'4 |
+	c'2 d'2 |
+	e'4. f'16 g'16 d'4 a'4 |
+	b'2 bes'2 |
+	a'4 r4 b'4 a'4 |
+	bes'2 g'4. f'8 |
+	d'2 e'4. c'8 |
+	\textMark \markup { \musicglyph "scripts.coda" }
+	c'2 r2 |
+	r1 |
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	}
+	r1 |
+	r1 |
+	r1 |
+	r2 c'8 d'8 f'8 a8 _\markup{ \bold\tiny {D.S. al Coda} } |
+
+	\textMark \markup { \musicglyph "scripts.coda" }
+	c'1\fermata |
+	r1\fermata |
+	r1\fermata |
+}
+{% endif %}

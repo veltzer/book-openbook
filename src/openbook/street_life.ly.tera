@@ -1,0 +1,228 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Street Life"
+style = "Jazz"
+composer = "Joe Sample"
+poet = "Will Jennings"
+piece = "Med. Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9c82334f-90a4-44d5-8c3b-2d40cb7b8360"
+location = "New_Real_1:345"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol 1: real_books_archive.gi/newreal1.pdf, PDF pages 360-361, printed pages 345-346.
+	- form: repeated A (11 bars + 1st/2nd endings, followed by 5-bar Med. Funk transition), B (8 bars with segno at start), repeated C (7 bars + 8-bar 1st ending / 5-bar 2nd ending with Fine on bar 5 and Coda sign on 2nd ending), D (repeated with 1st/2nd endings, "D.S. al fine (1st verse); Solo on BCBCD; After solos, D.S. al Coda"), and Coda (with 1st/2nd endings and vamp/cue ending).
+	- 4/4 at quarter note = 59 (A), shifting to Med. Funk at quarter note = 107; key signature of F minor (4 flats).
+	TODO:
+	- proofread every note, rhythm, chord, repeat, segno/coda, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A Med. Funk transition bars 2-5: bass-clef sample groove is written as rests/cue in treble clef.
+	- D and Coda: vocal "Street life" / horn / string polyphony is simplified to the main vocal/melody line.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		aes2:maj7 ees2:m6/ges | f2:7sus4 f2:7 | bes2:m7 des2:m6/fes | ees2:7sus4 ees2:7 | \myEndLine
+		aes2:maj7 aes2/ges | f2:7sus4 f4:7 bes8:13 bes8:7.5+ | bes1:m7 | f1:m7 | \myEndLine
+		bes1:m7 | f1:m7 | des2:maj7 d4:m7.5- ees4:9sus4 |
+	} \alternative {
+		{
+			f2:m7 ees2:7/g | \myEndLineVoltaNotLast
+		}
+		{
+			ees4:9sus4 aes4:7sus4 des4:maj7 ges4:7sus4 | ces1:maj7 | \myEndLineVoltaLast
+		}
+	}
+	bes4/c ces4/des des4/ees d4/e | f1:m7 | bes1:m7 | f1:m7 | bes1:m7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:m7 | bes1:m7 | c1:m7 | f1:m7 | \myEndLine
+	f1:m7 | bes1:m7 | c1:m7 | f1:m7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		bes1:m7 | ees1:9sus4 | c1:m7 | f1:7.9+ | \myEndLine
+		bes1:m7 | ees1:9sus4 | aes1:maj7 |
+	} \alternative {
+		{
+			aes1:m7 | \myEndLineVoltaNotLast
+			des1:9sus4 | ges1:maj7 | g1:m7.5- | bes1:m7 | \myEndLine
+			ees1:9sus4 | aes1:maj7 | c1:7.9+.5+ | \myEndLine
+		}
+		{
+			cis2:m7 fis4:9sus4 b4:maj7 | \myEndLineVoltaLast
+			b2:m7 e4:9sus4 a4:maj7 | bes1:m7 | ees1:9sus4 | aes1:maj7 | \myEndLine
+		}
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		e1:maj7 | b4:7/dis cis4:m7 b2:7 | e1:maj7 | b4:7/dis cis4:m7 b2:7 | \myEndLine
+		f1:maj7 | c4:7/e d4:m7 c2:7 | f1:maj7 | c1:7/e | \time 2/4 d4:m7 bes4:9sus4 | \myEndLine
+		\time 4/4 bes4:9sus4 aes4:maj7 bes2:9sus4 |
+	} \alternative {
+		{
+			bes4:9sus4 aes4:maj7 bes2:9sus4 | \myEndLineVoltaNotLast
+		}
+		{
+			bes4/c ces4/des des4/ees d4/e | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		e1:maj7 | b4:7/dis cis4:m7 b2:7 | e1:maj7 | b4:7/dis cis4:m7 b2:7 | \myEndLine
+		f1:maj7 | c4:7/e d4:m7 c2:7 | f1:maj7 | c1:7/e | \myEndLine
+	} \alternative {
+		{
+			d2:m7 c2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			\time 2/4 d4:m7 bes4:9sus4 | \myEndLineVoltaLast
+		}
+	}
+	\time 4/4 bes4:9sus4 aes4:maj7 bes2:9sus4 | bes4:9sus4 aes4:maj7 bes2:9sus4 | bes4/aes ces4/des ges4/bes b4:m9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Ballad" 4 = 59
+	\time 4/4
+	\key f \minor
+
+	\repeat volta 2 {
+		r2 \times 2/3 { r8 c'8 ees'8 } f'8 ees'8 ~ |
+		ees'4 c'2 r4 |
+		r2 \times 2/3 { r8 bes8 des'8 } f'8 ees'8 ~ |
+		ees'4 bes2 r4 |
+		r2 \times 2/3 { r8 ees'8 f'8 } g'8 ees'8 ~ |
+		ees'4 c'2 r4 |
+		r2 \times 2/3 { r8 f'8 g'8 } aes'8 bes'8 ~ |
+		bes'4 f'2 r4 |
+		\times 2/3 { r8 f'8 g'8 } aes'8 bes'8 ~ bes'4 f'4 |
+		r4 f'8 g'8 aes'4. f'8 ~ |
+		f'2 ~ f'8 ees'8 f'8 ees'8 ~ |
+	} \alternative {
+		{
+			ees'1 |
+		}
+		{
+			ees'2 ~ ees'8 r8 r4 |
+			ees'1\fermata |
+		}
+	}
+	r1^\markup{ \bold\tiny {Med. Funk} } | r1 | r1 | r1 |
+	r2 r8 c'8 ees'8 f'8 |
+
+	f'4^\segno r8 c'8 ~ c'2 ~ |
+	c'4 r8 c'16 bes16 c'8 bes16 c'16 ~ c'8 f'8 ~ |
+	f'4 r4 r4 r8 c'16 bes16 |
+	c'8 bes16 c'16 ~ c'8 ees'8 f'4 r4 |
+	f'4 r8 c'8 ~ c'2 ~ |
+	c'4 r8 c'16 bes16 c'8 bes16 c'16 ~ c'8 f'8 ~ |
+	f'4 r4 r4 r8 c'16 bes16 |
+	c'8 bes16 c'16 ~ c'8 ees'8 f'4 r8 c'16 ees'16 |
+
+	\repeat volta 2 {
+		f'8 f'8 f'8 f'8 ~ f'4 r8 c'16 ees'16 |
+		f'8 f'8 f'8 f'8 ~ f'4 r8 c'16 ees'16 |
+		f'8 f'8 f'8 f'8 ~ f'4 r8 c'16 ees'16 |
+		f'8 f'8 f'8 f'8 ~ f'4 r8 f'16 g'16 |
+		aes'8^\markup{ \bold\tiny {Fine} } aes'8 aes'8 aes'8 ~ aes'4 r8 f'16 g'16 |
+		aes'8 aes'8 aes'8 aes'8 ~ aes'4 r8 ees'16 f'16 |
+		ges'8 f'16 ees'16 ~ ees'8 des'8 ~ des'8 r8 r8 des'16 ees'16 |
+	} \alternative {
+		{
+			fes'8 ees'16 des'16 ~ des'8 ces'8 ~ ces'4 r8 ces'16 des'16 |
+			ees'8 ees'8 ees'8 ees'8 ~ ees'4 r8 ees'16 f'16 |
+			ges'8 f'16 ees'16 ~ ees'8 des'8 ~ des'4 r8 des'16 ees'16 |
+			f'8 ees'16 des'16 ~ des'8 c'8 ~ c'4 r8 c'16 des'16 |
+			ees'8 ees'8 ees'8 ees'8 ~ ees'4 r8 ees'16 f'16 |
+			ges'8 f'16 ees'16 ~ ees'8 des'8 ~ des'4 r8 c'16 des'16 |
+			ees'8 ees'8 ees'8 ees'8 ~ ees'4 r4 |
+			r1 |
+		}
+		{
+			e'8 dis'16 cis'16 ~ cis'8 b8 ~ b4 r8 b16 cis'16 |
+			d'8 cis'16 b16 ~ b8 a8 ~ a4 r8 a16 b16 |
+			c'8 bes16 aes16 ~ aes8 g8 ~ g4 r8 g16 aes16 |
+			bes8 bes8 bes8 bes8 ~ bes4 r8 aes16 bes16 |
+			c'1^\coda |
+		}
+	}
+
+	\repeat volta 2 {
+		b4 r8 gis16 a16 b2 |
+		r1 |
+		b4 r8 gis16 a16 b2 |
+		r1 |
+		c'4 r8 a16 b16 c'2 |
+		r1 |
+		c'4 r8 a16 b16 c'2 |
+		r1 |
+		\time 2/4 r2 |
+		\time 4/4 r1 |
+	} \alternative {
+		{
+			r1 |
+		}
+		{
+			r2 r8 c'8 ees'8 f'8 _\markup{ \bold\tiny {D.S. al Fine / Coda} } |
+		}
+	}
+
+	\repeat volta 2 {
+		b4^\coda r8 gis16 a16 b2 |
+		r1 |
+		b4 r8 gis16 a16 b2 |
+		r1 |
+		c'4 r8 a16 b16 c'2 |
+		r1 |
+		c'4 r8 a16 b16 c'2 |
+		r1 |
+	} \alternative {
+		{
+			r1 |
+		}
+		{
+			\time 2/4 r2 |
+		}
+	}
+	\time 4/4 r1 |
+	r1 |
+	r1\fermata |
+}
+{% endif %}

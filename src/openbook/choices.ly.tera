@@ -1,0 +1,182 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Choices"
+style = "Jazz"
+composer = "Mike Stern"
+piece = "Med. Straight 8th's"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "98199e35-cc01-42b0-9c8c-d31971749797"
+location = "New_Real_2:49"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2: real_books_archive.gi/newreal2.pdf, PDF pages 61-62, printed pages 49-50.
+	- form as printed: 1-bar N.C. pickup into repeated 26-bar A (with segno, 4-bar 1st ending, 1-bar 2nd ending) and 20-bar B (with "fine" at bar 17 and "Solo on form (AAB). After solos, D.S. al 2nd ending al fine.").
+	- A is printed on two staves: "(tenor & gtr., 8va b.)" on treble clef and "(bs. w/ pn. L.H.)" bass-line ostinato on bass clef; only the melody staff is transcribed here.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, segno, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 9 and bar 26: verify the descending triplet pitches (especially beats 3-4).
+	- A 2nd ending (D7(#9)): the scan shows a tie from a''2 into B bar 1 (c'1); check octave/tie intent between the 8va-bassa tenor/guitar line and B.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 1 s1 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		b1/c |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		g1:maj7.5+/c |
+		s1 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		bes1:m7 |
+		s1 |
+		b1:m7 |
+		s1 | \myEndLine
+		b1:m7 |
+		s1 |
+		s1 |
+		s1 | \myEndLine
+		a1:m7.5- |
+		s2 bes2/aes |
+		fis1:7sus4 |
+		s1 | \myEndLine
+		e1:7sus4 |
+		s1 |
+		s1 |
+		s1 |
+		ees1:m7+ | \myEndLine
+	} \alternative {
+		{
+			d1:7.9+ |
+			s1 |
+			s1 |
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			d1:7.9+ | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:m7 |
+	s1 |
+	bes1/ges |
+	s1 |
+	f1/des |
+	g1/ees | \myEndLine
+	g1/ees |
+	s1 |
+	f1:maj7 |
+	s1 |
+	fis1:m7 |
+	b1:m7 | \myEndLine
+	c1:maj7.11+ |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	c1:maj7.11+ |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Straight 8th's" 2 = 89
+	\time 2/2
+	\key c \major
+
+	\partial 1 r2^\markup{ \bold\tiny {N.C.} } r4 r8 ges''8 ~ |
+
+	\repeat volta 2 {
+		ges''1^\segno |
+		f''2 e''2 |
+		d''1 ~ |
+		d''2.. a'8 |
+		fis'1 ~ |
+		fis'1 ~ |
+		fis'1 ~ |
+		fis'2.. c'''8 |
+		\times 2/3 { bes''2 ges''4 } \times 2/3 { f''4 bes'4 f'8 fis'8 } |
+		e'2 ges''2 ~ |
+		ges''1 ~ |
+		ges''1 |
+		fis'2 g''2 ~ |
+		g''1 ~ |
+		g''1 |
+		R1 |
+		r2 r4 r8 ges''8 ~ |
+		ges''1 |
+		f''2 e''2 |
+		d''1 ~ |
+		d''2.. a'8 |
+		fis'1 ~ |
+		fis'1 ~ |
+		fis'1 ~ |
+		fis'2.. c'''8 |
+		\times 2/3 { bes''2 ges''4 } \times 2/3 { f''4 bes'4 a'8 aes'8 } |
+	} \alternative {
+		{
+			f'1 ~ |
+			f'1 ~ |
+			f'1 |
+			r2 r4 r8 ges''8 |
+		}
+		{
+			bes''2 a''2 |
+		}
+	}
+
+	c'1 ~ |
+	c'2 d'2 |
+	e'1 ~ |
+	e'2 bes'2 |
+	c''2.. f'8 |
+	e'1 ~ |
+	e'1 |
+	d''2.. ees'8 |
+	e'2 d''2 |
+	d''2 e'2 |
+	a'1 |
+	e'2 d''2 |
+	e''1 ~ |
+	e''1 |
+	R1 |
+	R1 |
+	R1 _\markup{ \bold\tiny {fine} } |
+	R1 |
+	R1 |
+	r2 r4 r8 \parenthesize ges''8 _\markup{ \bold\tiny {Solo on form (AAB). After solos, D.S. al 2nd ending al fine.} } |
+}
+{% endif %}

@@ -1,0 +1,140 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Cool Green"
+style = "Jazz"
+composer = "Kenny Drew"
+piece = "Med. Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7f388828-dd97-4fbc-8daa-1e01addb3e08"
+location = "New_Real_3:90"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol 3 page: real_books_archive.gi/newreal3.pdf, PDF page 100, printed page 90.
+	- form as printed: 8-bar Intro, repeated 11-bar A (Segno at bar 1, Coda sign at bar 11), repeated 12-bar Solos B ("After solos, D.S. al Coda"), and 4-bar repeated End/Coda with 1st and 2nd endings.
+	- lower harmony notes in Intro bar 4, A bars 4, 6, 10, 11, and Coda endings are omitted; top voice is transcribed as the melody.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bar 5: the scan has a dotted quarter (bes'4.) followed by two beamed eighths (g'8 f'8) and a quarter rest (3.5 beats); transcribed as bes'4. g'8 f'4 r4.
+	- A bar 3: the scan has r8 aes'8 g'4 r4 followed by two triplets and an eighth (5+ beats); transcribed with r8 on beat 3 and 16th-note triplets to fit 4/4 and align D/F# on beat 4.
+	- A bar 10: the scan prints a half note on beat 2 followed by two eighths and a quarter rest; transcribed with a quarter note on beat 2 (e'4) to fit 4/4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	aes4.:maj7 des8:maj7 s2 | aes4.:maj7 des8:maj7 s2 | aes4.:maj7 des8:maj7 s2 | s4 ees2.:/g | \myEndLine
+	c1:m | c2:7 f2:m | aes4.:maj7 des8:maj7 s2 | aes4.:maj7 des8:maj7 s2 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d2:m d2:m/c | b4:m7.5- bes4:maj7 d2:m/a | aes2:dim7 g4:7 d4/fis | \myEndLine
+		g4:m ees4/g g2:m6 | s1 | d4:m bes4/d d2:m6 | s1 | \myEndLine
+		f2:7.9+.11+ e4:7.9+ ees4:7.9+ | a1:7.5+ | d1:m6.9 | s4 a2.:7.5-.9- | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		d1:m6 | e2:m7.5- a2:7 | d1:m6 | d1:7 | \myEndLine
+		g1:m7 | s1 | d1:m6 | s1 | \myEndLine
+		e1:7.9+ | a1:7.5+ | d1:m6 | e2:m7.5- a2:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		aes4.:maj7 des8:maj7 s2 | aes4.:maj7 des8:maj7 s2 | aes4.:maj7 des8:maj7 s2 |
+	} \alternative {
+		{
+			s4 ees2.:/g | \myEndLineVoltaNotLast
+		}
+		{
+			s4 d2.:m6.9.11+ | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Swing" 4 = 150
+	\time 4/4
+	\key d \minor
+
+	% Intro
+	f'8 ges'8 r8 f'8 ~ f'2 |
+	f'8 ges'8 r8 f'8 ~ f'8 f'8 r8 f'8 |
+	f'8 ges'8 r8 f'8 ~ f'2 |
+	r4 g'2. |
+
+	bes'4. g'8 f'4 r4 |
+	\times 2/3 { g'4 g'4 g'4 } g'8 aes'8 r4 |
+	f'8 ges'8 r8 f'8 ~ f'2 |
+	f'8 ges'8 r8 f'8 ~ f'8 f'8 r8 a8 |
+
+	% A
+	\repeat volta 2 {
+		a8^\markup { \musicglyph #"scripts.segno" } d'8 f'8 c'8 ~ c'8 a8 d'8 f'8 |
+		b8 d'8 f'8 bes8 ~ bes8 a8 d'8 f'8 |
+		r8 aes'8 g'4 r8 \times 2/3 { d''16 e''16 d''16 } b'8 \times 2/3 { c''16 d''16 e''16 } |
+
+		d''2 bes'8 c''8 r8 d''8 |
+		r4 \times 2/3 { e'8 f'8 g'8 } \times 2/3 { a'8 bes'8 a'8 } g'8 ees'8 |
+		e'2 f'8 ges'8 r8 e'8 |
+		r8 d'8 r8 f'8 r8 g'8 a'8 bes'8 |
+
+		b'2. g'8 aes'8 ~ |
+		aes'2 \times 2/3 { f'8 g'8 a'8 } g'8 f'8 |
+		d'8 e'8 ~ e'4 e'8 e'8 r4 |
+		r4 ees'2 r4^\markup { \musicglyph #"scripts.coda" } |
+	}
+
+	% B (Solos)
+	\repeat volta 2 {
+		r1^\markup { Solos } | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1_\markup { \bold\tiny {After solos, D.S. al Coda} } |
+	}
+
+	% End (Coda)
+	\repeat volta 2 {
+		f'8^\markup { \musicglyph #"scripts.coda" } ges'8 r8 f'8 ~ f'2 |
+		f'8 ges'8 r8 f'8 ~ f'8 f'8 r8 f'8 |
+		f'8 ges'8 r8 f'8 ~ f'2 |
+	} \alternative {
+		{
+			r4 g'2. |
+		}
+		{
+			r4 e'2.\fermata |
+		}
+	}
+}
+{% endif %}

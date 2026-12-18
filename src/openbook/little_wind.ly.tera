@@ -1,0 +1,127 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Little Wind"
+style = "Jazz"
+composer = "Geri Allen"
+piece = "Medium Straight 8th's/Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a28a210a-cce7-4cf1-86cd-9a3d4ec07a90"
+location = "New_Real_2:189"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 201-202, printed pages 189-190.
+	- form as printed: repeated 8-bar A (4/4, synth melody on 2nd x only), repeated 8-bar B (4/4, piano solo vamp till cue, continue to C), and repeated 8-bar C (7/4, synth melody in bars 5-8; 3rd & following x's: piano solo indef.; on cue D.C. play A, vamp & fade on B).
+	- B and C bars 1-4 without synth melody are represented as rests in VoiceReal to preserve bar alignment.
+	TODO:
+	- proofread every note, rhythm, chord, and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- C bars 5-8: verify the exact rhythm and pitches of the synth melody in 7/4 against the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes2:5.9/d c2:5.9/e |
+		g2:7sus4 a2:m7 |
+		s2 fis2:maj7sus4/dis |
+		e1:maj7sus4/dis | \myEndLine
+		bes2:5.9/d c2:5.9/e |
+		g2:7sus4 a2:m7 |
+		s2 fis2:maj7sus4/f |
+		e1:maj7sus4/fis | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		bes2:5.9/d c2:5.9/e |
+		g2:7sus4 a2:m7 |
+		s2 fis2:maj7sus4/dis |
+		e1:maj7sus4/dis | \myEndLine
+		bes2:5.9/d c2:5.9/e |
+		g2:7sus4 a2:m7 |
+		s2 fis2:maj7sus4/f |
+		e1:maj7sus4/fis | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		s2 fis2:maj7sus4/dis e2.:maj7sus4/gis |
+		s2 a2:maj7sus4/dis e2.:maj7sus4/fis |
+		s2 fis2:maj7sus4/dis e2.:maj7sus4/gis |
+		s2 a2:maj7sus4/dis e2.:maj7sus4/f | \myEndLine
+		s2 fis2:maj7sus4/dis e2.:maj7sus4/gis |
+		s2 a2:maj7sus4/dis e2.:maj7sus4/fis |
+		s2 fis2:maj7sus4/dis e2.:maj7sus4/gis |
+		s2 a2:maj7sus4/dis b2.:maj7sus4/f | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Straight 8th's/Latin" 4 = 195
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		a'1 |
+		a'4. bes'8 ~ bes'2 |
+		b'1 ~ |
+		b'4 gis'2. |
+		c''4. a'8 ~ a'2 ~ |
+		a'2 g'2 |
+		fis'1 |
+		gis'1 |
+	}
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	}
+
+	\time 7/4
+	\repeat volta 2 {
+		r1 r2. |
+		r1 r2. |
+		r1 r2. |
+		r1 r2. |
+		d''2. ees''4 d''2. |
+		e''2. e''8 d''8 c''2. |
+		bes'2. aes'4 bes'2. |
+		a'2. a'8 g'8 d'2. |
+	}
+}
+{% endif %}

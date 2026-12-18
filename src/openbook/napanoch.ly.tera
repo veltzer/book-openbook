@@ -1,0 +1,141 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Napanoch"
+style = "Jazz"
+composer = "Dave Liebman"
+piece = "Fast Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cc2e2dc3-776f-4f63-888e-bfc599fc3aec"
+location = "New_Real_2:239-240"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 251-252, printed pages 239-240.
+	- form as printed: 8-bar repeated Intro (pn. & bs.), 16-bar A (segno at bar 1, Coda sign at bar 12), 16-bar B (sample sax fill), and 4-bar Coda (Slowly, N.C. to Eb/Em with fermata).
+	- performance notes on scan: "Head is played twice. Solo on A; B may be inserted on cue. After solos, D.S. al Coda (repeat before taking Coda)." "Melody is freely interpreted. Solos may also be over an F# minor tonality till cue. Eb/Emi chord is optional for solos."
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro: piano and bass rhythmic vamp omitted from the melody voice.
+	- A bar 4, 8, 12, 16: rhythm of the descending figure (bes'4 g'8 ees'8 d'2) is slightly ambiguous in the scan's beaming.
+	- B bar 7-8: rhythm around the barline (c''2 b'8 bes'8 c''4 | c''4. bes'8 ...) should be verified against the recording.
+	- Coda: written as top melody voice; lower harmony notes (pn. & sax.) and bass line are omitted.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		fis1:m7.11 | s1 | g1:9sus4 | s1 | \myEndLine
+		fis1:m7.11 | s1 | f1:9sus4 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f1:/fis | s1 | s1 | ees1:/e | \myEndLine
+	f1:/fis | s1 | s1 | ees1:/e | \myEndLine
+	f1:/fis | s1 | s1 | ees1:/e | \myEndLine
+	f1:/fis | s1 | s1 | ees1:/e | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		fis1:m7.11 | s1 | g1:9sus4 | s1 | \myEndLine
+		fis1:m7.11 | s1 | f1:9sus4 | s1 | \myEndLine
+		fis1:m7.11 | s1 | g1:9sus4 | s1 | \myEndLine
+		fis1:m7.11 | s1 | f1:9sus4 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	s1 | s1 | s1 | ees1:/e | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast Swing" 4 = 284
+	\time 4/4
+	\key c \major
+
+	% Intro
+	\repeat volta 2 {
+		r1^\markup { "(pn. & bs.)" } | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+	}
+
+	% Section A
+	\grace c''8 e''2\trill^\markup { \musicglyph #"scripts.segno" "(sax w/ pn., F# pedal)" } dis''2 |
+	r2 d''8 cis''8 e''8 d''8 |
+	cis''4 e''4 d''4. b'8 |
+	bes'4 g'8 ees'8 d'2 |
+
+	\grace c''8 e''2\trill dis''2 |
+	r2 d''8 cis''8 e''8 d''8 |
+	cis''4 e''4 d''4. b'8 |
+	bes'4 g'8 ees''8 d''2 |
+
+	\grace c''8 e''2\trill dis''2 |
+	r2 d''8 cis''8 e''8 d''8 |
+	cis''4 e''4 d''4. b'8 |
+	bes'4 g'8 ees'8 d'2^\markup { \musicglyph #"scripts.coda" } |
+
+	\grace c''8 e''2\trill dis''2 |
+	r2 d''8 cis''8 e''8 d''8 |
+	cis''4 e''4 d''4. b'8 |
+	bes'4 g'8 ees''8 d''2 |
+
+	% Section B
+	\repeat volta 2 {
+		a'1^\markup { "(sample sax fill)" } ~ |
+		a'2 g'8 d''8 e''8 b'8 |
+		c''1 |
+		c''4. b'8 g'8 d''8 e''8 b'8 |
+
+		a'1 ~ |
+		a'4. g'8 d''8 g''8 e''8 b'8 |
+		c''2 b'8 bes'8 c''4 |
+		c''4. bes'8 a'8 g'8 f'8 e'8 |
+
+		a'1 ~ |
+		a'4. g'8 d''8 e''8 b'8 a'8 |
+		c''1 |
+		r2 g'8 d''8 e''8 b'8 |
+
+		a'1 ~ |
+		a'4. g'8 d''8 e''8 bes'8 d''8 |
+		c''4. bes'8 ~ bes'8 a'8 bes'8 c''8 |
+		b'4 bes'8 a'8 g'8 f'8 e'8 d'8 _\markup{ \bold\tiny {D.S. al Coda} } |
+	}
+
+	% Coda
+	a''2^\markup { \musicglyph #"scripts.coda" "Slowly (N.C.)" } fis''2 |
+	a''4 fis''4 g''4 a''4 |
+	\times 2/3 { fis''2 e''2 d''2 } |
+	\times 2/3 { ees''2 d''2 bes'2\fermata } |
+}
+{% endif %}

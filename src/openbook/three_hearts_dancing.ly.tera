@@ -1,0 +1,198 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Three Hearts Dancing"
+style = "Jazz"
+composer = "Steve Erquiaga"
+piece = "Medium Straight 1/8's"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a89b6a25-4a5a-4d0c-8c16-68da637d51b1"
+location = "New_Real_2:367"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 379-380, printed pages 367-368.
+	- form: A (16 bars, repeated, "Tacet 1st x"), B (16 bars), C (20 bars), D (7-bar repeated section with 8-bar first ending and 5-bar second ending), Instr (8-bar guitar solo section), then D.C., solo on A (no repeat), play B, C, vamp & fade on D (first ending).
+	- where the guitar part splits into dyads or voicings (parts of A, B, and D), the upper melody line is transcribed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 1-2: verify whether E is Eb (per key signature) or E natural (matching Gmi6).
+	- B bars 1-4: verify exact octaves and rhythms of the upper voice over G9sus and G13(b9).
+	- D: verify exact pitches of the 16th-note runs and the split-voice bars (bars 5-7, 13-15).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g4.:m9/d g4.:m6/d | s2. | d2.:m11 | s2. | \myEndLine
+		bes4.:maj7 a4.:7/bes | s2. | g4.:m6 g4.:m | s2. | \myEndLine
+		ees4.:6 ees4.:maj7 | s2. | c4.:m6 c4.:m7 | s2. | \myEndLine
+		f4.:5.9/a a4.:m7.5- | s2. | aes2.:9.11+ | s2. | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g2.:9sus4 | s2. | g2.:13.9- | s2. | \myEndLine
+	c2.:m11 | s2. | c2.:m9/bes | s2. | \myEndLine
+	a2.:13.9- | s2. | d4.:7.5+.9+ d4.:9 | s2. | \myEndLine
+	g2.:9sus4 | s2. | des2./g | s2. | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c2.:m11 | s2. | f2.:13 | s2. | \myEndLine
+	bes2.:maj7.5+ | s2. | ees4.:6 ees4.:maj7 | s2. | \myEndLine
+	f4.:5.9/a a4.:m7.5- | s2. | aes2.:9.11+ | s2. | \myEndLine
+	g4.:m f4./g | s2. | f4./g g4.:m | s2. | \myEndLine
+	s2. | s2. | s2. | s2. | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		s2. | s2. | s2. | s2. | \myEndLine
+		s2. | s2. | s2. |
+	} \alternative {
+		{
+			s2. | \myEndLineVoltaNotLast
+			s2. | s2. | s2. | s2. | \myEndLine
+			s2. | s2. | s2. | \myEndLineVoltaNotLast
+		}
+		{
+			s2. | s2. | s2. | s2. | \myEndLine
+			s2. | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	g2.:m7 | f2.:6 | ees2.:maj9 | s2. | \myEndLine
+	d2.:m7 | s2. | s2. | s2. | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Straight 1/8's" 4 = 106
+	\time 3/4
+	\key bes \major
+
+	\repeat volta 2 {
+		d''4. ees''4. |
+		d''2 ees''16 f''16 g''16 a''16 |
+		g''4. a''4. ~ |
+		a''2. |
+		g''4 a''4 g''8 f''8 ~ |
+		f''2 \tuplet 3/2 { f''8 e''8 f''8 } |
+		e''4. d''4. ~ |
+		d''4. e''8( f''8 g''8) |
+		c'''4. bes''4. |
+		a''2 a''8 g''16 bes''16 |
+		c''4. bes'4. ~ |
+		bes'4 c'8 d'8 ees'8 f'8 |
+		g'4 a'2 ~ |
+		a'2 a'16 f''16 g''8 |
+		c'''4. bes''4. ~ |
+		bes''2. |
+	}
+
+	a''4. a''4. ~ |
+	a''2 a''8 a''8 |
+	aes''4. aes''4. ~ |
+	aes''4. c'''8 r8 bes''16 c'''16 |
+	d'''4. ees'''4. ~ |
+	ees'''4. d'''4. |
+	d'''4. c'''4. ~ |
+	c'''2. |
+	bes''4. bes''4. ~ |
+	bes''2 bes''8 a''16 b''16 |
+	bes''4. a''4. ~ |
+	a''2 a''8 g''8 |
+	d'''8( c'''8) a''4 r8 g''8 |
+	a''8 bes''8 c'''4. d'''8 |
+	d'''4 \tuplet 3/2 { des'''4 ees'''4 f'''4 } |
+	g'''2 g'''16 f'''16 g'''8 |
+
+	c'''4. d'''4. ~ |
+	d'''2. |
+	c'''4. d'''4. ~ |
+	d'''4 d''8 ees''8 f''8 g''8 |
+	c'''4. a''4. ~ |
+	a''2 \tuplet 3/2 { a''8 a''8 b''8 } |
+	c'''4. bes''4. ~ |
+	bes''2. |
+	g'4 a'2 ~ |
+	a'2 a'8 g'16 a'16 |
+	a'4. g'4. ~ |
+	g'2 g'8 f'16 g'16 |
+	g'4. a'4. ~ |
+	a'4. f'16\staccato g'16\staccato a'8\staccato bes'8\staccato |
+	g'4. bes'4. ~ |
+	bes'2. ~ |
+	bes'2. ~ |
+	bes'2. ~ |
+	bes'2. ~ |
+	bes'2. |
+
+	\repeat volta 2 {
+		r8 d'16 g'16 d''16 c''16 b'8 d'''4\staccato |
+		r8 d'''4 c'''8 r4 |
+		r8 c'''4 bes''8 r8 d''8 |
+		c''8 a'16 f'16 c''8 a'16 f'16 g'8 a'8 |
+		r8 d''8 r8 f''8 r4 |
+		e''2. |
+		r4 r8 g''8 a''4 |
+	} \alternative {
+		{
+			d'16 g'16 c''8\staccato d'''8\staccato a''16 g''16 d'''8\staccato c'''8\staccato |
+			r8 d'16 g'16 d''16 c''16 b'8 d'''4\staccato |
+			r8 d'''4 c'''8 r4 |
+			r8 c'''4 bes''8 r4 |
+			r8 c''16 a'16 f'8 c''16 a'16 f'8 g'8 |
+			r8 d''8 r8 f''8 r4 |
+			r8 g'8 ~ g'4 a'8 bes'8 |
+			ees''4 d'''16 c'''16 a''16 g''16 d'''4\staccato |
+		}
+		{
+			ees'16 f'16 g'16 a'16 bes'8\staccato c''16 d''16 ees''8 f''8 |
+			r8 d'16 g'16 d''16 c''16 b'8 d'''4\staccato |
+			r8 d'''4 c'''8 r4 |
+			r8 c'''4 bes''8 r4 |
+			r8 c''16 a'16 f'8 c''16 a'16 f'8 g'8 |
+		}
+	}
+
+	r2. |
+	r2. |
+	r2. |
+	r2. |
+	r2. |
+	r2. |
+	r2. |
+	r2. _\markup{ \bold\tiny {D.C.} } |
+}
+{% endif %}

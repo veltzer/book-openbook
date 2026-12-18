@@ -1,0 +1,251 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Velho Piano"
+style = "Jazz"
+composer = "Dori Caymmi, Paulo Cesar Pinheiro"
+piece = "Med.-Slow Bossa"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "35483736-bb3d-4736-b96e-8ea8b6eb0be1"
+location = "New_Real_2:403"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 415-416, printed pages 403-404.
+	- form as printed: 2-bar repeated Intro, 16-bar A (with Segno), 8-bar B, 10-bar C (with Coda jump after bar 8; "Solo on ABC; After solos, D.S. al Coda"), 5-bar Double-Time Samba Coda in D major (Instr, repeated "Vamp & fade"), 8-bar optional Coda ("take first time, no solos"), 8-bar D, 8-bar E, and 5-bar Double-Time Samba End in E major (repeated "Vamp & fade").
+	- page note: "Melodic rhythm is freely interpreted."
+	TODO:
+	- proofread every note, rhythm, chord, repeat, segno/coda, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 4: verify beat 3 pitch (E4 vs F4) against recording.
+	- optional Coda bar 7 (Gmaj7 F#m7 Em7): verify triplet rhythm and pitches against scan/recording.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		a2:m9 f2:5.9/a |
+		d2:7/a f2:5.9/a | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	a2:m9 e2:7.5+ |
+	a2:m9 e2:7.5+ |
+	a2:m9 e2:7.5+ |
+	a2:m9 fis2:7.5+ | \myEndLine
+	b2:m9 fis2:7.5+ |
+	g2:maj7 fis2:m7 |
+	e2:m9 fis2:m7 |
+	g2:maj7 gis2:dim7 | \myEndLine
+	a2:m9 e2:7.5+ |
+	a2:m9 e2:7.5+ |
+	a2:m9 e2:7.5+ |
+	a2:m9 fis2:7.5+ | \myEndLine
+	b2:m9 e2:7.5+ |
+	a2:m9 d2:7.9- |
+	g2:maj7 g2:7 |
+	g2:6 g4:aug g4 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	cis1:m11 |
+	fis2:7sus4 fis2:7.5- |
+	b2:maj9 cis2:m9 |
+	dis2:m7 gis2:m9 | \myEndLine
+	c1:m11 |
+	f2:7sus4 f2:7.5- |
+	bes2:maj9 ees2:9 |
+	aes2:m7 ees2:7.9- | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a2:m9 e2:7.5+ |
+	a2:m9 e2:7.5+ |
+	a2:m9 e2:7.5+ |
+	a2:m9 fis2:7.5+ | \myEndLine
+	b2:m9 fis2:7.5+ |
+	g2:maj7 fis2:m7 |
+	e2:m7 fis2:m7 |
+	g2:maj7 a2:9sus4 | \myEndLine
+	d1:maj9 |
+	a1:9sus4 | \myEndLine
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	\repeat volta 2 {
+		d1:maj9 |
+		s1 |
+		s1 |
+		a1:9sus4 |
+		s1 | \myEndLine
+	}
+	d1:maj9 |
+	a1:9sus4 |
+	d1:maj9 |
+	cis2:m7.5- fis2:7.5+ | \myEndLine
+	b2:m9 b2:m7+ |
+	b2:m9 e2:9 |
+	g4:maj7 fis4:m7 e2:m7 |
+	d1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	ees1:m11 |
+	aes2:7sus4 aes2:7.5- |
+	des2:maj9 ees2:m9 |
+	f2:m7 bes2:m9 | \myEndLine
+	d1:m11 |
+	g2:7sus4 g2:7.5- |
+	c2:maj7 f2:9 |
+	bes2:m7 f2:7.5+ | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	b2:m9 fis2:7.5+ |
+	b2:m9 fis2:7.5+ |
+	b2:m9 fis2:7.5+ |
+	b2:m9 gis2:7.5+ | \myEndLine
+	cis2:m9 gis2:7.5+ |
+	a2:maj7 gis2:m7 |
+	fis2:m7 gis2:m7 |
+	a2:maj7 b2:9sus4 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		e1:maj9 |
+		s1 |
+		s1 |
+		b1:9sus4 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med.-Slow Bossa" 4 = 75
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+	}
+
+	r4^\segno a'8 b'8 \tuplet 3/2 { c''4 b'4 gis'4 } |
+	a'2 r8 b'8 \tuplet 3/2 { c''8 b'8 gis'8 } |
+	\tuplet 3/2 { a'4 b'4 c''4 } \tuplet 3/2 { c''4 b'4 gis'4 } |
+	\tuplet 3/2 { a'4 g'4 a'4 } e'8 ais'8 b'8 cis''8 |
+	\tuplet 3/2 { d''4 cis''4 b'4 } \tuplet 3/2 { cis''4 b'4 ais'4 } |
+	\tuplet 3/2 { b'4 a'4 g'4 } \tuplet 3/2 { a'4 g'4 fis'4 } |
+	\tuplet 3/2 { g'4 fis'4 e'4 } \tuplet 3/2 { cis''4 b'4 fis'4 } |
+	b'1 |
+	r4 a'8 b'8 \tuplet 3/2 { c''4 b'4 gis'4 } |
+	a'2 r8 b'8 \tuplet 3/2 { c''8 b'8 gis'8 } |
+	\tuplet 3/2 { a'4 b'4 c''4 } \tuplet 3/2 { c''4 b'4 gis'4 } |
+	a'4 r8 fis'8 \tuplet 3/2 { e''4 d''4 cis''4 } |
+	\tuplet 3/2 { d''4 c''4 b'4 } b'8 a'8 b'8 c''8 |
+	a'2 r8 e'8 \tuplet 3/2 { g'8 fis'8 g'8 } |
+	b'1 ~ |
+	b'1 |
+
+	\tuplet 3/2 { r8 gis'8 a'8 } \tuplet 3/2 { b'8 cis''8 b'8 } cis''4 d''4 ~ |
+	d''4 \tuplet 3/2 { d''8 cis''8 dis''8 } r8 e''8 b'8 fis'8 |
+	fis'2 r8 gis'8 b'8 dis''8 |
+	fis'2 r4 ais'8 b'8 |
+	\tuplet 3/2 { r8 g'8 aes'8 } \tuplet 3/2 { bes'8 c''8 bes'8 } c''4 des''4 ~ |
+	des''4 \tuplet 3/2 { des''8 c''8 bes'8 } r8 ees''8 bes'8 f'8 |
+	f'2 bes'4 c''4 |
+	bes'8 aes'8 bes'2 r4 |
+
+	r4 a'8 b'8 \tuplet 3/2 { c''4 b'4 gis'4 } |
+	a'2 r8 b'8 \tuplet 3/2 { c''8 b'8 gis'8 } |
+	\tuplet 3/2 { a'4 b'4 c''4 } \tuplet 3/2 { c''4 b'4 gis'4 } |
+	a'4 r8 fis'8 \tuplet 3/2 { d''4 cis''4 ais'4 } |
+	\tuplet 3/2 { d''4 cis''4 b'4 } \tuplet 3/2 { cis''4 b'4 ais'4 } |
+	\tuplet 3/2 { b'4 a'4 g'4 } \tuplet 3/2 { a'4 g'4 fis'4 } |
+	g'4. e'8 \tuplet 3/2 { cis''4 b'4 fis'4 } |
+	g'4. e'8 \tuplet 3/2 { cis''4 b'4 gis'4 } |
+	e'1 ^\markup { \musicglyph #"scripts.coda" } |
+	r1 _\markup{ \bold\tiny {Solo on ABC; After solos, D.S. al Coda} } |
+
+	\key d \major
+	\time 2/2
+	\repeat volta 2 {
+		e'1 ^\markup { \musicglyph #"scripts.coda" } |
+		r2 \tuplet 3/2 { a'4 g'4 fis'4 } |
+		\tuplet 3/2 { e'4 d'4 e'4 } \tuplet 3/2 { fis'4 g'4 a'4 } |
+		a1 ~ |
+		a4 r4 \tuplet 3/2 { e'4 fis'4 g'4 } |
+	}
+	\time 4/4
+	e'1 ^\markup { \musicglyph #"scripts.coda" } |
+	r2 r8 a'8 \tuplet 3/2 { b'8 a'8 gis'8 } |
+	a'2 g'4. fis'8 |
+	g'4. e'8 \tuplet 3/2 { cis''4 b'4 ais'4 } |
+	\tuplet 3/2 { d''4 cis''4 b'4 } \tuplet 3/2 { cis''4 b'4 ais'4 } |
+	\tuplet 3/2 { cis''4 b'4 a'4 } gis'2 |
+	\tuplet 3/2 { fis'8 g'8 a'8 } \tuplet 3/2 { b'8 a'8 g'8 } \tuplet 3/2 { a'4 g'4 e'4 } |
+	fis'2 \tuplet 3/2 { cis''4 b'4 a'4 } |
+
+	\key c \major
+	\tuplet 3/2 { r8 bes'8 c''8 } \tuplet 3/2 { des''8 c''8 bes'8 } c''4 des''4 ~ |
+	des''4 \tuplet 3/2 { des''8 c''8 ees''8 } r8 f''8 c''8 g'8 |
+	g'2 r8 aes'8 bes'8 ees''8 |
+	aes'2. r4 |
+	\tuplet 3/2 { r8 a'8 b'8 } \tuplet 3/2 { c''8 b'8 a'8 } b'4 c''4 ~ |
+	c''4 \tuplet 3/2 { c''8 b'8 des''8 } r8 e''8 b'8 f'8 |
+	e'2 c''4 d''4 |
+	des''4 c''2. |
+
+	\key d \major
+	r4 b'8 cis''8 \tuplet 3/2 { d''4 cis''4 ais'4 } |
+	b'2 r8 cis''8 \tuplet 3/2 { d''8 cis''8 ais'8 } |
+	\tuplet 3/2 { b'4 cis''4 d''4 } \tuplet 3/2 { d''4 cis''4 ais'4 } |
+	b'4 r8 cis''8 \tuplet 3/2 { dis''4 cis''4 bis'4 } |
+	\tuplet 3/2 { cis''4 dis''4 e''4 } \tuplet 3/2 { e''4 dis''4 bis'4 } |
+	\tuplet 3/2 { cis''4 b'4 a'4 } \tuplet 3/2 { b'4 a'4 gis'4 } |
+	a'4. fis'8 \tuplet 3/2 { dis''4 cis''4 gis'4 } |
+	a'4. fis'8 \tuplet 3/2 { dis''4 cis''4 ais'4 } |
+
+	\key e \major
+	\time 2/2
+	\repeat volta 2 {
+		fis'1 |
+		r2 \tuplet 3/2 { b'4 a'4 gis'4 } |
+		\tuplet 3/2 { fis'4 e'4 fis'4 } \tuplet 3/2 { gis'4 a'4 b'4 } |
+		b1 ~ |
+		b4 r4 \tuplet 3/2 { fis'4 gis'4 a'4 } |
+	}
+}
+{% endif %}

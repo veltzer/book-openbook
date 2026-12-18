@@ -1,0 +1,153 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Dogs in the Wine Shop"
+style = "Jazz"
+composer = "Don Grolnick"
+piece = "Med. Latin/Straight 1/8's"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "fad11f89-d109-4b1e-9c55-9fd4f662a839"
+location = "New_Real_2:75"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 87-88, printed pages 75-76.
+	- form as printed: A (36 bars, Segno at bar 9), B (33 bars), C (42 bars, to Coda at bar 30), repeated solo form DEF (D 20 bars, E 29 bars, F 28 bars), G (16 bars, D.S. al Coda), and 5-bar Coda (marked End).
+	- meter printed as 3/4 (6/8), quarter = 202.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 18: second half has two eighths slurred from E4; read as F4-E4.
+	- B bar 9 / C bar 9: diamond whole/dotted-half synth cues (Eb5 / F5) omitted in VoiceReal; C bars 12-14 top voice of two-voice synth cue transcribed.
+	- C bar 3: third-line B4 has no flat printed; written as Bb4 by analogy with B bar 3 (Ebm6/9 -> Fm6/9).
+	- polychords Gb/Abmi, A/Emi, B/F#mi, and E/F#mi are written with bass-note slash notation (/aes, /e, /fis) in chord mode.
+	- multi-bar rests (tenor/synth fills) are written with R2.*N in VoiceReal and s2.*N in ChordsReal.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a2.:7sus4.9- | s2. | a2.:7.9+.5+/g | s2. | \myEndLine
+	g2.:7.9+.5+/f | s2. | c2.:7.9+.5+/e | s2. | \myEndLine
+	e2.:9sus4 | e2.:m9 | b2.:sus4.9 | s2. | \myEndLine
+	e2.:m11 | s2. | b2.:m11 | s2. | \myEndLine
+	d2.:m9+ | a2:7sus4 d4:m7 | a2.:m9 | g2.:6.9/a | \myEndLine
+	des2.:m11 | s2.*7 | ees2.:m11 | s2.*7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees2.:m7.11 | s2. | ees2.:m6.9 | s2. | \myEndLine
+	bes2.:7sus4/ees | s2. | ees2.:m7.11 | s2. | \myEndLine
+	f2.:7.9+.5+/ees | s2. | s2. | s2. | \myEndLine
+	ees2.:m11 | s2.*7 | \myEndLine
+	ees2.:7.9+.5+ | ges2./aes | a2./e | b2./fis | s2. | \myEndLine
+	f2.:m11 | s2.*7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f2.:m7.11 | s2. | f2.:m6.9 | s2. | \myEndLine
+	c2.:7sus4/f | s2. | f2.:m7.11 | s2. | \myEndLine
+	g2.:7.9+.5+/f | s2. | s2. | g2.:7.9+.5+/f | \myEndLine
+	s2. | s2. | f2.:m11 | s2.*14 | \myEndLine
+	s2. | bes4.:maj7.5- f4.:6.9/a | g2.:m11 | b2.:m11 | \myEndLine
+	e2./fis | ees2.:m11 | s2. | ees2.:m11 | s2.*3 | \myEndLine
+	ees2.:m7.11/bes | s2. | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		a2.:7sus4.9- | s2. | a2.:7.9+.5+ | s2. | \myEndLine
+		g2.:7.9+.5+ | s2. | c2.:7.9+.5+ | s2. | \myEndLine
+		e2.:m9 | s2. | b2.:m9 | s2. | \myEndLine
+		e2.:m9 | s2. | b2.:m9 | s2. | \myEndLine
+		d2.:m9 | s2. | a2.:m9 | s2. | \myEndLine
+
+		des2.:m11 | s2.*7 | ees2.:m11 | s2.*7 | \myEndLine
+		f2.:7.9+.5+/ees | s2.*3 | ees2.:m11 | s2.*3 | \myEndLine
+		ees2.:7.9+.5+ | ges2./aes | a2./e | b2./fis | s2. | \myEndLine
+
+		f2.:m11 | s2.*7 | g2.:7.9+.5+/f | s2.*3 | f2.:m11 | s2.*3 | \myEndLine
+		bes4.:maj7.5- f4.:6.9/a | g2.:m11 | b2.:m11 | e2./fis | \myEndLine
+		ees2.:m11 | s2.*5 | ees2.:m7.11/bes | s2. | \myEndLine
+	}
+	\endPart
+
+	\startPart
+	ees2.:m11 | s2.*11 | \myEndLine
+	a2.:7sus4.9- | a2.:7.9+.5+/g | g2.:7.9+.5+/f | c2.:7.9+.5+/e | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	bes4.:maj7.5- f4.:6.9/a | g2.:m11 | b2.:m11 | e2./fis | ees2.:m11 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Latin/Straight 1/8's" 4 = 202
+	\time 3/4
+	\key c \major
+
+	bes'2. ~ | bes'2. | c''2. ~ | c''2. |
+	bes'2. ~ | bes'2. | ees''2. ~ | ees''2. |
+	cis''2 d''4 ~ | d''4 cis''2 | a'2. ~ | a'2. |
+	d''2. ~ | d''2. | cis''2. ~ | cis''2. |
+	r4 a'2 | e'2 ( f'8 e'8 ) | \times 3/4 { d'2 e'4 d'4 } | c'2. |
+	R2.*8 | R2.*8 |
+
+	bes'4 r4 r4 | r4 r4 r8 c''8 | aes'2 c''4 | r2. |
+	r4 r8 ges'8 r4 | r4 r4 \times 2/3 { r8 ges'8 f'8 } | ees'2 bes'4 | r2. |
+	r2. | g'4 bes'16 aes'16 ges'8 ~ ges'8 ees'8 | ees'2. ~ | ees'2. |
+	R2.*8 |
+	bes'2. | aes'2. | fis'2. | gis'2. ~ | gis'2. |
+	R2.*8 |
+
+	c''4 r4 r4 | r4 r4 r8 d''8 | bes'2 d''4 | r2. |
+	r4 r8 aes'8 r4 | r4 r4 \times 2/3 { r8 aes'8 g'8 } | f'2 c''4 | r2. |
+	r2. | aes'4 c''16 bes'16 aes'8 ~ aes'8 ges'8 | ges'2. | aes'2 aes'8 bes'8 ~ |
+	bes'2. ~ | bes'2. | R2.*15 |
+	ees''4 c''4 ees''8 ees''8 | \times 3/4 { e'2 f'4 g'4 } | \times 3/4 { g'2. bes'8 c''8 } | \times 3/4 { cis''4 dis''4 e''2 } |
+	e''2. | bes'2. ~ | bes'2. | R2.*4 |
+	r2. | r2. |
+
+	\repeat volta 2 {
+		R2.*20 |
+
+		R2.*24 |
+		bes'2. | aes'2. | fis'2. | gis'2. ~ | gis'2. |
+
+		R2.*16 |
+		\times 3/4 { e'2 f'4 g'4 } | \times 3/4 { g'2. bes'8 c''8 } | \times 3/4 { cis''4 dis''4 e''2 } | e''2. |
+		R2.*6 | r2. | r2. |
+	}
+
+	R2.*12 |
+	bes'2. | c''2. | bes'2. | ees''2. |
+
+	\times 3/4 { e'2 f'4 g'4 } | \times 3/4 { g'2. bes'8 c''8 } | \times 3/4 { cis''4 dis''4 e''2 } | e''2.\fermata | r2.\fermata |
+}
+{% endif %}

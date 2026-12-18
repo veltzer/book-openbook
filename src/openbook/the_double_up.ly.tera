@@ -1,0 +1,118 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Double Up"
+style = "Jazz"
+composer = "Lee Morgan"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c4295be1-31dd-4528-ad4e-ad9f741296af"
+location = "New_Real_3:112"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3: real_books_archive.gi/newreal3.pdf, PDF page 122, printed page 112.
+	- form as printed: 2-beat pickup into repeated 12-bar A (head), repeated 12-bar B (solos with background horn riff), and 2-bar Coda (End).
+	- note on page: "Recording has one chorus in front (piano solo). Head is played twice before and after solos. Solo on B. Play background riff on last chorus of last soloist, D. S. al Coda."
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 8 (Eb7 D7): beat 1 rest is not printed in the scan; transcribed with r4 on beat 1.
+	- A bar 10 (C7): the rapid descending figure at the end of the bar has 5 notes after 3 beats of repeated f'8; transcribed as \times 2/3 { bes'16 aes' f' } ees'16 c'16 to fit 4/4.
+	- A bar 12 (Gm7 C7): only 2 beats of triplets are notated before the repeat/coda; padded with r2.
+	- Coda bar 2: verify top voice pitch of the final horn chord (c''2\fermata vs a'2\fermata).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2 s2 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:13.5- | bes1:7 | f1:13.5- | c2:m7 f2:7 | \myEndLine
+		bes1:7 | s1 | f2:7 bes2:7 | ees2:7 d2:7 | \myEndLine
+		g1:m7 | c1:7 | f2:7 d2:7 | g2:m7 c2:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f1:7 | bes1:7 | f1:7 | c2:m7 f2:7 | \myEndLine
+		bes1:7 | s1 | f2:7 bes2:7 | ees2:7 d2:7 | \myEndLine
+		g1:m7 | c1:7 | f2:7 d2:7 | g2:m7 c2:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	f1:7 | s2. f4:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 116
+	\time 4/4
+	\key f \major
+
+	\partial 2 \times 2/3 { r8 f'8 g'8 } \times 2/3 { a'8 c''8 a'8 } |
+
+	\repeat volta 2 {
+		f'1 |
+		r2 d'16 f' a' bes' c'' a' f' ees' |
+		f'16 g'16 r8 r4 r2 |
+		r8 c'16 des' f' g' f' fis' g' f' g' e' f' e' ees' f' |
+
+		d'16 bes16 r8 r4 r2 |
+		r2 f'16 ges' f' g' f' g' f' g' |
+		e'16 c'16 r8 r4 r2 |
+		r4 bes'8 a' g' f' e'16 d' cis' d' |
+
+		f'8 d'8 r4 r2 |
+		r8 f'8 f'8 f'8 f'8 f'8 \times 2/3 { bes'16 aes' f' } ees'16 c'16 |
+		c'4 r4 \times 2/3 { r8 f'8 g'8 } \times 2/3 { a'8 b'8 c''8 } |
+		\times 2/3 { ees''8 d''8 c''8 } \times 2/3 { bes'8 aes'8 f'8 } r2 |
+	}
+
+	\repeat volta 2 {
+		ees'16 f'16 r8 f'4 r2 |
+		r1 |
+		ees'16 f'16 r8 f'4 r2 |
+		r1 |
+
+		ees'16 f'16 r8 f'4 r2 |
+		r1 |
+		ees'16 f'16 r8 f'4 r2 |
+		r1 |
+
+		ees'16 f'16 r8 f'4 r2 |
+		ees'16 f'16 r8 f'4 r2 |
+		ees'16 f'16 r8 f'4 r2 |
+		r2 \times 2/3 { r8 f'8 g'8 } \times 2/3 { a'8 c''8 a'8 } |
+	}
+
+	f'1 |
+	r4 r8 c''8\marcato c''2\fermata |
+}
+{% endif %}

@@ -1,0 +1,204 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Wind Sprint"
+style = "Jazz"
+composer = "John Patitucci"
+piece = "Med. Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1c31b3a2-520c-4e29-accc-bd03f82a4957"
+location = "New_Real_2:429"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 page: real_books_archive.gi/newreal2.pdf, PDF pages 441-442, printed pages 429-430.
+	- form as printed: Intro (repeated 2-bar synth/bass vamp with 1.,2. / 3. endings, 4-bar held chord over bass line, and 4-bar melody), A (repeated 8-bar section), B (8 bars), C (repeated 4-bar section with segno at bar 1), D (20 bars with coda sign at bar 19), E (4-bar solo vamp), F (16-bar solo section, D.S. al Coda), and End/Coda (5 bars).
+	- in the two-staff synth/bass sections (Intro bars 1-8, B bars 5-8, and End/Coda), the top synth voice is transcribed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, segno/coda, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bars 9-11: verify exact pitches of the 16th-note syncopations.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		des1:maj7.11+.5+/c |
+		s1 |
+	} \alternative {
+		{
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			des1:maj7.11+.5+/c | \myEndLineVoltaLast
+		}
+	}
+	des1:maj7.11+.5+/c | s1 | s1 | s1 | \myEndLine
+	des1:maj7.11+.5+/c | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		des1:maj7.11+.5+/c | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a2:7.9+.5+ f4:/ees ees4:/d | bes1:maj7/c | ges1:maj7.11+ | f2:7sus des2:maj7.11+.5+/c | \myEndLine
+	des1:maj7.11+.5+/c | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		des1:maj7.11+.5+/c | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	a2:7.9+.5+ f4:/ees ees4:/d | bes1:maj7/c | ges1:maj7.11+ | f2:maj7sus4 g2:13.11+ | \myEndLine
+	des2:maj7.11+.5+/c f4:/ees ees4:/aes | c2:m11 bes2:m11 | f2:9^7/a aes2:13.11+ | g1:m7 | \myEndLine
+	f2:9^7/a g2:9^7/b | ges2:maj7/aes ees2:/f | des4:/ees des2.:6.9.7+ | f1:/c | \myEndLine
+	a2:/cis a2:7/cis | d2:m7 ees2:/f | s1 | bes1:maj7 | \myEndLine
+	a1:7.9+.5+ | d1:m7 | ees1:6.9.7+ | s1 | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	\repeat volta 2 {
+		a1:7.9+.5+ | s1 | d1:m7 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "F"
+	\startPart
+	\repeat volta 2 {
+		aes1:maj7/bes | s1 | ges1:maj7/aes | s1 | \myEndLine
+		ees1:maj7/f | des1:maj7/ees | des1:6.9.7+ | b1:maj7.11+ | \myEndLine
+		des1:maj7.11+.5+/c | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	ees1:6.9.7+ |
+	\repeat volta 2 {
+		des1:maj7.11+.5+/c | s1 | s1 | s1 |
+	} \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk" 4 = 126
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		r8. f''16 ~ f''8. ees''16 ~ ees''8. ees''16 ~ ees''4 ~ |
+		ees''8. d''16 ~ d''8 c''8 ~ c''2 ~ |
+	} \alternative {
+		{
+			c''1 |
+		}
+		{
+			c''2. r8. ges'16 ~ |
+		}
+	}
+	ges'1 ~ | ges'1 ~ | ges'1 ~ | ges'2. r8. f'16 |
+	f'8. c'16 ~ c'8. ees'16 des'8. c'16 ~ c'4 |
+	r2 r4 r8. ees'16 ~ |
+	ees'16 c'16 bes16 des'16 ees'8. c'16 ~ c'2 |
+	r1 |
+
+	\repeat volta 2 {
+		a'8. des'16 ~ des'8. ges'16 f'8. e'16 ~ e'4 ~ |
+		e'1 |
+		r1 |
+		r2 r4 r8. a'16 |
+		b'8\staccato r16 ges'16 f'8 e'8 a'8\staccato r16 des'16 e'16 d'16 c'8 ~ |
+		c'1 |
+		r1 |
+		r1 |
+	}
+
+	a'8. cis'16 ~ cis'8. aes'16 f'4 g'8. e'16 ~ |
+	e'2. r8. a'16 |
+	b'8\staccato r16 ges'16 f'8 e'8 a'8. ges'16 f'16 e'16 d'8 ~ |
+	d'2. r8. c''16 ~ |
+	c''1 ~ | c''1 ~ | c''1 ~ | c''1 |
+
+	\repeat volta 2 {
+		a'8.\segno des'16 ~ des'8. ges'16 f'8. e'16 ~ e'4 ~ |
+		e'2. r8. a'16 |
+		b'8\staccato r16 ges'16 f'8 e'8 a'8\staccato r16 des'16 e'16 d'16 c'8 ~ |
+		c'2. r8. bes'16 |
+	}
+
+	a'8. cis'16 ~ cis'8. aes'16 f'4 g'8. e'16 ~ |
+	e'2. ~ e'8 g'8 |
+	b'8\staccato r16 ges'16 f'8 e'8 a'8. ges'16 bes'8. aes'16 |
+	f'8. e'16 ~ e'8. f'16 dis'8 e'8 f'8 g'8 |
+	a'8. des'16 ~ des'8. ges'16 f'4 g'4 |
+	a'1 ~ |
+	a'1 |
+	r8 b'8 r4 d'4 bes'4 |
+	a'2 b'2 |
+	bes'1 ~ |
+	bes'1 |
+	r16 f'8. r4 d'4 \times 2/3 { r8 f'8 aes'8 } |
+	g'2 g'2 |
+	f'1 ~ |
+	f'2.. \times 2/3 { f'16 g'16 aes'16 } |
+	d''2 a'4 \times 2/3 { r8 bes'8 aes'8 } |
+	a'2 g'2 |
+	f'2.. e'8 ~ |
+	e'1^\coda ~ |
+	e'1 |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+	}
+
+	e'1 |
+	\repeat volta 2 {
+		r8. f''16 ~ f''8. ees''16 ~ ees''8. ees''16 ~ ees''4 ~ |
+		ees''8. d''16 ~ d''8 c''8 ~ c''2 ~ |
+		c''1 ~ |
+		c''1\fermata |
+	}
+}
+{% endif %}

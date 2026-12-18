@@ -1,0 +1,170 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Freedomland"
+style = "Jazz"
+composer = "Russ Ferrante"
+piece = "Med. Funk/Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "bb498f7f-d7cf-4e91-b02f-6927736ee8c6"
+location = "New_Real_3:123"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3: real_books_archive.gi/newreal3.pdf, PDF pages 133-134, printed pages 123-124.
+	- form as printed: repeated A (6 bars + 1st/2nd endings of 2 bars), repeated B (4 bars + 1st ending of 2 bars / 2nd ending of 4 bars), repeated C (4-bar bass riff, marked No chords), repeated D (2-bar synth solo vamp, "On cue, D.C. al Coda"), and End (Coda, 10 bars with repeated vamp & fade).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 1, 3, 6 and endings: verify exact 16th-note syncopations and rest placements in the synth melody.
+	- B bar 3-4: verify ledger-line pitches (b8. ais16 ~ ais8 gis8 ~ gis2 | b4 \times 2/3 { b8 ais gis } fis4. gis8).
+	- C: bass riff is represented as rests in the melody staff (marked "No chords" on page).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		fis2:3.5.9/ais b2:maj9.3^ | s2 cis2:13.11+ | fis2:13.4 e2:maj9.3^ | \myEndLine
+		b2:3.5.9/dis d2:13.4 | g2:maj7/b c2:m11 | s2. aes4:maj7/c | \myEndLine
+	} \alternative {
+		{
+			b1:maj9.3^/dis | bes4:maj9.3^/ees bes2:maj9.3^/d fis4:3.5.9/b | \myEndLineVoltaNotLast
+		}
+		{
+			b1:maj9.3^/dis | b1:maj9.3^/e | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		e2:maj9.3^/gis fis2:3.5.9/ais | b1:9.4 | dis2:3.5.9.11/e e2:6.9 | dis2:m7 gis2:m9 | \myEndLine
+	} \alternative {
+		{
+			e2:3.5.9.11 d2/e | cis2/e b2/e | \myEndLineVoltaNotLast
+		}
+		{
+			cis1:13.11+ | fis1:13.4 | s1 | s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		fis2 b2 | gis2:7 cis2:7 | fis2 b2 | gis2:7 cis2:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		fis2 b2 | gis2:7 cis2:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		e2:maj9.3^/gis fis2:3.5.9/ais | b1:9.4 | dis2:3.5.9.11/e e2:6.9 | dis2:m7 gis2:m9 | \myEndLine
+		e2:3.5.9.11 d2/e | cis2/e b2/e | e2:maj9.3^/gis fis2:3.5.9/ais | b1:9.4 | \myEndLine
+		dis2:3.5.9.11/e e2:6.9 | dis2:m7 gis2:m9 | cis1:13.11+ | fis1:13.4 | \myEndLine
+		g1:maj9/b | a1:maj9/b | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk/Latin" 4 = 122
+	\time 4/4
+	\key b \major
+
+	\repeat volta 2 {
+		cis''8 r8 r8. ais'16 r2 |
+		r2 fis'8. gis'16 ~ gis'8 fis'8 |
+		gis'8 r8 r4 r8. fis'16 r8 gis'8 |
+		r8. cis''16 r8 b'8 r8. d''16 r8 c''8 |
+		d''8 r8 r8. c''16 r2 |
+		r2 r8. ees''16 r4 |
+	} \alternative {
+		{
+			ais'2 r8. c''16 r4 |
+			r8. c''16 r8. cis''16 r2 |
+		}
+		{
+			ais'2 r8. cis''16 r4 |
+			ais'2. fis''4 |
+		}
+	}
+
+	\repeat volta 2 {
+		b4. cis'8 ~ cis'2 |
+		cis'2 \times 2/3 { r4 cis'4 b4 } |
+		b8. ais16 ~ ais8 gis8 ~ gis2 |
+		b4 \times 2/3 { b8 ais8 gis8 } fis4. gis8 |
+	} \alternative {
+		{
+			b1 ~ |
+			b2. r4 |
+		}
+		{
+			gis1 ~ |
+			gis1 |
+			r1 |
+			r1 |
+		}
+	}
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	}
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+	}
+
+	\repeat volta 2 {
+		b4. cis'8 ~ cis'2 |
+		cis'2 \times 2/3 { r4 cis'4 b4 } |
+		b8. ais16 ~ ais8 gis8 ~ gis2 |
+		b4 \times 2/3 { b8 ais8 gis8 } fis4. gis8 |
+		b1 ~ |
+		b2. r4 |
+		b4. cis'8 ~ cis'2 |
+		cis'2 \times 2/3 { r4 cis'4 b4 } |
+		b8. ais16 ~ ais8 gis8 ~ gis2 |
+		b4 \times 2/3 { b8 ais8 gis8 } fis4. gis8 |
+		gis1 ~ |
+		gis1 |
+		r1 |
+		r1 |
+	}
+}
+{% endif %}

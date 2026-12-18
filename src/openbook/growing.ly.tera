@@ -1,0 +1,168 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Growing"
+style = "Jazz"
+composer = "John Patitucci"
+piece = "Med. Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "718b0068-6feb-48f4-badc-35a21baeebb2"
+location = "New_Real_2:126"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the New Real Book Vol. 2 scan: real_books_archive.gi/newreal2.pdf, PDF page 138, printed page 126.
+	- form: 8-bar Intro (C#m7 bass vamp), repeated A (segno at start, 9 bars + 4-bar 1st/2nd endings), repeated B (4 bars + 3-bar 1st ending / 5-bar 2nd ending; solos on AABB, D.S., vamp and fade on B 1st ending).
+	TODO:
+	- proofread every note, rhythm, chord, repeat, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 5-6: check the syncopated 16th-note rhythms and exact pitches under Ebma9(b5), C/D, Bb/C, F/G, C7(#9,#5).
+	- B bars 2 and 5-7: check inner-bar rhythms and pickups in the 1st and 2nd endings.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	cis1:m7 |
+	s1 |
+	cis1:m7 |
+	s1 | \myEndLine
+	cis1:m7 |
+	s1 |
+	cis1:m7 |
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		b2:m7.5- bes2:maj7 |
+		f2:5.9/a aes2:13 |
+		g2:m7 bes4:maj7/c aes4:maj7/bes |
+		f2:m7 c8/d d4.:7 | \myEndLine
+		ees2:maj9.5- c4/d bes4/c |
+		f2/g c2:7.9+.5+ |
+		ees1:maj7/f |
+		e1:maj13.11+ | \myEndLine
+		f2/gis e2/gis |
+	} \alternative {
+		{
+			cis1:m7 |
+			s1 |
+			s1 |
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			cis1:m7 |
+			s1 |
+			s1 |
+			cis1:m7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		b1:maj7 |
+		c2:m7.5- f2:7.9+.5+ |
+		bes1:m11 |
+		e2.:9sus4 a4:maj7 | \myEndLine
+	} \alternative {
+		{
+			a2:maj7 d2:9sus4 |
+			g1:maj7 |
+			cis2:m7 fis2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			a1:maj7 |
+			dis2:7.9-.5+ gis2:7.9+.5+ |
+			cis1:m7 |
+			s1 |
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk" 4 = 100
+	\time 4/4
+	\key c \major
+
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r2 r8 bes'8 c''8 bes'8 |
+
+	\repeat volta 2 {
+		a'4.^\segno g'16 f'16 g'8 a'8 bes'8 c''8 ~ |
+		c''8 a'8 bes'8 g'8 aes'8 f'8 ees'8 des'8 |
+		des'4. c'8 ~ c'2 ~ |
+		c'8 f'8 g'8 f'8 g'8 f'8 r8 bes'8 |
+		g'8 d'16 r16 g'16 r16 g'8 ~ g'8. f'16 d'8 e'16 f'16 ~ |
+		f'4. g'16 f'16 g'16 a'8. bes'16 a'8. |
+		c''2. \tuplet 3/2 { d''8 ees''8 d''8 } |
+		cis''2. \tuplet 3/2 { b'8 bes'8 a'8 } |
+		a'2 gis'4. fis'8 ~ |
+	} \alternative {
+		{
+			fis'4 r4 r2 |
+			r1 |
+			r1 |
+			r1 |
+		}
+		{
+			fis'4 r4 r2 |
+			r1 |
+			r1 |
+			r2 r16 gis'16 a'16 b'16 cis''8 dis''8 |
+		}
+	}
+
+	\repeat volta 2 {
+		b'1 |
+		r2 r16 d''16 c''16 d''16 bes'8 aes'8 |
+		aes'1 |
+		r2 r8 d''8 cis''8 a'8 ~ |
+	} \alternative {
+		{
+			a'2 r4 r16 g'16 a'16 b'16 |
+			b'1 |
+			r8 fis'16 gis'16 a'8 b'8 r8 gis'16 a'16 b'8 cis''8 |
+		}
+		{
+			a'2. \tuplet 3/2 { fis'8 gis'8 a'8 } |
+			b'4. a'8 gis'8 fis'8 e'8 dis'8 |
+			cis'1 |
+			r1 |
+			r1^\markup { "D.S., vamp & fade on B (1st end.)" } |
+		}
+	}
+}
+{% endif %}

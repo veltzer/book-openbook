@@ -1,0 +1,165 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Punjab"
+style = "Jazz"
+composer = "Joe Henderson"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "103f5ae6-94ba-49c1-be5d-9c8f902fb6b1"
+location = "New_Real_3:297"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 pages: real_books_archive.gi/newreal3.pdf, PDF pages 307-308, printed pages 297-298.
+	- form as printed: 4-bar repeated Intro, repeated 18-bar head (10-bar A with Segno at start, 8-bar B with Coda sign at bar 8), 18-bar repeated Solos (10-bar C, 8-bar D; D.S. al Coda after solos, playing head twice before Coda), and 4-bar Coda (End).
+	- harmonized horn/piano lines are reduced to the top melody voice; solo sections C and D use rests for the melody.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, segno/coda, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Intro bar 1 beat 3 (and B bar 7): check articulation on C#5 (staccato quarter vs eighth).
+	- A bar 4-6: verify accidentals and tie on the Fmi9(b5) - Bb7(b5) phrase (lower harmony notes omitted).
+	- B bar 5 beat 2: verify third note of the triplet (C5 natural vs C#5).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		g4.:maj7 a4.:maj7 b4:maj7 |
+		c1:maj7.5- |
+		g4.:maj7 a4.:maj7 b4:maj7 |
+		c1:maj7.5- | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1:maj7.13 |
+		s2 bes2:13.9- |
+		ces1:maj7 |
+		g2.:13 aes4:maj7 | \myEndLine
+		f1:m9.5- |
+		bes1:7.5- |
+		e1:6.9.11+ |
+		s1 | \myEndLine
+		s1 |
+		s2 ees4.:7.9- aes8:maj7 | \myEndLine
+
+		\myMark "B"
+		aes1:maj7 |
+		g1:13 |
+		ges2:13 ces2:maj7 |
+		e2:9 f2:9 | \myEndLine
+		a4:13 aes4:maj7 g4:maj7 f4:13 |
+		f1:9sus4 |
+		g4.:maj7 a4.:maj7 b4:maj7 |
+		c1:maj7.5- | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		d1:maj7 |
+		s1 |
+		bes2:13.9- b2:maj7 |
+		aes1:maj7 | \myEndLine
+		f1:m7.5- |
+		bes1:7 |
+		e1:6.9.11+ |
+		s1 | \myEndLine
+		s1 |
+		ees1:7.9- | \myEndLine
+
+		\myMark "D"
+		aes1:maj7 |
+		g1:13 |
+		ges2:13 ces2:maj7 |
+		f1:9 | \myEndLine
+		f1:9sus4 |
+		s1 |
+		g4.:maj7 a4.:maj7 b4:maj7 |
+		c1:maj7.5- | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	g4.:maj7 a4.:maj7 b4:maj7 |
+	c1:maj7.5- |
+	g4.:maj7 a4.:maj7 b4:maj7 |
+	c1:maj7.5- | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 154
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		d''8 b'8 r8 e''8 cis''4\staccato fis''8 dis''8 |
+		r8 g''8 e''8 c''8 r8 fis''4. |
+		d'8 b8 r8 e'8 cis'4\staccato fis'8 dis'8 |
+		r8 g'8 e'8 c'8 r8 fis'4. |
+	}
+
+	\repeat volta 2 {
+		r4^\segno \times 2/3 { fis'8 g'8 a'8 } b'4\staccato d''8 b'8 ~ |
+		b'1 |
+		r4 \times 2/3 { ges'8 aes'8 bes'8 } c''4\staccato r8 ees''8 |
+		e''4. des''8 c''8 bes'8 g'4 ~ |
+		g'2. des'8 bes8 ~ |
+		bes2 r4 bes'8 aes'8 |
+		gis'8 fis'8 r8 a'8 gis'4\staccato b'8 a'8 |
+		r8 gis'8 fis'2\glissando e''8\staccato dis''8 |
+		gis'8 fis'8 r8 a'8 gis'4\staccato b'8 a'8 ~ |
+		a'1 |
+
+		r4 r8 bes'8 bes''8 aes''8 \times 2/3 { g''8 f''8 ees''8 } |
+		b'8 aes''8 r4 r8 a''8 ges''8 f''8 ~ |
+		f''4. ees''8 aes''8 ges''8 f''8 c''8 |
+		aes'8 bes'8 d''8 ees''8 ~ ees''4. b'8 |
+		\times 2/3 { cis''4 d''4 c''4 } e''2 ~ |
+		e''4 r4 d''4. ees''8 |
+		d''8 b'8 r8 e''8 cis''4\staccato fis''8 dis''8 |
+		r8 g''8 e''8 c''8 r8 fis''4.^\coda |
+	}
+
+	\repeat volta 2 {
+		R1^\markup { Solos } | R1 | R1 | R1 |
+		R1 | R1 | R1 | R1 |
+		R1 | R1 |
+		R1 | R1 | R1 | R1 |
+		R1 | R1 | R1 | R1 |
+	}
+
+	d'8^\coda b8 r8 e'8 cis'4\staccato fis'8 dis'8 |
+	r8 g'8 e'8 c'8 r8 fis'4. |
+	d''8 b'8 r8 e''8 cis''4\staccato fis''8 dis''8 |
+	r8 g''8 e''8 c''8 r8 fis''4.\fermata |
+}
+{% endif %}

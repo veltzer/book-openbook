@@ -1,0 +1,126 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Daddy's Girl Cynthia"
+style = "Jazz"
+composer = "Donald Brown"
+piece = "Medium Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "95de7f36-f1bb-4127-8cbd-c91ae3538e79"
+location = "New_Real_3:95-96"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 pages: real_books_archive.gi/newreal3.pdf, PDF pages 105-106, printed pages 95-96.
+	- form as printed: 2-bar Intro (freely, piano slashes), 10-bar A (segno at start), 4-bar B, 10-bar C (coda sign at bar 10; D.S. al Coda after solos on ABC), and 4-bar Coda (first 2 bars repeated, then 2-bar ending).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 1, A bar 8, C bar 1, C bar 8: the four-note turn following the eighth-note G#4 (B4-D5-C5-B4) is beamed as 16ths in the scan (which would overfill the bar by half a beat); written as 32nd notes here to fit 4/4.
+	- A bar 5 / C bar 5: the quarter note on beat 4 (E13#11) is read as D#5 (dis''4).
+	- B bar 3: the 16th-note figure on beat 2 is read as e'!16 d'16 d'16 e'16, and beat 3-4 as g'4 ~ g'8. f'16.
+	- B bar 4: the 16th-note figure on beat 2 is read as aes16 bes16 a16 a16.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	c4:maj9/g c4:dim7/g g4:sus4.9 g4:13.9- |
+	c4:maj7/g c4:dim7/g g4:sus4.13 g4:13.9- | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	c2:maj7 a2:m7 | f2:m7.11 bes2:13.11+.9- | ees2:maj7 d2:13.11+ | \myEndLine
+	des2:maj7 c2:13.11+ | f2:maj7 e2:13.11+ | ees2:maj7 a4:m7 d4:13.11+.9- | \myEndLine
+	d2:m7 g4:sus4.13 ges4:13.11+ | f2:7.5- e4:m7 a4:7.9-.5+ | \myEndLine
+	a4:m7 d4:7 aes4:9.11+ g4:13.9- | c2:maj7 a4:m7 d4:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g2:maj7 f4:m7.11 bes4:13.11+.9- | ees2.:maj7 e8:m9 a8:13.11+ | \myEndLine
+	aes2:maj7 a4:m9 d4:13 | des2:maj7 g2:7.9+.5+ | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c2:maj7 a2:m7 | f2:m7.11 bes2:13.11+.9- | ees2:maj7 d2:13.11+ | \myEndLine
+	des2:maj7 c2:13.11+ | f2:maj7 e2:13.11+ | \myEndLine
+	ees2:maj7 a4:m7 d4:13.11+.9- | d2:m7 g4:sus4.13 ges4:13.11+ | \myEndLine
+	f2:7.5- e4:m7 a4:7.9-.5+ | a4:m7 d4:7 aes4:9.11+ g4:13.9- | c4:maj7 ees4:dim7 d4:m7 g4:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		c4:maj7 f4:13 e4:m7 a4:7 | d4:9.11+ d4:9 aes4:9.11+ g4:13.9- | \myEndLine
+	}
+	c4:/g d4:/g ees4:/g e4:/g | f4:/g fis4:/g c2:maj9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Ballad" 4 = 61
+	\time 4/4
+	\key c \major
+
+	r1 |
+	r1 |
+
+	r4^\segno a16 b16 a16 b16 e'16 g'16 e'16 g'16 \acciaccatura a'8 gis'8 b'32 d''32 c''32 b'32 |
+	bes'2. r16 g'16 aes'16 a'16 |
+	bes'8 ~ bes'16 g'16 d'32 f'32 d'32 c'32 bes8 b!8 b'!4 g'8 |
+	aes'8 ~ aes'16 f'16 c'32 ees'32 c'32 bes32 aes8 a!8 a'!4 f'8 |
+	c''8 ~ c''16 a'16 e'32 g'32 e'32 d'32 c'8 gis8 dis''4 c''8 |
+	bes'8 ~ bes'16 g'16 d'16 f'16 d'16 \acciaccatura c'8 bes16 a16 b!16 c'16 e'16 \acciaccatura gis'8 a'!8. g'16 |
+	a4 r16 a16 b16 c'16 \acciaccatura cis'8 d'16 f'16 e'16 d'16 ees'4 |
+	\acciaccatura { c'16 bes16 a16 } g4 ~ g16 a16 bes16 d'16 \acciaccatura a'8 gis'8 b'32 d''32 c''32 b'32 bes'8. a'!16 |
+	c''8. b'16 a'16 g'16 e'16 d'16 c'4 d'4 |
+	c'4 r16 c'16 d'16 e'16 g'16 e'16 dis'16 e'16 b'16 a'16 gis'16 a'16 |
+
+	b'8. cis'32 d'32 e'16 d'16 cis'16 d'16 aes'4 r8. bes16 |
+	bes'8. a32 bes32 d'16 c'16 bes16 c'16 cis'4 ~ cis'8. bes16 |
+	\acciaccatura fis'8 g'8. c'32 ees'32 e'!16 d'16 d'16 e'16 g'4 ~ g'8. f'16 |
+	aes'4 aes16 bes16 a16 a16 bes'4 ~ bes'16 b'!16 bes'16 bes'16 |
+
+	g'4 a16 b16 a16 b16 e'16 g'16 e'16 g'16 \acciaccatura a'8 gis'8 b'32 d''32 c''32 b'32 |
+	bes'2. r16 g'16 aes'16 a'16 |
+	bes'8 ~ bes'16 g'16 d'32 f'32 d'32 c'32 bes8 b!8 b'!4 g'8 |
+	aes'8 ~ aes'16 f'16 c'32 ees'32 c'32 bes32 aes8 a!8 a'!4 f'8 |
+	c''8 ~ c''16 a'16 e'32 g'32 e'32 d'32 c'8 gis8 dis''4 c''8 |
+	bes'4 r16 g'16 d'16 \acciaccatura c'8 bes16 a16 b!16 c'16 e'16 \acciaccatura gis'8 a'!8. g'16 |
+	a4 r16 a16 b16 c'16 \acciaccatura cis'8 d'16 f'16 e'16 d'16 ees'4 |
+	\acciaccatura { c'16 bes16 a16 } g4 ~ g16 a16 bes16 d'16 \acciaccatura a'8 gis'8 b'32 d''32 c''32 b'32 bes'8. a'!16 |
+	c''8. b'16 a'16 g'16 e'16 d'16 c'4 d'4 |
+	c'1^\coda |
+
+	\repeat volta 2 {
+		c'2. r8. d'16 |
+		c''8. b'16 a'16 g'16 e'16 d'16 c'4 d'4 |
+	}
+	c'4 d'4 ees'4 e'!4 |
+	f'4 fis'4\fermata g'2\fermata |
+}
+{% endif %}

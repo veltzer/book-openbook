@@ -1,0 +1,271 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Jacob's Ladder"
+style = "Jazz"
+composer = "Cedar Walton"
+piece = "Funky Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "fa387224-e920-48d5-9d73-b9bd77a7dcd9"
+location = "New_Real_2:173"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 185-186, printed pages 173-174.
+	- form as printed: repeated 8-bar A, B (two 2-bar repeated Dm7 vamps), repeated C with 1st/2nd endings, 22-bar D (with segno at start), Instr (printed E, F, and Solo continues sections), and End (printed Coda / Piano solo and outro).
+	- comping/solo/horn-background bars without lead melody are represented as rests in VoiceReal to preserve bar alignment.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, segno/coda, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- D bar 4: the printed bar has d'8 e'8 f'4-. r8 d'8 ~ (3.5 beats); padded with a quarter rest (f'4-. r4 r8 d'8 ~) to complete 4/4.
+	- C bar 1: verify the sixteenth-triplet turns on beat 3 (a''16 bes''16 a''16 g''8) and beat 4 (d''16 ees''16 d''16 c''8) and the same figure in the Coda outro.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d4.:m11 c4.:m11 d4:m11 |
+		s1 |
+		d4.:m11 c4.:m11 d4:m11 |
+		s1 | \myEndLine
+		g4.:m11 f4.:m11 g4:m11 |
+		s4 c2:m11 d4:m11 |
+		s1 |
+		s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		d1:m7 |
+		s1 |
+	}
+	\repeat volta 2 {
+		d1:m7 |
+		s2. ees8 e8 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		f2.:7 e4:7 |
+		a4:7.5+ d4:7.9+ g4:m7 d4:m7 |
+		s1 |
+		s1 | \myEndLine
+		s1 |
+	} \alternative {
+		{
+			s2. ees8 e8 | \myEndLineVoltaNotLast
+		}
+		{
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	d2:m a2/cis |
+	d2:m/c g2/b |
+	bes2 a2:m7 |
+	g4.:m7 f4.:maj7 ees4:maj7 | \myEndLine
+	s1 |
+	s2. d4:m9.11 |
+	s1 |
+	s1 | \myEndLine
+	c2.:13 f4:6.9 |
+	d2:m7.11 c2:m7.11 |
+	bes1:maj7.5- |
+	a1:7.5- | \myEndLine
+	g2:m7 c4.:7 f8:7 |
+	s4 e4:m7 ees4:maj7 d4:m7 |
+	d1:m7 |
+	s1 | \myEndLine
+	d1:m7 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	d4.:m11 c4.:m11 d4:m11 |
+	s1 |
+	d4.:m11 c4.:m11 d4:m11 |
+	s1 | \myEndLine
+	g4.:m11 f4.:m11 g4:m11 |
+	s4 c2:m11 d4:m11 |
+	s1 |
+	d2.:m7 ees8 e8 | \myEndLine
+	\repeat volta 2 {
+		f1:7 |
+		e2:7 a2:7.5+ |
+		d1:m7 |
+		s2. ees8 e8 | \myEndLine
+	}
+	d1:m7 | \myEndLine
+	\repeat volta 2 {
+		f1:7 |
+		e2:7 a2:7 |
+	} \alternative {
+		{
+			d2:m7 aes2:7 |
+			g2:m7 c2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			d1:m7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		f1:7 |
+		e2:7 a2:7 |
+	} \alternative {
+		{
+			d2:m7 aes2:7 |
+			g2:m7 c2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			e2:7 a2:7 |
+			d1:m7 | \myEndLineVoltaLast
+		}
+	}
+	d1:m7 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s2. ees8 e8 | \myEndLine
+	f2.:7 e4:7 |
+	a2:7.5+ d2:7.9+ |
+	g2:m7 ees4:maj9 d4:m9.11 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Funky Latin" 4 = 178
+	\time 4/4
+	\key d \minor
+
+	\repeat volta 2 {
+		a'4. g'8 r8 g'8 r8 a'8 |
+		r1 |
+		a'4. g'8 r8 g'8 r8 a'8 |
+		r1 |
+		d''4. c''8 r8 c''8 r8 d''8 |
+		r4 r8 g'8 r8 g'8 r8 d''8 ~ |
+		d''1 ~ |
+		d''1 |
+	}
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+	}
+	\repeat volta 2 {
+		r1 |
+		r2 r8 fis'8 g'8 a'8 |
+	}
+
+	\repeat volta 2 {
+		r4 \times 2/3 { c''8 b'8 e''8 } \times 2/3 { a''16 bes''16 a''16 } g''8 \times 2/3 { d''16 ees''16 d''16 } c''8 |
+		\times 2/3 { a'16 bes'16 a'16 } g'8 \times 2/3 { g'16 a'16 g'16 } f'8 d'8 b8 c'8 d'8 ~ |
+		d'1 ~ |
+		d'1 ~ |
+		d'1 |
+	} \alternative {
+		{
+			r2 r8 fis'8 g'8 a'8 |
+		}
+		{
+			r2 r4 r8 a8 |
+		}
+	}
+
+	d'8^\segno e'8 f'8-. e'8 d'2 |
+	d'8 e'8 f'8 e'8 d'2 |
+	d'8 e'8 f'8 e'8 d'2 |
+	d'8 e'8 f'4-. r4 r8 d'8 ~ |
+	d'1 ~ |
+	d'2.. d'8 ~ |
+	d'1 ~ |
+	d'2. f'8 a'8 |
+	c''8 b'8 c''8 b'8 r8 d'8 e'8 g'8 ~ |
+	g'8 g'8 e'8 g'8 g'8 e'8 g'8 a'8 |
+	a'1 |
+	a'4 r8 c''8 b'8 a'8 g'8 f'8 ~ |
+	f'1 |
+	f'4. c'8 r8 e'8 r8 d'8 ~ |
+	d'1 ~ |
+	d'1 |
+	r1 | r1 | r1 | r1 | r1 | r1 |
+
+	a'4. g'8 r8 g'8 r8 a'8 |
+	r1 |
+	a'4. g'8 r8 g'8 r8 a'8 |
+	r1 |
+	d''4. c''8 r8 c''8 r8 d''8 |
+	r4 r8 g'8 r8 g'8 r8 d''8 ~ |
+	d''1 |
+	r1^\coda |
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	}
+	r1 |
+	\repeat volta 2 {
+		r1 |
+		r1 |
+	} \alternative {
+		{
+			r1 |
+			r1 |
+		}
+		{
+			r1 _\markup{ \bold\tiny {D.S. al Coda} } |
+		}
+	}
+
+	\repeat volta 2 {
+		r1^\coda |
+		r1 |
+	} \alternative {
+		{
+			r1 |
+			r1 |
+		}
+		{
+			r1 |
+			r1 |
+		}
+	}
+	r1 | r1 | r1 | r1 | r1 | r1 |
+	r2 r8 fis'8 g'8 a'8 |
+	r4 \times 2/3 { c''8 b'8 e''8 } \times 2/3 { a''16 bes''16 a''16 } g''8 \times 2/3 { d''16 ees''16 d''16 } c''8 |
+	\times 2/3 { a'16 bes'16 a'16 } g'8 \times 2/3 { g'16 a'16 g'16 } f'8 d'8 b8 c'8 d'8 ~ |
+	d'1 \fermata |
+}
+{% endif %}

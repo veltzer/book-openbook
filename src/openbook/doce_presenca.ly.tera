@@ -1,0 +1,177 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Doce Presença"
+style = "Jazz"
+composer = "Ivan Lins"
+piece = "Med. Pop Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8075c469-88ca-4041-af66-c5471d97ac74"
+location = "New_Real_2:73"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 85-86, printed pages 73-74.
+	- form as printed: 2-bar repeated Intro (elec. pn. top voice transcribed), repeated 8-bar A, 8-bar B (Segno), 8-bar C (to Coda on bar 8), repeated 4-bar D (Guitar solo with 1st/2nd endings, D.S. al Coda), and 4-bar Coda (marked End).
+	- tempo as printed: quarter = 62.
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 1 / C bar 1: beat 2 has three beamed notes (C# E A) whose 16th/8th beaming is ambiguous in 4/4; transcribed as 8th + two 16ths (cis'8 e'16 a'16) to fit 4/4.
+	- A bars 5-6 / C bars 5-6: C#mi9(ma7)/G# is written as c#:m9/gis; fermata on F#13(b5) in bar 5/6 omitted from VoiceReal.
+	- D bar 3: five chords appear in one bar (E(add9)/G# C#mi11 E9 Ama7 D9); E9 is omitted from the chord line to fit four beats cleanly.
+	- Coda bar 2: beat 3 has an eighth flag on F# followed by C# and B eighths; written as quarter F# (fis'4) to fill 4/4.
+	- Coda bar 4: slash/diamond rhythm cues are written as rests with fermata.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		fis2:m7 a4:maj7/b b4:9 |
+		e2:maj7 cis2:m7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		fis2:m9 a4:maj7/b b4:9 |
+		e2:maj9 cis2:m7 |
+		fis2:m9 a4:maj7/b b4:9 |
+		e2:maj9 dis4:m11 gis4:7.9-.5+ | \myEndLine
+		cis4:m9/gis cis4:m9 fis4:13sus4 fis4:13.5- |
+		cis4:m9/gis cis4:m9 fis4:13sus4 fis4:13.5- |
+		a4:maj7 gis4:m7 fis4:m7 b4:9sus4 |
+		e2:maj7 cis2:7.11+.9- | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a2:m9 d2:7 |
+	g2:13sus4 g2:13 |
+	c2:maj7 b4:m7.11 e4:7.9- |
+	a4:m a4:m7+ a4:m7 fis4:m7.11.5- | \myEndLine
+	c2:m6 b2:7.9- |
+	e4:maj7 gis4:7.5+ cis2:m7 |
+	gis1:m7.5- |
+	cis2:9sus4 cis4:13.9- cis4:7.9-.5+ | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	fis2:m9 a4:maj7/b b4:9 |
+	e2:maj9 e4/d cis4:7.11+.9- |
+	fis2:m9 a4:maj7/b b4:9 |
+	e2:maj9 dis4:m11 gis4:7.9-.5+ | \myEndLine
+	cis4:m9/gis cis4:m9 fis4:13sus4 fis4:13.5- |
+	cis4:m9/gis cis4:m9 fis4:13sus4 fis4:13.5- |
+	a4:maj7 gis4:m7 fis4:m7 b4:9sus4 |
+	e2:maj7 e4:13sus4 e4:13.5- | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		a4 b4/a s2 |
+		s1 |
+		e4:6.9/gis cis4:m11 a4:maj7 d4:9 |
+	} \alternative {
+		{
+			e2:maj9 e4:13sus4 e4:13.5- | \myEndLineVoltaNotLast
+		}
+		{
+			e4:maj9 b4:6.9/dis e4/d cis4:7.11+.9- | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	e2:maj7 e4:13sus4 e4:13.5- |
+	a4:maj7 gis4:m7 fis4:m7 b4:9sus4 |
+	e4:maj7 a4:maj7 d4:maj7 g4:maj7 |
+	c4:maj7 f4:maj7 e2:maj7.13.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Pop Ballad" 4 = 62
+	\time 4/4
+	\key e \major
+
+	\repeat volta 2 {
+		e''4 cis''4 e''4 a'4 |
+		b'4 gis'4 b'16 cis''16 e''8 b'4 |
+	}
+
+	\repeat volta 2 {
+		r8 b16 cis'16 ~ cis'8 e'16 a'16 ~ a'16 fis'16 b'8 ~ b'8 a'16 gis'16 ~ |
+		gis'16 fis'16 cis'16 e'16 ~ e'8 fis'16 e'16 ~ e'8 b'4. |
+		r4 \times 2/3 { b8 cis'8 e'8 } fis'8 e'8 b'8 a'8 ~ |
+		a'8 b'8 \times 2/3 { fis'8 e'8 e'8 } fis'8 gis'8 a'8 b'8 |
+		gis'8 e'8 ~ \times 2/3 { e'8 fis'8 b8 } e'8 fis'8 ~ fis'16 gis'16 fis'8 |
+		gis'4 e'8 b8 e'8 fis'8 ~ fis'16 gis'16 fis'8 |
+		e'8 fis'8 gis'8 fis'8 ~ fis'8 e'8 b8 b8 ~ |
+		b2 r2 |
+	}
+
+	c''8 b'16 a'16 ~ a'8 e'8 g'8 ~ g'8 \times 2/3 { r8 fis'8 g'8 } |
+	b'8 a'16 g'16 ~ g'8 d'8 g'8 ~ g'8 \times 2/3 { r8 e'8 fis'8 } |
+	a'8 g'16 fis'16 ~ fis'8 d'8 a'8 ~ a'16 c''16 \times 2/3 { g'8 a'8 g'8 } |
+	a'2 g'8 a'16 e'16 ~ e'8 c'16 g'16 ~ |
+	g'8 e'16 g'16 ~ g'2 \times 2/3 { r8 e'8 e'8 } |
+	e'8 g'8 ~ \times 2/3 { g'8 b8 e'8 } b4 r4 |
+	gis'8 fis'16 f'16 ~ f'16 e'16 gis'8 ~ gis'8 fis'8 f'8 e'8 |
+	e'2 r2 |
+
+	r8 b16 cis'16 ~ cis'8 e'16 a'16 ~ a'16 fis'16 b'8 ~ b'8 a'16 gis'16 ~ |
+	gis'16 fis'16 cis'16 e'16 ~ e'8 fis'16 e'16 ~ e'8 b'4. |
+	r4 \times 2/3 { b8 cis'8 e'8 } fis'8 e'8 b'8 a'8 ~ |
+	a'8 b'8 \times 2/3 { fis'8 e'8 e'8 } fis'8 gis'8 a'8 b'8 |
+	gis'8 e'8 ~ \times 2/3 { e'8 fis'8 b8 } e'8 fis'8 ~ fis'16 gis'16 fis'8 |
+	gis'4 e'8 b8 e'8 fis'8 ~ fis'16 gis'16 fis'8 |
+	e'8 fis'8 gis'8 fis'8 ~ fis'8 e'8 b8 b8 ~ |
+	b2 r2 |
+
+	\repeat volta 2 {
+		e'8 e'8 ~ e'2. |
+		r1 |
+		e'8 e'4 e'8 ~ e'8 e'4 e'8 ~ |
+	} \alternative {
+		{
+			e'2 fis'4 eis'4 |
+		}
+		{
+			e'2 e'8 f'4. |
+		}
+	}
+
+	b2 r4 \times 2/3 { b8 cis'8 e'8 } |
+	fis'8 b'16 fis'16 ~ fis'8 b'16 fis'16 ~ fis'4 cis''8 b'8 ~ |
+	b'1 _\markup{ \italic {poco rit.} } |
+	r4 r4 r2\fermata |
+}
+{% endif %}

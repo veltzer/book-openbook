@@ -1,0 +1,161 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Darius Dance"
+style = "Jazz"
+composer = "Marc Copland"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7ce7d58e-1d62-491d-b111-40e6ecab082e"
+location = "New_Real_3:99-100"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 pages: real_books_archive.gi/newreal3.pdf, PDF pages 109-110, printed pages 99-100.
+	- form as printed: 16-bar A (Intro/Interlude, piano grand staff; top voice of R.H. transcribed), 32-bar B (melody with repeat at start), 16-bar C (Piano solo, repeating back to B), 8-bar repeated D (Solos), and 8-bar repeated E (Solos).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A: only the top voice of the piano R.H. grand staff is transcribed.
+	- B bar 14 and bar 23: verify eighth-note pitches and rests against the scan.
+	- C, D, E: solo sections have only chord changes and multi-measure rests in the scan; written as whole-bar rests here.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees1:m9 | s1 | ees1:m11.7+.5- | c1:7.11+.9+ | \myEndLine
+	f1:m11 | s1 | aes1:m11 | ces1:maj7/des | \myEndLine
+	ees1:m9 | s1 | ees1:m11.7+.5- | c1:7.11+.9+ | \myEndLine
+	f1:m11 | s1 | aes1:m11 | ces1:maj7/des | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1:m9 | s1 | ees1:m11.7+.5- | c1:7.11+.9+ | \myEndLine
+	f1:m11 | s1 | aes1:m11 | ces1:maj7/des | \myEndLine
+	ees1:m9 | s1 | ees1:m11.7+.5- | c1:7.11+.9+ | \myEndLine
+	f1:m11 | s1 | aes1:m11 | ces1:maj7/des | \myEndLine
+	ees1:m9 | s1 | ees1:m11.7+.5- | c1:7.11+.9+ | \myEndLine
+	f1:m11 | s1 | aes1:m11 | ces1:maj7/des | \myEndLine
+	ees1:m9 | s1 | ees1:m11.7+.5- | c1:7.11+.9+ | \myEndLine
+	f1:m11 | s1 | aes1:m11 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d1:m6 | s1 | s1 | s1 | \myEndLine
+	e1:m7.5- | s1 | a1:7.5+.9+ | s1 | \myEndLine
+	d1:m6 | s1 | s1 | s1 | \myEndLine
+	e1:m7.5- | s1 | a1:7.5+.9+ | s1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		ees1:m6 | s1 | s1 | s1 | \myEndLine
+		f1:m7.5- | s1 | bes1:7.5+.9+ | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		d1:m6 | s1 | s1 | s1 | \myEndLine
+		e1:m7.5- | s1 | a1:7.5+.9+ | s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 190
+	\time 4/4
+	\key ees \minor
+
+	r4 r8 f''8 ~ f''2 ~ |
+	f''1 |
+	r4 r8 f''8 ~ f''2 |
+	r4 r8 ees''8 ~ ees''2 |
+	r4 r8 g''!8 ~ g''2 ~ |
+	g''1 |
+	r4 r8 ges''8 ~ ges''2 |
+	r4 r8 f''8 ~ f''2 |
+	r4 r8 f''8 ~ f''2 ~ |
+	f''1 |
+	r4 r8 f''8 ~ f''2 |
+	r4 r8 ees''8 ~ ees''2 |
+	r4 r8 g''!8 ~ g''2 ~ |
+	g''1 |
+	r4 r8 ges''8 ~ ges''2 |
+	r4 r8 f''8 ~ f''2 |
+
+	r1 |
+	ees'8 des'8 bes4\staccato aes4\staccato bes8 des'8 ~ |
+	des'2 r2 |
+	des'2 ees'4. f'8 ~ |
+	f'1 |
+	r2 f'4\staccato d'!8 des'8 ~ |
+	des'2 r8 ees'8 des'8 bes8 |
+	des'4 ees'8 des'8 bes4 aes4 |
+	r4 r8 des'8 ~ des'2 ~ |
+	des'1 |
+	r4 r8 des'8 ~ des'2 |
+	r4 r8 des'8 ~ des'2 |
+	r4 r8 ees'8 ~ ees'2 ~ |
+	ees'4 r8 des'8 bes8 bes8 des'8 ees'8 |
+	r8 ees'4. f'4 ees'4 |
+	r8 f'4. ees'4. des'8 ~ |
+	des'1 |
+	r4 bes8 des'8 ees'8 f'8 r8 des'8\staccato |
+	r4 r8 des'8 ~ des'2 |
+	r4 r8 des'8 ~ des'2 |
+	r2 r8 f'8 d'!8 des'8 ~ |
+	des'4 bes4 des'8 ees'8 f'8 ges'8 |
+	r8 aes'8 ges'4 ees'8 des'8 bes8 des'8 |
+	ees'4 des'4 ees'4 des'4 |
+	r4 r8 des'8 ~ des'2 ~ |
+	des'1 |
+	r4 r8 des'8 ~ des'2 |
+	r4 r8 des'8 ~ des'2 |
+	r4 r8 ees'8 ~ ees'2 ~ |
+	ees'1 |
+	r4 r8 f'8 ~ f'2 |
+	r1 |
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+	}
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+	}
+}
+{% endif %}

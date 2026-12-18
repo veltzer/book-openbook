@@ -1,0 +1,158 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Tunji"
+style = "Jazz"
+composer = "John Coltrane"
+piece = "Med. Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "64c8e821-4b72-44c3-b062-ab2c1a65b20b"
+location = "New_Real_2:389"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 401-402, printed pages 389-390.
+	- form: Intro (2-bar vamp, 4x's), A (24-bar repeated melody over Bsus(add9)), B (24-bar repeated blues solo form), C (2-bar repeated vamp + 3-bar On Cue ending with fermata).
+	- note on A: bars 9-12 and 17-20 are an improvised elaboration of an unstated melody (straight 1/8's).
+	TODO:
+	- proofread every note, rhythm, chord, repeat and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 2-3, 6-7, 14-15, 22-23: printed without an interior barline between the held B4 phrases; split into 4/4 bars to match the 24-bar form.
+	- A bars 10, 12, 21: verify exact pitches and tuplets of the fast 16th/32nd-note runs.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 4 {
+		b1:sus4.9 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		b1:sus4.9 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		b1:7 | s1 | e1:7 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+		e1:7 | s1 | s1 | s1 | \myEndLine
+		b1:7 | s1 | s1 | s1 | \myEndLine
+		fis1:7 | s1 | e1:7 | s1 | \myEndLine
+		b1:7 | a1:7 | g1:7/d | c1:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		b1:sus4.9 | s1 | \myEndLine
+	}
+	b1:m11 | fis2:7.5+.9+ b2:7 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Swing" 4 = 110
+	\time 4/4
+	\key d \major
+
+	\repeat volta 4 {
+		e'4\staccato r8 cis'8 ~ cis'2 |
+		cis'1 |
+	}
+
+	\repeat volta 2 {
+		a8 b4. b8 d'4. |
+		e'8 fis'4. fis'8 b'8 r8 b'8 ~ |
+		b'4. b'8 ~ b'2 |
+		r1 |
+		a8 b4. b8 d'4. |
+		e'8 fis'4. fis'8 b'8 r8 b'8 ~ |
+		b'8 b'8 ~ b'2. |
+		r4 r8 b'8 ~ b'4 \tuplet 3/2 { b'8 a'8 fis'8 } |
+		e'2 fis'8 fis'8 r4 |
+		r4 r8 \tuplet 3/2 { a'16 g'16 fis'16 } \tuplet 6/4 { e'16 g'16 fis'16 e'16 d'16 fis'16 } \tuplet 6/4 { e'16 d'16 fis'16 e'16 d'16 e'16 } |
+		fis'8 fis'8 e'8 d'8 e'8 e'8 r4 |
+		r8 fis'32 e'32 d'32 e'32 \tuplet 3/2 { g'8 fis'8 e'8 } d'8 b8 \tuplet 5/4 { c'16 b16 a16 g16 fis16 } |
+		a8 b4. b8 d'4. |
+		e'8 fis'4. fis'8 b'8 r8 b'8 ~ |
+		b'2 r2 |
+		r1 |
+		r8 b'4. \tuplet 3/2 { a'8 g'8 e'8 } \tuplet 3/2 { a'8 g'8 e'8 } |
+		d'2 \tuplet 3/2 { g'8 fis'8 e'8 } fis'8 fis'8 ~ |
+		fis'4. d'8 \tuplet 3/2 { b8 a8 r8 } r4 |
+		\tuplet 3/2 { r8 e'8 e'8 } \tuplet 3/2 { e'8 e'8 e'8 } \tuplet 3/2 { e'8 e'8 e'8 } \tuplet 3/2 { e'8 e'8 e'8 } |
+		e'8 d'8 \tuplet 3/2 { b8 a8 d'8 } \tuplet 3/2 { e'16 f'16 e'16 } \tuplet 3/2 { d'16 c'16 b16 } a4 |
+		a8 b4. b8 d'4. |
+		e'8 fis'4. fis'8 b'8 r8 b'8 ~ |
+		b'1 |
+	}
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	}
+
+	\repeat volta 2 {
+		e'4\staccato r8 cis'8 ~ cis'2 |
+		cis'1 |
+	}
+	a8 b4. b8 d'4. |
+	e'8 fis'4. fis'8 b'8 r8 b'8 ~ |
+	b'1\fermata |
+}
+{% endif %}

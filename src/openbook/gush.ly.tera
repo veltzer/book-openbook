@@ -1,0 +1,215 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Gush"
+style = "Jazz"
+composer = "Maria Schneider"
+piece = "Straight 1/8's"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "512ddb83-0307-4f02-ac79-32ef30a7472b"
+location = "New_Real_3:135"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody, solo background cues, and chord changes by eye from The New Real Book Vol. 3: real_books_archive.gi/newreal3.pdf, PDF pages 145-146, printed pages 135-136.
+	- form as printed: 4-bar Intro, repeated 10-bar A (segno at start) with 1st ending leading into 6-bar B (repeat end) and 2-bar 2nd ending (4/4 + 2/4), 7-bar C (with Coda sign at bar 7), Solo section D (14-bar repeated, top-note background cues), E (5 bars), F (15 bars, D.S. al 2nd ending al Coda), and 2-bar End (Coda with fermata).
+	- polychords (G#(#9)/F#mi7, C/B7, C/Ab, B/Ami, Bb/Bbmi, A/Bmi, Gmi/Gdim, Gdim/Gmi) are written with their bass root in LilyPond chordmode.
+	TODO:
+	- proofread every note, rhythm, chord, polychord, repeat, segno/coda, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bars 3-4 and C bars 3-4: the scan prints 3 beats then 5 beats across the barline without time-signature changes; notated here as 3/4 and 5/4 to preserve the printed barlines and chord placements.
+	- D, E, F: verify all top-note background cues and polychord spellings against the composer's score.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	fis1:m11 | s1 | gis1:7.9+/fis | d1:7.11+/fis | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		fis1:m11 | s1 | gis1:7.9+/fis | s1 | \myEndLine
+		d1:7.11+/fis | s1 | fis1:m11 | s1 | \myEndLine
+		gis1:7.9+/fis |
+	} \alternative {
+		{
+			d1:7.11+/fis | \myEndLine
+			\endPart
+
+			\myMark "B"
+			\startPart
+			b1:m7+.11 | fis1:7.9-/b | \myEndLine
+			b4.:7.9-.11 b8:7.5+.9- s4 | b4.:sus4.7.9- b8:7.5+.9- s4 a4:m/b a4:7.5-.9+/b | \myEndLine
+			g1:maj9.11+/b | fis1:m11 | s1 | \myEndLineVoltaNotLast
+		}
+		{
+			d1:7.11+/fis | s2 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	b1:m7+.11 | fis1:7.9-/b | \myEndLine
+	b4.:7.9-.11 b8:7.5+.9- s4 | b4.:sus4.7.9- b8:7.5+.9- s4 a4:m/b a4:7.5-.9+/b | \myEndLine
+	g1:maj9.11+/b | fis1:m11 | s1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		b4:7 fis4:m7 b4:7 d4:maj7 | s2. fis8:m/c g8:/cis | fis1:m9 | s1 | \myEndLine
+		g8:/fis fis8:m/gis g8:/ais fis4:m/c s2 | s2. fis4:m/c | \myEndLine
+		g4:/cis fis2.:m9 | s2 g2:7 | fis1:7.9- | \myEndLine
+		s2 c2:7.11+ | c4.:maj7 fis8:/c g4:m/cis s4 | d4:maj7.4 fis2.:m11 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "E"
+	\startPart
+	c1:/b | b4.:7.9-.11 bes8:m5.11+ s2 | d2:maj7.11+ fis2:m11 | \myEndLine
+	s2 fis4:m7.5-.9- a8:dim7/g bes8:7.9+/aes | s2 d4:maj7.11+ fis4:m11 | \myEndLine
+	\endPart
+
+	\myMark "F"
+	\startPart
+	fis1:m9 | e1:m6.7+ | d2:maj7.4 d4:maj9.4 c4:6.11+ | \myEndLine
+	s4 c8:/aes b8:/a bes8:/bes a8:/b s4 | s2 g4:maj13.11+ d4:maj9.6 | \myEndLine
+	s4 c4:7.11+ c4:maj7 fis4:m11 | g8:m/g g8:dim/g fis2.:m11 | s2. fis4:m7.5-.9- | \myEndLine
+	fis4:m7.5-.9- b8:7.9-/g ges8:maj7.6-/aes fis8:m7.5-.6 aes8:7.9-.9+/g bes4:7.9+/aes | fis1:m11 | s1 | \myEndLine
+	s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	g8:/fis fis8:m/gis g8:/ais fis4:m/c s2 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Straight 1/8's" 4 = 104
+	\time 4/4
+	\key fis \minor
+
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+
+	\repeat volta 2 {
+		r4^\segno r8 e'8 fis'8 a'8 r8 e'8 |
+		b'4. r8 r8 e'8 fis'8 b'8 |
+		a'2. r8 e'8 |
+		fis'8 a'8 r8 e'8 a'4 r8 e'8 |
+		fis'1 ~ |
+		fis'1 |
+		r4 r8 e'8 fis'8 a'8 r8 e'8 |
+		b'4. r8 r8 e'8 fis'8 b'8 |
+		a'2. r8 e'8 |
+	} \alternative {
+		{
+			fis'1 ~ |
+			d'2. r8 b'8 |
+			a'8 b'8 cis''4 a'8 b'4 b'8 ~ |
+			b'2. r8 b'8 |
+			a'8 b'8 cis''4 fis'8 d''4 b'8 |
+			\time 3/4
+			b'8 ais'4 fis'8 ~ fis'8 c''8 |
+			\time 5/4
+			ais'4 g'8 eis'4 g'8 a'4 g'4 |
+			\time 4/4
+			fis'4. d'8 ~ d'8 c'8 a4 ~ |
+			a2 a4 a4 ~ |
+			a1 ~ |
+			a1 |
+		}
+		{
+			fis'4. d'8 ~ d'8 c'8 r8 b'8 |
+			\time 2/4
+			a'8 b'8 cis''8 a'8 |
+		}
+	}
+
+	\time 4/4
+	d''2. r8 b'8 |
+	a'8 b'8 cis''4 a'8 b'4 b'8 ~ |
+	b'2. r8 b'8 |
+	a'8 b'8 cis''4 fis'8 d''4 b'8 |
+	\time 3/4
+	b'8 ais'4 fis'8 ~ fis'8 c''8 |
+	\time 5/4
+	ais'4 g'8 eis'4 g'8 a'4 g'4 |
+	\time 4/4
+	fis'4. d'8 ~ d'8 c'8 a4 ~ |
+	a2 a4 a4^\coda |
+
+	\repeat volta 2 {
+		b'1 ~ |
+		b'2 r4 r8 d''8 |
+		e''4. e''8 ~ e''2 |
+		r2 r4 r8 d''8 |
+		e''8 e''8 e''8 d''8 ~ d''2 ~ |
+		d''2 r4 r8 d''8 |
+		e''4. e''8 ~ e''2 |
+		r2 \times 2/3 { b'4 a'2 ~ } |
+		a'2. g'4 ~ |
+		g'2 gis'4. a'8 ~ |
+		a'2 bes'4. b'8 ~ |
+		b'4 <a' cis''>2 <a' cis''>4 ~ |
+		<a' cis''>4 <a' cis''>4 r2 |
+	}
+
+	c''2. b'4 ~ |
+	b'4 b'2 b'4 ~ |
+	b'2 r8 b'8 b'4 ~ |
+	b'1 ~ |
+	b'4. r8 c''2 ~ |
+	c''2 c''4. bes'8 ~ |
+	bes'4. r8 <a' cis''>2 ~ |
+	<a' cis''>2 <a' cis''>2 |
+
+	r1 |
+	r2 r4 r8 d''8 ~ |
+	d''2 ~ d''4. d''8 ~ |
+	d''2 ~ d''8 d''8 ~ d''4 ~ |
+	d''4. c''8 b'8 bes'8 a'4 ~ |
+	a'2 r4 r8 b'8 ~ |
+	b'4. b'8 ~ b'2 ~ |
+	b'4 c''4. b'8 ais'4 ~ |
+	ais'2 b'8 ~ b'8 <a' cis''>4 ~ |
+	<a' cis''>4 <a' cis''>2 <a' cis''>4 ~ |
+	<a' cis''>2 r4 c''4 ~ |
+	c''4 d''8 e''8 d''8 c''8 d''8 c''8 ~ |
+	c''4. c''8 ~ c''2 |
+	a'2. r4 |
+	r1 |
+	r1 |
+	r1_\markup{ \bold\tiny {D.S. al 2nd ending al Coda} } |
+
+	e''8^\coda e''8 e''8 d''8 ~ d''2 ~ |
+	d''1\fermata |
+}
+{% endif %}

@@ -1,0 +1,201 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Simple Samba"
+style = "Jazz"
+composer = "Jim Hall"
+piece = "Fast Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7a007168-8842-4216-869e-6e360e107338"
+location = "New_Real_1:319"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol 1: real_books_archive.gi/newreal1.pdf, PDF pages 334-335, printed pages 319-320.
+	- form: 2-beat pickup, A (12 bars), B (20 bars), C (16 bars), D (14 bars), E (16 bars, with Coda sign on bar 16), and 6-bar Coda ("Solo on ABCD; after solos, D.C. al Coda").
+	- cut time (2/2) at half note = 140; no key signature (accidentals written).
+	TODO:
+	- proofread every note, rhythm, chord, and D.C. al Coda against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 6: grace note before G4 is read as F#4.
+	- B bar 10 (Gm7): rhythm and accidentals (Eb/D/Eb/F) should be verified against the scan.
+	- D bar 6 (Eb7) and bars 7-8 (Am7b5, Abm7, Gm7): inner/bass cue notes are omitted in the single-line melody; only the upper melody line is transcribed.
+	- E (16 bars): printed in bass clef with guitar/piano voicings and "Ab bass" / "Gb bass" pedals; represented here as rhythmic chord hits/whole notes.
+	- Coda bars 3-5: low ledger-line triplet notes (A3, F3, Gb3) should be verified against the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2
+	s2 |
+
+	\myMark "A"
+	\startPart
+	c1:maj7 | s1 | b2:m7.5- e2:7 | s1 | \myEndLine
+	a1:m7 | d1:7 | g1:m7 | c1:7 | \myEndLine
+	f1:maj7 | d2.:m7.5- a4:maj7 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:maj7 | s1 | cis2:m7.5- fis2:7 | s1 | \myEndLine
+	b2:m7 e2:7 | s1 | a1:m7 | d1:7 | \myEndLine
+	gis1:m7.5- | g1:m7 | fis2:m7 b2:m7 | s1 | \myEndLine
+	f1:m7 | bes1:7 | bes1:m7 | ees1:7 | \myEndLine
+	aes1:maj7 | f2.:m7.5- c4:maj7 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f1:maj7 | s1 | f1:m7 | bes1:7 | \myEndLine
+	ees1:maj7 | s1 | ees1:m7 | aes1:7 | \myEndLine
+	des1:maj7 | s1 | ges1:9.11+ | s1 | \myEndLine
+	f1:m7 | s1 | bes1:9sus4 | bes1:13 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	ees1:maj7 | s1 | d1:m7.5- | g1:7 | \myEndLine
+	c1:m7 | f1:7 | bes1:m7 | ees1:7 | \myEndLine
+	a1:m7.5- | aes1:m7 | g1:m7 | c1:7.9- | \myEndLine
+	f1:m9.5- | bes2.:7.9-.5+ ees4:6.9 | s1 | s1 | \myEndLine
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	ees1:m9 | s1 | ees1:m9 | s1 | \myEndLine
+	ees1:m9 | s2. aes4 | s1 | s1 | \myEndLine
+	des1:m9 | s1 | des1:m9 | s1 | \myEndLine
+	des1:m9 | s2. ges4 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	s1 | s4 e2.:9.5- | r1 | r1 | \myEndLine
+	r1 | s2. ees4 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast Samba" 2 = 140
+	\time 2/2
+	\key c \major
+
+	\partial 2
+	e'4-. f'4-. |
+
+	g'1 ~ |
+	g'2 r8 e'8 f'4-. |
+	g'1 ~ |
+	g'2-. e'4-. d'4 ~ |
+	d'1 ~ |
+	d'4. \acciaccatura fis'8 g'8 r8 d'8 r8 c'8 |
+	d'1 ~ |
+	d'4. c'8 r8 c'8 r8 bes8 |
+	a1 ~ |
+	a4. a8 r4 d'4 ~ |
+	d'1 |
+	r2 fis'4-. g'4-. |
+
+	a'1 ~ |
+	a'2 r8 g'8 fis'4-. |
+	a'1 ~ |
+	a'2-. fis'4-. e'4 ~ |
+	e'1 ~ |
+	e'4. fis'8 r8 fis'8 r8 e'8 |
+	d'1 ~ |
+	d'4. \acciaccatura gis'8 a'8 r8 d'8 r8 d'8 |
+	d''1 ~ |
+	d''8 c''8 r8 b'8 bes'4 c''4 |
+	a'1 ~ |
+	a'4. e'8 r8 g'8 r8 a'8 |
+	c''1 ~ |
+	c''8 bes'8 r8 a'8 aes'4 g'4 ~ |
+	g'1 ~ |
+	g'2 ~ g'8 ges'8 f'8 ges'8 |
+	c'2 des'4-. r4 |
+	d'4. ees'8 r4 g'4 ~ |
+	g'1 |
+	r2 r4 bes'4-. |
+
+	a'2 r8 c'4. ~ |
+	c'4. d'8 \times 2/3 { e'4 f' g' } |
+	aes'2 c'2 |
+	r4 bes8 c'8 ~ c'4 des'4-. |
+	g'2 r8 bes4. ~ |
+	bes4. c'8 \times 2/3 { d'4 ees' f' } |
+	ges'2 bes2 |
+	r4 aes8 bes8 ~ bes4 ces'4-. |
+	f'2 r4 ees'4-. |
+	r4 des'4-. r4 c'4-. |
+	f'2 r4 ees'4-. |
+	r4 des'4-. r4 c'4-. |
+	ees'2 r4 d'4-. |
+	r4 c'4-. f'4 g'4 |
+	aes'2 bes'2 |
+	c''2 des''2 |
+
+	bes'1 ~ |
+	bes'2 r8 aes'8 g'4-. |
+	aes'1 ~ |
+	aes'2 g'4-. f'4-. |
+	g'1 |
+	\acciaccatura a'8 bes'2 g'4-. ees'8 f'8 ~ |
+	f'1 ~ |
+	f'4. ees'8 g'4 aes'4 |
+	bes'1 ~ |
+	bes'8 c''8 r8 des''8 c''4 bes'4 |
+	aes'2. d'4 |
+	aes'4 g'8 ges'8 r8 f'8 ees'4-. |
+	d'2. ees'4 |
+	bes'8 aes'8 r8 ges'8 f'4-. ees'4 ~ |
+	ees'1 |
+	r1 |
+	r2 r4 bes'4 |
+
+	r4 r8 bes'8 bes'8 bes'8 r8 bes'8 |
+	bes'8 bes'8 r8 bes'8-. r4 bes'4 ~ |
+	bes'4 r8 bes'8 bes'8 bes'8 r8 bes'8 |
+	bes'8 bes'8 r8 bes'8-. r4 bes'4 ~ |
+	bes'4 r8 bes'8 bes'8 bes'8 r8 bes'8 |
+	bes'8 bes'8 r8 bes'8-. r4 aes'4 ~ |
+	aes'1 |
+	r1 |
+	r4 r8 aes'8 aes'8 aes'8 r8 aes'8 |
+	aes'8 aes'8 r8 aes'8-. r4 aes'4 ~ |
+	aes'4 r8 aes'8 aes'8 aes'8 r8 aes'8 |
+	aes'8 aes'8 r8 aes'8-. r4 aes'4 ~ |
+	aes'4 r8 aes'8 aes'8 aes'8 r8 aes'8 |
+	aes'8 aes'8 r8 aes'8-. r4 ges'4 ~ |
+	ges'1 |
+	r1^\coda |
+
+	r1^\coda |
+	r4 bes'2. |
+	\times 2/3 { ees''4 bes' aes' } \times 2/3 { g'4 d' a } |
+	\times 2/3 { g'4 c' bes } \times 2/3 { aes4 ges f } |
+	ees2-. r2 |
+	r2 r4 ees'4-. |
+}
+{% endif %}

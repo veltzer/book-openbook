@@ -1,0 +1,193 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Casa Forte"
+style = "Jazz"
+composer = "Edu Lobo"
+piece = "Fast Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "51e5c5f8-3098-4416-b455-9d2f17ecaf61"
+location = "New_Real_2:41"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2: real_books_archive.gi/newreal2.pdf, PDF pages 53-54, printed pages 41-42.
+	- tempo (2 = 120) is an editorial practice suggestion for "Fast Samba".
+	- form as printed: 8th-note pickup into repeated 16-bar A (with 1st/2nd endings), repeated 12-bar B, repeated 8-bar C (with coda sign at bar 8), D (Solos on Dmi indef., D.C. al Coda), and 4-bar Coda.
+	- the page also provides alternate changes for B (Dmi(add 9), C(add 9)/E, Bb(add 9)/F, Ami(add 9)/G, Gmi(add 9)/A, Dmi7 G/D) and C/Coda (Dmi(add 9), C(add 9)/D, Bb(add 9)/D, Ami(add 9)/D), plus a drum fill / Dmi accent cue under bars 1-3 of the Coda.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, coda, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 11-12: verify the low ledger-line half note e2 on B13sus.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees1:maj9 |
+		s1 |
+		d1:m6.9 |
+		s1 | \myEndLine
+		ees1:maj9 |
+		s1 |
+		d1:maj9 |
+		s1 | \myEndLine
+		c1:sus4.13 |
+		s1 |
+		b1:sus4.13 |
+		s1 | \myEndLine
+	} \alternative {
+		{
+			c1:sus4.13 |
+			s1 |
+			b1:sus4.13 |
+			s1 | \myEndLineVoltaNotLast
+		}
+		{
+			c1:sus4.13 |
+			s1 |
+			ees1:maj7 |
+			s1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		d1:m |
+		a1:7.5+/cis |
+		f1/c |
+		b1:m11^5 | \myEndLine
+		bes1:7 |
+		s1 |
+		g1:m/bes |
+		s1 | \myEndLine
+		g1:sus4/d |
+		f1:sus4/d |
+		g1:sus4/d |
+		f1:sus4/d | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		d1:m |
+		a1:7.5+/cis |
+		f1/c |
+		b2:m11^5 a2:7 | \myEndLine
+		d1:m |
+		a1:7.5+/cis |
+		f1/c |
+		b2:m11^5 a2:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	d1:m | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	d1:m |
+	a1:7.5+/cis |
+	f1/c |
+	b2:m11^5 a2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast Samba" 2 = 120
+	\time 2/2
+	\key d \minor
+
+	\partial 8 a8 |
+
+	\repeat volta 2 {
+		bes8 c'8 r8 d'8 r8 ees'8 r8 f'8 |
+		r8 g'8 r8 a'8 r8 bes'8 r8 g'8 |
+		a'4. e'8 ~ e'2 ~ |
+		e'2 r4 r8 a8 |
+		bes8 c'8 r8 d'8 r8 ees'8 r8 f'8 |
+		r8 g'8 r8 a'8 r8 bes'8 r8 g'8 |
+		a'1 ~ |
+		a'2 r4 r8 g'8 |
+		g'8 f'8 r8 e'8 d'4 c'4 ~ |
+		c'4. d'8 bes4. a8 |
+		gis2 e2 ~ |
+		e2 r4 r8 g'8 |
+	} \alternative {
+		{
+			g'8 f'8 r8 e'8 d'4 c'4 ~ |
+			c'4. d'8 bes4. a8 |
+			gis1 |
+			r2 r4 r8 a8 |
+		}
+		{
+			g'8 f'8 r8 e'8 d'4 c'4 ~ |
+			c'4. d'8 e'4. f'8 |
+			g'1 ~ |
+			g'1 |
+		}
+	}
+
+	\repeat volta 2 {
+		a'1 |
+		g'1 |
+		f'1 |
+		e'2. d'8 e'8 |
+		f'8 e'8 f'4 d'4 f'8 e'8 |
+		f'4 d'2 r8 d'8 |
+		f'8 e'8 f'4 d'4 f'8 e'8 |
+		f'4 d'2 c'8 d'8 |
+		d'1 ~ |
+		d'1 |
+		R1 |
+		R1 |
+	}
+
+	\repeat volta 2 {
+		d'4. a8 f'4 e'4 ~ |
+		e'4. a8 f'4 e'4 ~ |
+		e'4. a8 f'4 e'4 ~ |
+		e'4. a8 e'4 d'4 ~ |
+		d'4. a8 f'4 e'4 ~ |
+		e'4. a8 f'4 e'4 ~ |
+		e'4. a8 f'4 e'4 ~ |
+		e'4. a8 e'4 d'4^\coda |
+	}
+
+	R1 _\markup{ \bold\tiny {After solos, D.C. al Coda} } |
+
+	d'4.^\coda a8 f'4 e'4 ~ |
+	e'4. a8 f'4 e'4 ~ |
+	e'4. a8 f'4 e'4 ~ |
+	e'4. a8 e'4 d'4 |
+}
+{% endif %}
