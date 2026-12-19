@@ -1,0 +1,100 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Paulistana"
+style = "Jazz"
+composer = "Eliane Elias"
+piece = "Medium Son/Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "82eeb014-72a3-4011-a291-d02c64cc3cbd"
+location = "Latin_Real_Book:407"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 426-427, printed pages 407-408.
+	- form as printed: Intro (12 bars with 1st/2nd endings) - A (20 bars) - B (28 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | s1 | s1 | r4 ees8:m9 s8 e8:m9 f8:m9 s4 | \myEndLine
+	\repeat volta 2 {
+		f1:m9 | bes4:7.4 aes4:7 g2:7.5+ |
+	} \alternative {
+		{ c4:7.9-.5+ c4:7 f2:m9 | bes4:7.4 aes4:7 g2:7.5+ | c2:7.9-.5+ c2:7 | \myEndLineVolta }
+		{ f1:m9 | bes4:9.4 a4:m7.5- aes2:9.4 | aes1:9.4 | aes2:13 des2:maj9 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	des2:maj9 ees2:m9 | e2:m9 a2:13 | d1:maj9 | aes1:7.9-.5+ | \myEndLine
+	g2:m9 c2:9 | b1:7.9+.5- | bes1:9 | f2:13 bes2:9 | \myEndLine
+	b2:7.9+.5- bes2:9 | ees2:9.4 a2:7.5+ | d2:m11 ees4:7.4 c4:m7.5+ | c4:m7.5+ ees4:maj7/g d2:m11 | \myEndLine
+	d2:m11 ees4:7.4 c4:m7.5+ | c4:m7.5+ ees4:maj7/g d2:m11 | d2:m11 ees4:7.4 c4:m7.5+ | \myEndLine
+	c4:m7.5+ ees4:maj7/g a2:m11 | aes2:13 des2:maj9 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	des2:maj9 ees2:m9 | e2:m9 a2:13 | d1:maj9 | aes1:7.9-.5+ | \myEndLine
+	g2:m9 c2:9 | f2:9.4 f2:9 | des1:m9 | ges2:13 c4:7.9-.9+ f4:7.9+ | \myEndLine
+	e1:m9 | b1:9.4 | e1:m9 | b1:9.4 | \myEndLine
+	f1:m9 | c1:9.4 | f1:m9 | c1:9.4 | \myEndLine
+	a4:13.4 bes4:13 a4:13 ees4:7.9+.5- | d2:maj9 e2:m9 | f2:m9 bes4:13 aes4:m9 | \myEndLine
+	aes2:m9 des2:13 | g2:m9 c2:13 | e2:m7.5- a4:7.9+.5+ ees4:m9 | \myEndLine
+	ees1:m9 | c2:7.9+.5+ ees4:m7 e4:m7 | f1:m9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Son/Samba" 2 = 82
+	\time 2/2
+	\key f \minor
+
+	r1 | r1 | r1 | r1 |
+	\repeat volta 2 {
+		r8 aes'4 bes'8~ bes'8 g'8 aes'8 f'8~ | f'8 ees'4.~ ees'2 |
+	} \alternative {
+		{ r8 aes'4 bes'8~ bes'8 g'8 aes'8 f'8~ | f'8 ees'4.~ ees'2 | r1 | }
+		{ r8 aes'4 bes'8~ bes'8 g'8 aes'8 f'8~ | f'8 ees'4.~ ees'2~ | ees'1 | r1 | }
+	}
+
+	r8 f'8 ges'8 aes'8 bes'8 aes'8 ges'4 | r8 gis'8 a'8 b'8 c''8 b'8 a'4~ | a'2 r8 fis'8 g'8 a'8 | bes'4 aes'4 g'4 f'4 |
+	ees'2 r8 d'8 e'8 f'8 | g'4 a'4 bes'4 c''4 | d''2 r8 a'8 bes'8 c''8 | d''4 c''4 bes'4 a'4 |
+	g'2 r4 r8 bes'8 | bes'4 aes'4 g'4 f'4 | e'1 | r1 |
+	r1 | r1 | r1 | r1 | r1 |
+
+	r8 f'8 ges'8 aes'8 bes'8 aes'8 ges'4 | r8 gis'8 a'8 b'8 c''8 b'8 a'4~ | a'2 r8 fis'8 g'8 a'8 | bes'4 aes'4 g'4 f'4 |
+	ees'2 r8 f'8 g'8 aes'8 | bes'4 c''4 des''4 ees''4 | f''4 ees''4 des''4 c''4 | bes'2 aes'2 |
+	g'2 r8 e'8 fis'8 g'8 | a'4 b'4 c''4 d''4 | e''2 r8 b'8 c''8 d''8 | e''4 d''4 c''4 b'4 |
+	a'2 r8 f'8 g'8 aes'8 | bes'4 c''4 des''4 ees''4 | f''2 r8 c''8 des''8 ees''8 | f''4 ees''4 des''4 c''4 |
+	cis''2 dis''2 | e''2 d''2 | c''2 des''2 | ees''2 des''2 |
+	c''2 bes'2 | a'2 aes'2 | g'2 ees''2 | des''2 c''2 | f''1 |
+}
+{% endif %}

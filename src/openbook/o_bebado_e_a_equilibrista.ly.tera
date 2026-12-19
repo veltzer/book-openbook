@@ -1,0 +1,121 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "O Bebado E A Equilibrista"
+style = "Jazz"
+composer = "Joao Bosco, Adir Blanc"
+piece = "Medium Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0506dd47-6a8a-4183-b98c-51638012c478"
+location = "Latin_Real_Book:367"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 386-387, printed pages 367-368.
+	- form as printed: Intro (4 bars) - A (11 bars) - B (10 bars) - C (11 bars) - D (10 bars with 1st/2nd endings) - E (10 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	e1:6.9 | e1:6.9 | e1:6.9 | e1:6.9 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	e2:6.9 a2:13 | gis1:m7 | fis1:m7 | \myEndLine
+	e2:maj9 a2:13 | gis1:m7 | fis1:m7 | e1:maj7 | \myEndLine
+	e1:6 | gis2:m7.5- cis2:7.9- | fis1:m9.7+ | fis1:m7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a2:maj7 gis2:m7 | fis1:m7 | fis1:m7 | \myEndLine
+	a2:maj7 gis4:m7 fis4:m7 | c1:13 | b1:13 | \myEndLine
+	b1:13 | fis1:m9 | b1:13 | d4:13 cis4:13 c4:13 b4:13 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	e1:6.9 | fis1:m7 | b1:9.4 | \myEndLine
+	e1:maj9 | fis1:m7 | b1:9.4 | \myEndLine
+	gis1:m7.5- | cis1:7.9- | d1:9 | cis1:9 | fis2:m9.7+ fis2:m9 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		a2:m7 d2:9 | a1:m7+ | a1:m7 | d2:9 dis2:7.9+ | \myEndLine
+		e2:maj9 a2:13 | gis1:m7 | cis1:m7 | fis1:13.4 | \myEndLine
+		fis1:9 |
+	} \alternative {
+		{ d1:9 | b1:13.4 | e1:6.9 | b2:9.4 b2:7.9- | \myEndLineVolta }
+		{ b1:9.4 | d1:9.11+ | cis1:9 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "E"
+	\startPart
+	a2:m7 d2:9 | a1:m7+ | a1:m7 | d2:9.11+ dis2:7.9+.5+ | \myEndLine
+	e2:maj9 a2:13 | gis1:m7 | cis1:m7 | fis1:9.4 | \myEndLine
+	fis1:9 | b1:9.4 | b1:13.9- | e1:6.9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Samba" 2 = 92
+	\time 2/2
+	\key e \major
+
+	r1 | r1 | r1 | r2. r8 b'8 |
+
+	b'2~ b'8 a'8~ a'4~ | a'8 r8 b'8 a'8 gis'4 a'8 gis'8~ | gis'4 fis'8 e'8~ e'4 fis'8 e'8~ |
+	e'2. r4 | r8 b'8 a'8 b'8 a'4 b'8 gis'8~ | gis'8 fis'8 e'8 fis'8~ fis'4 e'4 | e'1 |
+	r4 r8 cis'8 d'4 e'4 | dis'2 dis'4 eis'4 | fis'2. gis'4 | e'2 r8 fis'8 e'8 fis'8 |
+
+	a'2~ a'8 gis'8~ gis'4~ | gis'8 r8 a'8 gis'8 fis'4 gis'8 fis'8~ | fis'4 e'8 dis'8~ dis'4 e'8 dis'8~ |
+	dis'2. r4 | r8 a'8 gis'8 a'8 gis'4 a'8 fis'8~ | fis'8 e'8 dis'8 e'8~ e'4 dis'4 |
+	r8 b8 cis'8 dis'8 e'4 fis'4 | gis'1 | fis'4. e'8~ e'2 | b1 |
+
+	e'1 | r8 b'8 b'8 a'8 a'8 gis'8 gis'8 fis'8~ | fis'1 |
+	e'1 | r8 b'8 b'8 a'8 a'8 gis'8 gis'8 fis'8~ | fis'1 |
+	dis'1 | d'1 | cis'1 | cis'2. e'4 | fis'2 e'2 |
+
+	\repeat volta 2 {
+		c''1 | b'4. a'8~ a'8 b'8 c''8 d''8~ | d''4. c''8 b'4. c''8 | b'4. a'8~ a'4 b'4 |
+		b'1~ | b'4 r8 gis'8 a'8 gis'8 fis'8 e'8~ | e'2. r4 | r8 dis'8 e'8 fis'8~ fis'2 |
+		r4 r8 e'8 fis'4 gis'4 |
+	} \alternative {
+		{ a'1 | fis'1 | gis'1 | fis'2 r2 | }
+		{ a'1 | b'1 | gis'1 | }
+	}
+
+	c''1 | b'4. a'8~ a'8 b'8 c''8 d''8~ | d''4. c''8 b'4. c''8 | b'4. a'8~ a'4 b'4 |
+	b'1~ | b'4 r8 gis'8 a'8 gis'8 fis'8 e'8~ | e'2. r4 | r8 dis'8 e'8 fis'8~ fis'2 |
+	r4 r8 e'8 fis'4 gis'4 | a'1 | fis'1 | e'1 |
+}
+{% endif %}

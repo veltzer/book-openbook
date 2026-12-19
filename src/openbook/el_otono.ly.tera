@@ -1,0 +1,98 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "El Otono"
+style = "Jazz"
+composer = "Stefan Karlsson"
+piece = "Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e7aa18c3-466d-43b1-8e1d-8488600530b1"
+location = "Colorado_Cookbook:68"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 71, printed page 68.
+	- form as printed: A(12 with 1st/2nd endings).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		a2:m9 a:m9/g | f1:maj7 | e1:7.9+ | \myEndLine
+		a2:m9 a:m9/g | f1:m7.5- | b1:7 | \myEndLine
+		e2:m9 e:m9/d | cis2:m7 fis:7 | b1:maj7 | c2:m7 f:7.9- | \myEndLine
+		bes1:maj7 | d2:m7.5- g:7 | \myEndLine
+	} \alternative {
+		{ c2:m7 c:sus4.9- | c2:m7 c:sus4.9- | c2:m7 c:sus4.9- | \myEndLine
+			c1:m11 | b2:m7.5- e:7.9+ | \myEndLineVoltaNotLast }
+		{ c1:maj7 | a2:m7 a:m7/g | fis2:m7.5- f4:m7 bes:7 | e2:m7 a:7 | \myEndLine
+			d2:m7 aes:7.5+ | g2:sus4 g:7.9-.5+ | c1:maj7 | des1/c | \myEndLine
+			c1:maj7 | des1/c | c1:maj7 | des1/c | c2:maj7 b4:m7.5- e:7.9- | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Latin" 4 = 150
+	\time 4/4
+	\key c \major
+
+	r2 r8 e'8 g'8 a'8 |
+	b'4 d''8 c''8~ c''8 b'8 a'4~ |
+	a'1 |
+	r2 r8 e'8 g'8 a'8 |
+	b'4 d''8 c''8 r8 b'8 a'8 b'8~ |
+	b'1 |
+	r8 gis'8 a'8 b'8 cis''4 dis''8 cis''8~ |
+	cis''2 r8 bes'8 c''8 d''8~ |
+	d''2 r8 bes'8 a'8 c''8~ |
+	c''1 |
+	r8 aes'8 g'8 aes'8 bes'4 a'8 g'8~ |
+	g'1~ |
+	g'2 g'4 \tuplet 3/2 { f''4 ees''4 d''4 } |
+	c''1~ |
+	c''2 g'4 \tuplet 3/2 { f''4 ees''4 d''4 } |
+	c''1 |
+	r1 |
+	e'1 |
+	r2 r8 e'8 g'8 a'8 |
+	c''8 b'8 a'8 r8 r8 r8 g'8 c''8~ |
+	c''4. bes'8 a'4 g'4 |
+	b'1~ |
+	b'2. r4 |
+	f'4 a'4 c''4 d''4~ |
+	d''2. r8 c''8 |
+	c''1~ |
+	c''1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+}
+{% endif %}

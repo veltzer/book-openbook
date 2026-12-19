@@ -1,0 +1,96 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Sabor"
+style = "Jazz"
+composer = "Joao Donato"
+piece = "Mambo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e6ccf962-7a71-4f58-98fc-84b4af35f8a2"
+location = "Latin_Real_Book:443"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 462, printed page 443.
+	- form as printed: A (8 bars, repeated with 1st/2nd endings) - B (8 bars, repeated with 1st/2nd endings) - C (8 bars, repeated).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d2:9.4 d2:9 | d2:9.4 d2:9 | d2:9.4 d4:9 d4:9.4 | d1:9 | \myEndLine
+	} \alternative {
+		{ f2:9.4 f2:9 | f2:9.4 f2:9 | f2:9.4 f2:9 | f4:9.4 c4:m7 b4:m7 bes4:m7 | \myEndLineVolta }
+		{ c2:m7 f2:9.11+ | b2:m7 e2:7.9+.5+ | a2:m7 d2:7.9-.11+ | g2:6 b4:m9 bes4:m9 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		d2:9.4 d2:9 | d1:9 | d2:9.4 d2:9 | d1:9 | \myEndLine
+	} \alternative {
+		{ f2:9.4 f2:9 | f1:9 | f2:9.4 f2:9 | f1:9 | \myEndLineVolta }
+		{ c2:m7 f2:9.11+ | b2:m7 e2:7.9+.5+ | a2:m7 d2:7.9-.11+ | g1:6 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		d2:9.4 d2:9 | d1:9 | d2:9.4 d2:9 | d1:9 | \myEndLine
+		f2:9.4 f2:9 | f1:9 | f2:9.4 f2:9 | f1:9 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Mambo" 2 = 114
+	\time 2/2
+	\key g \major
+
+	\repeat volta 2 {
+		r8 a'8 r8 a'8 r4 r8 a'8 | r8 a'8 r8 a'8 r2 | r8 a'8 r8 a'8 r4 r8 a'8 | r8 a'8 r8 a'8 r2 |
+	} \alternative {
+		{ r8 c''8 r8 c''8 r4 r8 c''8 | r8 c''8 r8 c''8 r2 | r8 c''8 r8 c''8 r4 r8 c''8 | r4 e''4 d''4 des''4 | }
+		{ r8 g'8 r8 g'8 r4 r8 g'8 | r8 g'8 r8 g'8 r2 | r4 g'4 a'4 b'4 | r4 a'4 aes'4 r4 | }
+	}
+
+	\repeat volta 2 {
+		r8 a'8 r8 a'8 r4 r8 a'8 | r8 a'8 r8 a'8 r2 | r8 a'8 r8 a'8 r4 r8 a'8 | r8 a'8 r8 a'8 r2 |
+	} \alternative {
+		{ r8 c''8 r8 c''8 r4 r8 c''8 | r8 c''8 r8 c''8 r2 | r8 c''8 r8 c''8 r4 r8 c''8 | r8 c''8 r8 c''8 r2 | }
+		{ r8 g'8 r8 g'8 r4 r8 g'8 | r8 g'8 r8 g'8 r2 | r4 g'4 a'4 b'4 | r2 r4 g'4 | }
+	}
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+	}
+}
+{% endif %}

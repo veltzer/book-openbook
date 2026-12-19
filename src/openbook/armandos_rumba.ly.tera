@@ -1,0 +1,138 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Armando's Rumba"
+style = "Jazz"
+composer = "Chick Corea"
+piece = "Flamenco style Rumba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5ca8763b-aedc-48e7-a578-9854573b1fea"
+location = "Latin_Real_Book:61-62"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody (top voice) and chord changes by eye from the scanned The Latin Real Book pages: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 80-81, printed pages 61-62.
+	- form as printed: 4-bar Intro, 8-bar A section, 8-bar B section (repeat around A-B), C/D/E/F (solos & interlude), D.S. al Coda (3-bar Coda).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	c1:m | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:m | s1 | s1 | s1 | \myEndLine
+		c1:m | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:m | s1 | s1 | s1 | \myEndLine
+	aes1:dim7 | a1:dim7 | ees2/bes s2 | bes2:sus4.7.9- e4:7.9+ ees4:6.9 | e8 f8 ges8 g8:7.5+ s2 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		c1:m | d1:7 | g1:7 | c1:m | \myEndLine
+		c1:m | d1:7 | g1:7 | c1:m | \myEndLine
+		c1:7 | f1:m | d1:7/fis | g1:m | \myEndLine
+		aes1:dim7 | a1:dim7 | ees2/bes s2 | bes1:sus4.7.9- | e4:7.9+ ees4:6.9 e8 f8 ges8 g8:7.5+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "E"
+	\startPart
+	c1:m | s1 | s1 | s1 | \myEndLine
+	c1:m | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	e8 f8 ges8 g8:7.5+ s2 | c1:m | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Flamenco style Rumba" 2 = 122
+	\time 2/2
+	\key c \minor
+
+	g'8 aes'8 ~ aes'8 bes'8 ~ bes'8 g'8 aes'8 f'8 |
+	g'4. ees'8 ~ ees'8 d'8 ~ d'4 |
+	ees'8 f'8 g'8 c'8 ees'8 d'8 c'4 |
+	g4 r4 r8 c''8 d''8 ees''8 |
+
+	\repeat volta 2 {
+		r8 d''8 ees''8 f''8 ~ f''2 |
+		fis''4. g''8 ~ g''2 |
+		r4 \tuplet 3/2 { f''4 e''4 d''4 } \tuplet 3/2 { c''4 d''4 c''4 } |
+		d''2. r4 |
+		r8 d''8 ees''8 f''8 ~ f''2 |
+		fis''4. g''8 ~ g''2 |
+		r4 \tuplet 3/2 { f''4 e''4 d''4 } \tuplet 3/2 { c''4 d''4 c''4 } |
+		d''2. r4 |
+
+		r8 e''8 d''8 e''8 f''8 e''8 d''8 c''8 |
+		d''4. c''8 d''4 e''4 |
+		r8 cis''8 r8 d''8 r8 e''8 r8 f''8 |
+		e''4. d''8 c''4 r4 |
+		f''4. e''8 \tuplet 3/2 { d''4 c''4 d''4 } |
+		ees''4. d''8 c''4. bes'8 |
+		g''2 ~ g''8 f''8 ~ f''4 ~ |
+		f''4. ees''8 d''8 c''8 ~ c''4 |
+		bes'4. r8 r8 aes''8 ~ aes''8 g''8 ~ |
+		g''8 f''8 ees''8 d''8 c''8 d''8 ~ d''4 |
+		r4 r8 cis'8 d'8 ees'8 f'4 ~ |
+		f'1 |
+	}
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 | r1 |
+	}
+
+	r8 d''8 ees''8 f''8 ~ f''8 g''8 ~ g''4 |
+	a''4. gis''8 ~ gis''8 a''8 ~ a''4 |
+	\tuplet 3/2 { g''4 f''4 ees''4 } \tuplet 3/2 { d''4 ees''4 d''4 } |
+	c''4. bes'8 ~ bes'4 r4 |
+	r8 d''8 ees''8 f''8 ~ f''8 g''8 ~ g''4 |
+	a''4. gis''8 ~ gis''8 a''8 ~ a''4 |
+	\tuplet 3/2 { g''4 f''4 ees''4 } \tuplet 3/2 { d''4 ees''4 d''4 } |
+	c''4 r4 r2 |
+
+	r4 r8 cis'8 d'8 ees'8 f'4 ~ |
+	f'8 r8 r8 g'8 ~ g'2 |
+	r4 r8 c''8 ~ c''4 r4 |
+}
+{% endif %}

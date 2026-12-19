@@ -1,0 +1,99 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I Heard It Through the Grapevine"
+style = "Jazz"
+composer = "Norman Whitfield, Barrett Strong"
+piece = "Medium Pop"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "35e68024-fd4f-4e2f-8e97-01990eff52e0"
+location = "New_Real_3:157"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 167, printed page 157.
+	- form as printed: 8-bar Intro, 16-bar A section, 8-bar B section (with D.S. al Coda).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	ees1:m | s1 | s1 | s1 | \myEndLine
+	ees1:m | aes2/ges ees2:m | aes2/ges ees4:m aes8/ees ees8:m | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	ees1:m | aes2/ges ees2:m | aes2/ges ees4:m bes4:7 | aes1:9 | \myEndLine
+	s1 | ees1:m | aes2/ges ees2:m | aes2/ges ees4:m bes4:7 | \myEndLine
+	s1 | aes1:9 | c1:m | ees2:7 aes2:9 | \myEndLine
+	s2 ees2:7 | aes1:9 | s1 | ees1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1:7 | aes2:7 ees2:7 | aes1:9 | s1 | \myEndLine
+	ees1:7 | aes2:7 ees2:7 | aes1:7 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Pop" 4 = 117
+	\time 4/4
+	\key ees \minor
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r2 r8 bes'8 bes'8 bes'8 |
+
+	r8 bes'8 bes'8 bes'8 bes'8 bes'8 bes'8 aes'8 ~ |
+	aes'4 r4 r8 bes'8 bes'8 aes'8 ~ |
+	aes'4. ges'8 ~ ges'4 ges'8 f'8 ~ |
+	f'4 r8 ees'8 ges'8 f'8 ees'8 ges'8 ~ |
+	ges'4 r8 ees'8 ges'8 f'8 ees'8 bes'8 ~ |
+	bes'4. aes'8 ges'8 f'8 ees'8 bes'8 ~ |
+	bes'8 bes'8 r8 bes'8 bes'8 bes'8 bes'8 bes'8 ~ |
+	bes'8 aes'8 ges'8 f'8 ~ f'4 r4 |
+	r8 ees'8 ges'8 f'8 ees'8 ges'8 ~ ges'4 |
+	r8 g'8 aes'8 g'8 f'8 ees'8 g'8 ges'8 ~ |
+	ges'4 r8 g'8 aes'8 g'8 f'8 ees'8 ~ |
+	ees'4 r8 ees'8 ges'8 f'8 ees'8 ges'8 ~ |
+	ges'4 r8 ees'8 ges'8 bes'8 bes'8 aes'8 ~ |
+	aes'8 ges'8 ~ ges'4 r8 bes'8 bes'8 bes'8 |
+	r8 bes'8 bes'8 bes'8 bes'8 g'8 aes'8 g'8 ~ |
+	g'8 ges'8 ~ ges'2 r4 |
+
+	r8 ees'8 ges'8 f'8 ees'8 ges'8 ~ ges'4 |
+	r8 g'8 aes'8 g'8 f'8 ees'8 ges'8 ~ ges'4 |
+	r4 r8 bes'8 bes'8 g'8 aes'8 g'8 ~ |
+	g'8 ges'8 ~ ges'2 r4 |
+	r8 ees'8 ges'8 f'8 ees'8 ges'8 ~ ges'4 |
+	r8 bes'8 r8 bes'8 ~ bes'8 bes'8 ges'8 f'8 |
+	ees'8 f'8 ges'8 f'8 ees'4 r4 |
+	r4 bes'8 aes'8 r8 ges'8 r4 |
+}
+{% endif %}

@@ -1,0 +1,90 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Mamblues"
+style = "Jazz"
+composer = "Cal Tjader"
+piece = "Fast Mambo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c69ddb96-a6cc-45a7-81a6-92fb8d0984a3"
+location = "Latin_Real_Book:313"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 332, printed page 313.
+	- form as printed: Intro (4 bars, repeated) - A (4 bars, repeated with 1st/2nd and 3rd endings) - B (16 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		s1 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:7 | bes1:7 | bes1:7 |
+	} \alternative {
+		{ bes1:7 | \myEndLineVolta }
+		{ bes1:7 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:13 | bes1:13 | bes1:13 | bes2:13 bes2:7.5+.11+ | \myEndLine
+	ees1:9 | ees1:9 | ees1:9 | ees2:9 d2:9 | \myEndLine
+	des1:9 | des1:9 | des1:9 | des1:9 | \myEndLine
+	b1:9 | b1:9 | f1:7.5- | f1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast Mambo" 2 = 148
+	\time 2/2
+	\key bes \major
+
+	\repeat volta 2 {
+		g'4 a'8 bes'8~ bes'8 c''8 d''4~ | d''4 d''8 c''8 bes'8 aes'8 g'4 | f''2 ees''4 d''8 c''8~ | c''8 ees''4. d''2 |
+	}
+
+	\repeat volta 2 {
+		g'4 a'8 bes'8~ bes'8 c''8 d''4~ | d''4 d''8 c''8 bes'8 aes'8 g'4 | f''2 ees''4 d''8 c''8~ |
+	} \alternative {
+		{ c''8 ees''4. d''2 | }
+		{ c''8 ees''4. r8 f''8 g''4 | }
+	}
+
+	g''2 g''4. g''8~ | g''8 f''4. d''4 f''4 | g''2 g''4. g''8~ | g''8 f''4. a''2 |
+	f''2 f''4. f''8~ | f''8 ees''4. c''4 ees''4 | f''2 f''4. f''8~ | f''8 ees''4. fis''2 |
+	ees''2 ees''4. ees''8~ | ees''8 des''4. bes'4 des''4 | ees''2 ees''4. ees''8~ | ees''8 des''4. f''2 |
+	cis''2 cis''4. cis''8~ | cis''8 b'4. ais'4 b'4 | a'2 a'2 | a'4 r4 r2 |
+}
+{% endif %}

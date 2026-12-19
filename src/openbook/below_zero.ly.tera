@@ -1,0 +1,112 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Below Zero"
+style = "Jazz"
+composer = "Stefan Karlsson"
+piece = "Straight Eight Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "654f57b6-d08e-4b2d-a191-443217909fc9"
+location = "Colorado_Cookbook:30"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 33, printed page 30.
+	- form as printed: Intro(1)-A(8 with 1st/2nd endings)-B(10)-C(10).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:maj7.5+ | ees1:m7/bes | bes1:maj7.5+ | ees1:m7/bes | \myEndLine
+		e1:7.11+ | ees1:maj7.5+ | e2:m7.5- a:7 | \myEndLine
+	} \alternative {
+		{ d2:m7 g:7 | c2:m7 f:7 | \myEndLineVoltaNotLast }
+		{ d2:maj7.5+ a:7 | d2:maj7.5+ aes:7.11+ | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:maj7 | c1:7.11+ | bes1:m7 | ees1:7.9- | \myEndLine
+	a1:m7 | d2:7 ees:dim7 | e2:m11 d:m11 | des4:m7 ges:7 c:m7 f:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes1:maj7.5+ | ees1:m7/bes | bes1:maj7.5+ | ees1:m7/bes | \myEndLine
+	e1:7.11+ | ees1:maj7.5+ | e2:m7.5- a:7 | \myEndLine
+	aes1:m11 | aes1:m11 | c2:m7.5- f:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Straight Eight Latin" 4 = 160
+	\time 4/4
+	\key bes \major
+
+	r2 r4 \tuplet 3/2 { r8 a8 bes8 } |
+
+	fis'2. \tuplet 3/2 { r8 d'8 ees'8 } |
+	ges'2. \tuplet 3/2 { r8 bes'8 a'8 } |
+	fis'8 g'8 a'8 d''8 c''8 bes'8 a'8 bes'8 |
+	c''4. bes'8~ bes'2 |
+	d''2. \tuplet 3/2 { r8 g'8 a'8 } |
+	bes'4 \tuplet 3/2 { r8 f'8 g'8 } a'4 \tuplet 3/2 { r8 e'8 f'8 } |
+	g'8 a'8 g'8 f'8 e'2 |
+	d'1~ |
+	d'2 r4 \tuplet 3/2 { r8 a'8 bes'8 } |
+	fis'1~ |
+	fis'2 r2 |
+
+	r4 r8 c''8 b'8 d'8 e'8 fis'8 |
+	g'4. fis'8~ fis'4 d'4 |
+	r4 r8 bes'8 c''8 bes'8 aes'8 bes'8 |
+	bes'4. g'8~ g'2 |
+	r4 r8 e''8 d''8 c''8 b'8 a'8 |
+	b'8 c''8 d''8 c''8~ c''2 |
+	r4 ees'8 f'8~ f'2 |
+	f'4 ges'4 r4 \tuplet 3/2 { r8 a8 bes8 } |
+
+	fis'2. \tuplet 3/2 { r8 d'8 ees'8 } |
+	ges'2. \tuplet 3/2 { r8 bes'8 a'8 } |
+	fis'8 g'8 a'8 d''8 c''8 bes'8 a'8 bes'8 |
+	c''4. bes'8~ bes'2 |
+	d''2. \tuplet 3/2 { r8 g'8 a'8 } |
+	bes'4 \tuplet 3/2 { r8 f'8 g'8 } a'4 \tuplet 3/2 { r8 e'8 f'8 } |
+	g'8 a'8 g'8 f'8 e'2 |
+	ees'1~ |
+	ees'1~ |
+	ees'2 r2 |
+}
+{% endif %}

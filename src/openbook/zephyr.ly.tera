@@ -1,0 +1,84 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Zephyr"
+style = "Jazz"
+composer = "John McNeil"
+piece = "Moderately Slow"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b4b6739b-e9c2-4daf-bc4c-4710912c9fe2"
+location = "Colorado_Cookbook:278"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 281, printed page 278.
+	- form as printed: Intro(1)-A(6)-B(8).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	a1:m | f1:m | ges1:maj7 | ges1:maj7 | \myEndLine
+	e1:m/a | e1:m/a | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:m7.5- | aes1:m | bes1:maj7.5+ | c1:m | \myEndLine
+	d1:maj7 | d1:maj7 | g2:m/c d:m | d1:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately Slow" 4 = 96
+	\time 4/4
+	\key c \major
+
+	r2 r4 \tuplet 3/2 { r8 c'8 d'8 } |
+
+	e''2~ \tuplet 3/2 { e''4 d''4 c''4 } |
+	b'2~ b'8 aes'8 g'8 f'8~ |
+	f'2. \tuplet 3/2 { r8 ges'8 aes'8 } |
+	bes'8 aes'8 f'8 ges'8~ ges'8 ees'8 des'4~ |
+	des'1~ |
+	des'1 |
+
+	f'2. r8 des''8~ |
+	des''2~ \tuplet 3/2 { des''4 ces''4 bes'4 } |
+	d''2. c''4 |
+	ees''2. r8 aes'8 |
+	a'1~ |
+	a'1 |
+	f'2 r2 |
+	r1 |
+}
+{% endif %}

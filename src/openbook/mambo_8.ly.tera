@@ -1,0 +1,102 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Mambo #8"
+style = "Jazz"
+composer = "Damaso Perez Prado"
+piece = "Mambo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0782e132-fdc3-4c27-98c2-3cbdf7823cda"
+location = "Latin_Real_Book:317"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 336, printed page 317.
+	- form as printed: Intro (10 bars with 1st/2nd endings) - A (4 bars, repeated 3x) - B (4 bars, repeated) - C (4 bars, repeated 4x).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		s1 | s1 | s1 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 |
+	} \alternative {
+		{ s1 | \myEndLineVolta }
+		{ s1 | s1 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:7 | f1 | c1:7 | f1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		c1:7 | c1:7.9- | c1:9 | c1:7.9+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		c1:7 | c1:7 | f1:m | f2:m ees2 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Mambo" 2 = 134
+	\time 2/2
+	\key f \major
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 |
+	} \alternative {
+		{ r1 | }
+		{ r1 | r1 | }
+	}
+
+	\repeat volta 2 {
+		c''4 r8 c''8 r2 | r8 f'8 g'8 a'8 c''8 f'8 r4 | c''4 r8 c''8 r2 | r8 f'8 g'8 a'8 c''8 f'8 r4 |
+	}
+
+	\repeat volta 2 {
+		e''4 r4 r2 | des''4 r4 r2 | d''4 r4 r2 | ees''4 r4 r2 |
+	}
+
+	\key f \minor
+	\repeat volta 2 {
+		r8 aes'8 bes'8 c''8 r8 bes'8 aes'8 g'8 | r8 aes'8 bes'8 c''8 r8 g'8 r4 | r8 aes'8 bes'8 c''8 r8 bes'8 aes'8 c''8 | r8 f'8 g'8 aes'8 r8 c''8 r4 |
+	}
+}
+{% endif %}

@@ -1,0 +1,103 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Elena, Elena"
+style = "Jazz"
+composer = "Manuel Jiménez"
+piece = "Plena"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "645f0d92-c85f-420d-bc63-4fb619e2d46f"
+location = "Latin_Real_Book:201"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody (top voice) and chord changes by eye from the scanned The Latin Real Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 220, printed page 201.
+	- form as printed: 4-bar Intro (with 1st/2nd endings), 16-bar A section (with 1st/2nd endings).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | s1 |
+	\repeat volta 2 {
+		s1 | s1 | s1 |
+	} \alternative {
+		{ s1 | \myEndLineVoltaNotLast }
+		{ s1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d2:m bes4/d d4 | d2:m bes4/d d4 | d2:m bes4/d d4 | d2:m d2:7 | \myEndLine
+		g1:m | s1 | d2:m g2:m | a1:7 | \myEndLine
+		d2:m bes4/d d4 | g1:m | d2:m g2:m | a1:7 | \myEndLine
+		d2:m bes4/d d4 |
+	} \alternative {
+		{ d2:m bes4/d d4 | \myEndLineVoltaNotLast }
+		{ d2:m bes4/d d4 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Plena" 2 = 128
+	\time 2/2
+	\key d \minor
+
+	r1 | r1 |
+	\repeat volta 2 {
+		r8 cis''8 d''8 e''8 f''4. d''8 |
+		r1 |
+		r8 f''8 e''8 d''8 cis''4. d''8 ~ |
+	} \alternative {
+		{ d''2 r2 | }
+		{ r8 c''8\staccato c''4\staccato r2 | }
+	}
+
+	\repeat volta 2 {
+		a''2 f''2 |
+		r8 d''8\staccato d''4\staccato r4 r8 a'8 |
+		a''2 f''2 |
+		r8 d'8\staccato d'8\staccato f'8 ~ f'8 a'8 ~ a'4 |
+		g'8\staccato g'8\staccato g'8\staccato a'8 ~ a'8 g'8 r8 bes'8 ~ |
+		bes'2 r8 d''8 ~ d''8 c''8 ~ |
+		c''8 bes'8\staccato bes'4\staccato r8 c''8 ~ c''8 a'8 ~ |
+		a'8 a'8\staccato a'4\staccato r8 a'8 ~ a'8 g'8 ~ |
+		g'8 f'8\staccato f'4\staccato r8 d''8 ~ d''8 bes'8 ~ |
+		bes'2 r8 d''8 ~ d''8 c''8 ~ |
+		c''8 bes'8\staccato bes'4\staccato r8 c''8 ~ c''8 a'8 ~ |
+		a'8 a'8\staccato a'4\staccato r8 a'8 ~ a'8 g'8 ~ |
+		g'8 f'8\staccato f'4\staccato r2 |
+	} \alternative {
+		{ r8 d''8\staccato d''4\staccato r2 | }
+		{ r8 d''8 ~ d''8 bes'8 ~ bes'8 d''8 ~ d''4 | }
+	}
+}
+{% endif %}

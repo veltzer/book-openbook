@@ -1,0 +1,102 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Cachita"
+style = "Jazz"
+composer = "Rafael Hernandez"
+piece = "Son"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9596d34b-bbeb-4168-aadb-248e11b6ce1b"
+location = "Latin_Real_Book:111"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 120, printed page 111.
+	- form as printed: Intro(5)-A(16 with 1st/2nd endings)-B(2).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	ees2 f:m | bes1:7 | ees2 f:m | bes1:7 | ees1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees1:6 | ees1:6 | ees1:6 | ees1:6 | \myEndLine
+		ees1:6 | ees1:6 | bes1:7 | bes1:7 | \myEndLine
+		bes1:7 | bes1:7 | bes1:7 | bes1:7 | \myEndLine
+		bes1:7 | bes1:7 | ees1 | \myEndLine
+	} \alternative {
+		{ ees1 | \myEndLineVoltaNotLast }
+		{ ees1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	aes1 | bes1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Son" 2 = 120
+	\time 2/2
+	\key ees \major
+
+	r8 bes'8 c''8 d''8 ees''4 d''4 |
+	c''4 \tuplet 3/2 { bes'4 aes'4 g'4 } |
+	r8 bes'8 c''8 d''8 ees''4 d''4 |
+	c''4 \tuplet 3/2 { bes'4 aes'4 g'4 } |
+	r4 g'8 aes'8 bes'4 g'4 |
+
+	\repeat volta 2 {
+		ees'2 r2 |
+		r2 r8 g'8 aes'8 bes'8 |
+		c''2 bes'2 |
+		r2 r8 g'8 aes'8 bes'8 |
+		c''2 bes'2 |
+		c''2 bes'2 |
+		aes'2 g'2 |
+		r4 f'4 g'4 aes'4 |
+		bes'2. r4 |
+		r2 r8 f'8 g'8 aes'8 |
+		bes'2 aes'2 |
+		r2 r8 f'8 g'8 aes'8 |
+		bes'2 aes'2 |
+		bes'2 aes'2 |
+		g'2 f'2 |
+	} \alternative {
+		{ r4 g'8 aes'8 bes'4 g'4 | }
+		{ r4 g'8 aes'8 bes'4 g'4 | }
+	}
+
+	c''2 r2 |
+	d''2 r2 |
+}
+{% endif %}

@@ -1,0 +1,80 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Lourdes' Lullaby"
+style = "Jazz"
+composer = "Mario Bauza"
+piece = "Afro/Bolero"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cf983056-526b-4a00-b0ec-d7b3442d725"
+location = "Latin_Real_Book:303"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 322, printed page 303.
+	- form as printed: Intro (4 bars) - A (20 bars) - B (8 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f2:m ees2 | c1 | f2:m ees2 | c1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f1:m6.9 | ees2 c2 | c1 | f2:m6.9 ees4 c4 | \myEndLine
+	f1:m6.9 | ees2 c2 | f1:m6.9 | ees2:m6.9 c2:7.9+ | \myEndLine
+	f1:m6.9 | ees2 c2 | f1:m6.9 | ees2 c2:7.9-.5+ | \myEndLine
+	f1:m6.9 | ees2 c2 | f1:m6.9 | ees2:7.9-.5+ c2:7.9-.5+ | \myEndLine
+	f2:m6.9 d2:m6.9 | bes2:13.9+ c2:7.9-.5+ | f1:m7.4.9- | f1:m7.4.9- | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f2:7.4 d2:m | des2 d2:m | f2:7.4 d2:m | des2 d2:m | \myEndLine
+	f2:m7 d2:m | des2 d2:m | f2:m7 d4:m des4 | aes2:13 c2:7.9+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Afro/Bolero" 4 = 102
+	\time 4/4
+	\key f \minor
+
+	r1 | r1 | r1 | r1 |
+
+	r8 f'8 g'8 aes'8 c''8 f''8 ees''8 d''8~ | d''4 c''8 b'8 \tuplet 3/2 { c''8 b'8 c''8 } bes'8 aes'8 | g'8 aes'8 g'8 f'8~ f'4 r4 | g'1~ |
+	g'8 f'8 g'8 aes'8 c''8 f''8 ees''8 d''8~ | d''4 c''8 b'8 \tuplet 3/2 { c''8 b'8 c''8 } bes'8 aes'8 | g'8 aes'8 g'8 f'8 g'8 ees''8 d''8 bes'8~ | bes'4 r8 \tuplet 3/2 { g'16 aes'16 g'16 } f'4 r4 |
+	r4 \tuplet 3/2 { r8 d'8 f'8 } g'8 aes'8 c''4~ | c''4 \tuplet 3/2 { c''8 b'8 aes'8 } \tuplet 3/2 { g'8 c''8 b'8 } g'4~ | g'8 aes'8 \tuplet 3/2 { g'8 f'8 e'8 } f'4 r4 | r1 |
+	c''2 c''8 bes'8 \tuplet 3/2 { c''8 bes'8 aes'8 } | bes'8 aes'8 g'4 \tuplet 3/2 { bes'8 aes'8 g'8 } f'4~ | f'4 \tuplet 3/2 { f'8 e'8 f'8 } g'2~ | g'4 \tuplet 3/2 { f'8 g'8 aes'8 } c''4 c''8 d''8 |
+	f''2 f''4. e''8 | d''2 d''4. c''8 | g'1~ | g'2. r4 |
+
+	r2 r4 r8 c''8 | r1 | r4 c''4 r2 | r2 r4 r8 d''8 |
+	d''4 c''4 r2 | r2 r4 r8 c''8 | bes'4 aes'4 r2 | r8 c''8 d''8 ees''8 g''2 |
+}
+{% endif %}

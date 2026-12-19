@@ -1,0 +1,112 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Let's Eat"
+style = "Jazz"
+composer = "Steve Swallow"
+piece = "Med. Fast Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d55ff355-aa9d-4f20-a5cc-73104fefdf39"
+location = "Colorado_Cookbook:123"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 126, printed page 123.
+	- form as printed: A(8)-B(8)-C(4)-D(8)-End(2).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:m | d2:m7 g:7 | c1:m | d2:m7 g:7 | \myEndLine
+	c1:m | d2:m7 g:7 | c1:m | d2:m7 g:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:m | d2:m7 g:7 | c1:m | d2:m7 g:7 | \myEndLine
+	c1:m | d2:m7 g:7 | c1:m | f2:m7 bes:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	ees1:maj7 | e1:dim7 | f2:m7 fis:dim7 | g2:7 d4:m7.5- g:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	c1:m | d2:m7 g:7 | c1:m | d2:m7 g:7 | \myEndLine
+	c1:m | d2:m7 g:7 | c1:m | c1:m | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	d2:m7 g:7 | c1:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Fast Latin" 4 = 180
+	\time 4/4
+	\key c \minor
+
+	c''4 g'8 d''8 r8 g'8 r8 d''8 |
+	r8 b'8 c''8 d''8 d''4 g'4 |
+	c''4 g'8 d''8 r8 g'8 r8 d''8 |
+	r8 aes'8 a'8 d''8 d''4 r8 g'8 |
+	c''4 g'8 d''8 r8 g'8 r8 d''8 |
+	r8 aes'8 a'8 d''8 d''4 g'4 |
+	c''4 g'8 d''8 r8 g'8 r8 d''8 |
+	r8 b'8 c''8 d''8 d''4 r4 |
+
+	c''4 b'8 d''8 r8 g'8 r8 ees''8 |
+	r8 b'8 c''8 ees''8 d''4 b'4 |
+	c''4 a'8 d''8 r8 g'8 r8 d''8 |
+	r8 aes'8 a'8 d''8 d''4 r8 g'8 |
+	c''4 g'8 d''8 r8 g'8 r8 d''8 |
+	r8 aes'8 a'8 d''8 d''4 g'4 |
+	c''4 g'8 d''8 r8 g'8 r8 g'8 |
+	r8 f'8 g'8 d''8 d''4 r4 |
+
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+
+	c''4 g'8 d''8 r8 g'8 r8 d''8 |
+	r8 b'8 c''8 d''8 d''4 g'4 |
+	c''4 g'8 d''8 r8 g'8 r8 d''8 |
+	r8 aes'8 a'8 d''8 d''4 r8 g'8 |
+	c''4 b'8 d''8 r8 g'8 r8 ees''8 |
+	r8 b'8 c''8 ees''8 d''4 b'4 |
+	c''4 r8 c'8~ c'2~ |
+	c'1 |
+
+	d'4 f'8 b'8 r8 c''8 r4 |
+	r2 c''4 r4 |
+}
+{% endif %}

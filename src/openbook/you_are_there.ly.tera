@@ -1,0 +1,103 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "You Are There"
+style = "Jazz"
+composer = "Johnny Mandel, Dave Frishberg"
+piece = "Rubato Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2859ad67-3685-453c-b14d-e8358dc9dd64"
+location = "StandardsBook:539-540"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned The Standards Real Book pages: real_books_archive.gi/The Standards Real Book.pdf, PDF pages 528-529, printed pages 539-540.
+	- form as printed: 1-beat pickup, 16-bar A section, 8-bar B section, 12-bar C section.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 a4:sus4.13 |
+	d2:maj9 a2:sus4.13 | d2:maj9 a2:sus4.13 | d2:sus4.13 d2:13 | g2:maj7 fis2:7.9-.5+ | \myEndLine
+	b2:m7 e2:7 | a2:sus4.13 a2:13 | d2:maj9 a2:sus4.13 | d2:maj9 a2:sus4.13 | \myEndLine
+	d2:sus4.13 d2:13 | g2:maj7 fis2:7.9-.5+ | b2:m7 g2:9 | cis2:m7 fis2:13 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	b2:6.9/fis e2/fis | b2:6.9/fis e2:m9^7/fis | fis4:7.9-.5+ b2:m9 s4 | b1:m9/a | \myEndLine
+	g2:maj9 fis2:m7 | e1:m9 | a1:sus4.13 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d2:maj9 a2:sus4.13 | d2:maj9 a2:sus4.13 | d2:sus4.13 d2:13 | g2:maj7 fis2:7.9-.5+ | \myEndLine
+	b2:m7 g2:m7 | fis2:m7 bes2:9/f | e1:m7 | bes2:9 a2:7.9- | d1:5.9 | a1:sus4.13 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Rubato Ballad" 4 = 66
+	\time 4/4
+	\key d \major
+
+	\partial 4 e'8 fis'8 |
+	a'4. a'8 ~ a'8 g'8 fis'8 e'8 |
+	a'4 a'8 a'8 ~ a'8 g'8 fis'8 e'8 |
+	a'8 a'8 a'8 a'8 a'8 b'8 a'8 g'8 |
+	b'4 b'8 b'8 ~ b'8 \tuplet 3/2 { d'8 e'8 fis'8 } g'8 a'8 |
+	fis'4. g'8 e'2 |
+	e'4. fis'8 ~ fis'4 e'8 fis'8 |
+	a'4. a'8 ~ a'8 g'8 fis'8 e'8 |
+	a'4 a'8 a'8 ~ a'8 g'8 fis'8 e'8 |
+	a'8 a'8 a'8 a'8 a'8 b'8 a'8 g'8 |
+	b'4 b'8 b'8 ~ b'8 \tuplet 3/2 { d'8 e'8 fis'8 } g'8 a'8 |
+	fis'4. g'8 e'2 |
+	d'2. e'8 fis'8 |
+
+	fis'2. gis'8 a'8 |
+	fis'4. gis'8 e'2 |
+	fis'2 fis'4 gis'8 a'8 |
+	b'2 e'4 fis'8 g'8 |
+	g'4 fis'8 g'8 e'4 d'8 e'8 |
+	fis'4 e'4 d'4 b4 |
+	d'2. e'8 fis'8 |
+
+	a'4. a'8 ~ a'8 g'8 fis'8 e'8 |
+	a'4 a'8 a'8 ~ a'8 g'8 fis'8 e'8 |
+	a'8 a'8 a'8 a'8 a'8 b'8 a'8 g'8 |
+	b'4 b'8 b'8 ~ b'8 \tuplet 3/2 { d'8 e'8 fis'8 } g'8 a'8 |
+	fis'8 g'8 a'8 b'8 a'4. g'8 |
+	fis'8 g'8 a'8 b'8 a'4. g'8 |
+	fis'8 g'8 a'8 b'8 a'4 d'4 |
+	e'1 |
+	d'1 ~ |
+	d'1\fermata |
+}
+{% endif %}

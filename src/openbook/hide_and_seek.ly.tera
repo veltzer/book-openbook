@@ -1,0 +1,81 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Hide And Seek"
+style = "Jazz"
+composer = "Bob Gillis"
+piece = "Even Eighths - Broken Time"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "01b9bb61-399c-4e0a-9675-f07d2c955f9e"
+location = "Colorado_Cookbook:87"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 90, printed page 87.
+	- form as printed: Intro(1)-A(16).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f1:7 | f1:7 | d1/f | d1/f | \myEndLine
+	bes2:m11 aes:sus4 | cis2:m11 b:sus4 | bes1:m11 | bes1:m11 | \myEndLine
+	f1:7 | f1:7 | d1/f | d1/f | \myEndLine
+	bes2:m11 aes:sus4 | cis2:m11 b:sus4 | b1:sus4 | b1:sus4 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Even Eighths - Broken Time" 4 = 132
+	\time 4/4
+	\key c \major
+
+	r8 ges'8 aes'8 bes'8 des''8 c''8 bes'8 aes'8 |
+
+	ges'1~ |
+	ges'1 |
+	a'1~ |
+	a'1 |
+	ees''8 des''8 bes'8 aes'8~ aes'4. cis''8 |
+	cis''8 b'8 a'8 b'8~ b'4. c''8 |
+	des''1 |
+	c''2 des''8 c''8 bes'8 aes'8 |
+	ges'1~ |
+	ges'1 |
+	a'1~ |
+	a'1 |
+	ees''8 des''8 bes'8 aes'8~ aes'4. cis''8 |
+	cis''8 b'8 a'8 cis''8~ cis''2~ |
+	cis''1~ |
+	cis''1 |
+}
+{% endif %}

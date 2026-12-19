@@ -1,0 +1,122 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Out A Day"
+style = "Jazz"
+composer = "Franck Amsallem"
+piece = "Medium-Fast Swing (in 2)"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7820d65d-00ab-4f94-9c31-19c219ad8ee7"
+location = "New_Real_3:285"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 295, printed page 285.
+	- form as printed: 4-bar Intro, A (8 bars with 1st/2nd endings), B (8 bars), D.S. al Coda (1-bar vamp & fill).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	a2:m7.5- aes2:m7 | g2:m7 fis2:m7 | f1:m11^7 | e1:6.9 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ces1:maj7 | ees1:maj7 | ces1:maj7 | bes1:7.9+ | \myEndLine
+		ees1:maj7 | s1 | a2:m7.5- aes2:m7 | g2:m7 fis2:m7 | \myEndLine
+		f1:m11^7 | e1:6.9 |
+	} \alternative {
+		{ ees1:maj7 | s1 | \myEndLineVoltaNotLast }
+		{ ees1:maj7 | s1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ges1:maj7 | s1 | ees1:maj7 | s1 | \myEndLine
+	ges1:maj7 | s1 | ees1:maj7 | s1 | \myEndLine
+	a2:m7.5- aes2:m7 | g2:m7 fis2:m7 | f1:m11^7 | e1:6.9 | ees1:maj7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		ees1:m^7 | \myEndLine
+	}
+	ees1:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium-Fast Swing (in 2)" 4 = 232
+	\time 4/4
+	\key ees \major
+
+	r4 \tuplet 3/2 { d'4 e'4 f'4 } g'2 ~ |
+	g'4 \tuplet 3/2 { ees'4 ges'4 aes'4 } bes'2 |
+	b'4 \tuplet 3/2 { a'4 b'4 c''4 } d''4 r4 |
+	r1 |
+
+	\repeat volta 2 {
+		ees'8 des'8 ees'8 ges'8 ~ ges'2 ~ |
+		ges'4 r8 ees'8 g'8 bes'8 ~ bes'4 ~ |
+		bes'4. r8 r2 |
+		r8 ees'8 ges'8 aes'8 bes'2 |
+		r8 d'8 e'8 f'8 a'8 bes'8 ~ bes'4 |
+		r2 r8 c''8 bes'8 aes'8 |
+		g'2 ~ \tuplet 3/2 { g'4 f'4 e'4 } |
+		g'2 ~ \tuplet 3/2 { g'4 aes'4 bes'4 } |
+		b'1 ~ |
+		b'2. r4 |
+	} \alternative {
+		{ ees'1 ~ | ees'2. r8 ees'8 | }
+		{ ees'2 r2 | r1 | }
+	}
+
+	r4 \tuplet 3/2 { bes'4 des''4 ees''4 } f''2 ~ |
+	f''4 \tuplet 3/2 { ges''4 f''4 ees''4 } des''2 |
+	ees''1 ~ |
+	ees''1 |
+	r4 \tuplet 3/2 { r4 bes'4 des''4 } \tuplet 3/2 { ees''4 des''4 bes'4 } |
+	\tuplet 3/2 { ces''4 bes'4 aes'4 } bes'2 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+
+	\repeat volta 2 {
+		r1 |
+	}
+	r1\fermata |
+}
+{% endif %}

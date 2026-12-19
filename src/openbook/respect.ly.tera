@@ -1,0 +1,138 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Respect"
+style = "Jazz"
+composer = "Otis Redding, Jr."
+piece = "Med. Motown"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9e98a6a5-e198-49a8-adff-1ab29ff02483"
+location = "New_Real_3:317-318"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 pages: real_books_archive.gi/newreal3.pdf, PDF pages 327-328, printed pages 317-318.
+	- form as printed: 4-bar Intro, A (10 bars, 3x), B (8-bar sax solo), C (8 bars), D (12 bars + vamp & fade).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	c1:7 | f1:7 | c1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 3 {
+		g1 | f1 | g1 | f1 | \myEndLine
+		g1 | f1 | s1 | s1 | \myEndLine
+		c1:7 | f1:7 | c1:7 | f1:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	fis1:m | s1 | b1 | s1 | \myEndLine
+	fis1:m | s1 | g1:7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1 | f1 | g1 | f1 | \myEndLine
+	g1 | f1 | c1:7 | f1:7 | \myEndLine
+	c1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	c2:7 ees4 f4:7 | s2 f4:7/a c4:7 | s2 c4:7/e f4:7 | s1 | \myEndLine
+	c1:7 | f1:7 | \myEndLine
+	\repeat volta 3 {
+		c1:7 | f1:7 | \myEndLine
+	}
+	c1:7 | f1:7 | \myEndLine
+	\repeat volta 2 {
+		c1:7 | f1:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Motown" 4 = 112
+	\time 4/4
+	\key c \major
+
+	r4 g'16 c''16 bes'16 c''16 ~ c''2 |
+	r4 g'16 c''16 bes'16 c''16 ~ c''2 |
+	r4 g'16 c''16 bes'16 c''16 ~ c''2 |
+	r4 g'16 c''16 bes'16 c''16 ~ c''2 |
+
+	\repeat volta 3 {
+		r4 bes'4 g'4 r4 |
+		r4 r8. bes'16 ~ bes'8 g'8 bes'8 g'8 |
+		r4 bes'4 g'8 bes'8 r4 |
+		r4 r8 bes'16 bes'16 bes'8 g'8 g'8 g'8 |
+		r4 bes'8 bes'8 g'8 g'8 g'8 r8 |
+		r4 r8 f'8 bes'8 g'8 g'8 g'8 |
+		bes'8 g'8 f'8 g'8 r2 |
+		r4 g'8 f'8 r4 g'4 |
+		r4 bes'8 g'8 ~ g'4 g'8 bes'8 ~ |
+		bes'8 g'8 g'8 r8 r2 |
+		r2 r4 r8 f'8 |
+		r1 |
+	}
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+
+	r4 g'8 f'8 ~ f'4 r4 |
+	r4 f'8 f'8 g'8 f'8 r4 |
+	r2 r8. g'16 bes'8. g'16 ~ |
+	g'8 f'8 r8 f'8 g'8 f'8 r4 |
+	r4 bes'8 g'8 \tuplet 3/2 { bes'4 g'4 f'4 } |
+	g'8 f'8 r8 \tuplet 3/2 { f'8 f'8 f'8 } \tuplet 3/2 { g'8 f'8 g'8 } f'8 r8 |
+	r4 bes'8 g'8 ~ g'4 g'8 bes'8 ~ |
+	bes'8 g'8 g'8 r8 r4 d''4 |
+	c''8 bes'8 r4 r4 r8. g'16 |
+	bes'8 g'8 r4 r2 |
+
+	bes'4 r4 r2 |
+	bes'4 r4 r2 |
+	bes'4 r4 r8 bes'8 bes'8 g'8 |
+	bes'4 r4 r2 |
+	r1 |
+	r1 |
+	\repeat volta 3 {
+		r1 | r1 |
+	}
+	r1 | r1 |
+	\repeat volta 2 {
+		r1 | r1 |
+	}
+}
+{% endif %}

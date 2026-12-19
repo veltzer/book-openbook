@@ -1,0 +1,86 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Step Lightly"
+style = "Jazz"
+composer = "Joe Henderson"
+piece = "Medium"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a65fd9c0-407c-4208-89a4-c0fb13b15a36"
+location = "New_Real_3:357"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody (top voice) and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 367, printed page 357.
+	- form as printed: 12-bar A section (with 1st/2nd endings), D.S. al Coda (2-bar Coda).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:9 | s1 | s1 | s1 | \myEndLine
+		f1:9 | s1 | c1:9 | s1 | \myEndLine
+		aes1:9 | g1:sus4.9 | aes1:9 | \myEndLine
+	} \alternative {
+		{ g2:sus4.9 aes2:sus4.9 | aes4:9 d4:m7 g2:9 | c1:9 | s1 | \myEndLineVoltaNotLast }
+		{ g2:sus4.9 aes2:13 | s2 g2:13 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	c1:9 | s2. g4:7.9-.5+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium" 4 = 114
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		r8 r8 g'8 g'8 g'8 g'8 g'8 g'8 ~ |
+		g'4 r8 r8 g'8 g'8 bes'8 g'8 ~ |
+		g'4 r4 r2 |
+		r1 |
+		r8 r8 a'8 a'8 a'8 a'8 a'8 a'8 ~ |
+		a'4 r8 r8 a'8 bes'8 a'8 g'8 ~ |
+		g'4 r8 r8 g'8 g'8 bes'8 g'8 ~ |
+		g'4 g'8 g'8 ~ g'2 |
+		r8 r8 ees''8 d''8 ~ d''4 r4 |
+		r8 r8 ees''8 d''8 ~ d''4 ees''4 |
+		r8 r8 ees''8 d''8 ~ d''4 r4 |
+	} \alternative {
+		{ r8 r8 ees''8 d''8 ~ d''4 r8 ees''8 ~ | ees''4 r8 d''8 ~ d''4 r4 | r8 r8 g'8 g'8 g'8 bes'8 g'8 ~ | g'2. r4 | }
+		{ r8 r8 d''8 d''8 ~ d''4 r8 ees''8 ~ | ees''4 r8 d''8 ~ d''2 | }
+	}
+
+	r8 r8 g'8 g'8 g'8 bes'8 d''8 e''8 ~ |
+	e''4 \tuplet 3/2 { f''4 e''4 d''4 } c''4. |
+}
+{% endif %}

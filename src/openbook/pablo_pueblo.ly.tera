@@ -1,0 +1,112 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Pablo Pueblo"
+style = "Jazz"
+composer = "Ruben Blades"
+piece = "Guaracha"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "388c533c-8985-466f-9d82-6012e0a66744"
+location = "Latin_Real_Book:383"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 402-405, printed pages 383-386.
+	- form as printed: Intro (17 bars, 2/2 and 3/4) - A (16 bars) - B (16 bars) - C (8 bars) - D (8 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	d2/e c4/d d4 | s1 | d2/e c4/d d4 | s1 | \myEndLine
+	d2/e c4/d d4 | s1 | d2/e c4/d d4 | s1 | \myEndLine
+	a1:m7 | g1:m7 | des1:6.9.11+ |
+	\time 3/4
+	c2.:6.9 | bes2.:13 | \myEndLine
+	\time 2/2
+	d2/e c4/d d4 | s2 d2/e | b2 b2:7.9-/dis | e1:m | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	b1:7.9- | b1:7.9- | e1:m6.9 | e1:m6.9 | \myEndLine
+	a1:m7 | d2:7.9+ d2:7.9- | g1:maj7 | des2:7.9- c2:6.9 | \myEndLine
+	fis1:7.9+ | b1:13 | e1:m6.9 | e1:m6.9 | \myEndLine
+	f1:9 | fis2:m7.5- b2:7.9-.5- | e1:m6.9 | bes2:13 a2:13 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	fis2:m7.5- b2:7.9- | fis2:m7.5- b2:7.9- | e1:m | a1:7 | \myEndLine
+	a1:m7 | d1:7 | g1:maj9 | aes4:maj9 g4:maj9 des4:6.9.11+ c4:6.9.11+ | \myEndLine
+	fis1:7 | b1:7.9-.5+ | e1:m11 | e1:m11 | \myEndLine
+	f1:9 | fis2:m7.5- b2:7.9- | e1:m9 | e2:7 a2:m7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a1:m7 | d1:7 | g2:maj7 des4:9.11+ c4:maj7 | c1:maj7 | \myEndLine
+	fis1:m7.5- | b1:7.9- | e1:m11 | e1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	a1:m7 | d1:7 | g2:maj9 des4:9.11+ c4:maj7 | c1:maj7 | \myEndLine
+	fis1:7 | b1:7 | e1:m7 | e1:m7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Guaracha" 2 = 174
+	\time 2/2
+	\key e \minor
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r2 r8 d''8 d''8 d''8 |
+	\time 3/4
+	r2. | r2. |
+	\time 2/2
+	r1 | r1 | r1 | r4 e'8 fis'8 g'8 a'8 b'8 dis''8 |
+
+	e''8 dis''8~ dis''4 r8 b'8 b'8 b'8 | b'4 a'8 g'8~ g'4 fis'8 g'8~ | g'4 fis'8 e'8~ e'2 | r4 r8 g'8 \tuplet 3/2 { b'4 a'4 g'4 } |
+	a'4. g'8~ g'8 r8 \tuplet 3/2 { b'4 a'4 g'4 } | \tuplet 3/2 { a'4 b'4 c''4 } b'4 a'4 | b'1 | r4 r8 g'8 \tuplet 3/2 { b'4 a'4 g'4 } |
+	ais'4. g'8~ g'8 r8 b'4 | b'4 a'8 \tuplet 3/2 { g'8 fis'8 g'8 } a'4 g'4 | e'1 | r4 r8 g'8 \tuplet 3/2 { b'4 a'4 g'4 } |
+	g'2. r4 | r4 \tuplet 3/2 { r8 fis'8 g'8 } \tuplet 3/2 { a'4 g'4 fis'4 } | g'4 \tuplet 3/2 { e'8 fis'8 g'8 } fis'2 | r2 r4 \tuplet 3/2 { b'4 c''4 b'4 } |
+
+	a'4 r8 fis'8 g'8 a'8 b'8 a'8~ | a'8 r8 r8 fis'8 g'8 a'8 b'8 g'8~ | g'4 e'8 fis'8 g'4 e'4 | r4 r8 g'8 \tuplet 3/2 { b'4 a'4 g'4 } |
+	a'4 r8 g'8~ g'4 r4 | r8 fis'8 g'8 a'8 b'4 a'4 | b'1 | r4 \tuplet 3/2 { a'4 b'4 c''4 } \tuplet 3/2 { b'4 a'4 g'4 } |
+	ais'4. g'8~ g'8 r8 b'4 | b'4 a'8 g'8~ g'8 fis'8 g'8 a'8 | e'1 | r4 \tuplet 3/2 { g'4 a'4 b'4 } \tuplet 3/2 { a'4 g'4 fis'4 } |
+	g'2. r4 | r4 r8 fis'8 g'8 a'8 b'8 c''8 | b'1 | r2 r4 \tuplet 3/2 { b'4 c''4 b'4 } |
+
+	a'2. r8 g'8 | a'4 g'8 fis'8~ fis'4 \tuplet 3/2 { g'4 a'4 b'4 } | b'1 | r4 r8 g'8 \tuplet 3/2 { b'4 a'4 g'4 } |
+	a'2. r4 | r4 \tuplet 3/2 { fis'4 g'4 a'4 } \tuplet 3/2 { b'4 a'4 g'4 } | e'1 | r2 b'4 c''4 |
+
+	a'2. r4 | r4 \tuplet 3/2 { fis'4 g'4 a'4 } \tuplet 3/2 { b'4 a'4 g'4 } | b'1 | r4 r8 g'8 \tuplet 3/2 { b'4 a'4 g'4 } |
+	a'2. r4 | r4 r8 b'8 a'8 g'8 fis'8 g'8 | e'1~ | e'2 r2 |
+}
+{% endif %}

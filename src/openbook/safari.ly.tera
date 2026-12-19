@@ -1,0 +1,143 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Safari"
+style = "Jazz"
+composer = "Michael Brecker"
+piece = "Medium Straight 8ths"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cc4d1a4c-e2fe-4d2e-b8c4-5d2c8c4f0c13"
+location = "New_Real_1:303"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody (top voice) and chord changes by eye from the scanned New Real Book Vol. 1 page: real_books_archive.gi/newreal1.pdf, PDF page 318, printed page 303.
+	- form as printed: A (4 bars), B (4 bars), C (4 bars), D (4 bars solo), E (4 bars solo), F (4 bars), Coda (4 bars vamp, solo & fade).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 3 {
+		s1 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		s1 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 4 {
+		s1 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 4 {
+		c1:m7 | c1:m7/f | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "E"
+	\startPart
+	\repeat volta 2 {
+		c1/f | c1:m7.5-/f | bes1/f | f1:m11 | \myEndLine
+	}
+	\endPart
+
+	\myMark "F"
+	\startPart
+	\repeat volta 6 {
+		c2:7/g f2:7.9- | des2/a f2:m7/bes | a2/c f2:9/c | b2:m7 d2:m/fis | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	c1/f | c1:m7.5-/f | bes1/f | f1:m11 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Straight 8ths" 4 = 100
+	\time 4/4
+	\key c \major
+
+	\repeat volta 3 {
+		r8 d''8 ees''8 f''8 g''8 f''8 ees''8 d''8 |
+		c''8 d''8 ees''8 f''8 g''2 |
+		r8 d''8 ees''8 f''8 g''8 f''8 ees''8 d''8 |
+		c''8 d''8 ees''8 f''8 g''2 |
+	}
+
+	\repeat volta 2 {
+		c''8 d''8 ees''8 f''8 g''8 f''8 ees''8 d''8 |
+		c''8 d''8 ees''8 f''8 g''2 |
+		r1 |
+		r1 |
+	}
+
+	\repeat volta 4 {
+		r8. e''16 dis''16 b'16 r8. d''16 cis''16 a'16 r8. |
+		c''16 b'16 g'16 r8. bes'16 a'16 f'16 r2 |
+		r8. a'16 gis'16 e'16 r8. g'16 fis'16 d'16 r8. |
+		f'16 e'16 c'16 r8. ees'16 d'16 bes16 r2 |
+	}
+
+	\repeat volta 4 {
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	}
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	}
+
+	\repeat volta 6 {
+		r8. e''16 dis''16 b'16 r8. d''16 cis''16 a'16 r8. |
+		c''16 b'16 g'16 r8. bes'16 a'16 f'16 r2 |
+		r8. a'16 gis'16 e'16 r8. g'16 fis'16 d'16 r8. |
+		f'16 e'16 c'16 r8. ees'16 d'16 bes16 r2 |
+	}
+
+	c''8 d''8 ees''8 f''8 g''8 f''8 ees''8 d''8 |
+	c''8 d''8 ees''8 f''8 g''2 |
+	c''8 d''8 ees''8 f''8 g''8 f''8 ees''8 d''8 |
+	c''8 d''8 ees''8 f''8 g''2 |
+}
+{% endif %}

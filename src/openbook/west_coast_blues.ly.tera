@@ -1,0 +1,136 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "West Coast Blues"
+style = "Jazz"
+composer = "John L. Montgomery"
+piece = "Medium Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1646da1f-e02a-4f02-9f91-1160ac9f4da7"
+location = "New_Real_1:401"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 page: real_books_archive.gi/newreal1.pdf, PDF page 416, printed page 401.
+	- form as printed: 24-bar 3/4 blues A section, 24-bar B (solos), D.C. al Coda (8-bar Coda).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes2.:7 | s2. | aes2.:7 | s2. | \myEndLine
+		bes2.:7 | s2. | b2.:m7 | e2.:7 | \myEndLine
+		ees2.:7 | s2. | s2. | s2. | \myEndLine
+		bes2.:7 | s2. | s2. | s2. | \myEndLine
+		f2.:7 | s2. | ees2.:7 | s2. | \myEndLine
+		bes2.:7 | s2. | s2. | s2. | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		bes2.:7 | s2. | aes2.:7 | s2. | \myEndLine
+		bes2.:7 | s2. | s2. | s2. | \myEndLine
+		b2.:m7 | e2.:7 | ees2.:7 | s2. | \myEndLine
+		ees2.:m7 | aes2.:7 | d2.:m7 | g2.:7 | \myEndLine
+		cis2.:m7 | fis2.:7 | c2.:m7 | s2. | \myEndLine
+		c2.:m7 | f2.:7 | bes2.:6 | des2.:7 | ges2.:6 | f2.:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	bes2.:maj7 | aes2.:m7 | des2.:7 | ges2.:maj7 | \myEndLine
+	b2.:sus4.7 | b2.:7 | bes2.:maj7 | aes2.:m7 | \myEndLine
+	des2.:7 | ges2.:maj7 | b2.:sus4.7 | b2.:7 | bes2.:maj9.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Jazz Waltz" 4 = 152
+	\time 3/4
+	\key bes \major
+
+	\repeat volta 2 {
+		f'4\staccato g'8 f'8 d'4 |
+		ees'4\staccato f'4\staccato \tuplet 3/2 { d'8 ees'8 f'8 } |
+		ees'4\staccato f'4\staccato ees'4 |
+		c'4\staccato des'4\staccato \tuplet 3/2 { d'8 ees'8 f'8 } |
+
+		f'4\staccato g'8 f'8 d'4 |
+		ees'4\staccato r8 cis'8 d'8 e'8 |
+		fis'4\staccato a'8 fis'8 d'4 |
+		e'4\staccato r8 d'8 e'8 f'8 |
+
+		g'4\staccato bes'4\staccato g'4 |
+		ees'4\staccato f'4\staccato \tuplet 3/2 { g'8 f'8 ees'8 } |
+		d'4\staccato f'4\staccato d'4 |
+		bes4\staccato c'4\staccato \tuplet 3/2 { d'8 ees'8 f'8 } |
+
+		f'4\staccato g'8 f'8 d'4 |
+		ees'4\staccato r8 f'8 g'8 a'8 |
+		bes'4\staccato g'8 f'8 ees'8 d'8 |
+		c'8 d'8 ees'8 f'8 g'8 a'8 |
+
+		bes'4\staccato g'8 f'8 ees'8 c'8 |
+		des'4\staccato c'4\staccato bes4 |
+		f'4\staccato g'8 f'8 d'4 |
+		ees'4\staccato f'4\staccato \tuplet 3/2 { d'8 ees'8 f'8 } |
+
+		f'4\staccato g'8 f'8 d'4 |
+		ees'4\staccato r4 r4 |
+		r2. |
+		r2. |
+	}
+
+	\repeat volta 2 {
+		r2. | r2. | r2. | r2. |
+		r2. | r2. | r2. | r2. |
+		r2. | r2. | r2. | r2. |
+		r2. | r2. | r2. | r2. |
+		r2. | r2. | r2. | r2. |
+		r2. | r2. | r2. | r2. |
+		r2. | r2. |
+	}
+
+	f'8 f'8 f'8 f'8 ees'4 |
+	r8 ees'8 r8 ees'8 des'4 |
+	r8 des'8 r8 des'8 bes4 |
+	r8 bes8 r8 bes8 a4 |
+	r8 a8 r8 a8 gis4 |
+	r8 gis8 r8 gis8 fis4 |
+	f'8 f'8 f'8 f'8 ees'4 |
+	r8 ees'8 r8 ees'8 des'4 |
+	r8 des'8 r8 des'8 bes4 |
+	r8 bes8 r8 bes8 a4 |
+	r8 a8 r8 a8 gis4 |
+	r8 gis8 r8 gis8 fis4 |
+	f'2.\fermata |
+}
+{% endif %}

@@ -1,0 +1,101 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Compadre Pedro Juan"
+style = "Jazz"
+composer = "Luis Alberti"
+piece = "Merengue"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "23aac983-ab21-4d0c-ba23-c9094ba3d308"
+location = "Latin_Real_Book:145"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 154, printed page 145.
+	- form as printed: Intro(16 with 1st/2nd endings)-A(12).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		g1 | g1 | g1 | g1 | \myEndLine
+		g1 | g1 | d1:7 | d1:7 | \myEndLine
+		d1:7 | g2 f | e1:7 | a1:m7 | \myEndLine
+		d1:7 | \myEndLine
+	} \alternative {
+		{ g1 | g1 | \myEndLineVoltaNotLast }
+		{ g1 | g1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g1 | g1 | g1 | g1 | \myEndLine
+	g1 | g1 | d1:7 | d1:7 | \myEndLine
+	d1:7 | d1:7 | g2 f | e1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Merengue" 2 = 122
+	\time 2/2
+	\key g \major
+
+	\repeat volta 2 {
+		b'4. c''8 d''4 e''4 |
+		d''2 c''4 b'4 |
+		c''2 d''2 |
+		b'2 r2 |
+		b'4. c''8 d''4 e''4 |
+		d''2 c''4 b'4 |
+		c''2 d''2 |
+		a'2 r2 |
+		d''4. c''8 b'4 a'4 |
+		b'4 g'4 a'4 f'4 |
+		gis'2 e'4 b'4 |
+		a'2 e'2 |
+		fis'2 d''2 |
+	} \alternative {
+		{ g'1 | r1 | }
+		{ g'1 | r2 b'2 | }
+	}
+
+	b'4 b'4 b'4 c''4 |
+	d''2. b'4 |
+	d''2. c''4 |
+	b'2 r4 b'4 |
+	b'4 b'4 b'4 c''4 |
+	d''2. b'4 |
+	c''2. r4 |
+	r2 r4 d''4 |
+	d''4 c''4 b'4 a'4 |
+	b'4 a'4 g'4 fis'4 |
+	g'4 b'4 a'4 f'4 |
+	gis'2 r2 |
+}
+{% endif %}

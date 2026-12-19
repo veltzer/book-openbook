@@ -1,0 +1,108 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Mountain Flight"
+style = "Jazz"
+composer = "Toninho Horta, Tom Lellis"
+piece = "Light Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d63198f5-3ec1-4e93-a813-847eaedeb30e"
+location = "Latin_Real_Book:339"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 358-359, printed pages 339-340.
+	- form as printed: Intro (8 bars) - A (8 bars, repeated with 1st/2nd endings) - B (12 bars) - C (12 bars) - D (12 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f1:maj9.11+ | f1:maj9.11+ | g1:maj9.11+ | g1:maj9.11+ | \myEndLine
+	aes1:7.9+.5- | aes1:7.9+.5- | fis1:m9 | b1:m9 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		e1:maj9 | a1:m7+ | gis2:m9 cis2:7.9+.5+ |
+	} \alternative {
+		{ fis1:m9.5- | fis1:m9.5- | f1:maj9.11+ | f1:maj9.11+ | \myEndLineVolta }
+		{ fis1:m9.5- | f1:maj9.11+ | e2:6.9/gis a2:6.9/cis | fis2:m7 b2:m9 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	e1:maj9 | e1:maj9 | gis2:13.4 gis2:13 | fis2:13.4 fis2:13 | \myEndLine
+	b2:4 ais2:7.5- | a2:maj7 ees2:7.9+.5- | aes1:m9 | des1:m9 | \myEndLine
+	ees1:m9.5- | aes1:7.9-.5+ | b2:maj7/cis b2:maj7/cis | bes2/cis bes2/cis | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	ges1:maj9 | ges1:maj9 | bes2:13.4 bes2:13 | ees1:maj9 | \myEndLine
+	a2:m7.5- d2:7.9- | g2:m7.5- c2:7.9- | b1:9.4 | b1:9.4 | \myEndLine
+	f1/b | f4/b g4/a f4/b s4 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	e1:maj9 | a1:m7+ | gis2:m9 cis2:7.9+.5+ | fis1:m9.5- | \myEndLine
+	f1:maj9.11+ | e1:maj9 | gis2:m9 cis2:7.9+.5+ | fis1:m9.5- | \myEndLine
+	f1:maj9.11+ | f1:maj9.11+ | g1:maj9.11+ | aes1:7.9+.5- | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Light Samba" 4 = 146
+	\time 4/4
+	\key e \major
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+
+	\repeat volta 2 {
+		r4 e'4 dis'4 e'4 | c''2~ c''8 b'8 a'8 b'8~ | b'2~ b'8 r8 r4 |
+	} \alternative {
+		{ r4 fis'8 g'8 a'4 g'4 | c''2~ c''8 b'8 a'8 b'8~ | b'1 | r1 | }
+		{ r8 fis'8 g'8 a'8~ a'4 b'4 | c''4 b'4 c''4 b'4~ | b'2 r4 r8 e'8 | e'4 e'4 e'4 e'4 | }
+	}
+
+	b'4 b'4 a'4 b'4 | a'4 b'4 a'4. b'8 | bis'4 cis''4 dis''4 cis''4 | e''4 dis''4 cis''4 b'8 cis''8 |
+	e'4. fis'8~ fis'4 e'4 | a'4 a'4 a'4. ees''8 | ees''4 des''4 bes'8 c''4.~ | c''2. r8 ees'8 |
+	f'4 f'4 f'4. ees'8 | f'4 g'4 aes'4 bes'4 | dis''4 dis''4 \tuplet 3/2 { dis''4 cis''4 dis''4 } | cis''1 |
+
+	r8 bes'8 c''8 des''8~ des''4 ees''4 | f''4. g''8 f''4 ees''4 | f''4 ees''4 \tuplet 3/2 { des''4 c''4 bes'4 } | bes'2 r4 r8 ees'8 |
+	g'4 bes'8 c''8~ c''4 bes'4 | a'4 g'8 f'8~ f'4 e'4 | fis'4 gis'4 \tuplet 3/2 { a'4 b'4 cis''4 } | a'2. r4 |
+	r4 d''4 d''4 d''4 | d''4 \tuplet 3/2 { c''4 b'4 c''4 } b'2 |
+
+	r8 e'8 dis'4 e'4 c''4~ | c''2 b'1 |
+	r8 fis'8 g'8 a'8~ a'4 b'4 | c''2 b'2 | r8 e'8 dis'4 e'4 c''4~ | c''2 \tuplet 3/2 { b'4 a'4 b'4 } |
+	e'4. fis'8 e'4 e'4 | e'1 | r1 | r1 | r1 | r1 |
+}
+{% endif %}

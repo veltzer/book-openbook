@@ -1,0 +1,89 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Lua Soberana"
+style = "Jazz"
+composer = "Ivan Lins, Vitor Martins"
+piece = "Afoxe"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3209d82d-08bb-47c0-97fe-57faa0d9d32a"
+location = "Latin_Real_Book:309"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 328, printed page 309.
+	- form as printed: Intro (4 bars) - A (4 bars, repeated 3x) - B (8 bars, repeated) - C (8 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		s1 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		a2 e2 | f2 d2 | a2 e2 | g2 d2 | \myEndLine
+		a2 e2 | f2 d2 | a2 e2 | g2 d2 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	fis2:maj7 cis2 | dis2:m9 cis4:m9 fis4:13 | d2:maj7.9 b2:5.9 | a2:maj7 fis2:m7 | \myEndLine
+	a4 g2. | g1 | a4 g2. | g1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Afoxe" 2 = 114
+	\time 2/2
+	\key a \major
+
+	r1 | r1 | r1 | r1 |
+
+	\repeat volta 2 {
+		e'8 fis'8 e'8 cis'8 d'8 cis'8 b8 a8~ | a4 b8 cis'8~ cis'8 b8 a8 b8 | e'8 fis'8 e'8 cis'8 d'8 cis'8 b8 a8 | a4 e2 r4 |
+	}
+
+	\repeat volta 2 {
+		e'8 fis'8 e'8 cis'8 d'8 cis'8 b8 a8 | r8 b8 cis'8 b8 a4 b4 | e'8 fis'8 e'8 cis'8 d'8 cis'8 b8 a8 | a4 e2 r4 |
+		e'8 fis'8 e'8 cis'8 d'8 cis'8 b8 a8 | r8 b8 cis'8 b8 a4 b4 | e'8 fis'8 e'8 cis'8 d'8 cis'8 b8 a8 | a4 e2 r4 |
+	}
+
+	a'4 gis'8 fis'8~ fis'4 eis'8 fis'8 | gis'4 fis'8 gis'8~ gis'4 r4 | fis'8 e'8 fis'8 gis'8 a'8 b'8 a'8 gis'8 | gis'4 a'8 e'8~ e'4 r4 |
+	r1 | r8 b'8 c''8 b'8 a'8 g'8 fis'4 | r1 | r8 b'8 c''8 b'8 a'8 g'8 fis'4 |
+}
+{% endif %}

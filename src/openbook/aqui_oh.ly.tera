@@ -1,0 +1,112 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Aqui, Oh!"
+style = "Jazz"
+composer = "Toninho Horta, Fernando Brant"
+piece = "Samba (In 4)"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "119256a0-66b5-4db1-99a1-b4f4c30935d8"
+location = "Latin_Real_Book:61"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 70, printed page 61.
+	- form as printed: Intro(4)-A(20)-B(8 with 1st/2nd endings).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	e2:5.9 c:maj7.6 | e2:5.9 c:maj7.6 | e2:5.9 c:maj7.6 | e2:5.9 c:maj7.6 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	e1:5.9 | e1:maj9 | a1:13.11+ | gis2:m9 cis:7.4 | \myEndLine
+	fis1:m7.4 | b2/a gis:m9 | cis1:7.9+.5+ | a1:m9 | \myEndLine
+	d2:9.4 d:9 | gis1:m9 | cis2:m11 cis:7.9-.5+ | fis2:m11 e:5.9/gis | \myEndLine
+	a1:m9 | b1:9.4 | e2:maj9 d4:9 cis:7.9-.5+ | fis2:9 g:13 | \myEndLine
+	fis1:9 | b1:9.4 | bes2:13.9- bes:7.9+.5+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		ges1:maj9 | f2:m7.5+ ees:m7.4 | ees2:m9 a:13 | aes1:13 | \myEndLine
+		a2:13 aes:13 | b1:9.4 | b1:7.9-.4 | \myEndLine
+	} \alternative {
+		{ e2:6.9 a:m9 | gis2:m7.5- cis:7.9+.5+ | fis2:9 g:13 | fis2:9 g:13 | fis2:9 b:9.4 | \myEndLineVoltaNotLast }
+		{ e2:6.9 a:m9 | gis2:m7.5- cis:7.9+.5+ | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba" 4 = 132
+	\time 4/4
+	\key e \major
+
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+
+	r8 e'8 fis'8 gis'8 b'4. fis'8~ |
+	fis'2 r8 e'8 fis'8 gis'8 |
+	b'4. fis'8~ fis'2 |
+	r8 gis'8 a'8 b'8 cis''4. gis'8~ |
+	gis'2 r8 fis'8 gis'8 a'8 |
+	b'4. fis'8~ fis'2 |
+	r8 e'8 fis'8 gis'8 a'4. e'8~ |
+	e'2 r8 e'8 fis'8 g'8 |
+	a'4. e'8~ e'2 |
+	r8 fis'8 gis'8 a'8 b'4. fis'8~ |
+	fis'2 r8 e'8 fis'8 gis'8 |
+	a'4. e'8~ e'2 |
+	r8 e'8 fis'8 g'8 a'4. e'8~ |
+	e'2 r8 fis'8 gis'8 a'8 |
+	b'1 |
+	r8 cis''8 d''8 e''8 d''4. b'8~ |
+	b'2 r8 cis''8 d''8 e''8 |
+	fis''1 |
+	r2 \tuplet 3/2 { r8 ees'8 f'8 } ges'4 |
+
+	\repeat volta 2 {
+		aes'2. r8 des'8 |
+		ees'4. f'8~ f'4. des'8 |
+		ees'4. f'8~ f'4. des'8 |
+		ees'4. f'8~ f'2 |
+		r8 e'8 fis'8 gis'8 a'4. e'8 |
+		fis'1~ |
+		fis'1 |
+	} \alternative {
+		{ gis'2. r8 e'8 | fis'2. r4 | r8 cis''8 d''8 e''8 d''4. b'8~ | b'2 r4 r8 b'8 | cis''1 | }
+		{ gis'2. r8 e'8 | fis'1 | }
+	}
+}
+{% endif %}

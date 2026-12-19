@@ -1,0 +1,97 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Paginas De Mujer"
+style = "Jazz"
+composer = "Eddie Palmieri, Francisco Zumaque, Cheo Feliciano"
+piece = "Guaracha"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "279f66ba-5857-4d11-98b8-c9491fb2d7cd"
+location = "Latin_Real_Book:389"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 408-411, printed pages 389-392.
+	- form as printed: Intro (16 bars) - A (14 bars) - B (12 bars) - C (16 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f1:9.4 | f4:7.9+/c f4:7.9-.5+ bes2:maj9 | bes2:maj9 d2:m7.5-/aes | d1:m7.5-/aes | \myEndLine
+	g2:m7.11/d g2:13.9- | c2:m7.11 f2:7.9-.5+ | bes2:m7.11 ees2:7.9-.5+ | aes1:6.9 | \myEndLine
+	aes2:6.9 d2:7.9-.5+ | d1:7.9-.5+ | s2 g2:5.9 | s2 aes2:6.9/g | \myEndLine
+	s2 bes2:6.9/g | g4/aes f4:m7.11 g4:m7.11/d g4:7.9- | c1:m | c1:7.9-.5+ | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f1:m9 | f1:m9 | bes1:13 | bes1:13 | \myEndLine
+	ees1:maj9 | a2:9.5- aes2:maj9 | d1:m7.5+ | d1:m7 | \myEndLine
+	g1:13.9- | g1:13.9- | s2 aes2:6.9 | s2 bes4:6.9/d cis4:m7 | c1:m5.9 | c1:7.9- | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:m9 | f1:m9 | bes1:9.5- | bes1:9 | \myEndLine
+	ees1:maj9 | ees2:maj9 aes2:maj9 | d1:m7.5+ | d1:m7 | \myEndLine
+	g2:7.9- g2:7.5+ | aes2:6.9 f2:m7.11 | f1:m7.11 | c4:m bes4:dim7 bes4:m7.5-/aes g4:dim7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f1:m9 | f1:m9 | bes1:7.9- | bes1:7.9- | \myEndLine
+	g1:m7 | c2:m7.4 d4:m7.4 ees4:maj7 | f4:m7.9 g4:m7.4 aes2:maj7 | aes1:maj7 | \myEndLine
+	f1:m7 | b1:dim7 | b2:dim7 aes4:m/ces bes4:m7.4 | aes4:m7.4 ees4/g f4:m7 ees4 | \myEndLine
+	c1:m9 | c2:9.4 des4:dim7 e4:dim7 | f1:m9 | aes1:maj9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Guaracha" 2 = 100
+	\time 2/2
+	\key c \minor
+
+	r8 d''8 r8 d''8 e''8 f''8 g''4 | a''8 g''8 r8 ees''8 r8 ees''8 r4 | r2 r8 bes''8 r8 g''8~ | g''8 r8 r8 g''8 r8 g''8 d''4 |
+	f''2 g''4 f''4 | f''4 f''4 ees''4 d''4 | ees''4 d''4 c''4 ees''4 | c''1~ |
+	c''4 b'4 d''4 c''4 | c''2 b'2 | r4 r8 c''8 r8 c''8 r8 c''8 | r4 r8 c''8 r8 c''8 r8 c''8 |
+	r4 r8 c''8 r8 c''8 r8 c''8 | b'4 c''4 d''4 b'4 | c''4 r8 g'8 aes'8 g'8~ g'4 | b'4 d''4 c''4 b'4 |
+
+	r4 r8 c'8 f'4 g'4 | aes'2~ aes'4. g'8 | f'4. g'8~ g'4 aes'4 | bes'4. c''8~ c''4 \tuplet 3/2 { d''4 c''4 bes'4 } |
+	g'4. f'8~ f'2 | r4 r8 g'8 aes'8 g'8 \tuplet 3/2 { r8 f'8 g'8 } | f'4. e'8~ e'2~ | e'2 r8 d'8 e'8 f'8 |
+	f'4. e'8~ e'4 \tuplet 3/2 { d'4 e'4 f'4 } | d'1~ | d'4 r8 c''8 r8 c''8 r8 c''8 | r4 r8 c''8 r8 c''8 r8 b'8 | c''4 r4 g'4 aes'4 | g'4. f'8~ f'4 r4 |
+
+	r4 r8 c'8 f'4 g'4 | aes'2~ aes'4. g'8 | f'4. g'8~ g'4 aes'4 | bes'4. c''8~ c''4 bes'4 |
+	g'2. r4 | r4 r8 g'8 aes'4 \tuplet 3/2 { bes'4 c''4 d''4 } | c''4. bes'8~ bes'2~ | bes'2 r2 |
+	f'4. e'8~ e'4 \tuplet 3/2 { d'4 e'4 f'4 } | d'2 r8 c''8 r8 c''8 | r8 c''8 r2 r4 | r4 g'4 a'4 b'4 |
+
+	c''4 g'8 aes'8~ aes'2~ | aes'1 | r4 r8 f'8 g'4 aes'4 | bes'4 c''8 d''8~ d''4 \tuplet 3/2 { c''4 bes'4 a'4 } |
+	g'2 r2 | r2 r4 g'4 | aes'4 g'4 f'4 ees'4 | f'1~ |
+	f'4 r8 ees'8 f'4 g'4 | f'4. ees'8~ ees'2~ | ees'2 r4 ees'4 | f'2 ges'2 |
+	g'4. f'8~ f'2 | e'4 f'4 g'4 a'4 | g'2 r2 | r4 r8 g'8 aes'4 g'4 |
+}
+{% endif %}

@@ -1,0 +1,100 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Flight To Jordan"
+style = "Jazz"
+composer = "Duke Jordan"
+piece = "Jazz Son-Montuno"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "27bc33a9-be52-4b60-9a74-9d2748ffbe66"
+location = "Latin_Real_Book:223"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned The Latin Real Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 242, printed page 223.
+	- form as printed: 1-bar Intro (percussion break omitted), 16-bar A section (with 1st/2nd endings), plus 5-bar Coda.
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:m6.9 | s1 | ees1:6.9 | d2:7.9+.5+ g2:7.5+ | \myEndLine
+		c1:m6.9 | s1 | ees1:6.9 | d2:7.9+.5+ g2:7.5+ | \myEndLine
+		c1:m6.9 | ees1:9 | aes1:maj9 | g2:7.9+.5+ g2:13 | \myEndLine
+		c1:m6.9 | ees1:9 |
+	} \alternative {
+		{ aes1:6.9 | g1:7.5+ | \myEndLineVoltaNotLast }
+		{ d2:7.9- g4:7.5+ c4:m | s1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	c2:m7 bes2:m7 | aes2:maj9 g2:m7 | f2:m9 ees2:maj9 | des1:maj9 | c1:m9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz Son-Montuno" 2 = 120
+	\time 2/2
+	\key c \minor
+
+	r1 |
+
+	\repeat volta 2 {
+		g'8 a'8 b'8 c''8 d''8 ees''8 f''8 g''8 |
+		g''8 aes''8 g''8 f''8 ~ f''4 r8 ees''8 |
+		ees''4 r4 r8 d''8 r8 d''8 ~ |
+		d''1 |
+		g'8 a'8 b'8 c''8 d''8 ees''8 f''8 g''8 |
+		g''8 aes''8 g''8 f''8 ~ f''4 r8 ees''8 |
+		ees''4 r4 r8 d''8 r8 d''8 ~ |
+		d''2. r8 c''8 |
+		ees''4. d''8 c''8 bes'8 aes'8 g'8 |
+		bes'4. aes'8 g'4 r8 ees'8 |
+		g'4. f'8 ees'8 d'8 c'4 |
+		g'4. f'8 ~ f'2 |
+		g'8 a'8 b'8 c''8 d''8 ees''8 f''8 g''8 |
+		g''8 aes''8 g''8 f''8 ~ f''4 r8 ees''8 |
+	} \alternative {
+		{ ees''4. d''8 c''8 b'8 c''8 d''8 | c''4 r4 r2 | }
+		{ fis'8 g'8 a'8 b'8 c''8 d''8 ees''8 f''8 | g''2 r2 | }
+	}
+
+	c''1\fermata |
+	c''1\fermata |
+	c''1\fermata |
+	c''1\fermata |
+	c''1\fermata |
+}
+{% endif %}

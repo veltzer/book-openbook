@@ -1,0 +1,111 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "You Taught My Heart To Sing"
+style = "Jazz"
+composer = "McCoy Tyner, Sammy Cahn"
+piece = "Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "90898c74-aed1-4e84-9fd3-15e89f697f09"
+location = "StandardsBook:551-552"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned StandardsBook pages: real_books_archive.gi/The Standards Real Book.pdf, PDF pages 540-541, printed pages 551-552.
+	- form as printed: A(14)-B(8)-C(7)-End(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	aes2:maj9 bes:m7/aes | aes2:maj9 bes:m7/aes | aes2:maj9 g4:m7.5- c:7.9-.5+ | \myEndLine
+	f2:m9 bes:9.11+ | bes2:m9 ees:sus4.9 | aes2:maj9 bes:m7/aes | aes2:maj9 bes:m7/aes | \myEndLine
+	aes2:maj9 bes:m7/aes | aes2:maj9 bes:m7/aes | aes2:maj9 g4:m7.5- c:7.9-.5+ | \myEndLine
+	f2:m9 bes:9.11+ | bes2:m9 ees:sus4.9 | aes2:maj9 bes:m7/aes | aes2:maj9 aes4:sus4.9 g:7.9+.5+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	fis2:m9 b:9 | e2:maj9 cis:m7 | g2:m9 c:9 | f1:maj9 | \myEndLine
+	a2:m9 d:13.9- | g4:maj9 fis:m7+ b2:7.9- | f2:m9 bes:13.9- | bes2:m9 ees4:sus4.9 ees:13.9- | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	aes2:maj9 bes:m7/aes | aes2:maj9 bes:m7/aes | aes2:maj9 g4:m7.5- c:7.9-.5+ | \myEndLine
+	f2:m9 bes:9.11+ | bes2:m9 ees:sus4.9 | aes2:maj9 bes:m7/aes | aes2:maj9 bes:m7/aes | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	aes2:maj9 bes:m7/aes | aes2:maj9 bes:m7/aes | bes2:m9 ees:sus4.9 | aes1:6.9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Ballad" 4 = 66
+	\time 4/4
+	\key aes \major
+
+	r4 \tuplet 3/2 { c'8 ees' g' } \tuplet 3/2 { aes'4 g'8 } f'8 ees' |
+	r4 \tuplet 3/2 { c'8 ees' g' } \tuplet 3/2 { aes'4 g'8 } f'8 ees' |
+	r4 \tuplet 3/2 { ees'4 g'8 } f'4 ees'8 d' |
+	c'2. r4 |
+	r4 \tuplet 3/2 { c'8 des' ees' } f'4. ees'8 |
+	ees'1 |
+	r1 |
+	r4 \tuplet 3/2 { c'8 ees' g' } \tuplet 3/2 { aes'4 g'8 } f'8 ees' |
+	r4 \tuplet 3/2 { c'8 ees' g' } \tuplet 3/2 { aes'4 g'8 } f'8 ees' |
+	r4 \tuplet 3/2 { ees'4 g'8 } f'4 ees'8 d' |
+	c'2. r4 |
+	r4 \tuplet 3/2 { c'8 des' ees' } f'4. ees'8 |
+	ees'1 |
+	r1 |
+
+	r4 a'8 fis' e'2 |
+	r8 a'8 g' fis' gis'2 |
+	r4 bes'8 a' g'4. a'8 |
+	g'1 |
+	a'4. b'8 a'4 g' |
+	a'2 b' |
+	r8 g'8 c''4. bes'8 aes' g' |
+	g'1 |
+
+	r4 \tuplet 3/2 { c'8 ees' g' } \tuplet 3/2 { aes'4 g'8 } f'8 ees' |
+	r4 \tuplet 3/2 { c'8 ees' g' } \tuplet 3/2 { aes'4 g'8 } f'8 ees' |
+	r4 \tuplet 3/2 { ees'4 g'8 } f'4 ees'8 d' |
+	c'2. r4 |
+	r4 \tuplet 3/2 { c'8 des' ees' } f'4. ees'8 |
+	ees'1 |
+	r1 |
+
+	s1 |
+	s1 |
+	r4 \tuplet 3/2 { c'8 des' ees' } f'4. ees'8 |
+	ees'1 |
+}
+{% endif %}

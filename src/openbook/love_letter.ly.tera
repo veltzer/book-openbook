@@ -1,0 +1,118 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Love Letter (To My Father)"
+style = "Jazz"
+composer = "Eddie Gomez"
+piece = "Freely / Medium Swing (in 2)"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b6804302-97fe-4e87-8eb7-48ccca6b72a0"
+location = "New_Real_3:222"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 232, printed page 222.
+	- form as printed: 4-bar Intro, 12-bar A section, 12-bar B section (repeat around A-B), plus 4-bar Coda.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	fis1:m7^7 | aes1:sus4.7.11+ | bes1:m^7 | c1:sus4.9 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1:m9 | bes1:m9^7 | g1:m9 | fis1:7.9+.5+ | \myEndLine
+		b1:m9 | g1:m9^7 | fis2/d d2:maj7 | f1:7.9-.5+ | \myEndLine
+		bes2:5+ g2:m/bes | fis1:m7 | des2:maj7/f fis2:m9/e | e2:m9 a2:7.9+.5+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:maj7/g | a1:7.9+.5+ | a1:m/b | b1:7.9+.5+ | \myEndLine
+	bes1:7.9+.5+ | a1:m11 | e2:maj7/gis a2:m9/g | f2:5+ d4:m/f a4:m/b | \myEndLine
+	b1:7.9- | f2:m9^7 f2:m9 | g1:7.5+ | c1:m9 | \myEndLine
+	aes1:m9^7 | f2:13 f2:9.5+ | bes2:sus4.13 bes2:13.9- | e2:maj7 a2:7.9-.5+ | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	c1:m9 | aes1:m9^7 | f2:13 f2:9.5+ | bes2:sus4.13 bes2:13.9- | e2:maj7 ees2:m11 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing (in 2)" 2 = 116
+	\time 4/4
+	\key c \major
+
+	r1 | r1 | r1 | r2 \tuplet 3/2 { r8 a'8 b'8 } c''8 d''8 |
+
+	\repeat volta 2 {
+		d''2. \tuplet 3/2 { r8 d'8 e'8 } |
+		ees''2. c''4 |
+		bes'1 ~ |
+		bes'2. \tuplet 3/2 { r8 fis'8 gis'8 } |
+		b'2. \tuplet 3/2 { r8 cis'8 dis'8 } |
+		b'2. \tuplet 3/2 { r8 cis'8 d'8 } |
+		fis'1 ~ |
+		fis'2. \tuplet 3/2 { r8 f'8 g'8 } |
+		aes'2. \tuplet 3/2 { r8 bes'8 aes'8 } |
+		fis'2. \tuplet 3/2 { r8 aes'8 ges'8 } |
+		f'2. \tuplet 3/2 { r8 e'8 fis'8 } |
+		g'2 \tuplet 3/2 { r8 e'8 fis'8 } g'4 |
+	}
+
+	e''2. \tuplet 3/2 { r8 e'8 f'8 } |
+	e''2. c''4 |
+	b'1 ~ |
+	b'2. \tuplet 3/2 { r8 fis'8 gis'8 } |
+	d''2. \tuplet 3/2 { r8 gis'8 ais'8 } |
+	c''2. \tuplet 3/2 { r8 a'8 b'8 } |
+	e''2. \tuplet 3/2 { r8 e'8 fis'8 } |
+	c''2 \tuplet 3/2 { r8 a'8 b'8 } c''4 |
+	dis''1 ~ |
+	dis''1 |
+	d''2. \tuplet 3/2 { r8 d''8 ees''8 } |
+	d''2. \tuplet 3/2 { r8 g'8 a'8 } |
+	ees''2. \tuplet 3/2 { r8 ees''8 f''8 } |
+	c''1 ~ |
+	c''2. r8 d'8 |
+	gis'1 ~ |
+	gis'2 r4 \tuplet 3/2 { r8 a'8 b'8 } |
+
+	c''2. \tuplet 3/2 { r8 g'8 a'8 } |
+	ees''2. \tuplet 3/2 { r8 ees'8 f'8 } |
+	c''1 ~ |
+	c''2. r8 d'8 |
+	gis'1 |
+	ges'1\fermata |
+}
+{% endif %}

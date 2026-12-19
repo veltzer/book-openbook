@@ -1,0 +1,140 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Bu's Delight"
+style = "Jazz"
+composer = "Curtis Fuller"
+piece = "Fast Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4c062b6a-b70f-444d-ad92-d20a9cc7d3b1"
+location = "New_Real_3:59-60"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 pages: real_books_archive.gi/newreal3.pdf, PDF pages 69-70, printed pages 59-60.
+	- form as printed: A (with 1st/2nd endings), B (12 bars, D.C. al Coda One), C/D/E (solos), Coda Two (3 bars + vamp).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		aes4:maj7 g4:m7 f2:m7 | g1:m7 | s1 | f2:m7 g2:m7 | \myEndLine
+		s1 | aes4:maj7 g4:m7 f2:m7 | g2:m7 d2 | s1 | \myEndLine
+	} \alternative {
+		{ aes1:maj7 | s1 | b1:9.5+ | s1 | \myEndLineVoltaNotLast }
+		{ aes1:maj7 | s1 | c1:m5.9 | s1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:7 | s1 | c1:m | s1 | \myEndLine
+	g1:7 | s1 | c1:m | s1 | \myEndLine
+	g1:7 | s1 | c1:m | g1:7 | c1:m | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	aes2:maj7 g2:m7 | f2:m7 g2:m7 | aes2:maj7 g2:m7 | s1 | \myEndLine
+	aes2:maj7 g2:m7 | f2:m7 g2:m7 | aes1:maj7 | s1 | b1:9.5+ | s1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 4 {
+		g1:7.9-.5+ | s1 | c1:m6.9 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "E"
+	\startPart
+	aes2:maj7 g2:m7 | f1:m7 | g1:m7 | aes1:maj7 | g1:m7 | \myEndLine
+	aes2:maj7 g2:m7 | f2:m7 g2:m7 | aes1:maj7 | s1 | b1:9.5+ | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	aes1:maj7 | s1 | b1:9.5+ | s1 | b1:9.5+ | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast Swing" 4 = 270
+	\time 4/4
+	\key c \minor
+
+	\repeat volta 2 {
+		r8 c''8 d''8 ees''8 ~ ees''8 r8 d''8 c''8 ~ |
+		c''2 ~ c''4 r4 |
+		r4 \tuplet 3/2 { r4 f'8 } d''4 c''8 d''8 ~ |
+		d''8 r8 d''8 c''8 d''16 ees''16 d''16 c''16 d''4 |
+
+		c''2 ~ c''4 r4 |
+		r8 c''8 d''8 ees''8 ~ ees''8 r8 d''8 c''8 ~ |
+		c''8 r8 d''8 ees''8 f''16 ees''16 d''16 c''16 d''4 |
+		c''2 ~ c''4 r4 |
+	} \alternative {
+		{ \grace { d''16 ees''16 } d''1 ~ | d''4. c''8 d''4 c''4 ~ | c''1 ~ | c''1 | }
+		{ \grace { d''16 ees''16 } d''1 ~ | d''4. c''8 d''4 c''4 ~ | c''1 ~ | c''4 r4 r8 c''8 d''4 | }
+	}
+
+	d''1 ~ |
+	d''4. c''8 d''4 ees''4 ~ |
+	ees''1 ~ |
+	ees''4 r4 r8 ees''8 f''4 |
+	f''1 ~ |
+	f''4 \grace { d''8 } ees''4. d''8 c''4\staccato |
+	d''8 c''8 ~ c''2. ~ |
+	c''2 \grace { d''8 } ees''4 c''16 d''16 ees''8 |
+	c''1 ~ |
+	c''4. b'8 ~ b'4 d''8 c''8 ~ |
+	c''1 ~ |
+	c''2 r4 c''8 d''8 |
+	ees''1 ~ |
+	ees''4. d''8\staccato c''4\staccato d''8 ees''8 ~ |
+	ees''1 ~ |
+	ees''4 r4 r2 |
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 | r1 | r1 |
+
+	\repeat volta 4 {
+		r1 | r1 | r1 | r1 |
+	}
+
+	r1 | r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 | r1 | r1 |
+
+	\grace { d''16 ees''16 } d''1 ~ |
+	d''4. c''8 ~ c''4 d''8 ees''8\fermata |
+	r1\fermata |
+	b'1\fermata |
+	r1 |
+	r1 |
+}
+{% endif %}

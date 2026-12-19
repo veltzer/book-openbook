@@ -1,0 +1,148 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Pueblo Latino"
+style = "Jazz"
+composer = "C. Curet Alonso"
+piece = "Guaracha"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "fee6f245-651a-4ced-a924-e895f8f0844b"
+location = "Latin_Real_Book:413"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 432-435, printed pages 413-416.
+	- form as printed: Intro (12 bars) - A (14 bars) - B (8 bars) - C (12 bars) - D (12 bars) - E (8 bars, repeated) - F (4 bars) - G (4 bars, repeated) - H (12 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	c1:m9 | ees1:13 | aes1:maj7 | aes2:13 g2:7.9+.5+ | \myEndLine
+	g4:7.9-.5+ f4 ees4 d8:dim7 des8:9 | c2:m9 c2:m6 | c1:7.9- | f1:m9 | \myEndLine
+	f2:m6 s2 | aes1:7 | g1:7.9- | c1:m5.9 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	c1:m6 | c1:m6 | bes1:7 | bes1:7 | \myEndLine
+	bes2:13 aes2:13 | aes1:6 | aes1:6 | g1:7.9- | \myEndLine
+	aes1:13 | g1:7 | c1:m6 | c2:m c4:m7 f4:9 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:m6 | c1:m6 | c1:m6 | c1:m6 | \myEndLine
+	aes2:maj7 g4:7.9- c4:m | s2 g4:7/b c4:m | c1:m | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c1:m6 | c1:m6 | c2:7 c2:7.9-.11+ | f1:m6 | \myEndLine
+	f2:m6 aes2 | g1:7.9- | c1:m6 | f2:m6 aes2 | \myEndLine
+	g1:7 | g1:7.5+ | c1:m6 | c1:m6 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	c1:m6 | c1:m6 | bes2:13 aes4:13 g4:7 | f2:m6/aes g2:13 | \myEndLine
+	f2:m6/aes g2:13 | g1:7.9- | c1:m6 | aes2:maj7 g2:7.9+.5+ | \myEndLine
+	g2:7.5+ c2:m6 | c1:m6 | aes2 g2:7 | s1 | c1:m7+ | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	\repeat volta 2 {
+		aes1 | g1:7 | d1:m7.5- | g1:7 | c1:m | \myEndLine
+		aes1 | g1:7 | d1:m7.5- | g1:7 | c2:m c2:m5+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "F"
+	\startPart
+	aes1:6 | g1:13 | g2:13 bes4:5.9 c4:m5.9 | s1 | \myEndLine
+	\endPart
+
+	\myMark "G"
+	\startPart
+	\repeat volta 2 {
+		s1 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "H"
+	\startPart
+	\repeat volta 2 {
+		aes1:7 | g1:7 | d1:m7.5- | g1:7 | c2:m c2:m5+ | \myEndLine
+	}
+	aes1:13 | g1:13 | g2:13 bes4:5.9 c4:m5.9 | c1:m | \myEndLine
+	aes1:6 | g1:7 | c1:m6 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Guaracha" 2 = 104
+	\time 2/2
+	\key c \minor
+
+	r8 g'8 c''8 d''8 ees''8 d''8 c''8 d''8 | ees''2. r8 c''8 | ees''8 d''8 c''8 d''8 ees''2 | r2 r8 c''8 d''4 |
+	ees''1 | ees''2~ ees''8 d''8 r8 d''8 | r8 d''8 r8 d''8 r8 d''8 c''4 | f''2~ f''8 ees''8 r8 c''8 |
+	d''4 c''4 bes'8 c''8 d''8 c''8 | bes'8 c''8 d''8 c''8~ c''4 r4 | r1 | r1 |
+
+	\tuplet 3/2 { g'4 g'4 g'4 } g'2 | r4 r8 g'8 c''8 d''8 ees''4~ | ees''2 r4 \tuplet 3/2 { d''4 c''4 d''4 } | ees''2 r4 r8 bes'8 |
+	bes'4 c''4 \tuplet 3/2 { d''4 c''4 bes'4 } | c''2~ c''8 r8 r4 | r4 r8 g'8 c''8 d''8 ees''4 | d''1 |
+	r4 \tuplet 3/2 { d''4 c''4 d''4 } | ees''4 d''8 c''8 d''2 | ees''2 r2 | r1 |
+
+	c''4 c''8 c''8~ c''8 c''8 bes'8 c''8~ | c''2. r4 | c''4 c''4 d''2~ | d''2. r4 |
+	r1 | r1 | r8 g'8 c''8 d''8 ees''2 |
+
+	r2 r4 r8 g'8 | g'4 g'8 g'8~ g'8 g'8 f'4 | g'1~ | g'2 r2 |
+	r4 \tuplet 3/2 { r8 f'8 g'8 } \tuplet 3/2 { aes'4 g'4 f'4 } | g'2 r4 r8 g'8 | g'8 g'8 g'8 g'8 g'8 g'8 f'8 g'8~ | g'2 r2 |
+	r4 \tuplet 3/2 { r8 f'8 g'8 } \tuplet 3/2 { aes'4 g'4 f'4 } | g'2 r4 r8 g'8 | g'8 g'8 g'8 g'8 g'8 g'8 f'8 g'8~ | g'2 r2 |
+
+	\tuplet 3/2 { g'4 g'4 g'4 } g'4 g'4 | r4 r8 g'8 c''8 d''8 ees''4 | d''4 c''4 d''4 c''4~ | c''2. r4 |
+	c''4 c''8 c''8~ c''4 r4 | r4 r8 g'8 aes'4 g'4 | f'2 r8 f'8 g'8 aes'8 | g'4 g'8 g'8~ g'8 f'8 g'8 g'8~ |
+	g'4 r8 g'8 aes'4 g'4 | f'2 r4 r8 g'8 | g'4 g'8 g'8~ g'8 f'8 g'8 r8 | r1 | r1 |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 | r4 c''4 ees''4 d''4 |
+		ees''4 c''4 r2 | r8 c''8 b'8 c''8 d''8 c''8 b'8 c''8~ | c''1 | r1 | r1 |
+	}
+
+	c''2~ c''8 r8 r8 g'8 | g'2. r4 | r1 | r1 |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 | r1 |
+	}
+	c''2~ c''8 r8 r8 g'8 | g'2. r4 | r1 | r1 |
+	r1 | r1 | r1 |
+}
+{% endif %}

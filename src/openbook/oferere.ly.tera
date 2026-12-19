@@ -1,0 +1,144 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Oferere"
+style = "Jazz"
+composer = "Oscar Hernandez, Daniel Ponce"
+piece = "6/8 Guaguanco"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0a59b175-5ee3-4fae-8923-245a26bd32fd"
+location = "Latin_Real_Book:377"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 396-397, printed pages 377-378.
+	- form as printed: Intro (4 bars in 6/8) - A (8 bars in 6/8, repeated) - B (8 bars in 2/2) - C (8 bars, repeated with 1st/2nd endings) - D (12 bars) - E (4 bars, repeated) - F (8 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\time 6/8
+	\repeat volta 2 {
+		s2. | s2. | s2. |
+	} \alternative {
+		{ s2. | \myEndLineVolta }
+		{ s2. | \myEndLine }
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c2.:m | c2.:m | c2.:m | c2.:m | \myEndLine
+		c2.:m | c2.:m | c2.:m | c2.:m | \myEndLine
+	}
+	c2.:m | c2.:m | c2.:m | c2.:m | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\time 2/2
+	c2:m5.9 f2:7 | c2:m5.9 f2:7 | c2:m5.9 f2:7 | c2:m5.9 f2:7 | \myEndLine
+	c2:m5.9 f2:7 | c2:m5.9 f2:7 | c2:m5.9 f2:7 | c2:m5.9 f2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		c2:m7 f2:7 | c2:m7 f2:7 | c2:m7 f2:7 | c2:m7 f2:7 | \myEndLine
+		c2:m7 f2:7 | c2:m7 f2:7 |
+	} \alternative {
+		{ c2:m7 f2:7 | c2:m7 f2:7 | \myEndLineVolta }
+		{ c2:m7 f2:7 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	ees1:13.4 | ees1:13.4 | ees1:13.4 | ees1:13.4 | \myEndLine
+	d1:7.9+.5+ | d1:7.9+.5+ | d1:7.9+.5+ | aes1:13.4 | \myEndLine
+	aes1:13.4 | aes1:13.4 | g1:7.9+.5- | g1:7.9+.5- | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	\repeat volta 2 {
+		c1:9.4 | bes1:9.4 | c1:9.4 | bes1:9.4 | \myEndLine
+	}
+	\endPart
+
+	\myMark "F"
+	\startPart
+	c2:m f2:7 | c2:m7 f2:7 | c2:m7 f2:7 | c2:m7 f2:7 | \myEndLine
+	c2:m7 f2:7 | c2:m7 f2:7 | c1:m6.9 | c1:m6.9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "6/8 Guaguanco" 4. = 116
+	\time 6/8
+	\key c \minor
+
+	\repeat volta 2 {
+		r2. | r2. | r2. |
+	} \alternative {
+		{ r2. | }
+		{ r4. r4 g'8 | }
+	}
+
+	\repeat volta 2 {
+		c''4. c''4. | c''4. bes'8 c''8 d''8 | ees''4. r4 d''8 | c''4. bes'8 c''8 d''8 |
+		ees''4. r4 d''8 | c''4. bes'8 c''8 d''8 | c''4. bes'8 c''8 d''8 | c''4. r4 g'8 |
+	}
+	c''4 r8 r4. | r2. | r2. | r2. |
+
+	\tempo "Guaguanco" 2 = 130
+	\time 2/2
+	\key c \minor
+	r1 | r1 | r1 | r1 | r1 | r1 | r1 | r2 \tuplet 3/2 { g'4 c''4 d''4 } |
+
+	\repeat volta 2 {
+		ees''2 d''2 | c''2 \tuplet 3/2 { g'4 c''4 d''4 } | ees''2 d''2 | c''2 \tuplet 3/2 { g'4 c''4 d''4 } |
+		ees''2 d''2 | c''2 r2 |
+	} \alternative {
+		{ r1 | r4 r8 c''8 d''8 c''8 r4 | }
+		{ r1 | }
+	}
+
+	f''1~ | f''1 | r4 \tuplet 3/2 { r4 g'4 aes'4 } bes'2 | c''2 bes'2 |
+	fis''1~ | fis''1 | r4 \tuplet 3/2 { r4 a'4 bes'4 } c''2 | d''2 c''2 |
+	f''1~ | f''2 \tuplet 3/2 { r4 g'4 a'4 } | b'2 d''2 | g''1 |
+
+	\repeat volta 2 {
+		r1 | r2 \tuplet 3/2 { g'4 a'4 bes'4 } | c''1 | r1 |
+	}
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+}
+{% endif %}

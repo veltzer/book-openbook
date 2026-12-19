@@ -1,0 +1,171 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Song For Lorraine"
+style = "Jazz"
+composer = "Jay Beckenstein"
+piece = "Med. Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1a39a2a4-d6e2-4249-bcaf-f4520c9e00e4"
+location = "New_Real_1:327"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 page: real_books_archive.gi/newreal1.pdf, PDF page 342, printed page 327.
+	- form as printed: 8-bar Intro (with 1st/2nd endings), 8-bar A section (with 1st/2nd endings), 12-bar B section, C (piano solo), D (swing solo), E (samba solo), D.S. al Coda Two (4-bar vamp & fade).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		f1:maj7 | s1 | s1 | s1 | \myEndLine
+		g1/c | s1 | aes1:5.9/c |
+	} \alternative {
+		{ s1 | \myEndLineVoltaNotLast }
+		{ s1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:maj9 | s1 | s1 | s1 | \myEndLine
+		f1:maj9 | s1 | des1:maj7/ges |
+	} \alternative {
+		{ s1 | \myEndLineVoltaNotLast }
+		{ s1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d2:m9 g2:7.9-.5+ | c1:maj9 | s1 | d2:m9 g2:7.9-.5+ | \myEndLine
+	c1:maj9 | s1 | d2:m9 g2:7.9-.5+ | c2:maj9 f2:7.9+.5+ | \myEndLine
+	bes1:maj7 | s1 | ges1:maj7.11+ | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 4 {
+		f1:maj7 | s1 | s1 | s1 | \myEndLine
+		ges1:maj7 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	d1:m7 | g1:7.9-.5+ | c1:maj7 | e2:m7 a2:7 | \myEndLine
+	d1:m7 | g1:7.9-.5+ | c1:maj7 | ees2:m7 aes2:7 | \myEndLine
+	d1:m7 | g1:7.9-.5+ | c1:maj7 | f1:7.9+.5+ | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	bes1:maj7 | s1 | s1 | s1 | \myEndLine
+	ges1:maj7 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		bes1:maj7 | s1 | ges1:maj7 | s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Samba" 2 = 112
+	\time 2/2
+	\key f \major
+
+	\repeat volta 2 {
+		r8 a'8 r8 a'8 r8 a'8 r8 g'8 ~ |
+		g'2. r4 |
+		r8 a'8 r8 a'8 r8 a'8 r8 a'8 ~ |
+		a'2 g'2 |
+		r1 |
+		r2 r4 g'4 |
+		aes'1 |
+	} \alternative {
+		{ aes'1 | }
+		{ aes'1 | }
+	}
+
+	\repeat volta 2 {
+		r8 c''8 r8 c''8 r8 c''8 r8 c''8 ~ |
+		c''4 r4 r8 c''8 r8 c''8 |
+		r8 c''8 r8 c''8 r8 c''8 r8 c''8 ~ |
+		c''4 r4 r8 c''8 r8 c''8 |
+		r8 c''8 r8 c''8 r8 c''8 r8 c''8 ~ |
+		c''2. r4 |
+		r1 |
+	} \alternative {
+		{ r1 | }
+		{ r1 | }
+	}
+
+	d''2. ees''4 ~ |
+	ees''1 |
+	d''1 |
+	r8 d''8 e''8 f''8 r8 g''8 r4 |
+	d''2. ees''4 ~ |
+	ees''1 |
+	d''1 |
+	r1 |
+	d''2. ees''4 ~ |
+	ees''1 |
+	d''1 |
+	des''2. c''4 |
+	r8 bes'8 c''8 d''8 r8 c''8 d''8 c''8 |
+	r8 c''8 d''8 c''8 r8 c''8 d''8 c''8 |
+	r8 bes'8 a'8 bes'8 c''8 d''8 ees''8 d''8 |
+	r8 des''8 bes'8 aes'8 bes'8 des''8 ees''8 des''8 |
+
+	\repeat volta 4 {
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	}
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+}
+{% endif %}

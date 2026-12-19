@@ -1,0 +1,124 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Ms. P & P"
+style = "Jazz"
+composer = "Ken Walker"
+piece = "Latin & Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "59a0eaa8-e17e-456d-a9c0-daefc4dde23e"
+location = "Colorado_Cookbook:142"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 145, printed page 142.
+	- form as printed: Intro(1 + 8 with 1st/2nd endings)-A(8)-B(8)-C(10 with 1st/2nd endings).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | \myEndLine
+	\repeat volta 2 {
+		ees1:sus4.13 | ees1:sus4.13 | ees1:sus4.13 | ees1:sus4.13 | \myEndLine
+		des1:sus4.13 | des1:sus4.13 | des1:sus4.13 | \myEndLine
+	} \alternative {
+		{ des1:sus4.13 | \myEndLineVoltaNotLast }
+		{ des1:sus4.13 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	ees1:sus4.13 | ees1:sus4.13 | ees1:sus4.13 | ees1:sus4.13 | \myEndLine
+	des1:sus4.13 | des1:sus4.13 | des1:sus4.13 | des1:sus4.13 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1:sus4.13 | ees1:sus4.13 | ees1:sus4.13 | ees1:sus4.13 | \myEndLine
+	des1:sus4.13 | des1:sus4.13 | des1:sus4.13 | des1:sus4.13 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		b1:m7 | b1:m7 | d2:m7 g:7 | a1:m7 | \myEndLine
+		c2:m7 f:7 | g1:m7 | bes2:m7 ees:7 | f1:m7 | \myEndLine
+	} \alternative {
+		{ aes2:m7 des:7 | \myEndLineVoltaNotLast }
+		{ aes2:m7 des:7 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Latin & Swing" 4 = 160
+	\time 4/4
+	\key ees \minor
+
+	r2 r4 bes4 |
+
+	c''2. r8 bes8 |
+	c''2. r8 bes8 |
+	c''2. r8 bes8 |
+	c''2. r8 bes8 |
+	bes'2. r8 aes8 |
+	bes'2. r8 aes8 |
+	bes'2. r8 aes8 |
+	bes'2. r8 aes8 |
+	bes'2. r8 aes8 |
+
+	ees''1~ |
+	ees''2 r4 bes4 |
+	ees''1~ |
+	ees''2 r4 bes4 |
+	des''1~ |
+	des''2 r4 aes4 |
+	des''1~ |
+	des''2 r8 des''8 ees''8 f''8 |
+
+	g''1~ |
+	g''2 r8 d''8 e''8 f''8 |
+	g''1~ |
+	g''2 r8 des''8 ees''8 f''8 |
+	f''1~ |
+	f''2 r8 c''8 d''8 ees''8 |
+	f''1~ |
+	f''2 r2 |
+
+	e''4 r8 b'8 cis''8 dis''8 e''8 fis''8 |
+	g''4 r8 d''8 e''4 g'4 |
+	r4 r8 a'8 b'8 c''8 d''8 e''8 |
+	e''4 r8 e''8 d''8 c''8 b'4 |
+	r4 r8 d''8 e''8 f''8 g''4 |
+	f''2 ees''4 des''4 |
+	c''4 r8 c''8 bes'8 c''8 r4 |
+	r4 r8 ees''8 des''4 c''4 |
+	ees''2. r4 |
+}
+{% endif %}

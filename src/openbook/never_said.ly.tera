@@ -1,0 +1,105 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Never Said (Chan's Song)"
+style = "Jazz"
+composer = "Herbie Hancock, Stevie Wonder"
+piece = "Med. Funk Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7c0025e6-2b92-422c-9ce7-eac2ef0e3882"
+location = "New_Real_3:257"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 267, printed page 257.
+	- form as printed: 8-bar Intro, 16-bar A section, 8-bar B section (repeated).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	aes2:m9 ges2:m9 | f2:m9 ees2:m9 | d2:sus4.9 c2:sus4.9 | bes2:m7 b2/a | \myEndLine
+	aes1:sus4.13 | s1 | bes2:sus4.13 b2:sus4.13 | aes2:sus4.13 aes2:13.9- | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		des1:maj7 | a2:5.9/cis f2:maj7/c | d2:sus4.9 d2:7 | \myEndLine
+		g2:maj7 bes2:sus4.9 | ees1:maj7 | aes1:sus4.13 | s2. aes4:13.9- | \myEndLine
+		des1:maj7 | c1:13 | a1:m9 | f2:sus4.9 d2:7.9+ | \myEndLine
+		g4:m9 f4:m7 bes2:sus4.9 | ees1:maj7 | aes1:sus4.9 | bes2.:sus4.9 f4:7.9- | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:maj7 | g1:m9 | aes1:sus4.9 | bes2.:sus4.9 f4:7.9- | \myEndLine
+	bes2:maj7 d2:7.9- | g1:m9 | aes1:sus4.9 | \myEndLine
+	} \alternative {
+		{ aes2:sus4.7.9- aes4:sus4.9 aes4:13 | \myEndLineVoltaNotLast }
+		{ aes2:sus4.7.9- aes4:sus4.9 aes4:13 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk Ballad" 4 = 74
+	\time 4/4
+	\key c \major
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r2 r4 f'8 f'8 |
+
+	\repeat volta 2 {
+		aes'2 r8 f'8 f'8 aes'8 |
+		b'2 a'8 g'8 ~ g'4 |
+		f'2 e'4 d'8 e'8 |
+		f'2 ges'4 f'8 f'8 |
+		ees'2. r4 |
+		r2 r4 f'8 f'8 |
+		aes'2 r8 f'8 f'8 aes'8 |
+		c''2 ~ c''8 bes'8 a'8 g'8 |
+		f'2. r8 d'8 |
+		f'8 e'8 ~ e'4 ~ e'8 d'8 ~ d'4 |
+		d'2. r8 f'8 |
+		ees'2. r4 |
+		r2 r4 f'4 |
+
+		r4 r8 d'8 f'8 g'8 a'8 g'8 ~ |
+		g'4 r4 r2 |
+		r4 r8 f'8 g'8 aes'8 bes'8 aes'8 ~ |
+		aes'4 r4 r2 |
+		r4 r8 d'8 f'8 g'8 a'8 g'8 ~ |
+		g'4 r4 r2 |
+		r4 r8 f'8 g'8 aes'8 bes'8 aes'8 ~ |
+	} \alternative {
+		{ aes'2. f'8 f'8 | }
+		{ aes'2. r4 | }
+	}
+}
+{% endif %}

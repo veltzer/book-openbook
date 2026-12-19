@@ -1,0 +1,79 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Blues Minor"
+style = "Jazz"
+composer = "John Coltrane"
+piece = "Minor Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "44b6da5c-3e4a-4a3a-a51f-0bdea8e91e7b"
+location = "Colorado_Cookbook:278"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 281, printed page 278.
+	- form as printed: A(4)-B(4)-C(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:m | f1:m | f1:m | f1:m | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:m | bes1:m | bes1:m | bes1:m | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f1:m | f1:m | f1:m | f1:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Minor Blues" 4 = 160
+	\time 4/4
+	\key f \minor
+
+	r8 f'8 aes'8 c''8 bes'8 aes'8 f'8 aes'8 |
+	g'8 f'8 ees'8 f'8 ees'8 c'4. |
+	ees'4. f'8~ f'2~ |
+	f'1 |
+
+	r8 bes'8 des''8 f''8 ees''8 des''8 bes'8 des''8 |
+	c''8 bes'8 aes'8 bes'8 aes'8 f'4. |
+	aes'4. bes'8~ bes'2~ |
+	bes'1 |
+
+	r8 f'8 aes'8 c''8 bes'8 aes'8 f'8 aes'8 |
+	g'8 f'8 ees'8 f'8 ees'8 c'4. |
+	ees'4. f'8~ f'2~ |
+	f'1 |
+}
+{% endif %}

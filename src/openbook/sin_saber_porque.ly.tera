@@ -1,0 +1,132 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Sin Saber Porque"
+style = "Jazz"
+composer = "Victor Mendoza"
+piece = "Jazz Mambo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "754d41ea-8eca-4c9e-8863-dce290257999"
+location = "Latin_Real_Book:463"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 482-483, printed pages 463-464.
+	- form as printed: Intro (8 bars, repeated with 1st/2nd endings) - A (16 bars, repeated with 1st/2nd endings) - B (8 bars in 6/8) - C (8 bars in 6/8) - D (8 bars in 2/2).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		c1:9.4 | bes1:m6.9 | bes1:m6.9 | bes4:5.9/aes g4:7.9+.5+ c4:9.4 s4 | \myEndLine
+		bes1:m6.9 | bes1:m6.9 |
+	} \alternative {
+		{ s1 | bes4/aes c4:9.4 s2 | \myEndLineVolta }
+		{ a4:7.5- bes4:13.5- s2 | a4:13.9-.5- aes4:13.9-.5- ees2:maj9 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees2:maj9 aes2:13 | des1:m9 | ges1:7.9+ | b1:m9 | \myEndLine
+		b1:m9 | e1:9.4 | bes4:13.4 bes4:13 a2:m9 | a1:m9 | \myEndLine
+	} \alternative {
+		{ d1:13.4 | ees2/des d2/c | g1/b | f4:7.9- des4:7/bes ees2:maj9 | \myEndLineVolta }
+		{ d1:13.4 | d1:7.9+.5+ | g1:maj9 | fis2:m7.5- fis2/b | c2:13.4 bes2:13.4 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\time 6/8
+	bes2.:13.4 | bes2.:13.4 | fis2.:7/b | bes2.:13.4 | \myEndLine
+	bes4.:13.4 fis4./b | a4.:7.9+.5+ d4.:m9 | d2.:m9 | f2.:9.4 | \myEndLine
+	d2.:m9 | d2.:m9 | fis2.:m7.5- | b2.:7.9+.5+ | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	aes2.:m9 | aes2.:m9 | des2.:13.9-.5- | bes2.:m9 | \myEndLine
+	ees2.:7.9+ | ees2.:7.9+ | d2.:7.9+.5+ | g2.:9.5+ | \myEndLine
+	g2.:7.9+.5+ | f2.:maj9 | s2. |
+	\time 2/2
+	c1:m7.4 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		c2:m7.4 ges4:6.9 aes4:6.9 | c1:7.4 | c2:m7.4 ges2:6.9 |
+	} \alternative {
+		{ aes2:6.9 g2:7.9+.5+ | \myEndLineVolta }
+		{ aes2:6.9 b4:m7.5- bes8:7.9- ees8:maj9 | \myEndLine }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz Mambo" 2 = 120
+	\time 2/2
+	\key ees \major
+
+	\repeat volta 2 {
+		g'1~ | g'1~ | g'2 r8 f'8 g'8 aes'8 | g'1~ |
+		g'1~ | g'1 |
+	} \alternative {
+		{ r4 r8 f'8 g'8 aes'8 bes'8 c''8 | des''4 c''4 bes'4 g'4 | }
+		{ f'1 | r4 r8 f'8 g'8 aes'8 bes'4 | }
+	}
+
+	\repeat volta 2 {
+		g'2 r4 r8 f'8 | aes'8 bes'4 \tuplet 3/2 { aes'8 g'8 f'8 } ees'4. f'8 | ees'2. r8 cis'8 | d'8 e'4 fis'8~ fis'2 |
+		r8 d'8 e'8 fis'8 g'4 a'4 | b'2. a'8 b'8 | c''2~ c''8 b'8 a'8 b'8~ | b'4 r8 e''8~ e''4 \tuplet 3/2 { d''4 c''4 b'4 } |
+	} \alternative {
+		{ c''4. bes'8~ bes'4 a'4 | g'2 \tuplet 3/2 { fis'4 g'4 a'4 } | b'4. a'8 g'4. f'8 | \tuplet 3/2 { ees'4 f'4 g'4 } aes'4 bes'4 | }
+		{ c''4. bes'8~ bes'4 a'4 | g'2 \tuplet 3/2 { fis'4 g'4 a'4 } | b'4. a'8~ a'2 | r8 g'8 a'8 b'8 c''4 b'4 | d''2. r4 | }
+	}
+
+	\time 6/8
+	ees''4. d''4.~ | d''4. r4. | r2. | ees''4. d''4.~ |
+	d''4. r4. | r4. a'4. | bes'4. a'4 g'8 | a'4. g'4 f'8 |
+	g'4. f'4 e'8 | f'4. d'4. | a'4. g'4. | fis'2. |
+
+	r8 ees''8 des''8 c''4 bes'8 | c''8 bes'8 ees''8~ ees''4. | f''4. ees''4. | des''4. c''4 bes'8 |
+	c''4. bes'4. | r4 r8 bes'8 c''8 bes'8 | a'4. bes'4. | b'4. c''4. |
+	des''2. | c''2. | r2. |
+	\time 2/2
+	r1 |
+
+	\repeat volta 2 {
+		r4 r8 c''8 d''4 r4 | r8 c''8 r4 r8 c''8 r4 | r4 r8 c''8 d''4 r4 |
+	} \alternative {
+		{ r8 c''8 r4 r8 b'8 r4 | }
+		{ r8 c''8 r4 r2 | }
+	}
+}
+{% endif %}

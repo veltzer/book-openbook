@@ -1,0 +1,107 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Smile Please"
+style = "Jazz"
+composer = "Stevie Wonder"
+piece = "Medium Pop"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "36849de2-ee9d-48a3-91a4-a87f784163fe"
+location = "New_Real_3:342"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 352, printed page 342.
+	- form as printed: 2-bar Intro, 16-bar A section (with 1st/2nd endings), 8-bar B section (repeated), D.S. then vamp & fade on B.
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	e1:maj7 | a1:m/e | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		e2:maj7 g4:m/e e4:maj7 | a2/e e2:maj7 | ees2:m7 f4/ees ees4:m7 | aes1:sus4.9 | \myEndLine
+		cis2:m7 ees4:6/cis cis4:m7 | f4:6/cis cis2:m7 s4 | fis1:13 | s1 | \myEndLine
+		a1:5.9 | d1:9 | gis1:m7 | cis1:m7 | \myEndLine
+	} \alternative {
+		{ g2:sus4 g2 | d2:sus4 d2 | fis1:m7 | g4/b f4/b e2:maj7 | \myEndLineVoltaNotLast }
+		{ g2:sus4 g2 | d2:sus4 d2 | e1:5.9 | s1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		aes2:m7 bes4:m/des des4 | aes2:m/des des2 | aes2:m7 bes4:m/des des4 | aes2:m/des des2 | \myEndLine
+		bes2:m7 c4:m/ees ees4 | bes2:m/ees ees2 | a1:maj7 | s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Pop" 4 = 118
+	\time 4/4
+	\key e \major
+
+	r1 |
+	r1 |
+
+	\repeat volta 2 {
+		r4 r8 b'8 a'8 gis'8 fis'8 e'8 ~ |
+		e'4 r4 r4 e'8 fis'8 |
+		ges'4. f'8 ~ f'4 r4 |
+		r1 |
+		r4 r8 bes'8 aes'8 ges'8 f'8 ees'8 ~ |
+		ees'4 r4 r4 ees'8 f'8 |
+		fis'4. e'8 ~ e'4 r4 |
+		r1 |
+		r4 e'8 fis'8 g'8 a'8 ~ a'4 |
+		fis'4 r8 e'8 fis'8 g'8 a'8 b'8 |
+		b'8 a'8 ~ a'4 gis'8 a'8 gis'8 fis'8 ~ |
+		fis'2 r2 |
+	} \alternative {
+		{ r4 d'8 e'8 fis'8 g'8 ~ g'4 | d'4 r8 d'8 e'8 fis'8 g'8 a'8 ~ | a'2. r4 | r1 | }
+		{ r4 d'8 e'8 fis'8 g'8 ~ g'4 | d'4 r8 d'8 e'8 fis'8 g'8 a'8 ~ | a'2. r4 | r1 | }
+	}
+
+	\repeat volta 2 {
+		des''4 r4 r8 c''8 bes'8 aes'8 ~ |
+		aes'4 r4 r2 |
+		des''4 r4 r8 c''8 bes'8 aes'8 ~ |
+		aes'4 r4 r2 |
+		ees''4 r4 r8 d''8 c''8 bes'8 ~ |
+		bes'4 r4 r2 |
+		a'1 ~ |
+		a'1 |
+	}
+}
+{% endif %}

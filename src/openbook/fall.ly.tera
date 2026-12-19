@@ -1,0 +1,77 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Fall"
+style = "Jazz"
+composer = "Wayne Shorter"
+piece = "Medium Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "deb61873-6b8f-44cf-ab6c-0151ace8cca3"
+location = "New_Real_1:93"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 page: real_books_archive.gi/newreal1.pdf, PDF page 108, printed page 93.
+	- form as printed: 16-bar A section (treble melody line; bass line omitted).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	fis1:sus4.7.3 | b1:13.9- | e1:sus4.9 | ees1:maj7.5- | \myEndLine
+	fis1:sus4.7.3 | b1:13.9- | e1:sus4.9 | ees1:maj7.5- | \myEndLine
+	d1:maj7 | d1:13.9- | g1:m11 | b2:m9 aes2:maj7.5- | \myEndLine
+	fis1:sus4.7.3 | b1:13.9- | e2:m11 a2:m11/b | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Ballad" 4 = 82
+	\time 4/4
+	\key c \major
+
+	gis'1 |
+	gis'2. ~ gis'8 b'8 |
+	g'2 cis''8 b'8 cis''8 d''8 ~ |
+	d''8 e''8 ~ \tuplet 3/2 { e''8 d''8 c''8 } bes'4 r4 |
+
+	gis'1 |
+	gis'2. ~ gis'8 b'8 |
+	g'2 cis''8 b'8 cis''8 d''8 ~ |
+	d''8 e''8 ~ \tuplet 3/2 { e''8 d''8 c''8 } bes'4 r4 |
+
+	g'2. ~ g'8 a'8 |
+	fis'2. r8 d''8 ~ |
+	d''4. cis''8 ~ cis''8 b'8 \tuplet 3/2 { a'8 g'8 fis'8 } |
+	g'4. bes'8 ~ bes'2 |
+
+	gis'1 |
+	gis'2. r8 e''8 |
+	r4 r8 d''8 ~ d''2 ~ |
+	d''1 |
+}
+{% endif %}

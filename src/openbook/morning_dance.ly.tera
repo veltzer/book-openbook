@@ -1,0 +1,136 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Morning Dance"
+style = "Jazz"
+composer = "Jay Beckenstein"
+piece = "Med. Samba/Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9972cded-1baf-49bd-aa3e-a6010b0ef529"
+location = "New_Real_1:221-222"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 pages: real_books_archive.gi/newreal1.pdf, PDF pages 236-237, printed pages 221-222.
+	- form as printed: 4-bar Intro (with 1-3x and 4th endings), 16-bar A section (with 1st/2nd endings), 16-bar B section, solo on AAB, D.S. al Coda (6-bar Coda modulating to F# major).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 4 {
+		f1 | s1 |
+	} \alternative {
+		{ bes1:m7 | ees1:7 | \myEndLineVoltaNotLast }
+		{ bes1:m7 | ees1:7 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1 | f1/a | bes1:m7 | ees1:7 | \myEndLine
+		f1 | f1/a | bes1:maj7 | c1:sus4.9 | \myEndLine
+		f1 | f1/a | bes1:m7 | ees1:7 | \myEndLine
+	} \alternative {
+		{ d1:m7 | g2:sus4.7 g2:7 | c1:sus4.13 | s1 | \myEndLineVoltaNotLast }
+		{ d1:m7 | g1:7 | c1:sus4.13 | s1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1:maj9.11+ | d1:m7 | g2:m7 c2:sus4.9 | f1 | \myEndLine
+	e2:m7.5- ees2:7.5- | d1:m7 | g2:sus4.7 g2:7 | c2:sus4.9 c2:7 | \myEndLine
+	ees1:maj9.11+ | d1:m7 | g2:m7 c2:sus4.9 | f1 | \myEndLine
+	e2:m7.5- ees2:7.5- | d1:m7 | g1:7 | c1:sus4.9 | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	c1:sus4.9 | cis1:sus4.9 | fis1 | fis1/ais | b1:m7 | e1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Samba/Funk" 2 = 101
+	\time 4/4
+	\key f \major
+
+	\repeat volta 4 {
+		c''8 a'8 r8 c''8 r8 a'8 r8 c''8 |
+		r1 |
+	} \alternative {
+		{ r8. bes'16 bes'8 bes'8 bes'8 bes'8 bes'8 bes'8 | bes'8 bes'8 bes'8 bes'8 bes'8 bes'8 bes'8 bes'8 | }
+		{ bes'8 bes'8 bes'8 bes'8 bes'4\staccato r4 | r1 | }
+	}
+
+	\repeat volta 2 {
+		c''1 |
+		a'4\staccato c''4\staccato f'4\staccato ees'8 f'8 ~ |
+		f'2. r8 f'8 |
+		r8 f'8 r8 f'8 ~ f'8 c'4. |
+		c'4 f'8 g'8 a'8 c'4 c'8 ~ |
+		c'1 |
+		r1 |
+		r8 c'8 c'8 c'8 d'8 f'8 g'8 a'8 |
+		c''1 |
+		a'4\staccato c''4\staccato f'4\staccato ees'8 f'8 ~ |
+		f'2. r8 f'8 |
+		r8 f'8 r8 f'8 ~ f'8 c'4. |
+	} \alternative {
+		{ d'8 e'8 r8 f'8 r8 d'8 r8 f'8 | r8 d'8 r8 f'8 ~ f'8 d'4. | g'8 a'8 g'8 f'8 g'2 | r4 r8 c'8 d'8 f'8 g'8 a'8 | }
+		{ d'8 e'8 r8 f'8 r8 d'8 r8 f'8 | r8 d'8 r8 g'8 ~ g'8 a'8 g'8 f'8 | r8 f'8 g'2. | r2 f'4\staccato g'4\staccato | }
+	}
+
+	g'2 ~ g'8 a'8 g'8 f'8 ~ |
+	f'2 r8 f'8 g'8 a'8 |
+	bes'4 c''8 d''8 r8 c''8 r8 bes'8 |
+	r8 a'8 r8 c''8 ~ c''8 d'4. |
+	e'8 f'8 g'8 a'8 \tuplet 3/2 { bes'4 a'4 g'4 } |
+	r8 f'8 ~ f'2. |
+	\tuplet 3/2 { g'4 g'4 g'4 } \tuplet 3/2 { a'4 a'4 a'4 } |
+	bes'4\staccato g'4 c''8 a'4. |
+	g'2 ~ g'8 a'8 g'8 f'8 ~ |
+	f'2 r8 f'8 g'8 a'8 |
+	bes'4 c''8 d''8 r8 c''8 r8 bes'8 |
+	r8 a'8 r8 c''8 ~ c''8 d'4. |
+	e'8 f'8 g'8 a'8 \tuplet 3/2 { bes'4 a'4 g'4 } |
+	a'8 f'8 r8 f'8 ~ f'8 d'4. |
+	r8 f'8 r8 f'8 ~ f'8 e'8 f'8 g'8 |
+	r8 c''8 ~ c''2. ~ |
+	c''1 |
+
+	c''2. b'8 bes'8 |
+	r8 bes'8 r8 bes'8 ~ bes'4 r4 |
+	cis''2. b'8 ais'8 |
+	r8 ais'8 r8 ais'8 ~ ais'8 b'8 cis''8 dis''8 |
+	\key fis \major
+	r1 |
+	r1 |
+}
+{% endif %}

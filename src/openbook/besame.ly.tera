@@ -1,0 +1,113 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Besame"
+style = "Jazz"
+composer = "Flavio Venturini, Murilo Antunes"
+piece = "Med. Slow Bolero"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "39eebd3a-617b-4f0d-bd8c-306c5dd0a791"
+location = "Latin_Real_Book:91"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 100, printed page 91.
+	- form as printed: Intro(8)-A(12)-B(8)-C(8).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	c1:maj7/e | c1:maj7/d | g1:maj9/d | c1:maj7 | \myEndLine
+	a2:m7 d:7 | g2:maj7 c:maj7 | ais1:dim7 | b2:sus4 b:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	e1:m11 | c1:maj9/e | e1:m11 | c1:maj9/e | \myEndLine
+	e1:m11 | c1:maj9/e | a2:m7 d:7 | g2:maj7 c:maj7 | \myEndLine
+	f2:maj7 b:7 | e1:m | c1:maj7/e | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:9.4 | d1:9 | g1:maj9 | c1:maj9 | \myEndLine
+	a1:m7 | ais1:dim7 | b1:sus4 | b1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a1:m7 | d1:9.4 | d1:9 | g1:maj9 | \myEndLine
+	c1:maj9 | f1:maj9 | ais1:dim7 | b1:7.5+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Slow Bolero" 2 = 110
+	\time 2/2
+	\key g \major
+
+	\tuplet 3/2 { d''4 e''4 d''4 } b'2~ |
+	b'2 r4 \tuplet 3/2 { a'4 b'4 a'4 } |
+	g'1~ |
+	g'2 r4 \tuplet 3/2 { b'4 c''4 d''4 } |
+	c''4. b'8 a'4 g'4 |
+	b'4. a'8 g'4 fis'4 |
+	g'2 \tuplet 3/2 { fis'4 e'4 d'4 } |
+	dis'2 r4 \tuplet 3/2 { b'4 c''4 d''4 } |
+
+	e''1~ |
+	e''2 r4 \tuplet 3/2 { b'4 c''4 d''4 } |
+	e''1~ |
+	e''2 r4 \tuplet 3/2 { b'4 c''4 d''4 } |
+	e''1~ |
+	e''2 r4 \tuplet 3/2 { b'4 c''4 d''4 } |
+	c''4. b'8 a'4 g'4 |
+	b'4. a'8 g'4 fis'4 |
+	a'4. g'8 fis'4 \tuplet 3/2 { e'4 fis'4 g'4 } |
+	e'1~ |
+	e'1 |
+
+	r8 e'8 fis'8 g'8 a'4 b'4 |
+	c''4 b'4 a'4 g'4 |
+	b'2. r4 |
+	r8 g'8 a'8 b'8 c''4 b'4 |
+	\tuplet 3/2 { a'4 b'4 c''4 } \tuplet 3/2 { b'4 a'4 g'4 } |
+	g'2 \tuplet 3/2 { fis'4 e'4 d'4 } |
+	dis'1 |
+	r4 b'8 c''8 d''4 c''4 |
+
+	b'1 |
+	r8 e'8 fis'8 g'8 a'4 b'4 |
+	c''4 b'4 a'4 g'4 |
+	b'2. r4 |
+	r8 e'8 f'8 g'8 a'4 g'4 |
+	\tuplet 3/2 { a'4 b'4 c''4 } \tuplet 3/2 { b'4 a'4 g'4 } |
+	g'1 |
+	fis'1 |
+}
+{% endif %}

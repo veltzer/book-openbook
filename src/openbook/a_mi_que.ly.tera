@@ -1,0 +1,99 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "A Mi Que"
+style = "Jazz"
+composer = "Jesus Guerra"
+piece = "Danzon/Descarga"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "91e557c4-29e8-4cc9-bc15-890bd6d9c702"
+location = "Latin_Real_Book:13"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 22, printed page 13.
+	- form as printed: Intro(4)-A(16)-B(8).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	d2/a d:6 | d2:maj7/a d:6 | s1 | a2:7 d | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	d2/a d:6 | d2:maj7/a d:6 | d2/a d:6 | d2:maj7/a d:6 | \myEndLine
+	d2/a d:6 | d1:maj7/a | fis2:m7 f:dim7 | e2:m7 a:7 | \myEndLine
+	a2:7/e a:7 | a2:7/e a:7.4 | a2:7/e a:7 | a2:7/e a:7.4 | \myEndLine
+	a2:7/e a:7 | a2:7/e a:7.4 | a2:7/e a:7 | d1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d2:7.4 d:7 | d2:7.4 d:7 | d2:7.4 d:7 | g2:maj7 g:6 | \myEndLine
+	b2:m7 e:7 | b2:m7 e:7 | b2:m7 e:7 | a1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Danzon/Descarga" 4 = 92
+	\time 4/4
+	\key d \major
+
+	r4 fis''4 d''4 fis''4 |
+	e''4. d''8 b'4 d''4 |
+	r8 a'8 d''8 e''8 fis''4 a''4 |
+	r8 a''8 r8 g''8 a''4 fis''4 |
+
+	d''4 b'4 a'4 r4 |
+	r1 |
+	d''4 b'4 a'4 r4 |
+	r2 r4 r8 d''8 |
+	d''8 d''8 d''8 cis''8 b'8 a'8 g'8 fis'8 |
+	d''4 d''8 cis''8 b'8 a'8 g'8 b'8~ |
+	b'4 a'4 \tuplet 3/2 { fis'4 e'4 d'4 } |
+	e'1 |
+	e''4 cis''4 a'4 r4 |
+	r1 |
+	e''4 cis''4 a'4 r4 |
+	r2 r4 r8 b'8 |
+	cis''8 d''8 cis''8 b'8 a'8 g'8 fis'8 e'8 |
+	cis''4 cis''8 b'8 a'8 g'8 fis'8 e'8 |
+	cis''4 a'4 \tuplet 3/2 { g'4 fis'4 e'4 } |
+	fis'2 r4 r8 d''8 |
+
+	d''8 d''8 d''8 cis''8 b'8 a'8 g'8 a'8 |
+	b'8 a'8 g'8 fis'8 e'8 d'8 cis'8 d'8 |
+	e'8 d'8 cis'8 b8 a8 b8 cis'8 d'8 |
+	b1 |
+	d''8 d''8 d''8 cis''8 b'8 a'8 g'8 a'8 |
+	b'8 a'8 g'8 fis'8 e'8 d'8 cis'8 d'8 |
+	e'8 d'8 cis'8 b8 a8 b8 cis'8 d'8 |
+	e'1 |
+}
+{% endif %}

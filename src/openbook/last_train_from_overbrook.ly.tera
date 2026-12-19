@@ -1,0 +1,98 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Last Train From Overbrook"
+style = "Jazz"
+composer = "James Moody"
+piece = "Med. Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "678803be-78d0-4a82-87b6-1ca91cd45747"
+location = "New_Real_1:181"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 page: real_books_archive.gi/newreal1.pdf, PDF page 196, printed page 181.
+	- form as printed: 4-bar Intro (with 1st/2nd endings), 12-bar A section, solo on A, D.C. al Coda (4-bar vamp Coda).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		a1:m9 | s1 | s1 |
+	} \alternative {
+		{ s1 | \myEndLineVoltaNotLast }
+		{ s1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	aes1:m9 | des1:13 | aes1:m9 | des1:13 | \myEndLine
+	ges1:7.9+ | f1:7.9+ | ees1:7.9+ | aes1:13.11+ | \myEndLine
+	aes1:m9 | des1:13 | ges1:6 | a2:m9 d2:13 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	a1:m9 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Swing" 4 = 148
+	\time 4/4
+	\key aes \major
+
+	\repeat volta 2 {
+		b'2 b'2 ~ |
+		b'2 g'4\staccato a'4\staccato |
+		b'2 b'2 ~ |
+	} \alternative {
+		{ b'1 | }
+		{ r4 \tuplet 3/2 { r8 c'8 b8 } \tuplet 3/2 { c'8 d'8 ees'8 } r4 | }
+	}
+
+	f'8 f'8 \tuplet 3/2 { f'8 ees'8 f'8 } g'8 f'8 \tuplet 3/2 { f'8 ees'8 f'8 } |
+	g'8\staccato f'8\staccato r8 f'8 ~ f'8 bes8 c'8 ees'8 |
+	f'8\staccato f'8 \tuplet 3/2 { f'8 ees'8 f'8 } g'8 f'8 \tuplet 3/2 { f'8 ees'8 f'8 } |
+	g'8 f'8 r8 c'8 ees'8 f'8 ees'8 f'8 |
+	a'8 bes'8 c''8 bes'8 a'8 bes'8 c''8 bes'8 |
+	a'8 bes'8 c''8 b'8 ~ b'8 g'8 r4 |
+	r8 e'8 f'8 fis'8 g'8 ees'8 des'8 bes8 |
+	ees'4 ~ ees'8 r8 r8 bes8 c'8 ees'8 |
+	f'8 \tuplet 3/2 { ees'8 f'8 ees'8 } f'8 g'8 f'8 r8 |
+	f'8 ees'8 f'8 g'8 f'8 ees'8 f'8 g'8 |
+	f'4 r4 r2 |
+	r1 |
+
+	b'2 b'2 ~ |
+	b'2 g'4\staccato a'4\staccato |
+	b'2 b'2 ~ |
+	b'1 |
+}
+{% endif %}

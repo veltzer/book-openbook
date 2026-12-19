@@ -1,0 +1,104 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Dile A Catalina"
+style = "Jazz"
+composer = "Arsenio Rodriguez"
+piece = "Son-Montuno"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8c7e65dc-5ea1-4649-aab5-aff3ae782257"
+location = "Latin_Real_Book:179"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 188, printed page 179.
+	- form as printed: Intro(16)-A(12)-End(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f2 bes | c2 bes | f2 bes | c2 bes | \myEndLine
+	f2 bes | c2 bes | c2 bes | g1:m11 | \myEndLine
+	a2:m11 b:m11 | a2:7.9-.5- b:m9 | f1:m9 | d2:m9 des4:13 c:13 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f2 bes | c2 bes | f2 bes | c2 bes | \myEndLine
+	f2 bes | c2 bes | f2 bes | c2 bes | \myEndLine
+	a2:m7 d:m7 | bes2/c c | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	bes2:maj7 a:m7 | g2:m7 f:maj7 | e4:m7.5- a:7.9- d2:m7 | g2:13 c:13 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Son-Montuno" 2 = 172
+	\time 2/2
+	\key f \major
+
+	c''4 bes'4 a'4 g'4 |
+	f'4 g'4 a'4 bes'4 |
+	c''4 bes'4 a'4 g'4 |
+	f'4 g'4 a'4 bes'4 |
+	c''4 bes'4 a'4 g'4 |
+	f'4 g'4 a'4 bes'4 |
+	c''4 bes'4 a'4 g'4 |
+	f'2 r2 |
+	e''4 d''4 c''4 b'4 |
+	cis''4 b'4 a'4 g'4 |
+	aes'4 g'4 f'4 ees'4 |
+	f'2 r2 |
+	c''4 bes'4 a'4 g'4 |
+	f'4 g'4 a'4 bes'4 |
+	c''4 bes'4 a'4 g'4 |
+	f'2 r2 |
+
+	a'4 g'4 f'4 g'4 |
+	a'4 bes'4 c''4 a'4 |
+	g'4 f'4 e'4 f'4 |
+	g'2 r2 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	c''4 bes'4 a'4 g'4 |
+	f'2 r2 |
+	c''4 bes'4 a'4 g'4 |
+	f'2 r2 |
+
+	d''4 c''4 bes'4 a'4 |
+	g'4 f'4 e'4 d'4 |
+	e'4 f'4 g'4 a'4 |
+	g'2 r2 |
+}
+{% endif %}

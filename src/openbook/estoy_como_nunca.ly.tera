@@ -1,0 +1,95 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Estoy Como Nunca"
+style = "Jazz"
+composer = "Don Raymat"
+piece = "Guaracha - Mambo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d16745da-bdb4-46fc-b2ea-cc5ece7260dd"
+location = "Latin_Real_Book:215"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 234, printed page 215.
+	- form as printed: Intro(16)-A(12).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	b1:m7 | des2 ees | a1:m7 | d1:7.9- | \myEndLine
+	b2:m7 bes:m7 | a1:m7 | d1:7.9-.5+ | d1:7.9-.5+ | \myEndLine
+	f2:9.11+ e:9.11+ | ees1:9.11+ | ees2:7 d:7 | d1:7.9-.5+ | \myEndLine
+	g4/f aes/f f/bes ees/bes | aes1:m7 | d2 ees | d1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g2 c4 d | d2 c | g2 c4 cis | d2 d4 c | \myEndLine
+	b2:m7 e:7.9-.5+ | a2:m7 d:13.9- | g2 d:7.9+.5+ | g2 d:7.9+.5+ | \myEndLine
+	g2 c4 d | d2 c | g2 c4 d | d2 c | b2:m7.5- e:7.9-.5+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Guaracha - Mambo" 2 = 186
+	\time 2/2
+	\key g \major
+
+	fis''2 \tuplet 3/2 { e''4 d''4 c''4 } |
+	des''2. r4 |
+	e''2. d''4 |
+	fis''2. r4 |
+	d''2 des''2 |
+	c''2. r4 |
+	d''2 c''2 |
+	b'2 a'2 |
+	c''2 b'2 |
+	bes'2. r4 |
+	bes'2 a'2 |
+	fis'2. r4 |
+	g'4 aes'4 a'4 bes'4 |
+	ces''2. r4 |
+	d''2 ees''2 |
+	d''2 r4 g'8 a'8 |
+
+	b'2 r2 |
+	r4 g'8 a'8 b'4 c''4 |
+	d''2 r2 |
+	r4 g'8 a'8 b'4 c''4 |
+	d''4 c''4 b'4 a'4 |
+	c''4 b'4 a'4 g'4 |
+	g'2 r2 |
+	r2 r4 g'8 a'8 |
+	b'2 r2 |
+	r4 g'8 a'8 b'4 c''4 |
+	d''2 r2 |
+	r4 g'8 a'8 b'4 c''4 |
+	d''2 e''2 |
+}
+{% endif %}

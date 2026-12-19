@@ -1,0 +1,81 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Just Around The Corner"
+style = "Jazz"
+composer = "John McNeil"
+piece = "Up Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "75f4903f-1595-4272-acbf-ebfd2649d7c1"
+location = "Colorado_Cookbook:117"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 120, printed page 117.
+	- form as printed: Intro(1)-A(12 with 1st/2nd endings).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	b1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:7 | aes2:7 a:7 | b1:7 | bes1:7 | \myEndLine
+		ees1:7 | f1:7 | ges1:7 | aes1:7 | \myEndLine
+		e1:m7/a | e1:m7/a | \myEndLine
+	} \alternative {
+		{ b1:7 | \myEndLineVoltaNotLast }
+		{ b1:7 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Up Blues" 4 = 240
+	\time 4/4
+	\key bes \major
+
+	r2 r8 ges'8 bes'8 des''8 |
+
+	d''8 c''8 bes'8 g'8 aes'8 f'8 d'8 bes'8 |
+	c''8 d''8 ees''8 c''8 d''8 b'8 a'8 des''8~ |
+	des''4. c''8 bes'8 aes'8 g'8 f'8 |
+	r2 ges''4. ees''8 |
+	f''2 ees''4. des''8~ |
+	des''8 c''8 b'4. a'8 bes'8 des''8~ |
+	des''4 ees''4. des''8 c''8 bes'8~ |
+	bes'2. r8 b'8 |
+	c''8 d''8 e''8 b'8 c''8 d''8 e''8 bes'8 |
+	cis''8 d''8 ees''8 c''8 cis''8 d''8 e''8 d''8 |
+	e''8 d''8 c''8 bes'8 r8 ges'8 bes'8 des''8 |
+	b'1 |
+}
+{% endif %}

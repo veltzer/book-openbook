@@ -1,0 +1,125 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Make Me A Memory (Sad Samba)"
+style = "Jazz"
+composer = "Grover Washington, Jr."
+piece = "Medium Bossa"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "65b94a4d-8b53-485d-bd27-5abfdd41c4b6"
+location = "New_Real_1:202"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 page: real_books_archive.gi/newreal1.pdf, PDF page 217, printed page 202.
+	- form as printed: 16-bar Intro (with D.S. at bar 9), 8-bar A section (with 1st/2nd endings), 8-bar B section (with 1st/2nd endings); solo on AAAABB, then D.S., play head, vamp on B.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	ees1:maj9 | d1:7.9+.5+ | g1:m7 | bes1:6 | \myEndLine
+	ees1:maj9 | d1:7.9+.5+ | g1:m7 | s1 | \myEndLine
+	ees1:maj9 | d1:7.9+.5+ | g1:m7 | bes1:6 | \myEndLine
+	ees1:maj9 | d1:7.9+.5+ | g1:m7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:m7 | f1:13 | g1:m7 | c1:9 | \myEndLine
+		ees1:9 | d1:7.9+.5+ | g1:m7 |
+	} \alternative {
+		{ g4:13 des4:9.11+ c2:m7 | \myEndLineVoltaNotLast }
+		{ g2:13 g2:7.5+ | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		ees2:maj7 d2:7.9+.5+ | g2:m7 f2:m7 | ees2:maj7 d2:7.9+.5+ | g2:m7 f2:m7 | \myEndLine
+		ees2:maj7 d2:7.9+.5+ | des2:maj9 c2:maj9 | g1:m11 |
+	} \alternative {
+		{ s1 | \myEndLineVoltaNotLast }
+		{ s1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Bossa" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	r8. bes'16 ~ bes'8 d''8 ~ d''4 ~ d''8 c''8 ~ |
+	c''8 a'8\staccato bes'8 a'8 ~ a'4 r8 g'8 ~ |
+	g'8 f'8 d'2 ~ d'8 f'8 ~ |
+	f'2 r2 |
+
+	r8. d'16 ~ d'8 f'8 ~ f'4 r4 |
+	a'2 r8 g'8 f'8 g'8 ~ |
+	g'1 |
+	r4 r8 c''8 d''8 c''8 d''8 f''8 |
+
+	r4 r8 bes'16 d''16 ~ d''2 ~ |
+	d''4 r8 c''16 a'16 ~ a'4 r8 g'8 ~ |
+	g'8 f'8 ~ f'4 r8 g'8 bes'8 g'8 ~ |
+	g'8 f'8\staccato ~ f'2 r4 |
+
+	r4 r8 c''16\staccato d''16 ~ d''4 r8 bes'16 a'16 ~ |
+	a'4 r8 g'8 ~ g'8 f'8 d'8 f'8 ~ |
+	f'1 ~ |
+	f'2 r2 |
+
+	\repeat volta 2 {
+		r4 bes'8 d''8 ~ d''8 c''8 ~ c''8 bes'8 ~ |
+		bes'8 a'8 ~ a'4 ~ a'8 g'8 f'8 d'8 ~ |
+		d'8 c'8 ~ c'8 d'8 ~ d'2 |
+		r1 |
+		r4 d'8 f'8 g'8 bes'8 ~ bes'8 aes'8 ~ |
+		aes'8 g'8 ~ g'8 f'8 ~ f'8 d'8 ~ d'8 bes'8 ~ |
+		bes'8 aes'8 g'8 f'8 d'2 |
+	} \alternative {
+		{ r1 | }
+		{ r1 | }
+	}
+
+	\repeat volta 2 {
+		g'8 g'8 ~ g'8 a'8 ~ a'4 r8 f'8 ~ |
+		f'8 g'8 ~ g'4 ~ g'8 ees'8 f'8 g'8 ~ |
+		g'8 g'8 ~ g'8 a'8 ~ a'4 r8 f'8 ~ |
+		f'8 g'8 ~ g'4 ~ g'8 ees'8 f'8 g'8 ~ |
+		g'8 g'8 ~ g'8 a'8 ~ a'4 ~ a'8 aes'8 ~ |
+		aes'8 g'8 ~ g'8 f'8 ~ f'8 d'8 ~ d'8 c'8 ~ |
+		c'1 ~ |
+	} \alternative {
+		{ c'4. r8 r2 | }
+		{ c'4 r4 r2 | }
+	}
+}
+{% endif %}

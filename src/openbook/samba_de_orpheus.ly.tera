@@ -1,0 +1,128 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Samba De Orpheus"
+style = "Jazz"
+composer = "Luiz Bonfa"
+piece = "Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ef14d2e5-ae3c-473b-9da9-cd825beb1ad2"
+location = "Colorado_Cookbook:187"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 190, printed page 187.
+	- form as printed: Intro(1)-A(16 with 1st/2nd endings)-B(8)-C(16).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:maj7 | bes1:maj7 | bes1:maj7 | bes2:maj7 ees:7 | \myEndLine
+		d2:m7 g:7.9- | c1:m7 | f1:7 | c1:m | \myEndLine
+		c1:m7+/b | c1:m7/bes | f1:7/a | c1:m7 | \myEndLine
+	} \alternative {
+		{ f1:7 | d2:7 g:7.9-.5+ | c2:m7 f:7 | \myEndLineVoltaNotLast }
+		{ f1:7 | bes1:maj7 | bes1:maj7 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:m7 | bes1:7 | ees1:maj7 | ees1:maj7 | \myEndLine
+	ees1:m7 | aes1:7 | des1:maj7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes1:maj7 | bes1:maj7 | bes1:maj7 | bes2:maj7 ees:7 | \myEndLine
+	d2:m7 g:7.9- | c1:m7 | f1:7 | c1:m | \myEndLine
+	c1:m7+/b | c1:m7/bes | f1:7/a | c1:m7 | \myEndLine
+	f1:7 | bes1:maj7 | bes1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba" 2 = 110
+	\time 2/2
+	\key bes \major
+
+	r4 d'4 f'4 g'4 |
+
+	bes'1 |
+	r4 bes'4 a'4 g'4 |
+	c'1 |
+	r4 c'4 d'4 f'4 |
+	g'4. g'8 g'8 g'8~ g'4 |
+	r8 g'8~ g'4 f'4 d'4 |
+	c'2~ c'2 |
+	r8 c'8 d'8 e'8 f'4 a'4 |
+	bes'1 |
+	r4 bes'4 a'4 g'4 |
+	c'1 |
+	r4 c'4 d'4 ees'4 |
+	f'4. f'8 f'8 f'8~ f'4 |
+	r8 f'8~ f'4 ees'4 d'4 |
+	c'2 des'2 |
+	c'4 d'4 f'4 g'4 |
+	r8 f'8~ f'4 ees'4 d'4 |
+	bes'1~ |
+	bes'2. a'4 |
+
+	aes'1 |
+	r4 c''4 bes'4 aes'4 |
+	g'1~ |
+	g'2 g'4 a'4 |
+	bes'1~ |
+	bes'4 c''4 bes'4 aes'4 |
+	f'1 |
+	r4 d'4 f'4 g'4 |
+
+	bes'1 |
+	r4 bes'4 a'4 g'4 |
+	c'1 |
+	r4 c'4 d'4 f'4 |
+	g'4. g'8 g'8 g'8~ g'4 |
+	r8 g'8~ g'4 f'4 d'4 |
+	c'2~ c'2 |
+	r8 c'8 d'8 e'8 f'4 a'4 |
+	bes'1 |
+	r4 bes'4 a'4 g'4 |
+	c'1 |
+	r4 c'4 d'4 ees'4 |
+	f'4. f'8 f'8 f'8~ f'4 |
+	r8 f'8~ f'4 ees'4 d'4 |
+	bes'1~ |
+	bes'2 r2 |
+}
+{% endif %}

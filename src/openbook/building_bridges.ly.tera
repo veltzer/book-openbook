@@ -1,0 +1,120 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Building Bridges"
+style = "Jazz"
+composer = "Memo Acevedo, T. Promane"
+piece = "Jazz Mambo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "67dbdc6a-8b3c-4ea4-86bf-fd96d2b0c29d"
+location = "Latin_Real_Book:99"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned The Latin Real Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 118, printed page 99.
+	- form as printed: 8-bar Intro, 12-bar A section (with 1st/2nd endings), 12-bar B section.
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	d2:m9 d2:m/cis | d2:m7/c d2:m6.9/b | bes2:sus4.9 bes2:9 | a1:7.9+ | \myEndLine
+	d2:m9 d2:m/cis | d2:m7/c d2:m6.9/b | bes2:sus4.9 bes2:9 | e2:m7.5- a2:7.5+ | d1:m9 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1:m9 | s1 | d1:m9 | s2 aes4:13 d4:7.9-.5+ | \myEndLine
+		g1:m9 | g1:m9^7 | g1:m9 | f1 | \myEndLine
+		e1:m7.5- | a1:7.9-.5+ | d1:m9 | b2:13 bes2:sus4.13 | \myEndLine
+	} \alternative {
+		{ bes1:sus4.13 | bes1:13 | a1:7.9-.5+ | s1 | \myEndLineVoltaNotLast }
+		{ bes1:sus4.13 | a1:7.9-.5+ | d1:m9 | a2:m7 d2:7.9- | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:sus4.13 | c2:sus4.9 c4:9 f4:maj9/c | s1 | c1:dim7 | \myEndLine
+	c1:sus4.13 | c2:sus4.9 c4:9 f4:maj9/c | s1 | s1 | \myEndLine
+	b1:m7.5- | e1:7.9- | a1:m7 | g1 | \myEndLine
+	fis1:m7.5- | b1:7.9-.5- | e1:m7.5- | a2:13.9- a2:7.5+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz Mambo" 2 = 110
+	\time 2/2
+	\key d \minor
+
+	r4 r8 d'8 e'8 f'8 a'8 d'8 |
+	r8 d'8 r8 d'8 r8 d'8 r8 d'8 |
+	r8. d'16 r8 d'8 r8 d'8 r8 bes8 |
+	cis'4. d'8 ~ d'2 |
+	r4 r8 d'8 e'8 f'8 a'8 d'8 |
+	r8 d'8 r8 d'8 r8 d'8 r8 d'8 |
+	r8. d'16 r8 d'8 r8 d'8 r8 bes8 |
+	e'4. f'8 ~ f'4 r4 |
+	r1 |
+
+	\repeat volta 2 {
+		r8 d'8 f'8 a'8 g'4 a'4 |
+		r8 e'8 r8 e'8 \tuplet 3/2 { r8 fis'8 gis'8 } a'4 |
+		b'2 a'2 |
+		r1 |
+		r8 g'8 bes'8 d''8 c''4 d''4 |
+		r8 a'8 r8 a'8 \tuplet 3/2 { r8 b'8 cis''8 } d''4 |
+		e''2 d''2 |
+		r1 |
+		r8 e'8 g'8 b'8 a'4 b'4 |
+		r8 fis'8 r8 fis'8 r8 cis'8 d'8 e'8 |
+		f'2 ~ f'8 e'8 ~ e'4 |
+		r1 |
+	} \alternative {
+		{ r8 bes8 r8 c'8 r8 d'8 r8 bes8 | r8 d'8 r8 bes8 r8 d'8 r8 bes8 | r4 e'2. | r1 | }
+		{ r8 bes8 r8 c'8 r8 d'8 r8 bes8 | r8 cis'8 r8 d'8 r8 e'8 r8 cis'8 | d'2 ~ d'8 c'8 ~ c'4 | r1 | }
+	}
+
+	r4 g'8 f'8 r8 d'8 r8 c'8 |
+	d'4 f'4 g'4 a'8 gis'8 ~ |
+	gis'4 a'4 \tuplet 3/2 { g'4 f'4 d'4 } |
+	dis'2 r2 |
+	r4 g'8 f'8 r8 d'8 r8 c'8 |
+	d'4 f'4 g'4 a'8 ~ a'4 ~ |
+	a'1 |
+	r2 r4 g'8 g'8 |
+	g'4 r8 e'8 r8 f'8 r8 g'8 |
+	r8 f'8 r8 e'8 r8 d'8 r8 c'8 |
+	b1 |
+	r4 g'4 g'8 f'8 e'8 d'8 |
+	c'2 \tuplet 3/2 { c'4 d'4 e'4 } |
+	f'4 e'4 d'4. c'8 |
+	d'2. r4 |
+	r1 |
+}
+{% endif %}

@@ -1,0 +1,107 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Sonhos"
+style = "Jazz"
+composer = "Ivan Lins, Victor Martins"
+piece = "Funky Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7757fcbf-239c-44fd-b7c7-d3b37277af49"
+location = "Latin_Real_Book:487"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 506-507, printed pages 487-488.
+	- form as printed: Intro (8 bars) - A (16 bars, repeated with 1st/2nd endings) - B (8 bars) - C (16 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	g1:7.4 | g1:7.4 | g1:7.4 | g1:7.4 | \myEndLine
+	c1:maj9 | des1:maj9 | c1:maj9 | d2:7 g2:9 | \myEndLine
+	c2 g2:7.4 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:maj9 | c1:6 | c1:maj9 | a1:7.9+.11+ | \myEndLine
+		d1:13 | d1:13 | d1:13.4 | d1:13 | \myEndLine
+		d1:m9 | g1:9 | d1:m9 | g2:13.4 g2:9 | \myEndLine
+		c1:maj9 | c2:maj9/e c2:6/e |
+	} \alternative {
+		{ g1:13.4 | g1:9 | \myEndLineVolta }
+		{ b2:m7.5- b4:7.5-/dis e4:7.9-.5+ | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a1:m9 | f1:maj9 | bes1:13 | e2:m11 bes2:13 | \myEndLine
+	a1:13.4 | a1:7.9+.5+ | d1:13 | d1:13.4 | \myEndLine
+	d1:13 | d2:13.4 d4:13 g4:13.4 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c1:9.4 | c1:9 | c1:9.4 | c1:9 | \myEndLine
+	f1:maj9 | f1:maj9 | bes1:13.4 | bes1:9 | \myEndLine
+	b1:m7.5- | b1:m7.5- | e1:7.9-.5+ | e1:7.5+ | \myEndLine
+	c2/a d2/a | g1:9.4 | g1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Funky Samba" 2 = 100
+	\time 2/2
+	\key c \major
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r4 r8 c'8 d'8 e'8 f'8 g'8 |
+
+	\repeat volta 2 {
+		g'1 | r8 a'8 g'8 f'8~ f'4 e'4 | g'1 | r8 g'8 fis'8 e'8~ e'4 d'4 |
+		fis'1 | r8 g'8 fis'8 e'8~ e'4 d'4 | e'1 | r8 f'8 e'8 d'8~ d'4 c'4 |
+		d'4. e'8~ e'4 f'4 | d'4. e'8~ e'4 f'4 | d'4. e'8~ e'4 f'4 | e'1 |
+		r1 | r1 |
+	} \alternative {
+		{ r8 d'8 e'8 f'8 g'8 a'8 b'4 | r1 | }
+		{ r8 d'8 e'8 f'8 g'8 a'8 b'4 | }
+	}
+
+	c''2. r4 | r4 r8 a'8 b'4 c''4 | d''2. r4 | r1 |
+	r2 r4 r8 a'8 | b'4 c''4 d''4 e''4 | d''2. r4 | r8 c''8 b'8 a'8 g'4 a'4 |
+	b'2. r4 | r1 | r1 | r1 |
+
+	c'1 | d'2. e'4 | f'2. g'4 | a'2. bes'4 |
+	a'2. g'4 | f'2. e'4 | d'1~ | d'2 r2 |
+	d'2. e'4 | f'2. g'4 | gis'1~ | gis'2. e'4 |
+	g'1~ | g'1~ | g'2 r2 |
+}
+{% endif %}

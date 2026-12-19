@@ -1,0 +1,64 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Mile's Mode"
+style = "Jazz"
+composer = "John Coltrane"
+piece = "Up Modal"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0ac5a1ce-4f65-40ad-ad3e-31ab7e2ec108"
+location = "Colorado_Cookbook:197"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 200, printed page 197.
+	- form as printed: A(8).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	b1:m | b1:m | b1:m | b1:m | \myEndLine
+	b1:m | b1:m | b1:m | b1:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Up Modal" 4 = 240
+	\time 4/4
+	\key b \minor
+
+	b'8 c''8 d''8 e''8 f''8 g''8 a''8 b''8 |
+	c'''8 a''8 f''8 d''8~ d''2 |
+	cis''8 d''8 e''8 fis''8 g''8 a''8 b''8 cis'''8 |
+	d'''8 b''8 g''8 e''8~ e''2 |
+	r4 d'8 e'8 f'8 d'8~ d'4 |
+	d'2 d'8 e'8 f'8 d'8 |
+	r4 d'8 \tuplet 3/2 { e'8 d'8 c'8 } d'4 d'8 e'8 |
+	f'8 e''8~ e''2. |
+}
+{% endif %}

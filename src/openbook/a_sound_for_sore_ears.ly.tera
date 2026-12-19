@@ -1,0 +1,111 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "A Sound For Sore Ears"
+style = "Jazz"
+composer = "Jimmy Heath"
+piece = "Latin & Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3186a063-06f7-48fd-8c22-d0e452142a14"
+location = "Colorado_Cookbook:12"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 15, printed page 12.
+	- form as printed: Intro(8)-A(15)-B(8)-End(2).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	aes2:maj7 g:7.9+ | c1:7.5+ | f2:maj7 e:7.9+ | a1:7.5+ | \myEndLine
+	d2:maj7 cis:7.9+ | fis1:7.5+ | b2:maj7 bes:7.9+ | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes1:sus4 | bes1:sus4 | bes1:sus4 | bes1:sus4 | \myEndLine
+	bes1:sus4 | bes1:sus4 | bes1:sus4 | \myEndLine
+	g1:sus4 | g1:sus4 | g1:sus4 | g1:sus4 | \myEndLine
+	g1:sus4 | g1:sus4 | g1:sus4 | g1:sus4 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	b2:m7 e:7 | a1:maj7 | bes2:m7 ees:7 | aes1:maj7 | \myEndLine
+	aes1:maj7 | f1:maj7 | d1:maj7 | b1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	bes2:m7 ees:7 | aes1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Latin & Swing" 4 = 160
+	\time 4/4
+	\key c \major
+
+	r4 aes'4 g'8 f'4.~ |
+	f'2. ees'4 |
+	f'4. d'8~ d'2~ |
+	d'2. c'4 |
+	d'4. b8~ b2~ |
+	b2. a4 |
+	ais4. f8~ f2~ |
+	f2 r8 bes'8 c''4 |
+
+	aes'1~ |
+	aes'1 |
+	r8 aes'8 g'8 aes'8 bes'4 f'8 aes'8~ |
+	aes'1 |
+	r4 c''4 ees''4 c''8 aes'8~ |
+	aes'1 |
+	r4 f'8 g'8 aes'4 bes'4 |
+	f'1 |
+	r4 f'4 g'4 a'4 |
+	f'1 |
+	r8 e'8 f'8 g'8 a'8 f'8 e'8 d'8 |
+	f'1 |
+	r4 f'4 g'4 c''4 |
+	f'1 |
+	r2 r8 bes'8 c''4 |
+
+	d''2 c''4. b'8~ |
+	b'2 r8 e'8 fis'4 |
+	bes'2 g'4. aes'8~ |
+	aes'2 r8 aes'8 bes'4 |
+	\tuplet 3/2 { c''4 aes'4 f'8 ees'8 } f'2 |
+	\tuplet 3/2 { r8 d'8 e'8 } \tuplet 3/2 { f'8 g'8 a'8 } c''2 |
+	\tuplet 3/2 { b'4 fis'4 d'8 cis'8 } d'2 |
+	\tuplet 3/2 { r8 ais'8 b'8 } \tuplet 3/2 { cis''8 dis''8 fis''8 } a''2 |
+
+	bes'2 g'2 |
+	aes'1 |
+}
+{% endif %}

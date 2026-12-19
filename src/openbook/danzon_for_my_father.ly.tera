@@ -1,0 +1,94 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Danzón For My Father"
+style = "Jazz"
+composer = "Oscar Hernández"
+piece = "Danzón"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "942c5d3c-d5b3-4271-ac10-92c56abc6a36"
+location = "Latin_Real_Book:147"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody (top voice) and chord changes by eye from the scanned The Latin Real Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 166, printed page 147.
+	- form as printed: 8-bar Intro, 12-bar A section (with 1st/2nd endings).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	a1:13 | e1:m7.5- | f1:7/ees | bes2:maj7/d a2:7/cis | \myEndLine
+	bes1/c | g2:6.9/b bes2:9 | a1:9 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1:m6.9 | e2:m7.5- a2:7.9-.5+ | d1:m6.9 | e2:m7.5- a2:7.9- | \myEndLine
+		d1:9 | a2:m7.5- d2:7.9- | g1:m9 | g1:m7 | \myEndLine
+		c1:sus4.9 | a1/f | bes1:maj7 | e1:m9.5-.11 | \myEndLine
+	} \alternative {
+		{ a2:13.9- ees4:9.11+ d4:m11 | s1 | e2:m7.5- a2:7.9-.5+ | \myEndLineVoltaNotLast }
+		{ d2:m11 ces4/des bes4/c | ees4/f e4:7.9+.5+ a2:7.9+.5+ | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Danzón" 4 = 114
+	\time 4/4
+	\key d \minor
+
+	r2 r8 a'8 a'8 b'8 |
+	c''16 d''16 e''16 f''16 g''2 ~ g''8 \tuplet 3/2 { f''16 e''16 d''16 } |
+	c''2. bes'4 |
+	c''4 d''4 e''4 f''4 |
+	g''2. r8 f''8 |
+	e''4 d''4 c''4 bes'4 |
+	a'2. r8 a'8 |
+	cis''16 d''16 e''16 f''16 g''2. |
+
+	\repeat volta 2 {
+		a''1 |
+		r8 d''8 e''8 f''8 g''4. e''8 |
+		d''1 ~ |
+		d''2 r8 d''8 e''8 f''8 |
+		fis''1 |
+		r8 g''8 f''8 e''8 d''4. c''8 |
+		bes'1 ~ |
+		bes'2 r2 |
+		g'2 a'2 |
+		bes'2 ~ \tuplet 3/2 { bes'4 a'4 g'4 } |
+		f'2 ~ \tuplet 3/2 { f'4 g'4 a'4 } |
+		bes'2. a'8 g'8 |
+	} \alternative {
+		{ e'2 a'2 | d'2 r4 \tuplet 3/2 { r8 e'8 f'8 } | g'4. a'8 ~ a'4 r4 | }
+		{ d'2 g'4. f'8 | e'4. d'8 cis'4 r4 | }
+	}
+}
+{% endif %}

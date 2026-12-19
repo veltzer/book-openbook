@@ -1,0 +1,89 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Cascade Of The Seven Waterfalls"
+style = "Jazz"
+composer = "Alex Malheiros"
+piece = "Med. Ballad (Funky Samba)"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "894e8938-1fd4-48dd-bcc0-17d334a2c952"
+location = "Latin_Real_Book:123"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 132, printed page 123.
+	- form as printed: Intro(4)-A(16 with 1st/2nd endings).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	a1:13.4 | a1:13.9- | g1:13.4 | g1:13.9- | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:6.9 | c1:6.9 | fis1:7.5- | fis1:m9.5- | \myEndLine
+		b1:7.9-.5+ | e2:m9.7+ e:m9 | a1:13.4 | a1:7.5+ | \myEndLine
+		d1:maj9 | aes1:13 | des1:maj9 | g1:13 | \myEndLine
+	} \alternative {
+		{ c1:6.9 | des1:6.9.11+ | \myEndLineVoltaNotLast }
+		{ c1:6.9 | c1:6.9 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Ballad" 2 = 70
+	\time 2/2
+	\key c \major
+
+	e''2. d''8 cis''8 |
+	d''2. r4 |
+	d''1 |
+	b'2. r4 |
+
+	\repeat volta 2 {
+		g'2 r8 e'8 f'8 g'8 |
+		a'4 b'4 c''4 d''4 |
+		e''2. r4 |
+		r2 r8 b'8 c''8 d''8 |
+		e''4 d''4 c''4 b'4 |
+		d''2. c''8 b'8 |
+		b'2. r4 |
+		r4 r8 g'8 a'8 b'8 c''8 d''8 |
+		a'2. r4 |
+		r4 r8 aes'8 bes'8 c''8 des''8 ees''8 |
+		aes'2. r4 |
+		r4 r8 g'8 a'8 b'8 c''8 d''8 |
+	} \alternative {
+		{ g'1~ | g'1 | }
+		{ g'1~ | g'2. r4 | }
+	}
+}
+{% endif %}

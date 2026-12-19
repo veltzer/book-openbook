@@ -1,0 +1,113 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Isoar"
+style = "Jazz"
+composer = "Nguyên Lê"
+piece = "Med. Straight 8ths"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "bb8959ad-61ed-42f2-8557-394b2a01cfbb"
+location = "New_Real_3:181"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 191, printed page 181.
+	- form as printed: 12-bar A section (repeated), 4-bar B section, 12-bar C section (with 1st/2nd endings).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		b1:m7 | bes1:maj7 | f1/a | bes2/ges a2/c | \myEndLine
+		d1:m7 | b1:m9.5- | e2:sus4.7 e2:13.9- | a1:maj9/cis | \myEndLine
+		c1:maj7.5+ | g1:maj7/b | c1/f | a2:sus4.9 a2:13.9- | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	gis1:m7 | g2:maj7 fis2:sus4.7 | fis2/e b2/dis | cis2:sus4.9 a2/f | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		a2/f d2:maj7 | a2/cis d2/fis | g2:maj7 gis4:m7.5- cis4/a | \myEndLine
+		fis2/ais b2:maj9 | cis2/eis fis2/d | b2/dis e2:6.9 | \myEndLine
+		fis2:sus4 gis2:m7 | \myEndLine
+	} \alternative {
+		{ d1:maj7.13 | dis2:sus4.9 a2/f | \myEndLineVoltaNotLast }
+		{ d1:maj7.13 | ees1:sus4.9 | ces1:maj9 | aes1:maj7 | \myEndLineVoltaLast }
+	}
+	g2/f c4/e e4/c | d2:m7 a2:m7 | g1:maj7 | gis2:m7.5- fis2/ais | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Straight 8ths" 4 = 154
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+		r8 a8 b8 c'8 d'4. e'8 |
+		r8 bes8 c'8 d'8 e'4. f'8 |
+		r8 c'8 d'8 e'8 f'4. g'8 |
+		bes'4 ~ bes'8. a'16 ~ a'2 |
+		f'2 ~ f'8 d'8 ~ d'4 |
+		r8 b8 c'8 d'8 e'4. f'8 |
+		r8 d'8 e'8 f'8 e'4. cis'8 |
+		b'1 |
+		r8 c''8 b'8 a'8 b'4. a'8 |
+		r8 b'8 a'8 g'8 a'4. g'8 |
+		r8 a'8 g'8 f'8 g'4. f'8 |
+		r8 e'8 f'8 g'8 e'2 |
+	}
+
+	r8 fis'8 gis'8 a'8 b'4. cis''8 |
+	r8 d''8 cis''8 b'8 a'4. gis'8 |
+	r8 b'8 a'8 gis'8 fis'4. e'8 |
+	r8 fis'8 gis'8 a'8 gis'4. f'8 |
+
+	\repeat volta 2 {
+		a'8 g'8 f'8 e'8 d'4. e'8 |
+		fis'8 g'8 a'8 b'8 a'4. g'8 |
+		fis'8 g'8 a'8 b'8 a'4. g'8 |
+		fis'4. e'8 dis'4. cis'8 |
+		b4. cis'8 d'4. e'8 |
+		fis'4. gis'8 a'4. b'8 |
+		cis''4. b'8 a'4. gis'8 |
+	} \alternative {
+		{ r8 a'8 b'8 cis''8 d''4. e''8 | r8 fis'8 gis'8 a'8 gis'4. f'8 | }
+		{ r8 a'8 b'8 cis''8 d''4. e''8 | r8 bes'8 c''8 des''8 ees''4. f''8 | r8 ges'8 aes'8 bes'8 des''4. ees''8 | r8 aes'8 bes'8 c''8 ees''4. f''8 | }
+	}
+	r8 d''8 c''8 b'8 c''4. a'8 |
+	r8 f'8 g'8 a'8 c''4. d''8 |
+	b'1 ~ |
+	b'1 |
+}
+{% endif %}

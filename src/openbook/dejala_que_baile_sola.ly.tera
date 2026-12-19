@@ -1,0 +1,104 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Dejala Que Baile Sola"
+style = "Jazz"
+composer = "Juan Almeida"
+piece = "Guaracha/Guaguanco"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "fc471c7f-6364-4e44-b0a7-7b35fc50eee3"
+location = "Latin_Real_Book:163"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 172, printed page 163.
+	- form as printed: Intro(16)-A(8)-B(8).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	g1:m6.9 | g1:m6.9 | bes1:m9 | bes1:m9 | \myEndLine
+	a1:m11 | a1:m11 | d1:7.9+.5+ | d1:7.9+.5+ | \myEndLine
+	g1:m5.9 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:m | c2:m7 f:7 | bes2:maj7 ees:maj7 | a1:m7.5- | \myEndLine
+	d1:7 | g1:m7 | c1:7 | g2:m7 c:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Guaracha/Guaguanco" 2 = 204
+	\time 2/2
+	\key bes \major
+
+	d''4 d''4 d''4 d''4 |
+	d''4 ees''4 d''4 c''4 |
+	bes'1~ |
+	bes'2. r4 |
+	c''4 c''4 c''4 c''4 |
+	c''4 d''4 c''4 bes'4 |
+	a'1~ |
+	a'2. r4 |
+	g'2 r2 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	r2 r8 d''8 e''8 fis''8 |
+
+	g''1~ |
+	g''4 r8 d''8 e''8 fis''8 g''4 |
+	f''1 |
+	r4 r8 c''8 d''8 e''8 f''4 |
+	ees''1 |
+	r4 r8 bes'8 c''8 d''8 ees''4 |
+	d''2 r2 |
+	r2 r4 r8 d''8 |
+
+	bes'4 r8 bes'8 r8 bes'8 r8 bes'8 |
+	c''4 r8 c''8 r8 c''8 r8 c''8 |
+	d''1 |
+	r4 r8 bes'8 r8 bes'8 r8 bes'8 |
+	\tuplet 3/2 { d''4 c''4 bes'4 } a'4 g'4 |
+	g'1~ |
+	g'1 |
+	r1 |
+}
+{% endif %}

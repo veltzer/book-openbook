@@ -1,0 +1,101 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Flintstones"
+style = "Jazz"
+composer = "Hoyt Curtin"
+piece = "Up Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9a7fc203-3b4e-4d1d-b001-b6d08addf03b"
+location = "Colorado_Cookbook:72"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 75, printed page 72.
+	- form as printed: A(8 with 1st/2nd endings)-B(8)-C(8).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1 | c2:m7 f:7 | bes1 | c2:m7 f:7 | \myEndLine
+		bes1:7 | ees2:7 aes:7 | \myEndLine
+	} \alternative {
+		{ bes1 | c2:m7 f:7 | \myEndLineVoltaNotLast }
+		{ bes1 | bes1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:7 | d1:7 | g1:7 | g1:7 | \myEndLine
+	c1:7 | c1:7 | f1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes1 | c2:m7 f:7 | bes1 | c2:m7 f:7 | \myEndLine
+	bes1:7 | ees2:7 aes:7 | bes1 | bes1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Up Swing" 4 = 240
+	\time 4/4
+	\key bes \major
+
+	f'2 bes2 |
+	r4 d''2 bes'4 |
+	f'2 bes2 |
+	r4 d''2 bes'4 |
+	f'4 g'4 a'4 bes'4 |
+	bes2 c'2 |
+	d'1 |
+	r1 |
+	bes1 |
+	r1 |
+
+	a'2 d'2 |
+	r4 d''2 c''4 |
+	b'4 a'4 g'4 fis'4 |
+	g'1 |
+	g'2 c'2 |
+	r4 c''2 bes'4 |
+	a'4 g'4 f'4 e'4 |
+	f'1 |
+
+	f'2 bes2 |
+	r4 d''2 bes'4 |
+	f'2 bes2 |
+	r4 d''2 bes'4 |
+	f'4 g'4 a'4 bes'4 |
+	bes2 c'2 |
+	bes4 r4 r2 |
+	r1 |
+}
+{% endif %}

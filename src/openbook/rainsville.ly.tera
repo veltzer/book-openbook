@@ -1,0 +1,114 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Rainsville"
+style = "Jazz"
+composer = "Don Grolnick"
+piece = "Medium Cha Cha"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4a764426-38c9-4e37-912c-4deeb782b1f5"
+location = "Latin_Real_Book:431"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 450-451, printed pages 431-432.
+	- form as printed: Intro (4 bars, repeated) - A (12 bars) - B (12 bars, repeated with 1st/2nd endings) - C (8 bars) - D (12 bars, repeated).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		s1 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	aes2:maj7/bes bes2:13 | bes1:m13 | bes1:m13 | bes1:m13 | \myEndLine
+	bes2:m9 bes4:m9.7+ bes4:m9 | ees1:m13 | ees2:m13/bes ees2:5.9+/a | d1:5.9+/b | \myEndLine
+	ces1:maj9.6.5- | f2:m9/bes f2:m9.7+/bes | f1:m4.9- | f1:m4.9- | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		aes2:maj7/bes bes2:13 | bes1:m13 | bes1:m13 | bes1:m13 | \myEndLine
+		bes4:m9 bes4:m9.7+ bes4:m9 ees4:m13 | bes1 | ees2:5.9+/a d2:5.9+/b | ces1:maj9.6.5- | \myEndLine
+	} \alternative {
+		{ f2:m9/bes f2:m9.7+/bes | f1:m4.9- | \myEndLineVolta }
+		{ aes2:maj7/bes c4:7.9+.11+ b4:7.9+.11+ | \myEndLine }
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	b1:7.9+.11+ | a1:maj7.11+ | aes1:maj9.6 | des2:m11 c2:m11 | \myEndLine
+	c1:m11 | ces1:maj9.6 | f2:m9/bes f2:m9.7+/bes | f1:m4.9- | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		bes1:13 | bes1:13 | bes1:13 | bes1:13 | \myEndLine
+		ees1:13 | ees1:13 | bes1:13 | bes1:13 | \myEndLine
+		c1:m9 | f1:7.9+.5+ | bes1:13 | bes1:13 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Cha Cha" 4 = 128
+	\time 4/4
+	\key bes \minor
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+
+	\repeat volta 2 {
+		r1 | r4 r8 f'8 bes'8 f'8 g'8 f'8~ | f'4 ees'8 des'8 c'4 des'8 c'8~ | c'2~ c'8 des'4 bes8~ |
+		bes1 | r4 r8 f'8 bes'8 f'8 g'8 f'8~ | f'4 ees'8 des'8 c'4 des'8 c'8~ | c'1 |
+	} \alternative {
+		{ bes1~ | bes1 | }
+		{ bes2 r4 r8 e''8~ | }
+	}
+
+	e''1 | dis''1 | ees''1 | r4 r8 f''8 ees''4 f''4~ |
+	f''1 | ees''1 | des''1~ | des''2 r2 |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+	}
+}
+{% endif %}

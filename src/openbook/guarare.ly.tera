@@ -1,0 +1,127 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Guarare"
+style = "Jazz"
+composer = "Juan Formell"
+piece = "Guaracha"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "12928823-cbda-4243-aee9-2cee2c19662d"
+location = "Latin_Real_Book:231"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 250, printed page 231.
+	- form as printed: Intro(8)-A(12)-B(8)-C(12)-D(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | s1 | s1 | d2:m/f e:m/g | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g1:maj7 | a1:m7 | ees1:13 | d2:13 c:13 | \myEndLine
+	cis4:m9.11 fis:7.9- b:m7 e:7.9+.5+ | a2:m9 d:7.9- | ees1:maj7 | des1:7.9-.5+ | \myEndLine
+	d2:7.9+ ees:7.9+ | e2:7.9+ f:7.9+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:maj7 | a1:m7 | ees1:13 | ees1:13 | \myEndLine
+	d2:13 c:13 | cis4:m9.11 fis:7.9- b:m7 e:7.9+.5+ | a2:m9 d:7.9- | g1:6 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a1:7 | a1:7 | d1:7 | a2:m7 d:9.4 | \myEndLine
+	b2:m7 e:7.9- | c2:maj7 f:9.11+ | b2:m7 e:m7 | a2:m7 d:9 | \myEndLine
+	ees2:maj7 aes:maj7 | g4:m9 c:9 fis:m9 b:9 | f2:m9 bes:13 | bes2:9/e ees:6 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Guaracha" 2 = 100
+	\time 2/2
+	\key g \major
+
+	r8 b'8 d''8 e''8 d''4 b'4 |
+	r8 b'8 d''8 e''8 d''4 b'4 |
+	r8 b'8 d''8 e''8 fis''4 g''4 |
+	r2 d''4 e''4 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+
+	r8 b'8 d''8 e''8 d''4 b'4 |
+	r8 c''8 e''8 fis''8 e''4 c''4 |
+	bes'2. r4 |
+	d''2 c''2 |
+	b'4 a'4 g'4 fis'4 |
+	e'4 fis'4 g'4 a'4 |
+	bes'2. r4 |
+	aes'2. r4 |
+	s1 |
+	s1 |
+
+	r8 b'8 d''8 e''8 d''4 b'4 |
+	r8 c''8 e''8 fis''8 e''4 c''4 |
+	bes'2. r4 |
+	bes'2. r4 |
+	d''2 c''2 |
+	b'4 a'4 g'4 fis'4 |
+	e'4 fis'4 g'4 a'4 |
+	g'1 |
+
+	r8 cis''8 d''8 e''8 d''4 cis''4 |
+	e''2. r4 |
+	r8 c''8 d''8 e''8 d''4 c''4 |
+	e''2. r4 |
+	d''4 c''4 b'4 a'4 |
+	c''4 b'4 a'4 g'4 |
+	b'4 a'4 g'4 fis'4 |
+	a'2. r4 |
+	bes'4 c''4 d''4 ees''4 |
+	d''4 c''4 b'4 a'4 |
+	c''4 bes'4 aes'4 g'4 |
+	g'2 r2 |
+
+	d''4 d''4 d''4 d''4 |
+	d''4 ees''4 d''4 c''4 |
+	bes'2 r2 |
+	r1 |
+}
+{% endif %}

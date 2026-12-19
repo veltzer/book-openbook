@@ -1,0 +1,106 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Cha-Cha-Chá (Calzada De Cerro)"
+style = "Jazz"
+composer = "Jesús Valdés"
+piece = "Cha-Cha-Chá"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2e8d227a-53a3-4711-b326-2fcbd3969a8b"
+location = "Latin_Real_Book:115"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody (top voice) and chord changes by eye from the scanned The Latin Real Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 134, printed page 115.
+	- form as printed: 8-bar Intro, 8-bar A section (repeated), 8-bar B (Solos), 8-bar C (Coda).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	a2:m7.5- d2:7.9- | g2:m7 c2:7 | a2:m7.5- d2:7.9- | g2:m7 c2:7 | \myEndLine
+	a2:m7.5- d2:7.11+.9- | g2:m^7 c2:9 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		a2:m7.5- d2:7.11+.9- | g2:m^7 c2:9 | a2:m7.5- d2:7.11+.9- | g2:m^7 c2:9 | \myEndLine
+		c2:m7 f2:9 | d2:m7.5- g2:7.9- | c2:m9 f2:9 | bes2:m7 ees2:9 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a2:m7.5- d2:7.9- | g2:m7 c2:9 | a2:m7.5- d2:7.9- | g2:m7 c2:9 | \myEndLine
+	c2:m7 f2:9 | d2:m7.5- g2:7.9- | c2:m9 f2:9 | bes2:m7 ees2:9 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	a2:m7 d2:9 | g2:m6.7 c2:9 | s1 | s1 | \myEndLine
+	c2:m7 f2:9 | d2:m7.5- g2:7.9- | c2:m9 f2:9 | bes2:m7 ees2:9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Cha-Cha-Chá" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r8 e''8 d''8 c''8 b'8 c''8 a'8 g'8 ~ |
+	g'8 a'8 bes'8 c''8 d''4. r8 |
+	r8 e''8 d''8 c''8 b'8 c''8 a'8 g'8 ~ |
+	g'8 a'8 bes'8 c''8 d''4. r8 |
+	r4 fis'4 a'8 c''8 ~ c''8 bes'8 ~ |
+	bes'1 |
+	r1 |
+	r1 |
+
+	\repeat volta 2 {
+		r8 e''8 r8 d''8 r8 c''8 r8 cis''8 |
+		r8 d''8 r8 bes'8 r8 g'8 r8 fis'8 |
+		r8 e''8 r8 d''8 r8 c''8 r8 cis''8 |
+		r8 d''8 r8 bes'8 r8 g'8 r8 fis'8 |
+		r8 ees''8 r8 d''8 r8 c''8 r8 d''8 |
+		r8 c''8 \tuplet 3/2 { bes'8 a'8 g'8 } a'4 ~ a'8 aes'8 ~ |
+		aes'8 g'8 \tuplet 3/2 { f'8 e'8 d'8 } e'4 r8 ees'8 |
+		r8 des''8 \tuplet 3/2 { c''8 bes'8 aes'8 } g'4 r4 |
+	}
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+
+	e''4\staccato r8 d''8 ~ d''4 r8 c''8 ~ |
+	c''8 b'8 r4 r2 |
+	r1 | r1 |
+	ees''8 d''8 c''8 d''8 ~ d''8 c''8 bes'8 a'8 |
+	\tuplet 3/2 { bes'8 a'8 g'8 } a'2 ~ a'8 aes'8 ~ |
+	aes'8 g'8 \tuplet 3/2 { f'8 e'8 d'8 } e'4 r8 ees'8 |
+	r8 des''8 \tuplet 3/2 { c''8 bes'8 aes'8 } g'2 |
+}
+{% endif %}

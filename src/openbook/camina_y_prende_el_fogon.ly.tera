@@ -1,0 +1,99 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Camina Y Prende El Fogon"
+style = "Jazz"
+composer = "Benigno Echmendia"
+piece = "Son"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2f3b20f8-d04f-4878-8bdf-22e8f8328fcf"
+location = "Latin_Real_Book:117"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 126, printed page 117.
+	- form as printed: Intro(16)-A(8)-B(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	bes1:m6 | bes1:m6 | bes1:m6 | bes1:m6 | \myEndLine
+	bes1:m6 | bes1:m6 | bes1:m6 | bes1:m6 | \myEndLine
+	aes1 | ges1 | f1 | ees1:m | \myEndLine
+	des1 | c2:7.5+ f:7 | f4:7 g:m7.5-/a f/a bes:m | bes1:m | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes1:m | ees1:m | f1:7 | bes1:m6 | \myEndLine
+	bes2:m6 aes4:6 ges:6 | f1:7 | bes1:m6 | bes1:m6 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:7 | f1:7 | f1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Son" 2 = 154
+	\time 2/2
+	\key bes \minor
+
+	s1 |
+	s1 |
+	s1 |
+	r2 r4 r8 f'8 |
+	bes'2 c''2 |
+	des''2. r4 |
+	r1 |
+	r4 bes'4 aes'4 ges'4 |
+	f'2. r4 |
+	r4 aes'4 ges'4 f'4 |
+	ees'2. r4 |
+	r4 ges'4 f'4 ees'4 |
+	des'2. r4 |
+	c'4 des'4 ees'4 f'4 |
+	ges'4 f'4 ees'4 des'4 |
+	f'2 r4 f'8 f'8 |
+
+	des''4 c''4 bes'4 aes'4 |
+	bes'2. r4 |
+	c''4 bes'4 a'4 g'4 |
+	bes'2. r4 |
+	des''4 c''4 bes'4 aes'4 |
+	a'2. r4 |
+	bes'2. r4 |
+	r2 r4 f'8 f'8 |
+
+	c''4 c''4 c''4 c''4 |
+	c''4 c''4 bes'4 a'4 |
+	bes'4 bes'4 bes'4 bes'4 |
+	bes'4 a'4 g'4 f'4 |
+}
+{% endif %}

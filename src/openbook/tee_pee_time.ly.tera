@@ -1,0 +1,115 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Tee Pee Time"
+style = "Jazz"
+composer = "Clark Terry"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "40188f6f-439b-49aa-ac3a-8ca6771994de"
+location = "Colorado_Cookbook:234"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 237, printed page 234.
+	- form as printed: Intro(1)-A(8 with 1st/2nd endings)-B(8)-C(8).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:7 | ees1:7 | bes1:7 | bes1:7 | \myEndLine
+		ees1:7 | ees1:7 | bes1:7 | c1:m7 | \myEndLine
+	} \alternative {
+		{ f1:7 | bes1:7 | c2:m7 f:7 | \myEndLineVoltaNotLast }
+		{ f1:7 | bes1:7 | bes1:7 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:7 | d1:7 | g1:7 | g1:7 | \myEndLine
+	c1:7 | c1:7 | f1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes1:7 | ees1:7 | bes1:7 | bes1:7 | \myEndLine
+	ees1:7 | ees1:7 | bes1:7 | c1:m7 | \myEndLine
+	f1:7 | bes1:7 | c2:m7 f:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 160
+	\time 4/4
+	\key bes \major
+
+	r2 r8 d'8 f'8 d'8 |
+
+	\repeat volta 2 {
+		e'4 f'4 fis'4 g'4 |
+		e'4 f'8 d'8 r2 |
+		r2 r4 r8 aes'8 |
+		g'8 f'8 r4 r2 |
+		r4 r8 d'8 f'8 g'8 aes'4 |
+		g'4 r4 r2 |
+		r2 r4 d'4 |
+		c'4 d'4 f'4 d'4 |
+	} \alternative {
+		{ c'2 d'8 bes8 g8 f8~ | f'1 | r2 r8 d'8 f'8 d'8 | }
+		{ c'2 d'8 bes8 g8 f8~ | f'1~ | f'2 r2 | }
+	}
+
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	r2 r8 d'8 f'8 d'8 |
+
+	e'4 f'4 fis'4 g'4 |
+	e'4 f'8 d'8 r2 |
+	r2 r4 r8 aes'8 |
+	g'8 f'8 r4 r2 |
+	r4 r8 d'8 f'8 g'8 aes'4 |
+	g'4 r4 r2 |
+	r2 r4 d'4 |
+	c'4 d'4 f'4 d'4 |
+	c'2 d'8 bes8 g8 f8~ |
+	f'1~ |
+	f'2 r2 |
+}
+{% endif %}

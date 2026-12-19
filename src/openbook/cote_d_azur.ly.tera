@@ -1,0 +1,69 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Cote D'Azur"
+style = "Jazz"
+composer = "Clark Terry"
+piece = "Minor Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3b86a22d-1291-489a-915d-663ef35417ec"
+location = "Colorado_Cookbook:73"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 76, printed page 73.
+	- form as printed: A(12).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes1:m | bes1:m | bes1:m | bes1:m | \myEndLine
+	ees1:m | ees1:m | bes1:m | bes1:m | \myEndLine
+	c1:m7.5- | f1:7 | bes1:m | c2:m7.5- f:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Minor Blues" 4 = 140
+	\time 4/4
+	\key bes \minor
+
+	r8 f'8 bes8 bes8 r8 f'8 bes8 bes8 |
+	r8 f'8 bes8 bes8 r8 f'8 bes8 bes8 |
+	r8 f'8 bes8 bes8 r8 f'8 bes8 bes8 |
+	r8 f'8 bes8 bes8 r8 f'8 bes8 f'8 |
+	ees'8 bes8 r8 f'8 bes8 bes8 r8 f'8 |
+	bes8 bes8 r8 f'8 bes8 bes8 r8 f'8 |
+	bes8 bes8 r8 f'8 bes8 bes8 r8 f'8 |
+	bes8 bes8 r8 f'8 bes8 bes8 r8 f'8 |
+	r8 bes8 ees'8 a'8 g'8 f'8 ees'8 c'8 |
+	d'4 f'4 f'4 d'8 bes8~ |
+	bes1 |
+	r1 |
+}
+{% endif %}

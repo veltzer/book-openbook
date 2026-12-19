@@ -1,0 +1,91 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Alonzo"
+style = "Jazz"
+composer = "Lonnie Hewitt"
+piece = "Mambo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e8a42b86-a40c-47b9-91b0-0ca075d383da"
+location = "Latin_Real_Book:17"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody (top voice) and chord changes by eye from the scanned The Latin Real Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 36, printed page 17.
+	- form as printed: 8-bar A section, 8-bar B section, 4-bar C section.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d2:m a2:m7 | d2:m a2:m7 | d2:m a2:m7 | d2:m a2:m7 | \myEndLine
+	d2:m a2:m7 | d2:m a2:m7 | d2:m a2:m7 | d2:m a2:m7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a1:7.9+.5- | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Mambo" 2 = 106
+	\time 2/2
+	\key d \minor
+
+	f'8 fis'8 g'8 gis'8 a'4 bes'8 c''8 ~ |
+	c''8 b'8 bes'8 a'8 \tuplet 3/2 { bes'4 a'4 g'4 } |
+	f'8 d'8 c''8 a'8 ~ a'4 d''8 e''8 ~ |
+	e''4 d''8 c''8 ~ c''2 |
+
+	f'8 fis'8 g'8 gis'8 a'4 bes'8 c''8 ~ |
+	c''8 b'8 bes'8 a'8 \tuplet 3/2 { bes'4 a'4 g'4 } |
+	f'8 d'8 c''8 a'8 ~ a'4 d''8 e''8 ~ |
+	e''4 d''8 c''8 ~ c''2 |
+
+	f'8 fis'8 g'8 gis'8 a'4 bes'8 c''8 ~ |
+	c''8 b'8 bes'8 a'8 \tuplet 3/2 { bes'4 a'4 g'4 } |
+	f'8 d'8 c''8 a'8 ~ a'4 d''8 e''8 ~ |
+	e''4 d''8 c''8 ~ c''2 |
+
+	f'8 fis'8 g'8 gis'8 a'4 bes'8 c''8 ~ |
+	c''8 b'8 bes'8 a'8 \tuplet 3/2 { bes'4 a'4 g'4 } |
+	f'8 d'8 c''8 a'8 ~ a'4 d''8 e''8 ~ |
+	e''4 d''8 c''8 ~ c''8 r8 ees''8 d''8 |
+
+	ees''2. ~ ees''8 d''8 |
+	ees''4 des''4 c''2 |
+	b'1 ~ |
+	b'4 des''4 c''2 |
+}
+{% endif %}

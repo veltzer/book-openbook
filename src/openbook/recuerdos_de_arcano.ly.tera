@@ -1,0 +1,134 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Recuerdos De Arcano"
+style = "Jazz"
+composer = "Johnny Pacheco"
+piece = "Descarga (Charanga Style)"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ec8b57fe-ca86-4549-85a5-6c17bad8b3ca"
+location = "Latin_Real_Book:435"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 454-455, printed pages 435-436.
+	- form as printed: Intro (8 bars) - A (16 bars, repeated) - B (4 bars, repeated) - C (4 bars, repeated) - D (4 bars, repeated) - E (4 bars, repeated) - F (4 bars, repeated).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	d1:m7 | d1:m7 | g1:9 | g1:9 | \myEndLine
+	\repeat volta 2 {
+		d1:m7 | d1:m7 | g1:9 | g1:9 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1:m7 | d1:m7 | g1:9 | g1:9 | \myEndLine
+		d1:m7 | d1:m7 | g1:9 | g1:9 | \myEndLine
+		d1:m7 | d1:m7 | g1:9 | g1:9 | \myEndLine
+		d1:m7 | d1:m7 | g1:9 | g1:9 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		d1:m7 | d1:m7 | g1:7 | g1:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		g1:9.4 | g1:9.4 | g1:9 | g1:9 | \myEndLine
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		g1:9.4 | g1:9.4 | g1:9.4 | g1:9.4 | \myEndLine
+	}
+	\endPart
+
+	\myMark "E"
+	\startPart
+	\repeat volta 2 {
+		g1:9.4 | g1:9.4 | g1:9 | g1:9 | \myEndLine
+	}
+	\endPart
+
+	\myMark "F"
+	\startPart
+	\repeat volta 2 {
+		g1:9.4 | g1:9.4 | g1:9 | g1:9 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Descarga (Charanga Style)" 2 = 130
+	\time 2/2
+	\key c \major
+
+	r1 | r1 | r1 | r1 |
+	\repeat volta 2 {
+		r8 a'8 b'8 c''8 d''4. c''8~ | c''8 d''8 e''8 d''8~ d''4 c''8 a'8~ | a'2 r2 | r4 r8 d''8 e''8 d''8 c''4 |
+	}
+
+	\repeat volta 2 {
+		r4 r8 a'8~ a'2~ | a'4 a'8 c''8 d''8 c''8~ c''4 | r4 a'8 c''8 d''8 c''8 a'8 d''8~ | d''4 c''4 a'4 r4 |
+		r4 r8 a'8~ a'2~ | a'4 a'8 c''8 d''8 c''8~ c''4 | r4 a'8 c''8 d''8 c''8 a'8 d''8~ | d''4 c''4 a'4 r4 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+	}
+
+	\repeat volta 2 {
+		r4 r8 a'8~ a'2~ | a'4 a'8 c''8 d''8 c''8~ c''4 | r4 a'8 c''8 d''8 c''8 a'8 d''8~ | d''4 c''4 a'4 r4 |
+	}
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+
+	\repeat volta 2 {
+		r8 a'8 b'8 c''8 d''2~ | d''8 e''8 d''8 c''8 d''2 | r1 | r4 r8 d''8 e''8 d''8 c''4 |
+	}
+
+	\repeat volta 2 {
+		r8 g'8 a'8 b'8 c''8 d''8 r4 | r8 c''8 b'8 a'8 g'4 r4 | r8 g'8 a'8 b'8 c''8 d''8 r4 | r4 r8 c''8~ c''4 r4 |
+	}
+}
+{% endif %}

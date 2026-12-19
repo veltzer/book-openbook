@@ -1,0 +1,102 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Antigua"
+style = "Jazz"
+composer = "Roland Prince"
+piece = "Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5e617d70-e2ca-4cfe-860d-0d3c898cf150"
+location = "Colorado_Cookbook:22"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 25, printed page 22.
+	- form as printed: A(8 with 1st/2nd endings)-B(8)-C(8).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1:m | e2:m7.5- a:7 | d1:m | e2:m7.5- a:7 | \myEndLine
+		d1:m |
+	} \alternative {
+		{ e2:m7.5- a:7 | d1:m | e2:m7.5- a:7 | \myEndLineVoltaNotLast }
+		{ g2:m7 c:7 | f1:maj7 | c2:m7 f:7 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:maj7 | b1:dim7 | a1:m7 | d1:7 | \myEndLine
+	g1:m7 | c1:7 | f1 | c2:m7 f:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes1:maj7 | b1:dim7 | a1:m7 | d1:7 | \myEndLine
+	g1:m7 | c1:7 | f1 | e2:m7.5- a:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba" 4 = 180
+	\time 4/4
+	\key f \major
+
+	a'2 gis'4. a'8 |
+	r8 a8 cis'8 e'8 g'4. f'8 |
+	a'2 gis'4. a'8 |
+	g'1 |
+	a'2 gis'4. a'8 |
+	r8 a8 cis'8 e'8 g'4. f'8 |
+	f'1~ |
+	f'1 |
+	r8 e'8 f'8 g'8 bes'4. f'8 |
+	e'1 |
+	r4 r8 e'8 g'4. a'8 |
+
+	d''2 cis''4. d''8 |
+	d''4. g'8~ g'4. g'8 |
+	c''1 |
+	c''4. fis'8~ fis'4. fis'8 |
+	bes'1 |
+	bes'4. e'8~ e'4. e'8 |
+	a'4 f'8 g'8 a'8 b'8 c''8 d''8 |
+	e''4. c''8~ c''4. d''8 |
+
+	d''2 cis''4. d''8 |
+	d''4. g'8~ g'4. g'8 |
+	c''2 ees''4. d''8~ |
+	d''1 |
+	r8 d''8 c''8 bes'8 a'4 r4 |
+	r8 c''8 bes'8 a'8 r4 r8 g'8 |
+	r1 |
+	r1 |
+}
+{% endif %}

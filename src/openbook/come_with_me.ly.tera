@@ -1,0 +1,104 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Come With Me"
+style = "Jazz"
+composer = "Tania Maria"
+piece = "Med. Slow Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7fc54a02-90ba-4880-ae10-59c26923cc32"
+location = "Latin_Real_Book:143"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 152, printed page 143.
+	- form as printed: Intro(4)-A(8)-B(8)-C(8).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	e1:m11 | e2:m11/a fis:m7/b | e1:m11 | e2:m11/a fis:m7/b | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	e1:m11 | e2:m11/a fis:m7/b | e1:m11 | e2:m11/a fis:m7/b | \myEndLine
+	e1:m11 | e2:m11/a fis:m7/b | e1:m11 | e2:m11/a fis:m7/b | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	e1:m11 | e2:m11/a fis:m7/b | e1:m11 | e2:m11/a fis:m7/b | \myEndLine
+	e1:m11 | e2:m11/a fis:m7/b | e1:m11 | e2:m11/a fis:m7/b | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	e1:m11 | e2:m11/a fis:m7/b | e1:m11 | e2:m11/a fis:m7/b | \myEndLine
+	e1:m11 | e2:m11/a fis:m7/b | e1:m11 | e2:m11/a fis:m7/b | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Slow Funk" 4 = 92
+	\time 4/4
+	\key g \major
+
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+
+	r8 e'8 g'8 a'8 b'4. a'8 |
+	g'8 e'8 r4 r2 |
+	r8 e'8 g'8 a'8 b'4. a'8 |
+	g'8 e'8 r4 r2 |
+	r8 e'8 g'8 a'8 b'4. a'8 |
+	g'8 e'8 r4 r2 |
+	r8 e'8 g'8 a'8 b'4. a'8 |
+	g'2 r4 \tuplet 3/2 { d'8 e'8 g'8 } |
+
+	e'2. r4 |
+	r8 d'8 e'8 g'8 a'4 g'8 e'8~ |
+	e'2 r4 \tuplet 3/2 { d'8 e'8 g'8 } |
+	e'2. r4 |
+	r8 d'8 e'8 g'8 a'4 g'8 e'8~ |
+	e'2 r4 \tuplet 3/2 { d'8 e'8 g'8 } |
+	e'2. r4 |
+	r8 d'8 e'8 g'8 a'4 g'8 e'8~ |
+
+	e'2 r4 \tuplet 3/2 { d'8 e'8 g'8 } |
+	e'2. r4 |
+	r8 d'8 e'8 g'8 a'4 g'8 e'8~ |
+	e'2 r4 \tuplet 3/2 { d'8 e'8 g'8 } |
+	e'2. r4 |
+	r8 d'8 e'8 g'8 a'4 g'8 e'8~ |
+	e'2 r4 \tuplet 3/2 { d'8 e'8 g'8 } |
+	e'2. r4 |
+}
+{% endif %}

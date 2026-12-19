@@ -1,0 +1,116 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Hold On I'm Coming"
+style = "Jazz"
+composer = "Isaac Hayes, David Porter"
+piece = "Med. Boogaloo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ce78b3ee-9773-4234-a4fe-2b3dce5fb26d"
+location = "New_Real_3:146"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 156, printed page 146.
+	- form as printed: 4-bar Intro, 8-bar A section, 8-bar B section (with 1st/2nd endings), 12-bar C section (including 4-bar guitar solo), D.C. then vamp & fade on B.
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	aes1 | b1 | des1 | aes1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		aes1:7 | s1 | s1 | s1 | \myEndLine
+		des1:7 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	aes2 b2 | des1 |
+	\repeat volta 2 {
+		aes1 | s1 | \myEndLine
+	}
+	aes2 b2 | des1 | aes1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	des1:7 | s1 | s1 | s1 | \myEndLine
+	b1 | s1 | des1:7 | ees1:7 | \myEndLine
+	aes1 | ges1 | b1 | des1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Boogaloo" 4 = 108
+	\time 4/4
+	\key aes \major
+
+	aes'16 ges'16 r16 f'16 r16 ees'16 f'16 ges'16 ~ ges'2 |
+	r1 |
+	r1 |
+	r2 r4 f'8 aes'8 |
+
+	\repeat volta 2 {
+		bes'4 r4 r4 f'16 aes'8. |
+		bes'16 aes'8 f'16 ~ f'4 r4 \tuplet 3/2 { f'4 f'4 f'8 ~ } |
+		f'4 r4 r8 aes'8 bes'8 c''8 |
+		bes'4 r4 r8 bes'8 bes'8 aes'8 |
+		bes'4 r4 r8 bes'16 c''16 ~ c''8 bes'8 |
+		r4 r16 f'16 f'16 f'16 bes'8 aes'8 f'8 aes'8 |
+		bes'4 r4 r16 bes'16 bes'8 c''8 bes'8 |
+		r4 r8 bes'8 bes'8 aes'8 f'8 aes'8 |
+	}
+
+	bes'4 r4 r8 f'8 aes'8 bes'8 ~ |
+	bes'4 r4 r8 f'8 aes'8 bes'8 ~ |
+	\repeat volta 2 {
+		bes'4 r4 r8 f'8 aes'8 bes'8 ~ |
+		bes'4 r4 r8 f'8 aes'8 bes'8 ~ |
+	}
+	bes'4 r4 r8 f'8 aes'8 bes'8 ~ |
+	bes'4 r4 r8 f'8 aes'8 bes'8 ~ |
+	bes'4 r4 r2 |
+	r1 |
+
+	r4 bes'4 aes'4 r4 |
+	r8 f'8 f'8 aes'8 ~ aes'8 f'8 f'4 ~ |
+	f'2 r2 |
+	r1 |
+	r4 bes'4 aes'8 f'8 r4 |
+	r8. f'16 f'8 aes'8 ~ aes'8 f'8 f'4 |
+	bes'4 bes'8 bes'8 ~ bes'8 bes'8 r8 c''8 ~ |
+	c''16 des''16 c''16 bes'16 ~ bes'2. |
+	r1 | r1 | r1 | r1 |
+}
+{% endif %}

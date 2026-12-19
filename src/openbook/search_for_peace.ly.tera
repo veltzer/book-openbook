@@ -1,0 +1,104 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Search For Peace"
+style = "Jazz"
+composer = "McCoy Tyner"
+piece = "Medium Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a6a33bbc-7863-46aa-a479-ab56ebbc9d2a"
+location = "New_Real_1:312"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 page: real_books_archive.gi/newreal1.pdf, PDF page 327, printed page 312.
+	- form as printed: A (8 bars), B (8 bars), C (8 bars); solo on AABC, D.C. al Coda (1-bar C13 Coda).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a2:m7.5- d2:7.9-.5+ | f2:maj7/g g2:9 | a2:m7.5- d2:7.9-.5+ | f2:maj7/g g2:9 | \myEndLine
+	g2:m7.11 c2:7.9- | f4:m7 aes4:maj7/bes bes4:7.9- ees4:m7 | ges4:maj7/aes aes4:7.9- cis4:m7 e4:sus4.7/b | e4:7/b s2. | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c2:13 aes2:13/c | c2:13 aes2:13/c | c2:13 aes2:13/c | a2:m7 d2:7 | \myEndLine
+	g2:m9 aes2:maj7/g | g2:m9 aes2:maj7/g | g2:m9 aes2:maj7/g | f2:maj7/g g2:13 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a2:m7.5- d2:7.9-.5+ | f2:maj7/g g2:9 | a2:m7.5- d2:7.9-.5+ | f2:maj7/g g2:9 | \myEndLine
+	g2:m7.11 c2:7.9- | f4:m7 aes4:maj7/bes bes4:7.9- ees4:m7 | ges4:maj7/aes aes4:7.9- cis4:m7 e4:sus4.7/b | e4:7/b s2. | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	c1:13 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Ballad" 4 = 58
+	\time 4/4
+	\key c \major
+
+	r4 \tuplet 3/2 { d'8 g'8 c''8 } bes'4. g'8 |
+	f'2 f'2 |
+	r4 \tuplet 3/2 { d'8 g'8 c''8 } bes'4. g'8 |
+	f'2. r8 c''8 |
+
+	c''8 \tuplet 3/2 { bes'8 aes'8 g'8 } f'2 |
+	r8 \tuplet 3/2 { f'8 g'8 } aes'8 bes'8 c''4. bes'8 |
+	bes'4 \tuplet 3/2 { aes'8 ges'8 f'8 } ees'4 des'4 |
+	\tuplet 3/2 { e'8 fis'8 gis'8 } \tuplet 3/2 { a'8 b'8 cis''8 } e'2 |
+
+	e''4 \tuplet 3/2 { d''8 c''8 b'8 } c''4 \tuplet 3/2 { d''8 c''8 b'8 } |
+	c''4 \tuplet 3/2 { d''8 c''8 b'8 } c''2 |
+	e''4 \tuplet 3/2 { d''8 c''8 b'8 } c''4 \tuplet 3/2 { d''8 c''8 b'8 } |
+	c''4 \tuplet 3/2 { d''8 c''8 b'8 } c''2 |
+
+	d''4 \tuplet 3/2 { c''8 bes'8 a'8 } bes'4 \tuplet 3/2 { c''8 bes'8 a'8 } |
+	bes'4 \tuplet 3/2 { c''8 bes'8 a'8 } bes'2 |
+	d''4 \tuplet 3/2 { c''8 bes'8 a'8 } bes'4 \tuplet 3/2 { c''8 bes'8 a'8 } |
+	b'1 |
+
+	r4 \tuplet 3/2 { d'8 g'8 c''8 } bes'4. g'8 |
+	f'2 f'2 |
+	r4 \tuplet 3/2 { d'8 g'8 c''8 } bes'4. g'8 |
+	f'2. r8 c''8 |
+
+	c''8 \tuplet 3/2 { bes'8 aes'8 g'8 } f'2 |
+	r8 \tuplet 3/2 { f'8 g'8 } aes'8 bes'8 c''4. bes'8 |
+	bes'4 \tuplet 3/2 { aes'8 ges'8 f'8 } ees'4 des'4 |
+	\tuplet 3/2 { e'8 fis'8 gis'8 } \tuplet 3/2 { a'8 b'8 cis''8 } e'2 |
+
+	r1\fermata |
+}
+{% endif %}

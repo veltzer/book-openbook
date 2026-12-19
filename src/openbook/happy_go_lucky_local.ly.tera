@@ -1,0 +1,97 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Happy Go Lucky Local"
+style = "Jazz"
+composer = "Duke Ellington"
+piece = "Blues Shuffle"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5ea7fec5-aef2-40a0-a048-2cb2d5e461c8"
+location = "Colorado_Cookbook:83"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 86, printed page 83.
+	- form as printed: A(12)-B(12)-C(2).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes1:7 | bes1:7 | bes1:7 | bes1:7 | \myEndLine
+	ees1:7 | ees1:7 | bes1:7 | bes1:7 | \myEndLine
+	ees1:7 | ees1:7 | bes1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:7 | bes1:7 | bes1:7 | bes1:7 | \myEndLine
+	ees1:7 | ees1:7 | bes1:7 | bes1:7 | \myEndLine
+	ees1:7 | ees1:7 | bes1:7 | bes1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes2:7 ees:m | bes1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Blues Shuffle" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	d''2. d''8 d''8~ |
+	d''2 r8 bes'8 d''8 bes'8 |
+	aes'8 f'8 d'8 bes8~ bes2 |
+	r2. r4 |
+	des''2. des''8 des''8~ |
+	des''2 r8 bes'8 d''8 bes'8 |
+	aes'8 f'8 d'8 bes8~ bes2 |
+	r2. r4 |
+	des''2. des''8 des''8~ |
+	des''2 r8 bes'8 d''8 bes'8 |
+	aes'8 f'8 d'8 bes8~ bes2 |
+	r2. r8 bes'8 |
+
+	d''8 d''8 f''8 d''8 d''8 d''8 c''8 bes'8 |
+	d''8 d''8 f''8 d''8 d''8 d''8 c''8 bes'8 |
+	d''8 d''8 r4 bes4 r4 |
+	bes4 r8 bes8~ bes4. bes'8 |
+	d''8 d''8 f''8 d''8 d''8 d''8 c''8 bes'8 |
+	d''8 d''8 f''8 d''8 d''8 d''8 c''8 bes'8 |
+	d''8 d''8 r4 bes4 r4 |
+	bes4 r8 bes8~ bes4. bes'8 |
+	d''8 d''8 f''8 d''8 d''8 d''8 c''8 bes'8 |
+	d''8 d''8 f''8 d''8 d''8 d''8 c''8 bes'8 |
+	d''8 d''8 r4 bes4 r4 |
+	bes4 r8 bes8~ bes4 r4 |
+
+	f'2. g'8 aes'8 |
+	bes'8 c''8 d''8 bes'8 aes'8 f'8 d'8 bes8 |
+}
+{% endif %}

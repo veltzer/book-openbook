@@ -1,0 +1,108 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Amantes"
+style = "Jazz"
+composer = "Rafael Perez Botija"
+piece = "Guaracha"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ff22a54c-2f01-4266-9358-d7b1127866a8"
+location = "Latin_Real_Book:29"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 38, printed page 29.
+	- form as printed: Intro(4 with 1st/2nd endings)-A(8)-B(8)-C(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		a1:m9 | a1:m7.4 | a1:m9 | \myEndLine
+	} \alternative {
+		{ f1:maj7/a | \myEndLineVoltaNotLast }
+		{ f1:maj7/a | f1:maj7/a | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	a1:m9 | a1:m9.11 | a1:m9 | a1:m9.11 | \myEndLine
+	f1:maj7.5- | fis2:m7.5- b:7.9-.5- | e1:7.4 | e1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a1:m9 | d1:13.11+ | d1:13.4 | d1:13.11+ | \myEndLine
+	f1:maj7.5- | e2:7.9-.4 e:7.9+.5+ | a1:m9 | e2:m7.5- a:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d1:m9 | g1:13.4 | g1:13 | d1/c | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Guaracha" 2 = 104
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+		e''2 d''2 |
+		e''2 d''2 |
+		c''1 |
+	} \alternative {
+		{ a'1 | }
+		{ a'1~ | a'2. r8 e'8 | }
+	}
+
+	c''2. b'4 |
+	a'2. \tuplet 3/2 { b'4 c''4 d''4 } |
+	c''1~ |
+	c''2. \tuplet 3/2 { c''4 b'4 a'4 } |
+	a'2. g'4 |
+	fis'2. \tuplet 3/2 { g'4 a'4 b'4 } |
+	b'1~ |
+	b'2. r8 e'8 |
+
+	c''2. b'4 |
+	a'2. \tuplet 3/2 { b'4 c''4 d''4 } |
+	c''1~ |
+	c''2. \tuplet 3/2 { c''4 b'4 a'4 } |
+	a'2. g'4 |
+	fis'2. \tuplet 3/2 { g'4 a'4 b'4 } |
+	a'1~ |
+	a'2. r8 a'8 |
+
+	f''2. \tuplet 3/2 { e''4 d''4 c''4 } |
+	d''1 |
+	b'1 |
+	a'1 |
+}
+{% endif %}

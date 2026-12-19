@@ -1,0 +1,99 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "B-Sting"
+style = "Jazz"
+composer = "Brandon Fields, Billy Childs"
+piece = "Medium Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7e2f83b7-14b4-4deb-af8d-f12826b02d2c"
+location = "New_Real_3:29"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody (top voice) and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 39, printed page 29.
+	- form as printed: 4-bar bass/drum Intro + 4-bar synth vamp, 8-bar A section (with 1st/2nd endings), 4-bar B section, D.S. al Coda.
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | des4:sus4 ees4:sus4 s2 | s2 c4:m7.5+ ees4/ces | d4/bes bes2:m7.5+ s4 | \myEndLine
+	des4:sus4 ees4:sus4 s2 | s2 ges4:6.9 ees4/ces | d4/a bes2:m7.5+ s4 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		des4:sus4 ees4:sus4 d4/des ees4:sus4 | s2 c4:m7.5+ ees4/ces | d4/bes bes2:m7.5+ s4 | \myEndLine
+		des4:sus4 ees4:sus4 d4/des ees4:sus4 | a2:maj7.5+/ees s4 ees4:sus4.7 | \myEndLine
+		des4:sus4 ees4:sus4 d4/des ees4:sus4 | s2. a4:maj7.5+/ees | \myEndLine
+		s2 f4:sus4.7 ges4:6.9 | aes4/ges a4:sus4.7 ges4:5.9/bes b4:13.11+ | \myEndLine
+	} \alternative {
+		{ g4:7.9+.5+ des4:5.9/f d4/bes ees4:sus4 | s2 c4:m7.5+ ees4/ces | d4/bes bes2:m7.5+ s4 | \myEndLineVoltaNotLast }
+		{ ees4:sus4 ees4:m7 e2:sus4.9 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	e2:sus4.9 ees2:m11 | b2:m9 bes4:sus4.13 a4:13.11+ | \myEndLine
+	aes2:m9 ees2:m11 | des2:sus4.13 bes2:7.9+.5+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Funk" 4 = 120
+	\time 4/4
+	\key des \major
+
+	r1 |
+	r16 f'8. g'4 f'2 |
+	r4 r16 aes'8. g'8 f'8 ees'4 |
+	r16 f'8. g'4 f'2 |
+	r4 r16 aes'8. g'8 f'8 ees'4 |
+
+	\repeat volta 2 {
+		r16 bes'8.\staccato bes'8\staccato c''8\staccato d''8 ~ d''8 ~ d''4 |
+		r2 r16 aes'8. g'8 f'8 |
+		ees'4 r16 bes'8. bes'8 \tuplet 3/2 { d''16 c''16 bes'16 } f'16 g'16 bes'8 |
+		g'8\staccato r8 r8 c''16 cis''16 ~ cis''4 r4 |
+		r16 bes'8.\staccato bes'8\staccato c''8\staccato d''8 ~ d''8 ~ d''4 |
+		r4 r8 r16 c''16 ~ c''4 ~ c''16 r16 c''8 |
+		cis''2 r8. des'16 ees'16 f'16 ges'16 aes'16 |
+		bes'4 r8. c''16 ~ c''8 des''8 ~ des''4 |
+	} \alternative {
+		{ r8. bes'16 ~ bes'8. c''16 ~ c''8. d''16 ~ d''4 | r2 r16 aes'8. g'8 f'8 | ees'4 r4 r2 | }
+		{ e'16 fis'16 g'8 a'8 b'8 ~ b'4 e'8 fis'8 | }
+	}
+
+	g'8 a'8 b'8 c''8 ~ c''4 e'8 fis'8 |
+	g'8 a'8 b'8 d''8 ~ \tuplet 3/2 { d''8 c''8 b'8 } a'8 g'8 |
+	aes'4. bes'8 ~ bes'4 des''4 |
+	ees''4. d''16 c''16 ~ c''4. r8 |
+}
+{% endif %}

@@ -1,0 +1,87 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Club Morocco"
+style = "Jazz"
+composer = "Jose Roberto Bertrami, Alex Malheiros"
+piece = "Fast Funky Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3bbe30bd-3ad4-4062-a157-182ecc691607"
+location = "Latin_Real_Book:129"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody (top voice) and chord changes by eye from the scanned The Latin Real Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 148, printed page 129.
+	- form as printed: 8-bar A section (with 1st/2nd endings), 12-bar B section.
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:m6.9/g | s1 | g1:maj9 | s2 ges4:13.11+ f4:9.11+ | \myEndLine
+	} \alternative {
+		{ f1:9.11+ | s1 | e1:m11 | s2. c4:m6.9/g | \myEndLineVoltaNotLast }
+		{ f1:9.11+ | s1 | e1:maj9 | s1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a1:m9 | s1 | d1:sus4.9 | d2:7.9-.5+ d2:7.9-.5+ | \myEndLine
+	aes1/g | g1:maj9 | s1 | s1 | \myEndLine
+	g1:m9 | s1 | s1 | g1:m9/e | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast Funky Samba" 4 = 142
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+		r1 |
+		r2 r8 d'8\staccato d'8\staccato g'16 a'16 |
+		b'1 ~ |
+		b'2 r4 r8. c''16 |
+	} \alternative {
+		{ b'1 | r4 d'8\staccato d'8\staccato g'8. a'16 ~ a'16 b'16 d''16 e''16 | b'1 ~ | b'2 r4 r8. c''16 | }
+		{ b'1 | r4 d'8\staccato d'8\staccato g'8. a'16 ~ a'16 b'16 d''16 e''16 | dis''1 ~ | dis''1 | }
+	}
+
+	r8 e'16 fis'16 g'16 a'16 b'16 cis''16 d''16 e''16 d''8 ~ d''4 ~ |
+	d''1 ~ |
+	d''2 e''4 d''4 |
+	\tuplet 3/2 { d''4 e''4 d''4 } e''4 d''4 |
+	c''1 ~ |
+	c''1 ~ |
+	c''1 ~ |
+	c''1 |
+	r16 f'16 g'16 aes'16 bes'16 c''16 d''16 ees''16 f''16 g''16 f''8 ~ f''8 ees''16 f''16 |
+	g''1 |
+}
+{% endif %}

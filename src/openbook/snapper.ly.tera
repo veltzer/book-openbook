@@ -1,0 +1,104 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Snapper"
+style = "Jazz"
+composer = "Clark Terry"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "795f4750-2dea-4d5e-850d-38bed3196f86"
+location = "Colorado_Cookbook:203"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 206, printed page 203.
+	- form as printed: A(12)-B(8)-C(12).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:m | f1:m | f1:m | f1:m | \myEndLine
+	bes1:m | bes1:m | f1:m | f1:m | \myEndLine
+	g1:m7.5- | c1:7 | f1:m | f1:m | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:m | bes1:m | f1:m | f1:m | \myEndLine
+	g1:m7.5- | g1:m7.5- | c1:7 | c1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f1:m | f1:m | f1:m | f1:m | \myEndLine
+	bes1:m | bes1:m | f1:m | f1:m | \myEndLine
+	g1:m7.5- | c1:7 | f1:m | f1:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 150
+	\time 4/4
+	\key f \minor
+
+	r8 e'8 f'8 g'8 aes'4 r4 |
+	r8 e'8 f'8 g'8 aes'4 r4 |
+	r8 e'8 f'8 g'8 aes'4 r4 |
+	r8 e'8 f'8 g'8 aes'4 r4 |
+	r8 e'8 f'8 g'8 aes'4 r4 |
+	r8 e'8 f'8 g'8 aes'4 r4 |
+	r8 e'8 f'8 g'8 aes'4 r4 |
+	r8 e'8 f'8 g'8 aes'4 r4 |
+	f''2. d''8 c''8 |
+	e''8 c''8 b'8 c''8 bes'8 aes'8 g'8 f'8 |
+	r8 e'8 f'8 g'8 aes'4 r4 |
+	r1 |
+
+	des''2. c''4 |
+	des''2 c''4 bes'4 |
+	aes'2. g'4 |
+	aes'2 g'4 f'4 |
+	f'2. g'4 |
+	aes'4. g'8~ g'4. f'8~ |
+	f'2. e'8 f'8~ |
+	f'1 |
+
+	r8 e'8 f'8 g'8 aes'4 r4 |
+	r8 e'8 f'8 g'8 aes'4 r4 |
+	r8 e'8 f'8 g'8 aes'4 r4 |
+	r8 e'8 f'8 g'8 aes'4 r4 |
+	r8 e'8 f'8 g'8 aes'4 r4 |
+	r8 e'8 f'8 g'8 aes'4 r4 |
+	r8 e'8 f'8 g'8 aes'4 r4 |
+	r8 e'8 f'8 g'8 aes'4 r4 |
+	f''2. d''8 c''8 |
+	e''8 c''8 b'8 c''8 bes'8 aes'8 g'8 f'8 |
+	r8 e'8 f'8 g'8 aes'4 r4 |
+	r1 |
+}
+{% endif %}

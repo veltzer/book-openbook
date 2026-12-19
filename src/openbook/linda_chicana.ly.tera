@@ -1,0 +1,113 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Linda Chicana"
+style = "Jazz"
+composer = "Mark Levine"
+piece = "Cha-Cha-Cha"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8c0caa44-64c3-46b8-ae0a-595890b4e678"
+location = "Latin_Real_Book:287"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 306, printed page 287.
+	- form as printed: Intro(8)-A(8 with 1st/2nd endings)-B(8)-C(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	bes2:m7 ees:9 | c2:m7.5- f:7 | bes2:m7 ees:9 | c2:m7.5- f:7 | \myEndLine
+	bes2:m7 ees:9 | c2:m7.5- f:7 | bes2:m7 ees:9 | c2:m7.5- f:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes2:m7 ees:9 | c2:m7.5- f:7.9- | bes2:m7 ees:9 | des2:m7 ges:7 | \myEndLine
+		b1:maj7 | e1:maj7 | c1:m7.5- | \myEndLine
+	} \alternative {
+		{ f1:7.9- | \myEndLineVoltaNotLast }
+		{ s1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1:m9 | aes1:13 | d1:m9 | g1:13 | \myEndLine
+	des1:m9 | ges1:13 | c2:m7.5- f:7 | c2:m7.5- f:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes2:m7 ees:9 | c2:m7.5- f:7.9- | bes2:m7 ees:9 | des2:m7 ges:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Cha-Cha-Cha" 4 = 132
+	\time 4/4
+	\key aes \major
+
+	f''4 ees''4 des''4 c''4 |
+	bes'4 c''4 des''4 ees''4 |
+	f''4 ees''4 des''4 c''4 |
+	bes'2. r4 |
+	f''4 ees''4 des''4 c''4 |
+	bes'4 c''4 des''4 ees''4 |
+	f''4 ees''4 des''4 c''4 |
+	bes'2. r4 |
+
+	\repeat volta 2 {
+		f''1~ |
+		f''2 r8 des''8 ees''8 f''8 |
+		des''1~ |
+		des''2 r8 bes'8 c''8 des''8 |
+		b'1~ |
+		b'2 \tuplet 3/2 { ais'4 b'4 cis''4 } |
+		c''2. r4 |
+	} \alternative {
+		{ r1 | }
+		{ r1 | }
+	}
+
+	bes'2. r4 |
+	c''4 des''4 ees''4 f''4 |
+	e''2. r4 |
+	d''4 e''4 f''4 g''4 |
+	ees''2. r4 |
+	des''4 c''4 bes'4 aes'4 |
+	g'2. r4 |
+	r1 |
+
+	f''1~ |
+	f''2 r8 des''8 ees''8 f''8 |
+	des''1~ |
+	des''2 r8 bes'8 c''8 des''8 |
+}
+{% endif %}

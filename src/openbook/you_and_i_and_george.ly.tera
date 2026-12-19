@@ -1,0 +1,82 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "You And I And George"
+style = "Jazz"
+composer = "Matt Dennis"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3816981f-aaaf-49b9-89a3-25fa896086ba"
+location = "Colorado_Cookbook:274"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 277, printed page 274.
+	- form as printed: A(12)-B(12).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2 c:maj7 | c1:7 | f2 fis:dim7 | c1:maj7/g | \myEndLine
+	d2:m7 g:7 | c2:maj7 cis:dim7 | d1:7 | d2:m7 g:7.9- | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c2 c:maj7 | c1:7 | f2 fis:dim7 | c1:maj7/g | \myEndLine
+	d2:m7 g:7 | c2:maj7 cis:dim7 | d1:7 | d2:m7 g:7.9- | \myEndLine
+	c2:sus4 c4/g g:sus4 | c1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 132
+	\time 4/4
+	\key c \major
+
+	e'4. f'8 g'4. e'8 |
+	g'2. d'4 |
+	a'4. bes'8 c''4. a'8 |
+	g'1 |
+	f'4. g'8 a'4. f'8 |
+	e'2 r8 f'8 g'8 a'8 |
+	fis'2. d'4 |
+	a'2 g'2 |
+
+	e'4. f'8 g'4. e'8 |
+	g'2. d'4 |
+	a'4. bes'8 c''4. a'8 |
+	g'1 |
+	f'4. g'8 a'4. f'8 |
+	e'2 d'8 c'8~ c'4 |
+	fis'2. d'4 |
+	a'2 g'2 |
+	e'2 d'2 |
+	c'1 |
+}
+{% endif %}

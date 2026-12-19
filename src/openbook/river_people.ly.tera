@@ -1,0 +1,120 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "River People"
+style = "Jazz"
+composer = "Jaco Pastorius"
+piece = "Medium Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "6abdf5ce-e367-400a-bac7-4bc770423d1b"
+location = "New_Real_1:294"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 page: real_books_archive.gi/newreal1.pdf, PDF page 309, printed page 294.
+	- form as printed: 4-bar Intro, A section (with 1st/2nd endings), B (Synth Solo vamp), C (comp figure vamp & fade).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	g1:maj13 | s1 | s1 | s1 | \myEndLine
+	g1:maj13 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1:maj13 | s1 | d2:maj7/a g2:m9 | b1:maj13/e | \myEndLine
+		s1 | f1:maj13/e | s1 | d4:maj7/a c4:maj7/d g2:m9 | \myEndLine
+		a1:maj13/e | s1 |
+	} \alternative {
+		{ s1 | \myEndLineVoltaNotLast }
+		{ d2:maj7/a g2:m9 | f1:m11 | s1 | s1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f1:13 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		f1:13 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Funk" 4 = 104
+	\time 4/4
+	\key c \major
+
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+
+	\repeat volta 2 {
+		g'1 ~ |
+		g'1 |
+		r2 r8 d'16 e'16 g'16 a'16 b'16 d''16 |
+		dis''16 e''16 dis''16 b'16 ~ b'2 ~ |
+		b'1 ~ |
+		b'2 r4 c''4 ~ |
+		c''1 ~ |
+		c''2 r8 d'16 e'16 g'16 a'16 bes'16 d''16 |
+		cis''16 d''16 cis''16 a'16 ~ a'2 ~ |
+		a'1 ~ |
+	} \alternative {
+		{ a'2 r2 | }
+		{ r2 r8 d'16 e'16 g'16 a'16 bes'16 d''16 | ees''16 f''16 ees''16 c''16 r4 r2 | r1 | r1 | }
+	}
+
+	\repeat volta 2 {
+		r2 r8 c''16 bes'16 aes'8 g'8 |
+		f'16 g'16 f'16 ees'16 c'4 ~ c'4 r4 |
+		r8 c''16 bes'16 aes'8 g'8 f'16 g'16 f'16 ees'16 c'4 ~ |
+		c'2 r8 c''16 d''16 ees''16 f''16 g''16 aes''16 |
+	}
+
+	\repeat volta 2 {
+		r1 |
+		r2 r8 c''16 bes'16 aes'8 g'8 |
+		f'16 g'16 f'16 ees'16 c'4 ~ c'4 r4 |
+		r8 c''16 bes'16 aes'8 g'8 f'16 g'16 f'16 ees'16 c'4 |
+	}
+}
+{% endif %}

@@ -1,0 +1,114 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "This Is Always"
+style = "Jazz"
+composer = "Harry Warren, Mack Gordon"
+piece = "Med. Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "61b26319-4f06-4f2b-80ad-07987cca6c2e"
+location = "StandardsBook:463-464"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned The Standards Real Book pages: real_books_archive.gi/The Standards Real Book.pdf, PDF pages 454-455, printed pages 463-464.
+	- form as printed: 8-bar Verse (Freely), 8-bar A section, 8-bar B section, 8-bar C section.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	d1:7.9- | g1:6.9 | d1:7.9- | g1:6.9 | \myEndLine
+	b2:m7.5- e2:7.5+ | a2:m7 cis4:m7 fis4:7 | b2:m7 e4:m7 a4:13 | a2:m7 d2:7.9-.5+ | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g2:maj9 c2:13 | b2:m7 e2:7.5+ | a1:m7 | cis2:m7.5- fis2:7.5+ | \myEndLine
+		b2:m7 e2:7.5+ | a2:m7.11 d2:7 | a1:m7 | d2:sus4.13 d2:7.9-.5+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g2:maj9 c2:13 | b2:m7 e2:7.5+ | a1:m7 | cis2:m7.5- fis2:7.5+ | \myEndLine
+	b2:m7 e2:7.5+ | a2:m7 d2:7 | g2:6 g2:9 | f2:9 e4:7.9-.5+ e4:7.9- | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a1:m9 | c2:m6 d2:13.9- | g2:maj9 c2:13 | b2:m7 bes2:m7 | \myEndLine
+	a1:m9 | a2:m9 d2:7.9- | g1:maj9 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Ballad" 2 = 60
+	\time 2/2
+	\key g \major
+
+	b'2. d'4 |
+	e'2. d'4 |
+	b'2. d'4 |
+	e'1 |
+	r8 d'8 e'8 f'8 d'8 e'8 f'8 e'8 |
+	c''8 b'8 a'8 g'8 fis'8 e'8 d'4 |
+	b'4. a'8 g'4 fis'4 |
+	e'2. fis'4 |
+
+	\repeat volta 2 {
+		r8 d'8 e'8 g'8 b'4 a'4 |
+		\tuplet 3/2 { b'4 c''4 b'4 } d'2 |
+		r8 e'8 fis'8 a'8 c''4 b'4 |
+		\tuplet 3/2 { c''4 d''4 c''4 } e'2 |
+		r4 e'4 fis'4 g'4 |
+		a'2. b'4 |
+		c''2 e'4 fis'8 g'8 |
+		a'2 bes'2 |
+	}
+
+	r8 d'8 e'8 g'8 b'4 a'4 |
+	\tuplet 3/2 { b'4 c''4 b'4 } d'2 |
+	r8 e'8 fis'8 a'8 c''4 b'4 |
+	\tuplet 3/2 { c''4 d''4 c''4 } e'2 |
+	r4 e'4 fis'4 g'4 |
+	a'2. b'4 |
+	g'2 g'4 a'4 |
+	c''2. b'4 |
+
+	e''4 d''4 c''4 b'4 |
+	a'2. g'4 |
+	b'4 a'4 g'4 fis'4 |
+	g'2 f'2 |
+	r8 e'8 fis'8 g'8 a'8 g'8 fis'8 e'8 |
+	b'2 a'2 |
+	g'1 |
+	r1 |
+}
+{% endif %}

@@ -1,0 +1,135 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Crystal Love"
+style = "Jazz"
+composer = "Makoto Ozone"
+piece = "Med. Straight 8ths"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "aec7bb95-6173-4c30-b877-e23c24c9c682"
+location = "New_Real_1:57-58"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 pages: real_books_archive.gi/newreal1.pdf, PDF pages 72-73, printed pages 57-58.
+	- form as printed: Intro, A (with 1st/2nd endings, 2/4 bar in 2nd ending), B, solo on C-C-D (omitted slash-only solo chorus), D.C. al Coda (9-bar Coda).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 4: Gb13(#11) B7(#9 b9 #5) chord voicing/timing.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		g1:5.9 |
+	} \alternative {
+		{ c1:m7^7/g | \myEndLineVoltaNotLast }
+		{ c1:m7^7/g | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g2:maj7 aes2/g | fis1:dim7/g | g2:maj7 ges4:13.11+ b4:7.9+.5+ | ees1:maj7 | \myEndLine
+		ees2:maj7 d2:7.5+ | g4:m7 f4 ees2:m7^7 |
+	} \alternative {
+		{ s1 | \myEndLineVoltaNotLast }
+		{ \time 2/4 s2 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\time 4/4
+	d4 g4:m6/d e4/d g4:m6/d | d4 g4:m6/d e4/d g4:m6/d | \myEndLine
+	d4 ais4:dim7 b2:m | c8/bes bes8/ges a4/g bes2/ges | \myEndLine
+	f4 cis4:dim7 d2:m | ees8/des des8/a c4/bes cis2/a | \myEndLine
+	f4:m7 ees4 bes4:m7 aes4 | ees4:m7 ces4:maj7 ces2:maj7 | \myEndLine
+	b1:7.11+.9- | e2 c4:5.9 c4:m6/ees | \myEndLine
+	g2:maj7/d g4/d d8:7 cis8:m7.5- | s4 c4:m7 d4/bes bes4:maj7 | d2:sus4.9 d2:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	d2:sus4.9 d2:7 | g2:maj7 aes2/g | fis1:dim7/g | g2:maj7 ges2:13.11+ | \myEndLine
+	ges4:13.11+ b4:7.9+.5+ ees2:maj7 | ees2:maj7 d2:7.5+ | g4:m7 f4 ees2:m7^7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Straight 8ths" 4 = 95
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+		b'8 g'8 a'8 b'8 ~ b'8 g'8 a'8 b'8 |
+	} \alternative {
+		{ c''8 g'8 a'8 c''8 ~ c''8 g'8 a'8 c''8 | }
+		{ r2 r4 r16 d'16 fis'16 g'16 | }
+	}
+
+	\repeat volta 2 {
+		fis''4. d''8 ~ d''4. c''8 |
+		ees''4 c''8 d''8 ~ d''8 r8 r16 d'16 fis'16 g'16 |
+		fis''4. d''8 ~ d''4 ees''16 e''16 dis''16 b'16 |
+		bes'4 ~ bes'8. g'16 ~ g'2 ~ |
+		g'4 g'8\staccato aes'8\staccato bes'4\staccato aes'8 bes'8 ~ |
+		bes'8 g'8 ~ g'8 a'8 ~ a'4 r4 |
+	} \alternative {
+		{ r2 r8 r16 d'16 fis'16 g'16 | }
+		{ \time 2/4 r8 r16 d'16 fis'16 g'16 a'8 | }
+	}
+
+	\time 4/4
+	a'2 r2 |
+	r2 r4 r16 d'16 e'16 fis'16 |
+	a'4. g'8 ~ g'4. fis'8 |
+	g'8 a'8 b'8 cis''8 d''4 ~ d''8 r8 |
+	r2 r4 r16 f'16 g'16 a'16 |
+	c''4. bes'8 ~ bes'4. a'8 |
+	bes'8 c''8 d''8 e''8 f''4 ~ f''8 r8 |
+	r2 r4 r8 c''16 d''16 |
+	ees''8 des''8 c''8 bes'8 ~ bes'8 aes'8 g'8 f'8 |
+	ges'4. des'8 ~ des'4. r8 |
+	r1 |
+	r4 r8 b'8 ~ b'8 c''8 d''8 e''8 |
+	g''4. fis''8 ~ fis''8 e''8 d''8 b'8 |
+	a'4. g'8 ~ g'8 r16 d'16 fis'16 g'16 a'8 |
+	b'2 ~ b'8 c''8 d''8 e''8 |
+	fis''4. d''8 ~ d''4 r4 |
+	r1 |
+
+	\time 4/4
+	r2 r4 r16 d'16 fis'16 g'16 |
+	fis''4. d''8 ~ d''4. c''8 |
+	ees''4 c''8 d''8 ~ d''8 r8 r16 d'16 fis'16 g'16 |
+	fis''4. d''8 ~ d''4 ees''16 e''16 dis''16 b'16 |
+	bes'4 ~ bes'8. g'16 ~ g'2 |
+	r16 g'16 aes'16 bes'16 ~ bes'4\staccato r16 g'16 aes'16 bes'16 ~ bes'4\staccato |
+	bes'4\staccato bes'4\staccato bes'8 g'8 ~ g'8 a'8\fermata |
+}
+{% endif %}

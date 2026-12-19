@@ -1,0 +1,117 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "New Boots"
+style = "Jazz"
+composer = "Frank Gambale"
+piece = "Fast Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c462d5b0-d12e-450e-b218-1cdc177e1547"
+location = "New_Real_3:259-260"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 pages: real_books_archive.gi/newreal3.pdf, PDF pages 269-270, printed pages 259-260.
+	- form as printed: 4-bar Intro, 16-bar A section (repeated), D.C. al Coda (5-bar Coda).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	fis1:sus4/g | e2:sus4/g a2:sus4/g | fis1:sus4/g | b1:7.9+.5+ | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1/e | ees1:7.9+ | d1:maj7 | g1:maj7.5- | \myEndLine
+		e2:sus4/g a2:sus4/g | fis1:sus4/g | cis1:7.9- | fis2:m7 f4:m7 e4:m7 | \myEndLine
+		e2:m7 a2:13.9- | d1:maj7 | s1 | g1:maj7.5- | \myEndLine
+		e2:sus4/g a2:sus4/g | fis1:sus4/g | s1 | bes1/c | \myEndLine
+		bes1/c | s1 | d1/e | a1:13.9- | \myEndLine
+		a1:13.9- | aes1:13 | b1/cis | b1:7.9-.5+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	a1:13.9- | aes1:13 | e1:7.9- | ees1:maj7 | \myEndLine
+	ees1:7.9- | d1:maj7 | g2:maj7.5- cis4:m7.9 fis4:13.9- | cis1/b | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast Swing" 4 = 230
+	\time 4/4
+	\key c \major
+
+	r4 cis''4.\staccato d''8 r4 |
+	r4 e''4.\staccato g''8 r4 |
+	r4 cis''4.\staccato d''8 r4 |
+	b''1 |
+
+	\repeat volta 2 {
+		r8 a'8 cis''8 d''8 r8 d'8 e'8 fis'8 |
+		d''4. d''8 c''4 b'4 ~ |
+		b'1 ~ |
+		b'2. r4 |
+		r4 e''4.\staccato g''8 ~ g''8 a''8 ~ |
+		a''1 |
+		r8 d'8 a'8 b'8 r8 dis''8 r8 e''8 ~ |
+		e''4. d''8 cis''4 b'8 c''8 ~ |
+		c''8 d''8 cis''4 d''4 e''4 ~ |
+		e''1 |
+		r4 r8 cis''8 r8 d''8 r8 e''8 ~ |
+		e''1 |
+		r4 e''4.\staccato g''8 ~ g''8 a''8 ~ |
+		a''2 \tuplet 3/2 { d''4 c''4 b'4 } |
+		d'8 e'8 g'8 a'8 d''8 e''8 fis''8 g''8 |
+		a''4. g''8 e''8 d''8 \tuplet 3/2 { c''4 b'4 a'4 } |
+
+		b''8 a''8 aes''8 a''8 fis''8 g''8 a''8 g''8 |
+		\tuplet 3/2 { f''4 e''4 d''4 } \tuplet 3/2 { bes'4 c''4 d''4 } |
+		c''8 b'8 a'8 g'8 fis'2 |
+		fis'4 g'8 a'8 \tuplet 3/2 { b'4 cis''4 d''4 } |
+		d''8 cis''8 b'8 a'8 fis'2 |
+		r8 r16 e'16 fis'8 g'8 gis'8 a'8 b'8 cis''8 |
+		ees''4 d''4 ees''4 d''4 |
+		\tuplet 3/2 { bes'4 c''4 bes'4 } aes'8 bes'8 des''4 |
+		b'2 b'8 fis'8 gis'8 b'8 |
+		c''2 \tuplet 3/2 { d''4 c''4 b'4 } |
+		\tuplet 3/2 { d'4 e'4 fis'4 } b''2 |
+	}
+
+	r4 r8 e'8 fis'8 g'8 a'8 b'8 |
+	ees''4 d''4 ees''4 d''4 |
+	\tuplet 3/2 { bes'4 c''4 bes'4 } aes'8 g'8 fis'8 d'8 |
+	e'4 f'4 g'4 \tuplet 3/2 { a'8 bes'8 c''8 } |
+	ees''8 des''8 bes'4 ees''4 d''4 |
+	\tuplet 3/2 { e''4 d''4 c''4 } b'8 a'8 g'8 fis'8 |
+	e'8 d'8 cis'8 b8 d'8 e'8 gis'8 b'8 |
+	cis''8 d''8 e''8 fis''8 r8 d'''8 r8 e'''8\fermata |
+}
+{% endif %}

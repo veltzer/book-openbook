@@ -1,0 +1,93 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Me Voy Pa'l Pueblo"
+style = "Jazz"
+composer = "Merceditas Valdes"
+piece = "Bolero-Son"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2bb4c205-de1a-4c75-95c8-188ade0ad4af"
+location = "Latin_Real_Book:331"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 350, printed page 331.
+	- form as printed: Intro (8 bars) - A (8 bars) - B (8 bars) - C (16 bars, repeated).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	c2:m7 f2 | f2:7/c bes2:6 | bes2:maj7 f2 | bes1:6 | \myEndLine
+	c2:m7 f2 | f2:7/c bes2:6 | bes2:maj7 f2 | bes1:6 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	c2:m7 f2 | bes1:6 | c1:7/e | f1:7 | \myEndLine
+	c2:m7 f2 | bes1:6 | c2:m7 f2 | bes1:6 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c2:m7 f2 | f2:7/c bes2:6 | bes2:maj7 f2 | bes1:6 | \myEndLine
+	c2:m7 f2 | f2:7/c bes2:6 | bes2:maj7 f2 | bes1:6 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		c2:m7 f2:7 | c2:m7 f2:7 | bes2:6 bes4:maj7 f4 | bes1:6 | \myEndLine
+		c2:m7 f2:7 | c2:m7 f2:7 | bes2:6 bes4:maj7 f4 | bes1:6 | \myEndLine
+		c2:m7 f2 | f2:7/c bes2:6 | bes2:maj7 f2 | bes1:6 | \myEndLine
+		c2:m7 f2 | f2:7/c bes2:6 | bes2:maj7 f2 | bes1:6 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bolero-Son" 4 = 114
+	\time 4/4
+	\key bes \major
+
+	r8 d'8 f'8 g'8 a'8 bes'8 c''8 d''8 | c''2~ c''8 f'8 g'8 a'8 | g'4. f'8~ f'2 | r8 cis'8 d'8 e'8 fis'8 g'8 a'8 b'8 |
+	r8 d'8 f'8 g'8 a'8 bes'8 c''8 d''8 | c''2 r16 cis'16 d'16 e'16 fis'16 g'16 a'16 b'16 | g'4. f'8~ f'2 | r4 r8 c''8 d''8 c''8 d''8 c''8 |
+
+	c''8 c''8 c''4 c''8 c''8 c''4 | bes'8 bes'8 r8 bes'8 bes'8 bes'8 bes'8 bes'8 | bes'8 a'8 g'8 f'8~ f'4 r4 | r4 r8 c''8 d''8 c''8 d''8 c''8 |
+	c''8 c''8 c''4 c''8 c''8 c''4 | bes'8 bes'8 r8 bes'8 bes'8 bes'8 bes'8 bes'8 | c''8 c''8 c''8 c''8 \tuplet 3/2 { d''4 c''4 bes'4 } | bes'2 r2 |
+
+	r1 | r8 f'8 g'8 a'8 bes'8 c''8 d''4 | g'4. f'8~ f'2 | r8 cis'8 d'8 e'8 fis'8 g'8 a'8 b'8 |
+	r1 | r8 cis'8 d'8 e'8 fis'8 g'8 a'8 b'8 | g'4. f'8~ f'2 | r8 bes'8 bes'4 r2 |
+
+	\repeat volta 2 {
+		r8 c''8 c''8 c''8 c''8 c''8 c''8 c''8 | c''8 c''8 c''8 c''8~ c''8 bes'8 a'8 g'8 | \tuplet 3/2 { d''4 d''4 d''4 } \tuplet 3/2 { d''4 c''4 bes'4 } | g'2 r8 f'8 g'8 a'8 |
+		c''8 c''8 c''8 c''8 c''8 c''8 c''8 c''8 | c''8 c''8 c''8 c''8~ c''8 bes'8 a'8 g'8 | \tuplet 3/2 { d''4 d''4 d''4 } \tuplet 3/2 { d''4 c''4 bes'4 } | g'2 r8 f'8 g'8 a'8 |
+		c''8 c''8 c''8 c''8 c''8 c''8 c''8 c''8 | c''8 c''8 c''8 c''8~ c''8 bes'8 a'8 g'8 | g'4. f'8~ f'2 | r4 r8 c''8 d''8 c''8 d''8 c''8 |
+		c''8 c''8 c''8 c''8 c''8 c''8 c''8 c''8 | c''8 c''8 c''8 c''8~ c''8 bes'8 a'8 g'8 | g'4. f'8~ f'2 | r4 r8 c''8 d''8 c''8 d''8 c''8 |
+	}
+}
+{% endif %}

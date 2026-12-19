@@ -1,0 +1,141 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Palo Pa' Rumba"
+style = "Jazz"
+composer = "Eddie Palmieri"
+piece = "Guaracha"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "56e68979-2b8f-41d0-b007-11519a2edcd6"
+location = "Latin_Real_Book:397"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 416-419, printed pages 397-400.
+	- form as printed: Intro (12 bars) - A (16 bars) - B (20 bars) - C (8 bars) - D (10 bars) - E (8 bars) - F (8 bars, repeated).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		g1:7 | f2 ees2 | g1:7 |
+	} \alternative {
+		{ f1 | ees1:maj7.5- | \myEndLineVolta }
+		{ f2 b2:m7.5- | e1:7.9- | \myEndLine }
+	}
+	bes2:m7 ees2:7.9- | a2:m7.5- d2:7.9-.5- | c1:13.11+ | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g1:m6 | f1:7 | g1:m6 | g1:m6 | \myEndLine
+	f1:7 | ees2:6.9 f2 | g1:m6 | g1:m6 | \myEndLine
+	g1:m6 | f1:7 | g1:m6 | g1:m6 | \myEndLine
+	f1:13 | ees2:6.9 f2 | g1:m6 | d4:m7.5- g4:7.9+.5+ c2:m | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c2:m c2:m7+ | c2:m7/a c2:m6/a | a1:m7.5- | d1:7.9- | \myEndLine
+	c2:m c2:m7+ | c2:m7/ees c2:m6/ees | a1:m7.5- | d1:7 | \myEndLine
+	g1:m7 | c1:7.9+ | f1:maj9 | bes1:13 | \myEndLine
+	ees1:maj9 | a2:m7.5- d2:7.9+ | g1:m6.9 | g1:m6.9 | \myEndLine
+	g1:m6 | f1:7 | g1:m6 | g1:m6 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	s1 | s1 | s1 | s1 | s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		s1 | s1 | s1 | s1 | \myEndLine
+	} \alternative {
+		{ s1 | s1 | s1 | s1 | \myEndLineVolta }
+		{ c2:m7 f2:7 | bes2:m7 ees2:7 | a1:m7.5- | d2:7/a aes2:13.11+ | g1:m6.9 | c1:13.11+ | \myEndLine }
+	}
+	\endPart
+
+	\myMark "E"
+	\startPart
+	d1:7.4 | d1:7.4 | d1:7.4 | d1:7.4 | \myEndLine
+	s1 | s1 | s1 | aes2:13.11+ g2:m6.9 | \myEndLine
+	\endPart
+
+	\myMark "F"
+	\startPart
+	\repeat volta 2 {
+		g2:m c2:m | d1:7 | d1:7.9- | g2:m ees2/d | \myEndLine
+		g2:m c2:m | d1:7 | d1:7.9- | g2:m ees2/d | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Guaracha" 2 = 112
+	\time 2/2
+	\key g \minor
+
+	\repeat volta 2 {
+		r1 | r1 | r1 |
+	} \alternative {
+		{ r1 | r1 | }
+		{ r1 | r1 | }
+	}
+	r1 | r1 | r1 | r1 |
+
+	d''2 d''4 c''4 | bes'2 a'4 g'4 | a'4 g'4~ g'2~ | g'2 a'4. bes'8~ |
+	bes'4 r4 r2 | r4 r8 g'8 a'8 g'8 a'8 g'8~ | g'1~ | g'2 r4 r8 c''8 |
+	d''2 d''4 c''4 | bes'2 a'4 g'4 | a'4 g'4~ g'2~ | g'2 a'4. bes'8~ |
+	bes'2. r4 | r4 r8 g'8 a'8 g'8 a'8 g'8~ | g'1~ | g'2 r2 |
+
+	r4 r8 g'8 g'8 g'8 g'8 a'8 | bes'4 bes'8 bes'8~ bes'8 bes'8 a'8 g'8 | a'4 a'8 a'8~ a'8 g'8 f'8 fis'8 | g'4 g'8 g'8~ g'8 g'8 g'8 g'8 |
+	g'8 g'8 g'8 g'8~ g'8 g'8 g'8 a'8 | bes'4 bes'8 bes'8~ bes'8 bes'8 a'8 g'8 | a'4 a'8 a'8~ a'8 g'8 f'8 g'8 | fis'4 g'4 a'4. bes'8~ |
+	bes'1 | r4 r8 bes'8 bes'8 bes'8 bes'8 c''8~ | c''4. bes'8~ bes'4 a'4 | r4 r8 bes'8 bes'8 bes'8 bes'8 a'8~ |
+	a'4. g'8~ g'4. fis'8~ | fis'4. g'8~ g'4. a'8~ | a'4. g'8~ g'2 | r2 r4 r8 c''8 |
+	d''2 d''4 c''4 | bes'2 a'4 g'4 | a'4 g'4~ g'2~ | g'1 |
+
+	r1 | r1 | r1 | r1 | r1 | r1 | r1 | r1 |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	} \alternative {
+		{ r1 | r1 | r1 | r1 | }
+		{ r1 | r1 | r1 | r1 | r1 | r1 | }
+	}
+
+	r1 | r1 | r1 | r1 |
+	r4 g'8 a'8 bes'8 c''8 d''4~ | d''1 | r4 g'8 a'8 bes'8 c''8 d''4~ | d''2 r2 |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 | r1 | r1 | r1 | r1 |
+	}
+}
+{% endif %}

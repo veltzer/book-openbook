@@ -1,0 +1,87 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Waltz For Ellington"
+style = "Jazz"
+composer = "Unknown"
+piece = "Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f0d901d0-4467-4b4b-b0c4-6f5993347f85"
+location = "Colorado_Cookbook:258"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 261, printed page 258.
+	- form as printed: A(26).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes2.:m7.5- | ees2.:7.9-.5+ | aes2.:maj7 | f2.:7.9-.5+ | \myEndLine
+	bes2.:m7 | ees2.:7 | aes2.:maj7 | f4.:m7 f4.:m7/ees | \myEndLine
+	d2.:m7.5- | des4.:m7 ges4.:7.11+ | c2.:m7 | f2.:7.9-.5+ | \myEndLine
+	bes2.:m7 | ees2.:7 | c2.:m7 | f2.:m7 | \myEndLine
+	des2.:m7 | ges2.:7.11+ | c2.:m7 | b2.:maj7 | \myEndLine
+	e2.:maj7 | a2.:maj7 | aes2.:maj9 | aes2.:maj9 | \myEndLine
+	a2.:m7.5- | d2.:7.9-.5+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz Waltz" 4 = 132
+	\time 3/4
+	\key bes \major
+
+	bes'2 fis'8 gis'8 |
+	a'8 b'8 a'8 gis'8 fis'8 e'8 |
+	g'2 c'4 |
+	des''4 c''4. r8 |
+	g'8 f'8~ f'8 g'8 aes'8 f'8 |
+	g'2 \tuplet 3/2 { aes'8 bes'8 c''8 } |
+	d''4. ees''4. |
+	f''4. g''4. |
+	f'8 ges'8~ ges'8 f'8 g'8 aes'8 |
+	\tuplet 4/3 { bes'4 aes'4 ges'4 f'4 } |
+	ees'2. |
+	ges'2. |
+	ees'2.~ |
+	ees'4 d'4 ees'4 |
+	f'4. g'4. |
+	aes'4. bes'4. |
+	a'2. |
+	ges'4. ees'4. |
+	f'2. |
+	ges'2. |
+	aes'2. |
+	a'2. |
+	b'2.~ |
+	b'2. |
+	r2. |
+	r2. |
+}
+{% endif %}

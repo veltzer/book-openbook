@@ -1,0 +1,120 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Love's Haunts"
+style = "Jazz"
+composer = "Aydin Esen"
+piece = "Medium Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3e73e3a7-39ee-4f69-a1e3-fd3773589a83"
+location = "New_Real_3:223"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 233, printed page 223.
+	- form as printed: 1-bar pickup, 12-bar A section, 12-bar B section, 8-bar C section, 8-bar D (Piano solo).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	gis2.:m11 a4:maj7/cis | s2 g2:maj7/b | s1 | \myEndLine
+	gis2:m11 fis2:m11 | e1:m9 | s1 | \myEndLine
+	gis2.:m11 a4:maj7/cis | s2 g2:maj7/b | s2. e4:m9 | s1 | \myEndLine
+	gis2:m11 fis2:m7 | e2:m9 a2:sus4.9 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	gis2:m7.5- cis2:7.9+.5+ | fis2:m^7 e4:m11 d4:m11 | \myEndLine
+	c1:m13 | s2. gis4:m11 | a2:maj7/cis g2:maj7/b | \myEndLine
+	e2:m7 s2 | gis2:m11 fis2:m7 | c1:m13 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	ges2:6/aes a2:5.9/cis | aes2:sus4/g ges2/g | ees1:m9 | b2:9.11+ f2:7.9+ | \myEndLine
+	e2:maj9 aes4:sus4.7 aes4:m9 | aes2:7/a a2:maj7.11+ | b4:5.9 gis4:m11 b2:5.9/g | \myEndLine
+	gis2:m11 b2:5.9/g | gis4:m11 g4:maj7 dis4:m11 e4:maj9 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	gis2.:m11 a4:maj7/cis | g1:maj7/b | e2:m9 gis2:m11 | fis1:m11 | \myEndLine
+	e1:m11 | s1 | gis2.:m11 a4:maj7/cis | g1:maj7/b | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Ballad" 4 = 52
+	\time 4/4
+	\key c \major
+
+	r1 |
+
+	fis''2. \tuplet 3/2 { r8 fis'8 gis'8 } |
+	b'2 \tuplet 3/2 { a'8 b'8 cis''8 } e''4 ~ |
+	e''2 \tuplet 3/2 { d''8 c''8 b'8 } a'4 |
+	fis''2. \tuplet 3/2 { r8 fis'8 gis'8 } |
+	b'2 \tuplet 3/2 { a'8 b'8 cis''8 } e''4 ~ |
+	e''1 |
+	fis''2. \tuplet 3/2 { r8 fis'8 gis'8 } |
+	b'2 \tuplet 3/2 { a'8 b'8 cis''8 } e''4 ~ |
+	e''2 \tuplet 3/2 { d''8 c''8 b'8 } a'4 |
+	fis''2. \tuplet 3/2 { r8 fis'8 gis'8 } |
+	b'2 \tuplet 3/2 { a'8 b'8 cis''8 } e''4 ~ |
+	e''2. \tuplet 3/2 { r8 gis'8 a'8 } |
+
+	b'2. \tuplet 3/2 { r8 gis'8 a'8 } |
+	cis''2. b'4 |
+	c''1 ~ |
+	c''2 \tuplet 3/2 { r8 fis'8 gis'8 } a'4 |
+	b'2 \tuplet 3/2 { a'8 b'8 cis''8 } e''4 ~ |
+	e''1 |
+	fis''2. \tuplet 3/2 { r8 fis'8 gis'8 } |
+	c''1 ~ |
+	c''2. r8 gis'8 |
+
+	bes'4. aes'8 ges'4 f'4 |
+	ees'4. des'8 c'4 bes4 |
+	ees'1 |
+	\tuplet 3/2 { r8 b'8 a'8 } \tuplet 3/2 { g'8 f'8 e'8 } dis'4. e'8 |
+	gis'4. a'8 b'4. cis''8 |
+	dis''4. e''8 fis''4. gis''8 |
+	fis''1 |
+	fis''1 |
+	e''2. r4 |
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 | r1 |
+}
+{% endif %}

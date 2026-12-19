@@ -1,0 +1,94 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Aparecida"
+style = "Jazz"
+composer = "Ivan Lins, Mauricio Tapajos"
+piece = "Med. Slow Bossa Nova"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1ccd4db5-f7be-454c-a18b-aa001e26f133"
+location = "Latin_Real_Book:57"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 66, printed page 57.
+	- form as printed: Intro(8)-A(12)-B(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	b1:m11 | b1:m11 | b1:m11 | b1:m11 | \myEndLine
+	gis1:m9.5- | c1:m9 | fis1:7.9-.5+ | b1:m11 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	b1:m9 | e2:m9 a:13 | d1:maj9 | cis2:m9 fis:7.9-.5+ | \myEndLine
+	b1:m9 | b2:13 b:7.5+ | e1:13 | a2:13.4 a:13 | \myEndLine
+	d2:13.4 d:13 | cis1:7.9+.5+ | g1:13 | fis2:13 fis:7.5+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	b1:m9 | e2:m9 a:13.9- | d1:maj9 | cis2:m9 fis:7.9-.5+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Slow Bossa Nova" 4 = 120
+	\time 4/4
+	\key d \major
+
+	b'1~ |
+	b'1 |
+	b'1~ |
+	b'1 |
+	b'1 |
+	c''1 |
+	ais'1 |
+	b'1 |
+
+	r4 r8 fis'8 g'8 fis'8 e'8 d'8 |
+	d'2. r4 |
+	r2 r4 r8 d'8 |
+	\tuplet 3/2 { fis'4 e'4 d'4 } \tuplet 3/2 { cis'4 d'4 e'4 } |
+	b2. r4 |
+	r2 r4 r8 b8 |
+	\tuplet 3/2 { d'4 cis'4 b4 } \tuplet 3/2 { a4 b4 cis'4 } |
+	d'2. r8 a8 |
+	\tuplet 3/2 { fis'4 e'4 d'4 } \tuplet 3/2 { cis'4 d'4 e'4 } |
+	b2. r4 |
+	\tuplet 3/2 { g'4 fis'4 e'4 } \tuplet 3/2 { d'4 e'4 fis'4 } |
+	cis'2. r4 |
+
+	b'2. r4 |
+	r8 g'8 a'8 b'8 a'4 g'4 |
+	fis'2. r4 |
+	r8 e'8 fis'8 g'8 fis'4 e'4 |
+}
+{% endif %}

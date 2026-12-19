@@ -1,0 +1,74 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "A Ballad for Doll"
+style = "Jazz"
+composer = "Jackie McLean"
+piece = "Medium Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "13cad00c-71d0-4088-adb1-3e499dbb5fff"
+location = "New_Real_3:38"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody (top voice) and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 48, printed page 38.
+	- form as printed: 16-bar A section.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	cis1:m6.9 | d1:m6.9 | e1:7.9+ | ees1:m9 | \myEndLine
+	ges1:maj7 | b1:13 | e1:maj7 | a1:13 | \myEndLine
+	d1:maj7 | g1:13 | des2:maj7 fis2:sus4.7 | \myEndLine
+	b2:maj7 e2:sus4.9 | a2:maj7 d2:sus4.9 | g1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Ballad" 4 = 57
+	\time 4/4
+	\key c \major
+
+	gis'4 dis''4. cis''8 |
+	d''2 r8 cis''8 d''8 |
+	e''2 r8 dis''8 e''8 |
+	ees''2. r4 |
+
+	ges''2. cis''8 b'8 |
+	cis''4. c''8 b'4 |
+	gis'2 ~ gis'8 r8 |
+	a'2 r8 b'8 c''8 b'8 |
+
+	fis'2 ~ fis'8 r8 |
+	g'2. b'4 |
+	des''2 ~ des''8. cis''16 |
+	dis''4. e''8 cis''4. ais'8 |
+	b'4. cis''8 a'4. fis'8 |
+	g'2.\fermata r4 |
+}
+{% endif %}

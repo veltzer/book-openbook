@@ -1,0 +1,84 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Wrong Together"
+style = "Jazz"
+composer = "Steve Swallow"
+piece = "Walking Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "dbacfffa-e2e8-4f5c-bd8a-84a7b1bdeb57"
+location = "Colorado_Cookbook:272"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 275, printed page 272.
+	- form as printed: A(22)-End(3).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e2:m9 a:7.11+ | g2:m9 c:7.11+ | f2:maj7 bes:7 | a2:m7 d:7 | \myEndLine
+	g2:m9 c:7.11+ | bes2:m9 ees:7.11+ | aes2:maj7 g:7.9-.5+ | c2:m9 f:7.9-.11+ | \myEndLine
+	bes2:maj7 a:7.9-.5+ | d2:m9 g:7.11+ | c2:maj7 f:7.11+ | e2:m9 a:7.11+ | \myEndLine
+	g2:m9 c:7.11+ | f2:maj7 bes:7.11+ | a2:7.13- d:7.9- | g2:m9 c4:sus4 c:7 | f2:maj7 b:7.11+ | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	a2:m7 d:7.9-.11+ | des2:maj7 c:7.9-.5+ | f1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Walking Ballad" 4 = 80
+	\time 4/4
+	\key f \major
+
+	fis'2~ fis'8 \tuplet 3/2 { d'8 e'8 f'8 } |
+	g'4. fis'8~ fis'4 e'4 |
+	a'4. f'8~ f'4 d'4 |
+	c'1 |
+	r4 \tuplet 3/2 { r8 d'8 e'8 } \tuplet 3/2 { fis'4 g'8 a'8 } |
+	\tuplet 3/2 { bes'4 aes'8 g'8 } f'2 |
+	ees''2. c''4 |
+	d''4. c''8~ c''4 bes'4 |
+	a'1 |
+	r4 \tuplet 3/2 { r8 e'8 f'8 } g'4 gis'4 |
+	b'2. aes'4 |
+	fis'2~ fis'8 \tuplet 3/2 { d'8 e'8 f'8 } |
+	g'4. fis'8~ fis'4 e'4 |
+	a'4. f'8~ f'4 d'4 |
+	e'4. d'8~ d'4 c'4 |
+	d'4. f'8~ f'4 a'4 |
+	c'1 |
+
+	a'1 |
+	aes'1 |
+	a'1 |
+}
+{% endif %}

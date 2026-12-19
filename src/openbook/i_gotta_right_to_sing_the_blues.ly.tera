@@ -1,0 +1,129 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I Gotta Right To Sing The Blues"
+style = "Jazz"
+composer = "Harold Arlen, Ted Koehler"
+piece = "Slow & Bluesy"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "480d82e0-e5da-4b33-b3f2-b3b50bb113a2"
+location = "StandardsBook:193-194"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned The Standards Real Book pages: real_books_archive.gi/The Standards Real Book.pdf, PDF pages 194-195, printed pages 193-194.
+	- form as printed: 16-bar Verse (Freely), 16-bar A section, 16-bar B section (repeat around A-B, D.S. al Fine).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	bes1:6 | ees2:7 f2:7 | bes1:6 | d2:m7 g2:m7 | \myEndLine
+	c2:7.9- ces2:13 | bes2:6 g4:7.9-.5+ c8:7.9-.5+ f8:9 | bes1:6 | ees2:7 f2:7 | \myEndLine
+	bes1:6 | d2:m7 g2:m7 | c2:7.9- f2:sus4.9 | bes2:6 f2:sus4.9 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g2:m7 c2:9 | g4:m7 c4:9 c2:m7 | f1:7.5+ | f2:m7 bes2:9 | \myEndLine
+		f2:m7 bes2:9 | d1:m7.5- | g1:7 | g2:m7 c2:9 | \myEndLine
+		g2:m7 c2:9 | c2:m9 f2:13.9 | c2:m9 f2:13.9 | bes2:6 c2:m7 | \myEndLine
+		des2:dim7 bes4:6/d ees4:6 | e4:dim7 bes4:6/f g2:13 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g2:m7 c2:9 | g4:m7 c4:9 c2:m7 | f1:7.5+ | f2:m7 bes2:9 | \myEndLine
+	f2:m7 bes2:9 | d1:m7.5- | g1:7 | g2:m7 c2:9 | \myEndLine
+	g2:m7 c2:9 | aes1:9.11+ | g1:m7 | c1:9 | \myEndLine
+	c2:m7 f2:7.9- | bes1:6 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Slow & Bluesy" 4 = 72
+	\time 4/4
+	\key bes \major
+
+	\partial 4 d''4 |
+	d''2. d''4 |
+	d''2. des''4 |
+	c''2. bes'8 c'8 |
+	d'2. f'4 |
+	f'4. d'8 \tuplet 3/2 { d'4 ees'4 f'4 } |
+	bes'4 g'4 g'4 f'4 |
+	d'1 |
+	r2 r4 d''4 |
+	d''2. d''4 |
+	d''2. des''4 |
+	c''2. bes'8 c'8 |
+	d'2. f'4 |
+	f'4. d'8 \tuplet 3/2 { d'4 ees'4 f'4 } |
+	bes'4 g'4 g'4 f'4 |
+	d'1 |
+	r2 r8 d'8 e'8 g'8 |
+
+	\repeat volta 2 {
+		g'2 e'2 |
+		g'4 e'4 r8 e'8 f'8 g'8 |
+		bes'4 g'4 g'2 |
+		r4 r8 cis'8 d'8 ees'8 f'8 aes'8 ~ |
+		aes'2 f'2 |
+		aes'2 f'4 r8 des'8 |
+		aes'2 f'2 |
+		r4 r8 e'8 f'8 e'8 d'8 c'8 |
+		d'2 c''2 |
+		bes'4 g'4 r4 d'4 |
+		f'2 d''2 |
+		c''4 bes'4 r4 bes'4 |
+		bes'2 bes'2 |
+		des''2 c''2 |
+		bes'2 d''2 |
+		r2 r8 d'8 e'8 g'8 |
+	}
+
+	g'2 e'2 |
+	g'4 e'4 r8 e'8 f'8 g'8 |
+	bes'4 g'4 g'2 |
+	r4 r8 cis'8 d'8 ees'8 f'8 aes'8 ~ |
+	aes'2 f'2 |
+	aes'2 f'4 r8 des'8 |
+	aes'2 f'2 |
+	r4 r8 e'8 f'8 e'8 d'8 c'8 |
+	d'2 c''2 |
+	bes'4 g'4 r4 d'4 |
+	ees'2 c''2 |
+	bes'4. d'8 e'8 f'8 g'8 a'8 |
+	bes'2. a'8 g'8 |
+	f'4. d'8 f'4. bes'8 |
+	bes'1 |
+	r2 r8 d'8 e'8 g'8 |
+}
+{% endif %}

@@ -1,0 +1,76 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Someday My Prince Will Come"
+style = "Jazz"
+composer = "Frank Churchill"
+piece = "Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "23e5231c-0ed6-49a4-817c-8906ced40c26"
+location = "Colorado_Cookbook:211"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 214, printed page 211.
+	- form as printed: A(16 with 1st/2nd endings).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2.:maj7 | b2.:7.11+ | bes2.:maj7 | d2.:7.9+.5+ | \myEndLine
+		g2.:m7 | d2.:7.9+.5+ | g2.:9 | c2.:7 | \myEndLine
+	} \alternative {
+		{ a2.:m7 | aes2.:dim7 | g2.:m7 | c2.:7.9- | \myEndLine
+			a2.:m7 | aes2.:dim7 | g2.:m7 | c2.:7.9- | \myEndLineVoltaNotLast }
+		{ c2.:m7 | f2.:9 | bes2.:maj7 | b2.:dim7 | \myEndLine
+			f2.:6.9/c | g2.:m7/c | c2.:7 | f2.:6.9 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz Waltz" 4 = 160
+	\time 3/4
+	\key f \major
+
+	\repeat volta 2 {
+		c'2. |
+		fis'2 cis'4 |
+		f'2 d'4 |
+		d'2. |
+		d'2. |
+		b'2 fis'4 |
+		a'2 f'4 |
+		g'4 a'4 bes'4 |
+	} \alternative {
+		{ c''2 c''4 | d''2 c''4 | d''2.~ | d''2 a'8 bes'8 | c''2 c''4 | d''2 c''4 | d''2.~ | d''4 r4 r4 | }
+		{ bes'2 bes'4 | g''2 f''4 | fis'4. g'8 a'8 bes'8 | d''2 c''4 | a'2 a'4 | d''2 c''4 | c''2.~ | c''2 r4 | }
+	}
+}
+{% endif %}

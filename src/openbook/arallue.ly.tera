@@ -1,0 +1,104 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Arallue"
+style = "Jazz"
+composer = "Ruben Blades"
+piece = "Guaguanco/Guaracha"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c2244104-eb55-46f5-816d-14992403f567"
+location = "Latin_Real_Book:63"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 72, printed page 63.
+	- form as printed: Intro(16)-A(12)-B(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	c1:m9 | c1:m9 | aes1:maj9 | aes1:maj9 | \myEndLine
+	aes1:maj9 | f1:m11 | f1:m11 | d1:m7.5- | \myEndLine
+	g1:13 | des1:7.11+ | c1:m11 | aes2:maj7.11+ d4:m7.5- g:7.5+ | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	c2:m9 bes:m9 | c2:m9 bes:m9 | bes2:m9 aes:m9 | bes2:m9 aes:m9 | \myEndLine
+	aes2:maj7.11+ ges:7.11+ | aes2:maj7.11+ ges:7.11+ | ges2:7.11+ e:7.11+ | e2:7.11+ d:7.11+ | \myEndLine
+	g1:7 | aes1:7 | g1:7 | g2:7 ges:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:m7 | bes1:7.9- | ees1:maj9 | ees1:maj9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Guaguanco/Guaracha" 2 = 110
+	\time 2/2
+	\key ees \major
+
+	s1 |
+	s1 |
+	r2 r8 g'8 aes'8 bes'8 |
+	c''4 d''4 ees''4 f''4 |
+	g''1~ |
+	g''2. r4 |
+	ees''1~ |
+	ees''2. r4 |
+	ees''1~ |
+	ees''2. r4 |
+	c''1~ |
+	c''2. r4 |
+	b'1~ |
+	b'2. r4 |
+	c''1~ |
+	c''2. r8 c''8 |
+
+	g'4 f'4 ees'4 d'4 |
+	c'2. r8 c''8 |
+	g'4 f'4 ees'4 d'4 |
+	c'2. r8 bes'8 |
+	f'4 ees'4 des'4 c'4 |
+	bes2. r8 bes'8 |
+	f'4 ees'4 des'4 c'4 |
+	bes2. r4 |
+	r8 g'8 aes'8 bes'8 c''4 b'4 |
+	d''4 c''4 b'4 a'4 |
+	g'2. r4 |
+	r8 g'8 aes'8 bes'8 c''4 des''4 |
+
+	c''2. r4 |
+	r4 bes'4 a'4 aes'4 |
+	g'1~ |
+	g'2 r2 |
+}
+{% endif %}

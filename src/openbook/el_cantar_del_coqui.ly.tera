@@ -1,0 +1,117 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "El Cantar Del Coqui"
+style = "Jazz"
+composer = "Juancito Torres"
+piece = "Bomba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d34a866b-f0e8-4707-bff1-b297d54beef7"
+location = "Latin_Real_Book:193"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 212, printed page 193.
+	- form as printed: Intro(12)-A(12)-B(8)-C(6).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	e1:m6.9 | e1:m6.9 | e1:m6.9 | e1:m6.9 | \myEndLine
+	b1:13 | b1:13 | b1:13 | b1:13 | \myEndLine
+	e1:m6.9 | e1:m6.9 | e1:m6.9 | e1:m6.9 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g1:13 | g1:13 | g1:13 | f1:13 | \myEndLine
+	f1:13 | f1:13 | c1:13 | c1:13 | \myEndLine
+	c1:13 | e1:m5.9 | e1:m5.9 | e1:m5.9 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	e1:m6.9 | e1:m6.9 | e1:m6.9 | e1:m6.9 | \myEndLine
+	e1:m6.9 | e1:m6.9 | e1:m6.9 | d1:m6.9 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d1:m6.9 | d1:m6.9 | d1:m6.9 | d1:m6.9 | \myEndLine
+	d1:m6.9 | d1:m6.9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bomba" 2 = 118
+	\time 2/2
+	\key g \major
+
+	b'1~ |
+	b'1~ |
+	b'1 |
+	r2 r4 b'4 |
+	a'1~ |
+	a'1~ |
+	a'1 |
+	r2 r4 a'4 |
+	g'1~ |
+	g'1 |
+	r2 \tuplet 3/2 { d''4 c''4 b'4 } |
+	b'2. r4 |
+
+	d''2. r4 |
+	r2 \tuplet 3/2 { d''4 c''4 b'4 } |
+	c''2. r4 |
+	r2 \tuplet 3/2 { c''4 b'4 a'4 } |
+	b'2. r4 |
+	r2 \tuplet 3/2 { b'4 a'4 g'4 } |
+	a'2. r4 |
+	r1 |
+	r2 r4 r8 g'8 |
+	fis'4 g'4 a'4 g'4 |
+	e'1 |
+	r2 r4 r8 e'8 |
+
+	g'4 fis'4 e'4 fis'4 |
+	g'2. r4 |
+	r8 g'8 a'8 b'8 a'4 g'4 |
+	fis'2. r4 |
+	r8 fis'8 g'8 a'8 g'4 fis'4 |
+	e'2. r4 |
+	r8 e'8 fis'8 g'8 fis'4 e'4 |
+	d'2. r4 |
+
+	f'4 e'4 d'4 e'4 |
+	f'2. r4 |
+	r8 f'8 g'8 a'8 g'4 f'4 |
+	e'2. r4 |
+	r8 e'8 f'8 g'8 f'4 e'4 |
+	d'2. r4 |
+}
+{% endif %}

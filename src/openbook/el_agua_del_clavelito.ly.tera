@@ -1,0 +1,116 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "El Agua Del Clavelito"
+style = "Jazz"
+composer = "Miguel Angel Pozo"
+piece = "Descarga (Charanga style)"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a6c9cded-98f4-434a-9c3b-d867865709a2"
+location = "Latin_Real_Book:191"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned The Latin Real Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 210, printed page 191.
+	- form as printed: 12-bar A section (Rubato + Piano solo), 8-bar B section (Montuno), 8-bar C (Flute solo), 4-bar D (Coro).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:m6 | s1 | bes1:m6 | s1 | \myEndLine
+	f1:m6 | s1 | bes1:m6 | c1:7 | \myEndLine
+	f1:m6 | f1:m6 | f2 bes2:6 | c2 bes2:6 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f2 bes2:6 | c2 bes2:6 | f2 bes2:6 | c2 bes2:6 | \myEndLine
+		f2 bes2:6 | c2 bes2:6 | f2 bes2:6 | c2 bes2:6 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		f2 bes2:6 | c2 bes2:6 | f2 bes2:6 | c2 bes2:6 | \myEndLine
+		f2 bes2:6 | c2 bes2:6 | f2 bes2:6 | c2 bes2:6 | \myEndLine
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		f2 bes2:6 | c2 bes2:6 | f2 bes2:6 | c2 bes2:6 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Descarga" 4 = 172
+	\time 4/4
+	\key f \minor
+
+	r1\fermata |
+	r8 aes'8 aes'8 aes'8 bes'8 aes'8 f'4 ~ |
+	f'2.\fermata r4 |
+	r8 bes'8 bes'8 bes'8 c''8 bes'8 g'4 ~ |
+	g'2.\fermata r8 aes'8 |
+	aes'8 g'8 f'8 g'8 aes'8 g'8 f'4 ~ |
+	f'2.\fermata r4 |
+	r8 g'8 g'8 g'8 aes'8 g'8 e'4 ~ |
+	e'2.\fermata r4 |
+
+	\key f \major
+	r1 | r1 | r1 |
+
+	\repeat volta 2 {
+		r8 a'8 g'8 f'8 d'8 f'8 g'8 a'8 ~ |
+		a'4 r4 r2 |
+		r8 a'8 g'8 f'8 d'8 f'8 g'8 a'8 ~ |
+		a'4 r4 r2 |
+		r8 a'8 g'8 f'8 d'8 f'8 g'8 a'8 ~ |
+		a'4 r4 r2 |
+		r8 a'8 g'8 f'8 d'8 f'8 g'8 a'8 ~ |
+		a'4 r4 r2 |
+	}
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+	}
+
+	\repeat volta 2 {
+		r8 a'8 g'8 f'8 d'8 f'8 g'8 a'8 ~ |
+		a'4 r4 r2 |
+		r8 a'8 g'8 f'8 d'8 f'8 g'8 a'8 ~ |
+		a'4 r4 r2 |
+	}
+}
+{% endif %}

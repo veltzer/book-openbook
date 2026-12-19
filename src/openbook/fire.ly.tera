@@ -1,0 +1,121 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Fire"
+style = "Jazz"
+composer = "Joe Henderson"
+piece = "Med. Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cc40c926-2ad3-4a9e-b8f9-e52471e64a75"
+location = "New_Real_1:97"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 page: real_books_archive.gi/newreal1.pdf, PDF page 112, printed page 97.
+	- form as printed: 2-bar bass vamp Intro, 24-bar A section, B (2-bar Em11 solo vamp) and C (2-bar Am6/9 solo vamp), D.S. al Coda (2-bar Em11 Coda).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	a1:m6.9 | s1 | s1 | s1 | \myEndLine
+	a1:m6.9 | s1 | s1 | s1 | \myEndLine
+	a1:m6.9 | s1 | s1 | s1 | \myEndLine
+	a1:m6.9 | s1 | s1 | s1 | \myEndLine
+	a1:m6.9 | s1 | s1 | s1 | \myEndLine
+	a1:m6.9 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	e1:m11 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a1:m6.9 | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	e1:m11 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Latin" 2 = 110
+	\time 2/2
+	\key g \major
+
+	r1 |
+	r1 |
+
+	r8 b'8 a'8 b'8 ~ b'4\staccato r4 |
+	r8 a'8 b'8 c''8 ~ c''2 ~ |
+	c''8 b'8 a'8 b'8 ~ b'8 a'8 r4 |
+	r1 |
+
+	r4 r8 b'8 ~ b'8 e''8 d''8 b'8 |
+	c''8 b'8 a'4 ~ a'4 b'8 c''8 ~ |
+	c''8 b'8 ~ b'2. ~ |
+	b'2 ~ b'8 a'8 r4 |
+
+	r1 |
+	r1 |
+	r2 r8 d''8 e''8 d''8 |
+	c''2 ~ c''8 e''8 ~ e''4 ~ |
+
+	e''2 ~ e''8 r8 r4 |
+	r8 b'8 a'8 b'8 ~ b'8 d''8 c''8 b'8 ~ |
+	b'8 a'8 ~ a'4 r2 |
+	r8 d''8 c''8 b'8 a'8 g'8 r4 |
+
+	r1 |
+	r8 b'8 a'8 b'8 ~ b'8 d''8 c''8 b'8 ~ |
+	b'8 a'8 b'8 c''8 ~ c''8 b'8 r4 |
+	r1 |
+
+	r8 b'8 a'8 b'8 ~ b'8 d''8 c''8 b'8 ~ |
+	b'8 a'8 b'8 c''8 ~ c''8 b'8 r4 |
+	r1 |
+	r1 |
+
+	r1 |
+	r1 |
+
+	r1 |
+	r1 |
+
+	r1 |
+	r1 |
+}
+{% endif %}

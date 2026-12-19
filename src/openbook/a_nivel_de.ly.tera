@@ -1,0 +1,104 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "A Nivel De"
+style = "Jazz"
+composer = "Joao Bosco"
+piece = "Funky Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "830fe193-0007-499e-b1cd-5b2a1b620122"
+location = "Latin_Real_Book:15"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 24, printed page 15.
+	- form as printed: Intro(1)-A(16 with 1st/2nd endings)-B(8).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	c1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1:maj9/b | g1:maj9/b | c1:maj7 | c1:maj7 | \myEndLine
+		b1:m7.4 | e2:13.9- a:m9 | a2:m9 a:m11 | e2:m6 c:m6 | \myEndLine
+		e2:9.4 e:9 | cis2:7.9+.5+ c:maj7 | c1:maj7 | f1:9 | \myEndLine
+		a1:m9 | g2:maj7/b c:maj7 | \myEndLine
+	} \alternative {
+		{ c1:maj7 | g1:maj9/b | \myEndLineVoltaNotLast }
+		{ c1:maj7 | f1:9 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a1:m9 | g2:maj7/b c:maj7 | f1:9 | a1:m9 | \myEndLine
+	a1:m9 | g2:maj7/b c:m6 | c1:m6 | b1:13 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Funky Samba" 2 = 96
+	\time 2/2
+	\key g \major
+
+	r2 r8 b'8 d''8 e''8 |
+
+	\repeat volta 2 {
+		d''2. r4 |
+		r8 b'8 d''8 e''8 d''8 c''8 b'8 a'8 |
+		g'2. r4 |
+		r8 g'8 a'8 b'8 c''8 b'8 a'8 g'8 |
+		fis'2. r4 |
+		r8 gis'8 a'8 b'8 c''8 b'8 a'8 g'8 |
+		a'2. r4 |
+		r8 g'8 a'8 b'8 c''8 b'8 a'8 g'8 |
+		fis'2. r4 |
+		r8 e'8 fis'8 g'8 a'8 g'8 fis'8 e'8 |
+		g'1~ |
+		g'1 |
+		a'1 |
+		b'1 |
+	} \alternative {
+		{ c''4. b'8 a'8 g'8 fis'8 g'8 | d''2. r4 | }
+		{ c''4. b'8 a'8 g'8 fis'8 g'8 | a'1 | }
+	}
+
+	b'2. r4 |
+	d''2 c''2 |
+	r8 a'8 b'8 c''8 d''8 c''8 b'8 a'8 |
+	b'1 |
+	b'2. r4 |
+	d''2 c''2 |
+	r8 c''8 d''8 ees''8 d''8 c''8 bes'8 a'8 |
+	b'1 |
+}
+{% endif %}

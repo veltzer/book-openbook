@@ -1,0 +1,91 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "How Sweet It Is (To Be Loved By You)"
+style = "Jazz"
+composer = "Eddie Holland, Lamont Dozier, Brian Holland"
+piece = "Medium Shuffle"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f16ab2e3-7425-488f-bc9d-df9a0565c128"
+location = "New_Real_3:147"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 157, printed page 147.
+	- form as printed: 9-bar Intro, 16-bar A section (repeated).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | f1:6 | c4/g f4/g c4/g f4/g | c1 | s2. c4:7 | \myEndLine
+	f1:6 | c4/g f4/g c4/g f4/g | c1 | s2. g4:sus4.9 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1 | a1:m | g1 | f1 | \myEndLine
+		c1 | a1:m | g1 | f1 | \myEndLine
+		c1 | f1 | c1 | f1 | \myEndLine
+		c1 | f1 | c1 | f1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Shuffle" 4 = 112
+	\time 4/4
+	\key c \major
+
+	r1 |
+	r4 a'8 a'8 a'8 c''8 ~ c''4 |
+	g'8 e'8 g'8 e'8 g'8 e'8 |
+	r1 |
+	r4 a'8 a'8 a'8 c''8 ~ c''4 |
+	g'8 e'8 g'8 e'8 g'8 e'8 |
+	r1 |
+
+	\repeat volta 2 {
+		r8 e''8 \tuplet 3/2 { d''4 c''4 a'4 } c''8 a'8 |
+		g'8 a'8 ~ a'4 r8 e''8 ees''8 d''8 |
+		c''4 r2 r8 a'8 |
+		e''8 d''8 \tuplet 3/2 { c''4 a'4 c''4 } a'4 |
+		g'8 a'8 ~ a'4 \tuplet 3/2 { r8 e''8 d''8 } c''8 a'8 |
+		c''8 a'8 ~ a'4 r8 e''8 d''8 c''8 |
+		g'8 a'8 ~ a'4 r2 |
+		r8 \tuplet 3/2 { r8 g'8 g'8 } g'8 a'8 c''8 a'8 ~ |
+		a'4 r8 \tuplet 3/2 { r8 e''8 d''8 } \tuplet 3/2 { c''4 a'4 c''4 } |
+		\tuplet 3/2 { r8 a'8 g'8 } a'8 c''8 ~ c''4 ~ c''8 a'8 |
+		g'8 a'8 ~ a'4 r8 g'8 a'8 c''8 |
+		a'8 g'8 ~ g'4 \tuplet 3/2 { r4 a'4 c''4 } |
+		d''8 c''4. r8 g'8 a'8 c''8 |
+		a'8 g'8 ~ g'4 r2 |
+	}
+}
+{% endif %}

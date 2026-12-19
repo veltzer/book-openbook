@@ -1,0 +1,123 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Love Came On Stealthy Fingers"
+style = "Jazz"
+composer = "Bob Dorough"
+piece = "Slow Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "01fcfa27-74f8-4c30-a777-f62cbd5a05e7"
+location = "New_Real_1:193-194"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 pages: real_books_archive.gi/newreal1.pdf, PDF pages 208-209, printed pages 193-194.
+	- form as printed: 4-bar Intro, 16-bar A section, 16-bar B section (repeat around A-B).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\partial 8 s8 |
+	c1:7 | s1 | s1 | s2. c4:13.11+.9- | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2:maj7 a2:m7.5- | a2:m7.5- d2:7.9- | g1:m7 | c1:13.9- | \myEndLine
+		f2:maj7 a2:m7.5- | a2:m7.5- d2:7.9- | g2:maj7 a4:m9 d4:13 | g2:maj7 b2:m7 | \myEndLine
+		bes2:m9 ees2:7.9-.5+ | aes1:maj7 | aes2:m9 des2:7.9-.5+ | ges1:maj9 | \myEndLine
+		fis2:m9 b2:7.9-.5+ | e2:maj7 cis2:m7 | bes2:m7.11 ees2:7.5+ | aes2:maj7 g4:m7 c4:13.9- | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f2:maj7 a2:m7.5- | a2:m7.5- d2:7.9- | g1:m7 | c1:13.9- | \myEndLine
+	f2:maj7 a2:m7.5- | a2:m7.5- d2:7.9- | g2:maj7 gis2:m7 | g4:m7 c4:7 d4:m d4:m7/c | \myEndLine
+	b2:m7.5-.11 e2:7.9-.5+ | a2:m7.5-.11 d2:7.9-.5+ | g1:m7.11 | bes2:m7 ees2:7.11+.9- | \myEndLine
+	f2:maj7 a2:m7.5- | a2:m7.5- d2:7.9- | g2:m7 des4:7.5- c4:13 | f2 c2:13 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Slow Ballad" 4 = 72
+	\time 4/4
+	\key f \major
+
+	\partial 8 c''8 |
+
+	r1 |
+	r1 |
+	r1 |
+	r2 r4 r8 c''8 |
+
+	\repeat volta 2 {
+		c'2 ~ c'8 d'8 e'8 f'8 |
+		g'4 a'8 c''8 ~ c''4 a'4 |
+		d'2 ~ d'8 e'8 f'8 g'8 |
+		a'2. r8 c'8 |
+
+		c'2 ~ c'8 d'8 e'8 f'8 |
+		g'4 a'8 c''8 ~ c''4 d''8 d''8 |
+		d''4 b'4 c''4 a'4 |
+		fis'2. b'4 |
+
+		bes'8 aes'8 ges'8 f'8 ~ f'8 e'8 dis'8 e'8 |
+		g'8 aes'8 ~ aes'4 ~ aes'4. aes'8 |
+		aes'8 ges'8 f'8 ees'8 ~ ees'8 d'8 ees'8 f'8 |
+		ges'2. r8 fis'8 |
+
+		fis'8 e'8 d'8 cis'8 ~ cis'8 b8 cis'8 dis'8 |
+		e'8 fis'8 ~ fis'4 ~ fis'4 gis'8 ais'8 |
+		b'8 aes'8 ~ aes'2 ~ aes'8 g'8 |
+		c'4. d'8 e'4. c''8 |
+	}
+
+	c'2 ~ c'8 d'8 e'8 f'8 |
+	g'4 a'8 c''8 ~ c''4 a'4 |
+	d'2 ~ d'8 e'8 f'8 g'8 |
+	a'2. r8 c'8 |
+
+	c'2 ~ c'8 d'8 e'8 f'8 |
+	g'4 a'8 c''8 ~ c''4 d''8 d''8 |
+	d''4 b'4 b'4 a'4 |
+	g'2. \tuplet 3/2 { d'8 e'8 f'8 } |
+
+	b'4 a'8 g'8 a'8 fis'8 e'8 d'8 |
+	a'4 g'8 f'8 g'8 e'8 d'8 c'8 |
+	g'4 f'8 ees'8 f'8 d'8 c'8 d'8 |
+	f'2. r8 c''8 |
+
+	c'2 ~ c'8 d'8 e'8 f'8 |
+	g'4 a'8 c''8 ~ c''4 a'4 |
+	d''2 c''4. bes'8 |
+	a'2. r4 |
+}
+{% endif %}

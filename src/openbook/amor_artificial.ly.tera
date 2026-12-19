@@ -1,0 +1,81 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Amor Artificial"
+style = "Jazz"
+composer = "C. Curet Alonso"
+piece = "Guaracha"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "631a00f1-747a-4049-8c99-57be8f05f100"
+location = "Latin_Real_Book:43"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 52, printed page 43.
+	- form as printed: Intro(8)-A(10).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	g2:m9 aes:maj7/g | d2/g c:m9/g | g2:m9 aes:maj7/g | g2:maj9 c:m9/g | \myEndLine
+	g2:m7 aes:maj7/g | g2:maj9 c:m7/g | g1:m9.7+ | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g1:m9 | aes1:maj7/g | d1/g | g1:m6 | \myEndLine
+	bes4:13 e:7.9-.5+ ees2:maj9 | a2:m7.5- d:7.9+ | g1:m6 | ees2:9.4 ees:7 | a2:m7.5- d:7 | g1:m6 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Guaracha" 4 = 186
+	\time 4/4
+	\key bes \major
+
+	d''2 ees''2 |
+	fis''2 g''2 |
+	d''2 ees''2 |
+	fis''2 g''2 |
+	d''2 ees''2 |
+	fis''2 g''2 |
+	a''2 r2 |
+	r2 r4 r8 d'8 |
+
+	g'4 a'4 bes'4 c''4 |
+	d''4. c''8 bes'4 a'4 |
+	fis'2 r2 |
+	r4 d''4 ees''4 d''4 |
+	f''2 ees''4 d''4 |
+	c''4 bes'4 a'4 g'4 |
+	g'2 r2 |
+	r8 g'8 a'8 bes'8 c''4 bes'4 |
+	a'4 g'4 fis'4 a'4 |
+	g'1 |
+}
+{% endif %}

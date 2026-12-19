@@ -1,0 +1,136 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Land Of Make Believe"
+style = "Jazz"
+composer = "Chuck Mangione"
+piece = "Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "55fc1d66-9c89-4bca-a8ea-c0004af438b4"
+location = "Colorado_Cookbook:121"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 124, printed page 121.
+	- form as printed: Intro(1)-A(16 with 1st/2nd endings)-B(16)-C(16).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:maj7 | c1:m7/bes | c1:m7/bes | c1:m7/bes | \myEndLine
+		c1:m7/bes | bes1:maj7 | bes1:maj7 | bes1:maj7 | \myEndLine
+		c1:m7/bes | c1:m7/bes | c1:m7/bes | c1:m7/bes | \myEndLine
+		bes1:maj7 | bes1:maj7 | bes1:maj7 | \myEndLine
+	} \alternative {
+		{ bes1:maj7 | \myEndLineVoltaNotLast }
+		{ bes1:maj7 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1:maj7 | ees1:maj7 | ees1:maj7 | ees1:maj7 | \myEndLine
+	d1:m7 | d1:m7 | d1:m7 | d1:m7 | \myEndLine
+	des1:maj7 | des1:maj7 | des1:maj7 | des1:maj7 | \myEndLine
+	c1:m7 | c1:m7 | c1:m7 | c1:m7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes1:maj7 | c1:m7/bes | c1:m7/bes | c1:m7/bes | \myEndLine
+	c1:m7/bes | bes1:maj7 | bes1:maj7 | bes1:maj7 | \myEndLine
+	c1:m7/bes | c1:m7/bes | c1:m7/bes | c1:m7/bes | \myEndLine
+	bes1:maj7 | bes1:maj7 | bes1:maj7 | bes1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba" 2 = 110
+	\time 2/2
+	\key bes \major
+
+	r2 d'4 f'4 |
+
+	bes'4 a'4 bes'8 a'8 r8 f'8~ |
+	f'1~ |
+	f'1~ |
+	f'2 d'4 f'4 |
+	bes'4 a'4 bes'8 a'8 r8 d'8~ |
+	d'1~ |
+	d'1~ |
+	d'2. a'4 |
+	bes'4 a'4 bes'8 a'8 r8 d'8~ |
+	d'1~ |
+	d'1 |
+	d'2. e'4 |
+	f'1~ |
+	f'1~ |
+	f'1 |
+	d'4 f'4 bes'4 a'4 |
+	f'1 |
+
+	d''1~ |
+	d''1~ |
+	d''2 c''2 |
+	d'2 e'2 |
+	c''1~ |
+	c''1~ |
+	c''2 bes'4. g'8~ |
+	\tuplet 3/2 { g'2 a'2 c''2 } |
+	d''1~ |
+	d''1~ |
+	d''2 c''2 |
+	d'2. a'8 bes'8~ |
+	bes'1~ |
+	bes'1~ |
+	bes'2 d'4 f'4 |
+
+	bes'4 a'4 bes'8 a'8 r8 f'8~ |
+	f'1~ |
+	f'1~ |
+	f'2 d'4 f'4 |
+	bes'4 a'4 bes'8 a'8 r8 d'8~ |
+	d'1~ |
+	d'1~ |
+	d'2. a'4 |
+	bes'4 a'4 bes'8 a'8 r8 d'8~ |
+	d'1~ |
+	d'1 |
+	d'2. e'4 |
+	f'1~ |
+	f'1~ |
+	f'1~ |
+	f'1 |
+}
+{% endif %}

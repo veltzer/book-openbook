@@ -1,0 +1,125 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "In The Midnight Hour"
+style = "Jazz"
+composer = "Steve Cropper, Wilson Pickett"
+piece = "Medium Motown Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "16b4ea86-8472-4dda-aae1-96ead646dcba"
+location = "StandardsBook:239-240"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned The Standards Real Book pages: real_books_archive.gi/The Standards Real Book.pdf, PDF pages 235-236, printed pages 239-240.
+	- form as printed: 4-bar Intro, 12-bar A section (with 1st/2nd endings), 8-bar B section, 8-bar C section + 4-bar vamp & fade.
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	d2 b2 | a2 g2 | e2 a2 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		e2 a2 | e2 a2 | e2 a2 | e2 a2 | \myEndLine
+		e2 a2 | e2 a2 | e2 a2 | e2 a2 | \myEndLine
+		b1 | a1 | \myEndLine
+	} \alternative {
+		{ b1 | a1 | e2 a2 | e2 a2 | e2 a2 | d2 b2 | \myEndLineVoltaNotLast }
+		{ b1 | a1 | e2 a2 | e2 a2 | e2 a2 | d2 b2 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	e2 a2 | e2 a2 | e2 d2 | b1 | \myEndLine
+	e2 a2 | e2 a2 | e2 a2 | b1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	e2 a2 | e2 a2 | e2 a2 | e2 a2 | \myEndLine
+	e2 a2 | e2 a2 | e2 a2 | e2 a2 | \myEndLine
+	\repeat volta 2 {
+		e2 a2 | e2 a2 | e2 a2 | e2 a2 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Motown Rock" 2 = 112
+	\time 2/2
+	\key e \major
+
+	r1 | r1 | r1 | r2 r8 gis'8 a'8 b'8 |
+
+	\repeat volta 2 {
+		r4 e'8 gis'8 a'8 gis'8 ~ gis'8 fis'8 ~ |
+		fis'8 e'16 e'16 ~ e'4 r8 e'8 gis'8 a'8 |
+		b'4 b'8 b'8 \tuplet 3/2 { b'4 a'4 gis'4 } |
+		r8 e'8 ~ e'4 r8 gis'8 a'8 b'8 |
+		b'4 b'8 b'8 ~ b'4 b'8 b'8 ~ |
+		b'8 a'8 gis'8 fis'8 ~ fis'4 r8 e'8 |
+		gis'4 gis'8 gis'8 ~ gis'8 e'8 ~ e'4 |
+		r4 r8 e'8 gis'8 a'8 b'8 b'8 ~ |
+		b'4. a'8 ~ a'4. a'8 ~ |
+		a'16 gis'16 ~ gis'4. r4 r8 gis'8 |
+	} \alternative {
+		{ a'4 a'8 a'8 ~ a'8 a'8 b'8 cis''8 | b'8 a'8 b'8 a'8 b'8 a'8 gis'8 e'8 ~ | e'4 r8 e'8 gis'8 ~ gis'4 r8 | r8 e'8 gis'8 e'8 gis'8 a'4. | r1 | r2 r8 gis'8 a'8 b'8 | }
+		{ a'4 a'8 a'8 ~ a'8 a'8 b'8 cis''8 | b'8 a'8 b'8 a'8 b'8 a'8 gis'8 e'8 ~ | e'4 r4 r8 gis'8 a'8 b'8 | r8 e'8 gis'8 e'8 gis'8 a'4. | r1 | r1 | }
+	}
+
+	b'2 a'4 a'8 a'8 ~ |
+	a'2 r4 r8 b'8 |
+	b'4 a'8 gis'8 ~ gis'4 r8 fis'8 |
+	b'2 r4 r8 b'8 |
+	b'2 a'4 a'8 a'8 ~ |
+	a'2 r4 \tuplet 3/2 { r8 fis'8 gis'8 } |
+	e'1 |
+	r2 r8 gis'8 a'8 b'8 |
+
+	\tuplet 3/2 { b'4 a'4 gis'4 } a'8 gis'8 fis'8 e'8 |
+	r4 r8 e'8 gis'8 a'8 b'8 b'8 ~ |
+	b'4. a'8 r8 a'8 a'8 a'8 ~ |
+	a'8 gis'8 ~ gis'4 r8 e'8 gis'8 a'8 |
+	b'4 a'8 gis'8 ~ gis'8 e'8 ~ e'4 |
+	r4 r8 e'8 gis'8 a'8 b'8 b'8 ~ |
+	b'4 r8 e'8 gis'8 a'8 b'8 b'8 ~ |
+	b'8 a'8 b'8 a'8 gis'8 e'8 r4 |
+
+	\repeat volta 2 {
+		r4 r8 e'8 gis'8 a'8 b'8 b'8 ~ |
+		b'8 a'8 b'8 a'8 gis'8 e'8 r4 |
+		r1 |
+		r4 r8 e'8 gis'8 a'8 b'8 b'8 ~ |
+	}
+}
+{% endif %}

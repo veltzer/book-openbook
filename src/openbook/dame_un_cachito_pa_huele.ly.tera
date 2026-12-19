@@ -1,0 +1,109 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Dame Un Cachito Pa' Huele"
+style = "Jazz"
+composer = "Arsenio Rodriguez"
+piece = "Son-Montuno"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ce814152-b55a-45d4-9877-48e3e29619d8"
+location = "Latin_Real_Book:155"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 164, printed page 155.
+	- form as printed: Intro(4)-A(8)-B(8)-C(4)-D(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	c2 g | c2 d | c2 g | c2 d | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	c2 g | c2 d | c2 g | c2 d | \myEndLine
+	c2 g | c2 d | c2 g | c2 d | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c2 g | c2 d | c2 g | c2 d | \myEndLine
+	c2 g | c2 d | c2 g | c2 d | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c2 g | c2 d | c2 g | c2 d | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	c2 g:6 | d1:7 | g2 c | d4/a d2. | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Son-Montuno" 2 = 134
+	\time 2/2
+	\key g \major
+
+	g''4 e''4 d''4 b'4 |
+	c''4 e''4 d''4 a'4 |
+	g''4 e''4 d''4 b'4 |
+	c''4 e''4 d''4 r8 b'8 |
+
+	c''4 b'4 a'4 g'4 |
+	a'4 g'4 fis'4 r8 b'8 |
+	c''4 b'4 a'4 g'4 |
+	a'4 g'4 fis'4 r4 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+
+	c''4 b'4 a'4 g'4 |
+	a'4 g'4 fis'4 r8 b'8 |
+	c''4 b'4 a'4 g'4 |
+	a'4 g'4 fis'4 r4 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+
+	s1 |
+	r2 r8 d''8 d''8 d''8 |
+	g''4 e''4 d''4 b'4 |
+	d''2 r2 |
+}
+{% endif %}

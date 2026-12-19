@@ -1,0 +1,99 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Miss Premise"
+style = "Jazz"
+composer = "Bob Gillis"
+piece = "In One"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b02e6e51-7984-45f6-973d-2a44dc06aedb"
+location = "Colorado_Cookbook:135"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 138, printed page 135.
+	- form as printed: A(16)-B(16).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees2.:maj7.11+ | ges2.:maj7.11+.5+ | f2.:m11 | cis4.:m7 fis4.:7 | \myEndLine
+	a2.:7.11+ | fis4.:7 g4.:dim7 | aes2.:m7 | aes2.:m7/bes | \myEndLine
+	b2.:m7 | bes2.:7.9+.9- | f4.:m7 f4.:m7/ees | d4.:m11 des4.:7 | \myEndLine
+	c4.:m7 c4.:m7/bes | a4.:m7.5- d4.:7/fis | f4.:m7 f4.:m7/ees | des2.:13.11+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees2.:maj7.11+ | ges2.:maj7.11+.5+ | f2.:m11 | cis4.:m7 fis4.:7 | \myEndLine
+	a2.:7.11+ | fis4.:7 g4.:dim7 | aes2.:m7 | a4.:m7 d4.:7 | \myEndLine
+	g2.:maj7.11+ | ees2.:7.9+.9- | d2.:maj7.11+ | bes2.:7.9+.9- | \myEndLine
+	f4.:m7 g4.:m7 | aes4.:maj7 des4.:maj7.11+ | e2.:maj7.11+ | e2.:maj7.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "In One" 4 = 180
+	\time 3/4
+	\key c \major
+
+	\tuplet 4/3 { g'4 aes'4 bes'4 c''4 } |
+	f''2 d''4 |
+	ees''2. |
+	\tuplet 4/3 { e''4 dis''4 cis''4 dis''4 } |
+	fis'2. |
+	\tuplet 4/3 { fis'4 gis'4 a'4 b'4 } |
+	bes'2.~ |
+	bes'2. |
+	\tuplet 4/3 { fis'4 gis'4 a'4 b'4 } |
+	ees''2 d''4 |
+	ees''4. aes'4. |
+	a'2 bes'4 |
+	g'4. aes'4. |
+	c''2. |
+	ees''2.~ |
+	ees''2. |
+
+	\tuplet 4/3 { g'4 aes'4 bes'4 c''4 } |
+	f''2 d''4 |
+	ees''2. |
+	\tuplet 4/3 { e''4 dis''4 cis''4 dis''4 } |
+	fis''2. |
+	r8 fis'8 gis'8 a'8 b'8 cis''8 |
+	f''2. |
+	e''2. |
+	\tuplet 4/3 { fis'4 gis'4 a'4 b'4 } |
+	cis''2 d''8 e''8 |
+	\tuplet 4/3 { cis''4 dis''4 e''4 fis''4 } |
+	aes''2 g''4 |
+	ees''4. f''4. |
+	ees''4. f''4. |
+	dis''2.~ |
+	dis''2. |
+}
+{% endif %}

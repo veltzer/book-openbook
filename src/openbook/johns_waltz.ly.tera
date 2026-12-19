@@ -1,0 +1,107 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "John's Waltz"
+style = "Jazz"
+composer = "John Abercrombie"
+piece = "Bright Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d13a6318-5d4b-4c68-bb76-f84331824bc8"
+location = "New_Real_3:192"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 202, printed page 192.
+	- form as printed: 16-bar A section, 16-bar B section, 2-bar Ending.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d2./bes | a2.:m7.11.5- | d2.:7.9-.5+ | s2. | \myEndLine
+	g2.:m7.5- | c2.:7.9- | f2.:m7 | ees2.:m7 | \myEndLine
+	d2.:m7.11.5- | g4:13.9- g4:7.5+ g4:7 | c2.:maj7/b | a2.:m7/g | \myEndLine
+	fis2.:m7.11.5- | b4.:13.9- b4.:7.5+ | e2.:m7.11.5- | a4:13.9- a4:7.5+ a4:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d2.:m7.11.5- | s2. | g4:13.9- g4:7.5+ g4:7 | c2./bes | \myEndLine
+	a2.:m7 | aes2.:maj9 | ees2.:maj7/g | f2.:m9 | \myEndLine
+	e2.:6.9.11+ | d2.:maj7 | cis2.:7.9+.5+ | s2. | \myEndLine
+	fis2.:m7.11.5- | b4.:13.9- b4.:7.5+ | e2.:m7.11.5- | s2. | a4:13.9- a4:7.5+ a4:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	d2./bes | a2.:m7.11.5- | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright Jazz Waltz" 4 = 190
+	\time 3/4
+	\key g \major
+
+	fis'4. g'4. |
+	a'4. g'8 \tuplet 3/2 { fis'8 e'8 d'8 } |
+	ees''4 bes'2 ~ |
+	bes'4 a'8 r8 g'8 |
+	aes'2 d'4 ~ |
+	d'4 ~ \tuplet 4/3 { d'4 aes'4 g'4 } |
+	c'2. ~ |
+	c'4 ~ \tuplet 4/3 { c'4 ges'4 f'4 } |
+	f'4. d'4. |
+	g'2 d'4 ~ |
+	d'4. e'4. |
+	g'4. e'4. |
+	a'4. e'4 fis'8 |
+	g'4. a'4. |
+	g'4. e'4 fis'8 |
+	g'4 ~ g'4 a'4 |
+
+	\tuplet 4/3 { a'4 b'4 c''4 } |
+	d''2 g'4 |
+	g'4. a'4. |
+	c''4 e'4 d'4 |
+	e'2. ~ |
+	e'4. f'4. |
+	bes4. c'4. |
+	d'4. ees'4. |
+	e'4. fis'4. |
+	gis'4. a'4. |
+	ais'4. fis'4. |
+	r4 r8 dis'8 e'8 fis'8 |
+	g'4. a'4. |
+	\tuplet 4/3 { g'4 a'4 b'4 } |
+	cis''4. d''4. |
+	e''4. fis''4. |
+
+	fis'4. g'4. |
+	a'2.\fermata |
+}
+{% endif %}

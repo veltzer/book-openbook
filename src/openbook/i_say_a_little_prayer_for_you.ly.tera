@@ -1,0 +1,116 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I Say A Little Prayer For You"
+style = "Jazz"
+composer = "Burt Bacharach, Hal David"
+piece = "Medium Pop"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1d65df1e-52e0-4c21-a650-4f638c11e391"
+location = "StandardsBook:211"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned The Standards Real Book page: real_books_archive.gi/The Standards Real Book.pdf, PDF page 212, printed page 211.
+	- form as printed: 11-bar A section (with 2/4 bar), 16-bar B section (with 3/4 bars and 1st/2nd endings).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		\time 4/4
+		g1:m7 | c1:m7 | f2:sus4.9 bes2:maj7 | \time 2/4 s2 | \myEndLine
+		\time 4/4
+		a1:m7 | d1:7 | g1:m7 | c1:m7 | \myEndLine
+		f2:sus4.9 bes2:maj7 | \time 2/4 s2 | \time 4/4 a1:m7 | d1:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		ees2 f2/ees | \time 3/4 d2.:m7 | \time 4/4 g2:m7 bes4:9 bes4:sus4.9 | \myEndLine
+		ees2 f2/ees | \time 3/4 d2.:m7 | \time 4/4 g4:m7 bes4:sus4.9 bes4:9 bes8:sus4.9 bes8:9 | \myEndLine
+		ees2 f2/ees | \time 3/4 d2.:m7 | \time 4/4 g2:m7 bes4:9 bes4:sus4.9 | \myEndLine
+		ees2 f2/ees | d1 | \myEndLine
+	} \alternative {
+		{ d1 | \myEndLineVoltaNotLast }
+		{ d1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Pop" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+		r4 d'8 f'8 g'8 bes'8 c''8 d''8 |
+		g'2. r4 |
+		d'4 f'4 g'4. f'8 ~ |
+		\time 2/4
+		f'4 r8 d'8 |
+		\time 4/4
+		e'8 e'8 e'8 e'8 g'8 f'8 ~ f'8 e'8 ~ |
+		e'4 d'8 ~ d'16 d'16 d'2 |
+		r4 d'8 f'8 g'8 bes'8 c''8 d''8 |
+		g'2. r4 |
+		d'4 f'4 g'4. f'8 ~ |
+		\time 2/4
+		f'4 r8 d'8 |
+		\time 4/4
+		e'8 e'8 e'8 e'8 g'8 f'8 ~ f'8 e'8 ~ |
+		e'4 d'2 r8 d'8 |
+	}
+
+	\repeat volta 2 {
+		g'2 ~ g'8 g'8 bes'8 g'8 |
+		\time 3/4
+		f'8 f'8 f'8 d'8 ~ d'8 f'8 |
+		\time 4/4
+		g'4 f'4 d'4 bes4 |
+		g'2 ~ g'8 g'8 bes'8 g'8 |
+		\time 3/4
+		f'8 f'8 f'8 d'8 ~ d'4 |
+		\time 4/4
+		r4 bes'4 d''4 c''8 bes'8 |
+		g'2 ~ g'8 g'8 bes'8 g'8 |
+		\time 3/4
+		f'8 f'8 f'8 d'8 ~ d'4 |
+		\time 4/4
+		r4 bes'4 d''4 c''8 bes'8 |
+		g'4 g'4 bes'4 g'4 |
+		fis'1 |
+	} \alternative {
+		{ fis'1 | }
+		{ fis'1 | }
+	}
+}
+{% endif %}

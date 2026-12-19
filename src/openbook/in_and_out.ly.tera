@@ -1,0 +1,109 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "In And Out"
+style = "Jazz"
+composer = "Bob Montgomery"
+piece = "Up Tempo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d650737b-d7e1-40af-995b-f389a77fd132"
+location = "Colorado_Cookbook:106"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 109, printed page 106.
+	- form as printed: A(8)-B(8)-C(8)-D(8).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:m7 | c1:7 | f1:maj7 | d1:7 | \myEndLine
+	g1:m7 | c1:7 | f1:maj7 | f1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:m7 | ees1:7 | aes1:maj7 | g1:7.9+ | \myEndLine
+	c1:maj7 | d2:m7 g:7 | c1:maj7 | a2:m7 d:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1:m7 | c1:7 | f1:maj7 | d1:7 | \myEndLine
+	g1:m7 | c1:7 | c1:m7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	bes1:maj7 | bes2:m7 ees:7 | f1:maj7 | aes2:m7 des:7 | \myEndLine
+	g1:m7 | c1:7 | f1 | f1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Up Tempo" 4 = 240
+	\time 4/4
+	\key f \major
+
+	d''2 d''2 |
+	e''2 e''2 |
+	c''8 r8 r8 f''8~ f''2 |
+	d''2 d''4. c''8~ |
+	c''1~ |
+	c''1~ |
+	c''1~ |
+	c''1 |
+
+	des''4. c''8 bes'8 aes'8 g'8 aes'8~ |
+	aes'8 g'8 bes'8 aes'8 r8 f'8~ f'8 c''8~ |
+	c''1 |
+	b'4. b'8~ b'4. b'8~ |
+	b'1~ |
+	b'1~ |
+	b'1~ |
+	b'1 |
+
+	d''2 d''2 |
+	e''2 e''2 |
+	c''8 r8 r8 f''8~ f''2 |
+	d''2 d''4. c''8~ |
+	c''1~ |
+	c''1~ |
+	c''1~ |
+	c''1 |
+
+	d''4. c''8 bes'8 a'8 des''4~ |
+	des''4 c''8 bes'8 r8 r8 r8 a'8 |
+	r8 f'8 r8 a'8 c''4 ees''4~ |
+	ees''4 des''4 r2 |
+	c'8 d'8 e'8 f'8 g'8 a'8 bes'8 c''8 |
+	d''2 d''4. c''8 |
+	r1 |
+	r1 |
+}
+{% endif %}

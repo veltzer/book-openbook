@@ -1,0 +1,101 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Never Make Your Move Too Soon"
+style = "Jazz"
+composer = "Nesbert Hooper, Will Jennings"
+piece = "Med. Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5f5ccc94-d0c6-446f-8e39-dbe98446051f"
+location = "New_Real_1:237"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 page: real_books_archive.gi/newreal1.pdf, PDF page 252, printed page 237.
+	- form as printed: 8-bar Intro (written as 1-bar rest; scan has 8-bar rest), 12-bar blues A section, D.S. al Coda (4-bar Coda).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:7 | s1 | s1 | s1 | \myEndLine
+		bes1:7 | s1 | f1:7 | s1 | \myEndLine
+		g1:7.9- | c1:7.5+ | f1:7 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	f4:7 g2.:7.9- | c1:7.5+ | f1:7 | g1:7.9- | \myEndLine
+	c1:7.5+ | f4:7 f4:7/a bes4:7 b4:dim7 | f4/c c4:7.5+/e f2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Rock" 4 = 114
+	\time 4/4
+	\key f \major
+
+	r1 |
+
+	\repeat volta 2 {
+		r8 c''8 bes'8 c''8 \tuplet 3/2 { d''4 c''4 bes'4 } |
+		\tuplet 3/2 { g'8 f'8 d'8 ~ } d'4 r8 c''8 bes'8 c''8 |
+		\tuplet 3/2 { r8 c''8 bes'8 } c''8 bes'8 g'4 r4 |
+		r4 r8 bes'8 c''8 c''8 r4 |
+		r4 \tuplet 3/2 { r8 c''8 bes'8 } c''8 c''8 r4 |
+		r8 c''8 bes'8 c''8 \tuplet 3/2 { d''4 c''4 bes'4 } |
+		\tuplet 3/2 { g'8 f'8 d'8 ~ } d'4 r8 c''8 bes'8 c''8 |
+		r8 c''8 c''8 c''8 c''8 c''8 c''8 c''8 |
+		r4 \tuplet 3/2 { r8 c''8 d''8 } c''4 r4 |
+		r8 bes'8 bes'8 c''8 \tuplet 3/2 { d''4 c''4 bes'4 } |
+		\tuplet 3/2 { g'8 f'8 d'8 ~ } d'4 r8 c''8 bes'8 c''8 |
+		r8 c''8 c''8 c''8 c''8 c''8 c''8 c''8 |
+		r8 c''8 bes'8 c''8 \tuplet 3/2 { d''4 c''4 bes'4 } |
+		\tuplet 3/2 { g'8 f'8 d'8 ~ } d'4 r4 |
+		\tuplet 3/2 { r8 f'8 g'8 } f'4 r4 r8 c''8 |
+		r8 c''8 c''8 c''8 c''4 d''4 |
+		f'2 ~ f'4. r8 |
+		r1 |
+	}
+
+	r4 r8 d''8 c''8 bes'8 g'4 |
+	r8 c''8 c''8 c''8 c''4 d''4 |
+	f'2 ~ f'4. r8 |
+	r8 d''8 c''8 bes'8 g'4 r4 |
+	r8 c''8 c''8 c''8 c''4 d''4 |
+	f'2 ~ f'4. r8 |
+	r1\fermata |
+}
+{% endif %}

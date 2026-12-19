@@ -1,0 +1,123 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Natives Are Restless Tonight"
+style = "Jazz"
+composer = "Horace Silver"
+piece = "Fast Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8a688293-2a02-420a-b3cd-ce916ed22a19"
+location = "New_Real_2:241-242"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 253-254, printed pages 241-242.
+	- form as printed: 4-bar Intro, 16-bar A section (with 1st/2nd endings), 16-bar B (Solos), D.C. al Coda (8-bar Coda).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	g1:m | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1:m | s1 | s1 | s2. ees4:maj7.5- | \myEndLine
+		s1 | s1 | g1:m | s2. a4:7.5- | \myEndLine
+		s1 | aes1:7.5- | g1:m | \myEndLine
+	} \alternative {
+		{ s1 | \myEndLineVoltaNotLast }
+		{ s1 | g1:m | a2:m7.5- d2:7.9+ | g1:m | s1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		g1:m | s1 | s1 | s1 | \myEndLine
+		ees1:maj7 | s1 | g1:m | s1 | \myEndLine
+		a1:7.5- | aes1:7.5- | g1:m | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	g1:m | a1:7.5- | aes1:7.5- | g1:m7 | \myEndLine
+	s1 | s1 | s1 | s1 | s1 | g1:m6 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast Swing" 4 = 280
+	\time 4/4
+	\key g \minor
+
+	r1 |
+	r1 |
+	r1 |
+	r2 r4 d'4\staccato |
+
+	\repeat volta 2 {
+		d''4\staccato c''2 bes'4\staccato |
+		c''2 bes'4\staccato g'8 a'8 ~ |
+		a'1 ~ |
+		a'1 |
+
+		r4 d''8 ees''8 d''8 c''8 bes'8 g'8 |
+		\tuplet 3/2 { a'4 bes'4 a'4 } \tuplet 3/2 { g'4 a'4 g'4 } |
+		f'1 ~ |
+		f'2. a'4 |
+
+		a'4 bes'8 c''8 bes'8 aes'8\staccato r8 g'8 |
+		aes'4 bes'8 c''8 bes'8 aes'8\staccato r8 g'8 |
+		f'1 ~ |
+	} \alternative {
+		{ f'2. d''4\staccato | }
+		{ f'2. r8 d''8 | d''1 | r8 d''8 d''8 d''8 d''8 d''8 r8 d''8 ~ | d''1 ~ | d''1 | }
+	}
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+	}
+
+	a'2. a'4 |
+	a'4 bes'8 c''8 bes'8 aes'8\staccato r8 g'8 |
+	aes'4 bes'8 c''8 bes'8 aes'8\staccato r8 g'8 |
+	d''1 ~ |
+	d''1 ~ |
+	d''1\fermata |
+
+	d''4\staccato c''2 bes'4\staccato |
+	c''2 bes'4\staccato g'8 a'8 ~ |
+	a'1 ~ |
+	a'1\fermata |
+}
+{% endif %}

@@ -1,0 +1,107 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Muddy In The Bank"
+style = "Jazz"
+composer = "Steve Swallow"
+piece = "Medium Up"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ac657e5e-11e2-4d54-869c-389107e7d9bb"
+location = "Colorado_Cookbook:143"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 146, printed page 143.
+	- form as printed: A(8)-B(8)-C(10)-End(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	aes1:maj7 | g2:m7.5- c:7.9-.5+ | f2:m7 bes:7 | ees1:maj7 | \myEndLine
+	d2:m7.5- g:7.9-.5+ | c2:m7 a:m7.5- | aes1:7.11+ | g1:7.9- | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:m | d2:m7.5- g:7.9-.5+ | aes1:maj7.11+ | g2:m7.5- c:7.9-.5+ | \myEndLine
+	f2:m f:m/ees | d2:m7.5- g:7.9-.5+ | c2:m7 a:m7.5- | aes1:7.11+ | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1:7.13- | ges1:maj7 | f1:7.13- | bes2:m bes:m/aes | \myEndLine
+	g2:m7.5- c:7.9-.5+ | f2:m7 bes:7 | ees1:maj7 | d2:m7.5- g:7.9-.5+ | \myEndLine
+	c2:m7 b:7 | bes2:m7 ees:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	aes1:maj7 | g2:m7.5- c:7.9-.5+ | f2:m7 bes:7 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Up" 4 = 170
+	\time 4/4
+	\key aes \major
+
+	c''4 ees''8 c''8 r8 d''4 c''8 |
+	b'4 c''4 bes'4 a'4 |
+	g'4 bes'8 g'8 r8 aes'4 g'8~ |
+	g'1 |
+	f'4. g'8 aes'8 f'8 d'8 ees'8~ |
+	ees'4 g'4 c''4 ees''4 |
+	d''1~ |
+	d''1 |
+
+	ees''4 c''8 d''8 r8 b'8 c''8 d''8~ |
+	d''4 ees''4 d''4 c''4 |
+	b'4 g'8 r8 r8 g'8 a'8 b'8 |
+	des''4 c''4 bes'4 a'4 |
+	g'1 |
+	f'4. g'8 aes'8 f'8 d'8 ees'8~ |
+	ees'4 g'4 c''4 ees''4 |
+	f''1 |
+
+	d''4. b'8~ b'2 |
+	des''1 |
+	c''4. a'8~ a'2 |
+	bes'1 |
+	bes'4 c''8 bes'8 r8 aes'4 g'8~ |
+	g'4 bes'4 aes'4 g'4 |
+	f'1 |
+	f'4. g'8 aes'8 f'8 d'8 ees'8~ |
+	ees'1~ |
+	ees'1 |
+
+	c'4 ees'8 c''8 r8 d''4 c''8 |
+	b'4 c''4 bes'4 a'4 |
+	g'4 bes'8 g'8 r8 g'8 r8 g'8 |
+	r1 |
+}
+{% endif %}

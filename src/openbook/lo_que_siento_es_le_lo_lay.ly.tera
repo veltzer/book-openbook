@@ -1,0 +1,101 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Lo Que Siento Es Le Lo Lay"
+style = "Jazz"
+composer = "Dagoberto Gonzalez"
+piece = "Bomba-Son"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "156e5d47-2fd6-4bdd-8f29-da836557b075"
+location = "Latin_Real_Book:289"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 308, printed page 289.
+	- form as printed: Intro(16 with 1st/2nd endings)-A(12 with 1st/2nd endings).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		e1:maj9/b | b1:13.4 | e1:maj9/b | e1:maj9/b | \myEndLine
+		bes1:m7.5- | ees1:7.9- | aes1:m7 | des1:7.9- | \myEndLine
+	} \alternative {
+		{ fis1:m7 | b1:7 | b1:m7 | e1:13.4 | \myEndLineVoltaNotLast }
+		{ fis1:m7 | b1:7 | c2:6.9 f:6.9 | e1:6.9 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		e1:maj7 | dis2:m7.5- gis:7.9- | gis1:m7.5- | cis1:7.9- | \myEndLine
+		fis1:m7 | gis2:m7 a:m7 | d1:7 | gis1:m7.5- | \myEndLine
+		cis1:7.9- | \myEndLine
+	} \alternative {
+		{ fis1:m7 | b1:7 | e1:dim7.7+ | e1:6.9 | \myEndLineVoltaNotLast }
+		{ fis1:m7 | b1:7.5- | e1:dim7.7+ | e1:6.9 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bomba-Son" 2 = 192
+	\time 2/2
+	\key e \major
+
+	\repeat volta 2 {
+		gis'4 a'4 b'4 gis'4 |
+		fis'1 |
+		gis'4 a'4 b'4 gis'4 |
+		fis'2. r4 |
+		des''4 c''4 bes'4 aes'4 |
+		bes'4 aes'4 g'4 f'4 |
+		ees''4 des''4 c''4 bes'4 |
+		des''4 c''4 bes'4 aes'4 |
+	} \alternative {
+		{ a'4 gis'4 fis'4 e'4 | dis'4 e'4 fis'4 gis'4 | a'4 b'4 cis''4 d''4 | e''2. r4 | }
+		{ a'4 gis'4 fis'4 e'4 | dis'4 e'4 fis'4 gis'4 | a'2 b'2 | gis'2. r4 | }
+	}
+
+	\repeat volta 2 {
+		b'2. r4 |
+		r4 fis'4 gis'4 a'4 |
+		b'2. r4 |
+		r4 gis'4 a'4 b'4 |
+		cis''2. r4 |
+		r4 b'4 c''4 d''4 |
+		c''2. r4 |
+		r4 b'4 c''4 d''4 |
+		cis''2. r4 |
+	} \alternative {
+		{ a'4 gis'4 fis'4 e'4 | dis'4 e'4 fis'4 gis'4 | g'2. r4 | gis'2. r4 | }
+		{ a'4 gis'4 fis'4 e'4 | dis'4 e'4 fis'4 gis'4 | g'2. r4 | gis'2. r4 | }
+	}
+}
+{% endif %}

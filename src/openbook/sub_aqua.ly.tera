@@ -1,0 +1,106 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Sub Aqua"
+style = "Jazz"
+composer = "Scott Henderson"
+piece = "Medium Straight 8ths/Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "56e4c725-985e-46e9-a1f9-430b7d9cd793"
+location = "New_Real_3:361"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 371, printed page 361.
+	- form as printed: 12-bar A section, 12-bar B section, plus 1-bar Synth Solo vamp.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a2:maj9 e2:5.9/gis | fis2:m9 a2/b | bes2:6.9 a2:m11 | \myEndLine
+	aes2:maj7/bes aes2:maj7.5+/bes | s1 | e4:13.11+ s4 fis4:m7 g8:m6 e8:5.9/gis | \myEndLine
+	e4:13.11+ s4 fis4:m7 g8:m6 e8:5.9/gis | e4:13.11+ s4 fis4:m7 g8:m6 e8:5.9/gis | \myEndLine
+	bes4:m7 s4 fis4:m7 g8:m6 e8:5.9/gis | e4:13.11+ s4 fis4:m7 g8:m6 e8:5.9/gis | \myEndLine
+	bes4:m7 s4 fis4:m7 g8:m6 e8:5.9/gis | bes4:m7 s4 fis4:m7 g8:m6 e8:5.9/gis | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c4/d e4:5.9/gis a2:6.9 | a2/b cis2:sus4 | s2 fis4:m7 g8:m6 c8/d | \myEndLine
+	c4/d aes4:7.5+ fis2:m9 | b2/cis s2 | s2 fis4:m7 g8:m6 c8/d | \myEndLine
+	c4/d e4:5.9/gis a2:6.9 | a2/b d2:sus4.9 | g1:sus4.13 | \myEndLine
+	des2:5.9/f f2:5.9/a | des2:6.9 g2:m7.11.5- | e2:7.9+.5+ bes2:13.11+ | \myEndLine
+	a2:maj9 e2:5.9/gis | fis2:m9 a2:m^7/b | bes2:6.9 a2:m11 | \myEndLine
+	gis2:m9 b2/cis | c1:13.11+ | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		b1:m7.13- | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Straight 8ths/Funk" 4 = 142
+	\time 4/4
+	\key c \major
+
+	r8 e'8 a'8 b'8 cis''8 gis'8 r8 gis'8 |
+	cis''8 d''8 e''8 gis''8 fis''2 |
+	g''2 ~ \tuplet 3/2 { g''8 r8 d''8 } d''4 ~ |
+	d''1 ~ |
+	d''2 r2 |
+	r1 |
+	r1 | r1 | r1 | r1 | r1 | r1 |
+
+	r8 c'8 e'8 fis'8 g'8 dis'8 r8 dis'8 |
+	gis'8 a'8 b'8 cis''8 b'4 ~ b'8 gis'8 |
+	gis'2 r2 |
+	r8 d'8 e'8 f'8 a'8 b'8 c''8 d''8 ~ |
+	d''2 r8 d'8 e'8 fis'8 |
+	a'8 b'8 cis''8 d''8 fis''8 e''8 d''8 cis''8 |
+	r8 c'8 e'8 fis'8 g'8 dis'8 r8 dis'8 |
+	gis'8 a'8 b'8 cis''8 b'4 r4 |
+	r1 |
+	r8 f'8 g'8 aes'8 c''8 bes'8 aes'8 bes'8 ~ |
+	bes'2. r4 |
+	r1 |
+	r8 e'8 a'8 b'8 cis''8 gis'8 r8 gis'8 |
+	cis''8 d''8 e''8 gis''8 fis''2 |
+	g''2 ~ g''8 d''8 ~ d''4 |
+	fis''2. r8 cis''8 |
+	c''1 ~ |
+	c''1 |
+
+	\repeat volta 2 {
+		r1 |
+	}
+}
+{% endif %}

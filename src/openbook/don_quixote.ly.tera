@@ -1,0 +1,107 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Don Quixote"
+style = "Jazz"
+composer = "Milton Nascimento, Cesar Camarga Mariano"
+piece = "Medium Latin Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2f31503e-dcb4-4480-8379-50af1e0adce5"
+location = "Latin_Real_Book:183"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 202, printed page 183.
+	- form as printed: Intro(4)-A(16 with 1st/2nd endings)-B(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	e1:m11 | e1:m11 | c1:maj7.5-/e | c1:maj7.5-/e | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		e1:m11 | e1:m11 | c1:maj7.5-/e | c1:maj7.5-/e | \myEndLine
+		e1:m11 | e1:m11 | c1:maj7.5-/e | c1:maj7.5-/e | \myEndLine
+		e1:m11 | e1:m9/d | c1:maj9 | fis2:m9 b:7.9+.5+ | \myEndLine
+		e1:m9 | g2:9.4 g:9 | c1:maj9 | e1:m9 | \myEndLine
+		e1:m9 | c1:maj9 | \myEndLine
+	} \alternative {
+		{ d2:9 b:7.9+.5+ | \myEndLineVoltaNotLast }
+		{ e1:m11 | bes1:9.11+ | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a1:m9 | g1:5.9/b | c1:maj7 | b1:7.9+.5+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Latin Jazz" 2 = 122
+	\time 2/2
+	\key g \major
+
+	b'1~ |
+	b'1 |
+	b'1~ |
+	b'1 |
+
+	\repeat volta 2 {
+		r4 \tuplet 3/2 { b'4 c''4 d''4 } \tuplet 3/2 { e''4 d''4 c''4 } |
+		\tuplet 3/2 { b'4 a'4 g'4 } fis'4 g'4 |
+		g'1~ |
+		g'1 |
+		r4 \tuplet 3/2 { b'4 c''4 d''4 } \tuplet 3/2 { e''4 d''4 c''4 } |
+		\tuplet 3/2 { b'4 a'4 g'4 } fis'4 g'4 |
+		g'1~ |
+		g'1 |
+		r8 b'8 c''8 d''8 e''4 d''4 |
+		c''4 b'4 a'4 g'4 |
+		bes'4 a'4 g'4 fis'4 |
+		g'2 r2 |
+		b'1~ |
+		b'2 r4 r8 g'8 |
+		g'1 |
+		b'1~ |
+		b'2 r4 r8 g'8 |
+		g'1 |
+	} \alternative {
+		{ fis'1 | }
+		{ g'1 | f'1 | }
+	}
+
+	e''4 d''4 c''4 b'4 |
+	d''4 c''4 b'4 a'4 |
+	c''4 b'4 a'4 g'4 |
+	dis''1 |
+}
+{% endif %}

@@ -1,0 +1,139 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Three Marias"
+style = "Jazz"
+composer = "Wayne Shorter"
+piece = "Med. Funk Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "01e51cd6-7094-4233-bff7-391c89419451"
+location = "New_Real_1:359"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 page: real_books_archive.gi/newreal1.pdf, PDF page 374, printed page 359.
+	- form as printed: 6/4 meter throughout (with a 3/4 bar at end of D); 4-bar Intro, A (with 1st/2nd endings), B (with 3x repeat on first 2 bars), C, D (bass/chord vamp), E (vamp & fade).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\time 6/4
+	ees1:maj7.5+/f ees2/f | ees1.:maj7.5+/f | f2/g f1:maj7.5+/g | g4/a g4:maj7.5+/a aes1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ges1.:maj7/aes | s1. | cis1:m9 a4:13 g4:maj7/a | \myEndLine
+	} \alternative {
+		{ g4:maj7.5+/a e1:maj9 bes4:m7.11 des4:maj7/ees | \myEndLineVoltaNotLast }
+		{ e1:maj9 e4/fis c8:sus4.7/g a8/d | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 3 {
+		b2.:m9 e2.:13 | b2.:m9.13- e2.:13 | \myEndLine
+	}
+	c2/d d2:13 des2/ees | des2/ees cis1:m9 | a4:13 g4:maj7/a g4:maj7.5+/a e2:maj9 bes4:m7.11 | \myEndLine
+	ees1.:7.9-.5+ | aes2.:m9 des2.:7.9-.5+ | e1.:maj7/fis | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes1.:maj7/d | g1.:maj7/d | g2.:m9 g2.:m9/f | e2.:m9.5- d4.:7/c cis4.:7/b | \myEndLine
+	bes1.:m9.13 | bes2.:m9/aes aes2.:maj7/des | bes1.:maj9/c | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	aes1. | s1. | \time 3/4 s2. | \myEndLine
+	\time 6/4
+	b1.:maj9.13 | a1.:maj7/b | d4.:m7.5- aes4./bes g4.:6/c a4.:m9 | d2/e aes2/c s2 | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	\repeat volta 2 {
+		ges1./aes | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk Ballad" 4 = 94
+	\time 6/4
+	\key c \major
+
+	r4 g'8 a'8 g'8 a'8 g'8 a'8 r8 d'8 e'8 f'8 ~ |
+	f'8 e'8 d'8 e'8 f'4 r8 e'8 f'8 e'8 f'8 g'8 |
+	a'2. r8 gis'8 a'8 g'8 a'8 b'8 |
+	c''1. |
+
+	\repeat volta 2 {
+		aes'8 bes'8 aes'8 bes'8 aes'8 bes'8 aes'4 r2 |
+		aes'8 bes'8 aes'8 bes'8 aes'8 bes'8 aes'4 r2 |
+		gis'8 fis'8 gis'8 fis'8 gis'8 fis'8 gis'4 r2 |
+	} \alternative {
+		{ gis'8 fis'8 gis'8 fis'8 gis'8 fis'8 gis'4 r2 | }
+		{ gis'8 fis'8 gis'8 fis'8 gis'8 fis'8 gis'4 a'8 bes'8 cis''8 d''8 | }
+	}
+
+	\repeat volta 3 {
+		cis''2 ~ \tuplet 3/2 { cis''4 b'4 a'4 } b'2 |
+		cis''4. b'8 a'4 b'4 cis''2 |
+	}
+	d''2. r8 ees''8 des''8 bes'8 aes'4 |
+	r8 ees''8 des''8 bes'8 aes'4 r2 r4 |
+	r1. |
+	r1. |
+	r1. |
+	r1. |
+
+	r8 f'8 g'8 a'8 bes'4 r2 r4 |
+	r8 fis'8 g'8 a'8 b'4 r2 r4 |
+	g'2 ~ g'8 d'8 e'8 f'8 g'8 a'8 bes'8 c''8 |
+	d''8 c''8 b'8 a'8 g'8 f'8 e'8 d'8 c'4 r4 |
+	bes'8 c''8 bes'8 a'8 g'8 f'8 ees'8 d'8 c'4 r4 |
+	des''8 c''8 bes'8 aes'8 ges'8 f'8 ees'4 r2 |
+	d''1. |
+
+	r1. |
+	r1. |
+	\time 3/4 r2. |
+	\time 6/4
+	cis''8 d''8 cis''8 b'8 a'8 gis'8 fis'2. |
+	f''4 ees''4 des''4 c''4 bes'4 aes'4 |
+	g'2 f'2 ees'2 |
+
+	\repeat volta 2 {
+		aes'8 bes'8 aes'8 bes'8 aes'8 bes'8 aes'4 r2 |
+	}
+}
+{% endif %}

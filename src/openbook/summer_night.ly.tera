@@ -1,0 +1,119 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Summer Night"
+style = "Jazz"
+composer = "Harry Warren, Al Dubin"
+piece = "Medium or Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8637d42d-03c1-44a4-88bd-c40002caeb69"
+location = "StandardsBook:425-426"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned The Standards Real Book pages: real_books_archive.gi/The Standards Real Book.pdf, PDF pages 417-418, printed pages 425-426.
+	- form as printed: 8-bar Verse (Freely), 16-bar A section, 16-bar B section (repeat around A-B, D.S. al Fine).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	c1:m9 | d2:m7.5- g4:7.5+ c4:m9 | g2:m7.5- c2:7.9- | f1:m7 | \myEndLine
+	aes1:9 | c1:m9 | a2:m7.5- aes2:9.11+ | g2:sus4.7.9- s2 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c2:m6.9 a4:m7.5- aes4:9 | g1:7.9-.5+ | c2:m6.9 a4:m7.5- aes4:9 | g1:7.9-.5+ | \myEndLine
+		c2:m9 f2:7.9- | bes2:m9 ees2:sus4.9 | aes1:maj9 | s1 | \myEndLine
+		d1:m7.5- | g1:7.9-.5+ | d1:m7.5- | g1:7.9-.5+ | \myEndLine
+		c1:m7 | f1:9.11+ | d1:m7.5- | g1:7.9-.5+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c2:m6.9 a4:m7.5- aes4:9 | g1:7.9-.5+ | c2:m6.9 a4:m7.5- aes4:9 | g1:7.9-.5+ | \myEndLine
+	c2:m9 f2:7.9- | bes2:m9 ees2:sus4.9 | aes1:maj9 | s1 | \myEndLine
+	d1:m7.5- | g1:7.9+.5+ | c1:m7 | f2:9.11+ fis2:dim7 | \myEndLine
+	g2:m7 c2:7.9- | f2:m7 bes2:9 | ees1:6 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium or Ballad" 2 = 66
+	\time 2/2
+	\key ees \major
+
+	g'4 g'4 g'4 g'4 |
+	g'1 |
+	g'4 g'4 g'4 g'4 |
+	g'1 |
+	r4 g'4 a'4 bes'4 |
+	c''2\fermata g'2 |
+	g'4 g'4 fis'4 g'4 |
+	d''2. g'4\fermata |
+
+	\repeat volta 2 {
+		c''1 ~ |
+		c''2 d''4. g'8 |
+		c''1 ~ |
+		c''2 c''4. c''8 |
+		ees''4 d''4 c''4 b'4 |
+		des''4 c''4 bes'4 a'4 |
+		c''1 ~ |
+		c''2 d''4. c''8 |
+		c''1 ~ |
+		c''2 d''4. g'8 |
+		c''1 ~ |
+		c''2 c''4. c''8 |
+		ees''4. d''8 c''4 b'4 |
+		d''4 c''4 f''4. g'8 |
+		g'1 ~ |
+		g'2. g'4 |
+	}
+
+	c''1 ~ |
+	c''2 d''4. g'8 |
+	c''1 ~ |
+	c''2 c''4. c''8 |
+	ees''4 d''4 c''4 b'4 |
+	des''4 c''4 bes'4 a'4 |
+	c''1 ~ |
+	c''2 d''4. c''8 |
+	c''2. b'4 |
+	d''4 c''4 b'4 a'4 |
+	g'2 g'2 |
+	f'4 g'4 a'4 b'4 |
+	c''2 bes'4 a'4 |
+	aes'2 g'4 f'4 |
+	ees'1 |
+	r1 |
+}
+{% endif %}

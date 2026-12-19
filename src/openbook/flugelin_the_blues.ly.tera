@@ -1,0 +1,86 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Flugelin' The Blues"
+style = "Jazz"
+composer = "Clark Terry"
+piece = "Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "752992be-8c6d-4e6f-84d7-c109e8b305c6"
+location = "Colorado_Cookbook:73"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 76, printed page 73.
+	- form as printed: Intro(1)-A(12)-End(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes1:7 | ees2:7 e:dim7 | bes1:7 | bes1:7 | \myEndLine
+	ees1:7 | e1:dim7 | bes1:7 | g1:7 | \myEndLine
+	c1:m7 | f1:7 | bes1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	f1:7 | bes1:7 | f1:7 | bes1:7.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Blues" 4 = 150
+	\time 4/4
+	\key bes \major
+
+	r2 r4 r8 d''8 |
+
+	d''8 bes'8 f'8 bes'8~ bes'4. r8 |
+	r4 r8 des'8 r4 r8 d''8 |
+	d''8 bes'8 f'8 bes'8~ bes'4. r8 |
+	r4 r8 des'8 r4 r8 d''8 |
+	d''8 bes'8 f'8 bes'8~ bes'4. r8 |
+	r4 r8 des'8 r4 r8 d''8 |
+	d''8 bes'8 f'8 bes'8~ bes'4. r8 |
+	r4 r8 des'8 r4 r8 d''8 |
+	d''8 bes'8 f'8 bes'8~ bes'4. r8 |
+	r4 r8 des'8 r4 r8 d''8 |
+	d''8 bes'8 f'8 bes'8~ bes'4. r8 |
+	r4 r8 des'8 r4 r8 d''8 |
+
+	r4 r8 des'8 r4 bes'8 des''8 |
+	d''8 bes'8 f'8 g'8 a'8 bes'8 g'8 des'8 |
+	c'4. d''8 b'8 a'8 g'8 e'8 |
+	f'1 |
+}
+{% endif %}

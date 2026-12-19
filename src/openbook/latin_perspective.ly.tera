@@ -1,0 +1,114 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Latin Perspective"
+style = "Jazz"
+composer = "Oscar Hernandez"
+piece = "Med. Cha-Cha-Cha"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "739cfcb0-6054-46fb-9d35-0eab992ddac8"
+location = "Latin_Real_Book:283"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 302, printed page 283.
+	- form as printed: Intro(4)-A(12)-B(8)-C(2)-D(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	bes2/c aes:6/bes | s1 | bes2/c aes:6/bes | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes2/c aes/bes | bes2/c aes/bes | bes2/c aes/bes | bes2/c aes/bes | \myEndLine
+	bes2/c aes/bes | bes2/c aes/bes | bes2/c aes/bes | bes2/c aes/bes | \myEndLine
+	bes2/c aes/bes | bes2/c aes/bes | bes2/c aes/bes | bes2/c aes/bes | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a1:7.9+.5+ | b1:13 | d2:m7.4 ees:9.4 | d2:m7.4 ees:9.4 | \myEndLine
+	a1:7.9+.5+ | e1:maj7.11+.6 | d2:m7.4 aes:13.4 | g1:13.9- | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c1:m7.4 | des1:maj7.6 | des1:maj7.6 | c1:m9 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	c1:m9 | a1:7.9+.5+ | d1:7.9+ | g1:7.9+.5+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Cha-Cha-Cha" 4 = 128
+	\time 4/4
+	\key c \minor
+
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	d'4 ees'4 f'4 g'4 |
+	ees'2. r4 |
+	d'4 ees'4 f'4 g'4 |
+	ees'2. r4 |
+	d'4 ees'4 f'4 g'4 |
+	ees'2. r4 |
+	d'4 ees'4 f'4 g'4 |
+	ees'2. r4 |
+
+	\tuplet 3/2 { r4 g'4 a'4 } bes'4 c''4 |
+	b'2. r4 |
+	a'4 g'4 f'4 ees'4 |
+	f'2. r4 |
+	\tuplet 3/2 { r4 g'4 a'4 } bes'4 c''4 |
+	b'2. r4 |
+	a'4 g'4 f'4 ees'4 |
+	g'1 |
+
+	c''2. r4 |
+	des''1~ |
+	des''1 |
+	c''2 r2 |
+
+	g'1 |
+	a'1 |
+	b'1 |
+	c''1 |
+}
+{% endif %}

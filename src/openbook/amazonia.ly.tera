@@ -1,0 +1,92 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Amazonia"
+style = "Jazz"
+composer = "Ana Caram"
+piece = "Medium Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "043d826b-c0d3-4b4b-99f4-2e35e88f3f70"
+location = "Latin_Real_Book:37"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 46, printed page 37.
+	- form as printed: Intro(4)-A(12)-B(6).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	g1:7.11+ | g1:7.11+ | g1:7.11+ | g1:7.11+ | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g1:7.11+ | g1:7.11+ | g1:7.11+ | g1:7.11+ | \myEndLine
+	c1:9/g | c1:9/g | b1:7.9+/g | b1:7.9+/g | \myEndLine
+	bes1:7/g | bes1:7/g | a2:m7.5- a:m7.5-/d | d1:7.5- | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:m9 | g1:m9 | f2:9.4 f:9 | f2:9.4 f:9 | \myEndLine
+	ees2:9.4 ees:9 | ees2:9.4 ees:9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Samba" 2 = 96
+	\time 2/2
+	\key g \major
+
+	b'2 cis''2 |
+	d''2 e''2 |
+	f''1 |
+	r2 r4 r8 g'8 |
+
+	d'1~ |
+	d'2 r8 e'8 fis'8 g'8 |
+	a'4 g'4 fis'4 e'4 |
+	d'2 r4 r8 g'8 |
+	c'1~ |
+	c'2 r8 d'8 e'8 f'8 |
+	g'4 fis'4 e'4 d'4 |
+	dis'2 r4 r8 g'8 |
+	d'1~ |
+	d'2 r8 ees'8 f'8 g'8 |
+	aes'4 g'4 f'4 ees'4 |
+	d'1 |
+
+	bes'1~ |
+	bes'4 a'4 g'4 f'4 |
+	g'1 |
+	r8 f'8 g'8 a'8 bes'4 a'4 |
+	g'1 |
+	r8 ees'8 f'8 g'8 aes'4 g'4 |
+}
+{% endif %}

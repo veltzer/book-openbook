@@ -1,0 +1,119 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Dime Tu Que Lo Sabes"
+style = "Jazz"
+composer = "Candido Fabre"
+piece = "Guaguanco"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "dd3552c7-e2eb-4ae4-9318-329105b28df4"
+location = "Latin_Real_Book:181"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 192, printed page 181.
+	- form as printed: Intro(16)-A(16)-B(12).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	ees2:sus4/bes ees/bes | ees1/bes | ees2/f d:m/f | d1:m/f | \myEndLine
+	ees2:sus4/bes ees/bes | ees2/f d:m/f | ees2:sus4/bes ees/bes | ees1/bes | \myEndLine
+	ees2/bes ees/bes | ees2/f d:m/f | ees1/bes | ees1/bes | \myEndLine
+	e2:sus4/d e/fis | b2:sus4/c e | e1 | e1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	e1:maj9 | e1:maj9 | e1:maj9 | gis1:7.9+/e | \myEndLine
+	cis1:m7 | cis1:m7 | cis1:m7 | fis1/e | \myEndLine
+	a1:maj7.5+ | a1:maj7.5+ | d1:13.11+ | d1:13.11+ | \myEndLine
+	fis1:m9 | b1:13.11+ | e1:maj9 | bes1:13.11+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a1:maj9 | a1:maj9 | gis1:m7 | cis1:m7 | \myEndLine
+	a1:maj9 | a1:maj9 | cis1:m7 | cis1:m7 | \myEndLine
+	d1/e | d1:5+/e | cis1:7.9-.9+ | ais1:m7.5- | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Guaguanco" 2 = 116
+	\time 2/2
+	\key e \major
+
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	r2 r4 r8 b'8 |
+
+	gis'4 fis'4 e'4 fis'4 |
+	gis'2. r4 |
+	r8 gis'8 a'8 b'8 cis''4 b'4 |
+	b'2 r4 r8 b'8 |
+	gis'4 fis'4 e'4 fis'4 |
+	gis'2. r4 |
+	r8 gis'8 a'8 b'8 cis''4 b'4 |
+	b'2 r4 r8 b'8 |
+	a'4 gis'4 fis'4 gis'4 |
+	a'2. r4 |
+	r8 a'8 b'8 cis''8 d''4 cis''4 |
+	cis''2 r4 r8 b'8 |
+	a'4 gis'4 fis'4 gis'4 |
+	a'2. r4 |
+	gis'2. r4 |
+	r1 |
+
+	cis''4 b'4 a'4 b'4 |
+	cis''2. r4 |
+	b'2. r4 |
+	r1 |
+	cis''4 b'4 a'4 b'4 |
+	cis''2. r4 |
+	gis'2. r4 |
+	r1 |
+	a'4 gis'4 fis'4 e'4 |
+	fis'2. r4 |
+	gis'2. r4 |
+	r1 |
+}
+{% endif %}

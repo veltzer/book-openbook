@@ -1,0 +1,99 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Pa' Gozar"
+style = "Jazz"
+composer = "Aristides Soto"
+piece = "Descarga, Fast"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "354ceb6b-6c5e-4d75-997d-3eb96313452d"
+location = "Latin_Real_Book:381"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 400, printed page 381.
+	- form as printed: Intro (12 bars) - A (4 bars, repeated 4x) - B (4 bars, repeated) - C (4 bars, repeated 4x, plus 1 bar ending).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	d1:9.4 | d1:9 | d1:9.4 | d1:9 | \myEndLine
+	\repeat volta 2 {
+		d1:9.4 | d1:9 | d1:9.4 | d1:9 | \myEndLine
+	}
+	d1:9.4 | d1:9 | d1:9.4 | d1:9 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1:9.4 | d1:9 | d1:9.4 | d1:9 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		d1:9.4 | d1:9 | d1:9.4 | d1:9 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		d1:9.4 | d1:9 | d1:9.4 | d1:9 | \myEndLine
+	}
+	a2:m d2 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Descarga, Fast" 2 = 120
+	\time 2/2
+	\key g \major
+
+	r1 | r1 | r1 | r1 |
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+	r1 | r1 | r1 | r1 |
+
+	\repeat volta 2 {
+		r8 d''8 c''8 a'8~ a'8 r8 g'8 a'8~ | a'4 r8 d''8 c''8 a'8 g'8 fis'8~ | fis'8 d''8 c''8 a'8~ a'8 r8 g'8 a'8~ | a'4 r8 d''8 c''8 a'8 r4 |
+	}
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+
+	\repeat volta 2 {
+		r8 d''8 c''8 a'8~ a'8 r8 g'8 a'8~ | a'4 r8 d''8 c''8 a'8 g'8 fis'8~ | fis'8 d''8 c''8 a'8~ a'8 r8 g'8 a'8~ | a'4 r8 d''8 c''8 a'8 r4 |
+	}
+	a'4 r4 r2 |
+}
+{% endif %}

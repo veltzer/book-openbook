@@ -1,0 +1,99 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Relaxin'"
+style = "Jazz"
+composer = "Jimmy Guinn"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ff20d8d0-99ed-4660-a37e-181a187e20e9"
+location = "Colorado_Cookbook:179"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 182, printed page 179.
+	- form as printed: A(16)-B(16).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes1:7 | ees1:7 | aes1:maj7 | aes1:maj7 | \myEndLine
+	ees1:m7 | aes1:7 | des1:maj7 | des1:maj7 | \myEndLine
+	des1:maj7 | des1:m7 | aes1:maj7 | f1:7 | \myEndLine
+	bes1:7 | bes1:7 | ees1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:7 | ees1:7 | aes1:maj7 | aes1:maj7 | \myEndLine
+	ees1:m7 | aes1:7 | des1:maj7 | des1:maj7 | \myEndLine
+	des1:maj7 | d1:dim7 | aes1:maj7 | f1:7 | \myEndLine
+	bes1:7 | bes2:m7 ees:7 | aes1:6 | aes1:6 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 132
+	\time 4/4
+	\key aes \major
+
+	f'2. g'4 |
+	aes'4 aes'4. f'8 ees'4~ |
+	ees'1 |
+	r2 r8 d'8 ees'8 f'8 |
+	ees'1~ |
+	ees'2 ees'4. des'8~ |
+	des'1~ |
+	des'1 |
+	r8 c'4 bes8 aes8 f8 g8 c'8~ |
+	c'8 ees'8~ ees'2. |
+	r8 f'4 ees'8 c'8 aes8 ees'8 ges'8~ |
+	ges'4 f'8 ees'8~ ees'2 |
+	f'8 e'8 f'2. |
+	f'8 e'8 f'8 c'8 bes8 aes8 f8 ges'8 |
+	r8 ees'8~ ees'2. |
+	r2 r4 r8 fis'8 |
+
+	f'2. g'4 |
+	aes'4 aes'4. f'8 ees'4~ |
+	ees'1 |
+	r2 r8 d'8 ees'8 f'8 |
+	ees'1~ |
+	ees'2 ees'4. des'8~ |
+	des'1~ |
+	des'1 |
+	r8 c'4 bes8 aes8 f8 g8 c'8~ |
+	c'8 ees'8~ ees'2. |
+	r8 f'4 ees'8 c'8 aes8 ees'8 ges'8~ |
+	ges'4 f'8 ees'8~ ees'2 |
+	f'8 e'8 f'2. |
+	r2 ges'8 f'8 ees'8 des'8 |
+	aes'1~ |
+	aes'1 |
+}
+{% endif %}

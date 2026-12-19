@@ -1,0 +1,79 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Tender Storm"
+style = "Jazz"
+composer = "Eddie Harris"
+piece = "Be-Bop - Medium Up"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "87f6d116-2b40-4ffe-9ac5-5dbe3eb05f0c"
+location = "Colorado_Cookbook:239"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 242, printed page 239.
+	- form as printed: A(16 with 1st/2nd endings).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		e1:m7 | bes2:m7 ees:7 | d1:maj7 | ees2:m7 aes:7 | \myEndLine
+		d1:m7 | aes2:m7 des:7 | c1:maj7 | cis2:m7 fis:7 | \myEndLine
+		c1:m7 | fis2:m7 b:7 | bes1:maj7 | ees1:maj7 | \myEndLine
+	} \alternative {
+		{ e2:m11 f:9 | bes2:maj7 ees:9 | \myEndLineVoltaNotLast }
+		{ d1:maj7 | d1:maj7 | d1:maj7 | d1:maj7 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Be-Bop - Medium Up" 4 = 180
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+		g''4. e''8~ e''8 d''8 c''4 |
+		des''4 c''8 bes'8~ bes'8 a'8 g'4 |
+		fis'2. r8 f'8 |
+		ges'4 f'8 ees'8~ ees'8 d'8 des'4 |
+		f''4. d''8~ d''8 c''8 bes'4 |
+		ces''4 bes'8 aes'8~ aes'8 g'8 f'4 |
+		e'2. r8 dis'8 |
+		e'8 d'8 cis'8 bis8 cis'8 r8 r8 f''8 |
+		ees''4. c''8~ c''8 bes'8 a'4 |
+		b'4 a'8 gis'8~ gis'8 fis'8 eis'4 |
+		d'2. e'8 fis'8 |
+		g'2. gis'8 a'8 |
+	} \alternative {
+		{ b'4. a'8~ a'8 g'8~ g'4 | a'4. g'8~ g'8 f'8~ f'4 | }
+		{ fis'1~ | fis'1~ | fis'1 | r1 | }
+	}
+}
+{% endif %}

@@ -1,0 +1,69 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Blues Walk"
+style = "Jazz"
+composer = "Clifford Brown"
+piece = "Medium Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b77c0d8b-5232-4b16-9757-bee8a70fbf39"
+location = "Colorado_Cookbook:39"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 42, printed page 39.
+	- form as printed: A(12).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes1:7 | bes1:7 | bes1:7 | bes1:7 | \myEndLine
+	ees1:7 | ees1:7 | bes1:7 | bes1:7 | \myEndLine
+	c1:m7 | f1:7 | bes1:7 | bes1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Blues" 4 = 150
+	\time 4/4
+	\key bes \major
+
+	bes'2 r8 bes'8 f'8 d'8 |
+	r4 r8 bes'8 r8 bes'8 g'8 f'8 |
+	g'4 f'8 bes'8~ bes'4 r4 |
+	r1 |
+	bes'2 r8 bes'8 f'8 d'8 |
+	r4 r8 bes'8 r8 bes'8 g'8 f'8 |
+	g'4 f'8 bes'8~ bes'4 r4 |
+	r1 |
+	f'8 ges'8~ ges'2 f'8 bes'8~ |
+	bes'4. ges'8~ ges'8 a'8 g'8 bes'8 |
+	r1 |
+	r1 |
+}
+{% endif %}

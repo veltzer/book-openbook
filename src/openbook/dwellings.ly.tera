@@ -1,0 +1,92 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Dwellings"
+style = "Jazz"
+composer = "Bob Gillis"
+piece = "Slow Groove - Even Sixteenths"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2a231c5a-f8c3-47bf-ba60-ccc31511e365"
+location = "Colorado_Cookbook:66"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 69, printed page 66.
+	- form as printed: Intro(1)-A(8 with 1st/2nd endings)-B(8).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		e1:m | e1:m | d1:sus4 | d1:sus4 | \myEndLine
+		d1:sus4 | d1:sus4 | e1:m | \myEndLine
+	} \alternative {
+		{ e1:m | \myEndLineVoltaNotLast }
+		{ e1:m | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a2:m a:m/g | f1:maj7.11+ | d2:m d:m/c | bes1:maj7.11+ | \myEndLine
+	g2:m g:m/f | ees1:maj7.11+ | des1:maj7.11+ | b1:maj7.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Slow Groove - Even Sixteenths" 4 = 80
+	\time 4/4
+	\key c \major
+
+	r1 |
+
+	r4 r8 e'8 f'8 g'8 a'8 b'8 |
+	c''4. b'8~ b'8 a'8 g'8 e'8 |
+	r4 r8 e'8 f'8 g'8 a'8 b'8 |
+	a'1 |
+	r4 r8 e'8 f'8 g'8 a'8 b'8 |
+	a'1 |
+	c''4. b'8~ b'8 a'8 g'8 e'8 |
+	e'4 r4 r2 |
+	e'4 r4 r2 |
+
+	r8 e'8 f'8 g'8 a'8 b'8 c''8 d''8 |
+	e''4. d''8 c''2 |
+	r8 e'8 f'8 g'8 a'8 b'8 c''8 d''8~ |
+	d''1 |
+	r8 f'8 g'8 a'8 bes'8 c''8 d''8 ees''8~ |
+	ees''1 |
+	f''1~ |
+	f''2 r2 |
+}
+{% endif %}

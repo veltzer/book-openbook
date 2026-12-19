@@ -1,0 +1,145 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Sambita"
+style = "Jazz"
+composer = "Justo Almario, J. Gellardo"
+piece = "Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c43b2b27-7df0-4cde-9587-654356530205"
+location = "Latin_Real_Book:447"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 466-467, printed pages 447-448.
+	- form as printed: Intro (12 bars) - A (12 bars) - B (12 bars, repeated) - C (10 bars) - D (16 bars) - E (12 bars) - F (10 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | s1 |
+	\repeat volta 2 {
+		c4.:9.4 d8:9.4~ d2:9.4 | d1:9.4 | d4.:9.4 c8:9.4~ c2:9.4 | c1:9.4 | \myEndLine
+		ees4.:9.4 f8:9.4~ f2:9.4 | f1:9.4 | f4.:9.4 d8:9.4~ d2:9.4 |
+	} \alternative {
+		{ d1:9.4 | c1:9.4 | \myEndLineVolta }
+		{ d1:9.4 | \myEndLine }
+	}
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	des1:maj9.11+ | c1:m9 | c1:m9 | des1:maj9.11+ | \myEndLine
+	des1:maj9.11+ | c2:m9 bes2:m9 | a2:m9 d2:7.9+.5+ | g1:maj9 | \myEndLine
+	g1:maj9 | fis2:m9 b2:7.9- | e1:maj9 | e1:maj9 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		ees1:m9 | ees1:m9 | aes1:9.4 | aes1:9 | \myEndLine
+		ges2:m9 des2 | des1:maj9 | des1:maj9 | d1:m9 | \myEndLine
+		d1:m9 | d1:m9 | g1:9 | c1:maj9 | c1:maj9 | e1:7.9+.5+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a1:m9 | a1:m9 | d1:m9 | g1:9.4 | \myEndLine
+	g1:7.5- | c1:maj9 | f1:maj9 | f1:maj9 | \myEndLine
+	e2:9.4 e2:m7 | d2:9.4 d2:m7 | ees2:9.4 c2:9.4 | aes2:9.4 f2:9.4 | d1:9.4 | d1:9.4 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		g1:13.4 | g1:13.4 | g1:13.4 | g1:13.4 | \myEndLine
+		bes1:13.4 | bes1:13.4 | bes1:13.4 | bes1:13.4 | \myEndLine
+	}
+	\repeat volta 2 {
+		a1:13.4 | a1:13.4 | a1:13.4 | a1:13.4 | \myEndLine
+		c1:13.4 | c1:13.4 | c1:13.4 | c1:13.4 | \myEndLine
+	}
+	\endPart
+
+	\myMark "E"
+	\startPart
+	ees1:m9 | ees1:m9 | aes1:9.4 | aes1:9 | \myEndLine
+	ges2:m7/des des2:maj9 | des1:maj9 | d1:m9 | d1:m9 | \myEndLine
+	g2:9.4 g2:9 | c1:maj9 | e1:7.9+.5+ | e1:7.9+.5+ | \myEndLine
+	\endPart
+
+	\myMark "F"
+	\startPart
+	a1:m9 | a1:m9 | d1:m9 | d1:m9 | \myEndLine
+	g2:9.4 g2:7.9- | c1:maj9 | f1:maj9 | e2:m7 d2:m7 | \myEndLine
+	ees2:9.4 c2:9.4 | aes2:9.4 f2:9.4 | d1:9.4 | d1:9.4 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba" 2 = 134
+	\time 2/2
+	\key c \major
+
+	r4 g'4 bes'8 c''4 g'8 | bes'4 c''4 bes'8 g'4.~ |
+	\repeat volta 2 {
+		g'1~ | g'2 r4 bes'8 c''8~ | c''8 bes'8 g'4 r4 c''4 | d''1~ |
+		d''2 r4 g'8 bes'8 | c''8 g'8 bes'8 c''8 d''8 e''8 f''4~ | f''1~ |
+	} \alternative {
+		{ f''2 r4 bes'8 c''8 | ees''8 d''8 c''4 bes'8 g'4.~ | }
+		{ f''1 | }
+	}
+	r1 | r1 | r1 | r1 |
+
+	ees''2 d''2 | c''2 \tuplet 3/2 { bes'4 c''4 d''4 } | ees''2 \tuplet 3/2 { f''4 ees''4 d''4 } | \tuplet 3/2 { ees''4 f''4 ees''4 } d''2 |
+	c''2. bes'4 | c''2 d''2 | e''2. d''4 | e''2 fis''2 |
+	gis''2 \tuplet 3/2 { fis''4 e''4 dis''4 } | e''1~ | e''2 r2 | r1 |
+
+	\repeat volta 2 {
+		\tuplet 3/2 { des''4 bes'4 aes'4 } bes'2~ | \tuplet 3/2 { bes'4 aes'4 ges'4 } aes'2~ | \tuplet 3/2 { aes'4 f'4 ees'4 } f'2~ | f'2 \tuplet 3/2 { c''4 bes'4 aes'4 } |
+		bes'1~ | bes'2 \tuplet 3/2 { c''4 b'4 a'4 } | b'1~ | \tuplet 3/2 { b'4 a'4 g'4 } e''2 | d''1~ | d''1~ | d''1 | r1 | r1 | r1 |
+	}
+
+	r8 e'8 g'8 a'8 b'8 a'8 r8 g'8 | r8 e'8 g'8 a'8 b'8 a'8 r8 g'8 | a'1~ | a'2 r8 fis'8 g'8 a'8 |
+	b'8 a'8 g'8 fis'8 g'2 | e'1 | r8 a'8 b'8 c''8 d''8 c''8 r8 b'8 | r8 a'8 b'8 c''8 d''8 c''8 r8 b'8 |
+	r1 | r1 | r1 | r1 | r1 | r1 |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 | r1 | r1 | r1 | r1 |
+	}
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 | r1 | r1 | r1 | r1 |
+	}
+
+	r1 | r1 | r1 | r1 | r1 | r1 | r1 | r1 | r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 | r1 | r1 | r1 | r1 |
+	ees''4 c''4 bes'4 aes'4 | f'4 d'4~ d'2~ | d'1~ | d'1 |
+}
+{% endif %}

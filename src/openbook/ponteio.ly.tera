@@ -1,0 +1,150 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Ponteio"
+style = "Jazz"
+composer = "Edu Lobo, Jose Carlos Capinan"
+piece = "Baiao"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "280039bd-a91f-4101-8073-db10bcd5333c"
+location = "Latin_Real_Book:411"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 430-431, printed pages 411-412.
+	- form as printed: Intro (16 bars) - A (8 bars, repeated) - B (8 bars) - C (8 bars, repeated with 1st/2nd endings) - D (4 bars, repeated) - E (8 bars) - F (8 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	e1:m9.7+ | e1:m9.7+ | e1:m9.7+ | e1:m9.7+ | \myEndLine
+	f1:maj9.6 | f1:maj9.6 | f1:maj9.6 | f1:maj9.6 | \myEndLine
+	\repeat volta 2 {
+		e1:m9.7+ | e1:m9.7+ |
+	} \alternative {
+		{ f1:maj9.6 | f1:maj9.6 | \myEndLineVolta }
+		{ e1:m9.7+ | f1:maj9.6 | f1:maj9.6 | f1:maj9.6 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		e1:m9.7+ | e1:m9.7+ | e1:m9.7+ | e1:m9.7+ | \myEndLine
+		f1:maj9.6 | f1:maj9.6 | f1:maj9.6 | f1:maj9.6 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a1:m9 | a1:m9 | a1:m9/g | a1:m9/g | \myEndLine
+	c1:maj9 | c1:maj9/b | a1:m9 | a2:m9/g fis4:m7 b4:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		e1:6.9 | d1:6.9 | e1:6.9 | d1:6.9 | \myEndLine
+		e1:6.9 | d1:6.9 | e1:6.9 |
+	} \alternative {
+		{ d1:6.9 | \myEndLineVolta }
+		{ d1:6.9 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		e1:m9.7+ | e1:m9.7+ | f1:maj9.6 | f1:maj9.6 | \myEndLine
+	}
+	\endPart
+
+	\myMark "E"
+	\startPart
+	a2.:7 b4:7 | a2.:7 b4:7 | a2.:7 b4:7 | a4:7 b4:7 a4:7 b4:7 | \myEndLine
+	c2.:7 d4:7 | c2.:7 d4:7 | c2.:7 d4:7 | c4:7 d4:7 c4:7 d4:7 | \myEndLine
+	\endPart
+
+	\myMark "F"
+	\startPart
+	\repeat volta 2 {
+		g1 | f1 | g1 | f1 | \myEndLine
+	}
+	\repeat volta 2 {
+		g1 | f1 | g1 | f1 | \myEndLine
+	}
+	g1 | f1 | g1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Baiao" 2 = 140
+	\time 2/2
+	\key g \major
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	\repeat volta 2 {
+		r8 e'8 g'8 b'8 a'8 g'8 e'8 b'8 | a'8 g'8 e'8 b'8 a'8 g'8 e'8 b'8 |
+	} \alternative {
+		{ a'8 g'8 e'8 a'8 g'4 e'4 | g'1 | }
+		{ r8 e'8 g'8 b'8 a'8 g'8 e'8 b'8 | a'1~ | a'1~ | a'2 r2 | }
+	}
+
+	\repeat volta 2 {
+		r4 r8 b'8 e''4 b'4 | e''4 b'4 e''2 | r4 r8 b'8 e''8 b'8 e''8 d''8~ | d''8 b'8 d''8 e''8~ e''2 |
+		r4 r8 c''8 e''8 c''8 e''8 c''8~ | c''8 c''8 b'8 c''8~ c''2~ | c''8 b'8 a'8 g'8 a'8 g'8 e'8 g'8~ | g'1 |
+	}
+
+	r4 r8 g'8 a'4 g'4 | a'4 g'4 a'2 | r4 r8 g'8 a'8 g'8 a'8 b'8~ | b'8 a'8 g'8 a'8~ a'2~ |
+	a'4 r8 g'8 a'8 g'8 a'8 g'8~ | g'8 a'8 g'8 e'8~ e'2 | r4 r8 e'8 fis'8 g'8 fis'8 d'8~ | d'1 |
+
+	\repeat volta 2 {
+		r8 g'8 fis'8 g'8 a'8 g'8 fis'8 g'8 | a'4. fis'8~ fis'2 | r8 g'8 fis'8 g'8 a'8 g'8 fis'8 g'8 | a'4. fis'8~ fis'2 |
+		r8 g'8 fis'8 g'8 a'8 g'8 fis'8 g'8 | a'4. fis'8~ fis'2 | r8 g'8 fis'8 g'8 a'8 g'8 fis'8 g'8 |
+	} \alternative {
+		{ a'4. fis'8~ fis'2 | }
+		{ a'4. fis'8~ fis'4 e'8 fis'8 | }
+	}
+
+	\repeat volta 2 {
+		r8 e'8 g'8 b'8 a'8 g'8 e'8 b'8 | a'8 g'8 e'8 b'8 a'8 g'8 e'8 b'8 | a'8 g'8 e'8 a'8 g'4 e'4 | g'1 |
+	}
+
+	cis''2. dis''4 | cis''2. dis''4 | cis''2. dis''4 | cis''4 dis''4 cis''4 dis''4 |
+	e''2. fis''4 | e''2. fis''4 | e''2. fis''4 | e''4 fis''4 e''4 fis''4 |
+
+	\repeat volta 2 {
+		r8 g'8 fis'8 g'8 a'8 g'8 fis'8 g'8 | a'4. f'8~ f'2 | r8 g'8 fis'8 g'8 a'8 g'8 fis'8 g'8 | a'4. f'8~ f'2 |
+	}
+	\repeat volta 2 {
+		r4 r8 g'8 a'4 g'4 | a'4. f'8~ f'2 | r4 r8 g'8 a'4 g'4 | a'4. f'8~ f'2 |
+	}
+	r8 g'8 fis'8 g'8 a'8 g'8 fis'8 g'8 | a'4. f'8~ f'2 | g'1 |
+}
+{% endif %}

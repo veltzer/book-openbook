@@ -1,0 +1,100 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "(Se Acabo) La Malanga"
+style = "Jazz"
+composer = "Rudy Calzado"
+piece = "Guaracha"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "17d1d59d-8c0f-46da-8558-5b751a1d99fe"
+location = "Latin_Real_Book:269"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 288, printed page 269.
+	- form as printed: Intro(8)-A(6 with 1st/2nd endings)-B(6).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	d1:m | d1:m | d1:m | d1:m | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1:m6 | c1:7 | d1:m6 | d1:m6 | \myEndLine
+		c1:7 | c1:7 | \myEndLine
+	} \alternative {
+		{ d1:m6 | \myEndLineVoltaNotLast }
+		{ d1:m6 | d1:m6 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:m | bes1:13 | bes1:13 | ees1:maj7.11+ | \myEndLine
+	ees1:maj7.11+ | aes1:maj9.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Guaracha" 2 = 170
+	\time 2/2
+	\key f \major
+
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	d''4 e''4 f''4 g''4 |
+	f''4 e''4 d''4 c''4 |
+	d''4 e''4 f''4 g''4 |
+	f''2 r2 |
+
+	\repeat volta 2 {
+		d''4 c''4 bes'4 a'4 |
+		g'4 a'4 bes'4 c''4 |
+		a'2. r4 |
+		r2 r4 r8 c''8 |
+		e''4 d''4 c''4 bes'4 |
+		g'2. r4 |
+	} \alternative {
+		{ a'2 r2 | }
+		{ a'2 r2 | r2 r4 r8 a'8 | }
+	}
+
+	\tuplet 3/2 { d''4 c''4 bes'4 } a'4 g'4 |
+	bes'2. r4 |
+	\tuplet 3/2 { ees''4 d''4 c''4 } bes'4 a'4 |
+	c''2. r4 |
+	\tuplet 3/2 { ees''4 d''4 c''4 } bes'4 a'4 |
+	c''2. r4 |
+}
+{% endif %}

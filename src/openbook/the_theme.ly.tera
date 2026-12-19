@@ -1,0 +1,109 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Theme"
+style = "Jazz"
+composer = "Miles Davis"
+piece = "Up Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "fc6c9b1f-e1ad-40b9-8db5-559d97d417fc"
+location = "Colorado_Cookbook:240"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 243, printed page 240.
+	- form as printed: Intro(1)-A(8 with 1st/2nd endings)-B(8)-C(8).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1 | c2:m7 f:7 | bes1 | c2:m7 f:7 | \myEndLine
+		bes1:7 | ees2:7 e:dim7 | \myEndLine
+	} \alternative {
+		{ bes1 | c2:m7 f:7 | \myEndLineVoltaNotLast }
+		{ bes1 | bes1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:7 | d1:7 | g1:7 | g1:7 | \myEndLine
+	c1:7 | c1:7 | f1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes1 | c2:m7 f:7 | bes1 | c2:m7 f:7 | \myEndLine
+	bes1:7 | ees2:7 e:dim7 | bes1 | bes1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Up Swing" 4 = 240
+	\time 4/4
+	\key bes \major
+
+	r2 r8 d'8 \tuplet 3/2 { f'8 g'8 f'8 } |
+
+	\repeat volta 2 {
+		d'8 bes4. r2 |
+		r4 a'8 g'8 r8 d'8 \tuplet 3/2 { f'8 g'8 f'8 } |
+		d'8 bes4. r2 |
+		r4 a'8 g'8 r8 d'8 \tuplet 3/2 { f'8 g'8 f'8 } |
+		d'8 bes4. r2 |
+		r4 a'8 g'8 r8 d'8 \tuplet 3/2 { f'8 g'8 f'8 } |
+	} \alternative {
+		{ d'8 bes4. r4 a'4 | g'8 a'8 bes'8 c''8 r8 d'8 \tuplet 3/2 { f'8 g'8 f'8 } | }
+		{ d'8 bes4. r4 a'4 | g'8 a'8 bes'8 c''8 r2 | }
+	}
+
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+
+	d'8 bes4. r2 |
+	r4 a'8 g'8 r8 d'8 \tuplet 3/2 { f'8 g'8 f'8 } |
+	d'8 bes4. r2 |
+	r4 a'8 g'8 r8 d'8 \tuplet 3/2 { f'8 g'8 f'8 } |
+	d'8 bes4. r2 |
+	r4 a'8 g'8 r8 d'8 \tuplet 3/2 { f'8 g'8 f'8 } |
+	d'8 bes4. r4 a'4 |
+	g'8 a'8 bes'8 c''8 r2 |
+}
+{% endif %}

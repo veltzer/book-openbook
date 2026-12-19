@@ -1,0 +1,120 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Changuiri"
+style = "Jazz"
+composer = "Luigi Texidor"
+piece = "Guaracha"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4c5eea17-7576-4242-9504-73757c7ab7c5"
+location = "Latin_Real_Book:127"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 136, printed page 127.
+	- form as printed: Intro(8)-A(4)-B(8)-C(8)-D(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	d2:m7 c | g1:7.9- | c1:7 | f1:7.9- | \myEndLine
+	bes1:7 | a1:7.5+ | d2:m6.9 c:9 | d2:m6.9 d:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g2:m gis:dim7 | a1:7.5+ | d2:m c4 g:7/b | bes2:7 a:7 | \myEndLine
+	d2:m6.9 c:9 | d1:m6.9 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:m6.9 | d1:7.9- | g2:m g:m7+ | g1:m6 | \myEndLine
+	a1:7.9- | d2:m6.9 c:9 | d2:m6.9 c:9 | d1:m6.9 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d1:m6.9 | a2:m7.5- d:7.9- | g1:m6.9 | bes1:9 | \myEndLine
+	a1:7 | ees1:13.11+ | d1:m6.9 | aes2:13 g:13 | \myEndLine
+	d1:m9.11 | s1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	g1:m6 | d2:m bes | d1:m6 | g2:m6 bes:13 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Guaracha" 2 = 104
+	\time 2/2
+	\key c \major
+
+	s1 |
+	s1 |
+	r2 r4 r8 d''8 |
+	f''4 e''4 d''4 c''4 |
+	d''2. r4 |
+	e''1 |
+	d''1~ |
+	d''2 r4 d'8 f'8 |
+
+	g'2. r4 |
+	e'2. r4 |
+	f'2 r2 |
+	s1 |
+	r1 |
+	r2 r4 d'8 f'8 |
+
+	a'1~ |
+	a'2 r4 d'8 f'8 |
+	g'2. r4 |
+	g'4 a'4 bes'4 g'4 |
+	a'2. r4 |
+	r4 g'4 fis'4 g'4 |
+	a'1~ |
+	a'2 r4 r8 d'8 |
+
+	a'2 \tuplet 3/2 { g'4 f'4 e'4 } |
+	f'2. r4 |
+	g'2 \tuplet 3/2 { f'4 e'4 d'4 } |
+	f'2. r4 |
+	e'2 \tuplet 3/2 { f'4 g'4 a'4 } |
+	g'2 \tuplet 3/2 { f'4 e'4 d'4 } |
+	f'1~ |
+	f'2 r2 |
+	d'2 r2 |
+	r4 d'8 e'8 f'8 g'8 a'8 bes'8 |
+
+	d''4 c''4 bes'4 a'4 |
+	bes'2. r4 |
+	r8 d'8 e'8 f'8 g'8 a'8 bes'8 c''8 |
+	d''1 |
+}
+{% endif %}

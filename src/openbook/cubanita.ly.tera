@@ -1,0 +1,125 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Cubanita"
+style = "Jazz"
+composer = "Victor Mendoza"
+piece = "Jazz Songo/Iyesá"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "46691696-57cc-48a3-a3d8-824c65ec3c72"
+location = "Latin_Real_Book:139"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody (top voice) and chord changes by eye from the scanned The Latin Real Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 158, printed page 139.
+	- form as printed: 8-bar Intro (with 1st/2nd endings), 12-bar A section (with 1st/2nd/3rd endings), 8-bar B section (Iyesá/Songo).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		s1 | f2:7.9+.5+ ees2:7.9+.5+ | s2 des2:9.5- | des2:9.5- c2:7.9-.5+ | \myEndLine
+		f2:7.9+.5+ ees2:7.9+.5+ |
+	} \alternative {
+		{ s1 | des2:9.11+ c2:7.9-.5+ | s2. f4:7.9+.5+ | \myEndLineVoltaNotLast }
+		{ d1:7.9+.5+ | s1 | g1:7.9+.5+ | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 3 {
+		c1:m | c2:m6 c2:m5+ | g1:7 | s1 | \myEndLine
+		c1:m | c2:m6 b4:m7 bes4:m9 | \myEndLine
+		bes2:m9 ees2:9 | aes1:m9 | b1:9 | bes1:m9 | \myEndLine
+	} \alternative {
+		{ a1:9.5- | aes1:sus4.9 | d1:7.9+.5+ | g1:7.5+ | \myEndLineVoltaNotLast }
+		{ a1:13.9- | s1 | b1:13 | bes2:13.9-.5- ees2:maj9/bes | \myEndLineVoltaNotLast }
+		{ a1:13.9- | aes2:sus4.9 bes2:sus4.9 | des2:sus4.9 ees2:sus4.9 | ges2:sus4.9 f2:7.9+.5+ | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1:maj9/bes | s1 | ces1:maj7/bes | bes1:7.9+.5+ | \myEndLine
+	ees1:maj9/bes | s1 | a1:7.9+.5+ | d1:7.9+.5+ | \myEndLine
+	g1:m9 | e1:7.9+.5+ | ees1:maj7 | d1:7.9+.5+ | \myEndLine
+	g1:m9 | d1:7.9+.5+ | g1:7.5+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz Songo/Iyesá" 2 = 128
+	\time 4/4
+	\key c \minor
+
+	\repeat volta 2 {
+		r1 |
+		r2 r4 r8 aes'8 |
+		g'4 r4 r4 r8 ges'8 |
+		f'4 r4 r4 r8 e'8 |
+		ees'4 r4 r4 r8 aes'8 |
+	} \alternative {
+		{ g'4 r4 r4 r8 ges'8 | f'4 r4 r4 r8 e'8 | ees'2. r8 aes'8 | }
+		{ r2 r4 r8 fis'8 | g'4 a'4 b'4 c''4 | d''1 | }
+	}
+
+	\repeat volta 3 {
+		g''1 ~ |
+		g''2. r8 f''8 |
+		e''8 d''8 c''8 b'8 c''8 d''8 ees''8 f''8 |
+		g''1 ~ |
+		g''1 ~ |
+		g''2. r8 f''8 |
+		ees''8 d''8 c''8 bes'8 aes'4 bes'4 |
+		des''2. c''4 |
+		b'8 a'8 g'8 fis'8 g'4 a'4 |
+		bes'2. r8 g'8 |
+	} \alternative {
+		{ a'4 r4 r4 r8 gis'8 | a'4 r4 r4 r8 d''8 | e''2. r4 | r1 | }
+		{ a'8 g'8 f'8 e'8 d'4 e'4 | f'4 g'4 a'4 b'4 | cis''1 | d''1 | }
+		{ a'4 r4 r4 r8 aes'8 | bes'4 c''4 des''4 ees''4 | f''4 ges''4 aes''4 bes''4 | c'''1 | }
+	}
+
+	g''1 ~ |
+	g''1 |
+	ges''1 ~ |
+	ges''2. r8 d''8 |
+	g''1 ~ |
+	g''1 |
+	fis''1 ~ |
+	fis''2. r8 d''8 |
+	d''2. r4 |
+	e''2. r4 |
+	ees''2. r4 |
+	d''2. r4 |
+	d''1 ~ |
+	d''1 |
+	g''1 |
+}
+{% endif %}

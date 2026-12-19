@@ -1,0 +1,116 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Capullito De Alelí"
+style = "Jazz"
+composer = "Rafael Hernández"
+piece = "Son"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "6a46ff2b-cd1d-4dc8-bd52-2e9eb0aa12ff"
+location = "Latin_Real_Book:111"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned The Latin Real Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 130, printed page 111.
+	- form as printed: 4-bar Intro, 16-bar A section (with 1st/2nd endings), 16-bar B section.
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	e2 d2 | a2 e2:7 | a1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		e1:7 | s1 | a1 | s1 | \myEndLine
+		e1:7 | s1 | a1 | gis2:7 g2:7 | \myEndLine
+		fis1:7 | s1 | b1:m | s1 | \myEndLine
+		e2 d2 | a2 e2:7 |
+	} \alternative {
+		{ a1 | s1 | \myEndLineVoltaNotLast }
+		{ a1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	cis1:7 | s1 | fis1:m | s1 | \myEndLine
+	cis1:7 | s1 | fis1:m | s1 | \myEndLine
+	b1:7 | s1 | e1 | s1 | \myEndLine
+	b1:7 | s1 | e1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Son" 4 = 168
+	\time 4/4
+	\key a \major
+
+	r4 e'8 fis'8 g'8 gis'8 a'8 b'8 |
+	cis''4 b'4 a'4 g'4 |
+	a'2. r4 |
+	r2 r4 cis''8 d''8 |
+
+	\repeat volta 2 {
+		d''8 cis''8 b'8 cis''8 b'8 a'8 b'4 |
+		r4 r8 b'8 a'8 g'8 fis'8 gis'8 |
+		a'4 a'2. ~ |
+		a'2 r4 r8 c''8 |
+		b'8 a'8 gis'8 a'8 b'8 a'8 gis'8 a'8 |
+		r4 r8 gis'8 a'8 b'8 cis''8 d''8 |
+		e''2 ~ e''8 r8 b'8 cis''8 |
+		d''8 cis''8 b'8 cis''8 d''8 cis''8 b'8 a'8 |
+		cis''2 ~ cis''8 r8 cis''8 b'8 |
+		a'8 gis'8 fis'8 gis'8 a'8 gis'8 fis'8 e'8 |
+		d'2 ~ d'8 r8 e'8 fis'8 |
+		g'8 gis'8 a'8 b'8 cis''4 b'4 |
+	} \alternative {
+		{ a'1 | r2 r4 cis''8 d''8 | }
+		{ a'2 r4 gis'8 a'8 | }
+	}
+
+	b'1 ~ |
+	b'2 r8 b'8 a'8 gis'8 |
+	a'8 b'8 a'8 gis'8 fis'4 r4 |
+	r2 r4 gis'8 a'8 |
+	b'8 a'8 gis'8 a'8 b'8 a'8 gis'8 a'8 |
+	r4 r8 gis'8 a'8 b'8 cis''8 d''8 |
+	e''2 ~ e''8 r8 b'8 cis''8 |
+	d''8 cis''8 b'8 cis''8 d''8 cis''8 b'8 a'8 |
+	cis''2 ~ cis''8 r8 cis''8 b'8 |
+	a'8 gis'8 fis'8 gis'8 a'8 gis'8 fis'8 e'8 |
+	b1 ~ |
+	b2 r4 e'8 fis'8 |
+	g'8 gis'8 a'8 b'8 cis''4 b'4 |
+	a'2 r4 r8 gis'8 |
+	e''1 ~ |
+	e''1 |
+}
+{% endif %}

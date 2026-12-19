@@ -1,0 +1,92 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Eastern Joy Dance"
+style = "Jazz"
+composer = "Mulgrew Miller"
+piece = "Guiro"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "95244f8e-01cd-4e6a-89b0-6ad53f8636ce"
+location = "Latin_Real_Book:187"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 206, printed page 187.
+	- form as printed: A(12)-B(8 with 1st/2nd endings).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	b1.:m7.5- | d1.:7.9+.5+ | g2.:m9 ees:maj7.5- | g2.:m9 ees:maj7.5- | \myEndLine
+	g2.:m9 ees:maj7.5- | g2.:m9 ees:maj7.5- | b1.:m7.5- | d1.:7.9+.5+ | \myEndLine
+	g2.:m9 ees:maj7.5- | g2.:m9 ees:maj7.5- | g2.:m9 ees:maj7.5- | g2.:m9 ees:maj7.5- | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		e1.:m9.5- | a1.:13.9- | aes1.:9.4 | aes1.:7.9+.5+ | \myEndLine
+		d1.:6.9.11+ | bes2.:13.9- bes:7.9+.5+ | \myEndLine
+	} \alternative {
+		{ ees2.:m9 ces:maj9.5- | ees2.:m9 ces:maj9.5- | ees2.:m9 ces:maj9.5- | ees2.:m9 bes:13.9- | \myEndLineVoltaNotLast }
+		{ ees1.:m9 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Guiro" 4 = 200
+	\time 6/4
+	\key bes \major
+
+	r4 d''4 ees''4 f''4 g''4 a''4 |
+	fis''2. d''2. |
+	g''1. |
+	g''1. |
+	g''1. |
+	g''1. |
+	r4 d''4 ees''4 f''4 g''4 a''4 |
+	fis''2. d''2. |
+	g''1. |
+	g''1. |
+	g''1. |
+	g''1. |
+
+	\repeat volta 2 {
+		gis''2. fis''2. |
+		a''2. g''2. |
+		bes''2. aes''2. |
+		c'''2. b''2. |
+		a''2. r2. |
+		d''2. c''2. |
+	} \alternative {
+		{ bes'1. | bes'1. | bes'1. | bes'1. | }
+		{ bes'1. | }
+	}
+}
+{% endif %}

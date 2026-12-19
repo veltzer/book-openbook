@@ -1,0 +1,79 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "A Song For Nicholas"
+style = "Jazz"
+composer = "Bob Montgomery"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a25e1a6e-fda4-4b44-ae14-6f75efb17f23"
+location = "Colorado_Cookbook:11"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 14, printed page 11.
+	- form as printed: A(8)-B(8).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:maj7 | ees1:maj7 | aes1:maj7 | des1:maj7 | \myEndLine
+	c1:maj7 | ees1:maj7 | aes1:maj7 | des1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:maj7 | c1:maj7 | ges1:maj7 | ges1:maj7 | \myEndLine
+	c1:maj7 | c1:maj7 | des1:maj7 | des1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 132
+	\time 4/4
+	\key c \major
+
+	r8 g'4. g'4. fis'8 |
+	g'8 d'8 e'8 f'8~ f'4 g'8 aes'8~ |
+	aes'4. bes'8 fis'8 g'8 g'4~ |
+	g'1 |
+	r8 g'4. g'4. ees'8 |
+	f'8 aes'8 g'8 bes'8~ bes'4 a'8 g'8~ |
+	g'1~ |
+	g'2 r8 ees'8 f'8 g'8~ |
+
+	g'4. c''8 c''4 bes' |
+	g'4. e'8~ e'2 |
+	\tuplet 3/2 { r2 f'4 } ges'4 a'4 |
+	bes'4. f'8~ f'2 |
+	\tuplet 3/2 { r4 f'8 } g'4 c''4. bes'8 |
+	a'4. g'8~ g'4. f'8~ |
+	f'8 r8 f'2.~ |
+	f'1 |
+}
+{% endif %}

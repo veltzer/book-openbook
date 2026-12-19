@@ -1,0 +1,105 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Dom De Iludir"
+style = "Jazz"
+composer = "Caetano Veloso"
+piece = "Samba Canção"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e83ee072-5077-42b4-b6ce-1b94c3603254"
+location = "Latin_Real_Book:181"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned The Latin Real Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 200, printed page 181.
+	- form as printed: 1-bar pickup, 12-bar A section, 12-bar B section (repeat around A-B), plus 2-bar Coda.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	e1:13 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		a1:maj9 | s1 | g2:m7 c2:sus4.13 | f1:maj7 | \myEndLine
+		d2:13 d2:7.9-.5+ | g1:m9 | bes1:m9 | ees1:9 | \myEndLine
+		aes2:maj9 aes2:6.9 | aes2:sus4.9 aes2:7.9-.5+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	des1:maj9 | b1:m9 | e1:7.9-.5+ | a1:maj9 | \myEndLine
+	g2:13 fis2:7.9-.5+ | b1:13 | b1:9.13- | e2:sus4.13 e2:7.9- | \myEndLine
+	a2:maj9 fis2:7.9+.5+ | b2:m9 e2:13.9- | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	b2:m9 e2:13.9- | a1:maj9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba Canção" 2 = 110
+	\time 2/2
+	\key a \major
+
+	r2 \tuplet 3/2 { r4 a'4 b'4 } |
+
+	\repeat volta 2 {
+		\tuplet 3/2 { cis''4 b'4 a'4 } b'2 ~ |
+		\tuplet 3/2 { b'4 a'4 g'4 } a'4 g'4 |
+		\tuplet 3/2 { f'4 g'4 f'4 } e'2 ~ |
+		\tuplet 3/2 { e'4 d'4 c'4 } d'4 c'4 |
+		r2 \tuplet 3/2 { r4 bes'4 a'4 } |
+		\tuplet 3/2 { bes'4 a'4 g'4 } a'4 g'4 |
+		\tuplet 3/2 { aes'4 g'4 f'4 } g'4 f'4 |
+		\tuplet 3/2 { f'4 ees'4 des'4 } ees'4 des'4 |
+		c'1 ~ |
+		c'2 \tuplet 3/2 { r4 aes'4 bes'4 } |
+
+		\tuplet 3/2 { c''4 bes'4 aes'4 } bes'2 ~ |
+		\tuplet 3/2 { bes'4 aes'4 ges'4 } aes'4 ges'4 |
+		f'4 e'8 d'8 ~ d'2 |
+		cis'1 |
+		r2 \tuplet 3/2 { r4 b'4 a'4 } |
+		\tuplet 3/2 { b'4 a'4 g'4 } \tuplet 3/2 { a'4 g'4 fis'4 } |
+		\tuplet 3/2 { g'4 fis'4 e'4 } \tuplet 3/2 { fis'4 e'4 d'4 } |
+		e'2 \tuplet 3/2 { d'4 cis'4 b4 } |
+		a2. r4 |
+		r2 \tuplet 3/2 { r4 a'4 b'4 } |
+	}
+
+	r1 |
+	a'1\fermata |
+}
+{% endif %}

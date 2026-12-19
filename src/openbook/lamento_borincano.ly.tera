@@ -1,0 +1,104 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Lamento Borincano"
+style = "Jazz"
+composer = "Rafael Hernandez"
+piece = "Guaracha"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ee0efd7e-f4cb-4d9a-8565-f9674a10e210"
+location = "Latin_Real_Book:279"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 298, printed page 279.
+	- form as printed: Intro(16)-A(8 with 1st/2nd endings)-B(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f1:m | ges1 | f1:m | ees1:m | \myEndLine
+	f1:m7 | f1:m7 | ges1:maj7.5- | ges1:maj7.5- | \myEndLine
+	f1:m7 | f1:m7 | ees2:m7 d:m7 | d1:m7 | \myEndLine
+	d1:m7 | d1:m7 | c2 bes/c | c2 ges/c | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:m6 | f1:m6 | ees2:m7 aes:9 | des2:maj7 g:m7.5- | \myEndLine
+	} \alternative {
+		{ c1:7 | c1:7 | f1:m | g2:m7.5- c:7 | \myEndLineVoltaNotLast }
+		{ c1:7 | c1:7 | f1:m6 | f1:m6 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1:7 | des1:7 | c1:7 | c1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Guaracha" 2 = 176
+	\time 2/2
+	\key f \minor
+
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	r4 c''4 d''4 ees''4 |
+	c''4 d''4 ees''4 f''4 |
+	ees''2. r4 |
+	r1 |
+	f''4 ees''4 d''4 c''4 |
+	bes'4 c''4 d''4 ees''4 |
+	d''2. r4 |
+	r1 |
+	d''4 c''4 b'4 a'4 |
+	g'4 a'4 b'4 c''4 |
+	c''2. r4 |
+	r1 |
+
+	\repeat volta 2 {
+		c''4 bes'4 aes'4 g'4 |
+		f'2. r4 |
+		bes'4 aes'4 g'4 f'4 |
+		aes'2. r4 |
+	} \alternative {
+		{ g'2. r4 | r4 c''4 bes'4 aes'4 | f'2. r4 | r1 | }
+		{ g'2. r4 | r4 c''4 bes'4 aes'4 | f'2. r4 | r1 | }
+	}
+
+	bes'4 aes'4 g'4 f'4 |
+	aes'2. r4 |
+	g'2. r4 |
+	r1 |
+}
+{% endif %}

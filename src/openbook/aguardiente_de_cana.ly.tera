@@ -1,0 +1,96 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Aguardiente De Cana"
+style = "Jazz"
+composer = "Miguel Barcasnegras"
+piece = "Guaracha"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "200c11e6-ae9c-4697-bdc6-b3694f256a78"
+location = "Latin_Real_Book:19"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 28, printed page 19.
+	- form as printed: Intro(9)-A(16)-B(12).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | b2:m7.5- e:7.9+ | a1:m7 | d1:7.9+ | g2:m9 s2 | ges2:7.11+ f:6 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f2:maj7 g:m7 | a2:m7 bes:maj7 | a2:m7 g:m7 | f1:maj7 | \myEndLine
+	f2:maj7 g:m7 | a2:m7 bes:maj7 | a2:m7 g:m7 | f1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	b2:m7.5- e:7 | a2:m7 d:7 | g2:m7 c:7 | f2:maj7 f:6/c | \myEndLine
+	e2:m7.5- a:7.9-.5- | d2:m9 g:7.5- | g2:m9 c:13.9- | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Guaracha" 2 = 174
+	\time 2/2
+	\key f \major
+
+	r2 r4 r8 c''8 |
+	r4 c''4 r4 c''4 |
+	r8 c''8 r8 c''8~ c''2 |
+	c''1~ |
+	c''2 r2 |
+	r8 b'8 c''8 d''8 c''4 b'4 |
+	c''4 d''4 e''4 d''4 |
+	r4 c''4 r4 bes'4 |
+	a'4 g'4 f'4 a'8 c''8~ |
+	c''4 bes'4 a'4 g'4 |
+
+	a'4 g'4 f'4 g'4 |
+	a'4 bes'4 c''4 a'4 |
+	g'4 f'4 e'4 f'4 |
+	g'4 r8 c''8 c''8 c''8 c''4 |
+	a'4 g'4 f'4 g'4 |
+	a'4 bes'4 c''4 a'4 |
+	g'4 f'4 e'4 f'4 |
+	g'4 r8 c''8 c''8 c''8 c''4 |
+
+	d''2. r4 |
+	r2 r8 c''8 c''8 c''8 |
+	d''4. c''8~ c''2 |
+	r2 r4 r8 c''8 |
+	d''4. c''8~ c''8 bes'8 a'8 g'8 |
+	a'4. g'8~ g'2 |
+	r8 fis'8 g'8 a'8 bes'4 a'4 |
+	g'2 r2 |
+}
+{% endif %}

@@ -1,0 +1,181 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Picadillo (a la Puente)"
+style = "Jazz"
+composer = "Tito Puente"
+piece = "Mambo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "28ad302a-0f28-4ed3-9705-353e7e5166b5"
+location = "Latin_Real_Book:409"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 428-429, printed pages 409-410.
+	- form as printed: Intro (5 bars) - A (4 bars, repeated) - B (6 bars) - C (6 bars) - D (4 bars) - E (6 bars) - F (4 bars, repeated) - G (6 bars) - H (4 bars, repeated with 1st/2nd endings) - I (8 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+		a1:m13 | a1:m13 |
+	}
+	a1:m13 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		a1:m13 | a1:m13 | a1:m13 | a1:m13 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		a1:m | g1 | a1:m | g1 | \myEndLine
+	}
+	a1:m6.9 | a1:m6.9 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		a1:m13 | a1:m13 | a1:m13 | e1:7.9+.5+/b | \myEndLine
+	}
+	a1:m6.9 | a1:m6.9 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		a1:m13 | a1:m13 |
+	}
+	a1:m6.9 | a1:m6.9 | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	\repeat volta 2 {
+		a1:m13 | a1:m13 | a1:m13 | a1:m13 | \myEndLine
+	}
+	a1:m13 | a1:m13 | \myEndLine
+	\endPart
+
+	\myMark "F"
+	\startPart
+	\repeat volta 2 {
+		a1:m9 | a1:m6.9 | a1:m9 | a1:m6.9 | \myEndLine
+	}
+	\endPart
+
+	\myMark "G"
+	\startPart
+	\repeat volta 2 {
+		a1:m9 | a1:m6.9 |
+	}
+	a1:m13 | a1:m13 | a1:m13 | a1:m13 | \myEndLine
+	\endPart
+
+	\myMark "H"
+	\startPart
+	\repeat volta 2 {
+		a1:m13 | a1:m13 | a1:m13 |
+	} \alternative {
+		{ a1:m13 | \myEndLineVolta }
+		{ s1 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "I"
+	\startPart
+	\repeat volta 2 {
+		a1:m13 | a1:m13 | a1:m13 | bes1:9.11+ | \myEndLine
+	}
+	a1:m13 | a1:m13 | a1:m13 | a2:m13 d2:9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Mambo" 2 = 108
+	\time 2/2
+	\key a \minor
+
+	r2 r4 a'4 |
+	\repeat volta 2 {
+		a'4 r4 r2 | r2 r4 a'4 |
+	}
+	a'4 r4 r2 | r2 r8 c''8 d''4 |
+
+	\repeat volta 2 {
+		a'4 r8 a'8 r8 a'8 r8 a'8 | r4 a'4 r2 | a'4 r8 a'8 r8 a'8 r8 a'8 | r4 a'4 r2 |
+	}
+
+	\repeat volta 2 {
+		r8 a'8 r8 c''8 r8 b'8 r8 a'8 | r8 g'8 r8 b'8 r8 a'8 r8 g'8 | r1 | r1 |
+	}
+	a'4 a'8 r8 r8 a'8 r4 | r4 r8 a'8 r2 |
+
+	\repeat volta 2 {
+		e''2 r8 d''8 r8 e''8~ | e''2 d''2 | e''2 r8 d''8 r8 b'8 | r4 r8 b'8 c''4 d''4 |
+	}
+	a'4 a'8 r8 r8 a'8 r4 | r4 r8 a'8 r2 |
+
+	\repeat volta 2 {
+		r1 | r1 |
+	}
+	a'4 a'8 r8 r8 a'8 r4 | r4 r8 a'8 r2 |
+
+	\repeat volta 2 {
+		a''4. g''8 r8 g''8 r8 a''8~ | a''1 | a''4. g''8 r8 g''8 r8 e''8~ | e''2. r4 |
+	}
+	a'4 a'8 r8 r8 a'8 r4 | r4 r8 a'8 r2 |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+
+	\repeat volta 2 {
+		a''4. g''8 r8 g''8 r8 a''8~ | a''1 |
+	}
+	a''4. g''8 r8 g''8 r8 e''8~ | e''2. r4 | a'4 a'8 r8 r8 a'8 r4 | r4 r8 a'8 r2 |
+
+	\repeat volta 2 {
+		a'4 r4 r2 | r2 r4 a'4 | a'4 r4 r2 |
+	} \alternative {
+		{ r2 r4 a'4 | }
+		{ r2 r8 c''8 d''4 | }
+	}
+
+	\repeat volta 2 {
+		a'4 r8 a'8 r8 a'8 r8 a'8 | r4 a'4 r2 | a'4 r8 a'8 r8 a'8 r8 a'8 | r4 a'4 r2 |
+	}
+	a'4 r8 a'8 r8 a'8 r8 a'8 | r4 r8 c''8 d''4 r4 | a'4 r8 a'8 r8 a'8 r8 a'8 | r4 a'4 r8 a'8 r4 |
+}
+{% endif %}

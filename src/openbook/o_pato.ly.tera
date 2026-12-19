@@ -1,0 +1,83 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "O Pato"
+style = "Jazz"
+composer = "Jaime Silva, Neuza Teixiera"
+piece = "Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "061a5108-acb7-4a43-a4f7-5ef5f02cb8ad"
+location = "Latin_Real_Book:369"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 388-389, printed pages 369-370.
+	- form as printed: A (8 bars) - B (8 bars) - C (16 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1:6.9 | d1:6.9 | e1:9 | e1:9 | \myEndLine
+	e1:m9 | a1:9 | d1:maj9 | g2:9 a2:7.9- | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:6.9 | d1:6.9 | e1:9 | e1:9 | \myEndLine
+	e1:m9 | a1:9 | d1:maj9 | d1:maj9 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a1:m7 | a2:m9 d2:7.9- | g1:maj9 | g1:6 | \myEndLine
+	e1:9 | a1:13 | d1:maj7 | a2:m7 d2:9 | \myEndLine
+	g2:maj7 g2:m6 | fis2:m7 d2:9 | g2:maj7 g2:m6 | fis2:m7 d2:9 | \myEndLine
+	g1:maj7 | d2:maj7 e2:m7 | e2:9 b2:7.9-.5+ | e2:m9 a2:9 | \myEndLine
+	d1:maj9 | e1:9 | e2:m9 a2:13 | d1:6.9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba" 2 = 100
+	\time 2/2
+	\key d \major
+
+	b8 d'4.~ d'4 r4 | r8 d'8 e'8 d'8 b8 d'8 e'8 d'8 | gis8 b4.~ b8 b4.~ | b8 b8 c'8 b8 gis8 b8 c'8 b8 |
+	g8 bes4.~ bes8 g8 a8 bes8 | r4 d'8 e'8 fis'8 e'8 d'8 e'8 | d'8 d'4.~ d'4 d'8 d'8~ | d'8 d'4.~ d'4 r4 |
+
+	b8 d'4.~ d'4 r4 | r8 d'8 e'8 d'8 b8 d'8 e'8 d'8 | gis8 b4.~ b8 b4.~ | b8 b8 c'8 b8 gis8 b8 c'8 b8 |
+	g8 bes4.~ bes4 cis'8 d'8~ | d'8 e'8 fis'8 e'8 d'8 e'8 d'8 e'8 | d'2 r8 d'8 e'8 d'8~ | d'8 d'8 e'8 d'8 r4 r8 c'8 |
+
+	r8 e'4 d'8 c'4 d'8 e'8~ | e'2. bes'4 | b'8 a'4.~ a'8 g'8 fis'8 e'8 | g'8 fis'8 e'8 d'8 e'8 fis'8 g'8 a'8 |
+	fis'2. r8 d'8 | e'8 d'8 e'8 d'8 e'8 fis'8 d'4~ | d'2. r4 | r2 r8 d'8 e'8 d'8 |
+	b8 d'4.~ d'8 bes8 c'8 d'8~ | d'8 a4.~ a4 r8 d'8 | b8 d'4.~ d'8 bes8 c'8 d'8~ | d'8 a4.~ a4 r4 |
+	r8 f'4.~ f'8 e'8 d'8 e'8~ | e'8 d'8 e'8 d'8 e'8 fis'8 e'8 g'8~ | g'8 fis'8 e'8 d'8 e'2 | r8 e'8 d'8 e'8 d'8 e'8 d'8 e'8~ |
+	e'8 d'4.~ d'4. b8~ | b4. a8~ a2 | r8 b4.~ b4. b8~ | b4. b8~ b2 |
+	r8 g4.~ g4. g8~ | g4. g8~ g4 r8 b8~ | b8 d'4.~ d'4 r4 | r1 |
+}
+{% endif %}

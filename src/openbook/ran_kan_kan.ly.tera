@@ -1,0 +1,196 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Ran Kan Kan"
+style = "Jazz"
+composer = "Tito Puente"
+piece = "Mambo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b85dd1fe-ab51-4d90-b319-b38bef913b1f"
+location = "Latin_Real_Book:433"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 452-453, printed pages 433-434.
+	- form as printed: Intro (6 bars) - A (4 bars, repeated) - B (5 bars) - C (4 bars, repeated) - D (6 bars) - E (4 bars, repeated) - F (8 bars) - G (4 bars) - H (4 bars, repeated) - I (12 bars) - J (6 bars) - K (4 bars, repeated with 1st-2nd/3rd endings) - L (12 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	d1 | d4 c8 e8 d2 | c8 e8 c8 d8 s2 | s1 | \myEndLine
+	d1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1 | a1:m7 | d1 | a1:m7 | \myEndLine
+	}
+	d1 | a1:m7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		d1 | a1:m7 | d1 | a1:m7 | \myEndLine
+	}
+	d1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		d1 | a1:m7 | d1 | a1:m7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	d1 | a1:m7 | d1 | a1:m7 | d1 | a1:m7 | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	\repeat volta 2 {
+		d1 | a1:m7 | d1 | a1:m7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "F"
+	\startPart
+	\repeat volta 2 {
+		d1 | a1:m7 | d1 | a1:m7 | \myEndLine
+	}
+	\repeat volta 2 {
+		d1 | a1:m7 | d1 | a1:m7 | \myEndLine
+	}
+	d1 | a1:m7 | d1 | a1:m7 | \myEndLine
+	\endPart
+
+	\myMark "G"
+	\startPart
+	d1 | d1 | d1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "H"
+	\startPart
+	\repeat volta 2 {
+		d1 | a1:m7 | d1 | a1:m7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "I"
+	\startPart
+	d1 | a1:m7 | d1 | a1:m7 | \myEndLine
+	d1 | a1:m7 | d1 | a1:m7 | \myEndLine
+	d1 | a1:m7 | d1 | a1:m7 | \myEndLine
+	\endPart
+
+	\myMark "J"
+	\startPart
+	d1 | d1 | d1 | s1 | d1 | a1:m7 | \myEndLine
+	\endPart
+
+	\myMark "K"
+	\startPart
+	\repeat volta 2 {
+		d1 | a1:m7 | d1 |
+	} \alternative {
+		{ a1:m7 | \myEndLineVolta }
+		{ a1:m7 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "L"
+	\startPart
+	d1 | a1:m7 | d1 | a1:m7 | \myEndLine
+	d1 | a1:m7 | d1 | a1:m7 | \myEndLine
+	d1 | a1:m7 | d1 | g1:6.9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Mambo" 2 = 202
+	\time 2/2
+	\key g \major
+
+	r4 a'4 r4 a'4 | r4 a'4 r2 | r1 | r8 a'8 b'8 c''8 r4 r8 a'8 |
+	a'4 a'4 a'4 a'4 | r1 |
+
+	\repeat volta 2 {
+		r4 a'4 r4 a'4 | r4 a'4 r2 | r4 a'4 r4 a'4 | r4 a'4 r2 |
+	}
+	r4 a'4 r4 a'4 | r4 a'4 r2 |
+
+	\repeat volta 2 {
+		r4 d''8 d''8 r8 d''8 r8 d''8~ | d''2 r2 | r4 d''8 d''8 r8 d''8 r8 d''8~ | d''2 r2 |
+	}
+	a'4 a'4 a'4 a'4 |
+
+	\repeat volta 2 {
+		r4 d''4 r4 d''4 | r2 r4 d''4 | r4 d''4 r4 d''4 | r2 r4 d''4 |
+	}
+
+	r4 d''4 r4 d''4 | r2 r4 d''4 | r4 d''4 r4 d''4 | r2 r4 d''4 | r4 d''4 r4 d''4 | r2 r4 d''4 |
+
+	\repeat volta 2 {
+		r4 d''4 r4 d''4 | r2 r4 d''4 | r4 d''4 r4 d''4 | r2 r4 d''4 |
+	}
+
+	\repeat volta 2 {
+		r4 a'4 r4 a'4 | r2 r4 a'4 | r4 a'4 r4 a'4 | r2 r4 a'4 |
+	}
+	\repeat volta 2 {
+		\tuplet 3/2 { r8 a'8 b'8 } \tuplet 3/2 { c''8 d''8 e''8 } r4 a'4 | r1 | \tuplet 3/2 { r8 a'8 b'8 } \tuplet 3/2 { c''8 d''8 e''8 } r4 a'4 | r1 |
+	}
+	r4 a'4 r4 a'4 | r2 r4 a'4 | r4 a'4 r4 a'4 | r2 r4 a'4 |
+
+	a'4 r4 r4 a'4 | r2 r4 a'4 | r2 d''4 d''4 | d''2 r2 |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+
+	r4 a'4 r4 a'4 | r2 r4 a'4 | r4 a'4 r4 a'4 | r2 r4 a'4 |
+	r4 a'4 r4 a'4 | r2 r4 a'4 | r4 a'4 r4 a'4 | r2 r4 a'4 |
+	r4 a'4 r4 a'4 | r2 r4 a'4 | r4 a'4 r4 a'4 | r2 r4 a'4 |
+
+	a'4 r4 r4 a'4 | r2 r4 a'4 | r2 d''4 d''4 | d''2 r2 | r1 | r1 |
+
+	\repeat volta 2 {
+		b'8 a'8~ a'4~ a'2~ | a'4 g'8 a'8~ a'4 b'8 c''8~ | c''2~ c''4. b'8 |
+	} \alternative {
+		{ r8 d''8~ d''2 r4 | }
+		{ r8 d''8~ d''4 r2 | }
+	}
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | a'4 r4 a'4 r4 | g'1 |
+}
+{% endif %}

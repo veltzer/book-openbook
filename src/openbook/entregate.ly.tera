@@ -1,0 +1,114 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Entregate"
+style = "Jazz"
+composer = "Arturo Ortiz, Ralph Irizarry, Sammy Figueroa"
+piece = "Funk - Salsa"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "788c3fce-e558-4c65-8208-de34cad8fca1"
+location = "Latin_Real_Book:209"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 228, printed page 209.
+	- form as printed: Intro(16)-A(16)-B(8).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f1:9 | f1:9 | f1:9 | f1:9 | \myEndLine
+	f1:7 | f1:7 | f1:7 | f1:7 | \myEndLine
+	f1:7 | f1:7 | f1:7 | f1:7 | \myEndLine
+	f1:7 | f1:7 | f1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f1:7 | f1:7 | f1:7 | f1:7 | \myEndLine
+	f1:7 | f1:7 | f1:7 | f1:7 | \myEndLine
+	f1:7 | f1:7 | f1:7 | f1:7 | \myEndLine
+	f1:7 | f1:7 | f1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:13 | bes1:13 | bes1:13.11+ | bes1:13.11+ | \myEndLine
+	f1:7 | f1:7 | f1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Funk - Salsa" 2 = 110
+	\time 2/2
+	\key f \major
+
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	r4 c'8 d'8 ees'4 f'4 |
+	g'4 a'4 bes'4 c''4 |
+	d''2. r4 |
+	r1 |
+	r4 c'8 d'8 ees'4 f'4 |
+	g'4 a'4 bes'4 c''4 |
+	d''2. r4 |
+	r1 |
+	r4 c'8 d'8 ees'4 f'4 |
+	g'4 a'4 bes'4 c''4 |
+	d''2. r4 |
+	r2 r4 r8 f'8 |
+
+	c''4 bes'4 a'4 g'4 |
+	f'4 g'4 a'4 bes'4 |
+	c''2. r4 |
+	r2 r4 r8 f'8 |
+	ees''4 des''4 c''4 bes'4 |
+	aes'4 bes'4 c''4 des''4 |
+	ees''2. r4 |
+	r2 r4 r8 f'8 |
+	c''4 bes'4 a'4 g'4 |
+	f'4 g'4 a'4 bes'4 |
+	c''2. r4 |
+	r2 r4 r8 f'8 |
+	ees''4 des''4 c''4 bes'4 |
+	aes'4 bes'4 c''4 des''4 |
+	ees''2. r4 |
+	r2 r4 r8 f'8 |
+
+	bes'4 a'4 g'4 f'4 |
+	ees'4 f'4 g'4 a'4 |
+	bes'2. r4 |
+	r2 r4 r8 f'8 |
+	ees''4 des''4 c''4 bes'4 |
+	aes'4 bes'4 c''4 des''4 |
+	c''2. r4 |
+	r1 |
+}
+{% endif %}

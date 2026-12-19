@@ -1,0 +1,104 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Baia (a.k.a. Bahia)"
+style = "Jazz"
+composer = "Ary Barroso, Ray Gilbert"
+piece = "Bossa Nova"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "636551ae-740c-4dfe-996d-d5e97303f49c"
+location = "Latin_Real_Book:67"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 76, printed page 67.
+	- form as printed: Intro(4)-A(16)-B(12).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	ees1:7 | ees1:7 | ees1:7 | ees1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	ees1:7 | ees1:7 | ees1:7 | ees1:7 | \myEndLine
+	ees1:7 | ees1:7 | ees1:7 | aes1:maj7 | \myEndLine
+	des1:9.5- | des1:9.5- | g2:m7 c:7.9- | f2:m7 bes:7.9+ | \myEndLine
+	ees2 e:dim7 | f2:m7 bes:7 | ees1:6 | ees1:6 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1:6 | e1:dim7 | f1:m6 | bes1:7 | \myEndLine
+	g1:m7 | ges1:dim7 | f1:m7 | c1:7.5+ | \myEndLine
+	f1:m7 | bes1:7 | ees1:maj7 | ees1:6 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bossa Nova" 2 = 96
+	\time 2/2
+	\key ees \major
+
+	r4 bes4 des'4 bes4 |
+	r4 bes4 des'4 bes4 |
+	r4 bes4 des'4 bes4 |
+	r4 bes4 des'4 bes4 |
+
+	des''1~ |
+	des''2. bes'4 |
+	g'1~ |
+	g'2 r4 bes'4 |
+	des''4 c''4 bes'4 aes'4 |
+	g'4 f'4 ees'4 des'4 |
+	c'1~ |
+	c'2 r4 c''4 |
+	des''4 c''4 bes'4 aes'4 |
+	g'4 f'4 ees'4 des'4 |
+	c'4 d'4 ees'4 f'4 |
+	g'1 |
+	ees'1~ |
+	ees'1~ |
+	ees'1~ |
+	ees'2 r4 bes'4 |
+
+	\tuplet 3/2 { g'4 f'4 ees'4 } d'2~ |
+	d'4 ees'4 f'4 g'4 |
+	aes'1~ |
+	aes'2 r4 bes'4 |
+	bes'2. a'4 |
+	aes'2. g'4 |
+	c''1~ |
+	c''2 r4 bes'4 |
+	\tuplet 3/2 { aes'4 g'4 f'4 } ees'2~ |
+	ees'4 f'4 g'4 aes'4 |
+	\tuplet 3/2 { g'4 f'4 ees'4 } d'2 |
+	ees'1 |
+}
+{% endif %}

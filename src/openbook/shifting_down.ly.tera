@@ -1,0 +1,81 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Shifting Down"
+style = "Jazz"
+composer = "Kenny Dorham"
+piece = "Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d246dd3b-8435-4691-bd0f-e8037ee0b377"
+location = "Colorado_Cookbook:197"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 200, printed page 197.
+	- form as printed: Intro(1)-A(12 with 1st/2nd endings).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:7 | ees1:7 | bes1:7 | bes1:7 | \myEndLine
+		ees1:7 | ees1:m | d1:m | des1:m | \myEndLine
+		c1:m7 | f1:7 | bes1:7 | \myEndLine
+	} \alternative {
+		{ bes1:7 | \myEndLineVoltaNotLast }
+		{ bes1:7 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Blues" 4 = 160
+	\time 4/4
+	\key bes \major
+
+	r2 r8 fis8 \tuplet 3/2 { g8 a8 bes8 } |
+
+	r8 des''8 bes'8 g'8 r8 des''8 bes'8 g'8 |
+	cis''4 g'4 bes'8 g'8 f'4 |
+	r8 g'8 a'8 bes'8 c''8 d''8 ees''8 f''8 |
+	r8 g''8 ees''8 c''8 bes'8 g'8 f'8 d'8 |
+	\tuplet 3/2 { ges''8 f''8 e''8 } ees''8 des''8 c''8 bes'8 aes'8 f'8 |
+	a'8 d''8 \tuplet 3/2 { c''8 b'8 a'8 } g'4. f'8 |
+	aes'8 des''8 \tuplet 3/2 { c''8 bes'8 aes'8 } f'4. e'8 |
+	g'8 c''8 \tuplet 3/2 { bes'8 a'8 g'8 } f'4 ees''4 |
+	\tuplet 3/2 { f''8 ees''8 des''8 } c''8 bes'8 a'8 g'8 f'8 e'8 |
+	r8 d'8 f'8 bes'8~ bes'2 |
+	r8 fis'8 \tuplet 3/2 { g'8 a'8 bes'8 } c''2 |
+	bes'2 r2 |
+}
+{% endif %}

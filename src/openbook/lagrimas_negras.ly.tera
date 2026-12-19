@@ -1,0 +1,101 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Lagrimas Negras"
+style = "Jazz"
+composer = "Miguel Matamoros"
+piece = "Bolero-Son"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0db6c136-0607-41b4-9c4e-424176ab97c8"
+location = "Latin_Real_Book:277"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 296, printed page 277.
+	- form as printed: Intro(4)-A(16)-B(6).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f1:m | c1:m/ees | d2:7.9- g:7 | c1:m | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	c1:m | c1:m | f1:m | f1:m | \myEndLine
+	bes1:7 | bes1:7 | ees1:maj7 | d2:m7.5- g:7 | \myEndLine
+	c1:m | c1:m | f1:m | d2:m7.5- g:7 | \myEndLine
+	c1:m | c1:m | d1:7.9- | g1:7 | c1:m | d2:m7.5- g:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:m | c1:m | f1:m | f1:m | \myEndLine
+	bes1:7 | bes1:7 | ees1:maj7 | d1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bolero-Son" 4 = 100
+	\time 4/4
+	\key c \minor
+
+	r8 f'8 g'8 aes'8 c''4 bes'8 aes'8 |
+	g'4 f'4 ees'4 d'4 |
+	c'4 d'4 ees'4 f'4 |
+	g'2 r2 |
+
+	g'2 r4 c''4 |
+	\tuplet 3/2 { bes'4 aes'4 g'4 } f'4 ees'4 |
+	f'2. r4 |
+	r2 r4 g'4 |
+	f'2 r4 bes'4 |
+	\tuplet 3/2 { aes'4 g'4 f'4 } ees'4 d'4 |
+	ees'2. r4 |
+	r2 r4 g'4 |
+	g'2 r4 c''4 |
+	\tuplet 3/2 { bes'4 aes'4 g'4 } f'4 ees'4 |
+	f'2. r4 |
+	r4 c''4 \tuplet 3/2 { bes'4 aes'4 g'4 } |
+	aes'2. r4 |
+	r4 c''4 \tuplet 3/2 { bes'4 aes'4 g'4 } |
+	aes'2. r4 |
+	r2 \tuplet 3/2 { g'4 f'4 ees'4 } |
+	f'2. r4 |
+	r1 |
+
+	\tuplet 3/2 { g'4 f'4 ees'4 } d'4 c'4 |
+	d'4 ees'4 f'4 g'4 |
+	aes'2. r4 |
+	r2 r4 r8 g'8 |
+	f'4 g'4 aes'4 bes'4 |
+	c''4 bes'4 \tuplet 3/2 { aes'4 g'4 f'4 } |
+	g'2. r4 |
+	r2 r4 r8 g'8 |
+}
+{% endif %}

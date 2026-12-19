@@ -1,0 +1,102 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Eighty One"
+style = "Jazz"
+composer = "Ron Carter"
+piece = "Med. Latin/Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c30c551a-f0c6-4928-a774-09edf2f49222"
+location = "New_Real_1:79-80"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 pages: real_books_archive.gi/newreal1.pdf, PDF pages 94-95, printed pages 79-80.
+	- form as printed: A (12 bars), B (12 bars), solo on C (12 bars, omitted slash-only solo chorus), D.C. al Coda (6-bar Coda).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:sus4.9 | bes1:sus4.9 | f1:sus4.9 | s1 | \myEndLine
+	bes1:sus4.9 | s1 | f1:sus4.9 | s1 | \myEndLine
+	c1:sus4.9 | bes1:sus4.9 | f1:sus4.9 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:sus4.9 | bes1:sus4.9 | f1:sus4.9 | s1 | \myEndLine
+	bes1:sus4.9 | s1 | f1:sus4.9 | s1 | \myEndLine
+	c1:sus4.9 | bes1:sus4.9 | f1:sus4.9 | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	f1:sus4.9 | s1 | s1 | s1 | \myEndLine
+	f1:sus4.9 | s1 | \endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Latin/Rock" 4 = 140
+	\time 4/4
+	\key f \major
+
+	r4 \tuplet 3/2 { r8 f'8 a'8 } \tuplet 3/2 { c''4 bes'4 a'4 } |
+	g'8 bes'8 ~ bes'4 ees''4 d''4 |
+	r2 r4 r8 c''8 |
+	des''8 c''8 bes'8 aes'8 bes'8 c''4. |
+
+	r4 g'2. ~ |
+	g'2 g'8 d''8 r4 |
+	r1 |
+	r1 |
+	c''1 ~ |
+	c''1 ~ |
+	c''1 ~ |
+	c''1 |
+
+	f'8 g'8 f'8 c'8 r2 |
+	g'8 aes'8 g'8 bes'8 ~ bes'8 c''8 r4 |
+	r1 |
+	r1 |
+	r1 |
+	r2 r8 d''8 r4 |
+	r1 |
+	r1 |
+	g'1 ~ |
+	g'1 ~ |
+	g'1 ~ |
+	g'1 |
+
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1\fermata |
+}
+{% endif %}

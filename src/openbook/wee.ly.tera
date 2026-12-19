@@ -1,0 +1,120 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Wee (Allen's Alley)"
+style = "Jazz"
+composer = "Denzil Best"
+piece = "Fast Be-Bop"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a6d80125-1d98-4637-8e1b-6ebcfc3fd542"
+location = "New_Real_3:408"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 418, printed page 408.
+	- form as printed: 8-bar Intro/Ending, AABA (16-bar A, 8-bar B, 8-bar C).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		s1 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes2:6 g2:m7 | c2:m7 f2:7 | d2:m7 g2:7 | c2:m7 f2:7 | \myEndLine
+	bes2:6 bes2:7 | ees2:6 e2:dim7 | bes4:6/f f4:7 bes2:6 | s1 | \myEndLine
+	bes2:6 g2:m7 | c2:m7 f2:7 | d2:m7 g2:7 | c2:m7 f2:7 | \myEndLine
+	bes2:6 bes2:7 | ees2:6 e2:dim7 | bes4:6/f f4:7 bes2:6 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:7 | s1 | g1:7 | s1 | \myEndLine
+	c1:7 | s1 | f1:7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes2:6 g2:m7 | c2:m7 f2:7 | d2:m7 g2:7 | c2:m7 f2:7 | \myEndLine
+	bes2:6 bes2:7 | ees2:6 e2:dim7 | bes4:6/f f4:7 bes2:6 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast Be-Bop" 2 = 140
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+		f'4. aes'8 ~ aes'4 bes'4 |
+		r8 bes'8 \tuplet 3/2 { aes'8 f'8 d'8 } f'4\staccato d'4\staccato |
+		r1 | r1 |
+		r1 | r1 | r1 | r1 |
+	}
+
+	d''4..\staccato c''16 r4 r8 c''8 |
+	c''8\staccato bes'8\staccato r8 a'8 a'8\staccato g'8\staccato r8 f'8 |
+	f'8\staccato d'8\staccato r8 f'8 ~ f'4. d'8 |
+	ees'8 f'8 r4 r2 |
+	d'4\staccato c'4\staccato d'4. f'8 |
+	r8 g'8 r8 g'8 ~ g'8 f'8 d'8 c'8 |
+	d'4\staccato c'4\staccato d'4\staccato r4 |
+	r1 |
+
+	d''4..\staccato c''16 r4 r8 c''8 |
+	c''8\staccato bes'8\staccato r8 a'8 a'8\staccato g'8\staccato r8 f'8 |
+	f'8\staccato d'8\staccato r8 f'8 ~ f'4. d'8 |
+	ees'8 f'8 r4 r2 |
+	d'4\staccato c'4\staccato d'4. f'8 |
+	r8 g'8 r8 g'8 ~ g'8 f'8 d'8 c'8 |
+	d'4\staccato c'4\staccato d'4\staccato r4 |
+	r2 r4 r8 f'8 |
+
+	fis'8 ees'8 d'8 c'8 ~ c'8 d'8 r4 |
+	r2 r8 d'8 g'8 b'8 |
+	d''8 c''8 b'8 a'8 ~ a'2 |
+	r2 r4 r8 ees'8 |
+	e'8 d'8 c'8 bes8 ~ bes8 c'8 r4 |
+	r2 r8 c'8 f'8 aes'8 |
+	c''8 bes'8 aes'8 g'8 ~ g'2 |
+	r1 |
+
+	d''4..\staccato c''16 r4 r8 c''8 |
+	c''8\staccato bes'8\staccato r8 a'8 a'8\staccato g'8\staccato r8 f'8 |
+	f'8\staccato d'8\staccato r8 f'8 ~ f'4. d'8 |
+	ees'8 f'8 r4 r2 |
+	d'4\staccato c'4\staccato d'4. f'8 |
+	r8 g'8 r8 g'8 ~ g'8 f'8 d'8 c'8 |
+	d'4\staccato c'4\staccato d'4\staccato r4 |
+	r1 |
+}
+{% endif %}

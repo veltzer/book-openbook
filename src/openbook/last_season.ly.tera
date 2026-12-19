@@ -1,0 +1,127 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Last Season"
+style = "Jazz"
+composer = "Maria Schneider"
+piece = "Straight 8ths"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0d435c8a-50ba-4021-a6a7-02fa6a64a424"
+location = "New_Real_3:207"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 205, printed page 207.
+	- form as printed: Freely 3/4 Intro, 4/4 vamp, A section (with mixed 4/4, 6/8, 5/4, 6/4, 3/4 meters and 1st/2nd endings), B (Solos).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\time 3/4
+	ees2.:m9 | g4:9.5+ ges2:maj7 | c4:7.9- b4:13 bes4:7.9- | ees4.:m11 aes4.:7.9- | \myEndLine
+	g4:7.11+.9+ bes4/ges b4:13.11+ | bes4:13 a4:13.9- | aes4:m9 aes4:m9/bes | b4:13 aes4:m9/bes | \myEndLine
+	\time 4/4
+	ees1:m7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees1:m7 | s1 | ces1:maj7 | s1 | \myEndLine
+		aes1:m9 | aes2:m6.9/bes aes2:m9/bes | ees1:m7 | ees1:m6.11 | \myEndLine
+		\time 6/8 ees2.:m7.6 | \time 4/4 g4:13.9+ g4:13.11+ bes2/ges | ees1:sus4.9 | \myEndLine
+		\time 5/4 f4 b4:13.11+ bes2:13.9- | \time 6/4 a1.:13.9- | \myEndLine
+	} \alternative {
+		{ \time 5/4 aes1:m7 bes4 | \time 4/4 s1 | b1:7 | \time 3/4 s2. | \time 5/4 aes1:m9 bes4 | \time 6/4 s1. | \myEndLineVoltaNotLast }
+		{ \time 5/4 aes1:m7 bes4 | \time 6/4 s1. | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\time 4/4
+	ees1:m7 | s1 | ces1:maj7 | s1 | \myEndLine
+	aes2:m7 bes2:7.9-.5+ | ees1:m7 | s1 | s1 | \myEndLine
+	ces1:maj7 | s1 | aes1:m7 | bes1:7.9-.5+ | ees1:m7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Straight 8ths" 4 = 124
+	\time 3/4
+	\key ees \minor
+
+	ees'8 f'8 ges'4. aes'8 |
+	bes'8 aes'8 f'2 |
+	e'8 f'8 ges'8 aes'8 bes'8 ces''8 |
+	bes'8. aes'16 ges'4. f'8 |
+	g'8 a'8 b'4 cis''4 |
+	d''8 ees''8 d''4 c''4 |
+	aes'4. bes'8 c''8 bes'8 |
+	dis''2 ees''8 f''8 |
+	\time 4/4
+	ees'1 |
+	r1 |
+
+	\repeat volta 2 {
+		r8 ges'8 f'8 bes'8 ~ bes'2 ~ |
+		bes'2. r4 |
+		r4 ees''2 ~ ees''8 des''8 ~ |
+		des''1 |
+		r8 c''8 bes'4 ees''2 ~ |
+		ees''4. bes'8 ~ bes'2 ~ |
+		bes'2 ~ bes'8 f''8 ~ f''8 ees''8 ~ |
+		ees''1 |
+		\time 6/8
+		r8. bes'16 ~ bes'8 ees''4. |
+		\time 4/4
+		ees''4. ees''8 ~ ees''2 ~ |
+		ees''1 ~ |
+		\time 5/4
+		ees''4 d''2 ~ d''2 |
+		\time 6/4
+		cis''1 ~ cis''2 |
+	} \alternative {
+		{ \time 5/4 ees'4. f'8 ges'2 aes'4 | \time 4/4 bes'1 | dis'1 | \time 3/4 ees'2. | \time 5/4 ees'4. f'8 ges'2 aes'4 | \time 6/4 bes'2 f'2 ~ f'2 | }
+		{ \time 5/4 ees'4. f'8 ges'2 aes'4 | \time 6/4 bes'2 f'2 ~ f'2 | }
+	}
+
+	\time 4/4
+	ges''1 ~ |
+	ges''1 ~ |
+	ges''8 ees''8 ~ ees''4 ~ ees''8 des''8 ~ des''8 bes'8 ~ |
+	bes'1 ~ |
+	bes'1 |
+	r8 ges'8 f'8 ges'8 bes'8 ees''8 ~ ees''8 des''8 ~ |
+	des''4 r8 des''8 ees''8 des''8 ~ des''8 ces''8 ~ |
+	ces''2. ~ ces''8 bes'8 ~ |
+	bes'1 |
+	r1 |
+	r1 |
+}
+{% endif %}

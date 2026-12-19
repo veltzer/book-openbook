@@ -1,0 +1,167 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "American Gothic"
+style = "Jazz"
+composer = "Bob Berg"
+piece = "Med. Funk"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d5e18c34-44a9-492e-b635-2bf2709d9501"
+location = "New_Real_3:13-14"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 pages: real_books_archive.gi/newreal3.pdf, PDF pages 23-24, printed pages 13-14.
+	- form as printed: 4-bar Intro (with 1st/2nd endings), A (4 bars), B (6 bars), C (6 bars), D (4-bar tenor solo), E (2 bars), F (6 bars), G (6 bars), D.S. al Coda (6-bar Coda).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		d1:sus4.9 | s1 |
+	} \alternative {
+		{ s1 | s1 | \myEndLineVoltaNotLast }
+		{ s1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	d1:5 | d2:6.9 c2:6.9 | \myEndLine
+	d2:5 bes4/a b4:m11 | s4 bes4/g c4/bes s4 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:5 | ees1:5 | \myEndLine
+	ees2:maj9 f4:5 des4/c | d1:m11 | \myEndLine
+	ees8:5 f8:5 des8:5 ees8:5 bes8:5 c8:5 ees8:5 f8:5 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes2 c2:5.9 | bes4 c4:5.9 d2:5.9 | \myEndLine
+	g1:m | d4/g b4:m fis4:sus4/b b4/fis | fis4:m5.9/a f4:5.9/a | \myEndLine
+	a2:maj7 f4:5.9/a bes4:m9 | f4:m9 a4:m e4:m7 des4:maj7.11+ | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	c1/f | d1:m7 | des1:maj9 | ees2:6.9 f2:5.9 | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	f4 ees4 d2:m7 | des4 c4 bes4 bes4:13.11+ | \myEndLine
+	\endPart
+
+	\myMark "F"
+	\startPart
+	aes2 c4 f4:m7 | e1:maj7 | ges2 aes2 | \myEndLine
+	aes2 c4:m7 f4:m7 | e1:maj7 | ges4 aes2 ees4/g | \myEndLine
+	f1:m7 | c2/f e2:7.9+.5+ | a2:m e2:m7 | des1:maj7.11+ | \myEndLine
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	\repeat volta 2 {
+		c2/f a4:m7 d4:m7 | des1:maj9 | ees2:6.9 f2:5.9 | \myEndLine
+	}
+	bes4 c4:5.9 des4 a4:7.9+.5+ | d2:m7 f4/g bes4/c | \myEndLine
+	c2/f a4:m7 d4:m7 | des1:maj9 | ees2:6.9 f2:5.9 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	ees8:5 f8:5 des8:5 ees8:5 bes8:5 c8:5 ees8:5 f8:5 | \myEndLine
+	\repeat volta 4 {
+		f1:sus4.9 | s1 |
+	} \alternative {
+		{ s1 | \myEndLineVoltaNotLast }
+		{ ees8:5 f8:5 bes8:5 c8:5 des8:5 ees8:5 ees8 f8 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Funk" 4 = 126
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		r1 |
+		r1 |
+	} \alternative {
+		{ r1 | r1 | }
+		{ r1 | }
+	}
+
+	r8 d'16 e'16 g'16 a'8. d'8 e'16 g'16 a'8. |
+	r8 d'16 e'16 g'16 a'16 d''16 c''16 ~ c''2 |
+	r8 d'16 e'16 g'16 a'8. a'8 bes'8 d''8 c''8 ~ |
+	c''4 \tuplet 3/2 { d'8 e'8 fis'8 } g'8 a'8 b'8 c''8 |
+
+	r8 f'16 g'16 bes'16 c''8. f'8 g'16 bes'16 c''8. |
+	r8 f'16 g'16 bes'16 c''16 f''16 ees''16 ~ ees''2 ~ |
+	ees''4 r8 f'16 g'16 bes'16 c''8. d''8 c''8 ~ |
+	c''2. r16 bes'16 c''16 d''16 |
+	ees''8 bes'8 f''8 c''8 des''8 aes'8 ees''8 bes'8 |
+	f''8 c''8 g''8 d''8 ees''8 bes'8 f''8 c''8 |
+
+	f''8 d''8 ees''8 c''8 d''2 ~ |
+	d''2 r16 bes'16 c''16 d''16 ees''16 f''8. |
+	f''8 d''8 ees''8 c''8 d''2 ~ |
+	d''2 r2 |
+	r8 d'16 e'16 g'16 a'8. bes'8 c''8 \tuplet 3/2 { d''8 c''8 bes'8 } |
+	a'4. g'8 \tuplet 3/2 { fis'8 g'8 a'8 } b'8 cis''8 |
+	d''8 e''8 \tuplet 3/2 { fis''8 e''8 d''8 } cis''2 |
+	\tuplet 3/2 { b'8 cis''8 d''8 } c''8 bes'8 \tuplet 3/2 { a'8 g'8 f'8 } e'4 |
+	\tuplet 3/2 { d'8 e'8 f'8 } g'8 e'8 ~ e'2 |
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 |
+
+	r1 | r1 | r1 |
+	r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 |
+	}
+	r1 | r1 |
+	r1 | r1 | r1 |
+
+	ees''8 bes'8 f''8 c''8 des''8 aes'8 ees''8 bes'8 |
+	\repeat volta 4 {
+		r1 | r1 |
+	} \alternative {
+		{ r1 | }
+		{ ees''8 bes'8 f''8 c''8 bes'8 c''8 des''8 ees''8 | }
+	}
+}
+{% endif %}

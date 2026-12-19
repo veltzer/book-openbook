@@ -1,0 +1,119 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Satellite"
+style = "Jazz"
+composer = "John Coltrane"
+piece = "Up Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ab9d82bd-a27f-42b5-b3bd-aef5b5ef2041"
+location = "Colorado_Cookbook:190"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 193, printed page 190.
+	- form as printed: A(8)-B(8)-C(8)-D(16).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2:maj7 bes:7 | ees2:maj7 fis:7 | b2:maj7 d:7 | g2:m7 c:7 | \myEndLine
+	f2:maj7 aes:7 | des2:maj7 e:7 | a2:maj7 c:7 | f2:m7 bes:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1:maj7 | a2:m7.5- d:7 | g1:m | g1:maj7 | \myEndLine
+	f2:m7 bes:7 | ees2:maj7 ges:7 | b2:maj7 d:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g2:maj7 bes:7 | ees2:maj7 fis:7 | b2:maj7 d:7 | g2:m7 c:7 | \myEndLine
+	f2:maj7 aes:7 | des2:maj7 e:7 | a2:maj7 c:7 | f2:m7 bes:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	ees1:maj7 | a2:m7.5- d:7 | g1 | c2:m7 f:7 | \myEndLine
+	d1:sus4.9 | d1:sus4.9 | d1:sus4.9 | d1:sus4.9 | \myEndLine
+	d1:sus4.9 | d1:sus4.9 | d1:sus4.9 | d1:sus4.9 | \myEndLine
+	d1:sus4.9 | d1:sus4.9 | aes1:maj7.11+ | g1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Up Swing" 4 = 240
+	\time 4/4
+	\key g \major
+
+	d'2 d'2 |
+	d'2 cis'2 |
+	dis'2 fis'2 |
+	g'4. f'8 r2 |
+	c'2 c'2 |
+	c'2 b2 |
+	cis'2 e'2 |
+	a'4. g'8~ g'4 f'8 g'8~ |
+
+	g'1 |
+	r8 f'8 g'8 f'8 bes'8 a'8 g'8~ |
+	g'2 r8 f'8 g'8 |
+	g'1 |
+	a'4. g'8 f'8 |
+	bes'8 aes'8 f'8 g'8 |
+	fis'4. d'8 e'8 fis'8 |
+
+	d'2 d'2 |
+	d'2 cis'2 |
+	dis'2 fis'2 |
+	g'4. f'8 r2 |
+	c'2 c'2 |
+	c'2 b2 |
+	cis'2 e'2 |
+	a'4. g'8~ g'4 f'8 g'8~ |
+
+	g'1 |
+	r8 f'8 g'8 f'8 bes'8 a'8 g'8 |
+	g'1 |
+	c''4. bes'8 a'4 |
+	d''2 e'8 f'8~ |
+	f'4. g'8 a'4~ |
+	a'2 g'8 f'8~ |
+	f'2 r8 e'8 |
+	d''2 e'8 f'8~ |
+	f'4. g'8 a'4~ |
+	a'2 g'8 f'8~ |
+	f'1 |
+	e'1 |
+	d'1 |
+	d'1 |
+	d'1 |
+	d'1 |
+}
+{% endif %}

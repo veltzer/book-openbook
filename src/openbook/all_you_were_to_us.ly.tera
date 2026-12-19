@@ -1,0 +1,147 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "All You Were To Us"
+style = "Jazz"
+composer = "Stefan Karlsson"
+piece = "Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a90ab8cd-4fcb-4501-b96d-8f4a52809a8e"
+location = "Colorado_Cookbook:17"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 20, printed page 17.
+	- form as printed: A(16 with 1st/2nd endings)-B(16)-C(12)-End(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s2. | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2.:maj7 | b2.:7.11+ | bes2.:maj7 | a2.:7.9-/cis | \myEndLine
+		d2.:m7 | d4.:m/cis d4.:m/c | b2.:m7.5- | bes4:m7 ees2:7.11+ | \myEndLine
+		a2.:m7 | bes2.:maj7 | a2.:m7 | d2.:7.9-.5+ | \myEndLine
+		g4.:m7 f4.:maj7/a |
+	} \alternative {
+		{ bes4:maj7 b4:dim7 c4:sus4 | c2.:7.9- | \myEndLineVoltaNotLast }
+		{ bes4.:maj7 c4.:7 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f2.:maj7 | des2.:7 | ges2.:maj7/des | ees2.:7.9+/des | \myEndLine
+	aes2.:m9/des | des4.:7.11+ des4.:7.11+/b | bes2.:m9 | a2.:7.11+ | \myEndLine
+	aes2.:m7 | des2.:7 | ges2.:maj7/des | ges2.:maj7/des | \myEndLine
+	c2.:sus4 | c2.:7.11+ | a2.:m7 | d2.:7 | g2.:m11 | c2.:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f2.:maj7 | b2.:7.11+ | bes2.:maj7 | a2.:7.9-/cis | \myEndLine
+	d2.:m7 | d4.:m/cis d4.:m/c | b2.:m7.5- | bes4:m7 ees2:7.11+ | \myEndLine
+	a2.:m7 | bes2.:maj7 | a2.:m7 | d2.:7.9-.5+ | \myEndLine
+	g4.:m7 f4.:maj7/a | bes4.:maj7 c4.:7 | f2.:maj7 | f2.:maj7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	f4.:maj7 bes4.:6 | a4.:m7 g4.:m7 | f2.:6 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz Waltz" 4 = 132
+	\time 3/4
+	\key f \major
+
+	r4 c'8 d'8 e'8 f'8 |
+
+	g'2 a'4 |
+	f'2 a'4 |
+	g'2 bes'4 |
+	\tuplet 4/6 { a'8 bes'8 c''8 d''8 } |
+	e''2. |
+	\tuplet 4/6 { r8 f''8 e''8 d''8 } |
+	a'2. |
+	r4 g'8 a'8 bes'8 c''8 |
+	d''2 c''4 |
+	d''2 bes'4 |
+	c''2 a'4 |
+	b'2 g'8 a'8 |
+	bes'4. c''4. |
+	d''4. e''4. |
+	f''2 r8 c'8 |
+	d''4. e''4. |
+
+	f''2.~ |
+	f''4 r8 des'8 ees'8 f'8 |
+	ges'4. aes'4. |
+	bes'2 r8 des'8 |
+	ees'4. f'4. |
+	ges'4. \tuplet 4/6 { aes'8 bes'8 c''8 d''8 } |
+	ees''2 d''4 |
+	cis''2 c''4 |
+	b'2.~ |
+	b'4 r8 des'8 ees'8 f'8 |
+	ges'4. aes'4. |
+	bes'2. |
+	e''2 d''8 c''8 |
+	\tuplet 4/6 { fis'8 g'8 a'8 b'8 } |
+	c''2 b'4 |
+	c''2 d''4 |
+	e''2. |
+	d''4 r8 c'8 d'8 e'8 |
+
+	g'2 a'4 |
+	f'2 a'4 |
+	g'2 bes'4 |
+	\tuplet 4/6 { a'8 bes'8 c''8 d''8 } |
+	e''2. |
+	\tuplet 4/6 { r8 f''8 e''8 d''8 } |
+	a'2. |
+	r4 g'8 a'8 bes'8 c''8 |
+	d''2 c''4 |
+	d''2 bes'4 |
+	c''2 a'4 |
+	b'2 g'8 a'8 |
+	bes'4. c''4. |
+	d''4. e''4. |
+	f''2.~ |
+	f''4 r4 r4 |
+
+	f''4. g''4. |
+	a''4. bes''4. |
+	c'''2. |
+}
+{% endif %}

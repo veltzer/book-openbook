@@ -1,0 +1,108 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Mixing"
+style = "Jazz"
+composer = "Airto Moreira"
+piece = "Samba in 7/4"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8661c4d3-b9ff-4001-9728-c92954095d5e"
+location = "Latin_Real_Book:337"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 356-357, printed pages 337-338.
+	- form as printed: A (8 bars in 7/4, repeated with 1st/2nd endings) - B (8 bars) - C (4 bars) - D (4 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		a1:13 g2.:13 | a1:13 b2.:13/a | a1:13 g2.:13 | a1:13 g2.:13 | \myEndLine
+		a1:13 g2.:13/a | a1:13 b2.:13/a | a1:13 g2.:13 |
+	} \alternative {
+		{ a1:13 g2.:13 | \myEndLineVolta }
+		{ a1:13 a2.:13 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d4:m9 d4:m6.9 g2:13 g2.:13 | c1:6.9 f2.:maj9 | fis1:m9 b2.:9 | f1:m9 f2.:m9 | \myEndLine
+	d4:m9 d4:m6.9 g2:13 g2.:13 | c1:6.9 f2.:maj9 | fis1:m9 b2.:9 | e1:9.4 e2.:9 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a1:13 g2.:13 | a1:13 b2.:13/a | a1:13 g2.:13 | a1:13 g2.:13 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	a1:13 g2.:13 | a1:13 g2.:13 | a1:13 g2.:13 | a1:13 a2.:13 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba in 7/4" 4 = 116
+	\time 7/4
+	\key a \major
+
+	\repeat volta 2 {
+		a'4 r8 e''8~ e''4 fis''4 g''4 r8 d''8~ d''8 e''8 d''4 |
+		a'4 r8 e''8~ e''8 fis''8 e''8 d''8 cis''8 d''8 cis''8 b'8 a'8 b'8 |
+		a'4. b'8 cis''8 d''8 cis''8 b'8 a'8 b'8 a'8 g'8 fis'8 g'8 |
+		a'1 g'2. |
+		a'4 r8 e''8~ e''4 fis''4 g''4 r8 d''8~ d''8 e''8 d''4 |
+		a'4 r8 e''8~ e''8 fis''8 e''8 d''8 cis''8 d''8 cis''8 b'8 a'8 b'8 |
+		a'4. b'8 cis''8 d''8 cis''8 b'8 a'8 b'8 a'8 g'8 fis'8 g'8 |
+	} \alternative {
+		{ a'1 g'2. | }
+		{ a'1 a'2. | }
+	}
+
+	a'2 b'4. c''8~ c''8 b'8 a'8 g'8 e'8 f'8 |
+	a'2 b'4. c''8~ c''8 b'8 a'8 g'8 e'8 f'8 |
+	gis'2 a'4. b'8~ b'8 a'8 gis'8 fis'8 d'8 e'8 |
+	f'1~ f'2. |
+	a'2 b'4. c''8~ c''8 b'8 a'8 g'8 e'8 f'8 |
+	a'2 b'4. c''8~ c''8 b'8 a'8 g'8 e'8 f'8 |
+	gis'2 a'4. b'8~ b'8 a'8 gis'8 fis'8 d'8 e'8 |
+	b'4. c''8 d''4. c''8 b'8 c''8 d''8 e''8 |
+
+	a'4 r8 e''8~ e''4 fis''4 g''4 r8 d''8~ d''8 e''8 d''4 |
+	a'4 r8 e''8~ e''8 fis''8 e''8 d''8 cis''8 d''8 cis''8 b'8 a'8 b'8 |
+	a'4. b'8 cis''8 d''8 cis''8 b'8 a'8 b'8 a'8 g'8 fis'8 g'8 |
+	a'1 g'2. |
+
+	r4 r8 e''8~ e''4 r4 r8 g'8 r8 e''8~ e''4 fis''4 |
+	g''4 r8 d''8~ d''4 e''4 d''4 r8 g'8~ g'8 e'8 d'4 |
+	e'4 fis'8 g'8 a'4 b'8 c''8 d''4 r8 g'8 e'8 d'8 |
+	e'4 r8 e''8~ e''4 r8 d''8~ d''8 g'8 e'8 d'8 r4 |
+}
+{% endif %}

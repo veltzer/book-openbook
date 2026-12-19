@@ -1,0 +1,84 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Bomba De Corazon"
+style = "Jazz"
+composer = "Eddie Palmieri"
+piece = "Bomba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2c29d74f-a295-4b72-abfa-7cf192a46080"
+location = "Latin_Real_Book:99"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 108, printed page 99.
+	- form as printed: Intro(16)-A(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | aes2:13 g:7.5+ | s1 | f2:m7 ees:7.5- | \myEndLine
+	aes2:13 g:7 | s1 | f2:m7 ees:7.5- | s1 | \myEndLine
+	aes2:13 g:7 | s1 | c1:m | s1 | \myEndLine
+	aes2:13 g:7 | g1:7.13- | s1 | c1:m6 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	c2:m c:m5+ | c1:m6 | c1:7 | c2:7/e f:m6 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bomba" 2 = 112
+	\time 2/2
+	\key c \minor
+
+	r4 g'4 aes'4 bes'4 |
+	c''2 b'2 |
+	r4 g'4 aes'4 bes'4 |
+	c''2 b'2 |
+	r4 g'4 aes'4 bes'4 |
+	c''2 b'2 |
+	r4 g'4 aes'4 bes'4 |
+	c''2 b'2 |
+	r4 ees''4 d''4 c''4 |
+	b'2 r4 g'4 |
+	c''4 d''4 ees''4 d''4 |
+	c''2 r2 |
+	r4 ees''4 d''4 c''4 |
+	b'2 r4 g'4 |
+	c''4 d''4 ees''4 d''4 |
+	c''2 r4 r8 g'8 |
+
+	c''4 c''4 b'4 c''4 |
+	d''4 c''4 b'4 c''4 |
+	ees''4 d''4 c''4 bes'4 |
+	a'2 r2 |
+}
+{% endif %}

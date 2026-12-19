@@ -1,0 +1,78 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Tokyo Blues"
+style = "Jazz"
+composer = "Horace Silver"
+piece = "Medium Swinging Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8e5207b3-1237-40ea-b216-717a10dd3616"
+location = "StandardsBook:481"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody (top voice) and chord changes by eye from the scanned The Standards Real Book page: real_books_archive.gi/The Standards Real Book.pdf, PDF page 472, printed page 481.
+	- form as printed: 16-bar A section (repeated).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		s1 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+		ees1:7 | d2:7.9- g2:7 | c1:m6 | s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swinging Latin" 4 = 174
+	\time 4/4
+	\key c \minor
+
+	\repeat volta 2 {
+		g'8 c''8 d''8 c''8 d''8 c''8\staccato r8 c''8\staccato |
+		r8 d''8 ~ d''8 c''8 ~ c''4 d''4 |
+		g'8 c''8 d''8 c''8 d''8 c''8\staccato r4 |
+		r1 |
+		g'8 c''8 d''8 c''8 d''8 c''8\staccato r8 c''8\staccato |
+		r8 d''8 ~ d''8 c''8 ~ c''4 d''4 |
+		g'8 c''8 d''8 c''8 d''8 ees''8 ~ ees''4 ~ |
+		ees''2 r2 |
+		g'8 c''8 d''8 c''8 d''8 c''8\staccato r8 c''8\staccato |
+		r8 d''8 ~ d''8 c''8 ~ c''4 d''4 |
+		g'8 c''8 d''8 c''8 d''8 c''8\staccato r4 |
+		r2 r4 r8 c''8 ~ |
+		c''2 r4 r8 c''8 |
+		fis'8 g'8 a'8 b'8 c''8 d''8 r8 d''8 ~ |
+		d''8 c''8 ~ c''2. ~ |
+		c''2. r4 |
+	}
+}
+{% endif %}

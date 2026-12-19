@@ -1,0 +1,90 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Steepian Faith"
+style = "Jazz"
+composer = "Kenny Kirkland"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5e4a7d52-3f58-4a3a-926b-4f5a660ac2b7"
+location = "New_Real_3:355"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 365, printed page 355.
+	- form as printed: 16-bar A section, 8-bar B section (played over AAB).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2:sus4.13 ges4:9.11+ a4:7.9+.5+ | b1:13.11+ | bes2:m11 ges2:13.11+ | s1 | \myEndLine
+	d2:7.9+.5+ ees2:9 | f2:sus4.7 c2/aes | ges2:13 g2:m11 | s1 | \myEndLine
+	c2:sus4.13 ges4:9.11+ a4:7.9+.5+ | b1:13.11+ | bes2:m11 ges2:13.11+ | s1 | \myEndLine
+	d2:7.9+.5+ ees2:9 | aes2:sus4.13 c2/bes | ces2:maj7.5- c2:sus4.7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1:sus4.13 | e2:m9 a2:7.9-.5+ | d1:m6.9 | s1 | \myEndLine
+	c4/des ees2.:sus4.13 | g4/aes ges4/a aes2:sus4.9/e | f2:sus4.9/des c2:sus4.13 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 116
+	\time 4/4
+	\key c \major
+
+	r4 \tuplet 3/2 { r8 a'8 bes'8 } c''4 r4 |
+	r8 f''8 \tuplet 3/2 { e''8 d''8 c''8 } \tuplet 3/2 { bes'8 a'8 bes'8 } c''8 e''8 ~ |
+	e''8 \tuplet 3/2 { d''8 c''8 ~ } c''2 ~ c''8 r8 |
+	r1 |
+	r8 \tuplet 3/2 { cis''8 d''8 e''8 } f''8 g''8 f''8 d''8 |
+	r8 \tuplet 3/2 { r8 c''8 bes'8 } a'8 bes'8 \tuplet 3/2 { g'8 f'8 d'8 } |
+	e'4 \tuplet 3/2 { r8 c''8 bes'8 } r8 \tuplet 3/2 { a'8 bes'8 ~ } bes'4 ~ |
+	bes'2 r2 |
+
+	r4 \tuplet 3/2 { r8 a'8 bes'8 } c''4 r4 |
+	r8 f''8 \tuplet 3/2 { e''8 d''8 c''8 } \tuplet 3/2 { bes'8 a'8 bes'8 } c''8 e''8 ~ |
+	e''8 \tuplet 3/2 { d''8 c''8 ~ } c''2 ~ c''8 r8 |
+	r1 |
+	r8 \tuplet 3/2 { cis''8 d''8 e''8 } f''8 g''8 f''8 d''8 |
+	r8 \tuplet 3/2 { r8 c''8 bes'8 } a'8 bes'8 \tuplet 3/2 { g'8 f'8 d'8 } |
+	e'4 \tuplet 3/2 { r8 c''8 bes'8 } r8 \tuplet 3/2 { a'8 bes'8 ~ } bes'4 ~ |
+	bes'2 r4 \tuplet 3/2 { r8 bes8 ces'8 } |
+
+	des'2 ~ des'8 e'8 \tuplet 3/2 { f'8 g'8 fis'8 } |
+	g'2 ~ g'8 bes'8 \tuplet 3/2 { c''8 d''8 ees''8 } |
+	e''2. \tuplet 3/2 { f'8 g'8 f'8 } |
+	e'2. r4 |
+	g'2 ~ g'8 e'8 \tuplet 3/2 { f'8 ees'8 des'8 } |
+	e'2 ~ e'8 fis'8 ~ fis'8 a'8 |
+	b'1 ~ |
+	b'2. r4 |
+}
+{% endif %}

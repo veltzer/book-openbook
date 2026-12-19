@@ -1,0 +1,121 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Camaleon"
+style = "Jazz"
+composer = "Ruben Blades"
+piece = "Son Montuno"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "225c73e9-8e65-42f0-9ebb-d0038f1e370a"
+location = "Latin_Real_Book:113"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 122, printed page 113.
+	- form as printed: Intro(16)-A(8)-B(12)-C(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	g1:m6 | g1:m6 | d2:m7.5- g:7 | c1:m6 | \myEndLine
+	c2:m7 f:7 | bes1:maj7 | ees1:maj7 | a1:7.9- | \myEndLine
+	d1:7 | d1:7 | g2:m6 c:13 | f2:13 bes:13 | \myEndLine
+	a2:13 aes:13 | g2:m6 c:13 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g1:m6 | g1:m6 | g1:m6 | d2:7 d:7.4 | \myEndLine
+	d2:7 d:7.4 | d1:7 | d1:7 | g1:m6 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:m6 | g2:m6 g:7 | d2:m7.5- g:7 | c1:m6 | \myEndLine
+	c1:m6 | g1:m6 | d1:7 | g2:m6 g:7 | \myEndLine
+	c1:m6 | g1:m6 | d1:7 | g2:m6 aes:9 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d2:7 c:m | g2:m c:m | d1:7 | d1:7 | \myEndLine
+	c2:m g:m6 | c2:m d:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Son Montuno" 2 = 134
+	\time 2/2
+	\key g \minor
+
+	d''4 bes'4 g'4 d'4 |
+	g'2. r4 |
+	r4 r8 c''8 d''4 c''4 |
+	bes'2. r4 |
+	r4 c''4 bes'4 a'4 |
+	bes'4 a'4 g'4 f'4 |
+	g'4 f'4 ees'4 d'4 |
+	e'4 fis'4 g'4 a'4 |
+	fis'2. r4 |
+	r1 |
+	g'4 a'4 bes'4 g'4 |
+	a'4 bes'4 c''4 a'4 |
+	b'4 cis''4 d''4 c''4 |
+	bes'4 r8 d''8 c''4 bes'4 |
+	a'4 g'4 r2 |
+
+	g'4 a'4 bes'4 g'4 |
+	r2 r8 d'8 g'8 a'8 |
+	bes'4 a'4 g'4 fis'4 |
+	a'2. r4 |
+	a'4 bes'4 c''4 a'4 |
+	r2 r8 d'8 fis'8 a'8 |
+	c''4 bes'4 a'4 g'4 |
+	g'2. r8 d'8 |
+
+	g'4 a'4 bes'4 g'4 |
+	r2 r8 d'8 g'8 a'8 |
+	bes'4 a'4 g'4 fis'4 |
+	ees'2. r8 c'8 |
+	ees'4 f'4 g'4 ees'4 |
+	r2 r8 d'8 g'8 a'8 |
+	c''4 bes'4 a'4 g'4 |
+	g'2. r8 d'8 |
+	ees'4 f'4 g'4 ees'4 |
+	r2 r8 d'8 g'8 a'8 |
+	c''4 bes'4 a'4 g'4 |
+	g'2 r2 |
+
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+}
+{% endif %}

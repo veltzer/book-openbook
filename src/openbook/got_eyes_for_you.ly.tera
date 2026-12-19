@@ -1,0 +1,101 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Got Eyes For You"
+style = "Jazz"
+composer = "Bob Montgomery"
+piece = "Bossa Nova"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8264e770-4a20-43a8-b7f3-ffc5bd4ef3de"
+location = "Colorado_Cookbook:81"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 84, printed page 81.
+	- form as printed: A(8 with 1st/2nd endings)-B(8)-C(8).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees1:maj7 | ees1:maj7 | aes1:maj7 | aes1:maj7 | \myEndLine
+		g1:m7 | c1:7.9- | f1:m7 | \myEndLine
+	} \alternative {
+		{ bes1:7.9- | \myEndLineVoltaNotLast }
+		{ g1:7.9- | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:maj7 | c1:maj7 | f1:maj7 | d2:m7 g:9 | \myEndLine
+	e1:m7 | a1:m7 | f1:maj7 | e1:m7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	ees1:maj7 | aes1:maj7 | f1:m7 | bes1:7.9- | \myEndLine
+	ees1:maj7 | ees1:maj7 | f1:m7 | bes1:7.9- | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bossa Nova" 4 = 132
+	\time 4/4
+	\key ees \major
+
+	r4 r8 bes8 ees'4 g'8 f'8~ |
+	f'1 |
+	r2 r8 ees'8 f'8 bes'8 |
+	aes'4 g'4 f'4 ees'8 f'8~ |
+	f'8 ees'8~ ees'2 r4 |
+	r8 g'8~ g'4 f'4 ees'8 d'8 |
+	c'4. bes8 ees'4 f'8 g'8~ |
+	g'2 f'4 ees'8 f'8~ |
+	f'1 |
+	f'1 |
+
+	r4 r8 g'8 b'4 d''8 c''8~ |
+	c''2 \tuplet 3/2 { b'4 a'4 g'4 } |
+	a'4. g'8~ g'2~ |
+	g'1 |
+	r4 r8 b'8 a'4 g'8 a'8~ |
+	a'2 r8 b8 c'8 d'8 |
+	e'1~ |
+	e'2. r4 |
+
+	r4 r8 bes'8 g'4 f'8 ees'8~ |
+	ees'2 \tuplet 3/2 { c'4 ees'4 g'4 } |
+	bes'2. ees'8 f'8 |
+	g'1 |
+	r4 r8 bes'8 g'4 f'8 ees'8~ |
+	ees'4. bes8 g'4 f'8 ees'8~ |
+	ees'1~ |
+	ees'2. r4 |
+}
+{% endif %}

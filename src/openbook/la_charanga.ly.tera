@@ -1,0 +1,79 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "La Charanga"
+style = "Jazz"
+composer = "Jose A. Fajardo"
+piece = "Descarga"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a11b0872-8118-42ce-a6bc-c80841ce2ce4"
+location = "Latin_Real_Book:261"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 280, printed page 261.
+	- form as printed: Intro(4)-A(4)-B(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	a4:m d c d | a2:m g4 a:m | s1 | g2 a:m | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	a1:m7/d | d1:7 | a1:m7/d | d1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a1:m7/d | d1:7 | a1:m7/d | d1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Descarga" 2 = 96
+	\time 2/2
+	\key g \major
+
+	e''4 d''4 c''4 b'4 |
+	a'4 b'4 c''4 d''4 |
+	e''4 d''4 c''4 b'4 |
+	a'2 r2 |
+
+	a'4 b'4 c''4 d''4 |
+	c''4 b'4 a'2 |
+	a'4 b'4 c''4 d''4 |
+	c''4 b'4 a'2 |
+
+	a'4 b'4 c''4 d''4 |
+	c''4 b'4 a'2 |
+	a'4 b'4 c''4 d''4 |
+	c''4 b'4 a'2 |
+}
+{% endif %}

@@ -1,0 +1,94 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Anatelio (The Happy People)"
+style = "Jazz"
+composer = "Airto Moreira"
+piece = "Med. Slow Batucada"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f2b10145-cb67-4bda-805f-95dfd2f8c631"
+location = "Latin_Real_Book:51"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 60, printed page 51.
+	- form as printed: Intro(4 with 1st/2nd endings)-A(12 with 1st/2nd endings).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		f2:m7 bes:9 | f2:m7 bes:9 | ees1:maj9 | \myEndLine
+	} \alternative {
+		{ ees1:maj9 | \myEndLineVoltaNotLast }
+		{ ees1:maj9 | ees1:maj9 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2:9 c:7.5+ | f1:13 | bes1:13 | g2:m7 c:7.9- | \myEndLine
+		f2:m7 bes:7.9- | ees1:maj9 | c1:m7 | f2:9 c:7.5+ | f1:13 | \myEndLine
+	} \alternative {
+		{ bes1:13.4 | ees2:maj9.6 bes:7.9- | ees2:maj9.6 c:m7 | \myEndLineVoltaNotLast }
+		{ bes1:13.4 | g1:7.9-.5+ | c1:m7.4 | c2:m7.4 d:m7 | g1:m7 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Slow Batucada" 2 = 94
+	\time 2/2
+	\key ees \major
+
+	\repeat volta 2 {
+		c''4 bes'8 aes'8~ aes'4 g'4 |
+		c''4 bes'8 aes'8~ aes'4 g'4 |
+		r4 r8 bes'8 c''4 d''4 |
+	} \alternative {
+		{ ees''4 d''8 c''8~ c''4 bes'4 | }
+		{ ees''4 d''8 c''8~ c''4 bes'4 | r8 bes'8 g'8 aes'8 bes'4 g'4 | }
+	}
+
+	\repeat volta 2 {
+		f'2. r4 |
+		r1 |
+		r1 |
+		g'2. r4 |
+		f'2. r4 |
+		r2 \tuplet 3/2 { bes'4 aes'4 g'4 } |
+		g'1 |
+		f'2. r4 |
+		r1 |
+	} \alternative {
+		{ d''8 c''8 bes'8 a'8 g'4 f'4 | g'1 | r8 bes'8 g'8 aes'8 bes'4 g'4 | }
+		{ d''8 c''8 bes'8 a'8 g'4 f'4 | g'1~ | g'1 | r8 c''8 d''8 ees''8 d''4 c''4 | bes'1 | }
+	}
+}
+{% endif %}

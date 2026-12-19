@@ -1,0 +1,145 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "In Love With Night"
+style = "Jazz"
+composer = "Andy LaVerne"
+piece = "Bright Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "505e6947-19e5-4c38-86a2-ba9afdf6100a"
+location = "New_Real_3:176"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 186, printed page 176.
+	- form as printed: AAB (24-bar A repeated, 24-bar B); solo on AAB, D.C. al Fine.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		b2.:maj7.5-/bes | s2. | bes2.:13.9- | s2. | \myEndLine
+		ees2.:maj7/bes | s2. | s2. | s2. | \myEndLine
+		b2.:maj7.5-/bes | s2. | bes2.:13.9- | s2. | \myEndLine
+		ees2.:maj7/bes | s2. | s2. | s2. | \myEndLine
+		a2.:sus4.13 | s2. | gis2.:7.9+.5+ | s2. | \myEndLine
+		g2.:sus4.13 | s2. | fis2.:7.9+.5+ | s2. | \myEndLine
+		f2.:sus4.13 | s2. | e2.:7.9+.5+ | s2. | \myEndLine
+		a2.:sus4.13 | s2. | s2. | s2. | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	fis2.:sus4.9 | s2. | s2. | s2. | \myEndLine
+	ees2.:sus4.9 | s2. | s2. | s2. | \myEndLine
+	fis2.:sus4.9 | s2. | s2. | s2. | \myEndLine
+	ees2.:sus4.9 | s2. | s2. | s2. | \myEndLine
+	a2.:sus4.13 | s2. | gis2.:7.9+.5+ | s2. | \myEndLine
+	g2.:sus4.13 | s2. | fis2.:7.9+.5+ | s2. | \myEndLine
+	f2.:sus4.13 | s2. | e2.:7.9+.5+ | s2. | \myEndLine
+	a2.:sus4.13 | s2. | s2. | s2. | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright Jazz Waltz" 4 = 170
+	\time 3/4
+	\key c \major
+
+	\repeat volta 2 {
+		r8 b'8 a'4 fis'4 |
+		g'4 d''2 |
+		r4 r8 c''8 d''8 e''8 |
+		f''4 g''2 |
+		g'8 a'8 b'8 c''8 d''8 ees''8 |
+		f''2. |
+		f''2. |
+
+		r8 b'8 a'4 fis'4 |
+		g'4 d''2 |
+		r4 r8 c''8 d''8 e''8 |
+		f''4 g''2 |
+		g'8 a'8 b'8 c''8 d''8 ees''8 |
+		f''2. |
+		f''2. |
+
+		e''2. ~ |
+		e''2. |
+		dis''2. ~ |
+		dis''2. |
+		d''2. ~ |
+		d''2. |
+		cis''2. ~ |
+		cis''2. |
+		c''2. ~ |
+		c''2. |
+		b'2. ~ |
+		b'2. |
+		a'2. ~ |
+		a'2. |
+		a'2. |
+		a'2. |
+	}
+
+	b'4 cis''4 dis''4 |
+	e''4 fis''4 gis''4 |
+	ais''2. |
+	b''2. |
+	bes'4 c''4 d''4 |
+	ees''4 f''4 g''4 |
+	aes''2. |
+	bes''2. |
+
+	b'4 cis''4 dis''4 |
+	e''4 fis''4 gis''4 |
+	ais''2. |
+	b''2. |
+	bes'4 c''4 d''4 |
+	ees''4 f''4 g''4 |
+	aes''2. |
+	bes''2. |
+
+	e''2. ~ |
+	e''2. |
+	dis''2. ~ |
+	dis''2. |
+	d''2. ~ |
+	d''2. |
+	cis''2. ~ |
+	cis''2. |
+	c''2. ~ |
+	c''2. |
+	b'2. ~ |
+	b'2. |
+	a'2. ~ |
+	a'2. |
+	a'2. |
+	a'2.\fermata |
+}
+{% endif %}

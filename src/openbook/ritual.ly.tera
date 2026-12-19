@@ -1,0 +1,140 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Ritual"
+style = "Jazz"
+composer = "Chick Corea"
+piece = "Fast Funky Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2da73bde-64f3-4416-8e49-2a5fb33eb2b1"
+location = "New_Real_3:325-326"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 pages: real_books_archive.gi/newreal3.pdf, PDF pages 335-336, printed pages 325-326.
+	- form as printed: 4-bar Intro, A (4-bar 3x repeat + 2 bars), B (6 bars), C (8 bars + 4 bars), D (8 bars), E (6 bars), F/G/H/I (solos), D.S. al Coda (4-bar Coda).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | f1:13.9- | ges1:maj7.5- | bes2/ges ees2/ces | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 3 {
+		bes1/ges | s1 | s1 | ees2/ces bes2/ges | \myEndLine
+	}
+	bes1/ges | s1 | s2 e2:maj7.11+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:maj7.9+/a | e1:maj7/gis | e1:m^7/gis | \myEndLine
+	a2:m7 ees2:7.9- | d1:maj9 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d1:sus4.9 | s1 | s1 | s1 | \myEndLine
+	g1:m7/d | s1 | s1 | bes1:m^7 | \myEndLine
+	c1:7.9+.5+ | c1/aes | g1:7.9-.5- | b1:maj7 | b1:sus4.9 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	b1:sus4.9 | s1 | s1 | s1 | \myEndLine
+	e1:m7/b | s1 | s1 | ees1:9/b | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	b2:13.9+ a2:13.9- | g1:9.11+ | b2:13.9+ a2:13.9- | g1:9.11+ | \myEndLine
+	e1:m/f | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	s1 | f1:13.9- | ges1:maj7.5- | ees2/ces bes2/ges | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast Funky Swing" 4 = 242
+	\time 4/4
+	\key c \major
+
+	r4 bes'4 aes'4 ges'4 |
+	f'4 ees'4 r8 f'8 ~ f'4 ~ |
+	f'2 ees'2 ~ |
+	ees'2. r4 |
+
+	\repeat volta 3 {
+		ees''1 ~ |
+		ees''1 ~ |
+		ees''1 ~ |
+		ees''1 |
+	}
+	ees''1 ~ |
+	ees''1 ~ |
+	ees''2. r8 f'8 |
+
+	r8 e'8 ~ e'2. ~ |
+	e'1 ~ |
+	e'2 \tuplet 3/2 { d'4 des'4 c'4 } |
+	c'2 d'4. e'8 ~ |
+	e'1 ~ |
+	e'2. r4 |
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r4 bes'4 r4 g'4 |
+	r4 f'4 r4 ees'4 |
+	r4 d'4 r4 bes'4 |
+	r4 ges'4 r4 ees'4 |
+	r4 ees'4 r4 r8 d'8 |
+
+	d'1 ~ |
+	d'1 |
+	r1 | r1 | r1 | r1 | r1 | r1 |
+
+	r8 g''8 r8 f''8 r8 ees''8 r8 des''8 |
+	r8 g''8 r8 f''8 r8 ees''8 r4 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r2 r8 bes'8 aes'8 ges'8 |
+
+	f'4 ees'4 des'4 bes4 |
+	r4 bes'4 aes'4 ges'4 |
+	r4 ees'4 ~ ees'2 |
+	ees'2. r4 |
+}
+{% endif %}

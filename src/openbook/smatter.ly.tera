@@ -1,0 +1,102 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Smatter"
+style = "Jazz"
+composer = "Kenny Wheeler"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ccf25165-d7db-4da6-9681-b30ff2167950"
+location = "Colorado_Cookbook:201"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 204, printed page 201.
+	- form as printed: Intro(1)-A(8)-B(8 with 1st/2nd endings).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\time 4/4
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		e1:maj7.11+ | ees1:m | aes1:m | bes1:m | \myEndLine
+		b1:maj7.11+ | b1:maj7.11+ | bes1:m | ges1:maj7.11+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:m | a1:7.9+ | aes1:maj7.11+ | d1:7.9+.5+ | \myEndLine
+	g1:m | c1/f | d2:m e:m | f1:maj7.11+ | \myEndLine
+	\time 3/4
+	bes4.:maj7 a4.:7 | aes4.:maj7 g4.:m | ges4.:maj7 f4.:7 | \myEndLine
+	\time 4/4
+	bes1:m | bes1:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 150
+	\time 4/4
+	\key bes \minor
+
+	r2 f'4. g'8 |
+
+	\repeat volta 2 {
+		bes'4. aes'8~ aes'2 |
+		f'4. ges'8 f'8 ees'8 f'8 des'8 |
+		ees'4. f'8 des'8 c'4.~ |
+		c'2 r4 ges'4 |
+		f'4. ees'8~ ees'2~ |
+		ees'4. ees'8 f'8 ges'8 ees'8 f'8 |
+		f'4. ees'8 des'2 |
+		r8 c'8 des'8 ees'8 f'8 ges'8 f'4 |
+	}
+
+	e'2. r4 |
+	r8 e'8 f'8 g'8 a'8 b'8 c''8 d''8 |
+	e''2 d''4. c''8~ |
+	c''2. b'4 |
+	a'1 |
+	r8 c''8 b'8 c''8 a'8 g'8 f'4 |
+	e'1 |
+	r8 e'8 f'8 g'8 a'8 b'8 c''8 d''8 |
+	\time 3/4
+	e'4. f'4. |
+	g'4. a'4. |
+	bes'4. c''4. |
+	\time 4/4
+	r2 f'4. g'8 |
+	r1 |
+}
+{% endif %}

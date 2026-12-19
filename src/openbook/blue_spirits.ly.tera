@@ -1,0 +1,150 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Blue Spirits"
+style = "Jazz"
+composer = "Freddie Hubbard"
+piece = "Med. Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a7308023-8b19-461d-ac94-f85fe70e5290"
+location = "New_Real_3:49-50"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 pages: real_books_archive.gi/newreal3.pdf, PDF pages 59-60, printed pages 49-50.
+	- form as printed: Freely Intro (4/4), 4-bar 3/4 vamp, A (with 1st and 2nd/3rd endings), B section, D.S. al 3rd ending al Fine, solo on AABA, D.S.S. al Coda (2-bar vamp & fade).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		b2:7.9+.5- e2:7.9+.5+ | ees2:7.9+.5+ cis2:7.9+.5+ | a1:m9 | \myEndLine
+	}
+	d1:m9 | d1:7/aes | f1/ges | f1:13 | \myEndLine
+	b1:7.9-.5+ | e1:7 | a1:m9 | \myEndLine
+	\repeat volta 2 {
+		\time 3/4
+		a2.:m9 | d2.:m9 | a2.:m9 | d2.:m9 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 3 {
+		a2.:m9 | d2.:m9 | a2.:m9 | d2.:m9 | \myEndLine
+		a2.:m9 | d2.:m9 | a2.:m9 | d2.:m9 | \myEndLine
+		d2.:m7 | d2.:7/aes | f2./ges | f2.:13 | \myEndLine
+	} \alternative {
+		{ e2.:m7 | f2./e | bes2./e | ees2./e | \myEndLineVoltaNotLast }
+		{ e2.:sus4.9-.7 | e2.:7 | a2.:m9 | s2. | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	e2.:sus4.9-.7 | s2. | a2.:m/e | s2. | \myEndLine
+	e2.:sus4.9-.7 | e2.:7 | a2.:m7 | a2.:m | \myEndLine
+	e2.:sus4.9-.7 | s2. | a2.:m/e | ees2./e | \myEndLine
+	des2./e | ees2./e | d2./e | e2. | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		a2.:m9 | d2.:m9 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Jazz Waltz" 4 = 150
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		dis'4. e'8 fis'8 g'16 a'16 b'8 c''8 |
+		cis''4 ~ cis''8. b'16 ~ b'4 r4 |
+		e'2. r4 |
+	}
+	f'4. g'8 a'4 \tuplet 3/2 { bes'8 c''8 d''8 } |
+	e''4. d''8 c''4. bes'8 |
+	a'4. g'8 f'4 \tuplet 3/2 { e'8 f'8 g'8 } |
+	a'4. g'8 f'2 |
+	dis'2 r4 e'4 |
+	b'4 a'4 g'4 fis'4 |
+	e'1 |
+
+	\repeat volta 2 {
+		\time 3/4
+		r8 e'8 e'8 e'8 e'8 e'8 |
+		f'4\staccato r8 f'8 r8 f'8 |
+		r8 e'8 e'8 e'8 e'8 e'8 |
+		f'4\staccato r8 f'8 r8 f'8 |
+	}
+
+	\repeat volta 3 {
+		e''8 fis''8 a''8 e''8 d''8 c''8 |
+		\grace { b'8 } c''2 a'4 |
+		b'2 a'4 |
+		e'8 d'8 ~ d'2 |
+		e''8 fis''8 a''8 e''8 d''8 c''8 |
+		\grace { b'8 } c''2 a'4 |
+		b'2 a'4 |
+		e'8 d'8 ~ d'2 |
+		f'2 ~ f'8 g'8 |
+		a'8 fis'8 g'8 a'8 d''8 c''8 ~ |
+		c''2 ~ c''8 d''8 |
+		e''8 gis'8 a'8 b'8 c''4 |
+	} \alternative {
+		{ a'2. | r2. | r2. | r2. | }
+		{ e''4 r8 \tuplet 3/2 { e''8 d''8 c''8 } d''8 b'8 | gis'4 r8 \tuplet 3/2 { gis'8 a'8 b'8 } c''8 a'8 | b'4 \tuplet 3/2 { gis'8 a'8 b'8 } \tuplet 3/2 { c''8 b'8 a'8 } | b'2. | }
+	}
+
+	e''2. ~ |
+	e''4 d''4 e''4 |
+	f''2 e''8 d''8 |
+	c''2. ~ |
+	c''2 e''8 d''16 c''16 |
+	gis'4 b'8 c''8 b'8 a'8 |
+	b'2. |
+	a'2. ~ |
+	a'2. ~ |
+	a'4 c''4 b'8 a'8 |
+	b'4 a'8 b'8 c''8 b'8 |
+	e''2. |
+	f''2. |
+	g''2. |
+	fis''2. |
+	gis''2. |
+
+	\repeat volta 2 {
+		r8 e'8 e'8 e'8 e'8 e'8 |
+		f'4\staccato r8 f'8 r8 f'8 |
+	}
+}
+{% endif %}

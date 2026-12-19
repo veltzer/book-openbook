@@ -1,0 +1,79 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Sascha's Tune"
+style = "Jazz"
+composer = "Bob Montgomery"
+piece = "Medium Up Be-Bop & Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d31358ff-5ba2-4268-bdc9-822ef3a312b5"
+location = "Colorado_Cookbook:189"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 192, printed page 189.
+	- form as printed: A(8)-B(8).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:m7+ | f1:m7+ | c1:7.9- | c1:7.9- | \myEndLine
+	f1:m7+ | f1:m7+ | f1:7.9- | f1:7.9- | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:m7 | ees1:7 | aes1:m7 | des1:7 | \myEndLine
+	ges1:m7 | ces1:7 | g1:m7.5- | c1:7.9- | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Up Be-Bop & Latin" 4 = 180
+	\time 4/4
+	\key f \minor
+
+	r8 e'8 f'4 e'4 d'4 |
+	c'8 g8~ g2 r8 f8 |
+	g8 c'8~ c'4 bes4 g4 |
+	g4 e2. |
+	r1 |
+	r8 e'8 f'4 e'4 d'8 c'8~ |
+	c'2 r8 fis8 g8 aes8 |
+	c'2. b8 c'8 |
+
+	r1 |
+	ees'8 f'8~ f'4 ees'8 f'8~ f'4~ |
+	f'2 bes2 |
+	c'8 ees'8 f'8 g'8~ g'2~ |
+	g'2 r8 d'8 e'4 |
+	f'8 g'8 aes'8 f'8~ f'2~ |
+	f'4. ges'8 f'8 des'8 |
+	r1 |
+}
+{% endif %}

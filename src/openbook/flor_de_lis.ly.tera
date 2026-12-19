@@ -1,0 +1,104 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Flor De Lis"
+style = "Jazz"
+composer = "Djavan, Regina Werneck"
+piece = "Medium Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "28641d06-68b7-43dc-b1fc-f6a058fc9e09"
+location = "Latin_Real_Book:225"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 244, printed page 225.
+	- form as printed: A(22)-B(8).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:maj9 | c1:maj9 | b1:m9 | b1:m9 | \myEndLine
+	e1:7.5+ | a1:m9 | d1:9 | d1:9 | \myEndLine
+	g1:m9 | c1:9 | fis1:m7.5- | fis1:m7.5- | \myEndLine
+	b1:7.9- | bes1:maj9 | a1:7.9-.5+ | a1:7.9-.5+ | \myEndLine
+	fis1:m7.5- | b1:7.9- | e1:m9 | e1:m9 | \myEndLine
+	a1:7.9-.5+ | d1:9 | g1:9 | g1:9 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:maj9 | c1:maj9 | b1:m9 | b1:m9 | \myEndLine
+	e1:7.5+ | a1:m9 | d1:9 | d1:9 | \myEndLine
+	g1:m9 | c1:9 | fis1:m7.5- | fis1:m7.5- | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Samba" 2 = 92
+	\time 2/2
+	\key c \major
+
+	g'4 e'4 c'4 r4 |
+	r8 g'8 a'8 b'8 a'4 g'4 |
+	fis'1~ |
+	fis'2 r2 |
+	r8 gis'8 a'8 b'8 a'4 g'4 |
+	e'1 |
+	r8 fis'8 g'8 a'8 g'4 fis'4 |
+	d'1 |
+	r8 f'8 g'8 a'8 g'4 f'4 |
+	e'1 |
+	r8 e'8 fis'8 g'8 fis'4 e'4 |
+	c'1 |
+	r8 dis'8 e'8 fis'8 e'4 d'4 |
+	d'1 |
+	r8 cis'8 d'8 e'8 d'4 c'4 |
+	a1 |
+	r8 c'8 d'8 e'8 d'4 c'4 |
+	b1 |
+	r8 \tuplet 3/2 { d'8 e'8 fis'8 } g'4 fis'4 |
+	e'2. r4 |
+	r4 a'4 g'4 f'4 |
+	e'2 d'2 |
+	d'1 |
+	r2 r4 r8 g'8 |
+
+	g'4 e'4 c'4 r4 |
+	r8 g'8 a'8 b'8 a'4 g'4 |
+	fis'1~ |
+	fis'2 r2 |
+	r8 gis'8 a'8 b'8 a'4 g'4 |
+	e'1 |
+	r8 fis'8 g'8 a'8 g'4 fis'4 |
+	d'1 |
+	r8 f'8 g'8 a'8 g'4 f'4 |
+	e'1 |
+	r8 e'8 fis'8 g'8 fis'4 e'4 |
+	c'1 |
+}
+{% endif %}

@@ -1,0 +1,94 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Like No Other"
+style = "Jazz"
+composer = "Bob Gillis"
+piece = "Loose Latin Feel"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "13430c76-f288-4ba1-bb08-78eaa9473579"
+location = "Colorado_Cookbook:124"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 127, printed page 124.
+	- form as printed: A(24)-End(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1:maj7 | b1:7 | bes1:7 | ees1:maj7 | \myEndLine
+	c1:7.9+.9- | f1:m | fis1:7 | b1:7 | \myEndLine
+	e1:sus4 | cis1:7 | c1:7 | f1:maj7 | \myEndLine
+	d1:7.9+.9- | g2:m g:m/f | e2:m7.5- a:7.9+.9- | d1:maj7 | \myEndLine
+	a2:7 fis:7.9-/ais | b2:m b:m/a | gis2:m7.5- cis:7.9+.9- | fis2:m a:7 | \myEndLine
+	d2:maj7 c:7.11+ | b1:7 | bes1:7 | e2:m7.5- a:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	d2:maj7 c:7.11+ | b1:7 | e1:7 | cis1:7.9+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Loose Latin Feel" 2 = 100
+	\time 2/2
+	\key c \major
+
+	cis'4. e'8 fis'8 a'4 d''8~ |
+	d''8 cis''8 a'4 r8 fis'8 a'8 cis''8 |
+	d''4 c''4. d''8 ees''8 bes'8~ |
+	bes'2. r8 bes'8 |
+	des''4 c''8 bes'8 aes'8 c''4 g'8~ |
+	g'2~ g'8 gis'4 a'8~ |
+	a'4 cis''8 d''8 e''4 dis''8 fis''8~ |
+	fis''8 dis''8 b'4 r2 |
+	r2 r8 gis'8 a'8 b'8 |
+	d''4 cis''4 r8 ees''8~ ees''4 |
+	d''4. ees''8~ ees''4 e'8 c''8~ |
+	c''8 a'8 bes'8 c''8~ c''8 a'8 g'8 f'8 |
+	a'4. bes'8~ bes'8 a'8 g'8 f'8 |
+	g'4. bes'8~ bes'4 a'8 g'8 |
+	a'4. bes'8~ bes'4 f'8 gis'8 |
+	a'2 r4 r8 d'8 |
+	e'4. fis'8~ fis'4 g'8 a'8~ |
+	a'8 fis'8~ fis'2 r8 d'8 |
+	e'4 fis'4 gis'4 a'8 fis'8~ |
+	fis'2 r4 r8 d''8 |
+	c''4 b'8 ais'8~ ais'8 b'4 cis''8~ |
+	cis''8 a'8~ a'2 r8 e''8 |
+	f''4. ees''8~ ees''8 d''8~ d''4 |
+	e''2. r4 |
+
+	d''2 r8 d''8 e''8 d''8 |
+	cis''4. e''8~ e''4 d''16 c''16 bes'8 |
+	a'4. e''8~ e''4 fis''4 |
+	e''1 |
+}
+{% endif %}

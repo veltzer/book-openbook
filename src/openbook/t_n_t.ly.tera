@@ -1,0 +1,96 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "T.N.T."
+style = "Jazz"
+composer = "Tiny Kahn"
+piece = "Medium Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9450e7b4-552c-4d27-a13c-c5548b322e44"
+location = "Colorado_Cookbook:230"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Colorado_Cookbook page: real_books_archive.gi/Colorado Cookbook.pdf, PDF page 233, printed page 230.
+	- form as printed: Intro(1)-A(12)-B(12).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes1:7 | ees1:7 | bes1:7 | bes1:7 | \myEndLine
+	ees1:7 | ees1:7 | bes1:7 | bes1:7 | \myEndLine
+	c1:m7 | f1:7 | bes1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:7 | ees1:7 | bes1:7 | bes1:7 | \myEndLine
+	ees1:7 | ees1:7 | bes1:7 | bes1:7 | \myEndLine
+	c1:m7 | f1:7 | bes1:7 | c2:m7 f:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Blues" 4 = 150
+	\time 4/4
+	\key bes \major
+
+	r2 r4 r8 f'8 |
+
+	d''8 des''8 bes'8 r8 r4 r8 f'8 |
+	d''8 des''8 bes'8 r8 r4 r8 f'8 |
+	d''8 des''8 bes'8 d''8 c''8 bes'8 f'8 g'8 |
+	r8 fis'8 g'8 d''8 r8 f''8 r8 f''8~ |
+	f''4 d''8 des''8 bes'8 f'8 r4 |
+	r4 r8 c''8 r8 c''8 r8 c''8~ |
+	c''4 d''8 des''8 bes'8 f'8 r4 |
+	r2 r4 r8 f'8 |
+	d''8 des''8 bes'8 r8 r4 r8 f'8 |
+	d''8 des''8 bes'8 r8 r4 r8 f'8 |
+	d''8 des''8 bes'8 d''8 c''8 bes'8 f'8 g'8 |
+	r8 fis'8 g'8 d''8 r8 f''8 r8 f''8~ |
+
+	f''4 d''8 des''8 bes'8 f'8 r4 |
+	r4 r8 c''8 r8 c''8 r8 c''8~ |
+	c''4 d''8 des''8 bes'8 f'8 r4 |
+	r2 r4 r8 f'8 |
+	d''8 des''8 bes'8 r8 r4 r8 f'8 |
+	d''8 des''8 bes'8 r8 r4 r8 f'8 |
+	d''8 des''8 bes'8 d''8 c''8 bes'8 f'8 g'8 |
+	r8 fis'8 g'8 d''8 r8 f''8 r8 f''8~ |
+	f''4 d''8 des''8 bes'8 f'8 r4 |
+	r4 r8 c''8 r8 c''8 r8 c''8~ |
+	c''4 d''8 des''8 bes'8 f'8 r4 |
+	f'8 g'8 a'8 bes'8 d''8 f''8 d''8 bes'8 |
+}
+{% endif %}

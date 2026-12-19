@@ -1,0 +1,103 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Walk of the Negress"
+style = "Jazz"
+composer = "Robert Hurst"
+piece = "Med. Afro-Bossa"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "50dd92e3-619c-4967-a489-25f58b4dbfb3"
+location = "New_Real_3:406"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 416, printed page 406.
+	- form as printed: Freely Intro (3 bars), 12-bar A section (with 1st/2nd endings), D.S. al Coda (4-bar Coda).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	ees1/a | s1 | ees1/a | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		aes1:m7 | f1:13 | aes1:m7 | a2:maj7 a4:7 a4:6 | \myEndLine
+		bes1:m7.5- | ees1:7.9- | \myEndLine
+	} \alternative {
+		{ aes1:m7 | g1:13.11+ | aes1/ges | f1:9.11+ | e1:6.9.11+ | ees1/a | s1 | ees2/a ees2:7.9+.5+ | \myEndLineVoltaNotLast }
+		{ aes1:m7 | aes1:m7/ges | e1:13 | ees1:7.9+.5+ | aes1:m7 | a1:7.5- | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	aes2:m7 d2:dim7/aes | a1:13.5- |
+	\repeat volta 2 {
+		aes1:m7 | ees1/a | \myEndLine
+	}
+	aes1:m7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Afro-Bossa" 4 = 86
+	\time 4/4
+	\key aes \minor
+
+	r1 |
+	r2 r8 ees''8 ~ ees''8 ees''8 |
+	c''8 bes'8 aes'8 g'8 ~ g'4. r8 |
+	r2 bes'4. c''8 |
+
+	\repeat volta 2 {
+		ees'2. ~ ees'8 des'8 |
+		ces'4. bes8 ~ bes4. ees'8 |
+		f'2 f'2 ~ |
+		f'2. r8 bes'8 |
+		ees'2 ~ \tuplet 3/2 { ees'4 aes'8 } \tuplet 3/2 { bes'8 a'8 aes'8 } |
+		ges'4. f'8 ~ f'4. r8 |
+		a'2 a'2 ~ |
+		a'2. r8 ees'8 |
+		des'4. f'8 \tuplet 3/2 { ees'4 f'4 g'4 } |
+		aes'4. bes'8 ~ bes'4. r8 |
+	} \alternative {
+		{ \tuplet 5/4 { ees''8 des''8 c''8 bes'8 a'8 } aes'4. r8 | r4 \tuplet 3/2 { r8 ees'8 f'8 } ges'4. f'8 ~ | f'4. e'8 ~ e'4. d'8 ~ | d'2 r8 ees''8 ~ ees''8 ees''8 | c''8 bes'8 aes'8 g'8 ~ g'4. r8 | r2 bes'4. c''8 | }
+		{ ees'4 \tuplet 3/2 { ees'8 f'8 ges'8 } aes'4 bes'4 | c''2 r4 \tuplet 3/2 { r4 ees''8 } | cis''4. \tuplet 3/2 { a'8 b'8 cis''8 } dis''2 | f''4. ees''8 ~ ees''8 des''8 bes'8 aes'8 | ges'4 f'2. | e'4. f'8 ~ f'4 g'4 | }
+	}
+
+	ges'4 f'2. |
+	r1 |
+	\repeat volta 2 {
+		r4 r8 ees''8 ~ ees''8 c''8 bes'8 aes'8 |
+		g'2. r4 |
+	}
+	ges'1\fermata |
+}
+{% endif %}

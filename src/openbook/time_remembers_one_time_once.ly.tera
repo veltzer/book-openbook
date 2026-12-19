@@ -1,0 +1,93 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Time Remembers One Time Once"
+style = "Jazz"
+composer = "Denny Zeitlin"
+piece = "Med. Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3f22bf9c-4d01-442a-b2ff-8d874fd3873f"
+location = "New_Real_1:369"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 page: real_books_archive.gi/newreal1.pdf, PDF page 384, printed page 369.
+	- form as printed: 3/4 Jazz Waltz with a 5/4 bar in bar 4; A section with 1st/2nd endings.
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		\time 3/4
+		fis2.:m11 | e2.:maj7/b | fis2.:m11 | \time 5/4 ees1:m13 s4 | \myEndLine
+		\time 3/4
+		a2.:maj9 | e2./fis | b2.:m7.9-.5- | e2.:m11 | \myEndLine
+	} \alternative {
+		{ ees2./f | f2./g | g2.:7/des | s2. | a2.:9/ees | s2. | e2.:7/bes | s2. | c2.:9.5+ | s2. | \myEndLineVoltaNotLast }
+		{ des2.:7/g | s2. | fis2.:13.11+ | s2. | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ges2.:maj7/f | s2. | f2.:m9 | s2. | \myEndLine
+	g2.:maj9 | g2.:maj13.11+/des | ges2.:maj9 | s2. | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Jazz Waltz" 4 = 143
+	\time 3/4
+	\key d \major
+
+	\repeat volta 2 {
+		cis''2 fis''4 |
+		dis''2. |
+		cis''2 fis''4 |
+		\time 5/4
+		ees''1 ~ ees''4 |
+		\time 3/4
+		e''8 e''4 e''8 ~ e''4 |
+		b'2. |
+		d''2 fis''4 |
+		e''2. |
+	} \alternative {
+		{ r4 \tuplet 3/2 { r8 e'8 f'8 } g'4 | f'4 \tuplet 3/2 { e'8 f'8 g'8 } a'4 | g'2. | g'2. | a'8 bes'8 c''8 bes'8 a'4 | a'2. | b'2. | b'2. | c''8 d''8 e''8 d''8 c''4 | c''2. | }
+		{ g'2. | g'2. | fis'2. | fis'2. | }
+	}
+
+	bes'4 c''4 des''4 |
+	c''2 bes'4 |
+	aes'2. ~ |
+	aes'2. |
+	g'2. |
+	a'2. |
+	bes'2. ~ |
+	bes'2. |
+}
+{% endif %}

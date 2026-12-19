@@ -1,0 +1,142 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Litha"
+style = "Jazz"
+composer = "Chick Corea"
+piece = "Medium 6/8"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "eaa55ecd-8e20-4c87-8170-fd76d7f40fbb"
+location = "New_Real_3:215"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 page: real_books_archive.gi/newreal3.pdf, PDF page 225, printed page 215.
+	- form as printed: 20-bar A section in 6/8 (repeated), 16-bar B section in 4/4 Fast Swing (repeated), plus 4-bar Coda (3x) and ending hit.
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		\time 6/8
+		d2.:maj7 | cis2.:m7 | b2.:maj7 | bes2.:m7 | \myEndLine
+		aes2.:maj7 | g2.:m7 | f2.:maj7.11+ | s2. | \myEndLine
+		d2.:maj9 | s2. | s2. | ees2.:maj9 | \myEndLine
+		s2. | s2. | c2.:maj9 | s2. | \myEndLine
+		f2.:sus4.9 | s2. | b2.:7.11+.9+ | s2. | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		\time 4/4
+		e1:m11 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | bes1:sus4.9 | s1 | \myEndLine
+		s1 | s1 | s1 | a1:m9.5+ | \myEndLine
+		s1 | s1 | ees1:sus4.9 | ees1:9.11+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 3 {
+		fis2:sus4.7/e s2 | s1 | s1 | s1 | \myEndLine
+	}
+	fis1:sus4.7/e | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium 6/8" 4. = 126
+	\time 6/8
+	\key c \major
+
+	\repeat volta 2 {
+		r8 a'8 b'8 cis''8 a'8 b'8 |
+		r8 a'8 g'8 fis'8 a'8 g'8 |
+		fis'8 b'4 ~ b'4 b'8 |
+		a'8 bes'4 ~ bes'8 bes'8 a'8 |
+		g'8 c''4 ~ c''4 bes'8 |
+		a'8 g'8 f'8 d'8 f'8 g'8 |
+		e'2. ~ |
+		e'2. |
+		r8 d'8 e'8 f'8 g'8 a'8 |
+		d''2. ~ |
+		d''2. |
+		r4 r8 r8 d'8 e'8 |
+		fis'8 gis'8 a'8 b'8 gis'8 fis'8 |
+		e'2. ~ |
+		e'2. |
+		r8 ees'8 f'8 g'8 a'8 bes'8 |
+		d''2. ~ |
+		d''2. ~ |
+		d''2. |
+		r4 r8 r8 d'8 e'8 |
+		g'2. ~ |
+		g'2. |
+		r4 r8 r8 f'8 e'8 |
+		d'2. |
+		dis'2. ~ |
+		dis'2. ~ |
+		dis'2. ~ |
+		dis'2. |
+	}
+
+	\repeat volta 2 {
+		\time 4/4
+		r8 e'8 fis'8 g'8 a'8 b'8 d''8 e''8 ~ |
+		e''4 r4 d''2\staccato |
+		b'2\staccato a'4. g'8 |
+		r4 r8 fis'8 ~ fis'2 |
+		g'1 ~ |
+		g'1 |
+		r1 |
+		r8 f'8 ges'8 aes'8 bes'8 c''8 des''8 ees''8 ~ |
+		ees''4 f''4 ~ f''8 ees''8 des''8 c''8 |
+		bes'4 ~ bes'8 f'8 aes'8 bes'8 c''8 bes'8 |
+		des''2. ~ des''8 ees''8 |
+		f''1 ~ |
+		f''1 |
+		r1 |
+		r1 |
+		r4 r8 e'8 g'8 a'8 c''8 b'8 ~ |
+		b'4. a'8 ~ a'4 r4 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+		r1 |
+	}
+
+	\repeat volta 3 {
+		r1 | r1 | r1 | r1 |
+	}
+	r1\fermata |
+}
+{% endif %}

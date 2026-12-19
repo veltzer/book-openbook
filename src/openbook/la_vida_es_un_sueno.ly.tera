@@ -1,0 +1,124 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "La Vida Es Un Sueno"
+style = "Jazz"
+composer = "Arsenio Rodriguez"
+piece = "Bolero"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d05c3825-dfe9-452c-8ab5-0d1a925b0006"
+location = "Latin_Real_Book:275"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book page: real_books_archive.gi/The Latin Real Book.pdf, PDF page 294, printed page 275.
+	- form as printed: Intro(8)-A(12)-B(8)-C(8)-End(4).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	c1 | cis2:m7.5- fis:7 | b1:m7 | e1:7 | \myEndLine
+	a1:m7 | a2:7 d:7 | g1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g2 a:m7 | b2:m7 bes:dim7 | d1:7/a | d2:7 e:7.5+ | \myEndLine
+	a1:m | d1:7 | g1 | d1:7 | \myEndLine
+	g1 | fis2:m7.5- b:7 | e1:m | e1:m | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1 | fis1:7 | g2 f:7 | e1:7 | \myEndLine
+	a1:m7 | a1:9 | d1:7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c1 | fis1:7 | g2 f:7 | e1:7 | \myEndLine
+	a1:m7 | a1:7 | d1:7 | g1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	a1:7 | d1:7 | s1 | g1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bolero" 4 = 104
+	\time 4/4
+	\key g \major
+
+	r8 e''8 g''8 fis''8 e''4 d''4 |
+	cis''4 e''4 d''4 cis''4 |
+	b'4 d''4 c''4 b'4 |
+	gis'4 b'4 a'4 gis'4 |
+	a'2. r4 |
+	r4 \tuplet 3/2 { a'4 b'4 c''4 } d''4 c''4 |
+	b'1 |
+	r2 r4 \tuplet 3/2 { b'4 c''4 d''4 } |
+
+	b'2. r4 |
+	r4 b'8 c''8 d''4 c''4 |
+	a'1 |
+	r2 r4 \tuplet 3/2 { a'4 b'4 c''4 } |
+	c''2. r4 |
+	r4 a'8 b'8 c''4 b'4 |
+	b'1 |
+	r2 r4 \tuplet 3/2 { g'4 a'4 b'4 } |
+	b'2. r4 |
+	r4 a'8 g'8 fis'4 g'4 |
+	e'1 |
+	r2 r4 b'8 c''8 |
+
+	e''4 d''4 c''4 b'4 |
+	cis''2. r4 |
+	d''4 c''4 b'4 a'4 |
+	gis'2. r4 |
+	c''2. r4 |
+	r4 \tuplet 3/2 { c''4 b'4 a'4 } b'4 c''4 |
+	a'1 |
+	r2 r4 e''8 d''8 |
+
+	e''4 d''4 c''4 b'4 |
+	cis''2. r4 |
+	d''4 c''4 b'4 a'4 |
+	gis'2. r4 |
+	c''2. r4 |
+	cis''2. r4 |
+	d''2 c''2 |
+	b'1 |
+
+	cis''1 |
+	d''1 |
+	r1 |
+	g'1 |
+}
+{% endif %}

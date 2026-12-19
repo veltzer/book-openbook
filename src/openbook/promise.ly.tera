@@ -1,0 +1,149 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Promise"
+style = "Jazz"
+composer = "Chick Corea"
+piece = "Med. Swing (in 2)"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1a950a3d-87fb-4533-af48-1bee0399ee7d"
+location = "New_Real_3:295-296"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 pages: real_books_archive.gi/newreal3.pdf, PDF pages 305-306, printed pages 295-296.
+	- form as printed: 8-bar Intro, 16-bar A section, 16-bar B section (repeated), D.S. al Coda (4-bar Tenor solo + 4-bar vamp & 4-bar ending).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	bes1:m7 | des1:13 | ges1:maj7 | f1:7.9-.5+ | \myEndLine
+	bes1:m7 | ees1:m7 | des1:6.9 | f1:7.9-.5+ | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:m7 | s1 | ges2:m6/des f2:7.9+.5+ | s1 | \myEndLine
+		bes1:7.9+.5+ | s1 | bes2:7.9-/ees ees2:m7 | s1 | \myEndLine
+		c1:m7.5- | fis1:dim7 | g1:m7.5- | c2:sus4.13 c2:7.9-.5+ | \myEndLine
+		d1:m7.5- | g2:sus4.9 g2:13.9- | c2:13.9- c2:7.5+ | f2:sus4.13 f2:7.9-.5+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ges1:maj7.11+ | s1 | des2:sus4.13 des2:7.9+ | c2:7.9+.5+ c2:7.9- | \myEndLine
+	ces1:6.9.11+ | s1 | c2:7.9+.5+ b2:7.9+.5+ | bes2:7.9+.5+ bes2:7.9- | \myEndLine
+	ces1:maj7.11+ | ees1:m/bes | a1:dim7 | des1:maj7/aes | \myEndLine
+	g1:m7.5- | c1:7 | a1:m7.5- | d1:7 | \myEndLine
+	fis1:m7.5- | b1:7 | f1:m7.5- | bes1:7 | \myEndLine
+	ees1:m7 | ees1:m7/des | c1:7.9+.5+ | f1:7.9-.5+ | \myEndLine
+	bes1:m7 | des1:13 | c1:7.9+.5+ | f1:7.9-.5+ | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		bes1:m7 | des1:13 | ges1:maj7 | f1:7.9-.5+ | \myEndLine
+	}
+	\repeat volta 2 {
+		bes1:m7 | ees1:m7 | des1:6.9 | f1:7.9-.5+ | \myEndLine
+	}
+	bes1:m7 | ees1:m7 | ges1:6.9 | f1:7.9-.5+ | bes1:m11 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Swing (in 2)" 4 = 148
+	\time 4/4
+	\key bes \minor
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+
+	\repeat volta 2 {
+		\tuplet 3/2 { f'4 aes'4 bes'4 } des''2 ~ |
+		des''2 c''4. bes'8 |
+		f'2 ~ f'8 e'8 ~ e'4 |
+		e'1 |
+		f'8 ges'8 ~ ges'4 ~ ges'8 des'8 ~ des'8 f'8 ~ |
+		f'4. ges'8 ~ ges'4 aes'8 bes'8 |
+		des''1 |
+		r1 |
+		\tuplet 3/2 { ees'4 f'4 g'4 } a'2 ~ |
+		a'4. bes'8 ~ \tuplet 3/2 { bes'8 a'8 g'8 } f'8 ees'8 |
+		\tuplet 3/2 { d'4 e'4 f'4 } g'2 |
+		a'2 aes'2 |
+		\tuplet 3/2 { f'4 g'4 a'4 } b'2 |
+		c''2 b'2 |
+		bes'2 a'2 |
+		aes'2 g'2 |
+	}
+
+	\tuplet 3/2 { e'4 fis'4 gis'4 } b'2 ~ |
+	b'2 cis''2 |
+	des''2 d''2 |
+	e''2 dis''2 |
+	\tuplet 3/2 { ees'4 f'4 g'4 } bes'2 ~ |
+	bes'2 c''2 |
+	d''2 cis''2 |
+	c''2 b'2 |
+	\tuplet 3/2 { ees'4 f'4 ges'4 } bes'2 ~ |
+	bes'4 r4 r16 ees'16 f'16 ges'16 |
+	a'4 aes'4 g'2 |
+	f'2 \tuplet 3/2 { ees'4 f'4 ges'4 } |
+	\tuplet 3/2 { a'4 b'4 c''4 } d''2 ~ |
+	d''1 ~ |
+	d''1 |
+	r1 |
+	\tuplet 3/2 { e'4 fis'4 gis'4 } ais'4 b'4 ~ |
+	b'1 |
+	a'1 |
+	r2 r4 \tuplet 3/2 { r4 bes'4 a'4 } |
+	\tuplet 3/2 { aes'4 f'4 ees'4 } des'4 \tuplet 3/2 { ees'4 f'4 ges'4 } |
+	\tuplet 3/2 { aes'4 bes'4 aes'4 } ges'4 \tuplet 3/2 { f'4 ees'4 des'4 } |
+	ees'4. f'8 ~ f'4 r16 d'16 e'16 f'16 |
+	bes1 |
+	r1 |
+	r1 |
+	r1 |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+	\tuplet 3/2 { f'4 aes'4 bes'4 } des''2 |
+	\tuplet 3/2 { ees''4 des''4 bes'4 } aes'2 |
+	\tuplet 3/2 { ges'4 f'4 ees'4 } des'2 |
+	c'4. d'8 ~ d'4 r16 d'16 e'16 f'16 |
+	bes1\fermata |
+}
+{% endif %}

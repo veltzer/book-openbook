@@ -1,0 +1,135 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Island"
+style = "Jazz"
+composer = "Ivan Lins, Vitor Martins, Alan Bergman, Marilyn Bergman"
+piece = "Med. Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2c24bafa-e8be-4a89-99e8-453abb4d7b0d"
+location = "New_Real_1:159-160"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 1 pages: real_books_archive.gi/newreal1.pdf, PDF pages 174-175, printed pages 159-160.
+	- form as printed: 16-bar A section, 16-bar B section, 12-bar C section (with 4-bar vamp & fade).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a1:m9 | des4:maj7/ees c4:maj7/d d2:13 | f1:maj7/g | g1:sus4.9-.7 | \myEndLine
+	c1:maj9 | f1:maj9 | b1:m7.5- | e1:7.9-.5+ | \myEndLine
+	bes1:m7 | ees1:9 | aes1:maj7 | g2:m7.5- c2:7.9-.5+ | \myEndLine
+	f1:m7 | bes2:sus4.9 bes2:13 | ees1:m7 | aes2:sus4.9 aes2:9 | \myEndLine
+	des2:maj9 f2:7.9+.5+ | bes2:m7 ges2:m9 | g1:m7 | c1:7.9-.5+ | \myEndLine
+	ges1:maj7 | c2:m7.5- f2:7.9-.5+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:m9 | d4:maj7/e des4:maj7/ees ees2:13 | ges1:maj7/aes | aes1:sus4.9-.7 | \myEndLine
+	des1:maj9 | ges1:maj9 | c1:m7.5- | f1:7.9-.5+ | \myEndLine
+	b1:m7 | e1:9 | a1:maj7 | gis2:m7.5- cis2:7.9-.5+ | \myEndLine
+	fis1:m7 | b2:sus4.9 b2:13 | e1:m7 | a2:sus4.9 a2:9 | \myEndLine
+	d2:maj9 fis2:7.9+.5+ | b2:m7 g2:m9 | gis1:m7 | cis1:7.9-.5+ | \myEndLine
+	g1:maj7 | cis2:m7.5- fis2:7.9-.5+ | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	b1:m9 | ees4:maj7/f d4:maj7/e e2:13 | g1:maj7/a | a1:sus4.9-.7 | \myEndLine
+	d1:maj9 | g2:maj9 c2:13 | d2:maj7/a fis2:7/ais | b1:m7 | \myEndLine
+	s1 | e1:m11 | e2/fis fis2/gis | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Latin" 4 = 96
+	\time 4/4
+	\key c \major
+
+	r8 e'8 f'8 g'8 ~ g'8 c''8 b'8 c''8 ~ |
+	c''4 r8 e'8 f'8 g'8 a'8 b'8 ~ |
+	b'4 r8 d'8 e'8 f'8 g'8 a'8 ~ |
+	a'4 r8 d'8 e'8 f'8 g'8 a'8 ~ |
+	a'2. r4 |
+	r4 g'8 a'8 g'8 e'4. |
+	b2 \tuplet 3/2 { d'4 e'4 f'4 } |
+	g'4. f'8 ~ f'4 r4 |
+	bes2 \tuplet 3/2 { des'4 ees'4 f'4 } |
+	ges'4. f'8 ~ f'4 r4 |
+	r4 c'8 des'8 ees'8 f'8 g'8 aes'8 ~ |
+	aes'4. bes'8 ~ bes'4 r4 |
+	r8 aes'8 bes'8 c''8 ~ c''8 bes'8 aes'8 f'8 ~ |
+	f'4 f'8 g'8 aes'8 bes'8 c''8 bes'8 ~ |
+	bes'8 des''8 ~ des''4 ~ des''8 c''8 bes'8 aes'8 ~ |
+	aes'4. ges'8 ~ ges'4 r4 |
+	r8 f'8 ges'8 aes'8 ~ aes'8 f'8 ees'8 des'8 ~ |
+	des'4. f'8 ~ f'4 r4 |
+	r4 ees'8 f'8 g'8 a'8 bes'8 c''8 ~ |
+	c''4. bes'8 ~ bes'4 r4 |
+	bes2 \tuplet 3/2 { des'4 ees'4 f'4 } |
+	ges'4. f'8 ~ f'4 r4 |
+
+	r8 f'8 ges'8 aes'8 ~ aes'8 des''8 c''8 des''8 ~ |
+	des''4 r8 f'8 ges'8 aes'8 bes'8 c''8 ~ |
+	c''4 r8 ees'8 f'8 ges'8 aes'8 bes'8 ~ |
+	bes'4 r8 ees'8 f'8 ges'8 aes'8 bes'8 ~ |
+	bes'2. r4 |
+	r4 aes'8 bes'8 aes'8 f'4. |
+	c'2 \tuplet 3/2 { ees'4 f'4 ges'4 } |
+	aes'4. ges'8 ~ ges'4 r4 |
+	cis'2 \tuplet 3/2 { e'4 fis'4 gis'4 } |
+	a'4. gis'8 ~ gis'4 r4 |
+	r4 cis'8 d'8 e'8 fis'8 gis'8 a'8 ~ |
+	a'4. b'8 ~ b'4 r4 |
+	r8 a'8 b'8 cis''8 ~ cis''8 b'8 a'8 fis'8 ~ |
+	fis'4 fis'8 gis'8 a'8 b'8 cis''8 b'8 ~ |
+	b'8 d''8 ~ d''4 ~ d''8 cis''8 b'8 a'8 ~ |
+	a'4. g'8 ~ g'4 r4 |
+	r8 fis'8 g'8 a'8 ~ a'8 fis'8 e'8 d'8 ~ |
+	d'4. fis'8 ~ fis'4 r4 |
+	r4 e'8 fis'8 gis'8 ais'8 b'8 cis''8 ~ |
+	cis''4. b'8 ~ b'4 r4 |
+	b2 \tuplet 3/2 { d'4 e'4 fis'4 } |
+	g'4. fis'8 ~ fis'4 r4 |
+
+	r8 fis'8 g'8 a'8 ~ a'8 d''8 cis''8 d''8 ~ |
+	d''4 r8 fis'8 g'8 a'8 b'8 cis''8 ~ |
+	cis''4 r8 e'8 fis'8 g'8 a'8 b'8 ~ |
+	b'4 r8 e'8 fis'8 g'8 a'8 b'8 ~ |
+	b'2. r4 |
+	r4 a'8 b'8 a'8 fis'4. |
+	r2 r4 a'8 b'8 |
+	cis''1 ~ |
+	cis''1 ~ |
+	cis''2. r4 |
+	r1 |
+}
+{% endif %}
