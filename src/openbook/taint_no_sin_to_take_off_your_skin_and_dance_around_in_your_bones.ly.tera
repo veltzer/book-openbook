@@ -1,0 +1,98 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "'Tain't No Sin To Take Off Your Skin & Dance Around In Your Bones"
+style = "Jazz"
+composer = "Walter Donaldson"
+poet = "Edgar Leslie"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "98f96d0d-9880-478a-977f-3f57a2fcbbc5"
+location = "Firehouse_Jazz_Band:435"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 435-436 (index tune number 301).
+	- form as printed: Intro = the printed "Verse:" (16 bars, B-flat) - A (16 bars, key changes to E-flat at "Chorus:") - B (16 bars), A and B repeated as one 32-bar block.
+	- the page lists the lyricist as Edgar Leslie (1929); only the first set of lyrics is not transcribed.
+	- tempo marking is an editorial practice suggestion; the page prints none.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- least certain bars: verse bars 2, 10 (the eighths before the tie), verse bar 8 (rests and the E natural), chorus A bar 16, B bar 5-7 ties.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	bes2 g2:m7 | c2:m7 f2:7 | bes2 g2:m7 | c2:m7 f2:7 | \myEndLine
+	bes2 g2:m7 | c2:m7 f2:7 | bes1 | bes2:dim f2:7 | \myEndLine
+	bes2 g2:m7 | c2:m7 f2:7 | bes2 g2:m7 | c2:m7 f2:7 | \myEndLine
+	bes2 g2:m7 | c2:m7 f2:7 | bes1 | bes1:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+	\myMark "A"
+	\startPart
+	c1:m | d1:7 | g1:7 | c1:7 | \myEndLine
+	f1:7 | f1:7 | f2:m7 bes2:7 | ees2 bes2:7 | \myEndLine
+	c1:m | d1:7 | g1:7 | c1:7 | \myEndLine
+	f1:7 | f1:7 | f2:m7 bes2:7 | ees2 bes2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:m | ees1:7 | g1:m | ees1:7 | \myEndLine
+	bes2 f2:7 | bes2 f2:7 | bes2 fis4:7 f4:7 | bes1 | \myEndLine
+	c1:m | d1:7 | g1:7 | c1:7 | \myEndLine
+	f1:7 | f1:7 | f2:m7 bes2:7 | ees2 bes2:7 | \myEndLine
+	\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	f''4 d''4 bes'4 g'4 | ees''4 c''8 a'8~ a'4. e''8 | f''4 d''4 bes'4 g'4 | ees''4 c''8 a'8~ a'4. e''8 |
+	f''4 d''4 bes'4 g'4 | ees''4 c''8 a'8~ a'4 f'4 | bes'1~ | bes'4 r4 r4 r8 e''8 |
+	f''4 d''4 bes'4 g'4 | ees''4 c''8 a'8~ a'4. e''8 | f''4 d''4 bes'4 g'4 | ees''4 c''8 a'8~ a'2 |
+	f''4 d''4 bes'4 g'4 | ees''4 c''4 a'4 f'4 | bes'1~ | bes'2. c''8 d''8 |
+
+	\key ees \major
+	\repeat volta 2 {
+		ees''4 ees''4 ees''4 ees''4 | d''4 d''2 d''8 cis''8 | d''4 d''4 d''4 ees''4 | c''1 |
+		ees''4 ees''4 c''4. c''8 | ees''8 ees''4 ees''8 c''4. c''8 | ees''4 c''8 bes'8~ bes'8 g'8 f'4 | ees'2 r4 c''8 d''8 |
+		ees''4 ees''4 ees''4 ees''4 | d''4 d''2 d''8 cis''8 | d''4 d''4 d''4 ees''4 | c''1 |
+		ees''4 ees''4 c''4. c''8 | ees''8 ees''4 ees''8 c''4. c''8 | ees''4 c''8 bes'8~ bes'8 g'8 f'4 | ees'2 r8 cis''8 d''8 c''8 |
+
+		d''4 d''8 cis''8 d''4 d''8 bes'8 | des''4 des''2. | d''8 d''4 cis''8 d''4 d''4 | des''1 |
+		f''8 f''4 f'8 g'4 f'8 f''8~ | f''8 f''4 f'8 g'4 f'8 f''8~ | f''8 f''4 f'8 des''4 c''4 | bes'2. c''8 d''8 |
+		ees''4 ees''4 ees''4 ees''4 | d''4 d''2 d''8 cis''8 | d''4 d''4 d''4 ees''4 | c''1 |
+		ees''4 ees''4 c''4. c''8 | ees''8 ees''4 ees''8 c''4. c''8 | ees''4 c''8 bes'8~ bes'8 g'8 f'4 | ees'2. c''8 d''8 |
+	}
+}
+{% endif %}

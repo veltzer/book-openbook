@@ -1,0 +1,87 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Find Out What They Like & How They Like It"
+style = "Jazz"
+composer = "Fats Waller, Andy Razaf"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "bf72a6ce-ca76-4b25-83b2-52c5c8e3bfcc"
+location = "Firehouse_Jazz_Band:268"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 268 (credit printed as Thomas "Fats" Waller / Andy Razaf, 1935; page marked Concert Pitch).
+	- form as printed: the verse (16 bars, mapped to the Intro mark) and a repeated 16 bar chorus (A and B, two lyric verses).
+	- the fermatas on the last four verse notes are not notated.
+	- tempo is an editorial practice suggestion (none printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the pitch of the first eighth in the chorus bar 4 of B (read as C) and the chord beats of the Gdim and G7 in the verse bar 8 and chorus bar 8.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	c2 c2:7 | f2 d2:m | d2:9 g2:7 | c4 cis4:dim g2:7/d | \myEndLine
+	c2 c2:7 | f2 d2:m | d2:9 ees4:7 d4:7 | g4:7 g4:dim g2:7 | \myEndLine
+	c1:7 | f4 c4:7 f2 | a1:7 | d1:m | \myEndLine
+	d1:9 | g4 f4:7 e2:7 | a2:m7 d2:7 | g4 f4 e4:m g4:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c2. s8 bes8:9 | a1:9 | d2:7 g2:7 | c4 cis4:dim g2:7/d | \myEndLine
+	c2. s8 bes8:9 | a1:9 | d1:7 | g4:7 g4:dim g2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:9 | f1:6 | d1:9 | g1:9 | \myEndLine
+	c2. s8 bes8:9 | a1:7 | d2:9 g2:7 | c4 ees4:dim d4:m7 g4:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key c \major
+
+	c''4 g'4 bes'4 e'4 | g'8 f'4 a'8~ a'2 | e'8 d'8 cis'8 d'8 g'8 g'4 g'8~ | g'1 |
+	c''4 g'4 bes'4 e'4 | g'8 f'4 a'8~ a'4 f'4 | e'4 d'4 bes'4 a'4 | g'2. g'4 |
+	c''4 g'4 bes'4 c''4 | a'8 g'4 f'8~ f'4 gis'4 | a'8 gis'8 a'8 g'8 a'8 g'4 f'8~ | f'1 |
+	e'4 d'4 e'4 d'4 | g'8 a'4 b'8~ b'4 b'4 | c''8 b'8 c''8 cis''8 d''4 b'4 | g'4 f'4 e'4 d'4 |
+
+	\repeat volta 2 {
+		c'8 d'8 e'8 f'8 g'4. a'8 | b'4 b'4 b'8 a'4 b'8 | c''8 a'8 c''8 a'8 g'4 e'4 | g'1 |
+		c'8 d'8 e'8 f'8 g'4. a'8 | b'4 b'4 b'8 a'4 b'8 | c''8 b'8 c''8 cis''8 d''4 b'4 | g'2. g'4 |
+
+		c'8 d'8 e'8 f'8 g'8 fis'8 g'8 gis'8 | a'8 e'4 d'8~ d'4 e'4 | d'8 e'8 fis'8 g'8 a'8 b'8 c''8 cis''8 | d''8 b'4 g'8~ g'2 |
+		c'8 d'8 e'8 f'8 g'4. a'8 | b'4 b'4 b'8 a'4 b'8 | c''8 a'8 c''8 a'8 g'4 a'4 | c''16 d''16 c''4. r2 |
+	}
+}
+{% endif %}

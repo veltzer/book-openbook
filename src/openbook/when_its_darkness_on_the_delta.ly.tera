@@ -1,0 +1,86 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "When It's Darkness On The Delta"
+style = "Jazz"
+composer = "Jerry Livingston"
+poet = "Marty Symes, Al J. Neiburg"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4b7e3977-0cd8-47f5-8623-c7565a43a1d7"
+location = "Firehouse_Jazz_Band:30"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 30 (concert pitch).
+	- form as printed: pickup, then A (16 bars) and B (16 bars) repeated.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- uncertain: B bar 3 (aes' vs a' on the last eighth).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		ees1 | g1:7 | c1:7 | s1 | \myEndLine
+		f1:7 | bes1:7 | ees2 des2 | ees1 | \myEndLine
+		ees1 | g1:7 | c1:7 | s1 | \myEndLine
+		f1:7 | bes1:7 | ees2 des2 | ees1 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		ees1:7 | s1 | aes1 | g2:7 ges2:7 | \myEndLine
+		f1:7 | s1 | s1 | bes1:7 | \myEndLine
+		ees1 | g1:7 | c1:7 | s1 | \myEndLine
+		f1:7 | bes1:7 | ees2 des2 | ees1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	\partial 4 g'8 g'8 |
+
+	\repeat volta 2 {
+		g'8 g'4.~ g'4 g'8 g'8 | g'8 g'4.~ g'4 g'8 g'8 | c''4 c''4 c''8 d''4. | g'2. g'8 g'8 |
+		g'8 g'4.~ g'4 g'8 g'8 | bes'8 bes'4.~ bes'4 g'8 f'8 | ees'8 f'8 ees'8 d'8 ees'8 f'8 ees'8 des'8 | ees'2. g'8 g'8 |
+		g'8 g'4.~ g'4 g'8 g'8 | g'8 g'4.~ g'4 g'8 g'8 | c''4 c''4 c''8 d''4. | g'2. g'8 g'8 |
+		g'8 g'4.~ g'4 g'8 g'8 | bes'8 bes'4.~ bes'4 g'8 f'8 | ees'8 f'8 ees'8 d'8 ees'8 f'8 ees'8 des'8 | ees'1 |
+
+		c''8 c''8 bes'8 bes'8 g'8 ees'4. | c''8 c''8 bes'8 bes'8 g'8 ees'4. | f'2~ f'8 ees'8 f'8 aes'8 | c''1 |
+		d''8 d''8 c''8 c''8 a'8 f'4. | d''8 d''8 c''8 c''8 a'8 f'4. | c''4 c''4 c''8 d''8 ees''4 | d''8 bes'8 bes'8 bes'8~ bes'4 g'8 g'8 |
+		g'8 g'4.~ g'4 g'8 g'8 | g'8 g'4.~ g'4 g'8 g'8 | c''4 c''4 c''8 d''4. | g'2. g'8 g'8 |
+		g'8 g'4.~ g'4 g'8 g'8 | bes'8 bes'4.~ bes'4 g'8 f'8 | ees'8 f'8 ees'8 d'8 ees'8 f'8 ees'8 des'8 | ees'2. g'8 g'8 |
+	}
+}
+{% endif %}

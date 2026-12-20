@@ -1,0 +1,119 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "My Bucket's Got A Hole In It"
+style = "Jazz"
+composer = "Clarence Williams"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "35c7ff31-c481-41e8-9396-40b9acda780c"
+location = "Firehouse_Jazz_Band:310"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page(s) 310.
+	- form as printed: Intro (first chorus, 8 bars plus a break bar), then A (7 bars) and B (8 bars) repeated. A is a 7-bar phrase.
+	- tempo is an editorial practice suggestion (no metronome mark printed); lyrics, where printed, are not transcribed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- uncertain bars: Fine marking after the repeat is not transcribed; slurs between a-natural and g or f in a few bars are not transcribed; chords on the first bar (assumed F).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f1 |
+	bes1:7 |
+	bes1:7 |
+	f1:7 | \myEndLine
+	f1:7 |
+	c1:7 |
+	c1:7 |
+	f1 | \myEndLine
+	f1 |
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		bes1:7 |
+		bes1:7 |
+		f1 |
+		f1 | \myEndLine
+		c1:7 |
+		c1:7 |
+		f1 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		bes1:7 |
+		bes1:7 |
+		f1:7 |
+		f1:7 | \myEndLine
+		c1:7 |
+		c1:7 |
+		f1 |
+		f1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r8 aes'4 f'8 aes'8 g'8 f'8 d'8 |
+	f'2 d'8 f'8 r4 |
+	r8 aes'4 f'8 aes'8 g'8 f'8 d'8 |
+	f'2 d'8 c'8 r4 |
+	r8 aes'4 f'8 aes'8 f'8 aes'8 aes'8 |
+	g'2 e'8 c'8 r4 |
+	r8 f'8 aes'8( f'8) g'4 f'8 f'8~ |
+	f'1~ |
+	f'8 aes'4 f'8 aes'8 g'8 f'8 d'8 |
+
+	\repeat volta 2 {
+		f'2 d'2 |
+		r8 aes'4 f'8 aes'8( g'8) f'8 d'8 |
+		f'1 |
+		r8 f'8 a'8 f'8 a'8( f'8) a'8 a'8 |
+		g'2 c''2 |
+		r8 d''8 d''8 c''8 d''8 aes'4 f'8~ |
+		f'8 aes'4 f'8 aes'8 g'8 f'8 d'8 |
+
+		f'2 d'8 f'8 r4 |
+		r8 aes'4 f'8 aes'8 g'8 f'8 d'8 |
+		f'2 d'8 c'8 r4 |
+		r8 aes'4 f'8 aes'8 f'8 aes'8 aes'8 |
+		g'2 e'8 c'8 r4 |
+		r8 f'8 aes'8( f'8) g'4 f'8 f'8~ |
+		f'1~ |
+		f'8 aes'4 f'8 aes'8 g'8 f'8 d'8 |
+	}
+}
+{% endif %}

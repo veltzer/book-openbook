@@ -1,0 +1,140 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Fifty Miles Of Elbow Room"
+style = "Jazz"
+composer = "Rev. McGee"
+poet = "Bob Helm"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7344b9bc-037d-44af-a39f-7a1ee29e16f0"
+location = "Firehouse_Jazz_Band:240"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 240 (page 1) and 239 (printed as P.2, it comes before page 1 in the PDF), credit printed as Rev. McGee 1936, verse by Bob Helm (page marked Concert Pitch).
+	- form as printed: Intro (two-beat pickup and 4 bars, the last bar marked Break), A (16 bars) and B (16 bars) in E-flat, then the vocal chorus C (16 bars) in B-flat, then D (16 bars, solos) and E (16 bars) repeated for solos, with a last-time ending replacing the final two bars.
+	- the "Solos Here" marking is on D and "Back to D For Solos" on the first ending; the last time through takes the second ending.
+	- the verse poet is credited as Bob Helm on the page.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- tempo is an editorial practice suggestion (none printed).
+	- check the flat or natural spelling of the D-flat and D notes in D bars 5 to 8 and E bars 5 to 8 (D-flat read where a flat sign is printed and kept for the rest of the bar), and the Intro bar 3 quarter notes.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2 s2 |
+
+	\myMark "Intro"
+	\startPart
+	ees2 c2:7 | f2:7 bes2:7 | ees2 f4:7 bes4:7 | ees1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	ees1 | ees1 | ees1 | ees1:7 | \myEndLine
+	aes1 | aes1 | ees1 | ees1 | \myEndLine
+	ees1 | ees1 | ees1 | ees1 | \myEndLine
+	bes1 | f1:7 | bes1 | bes1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1 | ees1 | ees1 | ees1:7 | \myEndLine
+	aes1 | aes1 | ees1 | ees1:7 | \myEndLine
+	aes1 | aes1 | ees1 | ees1 | \myEndLine
+	ees1 | bes1:7 | ees1 | ees2 d2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1:m | ees1:7 | g1:m | ees2:7 d2:7 | \myEndLine
+	g1:m | ees1:7 | g1:m | ees2:7 d2:7 | \myEndLine
+	g1:m | ees1:7 | g1:m | ees2:7 d2:7 | \myEndLine
+	g1:m | ees1:7 | g1:m | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+	bes1 | bes1 | bes1 | bes1:7 | \myEndLine
+	ees1 | ees1 | bes1 | bes1 | \myEndLine
+	bes1 | bes1 | bes1 | bes1 | \myEndLine
+	f1 | c1:7 | f1 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	bes1 | bes1 | bes1 | bes1:7 | \myEndLine
+	ees1 | ees1 | bes1 | bes1:7 | \myEndLine
+	ees1 | ees1 | bes1 | bes1 | \myEndLine
+	bes1 | f1:7 |
+	} \alternative {
+		{ bes1 | bes1 | \myEndLineVolta }
+		{ bes2 c2:7 | bes1 | \myEndLine }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 100
+	\time 4/4
+	\key ees \major
+
+	\partial 2 g'4 aes'4 |
+	bes'2 c''2 | g'2 f'2 | ees'2 c''4 d''4 | ees''4 r4 g'4 ees'4 |
+
+	g'2 g'4 ees'4 | g'2 g'2 | ees'1~ | ees'2 f'4 g'4 |
+	aes'2. c''4 | ees''2 c''2 | bes'1~ | bes'4 bes'2 bes'4 |
+	g'2 g'4 fis'4 | g'4 fis'4 g'2 | g'4 fis'4 g'4 ees'4~ | ees'4 f'2 e'4 |
+	f'2 bes'2 | a'2 c''2 | bes'1~ | bes'4 bes'2 c''4 |
+
+	g'2 g'2~ | g'4 g'2 ees'4 | g'2 g'4 ees'4~ | ees'2 f'4 g'4 |
+	aes'2. c''4 | ees''2 c''2 | bes'1~ | bes'4 bes'4 c''4 d''4 |
+	ees''2 ees''2~ | ees''4 ees''4 d''4 c''4 | bes'2 g'2~ | g'2 g'4 aes'4 |
+	bes'2. c''4 | g'2 f'2 | ees'1~ | ees'2 r2 |
+
+	\key bes \major
+	d''2 bes'4 g'4 | bes'4 bes'4 bes'2 | g'4 bes'2.~ | bes'1 |
+	d''2 bes'4 g'4 | bes'4 bes'4 bes'4 g'4~ | g'1~ | g'2 d''2 |
+	d''2 d''4 c''4 | bes'2 c''4 bes'4 | des''4 c''2 bes'4 | g'2 g'4 f'4 |
+	g'4 f'4 g'4 f'4 | g'2 g'2 | g'1~ | g'4 d''2 bes'4 |
+
+	\repeat volta 2 {
+		d''2 bes'4 g'4 | bes'4 bes'2 bes'4~ | bes'1~ | bes'4 des''2 bes'4 |
+		des''4 des''4 bes'4 des''4~ | des''4 c''2 bes'4 | bes'1~ | bes'4 d''2 bes'4 |
+		d''2 d''2 | bes'2 c''4 bes'4 | d''4 d''4 c''4 bes'4~ | bes'2 bes'4 bes'4 |
+		a'2 c''2 | c''4 aes'4 g'4 f'4 | f'1~ | f'4 d''2 bes'4 |
+
+		d''2 d''2 | bes'2 c''4 bes'4 | d''4 d''4 c''4 bes'4~ | bes'2 des''4 c''4 |
+		des''4 c''4 bes'2~ | bes'4 bes'2 g'4 | bes'1~ | bes'4 des''2 bes'4 |
+		des''2. bes'4~ | bes'4 des''4 des''4 bes'4 | d''2. bes'4~ | bes'2 d''4 ees''4 |
+		f''2 g''4 des''4~ | des''4 des''4 c''4 bes'4~ |
+	} \alternative {
+		{ bes'1~ | bes'4 d''2 bes'4 | }
+		{ bes'2 c''4 cis''4 | d''2~ d''8 r8 r4 | }
+	}
+}
+{% endif %}

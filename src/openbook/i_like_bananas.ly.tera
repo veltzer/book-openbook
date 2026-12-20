@@ -1,0 +1,93 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I Like Bananas"
+style = "Jazz"
+composer = "Chris Yacich"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "98e0b278-27fc-439e-a73b-2c6d230a3198"
+location = "Firehouse_Jazz_Band:323"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 323 (full title: I Like Bananas (Because They Have No Bones)).
+	- form as printed: A (8 bars, written out twice with different lyrics), B (8 bars) and a final A (8 bars), the whole repeated.
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- uncertain bars: bar 16 (pickup note ees' read from detection), the natural a' in bars 3, 11, 25 and B bar 5.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		ees1 | ees1 | f1:7 | f1:7 | \myEndLine
+		bes1:7 | bes1:7 | bes1:7 | ees1 | \myEndLine
+		\endPart
+
+		\myMark "A"
+		\startPart
+		ees1 | ees1 | f1:7 | f1:7 | \myEndLine
+		bes1:7 | bes1:7 | bes1:7 | ees1 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		aes1 | aes1 | aes1 | ees1 | \myEndLine
+		f1:7 | f1:7 | f1:7 | bes1:7 | \myEndLine
+		\endPart
+
+		\myMark "A"
+		\startPart
+		ees1 | ees1 | f1:7 | f1:7 | \myEndLine
+		bes1:7 | bes1:7 | bes1:7 | ees1 | \myEndLine
+		\endPart
+
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	\repeat volta 2 {
+		ees'4 g'4 bes'4 c''4 | g'4 ees'2. | f'4 a'4 c''4 ees''4 | c''1 |
+		f''2 f''4. ees''8 | d''4 bes'2 bes'4 | bes'4 c''4 g'4 f'4 | ees'1 |
+
+		ees'4 g'4 bes'4 c''4 | g'4 ees'2. | f'4 a'4 c''4 ees''4 | c''1 |
+		f''2 f''4. ees''8 | d''4 bes'2 bes'4 | bes'4 c''4 g'4 f'4 | ees'2. ees'4 |
+
+		aes'4 ees'4 aes'4 c''4 | ees''2. c''4 | ees''4 ees''4 d''4 c''4 | c''4 bes'2 bes'4 |
+		a'4 f'4 a'4 c''4 | f''2. ees''4 | f''4 g''4 f''4 ees''4 | d''4 bes'2. |
+
+		ees'4 g'4 bes'4 c''4 | g'4 ees'2. | f'4 a'4 c''4 ees''4 | c''1 |
+		f''2 f''4. ees''8 | d''4 bes'2 bes'4 | bes'4 c''4 g'4 f'4 | ees'2. r4 |
+	}
+}
+{% endif %}

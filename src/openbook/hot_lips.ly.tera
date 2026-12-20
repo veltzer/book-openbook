@@ -1,0 +1,97 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Hot Lips"
+style = "Jazz"
+composer = "Henry Busse, Henry Lange, Lou Davis"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c6031b1f-073d-4225-9cb7-89740dc491b5"
+location = "Firehouse_Jazz_Band:386"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 386 (the verse, with the printed lyrics note) and PDF page 387 (printed as P.2, the chorus), credit printed as Henry Busse, Henry Lange, Lou Davis 1922 (pages marked Concert Pitch).
+	- form as printed: verse A (16 bars, key of F), then the repeated chorus in A-flat: B (16 bars, the last two bars are the printed 2 bar solo break) and C (16 bars with the printed 3 bar stop time), solos at B.
+	- the accents are not notated.
+	- tempo is an editorial practice suggestion (none printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the notes of B bars 12, 15 and 16 (the solo break), the C bar 28 half note (read as A-flat) and the whole note of C bar 23 (read as G-flat) with the tied G-flat after it.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	des1:7 | des1:7 | f1 | f1 | \myEndLine
+	c1:7 | c1:7 | f1 | f1 | \myEndLine
+	des1:7 | des1:7 | f1 | f2. c4:dim | \myEndLine
+	g1:7 | g1:7 | c1 | ees2:7 ees2:7.5+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+	aes1 | aes2 d2:dim | ees1:7 | ees1:7 | \myEndLine
+	ees1:7 | ees2:7 ees2:7.5+ | aes1 | ees1:7.5+ | \myEndLine
+	aes1 | aes2 aes2:m6 | ees2 bes2:aug | ees2 ees2:dim | \myEndLine
+	bes1:7 | bes2:7 bes2:7.5+ | ees1:7 | ees1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	aes1 | aes2 d2:dim | ees1:7 | ees1:7 | \myEndLine
+	ees1:7 | ees2:7 ees2:7.5+ | aes1:7 | aes2:7 ees2:7.5+ | \myEndLine
+	aes1 | c1:7 | f1:m | d1:dim | \myEndLine
+	ees1:7 | ees1:7 | aes1 | aes2 ees2:7.5+ | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key f \major
+
+	f'4 g'4 aes'4 g'4 | f'8 g'4 aes'8~ aes'4 f'4 | f'4 a'4 c''8 d''4. | d''2~ d''8 r8 r4 |
+	e'4 g'4 bes'8 d''4. | d''2~ d''8 r8 r4 | f'4 a'4 c''8 d''4. | d''2~ d''8 r8 r4 |
+	f'4 g'4 aes'4 g'4 | f'8 g'4 aes'8~ aes'4 f'4 | f'4 a'4 c''8 d''4. | d''2~ d''8 r8 a'4 |
+	g'4 a'4 b'4 c''4 | d''4 b'4 a'8 g'4. | c''4 c''4 b'8 c''4. | ees''4 g'4 g'8 g'4. |
+
+	\key aes \major
+
+	\repeat volta 2 {
+		f'1~ | f'4 g'4 g'8 g'4. | f'1~ | f'4 bes'4 bes'8 g'4. |
+		f'1~ | f'4 bes'4 bes'8 g'4. | f'1~ | f'4 g'4 g'8 g'4. |
+		f'1~ | f'4 ees'4 f'8 g'4. | bes'1~ | bes'4 des''4 des''8 des''4. |
+		c''1~ | c''4 bes'4 c''8 bes'4. | ees''8 d''4 des''4 c''8 bes'8 aes'8 | g'8 ges'4 f'4 e'8 ees'4 |
+
+		g'4 ges'8 f'8~ f'2~ | f'4 c''4 g'8 ges'8 f'4 | g'4 ges'8 f'8~ f'2 | r4 des''2.~ |
+		des''2. g'8 f'8~ | f'4 bes'4 bes'8 g'4. | ges'1~ | ges'4 aes'4 bes'8 b'4. |
+		r4 c''4 c''4. r8 | r4 bes'4 bes'4. r8 | r4 r8 e'8 f'8 fis'8 g'4 | aes'2 r8 fis'8 g'8 bes'8 |
+		g'4 ges'8 f'8~ f'2~ | f'4 ees'4 f'8 ees'4. | aes'1~ | aes'4 g'4 g'8 g'4. |
+	}
+}
+{% endif %}

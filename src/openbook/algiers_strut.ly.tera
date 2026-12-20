@@ -1,0 +1,110 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Algiers Strut"
+style = "Jazz"
+composer = "Thomas Valentine, Van Hulton"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "342cbc0f-e435-40d3-b351-686b04d158be"
+location = "Firehouse_Jazz_Band:292"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 292 (concert pitch).
+	- form as printed: A and B (16 bars each, key of Eb) repeated, then "Last Time (in F)": C and D (16 bars each, key of F).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bar 16: the box "C7 Last Time" (a C7 chord for the last time only, leading into the key of F) is not written.
+	- chord changes that fall inside a bar are placed from their horizontal position over the notes; check them.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		ees1 | s1 | bes1:7 | s1 | \myEndLine
+		bes1:7 | s1 | ees1 | ees1:7 | \myEndLine
+		aes1 | aes1:m | ees2. g4:7 | c1:m | \myEndLine
+		f1:7 | s1 | bes1:7 | s1 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		ees1 | s1 | bes1:7 | s1 | \myEndLine
+		bes1:7 | s1 | ees1 | ees1:7 | \myEndLine
+		aes1 | aes1:m | ees2. g4:7 | c1:m | \myEndLine
+		f1:7 | bes1:7 | ees1 | bes1:7 | \myEndLine
+		\endPart
+	}
+
+	\myMark "C"
+	\startPart
+	f1 | s1 | c1:7 | s1 | \myEndLine
+	c1:7 | s1 | f1 | f1:7 | \myEndLine
+	bes1 | bes1:m | f2. a4:7 | d1:m | \myEndLine
+	g1:7 | s1 | c1:7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	f1 | s1 | c1:7 | s1 | \myEndLine
+	c1:7 | s1 | f1 | f1:7 | \myEndLine
+	bes1 | bes1:m | f2. a4:7 | d1:m | \myEndLine
+	g1:7 | c1:7 | f1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	\repeat volta 2 {
+		ees'1 | d'2 ees'2 | g'4 ges'8 f'8 f'2~ | f'2. r4 |
+		f'2. f'4 | aes'2 g'2 | bes'1~ | bes'2 r4 b'4 |
+		c''2 aes'2 | g'2 f'2 | bes'2. g'4 | f'4 ees'4 f'4 g'4 |
+		c'2 ees'2 | g'2 c''4 g'4 | f'1~ | f'2 g'4 f'4 |
+
+		ees'1 | d'2 ees'2 | g'4 ges'8 f'8 f'2~ | f'2. r4 |
+		f'2. f'4 | aes'2 g'2 | bes'1~ | bes'2 r4 b'4 |
+		c''2 aes'2 | g'2 f'2 | bes'2. g'4 | f'4 ees'4 f'4 g'4 |
+		c'2 ees'2 | d'2 g'2 | ees'1~ | ees'2. r4 |
+	}
+
+	\key f \major
+
+	f'1 | e'2 f'2 | a'4 aes'8 g'8 g'2~ | g'2. r4 |
+	g'2. g'4 | bes'2 a'2 | c''1~ | c''2 r4 cis''4 |
+	d''2 bes'2 | a'2 g'2 | c''2. a'4 | g'4 f'4 g'4 a'4 |
+	d'2 f'2 | a'2 d''4 a'4 | g'1~ | g'2 a'4 g'4 |
+
+	f'1 | e'2 f'2 | a'4 aes'8 g'8 g'2~ | g'2. r4 |
+	g'2. g'4 | bes'2 a'2 | c''1~ | c''2 r4 cis''4 |
+	d''2 bes'2 | a'2 g'2 | c''2. a'4 | g'4 f'4 g'4 a'4 |
+	d'2 f'2 | e'2 a'2 | f'1~ | f'2. r4 |
+}
+{% endif %}

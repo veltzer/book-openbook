@@ -1,0 +1,100 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Wang Wang Blues"
+style = "Jazz"
+composer = "Gus Muller, Buster Johnson, Henry Busse"
+poet = "Leo Wood"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "80b483d7-4bc5-418d-a366-1f189b336d1a"
+location = "Firehouse_Jazz_Band:79"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse_Jazz_Band page(s): real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 79-80 (second page headed Wang Wang - P. 2).
+	- form as printed: A (pickup + 16 bars, with stop-time bars 9-12, ends at the printed segno sign before B) - B (16 bars, repeated, 1st/2nd endings; 2nd ending continues on page 2 to Fine) - C (16 bars, quarter-note chord walk). Printed navigation: D.S. al Fine after C, solos back to B; not encoded.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: grace notes before the B whole notes (pitch of the small grace note), A bar 12 last notes (e' f' g' gis'), B bars 10-12 whole-note pitches, C bar 14/16 chords (C7 on beat 2).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 f4 |
+	f1 | f1 | f1 | c1:7 | \myEndLine
+	f1 | f1 | g1:7 | c1:7 | \myEndLine
+	f1 | f1:7 | bes1 | des2.:7 c4:7 | \myEndLine
+	f1 | f1 | c1:7 | f2 c2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f1 | c1:7 | f1 | f1 | \myEndLine
+		f1 | c1:7 | f1 | f1 | \myEndLine
+		f1 | f2:dim c2:7 | f4 g4:m7 f4:dim f4 | bes4 f4 f4:dim g4:m7 | \myEndLine
+	} \alternative {
+		{ g1:7 | des1:7 | c1:7 | c1:7 | \myEndLineVolta }
+		{ g1:7 | c1:7 | f1 | f1 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f4 e4 f4 e4 | f4 e4 f2 | f4 e4 f4 e4 | f4 f4:dim c2:7 | \myEndLine
+	f4 e4 f4 e4 | f4 e4 f2 | f4 e4 f4 e4 | f4 c4:7 f2 | \myEndLine
+	f4 e4 f4 e4 | f4 e4 f2 | f4 e4 f4 e4 | f4 f4:dim c2:7 | \myEndLine
+	f4 e4 f4 e4 | f4 e4 f2 | f4 e4 f4 e4 | f4 c4:7 f2 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key f \major
+
+	\partial 4 c''8 cis''8 |
+	d''4 a'8 gis'8 a'8 f'8 d'4 | a'4 gis'8 a'8 f'8 d'8 c'4 | c'8 d'8 e'8 f'8~ f'8 g'8 a'4 | c''2 r8 c''8 c''8 cis''8 |
+	d''4 a'8 gis'8 a'8 f'8 d'4 | a'4 gis'8 a'8 f'8 d'8 c'4 | b8 d'8 f'8 a'8~ a'8 a'8 aes'4 | g'2 r8 c''8 a'8 g'8 |
+	f'4 r4 r8 f'8 e'8 f'8 | a'4 r4 r8 a'8 gis'8 a'8 | bes'4 r4 r8 bes'8 a'8 bes'8 | b'4 r4 r8 c''8 c''8 cis''8 |
+	d''4 a'8 gis'8 a'8 f'8 d'4 | a'4 gis'8 a'8 f'8 d'8 c'4 | c'8 d'8 f'8 a'8~ a'8 f'8 g'4 | f'4 c'8 d'8 e'8 f'8 g'8 gis'8 |
+
+	\repeat volta 2 {
+		a'1 | g'1 | \acciaccatura g'8 f'1~ | f'8 c'8 d'8 e'8 f'8 g'8 a'8 bes'8 |
+		c''1 | bes'1 | \acciaccatura bes'8 a'1~ | a'8 c'8 d'8 e'8 f'8 g'8 a'8 bes'8 |
+		c''1 | b'2 bes'2 | a'4 bes'4 b'4 c''4 | d''4 c''4 b'4 bes'4 |
+	} \alternative {
+		{ a'1 | aes'1 | \acciaccatura aes'8 g'1~ | g'4 c'8 d'8 e'8 f'8 g'8 gis'8 | }
+		{ a'1 | g'1 | \acciaccatura g'8 f'1~ | f'4 r4 r8 c''8 c''8 d''8 | }
+	}
+
+	a'4 gis'4 a'4 g'4 | a'4 gis'8 a'4 c''8 c''8 d''8 | a'4 gis'4 a'4 g'4 | a'4 aes'8 g'4 c''8 c''8 d''8 |
+	a'4 gis'4 a'4 g'4 | a'4 gis'8 a'4 c''8 c''8 d''8 | a'4 gis'4 a'4 g'4 | a'8 aes'8 g'8 f'8~ f'8 c''8 c''8 d''8 |
+	a'4 gis'4 a'4 g'4 | a'4 gis'8 a'4 c''8 c''8 d''8 | a'4 gis'4 a'4 g'4 | a'4 aes'8 g'4 c''8 c''8 d''8 |
+	a'4 gis'4 a'4 g'4 | a'4 gis'8 a'4 c''8 c''8 d''8 | a'4 gis'4 a'4 g'4 | a'8 aes'8 g'8 f'8~ f'4 c'4 |
+}
+{% endif %}

@@ -1,0 +1,79 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Ragged But Right"
+style = "Jazz"
+composer = "Riley Puckett"
+piece = "Medium Lazy Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "84bd4747-afb1-497b-b287-87bdd6ebe777"
+location = "Firehouse_Jazz_Band:437"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 437.
+	- form as printed: one-eighth-note pickup, then A (8 bars) and B (8 bars), the whole repeated; tempo marked Medium Lazy Swing MM=135.
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- uncertain bars: A bar 5 last note (printed as a flat F, written fes'), A bar 6 (arpeggio run and slur), the natural signs on b' and a' in the eighth-note runs, B bar 10 (no rest printed before the last two eighths in the scan).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		aes2 f2:7 | bes1:7 | ees1:7 | aes2 aes2:7 | \myEndLine
+		des2 d2:dim | aes2/ees f2:7 | bes1:7 | bes2:7 ees2:7 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		aes2 f2:7 | bes1:7 | ees1:7 | aes2 aes2:7 | \myEndLine
+		des2 d2:dim | aes2/ees f2:7 | bes1:7 | ees2:7 aes2 | \myEndLine
+		\endPart
+
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Lazy Swing" 4 = 135
+	\time 4/4
+	\key aes \major
+
+	\partial 8 ees'8 |
+
+	\repeat volta 2 {
+		c''8 c''8 b'8 c''8 d''8 c''8 a'8 f'8 | c''8 bes'8 c''8 bes'8~ bes'4 r8 f'8 | bes'8 bes'8 a'8 bes'8 c''8 bes'8 g'8 ees'8 | bes'8 aes'8 bes'8 aes'8~ aes'8 aes'8 aes'8 aes'8 |
+		aes'8 aes'8 g'8 aes'8 g'8 f'4 fes'8 | ees'8 aes'8 c''8 ees''8 d''8 c''4 c''8 | c''8 bes'8 aes'8 f'8 c''8 bes'8 aes'8 f'8 | c''8 b'8 c''8 bes'8~ bes'4 r8 ees'8 |
+
+		c''8 c''8 b'8 c''8 d''8 c''8 a'8 f'8 | c''8 bes'8 c''8 bes'8~ bes'4 f'8 f'8 | bes'8 bes'8 a'8 bes'8 c''8 bes'8 g'8 ees'8 | bes'8 aes'8 bes'8 aes'8~ aes'8 aes'8 aes'8 aes'8 |
+		aes'8 aes'8 g'8 aes'8 b'8 aes'8 f'4 | ees'8 aes'8 c''8 ees''8 c''4. c''8 | bes'8 c''8 bes'8 c''8 bes'8 c''8 bes'8 c''8 | ees''8 b'8 c''8 aes'8~ aes'2 |
+	}
+}
+{% endif %}

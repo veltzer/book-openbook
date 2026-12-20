@@ -1,0 +1,96 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "While We Danced At The Mardi Gras"
+style = "Jazz"
+composer = "Alfred Opler"
+poet = "Johnny Mercer"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2c64c0a1-4765-42a7-8c04-d13726d3b60c"
+location = "Firehouse_Jazz_Band:89"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Dixieland Fake Book (The Firehouse Jazz Band) page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 89.
+	- form as printed: Intro (8 bars with a 3-eighth pickup), then A (16 bars) and B (16 bars) repeated together. The page says: optional 4-bar Latin rhythm intro, then the written intro, swing style at A; originally a waltz.
+	- lyrics are printed on the scan but not transcribed; poet credit kept.
+	- no tempo printed; the style marking is an editorial label.
+	TODO:
+	- proofread every note, rhythm, chord and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- the Optional TAG (2 bars rhythm only, replay the 8-bar intro, then an accented three-eighth C ending) is not transcribed.
+	- B bars 9 and 11: verify the syncopated rhythm of the eighth notes.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\partial 4. s4. |
+	c1 | s1 | d1:m | s1 | \myEndLine
+	f1 | d2:m7.5- g2:7 | c1 | c2 g2:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		c1 | s1 | s1 | s1 | \myEndLine
+		c1 | c2 cis2:dim | g1:7/d | g1:7 | \myEndLine
+		d1:m | s1 | g1:7 | s1 | \myEndLine
+		d1:m | d1:m7.5- | g1:7 | s1 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		c1 | s1 | s1 | s1 | \myEndLine
+		c1:9 | s1 | f1 | s1 | \myEndLine
+		f1 | f1:m | c1 | a1:dim | \myEndLine
+		d1:m | g1:7 | c2 c2:dim | d2:m7 g2:7 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 4. c'8 e'8 g'8 |
+	c''2. b'4 | b'2 r8 e'8 g'8 b'8 | d''2. c''4 | c''2 r8 f'8 a'8 c''8 |
+	e''2 d''2 | f''2 e''2 | c''1~ | c''2 e'4 g'4 |
+
+	\repeat volta 2 {
+		c''2 e'4 g'4 | b'2 e'4 g'4 | a'4 g'4 c'2~ | c'2 e'4 g'4 |
+		c''2 e'4 g'4 | b'2 e'4 g'4 | a'4 g'4 c'2~ | c'2 d'4 e'4 |
+		f'2 c''4 c''4 | c''2 d'4 e'4 | f'2 b'4 b'4 | b'2 d'4 e'4 |
+		f'2 a'4 a'4 | d'2 aes'4 a'4 | d'2 g'4 g'4 | g'2 e'4 g'4 |
+
+		c''2 e'4 g'4 | b'2 e'4 g'4 | a'4 g'4 c'2~ | c'2 e'4 g'4 |
+		d''2. c''4 | e''2. d''4 | d''4 c''4 a'2~ | a'2 f'4 a'4 |
+		e''2 d''8 e''4 d''8~ | d''2 c''4 b'4 | d''2 c''8 d''4 c''8~ | c''2 b'4 a'4 |
+		f''2 e''4 f''4 | e''2 e''2 | c''1~ | c''2 r2 |
+	}
+}
+{% endif %}

@@ -1,0 +1,93 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Inka Dinka Doo"
+style = "Jazz"
+composer = "Jimmy Durante, Ben Ryan, Harry Donnelly"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "87296b09-e2f4-4200-bcad-e55f00c8905c"
+location = "Firehouse_Jazz_Band:255"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 255-256.
+	- form as printed: Verse (A, 16 bars), then Chorus (B 16 bars - C 16 bars, repeated from B).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: chromatic neighbor-note accidentals in chorus bars 1-3 of each 4-bar line (fis, gis, ais, aes), and the verse bar before the chorus (b natural courtesy accidental).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2 e2:7 | f2 g2:aug | c1 | c2 aes2:9 | \myEndLine
+	g2:7 g2:dim | g2:7 aes2:9 | c2 cis2:dim | g1:7/d | \myEndLine
+	c2 e2:7 | f2 g2:aug | c1 | c1 | \myEndLine
+	fis2:m d2:m | b1:7 | e2 b2 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		c1 | c1:dim | c1 | c1:dim | \myEndLine
+		c1 | c2 c2:dim | g1:7 | g1:7 | \myEndLine
+		d1:m7 | g1:7 | d1:m7 | g1:7 | \myEndLine
+		g1:7 | g2:7 g2:7.5+ | c1 | c1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+		e1:7 | e1:7 | a1:m | a1:m | \myEndLine
+		d1:7 | a2:m d2:7 | d2:m g2:7 | d2:m aes2:7 | \myEndLine
+		c1 | c1:dim | c1 | a1:7 | \myEndLine
+		d1:7 | g1:7 | c2 f2:7 | c1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key c \major
+
+	e''4 d''8 c''8 d''4 c''8 b'8 | \tuplet 3/2 { c''4 b'4 a'4 } \tuplet 3/2 { b'4 a'4 g'4 } | e'1~ | e'2 bes'4. a'8 |
+	g'1~ | g'2 bes'4. a'8 | g'1~ | g'4 b'4 c''4 d''4 |
+	e''4 d''8 c''8 d''4 c''8 b'8 | \tuplet 3/2 { c''4 b'4 a'4 } \tuplet 3/2 { b'4 a'4 g'4 } | e'1~ | e'4 g'4 \tuplet 3/2 { g'4 fis'4 e'4 } |
+	b'1~ | b'4 fis'4 \tuplet 3/2 { fis'4 gis'4 a'4 } | b'1~ | b'4 r4 r2 |
+
+	\repeat volta 2 {
+		g'4 r4 r8 fis'8 g'8 gis'8 | a'4 r4 r8 gis'8 a'8 aes'8 | g'4 r4 r8 fis'8 g'8 gis'8 | a'4 r4 r2 |
+		\tuplet 3/2 { e''4 d''4 c''4 } e'2~ | e'2 b'2 | a'2 f'2~ | f'1 |
+		a'4 r4 r8 gis'8 a'8 ais'8 | b'4 r4 r8 ais'8 b'8 bes'8 | a'4 r4 r8 gis'8 a'8 ais'8 | b'4 r4 r2 |
+		\tuplet 3/2 { f'4 g'4 b'4 } e''2~ | e''2 b'2 | a'2 e'2~ | e'4 r4 r2 |
+
+		e'2 gis'4 b'4 | e''2 d''4 gis'4 | b'2 a'2~ | a'4 a'4 aes'4 g'4 |
+		fis'2 a'4 c''4 | e''2 d''4 a'4 | c''2 b'2 | a'2 aes'2 |
+		g'4 r4 r8 fis'8 g'8 gis'8 | a'4 r4 r8 gis'8 a'8 aes'8 | g'4 r4 r8 fis'8 g'8 c''8 | e''2 \tuplet 3/2 { e''4 f''4 e''4 } |
+		a'4 r4 r8 gis'8 a'8 ais'8 | b'4 r4 r8 ais'8 b'8 e''8 | c''1~ | c''2. r4 |
+	}
+}
+{% endif %}

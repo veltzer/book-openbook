@@ -1,0 +1,204 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Ostrich Walk"
+style = "Jazz"
+composer = "Original Dixieland Jazz Band"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0b661419-1997-4158-a6f1-8c3e46dcd656"
+location = "Firehouse_Jazz_Band:21"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Dixieland Fake Book (The Firehouse Jazz Band) page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 21 and 22.
+	- form as printed: Intro (8 bars), A (16 bars, repeated, with a 4-bar stop-time passage and 1st/2nd endings), B (16 bars, with the printed two-bar breaks); on page 22 (P.2) a 4-bar Intro repeat, C (16 bars with stop time), D (4 bars) and the 16-bar section marked Soft! (marked E here; includes the Bix Rip and the 2-bar unison tag).
+	- no tempo printed; the style marking is an editorial label.
+	TODO:
+	- proofread every note, rhythm, chord and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 12 and C bar 12 (Bbm, stop time): the first note was read as a quarter note (the scan of page 21 may show an eighth flag).
+	- B bars 13-14: the printed sixteenth-note chromatic run and its dots and slur were read by eye; check the rhythm.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f1 | cis1:7 | g1:m7 | c1:7 | \myEndLine
+	g2 d2:7 | g2:7 c2:7 | g2 d2:7 | g2:7 c2:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1 | f1 | f2 g4:7 c4:7 | f1 | \myEndLine
+		f1 | f1 | g1:7 | c1:7 | \myEndLine
+		f1 | f1:7 | bes1 | bes1:m | \myEndLine
+		f1 | d1:7 | g2:m7 c2:7 | \myEndLineVoltaNotLast
+	} \alternative {
+		{
+			f1 | \myEndLineVoltaNotLast
+		}
+		{
+			f4. bes4. f4:dim | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1 | f1:dim | c1:7 | f1 | \myEndLine
+	f2 f2:dim | c1:7 | c1:7 | f2. f4:dim | \myEndLine
+	f1 | f1:dim | c1:7 | f1 | \myEndLine
+	f1:dim | f1:dim | c1:7 | f1 | \myEndLine
+	\endPart
+
+	\myMark "Intro"
+	\startPart
+	f1 | cis1:7 | g1:m7 | c1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f1 | f1 | f2 g8:7 c4.:7 | f1 | \myEndLine
+	f1 | f1 | g1:7 | c1:7 | \myEndLine
+	f1 | f1:7 | bes1 | bes1:m | \myEndLine
+	f1 | d1:7 | g2:m7 c2:7 | f1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	f1 | g1:m7 | c1:7 | f1 | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	f2. d4:7 | g1:m7 | c2:7 c8:7 c4.:7.5+ | f1 | \myEndLine
+	f1 | f1:dim | g2:m c2:7 | f1 | \myEndLine
+	f1:dim | f1:dim | c1:7 | f1 | \myEndLine
+	f1 | f1 | f1 | f8 c4.:7.5+ f2 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 160
+	\time 4/4
+	\key f \major
+
+	c''8 c''8 c''8 c''8 c''8 c''8 c''8 c''8 |
+	cis''8 c''8 c''8 c''8 c''8 c''8 c''8 c''8 |
+	f''8 d''8 f''8 d''8 bes'8 a'8 g'4 |
+	c''4 r4 r2 |
+	f''8 g''8 e''4 d''4 c''4 |
+	b'8 e''4 d''8~ d''2 |
+	f''8 g''8 e''8 d''8~ d''8 c''4 c''8 |
+	b'8 e''4 d''8~ d''8 c''8 f''8 a'8 |
+
+	\repeat volta 2 {
+		c''8 c''8 cis''8 d''8~ d''8 c''8 a'8 f'8 |
+		a'8 gis'8 a'8 f'8~ f'2 |
+		a'8 d''8 c''8 a'8 f'8 f'8 g'8 f'8~ |
+		f'2 r8 c''8 f''8 a'8 |
+		c''8 cis''4 d''8~ d''8 c''8 a'8 f'8 |
+		gis'8 a'4 f'8~ f'2 |
+		g'8 gis'8 a'8 ais'8 b'8 e''8 d''8 g'8 |
+		c''2 r8 c''8 a'4 |
+		f'4 r2 f'4 |
+		a'4 r2 a'4 |
+		f'4 r2 f'4 |
+		bes'4 r4 r8 c''8 f''8 a'8 |
+		c''8 c''8 cis''8 d''8~ d''8 c''8 a'8 c''8 |
+		e''8 d''8 e''8 d''8~ d''2 |
+		f''8 d''8 bes'8 g'8 bes'8 b'8 c''4 |
+	} \alternative {
+		{
+			f'2 r8 c''8 f''8 a'8 |
+		}
+		{
+			f'4 a'8 bes'8~ bes'8 bes'8 b'4 |
+		}
+	}
+
+	c''4 b'8 c''4 b'8 c''4 |
+	b'4 d''8 e''8 f''8 e''8 d''4 |
+	bes'4 c''8 d''8 e''8 d''8 c''4 |
+	a'4 a'8 bes'8 c''8 bes'8 a'4 |
+	a'4 d''8 e''8 f''8 e''8 d''8 dis''8 |
+	e''8 c''4 c''8~ c''2 |
+	d''8 bes'4 bes'8~ bes'2 |
+	c''8 a'4 a'4 a'8 bes'8 b'8 |
+	c''4 b'8 c''4 b'8 c''4 |
+	b'4 d''8 e''8 f''8 e''8 d''4 |
+	bes'4 c''8 d''8 e''8 d''8 c''4 |
+	a'4 a'8 bes'8 c''8 bes'8 a'4 |
+	f''4. e''16 ees''16 d''4. des''16 c''16 |
+	b'4. bes'16 a'16 aes'8 e''4 d''8 |
+	c''8 d''8 e''8 d''8 c''8 bes'8 a'8 g'8 |
+	f'2. r4 |
+
+	c''8 c''8 c''8 c''8 c''8 c''8 c''8 c''8 |
+	cis''8 c''8 c''8 c''8 c''8 c''8 c''8 c''8 |
+	f''8 d''8 f''8 d''8 bes'8 a'8 g'4 |
+	c''4 r4 r8 c''8 f''8 a'8 |
+
+	c''8 c''8 cis''8 d''8~ d''8 c''8 a'8 f'8 |
+	a'8 gis'8 a'8 f'8~ f'2 |
+	a'8 d''8 c''8 a'8 f'8 g'4 f'8~ |
+	f'2 r8 c''8 f''8 a'8 |
+	c''8 c''8 cis''8 d''8~ d''8 c''8 a'8 f'8 |
+	gis'8 a'4 f'8~ f'2 |
+	g'8 gis'8 a'8 ais'8 b'8 e''8 d''8 g'8 |
+	c''2 r8 c''8 a'4 |
+	f'4 r2 f'4 |
+	a'4 r2 a'4 |
+	f'4 r2 f'4 |
+	bes'4 r4 r8 c''8 f''8 a'8 |
+	c''8 c''8 cis''8 d''8~ d''8 c''8 a'8 f'8 |
+	gis'8 a'4 d''8~ d''2 |
+	f''8 d''8 bes'8 g'8 bes'8 b'8 c''8 f'8~ |
+	f'2 r4 r8 a'8 |
+
+	c''8 d''8 f''8 d''8~ d''8 f''8 d''4 |
+	f''2 r8 f''4 d''8 |
+	e''8 d''8 bes'8 g'8 c''4 c''4 |
+	c''2 r8 d''4 c''8 |
+
+	d''8 c''8 d''4 d''4 d''4 |
+	d''4 d''4 d''4 d''8 d''8~ |
+	d''8 d''4 d''4 d''4 d''8~ |
+	d''8 d''4 d''8 d''4 a''4 |
+	c''2 r8 c''8 f''8 c''8 |
+	b'2 r8 b'8 f''8 b'8 |
+	bes'2 r8 bes'8 e''8 bes'8 |
+	a'2. r4 |
+	aes'8 a'8 bes'8 b'8~ b'8 c''8 cis''8 d''8~ |
+	d''8 dis''8 e''8 f''8~ f''4 b'4 |
+	c''4 d''4 aes'8 f'8 g'8 f'8~ |
+	f'2. d''8 d''8 |
+	d''8 a'8 a'8 a'8 c''8 f'8 f'8 f'8 |
+	a'8 c'8 f'8 a'8 c''4 a'4 |
+	a'4. r8 a'4. r8 |
+	d''8 aes'4. f'4 r4 |
+}
+{% endif %}

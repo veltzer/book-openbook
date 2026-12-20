@@ -1,0 +1,96 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Charleston"
+style = "Jazz"
+composer = "Cecil Mack, James P. Johnson"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "74fb4147-7cc0-4605-9be1-766f7f7b0a83"
+location = "Firehouse_Jazz_Band:173"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 173-174 (Mack/Johnson, 1923; page marked Concert Pitch).
+	- form as printed: Verse (16 bars, marked A) then the repeated 32-bar Chorus: B (16 bars) and C (16 bars).
+	- tempo is an editorial practice suggestion (no metronome mark printed). Key signature is two flats; the verse is in G minor and the chorus in B flat major.
+	- the printed notes say chorus bar 15 is sometimes D7 and chorus bar 28 is sometimes Ebm.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- chord positions inside a bar (Db dim, Bb m, F7 in the verse and chorus) were read from the label alignment and may be off by a beat.
+	- eighth notes after an F sharp in the same bar (chorus bars 2, 10, 18) are read as F sharp because no natural sign is printed.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2:m g2:m7 | g1:m6 | c2:m d2:7 | g1:m | \myEndLine
+	g2:m g2:m7 | g1:m6 | a1:7 | d2 f2:7 | \myEndLine
+	f1:7 | bes1 | d1:7 | g1:m | \myEndLine
+	f2 f2:dim | f2. bes4:m | c1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		bes1 | d1:7 | g1:7 | g1:7 | \myEndLine
+		c1:7 | f1:7 | bes2 des2:dim | c2:m7 f2:7 | \myEndLine
+		bes1 | d1:7 | g1:7 | g1:7 | \myEndLine
+		d1:m | a1:7 | d2:m7 d2:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+		bes1 | d1:7 | g1:7 | g1:7 | \myEndLine
+		c1:7 | f1:7 | bes2 des2:dim | c2:m7 f2:7 | \myEndLine
+		bes1:6 | bes1:7 | ees1 | ges1:7 | \myEndLine
+		bes2 des2:dim | c2:m7 f2:7 | bes2 ees2:7 | bes1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 200
+	\time 4/4
+	\key bes \major
+
+	g'8 g'4 g'8~ g'4 d'4 | bes'8 bes'4 bes'8~ bes'4 g'8 g'8 | c''8 d''8 c''8 d''8 bes'8 a'4 g'8~ | g'2. r4 |
+	g'8 g'4 g'8~ g'4 d'4 | bes'8 bes'4 bes'8~ bes'4 g'4 | r8 a'8 g'8 fis'8 e'8 f'8 g'8 a'8~ | a'2~ a'8 r8 ees''8 d''8 |
+	ees''4 c''4 c''8 d''8 ees''4 | d''8 bes'4 bes'8~ bes'2 | c''4 c''4 a'8 bes'8 c''4 | bes'8 g'4 bes'8~ bes'4 a'8 bes'8 |
+	c''4 c''8 a'8 d''8 d''4. | c''8 c''4 d''8~ d''4 a'8 bes'8 | c''4 bes'4 a'4 g'4 | a'8 bes'4 c''8~ c''4 r4 |
+
+	\repeat volta 2 {
+		f'4 r8 f'8~ f'2 | fis'4 r8 fis'8~ fis'2 | g'4 r8 g'8~ g'8 fis'8 g'4 | d''4 r8 g'8~ g'2 |
+		g'4 r8 d''8~ d''2 | g'4 r8 d''8~ d''2 | g'4 r8 bes'8~ bes'2 | a'8 c''8 a'8 g'8~ g'8 a'8 g'8 fis'8 |
+		f'4 r8 f'8~ f'2 | fis'4 r8 fis'8~ fis'2 | g'4 r8 g'8~ g'8 fis'8 g'4 | d''4 r8 d''8~ d''2 |
+		r8 a'8 a'8 a'8~ a'8 g'8 f'4 | r8 g'8 g'8 g'8~ g'8 f'8 e'4 | r8 a'8 a'8 a'8~ a'8 g'8 fis'4 | r8 a'8 a'8 a'8~ a'8 g'8 f'4 |
+
+		f'4 r8 f'8~ f'2 | fis'4 r8 fis'8~ fis'2 | g'4 r8 g'8~ g'8 fis'8 g'4 | d''4 r8 g'8~ g'8 r8 g'8 g'8 |
+		g'4 r8 d''8~ d''8 cis''8 d''4 | g'4 r8 d''8~ d''2 | g'4 r8 bes'8~ bes'4 bes'4 | a'8 c''8 a'8 g'8~ g'4 f'4 |
+		bes'4 r8 bes'8~ bes'2 | r4 c''4~ c''8 bes'8 c''4 | bes'4 r8 bes'8~ bes'2 | r4 bes'8 c''4 bes'8 c''4 |
+		g'4 r8 g'8~ g'2 | r8 f'8 g'8 a'8~ a'8 g'8 f'4 | bes'1~ | bes'4 r4 r2 |
+	}
+}
+{% endif %}

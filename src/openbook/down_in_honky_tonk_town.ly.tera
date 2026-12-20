@@ -1,0 +1,107 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Down In Honky-Tonk Town"
+style = "Jazz"
+composer = "Chris Smith, Charles McCarron"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4ed52fd3-0b22-42b6-b598-e348e5d5f425"
+location = "Firehouse_Jazz_Band:223"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 223-224.
+	- form as printed: Verse in Eb (A 16 bars, B 16 bars), then Chorus in C (C 16 bars, D 16 bars with repeat).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: chord placement of the anticipated D7/G7 symbols in the verse (printed over the eighth note on the 'and' of 2); the parenthesized alternate chords (B) and (C#7) printed in the chorus are not transcribed.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees1 | ees4. d8:7 s2 | ees1 | ees4. d8:7 s2 | \myEndLine
+	ees1 | ees4. d8:7 s2 | ees4 d2.:7 | g1:m | \myEndLine
+	aes1 | aes4. g8:7 s2 | aes1 | aes4. g8:7 s2 | \myEndLine
+	aes1 | aes4. g8:7 s2 | aes4 g2:7 c4:m | c1:m | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1 | ees4. d8:7 s2 | ees1 | ees4. d8:7 s2 | \myEndLine
+	ees1 | ees4. d8:7 s2 | ees4 d2.:7 | g1:m | \myEndLine
+	c1:m | c1:m | c1:m | c1:m | \myEndLine
+	d1:7 | d1:7.5- | g1:7 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c1 | c1 | c1 | c1 | \myEndLine
+	d1:7 | d1:7 | d1:7 | d1:7 | \myEndLine
+	g1:7 | g1:7 | g1:7 | g1:7 | \myEndLine
+	d1:7 | d1:7 | d1:7 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		c1 | c1 | c1 | c1 | \myEndLine
+		d1:7 | d1:7 | d1:7 | d1:7 | \myEndLine
+		g1:7 | g1:7 | g1:7 | g1:7 | \myEndLine
+		d1:7 | g1:7 | c1 | c1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key ees \major
+
+	r4 r8 d'8 ees'4 g'4 | bes'8 g'4 a'8~ a'2 | r4 r8 d'8 ees'4 g'4 | bes'8 g'4 a'8~ a'2 |
+	r4 r8 d'8 ees'4 g'4 | bes'8 g'4 a'8~ a'4 g'4 | bes'4 a'2 d''4~ | d''1 |
+	r4 r8 g'8 aes'4 c''4 | ees''8 c''4 d''8~ d''2 | r4 r8 g'8 aes'4 c''4 | ees''8 c''4 d''8~ d''2 |
+	r4 r8 g'8 aes'4 c''4 | ees''8 c''4 d''8~ d''4 c''4 | ees''4 d''2 c''4~ | c''1 |
+
+	r4 r8 d'8 ees'4 g'4 | bes'8 g'4 a'8~ a'2 | r4 r8 d'8 ees'4 g'4 | bes'8 g'4 a'8~ a'2 |
+	r4 r8 d'8 ees'4 g'4 | bes'8 g'4 a'8~ a'4 g'4 | bes'4 a'2 d''4~ | d''2. r4 |
+	ees''4 d''4 c''4 ees''4~ | ees''4 d''4 c''2 | ees''4 d''4 c''4 ees''4~ | ees''4 d''4 c''2 |
+	d''2 d''4 d''4 | d''2 d''2 | d''1~ | d''1 |
+
+	\key c \major
+	r4 r8 g'8 c''4 a'4 | b'8 g'4 a'8~ a'2 | r4 r8 g'8 c''4 a'4 | b'8 g'4 a'8~ a'2 |
+	r4 r8 b'8 d''4 b'4 | c''8 gis'4 a'8~ a'2 | r4 r8 b'8 d''4 b'4 | c''8 gis'4 a'8~ a'2 |
+	g'4 a'4 b'4 g'4 | a'4 b'2. | g'4 a'4 b'4 g'4 | a'4 b'2. |
+	c''4 b'4 c''4 b'4 | c''4 a'4 b'4 c''4 | e''4 ees''2. | d''1 |
+
+	\repeat volta 2 {
+		r4 r8 g'8 c''4 a'4 | b'8 g'4 a'8~ a'2 | r4 r8 g'8 c''4 a'4 | b'8 g'4 a'8~ a'2 |
+		r4 r8 b'8 d''4 b'4 | c''8 gis'4 a'8~ a'2 | r4 r8 b'8 d''4 b'4 | c''8 gis'4 a'8~ a'4 aes'4 |
+		g'4 a'4 b'4 g'4 | a'4 b'2. | g'4 a'4 b'4 g'4 | a'4 b'2. |
+		e''4 d''4 e''4 d''4 | e''4 g'2. | c''1~ | c''2. r4 |
+	}
+}
+{% endif %}

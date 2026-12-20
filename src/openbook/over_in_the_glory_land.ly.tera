@@ -1,0 +1,90 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Over In The Glory Land"
+style = "Jazz"
+composer = "James W. Acuff, Emmett S. Dean"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e476601f-b297-46dd-82f6-cf99fb910b32"
+location = "Firehouse_Jazz_Band:408"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Dixieland Fake Book (The Firehouse Jazz Band) page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 408 (printed tune number 282; one page).
+	- form as printed: two-quarter pickup, A (16 bars), then B (24 bars) with repeat signs around it.
+	- lyrics (New Orleans lyrics) are printed on the scan but not transcribed.
+	- no tempo printed; the style marking is an editorial label.
+	TODO:
+	- proofread every note, rhythm, chord and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bar 12 (bar 28 of the tune): the last eighth is read as C-sharp (sharp sign printed before it); check.
+	- the scan prints the 12-bar Glory-hallelujah ending and the 12-bar repeat as one 24-bar repeated block; check the intended repeat form.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	bes1 | s1 | s1 | s1 | \myEndLine
+	bes1 | s1 | f1:7 | s1 | \myEndLine
+	bes1 | s1 | s1 | s1 | \myEndLine
+	bes1 | f1:7 | bes1 | s1 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "B"
+		\startPart
+		bes1 | s1 | s1 | bes1:7 | \myEndLine
+		ees1 | s1 | s1 | bes1 | \myEndLine
+		bes1 | s1 | f1:7 | s1 | \myEndLine
+		bes1 | s1 | s1 | bes1:7 | \myEndLine
+		ees1 | s1 | s1 | bes1 | \myEndLine
+		bes1 | f1:7 | bes1 | s1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\partial 2 f'4 g'4 |
+	bes'2 bes'4. bes'8~ | bes'2 f'4 g'4 | bes'2 g'2 | f'1 |
+	f'4 g'4 bes'4 c''4 | d''2 d''2 | c''1~ | c''2 f'4 g'4 |
+	bes'2 bes'4. bes'8~ | bes'2 g'4 f'4 | bes'2 g'2 | f'1 |
+	f'4 g'4 bes'4 c''4 | d''2 c''2 | bes'1 | r8 f'4. g'4 bes'4 |
+
+	\repeat volta 2 {
+		d''1~ | d''4. c''8 bes'4 c''4 | d''2 c''4. bes'8~ | bes'2 c''2 |
+		bes'1~ | bes'4 c''4 bes'4 c''4 | bes'2 g'2 | f'1 |
+		f'4 g'4 bes'4 c''4 | d''2 d''2 | c''1~ | c''8 f'4 g'8 a'8 bes'8 c''8 cis''8 |
+		d''1~ | d''4. c''8 bes'4 c''4 | d''2 c''4. bes'8~ | bes'2 c''2 |
+		bes'1~ | bes'4 c''4 bes'4 c''4 | bes'2 g'2 | f'1 |
+		f'4 g'4 bes'4 c''4 | d''2 c''2 | bes'1~ | bes'4 r4 r2 |
+	}
+}
+{% endif %}

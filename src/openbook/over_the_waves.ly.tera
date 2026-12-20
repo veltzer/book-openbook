@@ -1,0 +1,93 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Over The Waves"
+style = "Jazz"
+composer = "Juventino Rosas"
+piece = "Waltz time"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "01e91b1e-2be5-43f9-9e99-d45c739d5b93"
+location = "Firehouse_Jazz_Band:425"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 425.
+	- form as printed: A (waltz, 15 bars in 3/4 plus 1 bar of 4/4 count-off/pick-ups), then Dixie style in 4/4: B (16 bars, repeated) - C (16 bars, repeated back to B).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: the interior barline printed inside C bar 3 (after the half note) is ignored; last bar of A (4/4 pick-up bar) rhythm.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes2. | bes2. | bes2. | bes2. | \myEndLine
+	g2.:7 | g2.:7 | c2.:m | c2.:m | \myEndLine
+	c2.:m | c2.:m | bes2. | bes2. | \myEndLine
+	f2.:7 | f2.:7 | bes2. | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		bes1 | bes1 | bes1 | bes1 | \myEndLine
+		bes1 | bes2 b2:dim | f1:7 | f1:7 | \myEndLine
+		f1:7 | f1:7 | f1:7 | f1:7 | \myEndLine
+		f1:7 | f2:7 f2:aug | bes1 | bes2 f2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+		bes1 | bes1 | bes1 | bes1 | \myEndLine
+		bes1 | bes1:7 | ees1 | ees1 | \myEndLine
+		ees1 | e1:dim | bes1 | g1:7 | \myEndLine
+		c1:7 | f1:7 | bes1 | f1:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Waltz time"
+	\time 3/4
+	\key bes \major
+
+	d'4 cis'4 d'4 | bes'4 a'4. g'8 | bes'2.~ | bes'4 a'4 g'4 |
+	d'4 cis'4 d'4 | g'4 f'4. ees'8 | g'2.~ | g'4 r2 |
+	g'4 fis'4 g'4 | ees''4 d''4 c''4 | bes'2.~ | bes'4 a'4 gis'4 |
+	a'4 c''4 ees''4 | g''2 f''4 | bes'2.\fermata | \time 4/4 r4 f'8 f'8 e'8 e'8 ees'4 |
+
+	\repeat volta 2 {
+		d'1 | cis'2 d'4 f'8 bes'8~ | bes'1~ | bes'2 a'4 bes'4 |
+		c''2 bes'4 a'8 bes'8~ | bes'2 d'4 f'8 a'8~ | a'1~ | a'2 r2 |
+		ees'1 | d'2 ees'4 f'8 a'8~ | a'1~ | a'2 gis'4 a'4 |
+		bes'2 a'4 gis'8 a'8~ | a'2 ees'4 a'8 d'8~ | d'1~ | d'2 r2 |
+
+		d'1 | cis'2 d'4 f'8 bes'8~ | bes'1~ | bes'2 a'4 bes'4 |
+		c''2 bes'4 a'8 bes'8~ | bes'2 d'4 f'8 g'8~ | g'1~ | g'2 r2 |
+		g'1 | c''2 e''4 g''8 f''8~ | f''1~ | f''2 ees''4 d''4 |
+		c''2 bes'4 a'4 | g'2 a'4 c''8 bes'8~ | bes'1~ | bes'2. r4 |
+	}
+}
+{% endif %}

@@ -1,0 +1,122 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Midnight in Moscow Extravaganza"
+style = "Jazz"
+composer = "Soloviev-Sedoy, Matusovsky, Kenny Ball, Jan Burgers"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "747edab1-19ee-4665-bf30-1d0d3e6b6fa5"
+location = "Firehouse_Jazz_Band:140"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 140.
+	- form as printed: A in C minor (8 bars, then 8 bars repeated with 1st/2nd endings), B in D minor (same layout), C in F minor (same layout); the optional 4-bar banjo intro has no printed notes and the closing 'Volga' tag is only described in the text box, not notated.
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- uncertain bars: the first note of most phrases (hidden by the barline in detection), A bar 15 and B bar 15 (D minor) and C bar 15 (naturals and sharps), C bar 9 (g'' read as G5), accidentals in the endings.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:m | f2:m g2:7 | c2:m g2:7 | c2:m bes2:7 | \myEndLine
+	ees1 | f2:m7 bes2:7 | ees1 | d2:7 g2:7 | \myEndLine
+	\repeat volta 2 {
+		c1:m | c1:m | f1:m | f1:m | \myEndLine
+		c1:m | g1:7 | c1:m |
+	} \alternative {
+		{ d2:7 g2:7 | \myEndLineVolta }
+		{ c1:m | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:m | g2:m a2:7 | d2:m a2:7 | d2:m c2:7 | \myEndLine
+	f1 | g2:m7 c2:7 | f1 | e2:7 a2:7 | \myEndLine
+	\repeat volta 2 {
+		d1:m | d1:m | g1:m | g1:m | \myEndLine
+		d1:m | a1:7 | d1:m |
+	} \alternative {
+		{ e2:7 a2:7 | \myEndLineVolta }
+		{ d1:m | \myEndLine }
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f1:m | bes2:m c2:7 | f2:m c2:7 | f2:m ees2:7 | \myEndLine
+	aes1 | bes2:m7 ees2:7 | aes1 | g2:7 c2:7 | \myEndLine
+	\repeat volta 2 {
+		f1:m | f1:m | bes1:m | bes1:m | \myEndLine
+		f1:m | c1:7 | f1:m |
+	} \alternative {
+		{ g2:7 c2:7 | \myEndLineVolta }
+		{ f1:m | \myEndLine }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key c \minor
+
+	c'4 ees'4 g'4 ees'4 | f'2 ees'4 d'4 | g'2 f'2 | c'1 |
+	ees'4 g'4 bes'4 bes'4 | c''2 bes'4 aes'4 | g'1 | a'2 b'2 |
+	\repeat volta 2 {
+		d''4 c''8 g'8~ g'2~ | g'4 ees'8 ees'8 d'8 d'8 c'4 | g'4 f'8 aes'8~ aes'2~ | aes'2 bes'4 aes'4 |
+		g'2 f'4 ees'8 g'8~ | g'8 g'8 f'4 ees'4 d'4 | c'1 |
+	} \alternative {
+		{ a'2 b'2 | }
+		{ c'2. r4 | }
+	}
+
+	\key d \minor
+	d'4 f'4 a'4 f'4 | g'2 f'4 e'4 | a'2 g'2 | d'1 |
+	f'4 a'4 c''4 c''4 | d''2 c''4 bes'4 | a'1 | b'2 cis''2 |
+	\repeat volta 2 {
+		e''4 d''8 a'8~ a'2~ | a'4 f'8 f'8 e'8 e'8 d'4 | a'4 g'8 bes'8~ bes'2~ | bes'2 c''4 bes'4 |
+		a'2 g'4 f'8 a'8~ | a'8 a'8 g'4 f'4 e'4 | d'1 |
+	} \alternative {
+		{ b'2 cis''2 | }
+		{ d'2. r4 | }
+	}
+
+	\key f \minor
+	f'4 aes'4 c''4 aes'4 | bes'2 aes'4 g'4 | c''2 bes'2 | f'1 |
+	aes'4 c''4 ees''4 ees''4 | f''2 ees''4 des''4 | c''1 | d''2 e''2 |
+	\repeat volta 2 {
+		g''4 f''8 c''8~ c''2~ | c''4 aes'8 aes'8 g'8 g'8 f'4 | c''4 bes'8 des''8~ des''2~ | des''2 ees''4 des''4 |
+		c''2 bes'4 aes'8 c''8~ | c''8 c''8 bes'4 aes'4 g'4 | f'1 |
+	} \alternative {
+		{ d''2 e''2 | }
+		{ f'2. r4 | }
+	}
+}
+{% endif %}

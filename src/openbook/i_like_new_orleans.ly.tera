@@ -1,0 +1,71 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I Like New Orleans"
+style = "Jazz"
+composer = "Danny Rubio"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7cc16676-e321-4b74-85c3-8c6bc53c6a58"
+location = "Firehouse_Jazz_Band:314"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse_Jazz_Band page(s): real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 314 (printed page 221).
+	- form as printed: unlettered; pickup then a 20-bar chorus with a repeat sign at the start and end (three lyric verses printed). The printed last-time Break (Benny Goodman tag) and the Break box are not transcribed.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: row 4 bar 3 (ees'' tie), row 1 bar 4 (d'' vs c'' on the pickup eighth), row 2 bar 2 rhythm of f'~f' (f'8~ f'4).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2. d2.:7 |
+	\repeat volta 2 {
+		g1:7 | c1:7 | f1 | d1:7 | \myEndLine
+		g1:7 | c1:7 | f1 | f1:7 | \myEndLine
+		bes1 | b1:dim | f1 | d1:7 | \myEndLine
+		g1:7 | c1:7 | f2 a2:m7.5- | d1:7 | \myEndLine
+		g1:7 | c1:7 | f1 | f1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key f \major
+
+	\partial 2. d''4 d''4 c''4 |
+	\repeat volta 2 {
+		a'8 a'4 f'8~ f'4 g'4 | a'4 g'8 f'8~ f'4 g'8 a'8~ | a'2. e'8 d'8~ | d'2 r8 d''8 c''4 |
+		a'4 a'8 f'8~ f'4 g'4 | a'4 g'4 f'8 g'4 a'8~ | a'2. a'8 g'8~ | g'2 f'8 g'4 f'8 |
+		aes'8 a'4 g'8~ g'4 f'8 a'8~ | a'8 aes'8 a'8 f'8~ f'4 g'4 | a'8 c''4 a'8 d''8 e''4 d''8~ | d''4 d''4 d''4 c''4 |
+		a'4. f'8~ f'2 | r8 c''8 c''4 a'8 bes'4 c''8~ | c''2 ees''4~ ees''8 d''8~ | d''4 d''4 d''4 c''4 |
+		a'4. a'8~ a'2 | r8 bes'8 c''8 bes'8 c''8 a'4 f'8~ | f'1 | f'4 d''4 d''4 c''4 |
+	}
+}
+{% endif %}

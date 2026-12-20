@@ -1,0 +1,85 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Spreadin' Rhythm Around"
+style = "Jazz"
+composer = "Ted Koehler, Jimmy McHugh"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c1e45f83-0527-4f1a-aec2-ef0472df7c06"
+location = "Firehouse_Jazz_Band:154"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse_Jazz_Band page(s): real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 154.
+	- form as printed: A (16 bars, repeat sign at the start) - B (8 bars) - the final 8 bars are a return of A, unlettered in the scan (marked C here), ending with the repeat sign back to the start.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: none known; tuba cue notes under the last bars of A and B are not transcribed; chord on B bar 4 (C#dim on beats 3-4).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2 bes2 | f2/a g4:m7 c4:7 | f2 bes2 | f2/a g4:m7 c4:7 | \myEndLine
+		f2 bes2 | f2/a d2:m7 | g2:7 c2:7 | f4 d4:m g4:m7 c4:7 | \myEndLine
+		f2 bes2 | f2/a g4:m7 c4:7 | f2 bes2 | f2/a g4:m7 c4:7 | \myEndLine
+		f2 bes2 | f2/a d2:m7 | g2:7 c2:7 | f1 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		f1:7 | f1:7 | f1:7 | f2:7 cis2:dim | \myEndLine
+		g2:7/d g2:7 | g1:7 | g1:7 | c1:7 | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		f2 bes2 | f2/a g4:m7 c4:7 | f2 bes2 | f2/a g4:m7 c4:7 | \myEndLine
+		f2 bes2 | f2/a d2:m7 | g2:7 c2:7 | f1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+		r4 gis'8 a'8 g'8 f'8 d'4 | f'4 d'8 f'8~ f'8 g'4. | r4 gis'8 a'8 g'8 f'8 d'4 | f'4 d'8 f'8~ f'8 g'4. |
+		r4 gis'8 a'8 g'8 f'8 d'4 | f'4 d'8 f'8~ f'8 a'4. | r4 gis'8 a'8 g'8 f'8 d'8 f'8~ | f'4 r4 r2 |
+		r4 gis'8 a'8 g'8 f'8 d'4 | f'4 d'8 f'8~ f'8 g'4. | r4 gis'8 a'8 g'8 f'8 d'4 | f'4 d'8 f'8~ f'8 g'4. |
+		r4 gis'8 a'8 g'8 f'8 d'4 | f'4 d'8 f'8~ f'8 a'4. | r4 gis'8 a'8 g'8 f'8 d'8 f'8~ | f'4 r4 r2 |
+
+		f'4 g'4 a'4 bes'4 | c''4. d''8~ d''8 bes'8 c''4 | c''4. d''8~ d''8 bes'8 c''4 | c''4 r4 r2 |
+		g'4 a'4 b'4 c''4 | d''4. e''8~ e''8 c''8 d''4 | d''4. e''8~ e''8 c''8 d''4 | d''1 |
+
+		r4 gis'8 a'8 g'8 f'8 d'4 | f'4 d'8 f'8~ f'8 g'4. | r4 gis'8 a'8 g'8 f'8 d'4 | f'4 d'8 f'8~ f'8 g'4. |
+		r4 gis'8 a'8 g'8 f'8 d'4 | f'4 d'8 f'8~ f'8 a'4. | r4 gis'8 a'8 g'8 f'8 d'8 f'8~ | f'2. r4 |
+	}
+}
+{% endif %}

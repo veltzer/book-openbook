@@ -1,0 +1,68 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Save It Pretty Mama"
+style = "Jazz"
+composer = "Paul Denniker, Joe Davis, Don Redman"
+piece = "Medium Slow"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "fbe994b7-2116-460c-86d6-67a579d4f262"
+location = "Firehouse_Jazz_Band:417"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 417 (Paul Denniker, Joe Davis, Don Redman; page marked Concert Pitch and Medium Slow).
+	- form as printed: one repeated 16 bar chorus.
+	- tempo number is an editorial practice suggestion for the printed Medium Slow.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the first beamed group of bars 1, 5 (read as G-sharp, A, C, D) and the repeated C eighths in bar 11.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f2 d2:m7 | g1:7 | c1:7 | f4 f4:dim g4:m c4:7 | \myEndLine
+	f1 | c4 e4:7 a2:7 | d2:m7 g2:7 | c1:7 | \myEndLine
+	f2 d2:m7 | g1:7 | c1:7 | f4 f4:dim g4:m c4:7 | \myEndLine
+	f1:7 | bes2 bes2:m | f2 g4:m7 c4:7 | f1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Slow" 4 = 90
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+		gis'8 a'8 c'8 d'8 f'8 a'4. | d''4 d''8 a'8~ a'2 | c''8 c''4 c''8~ c''4. a'8 | e'8 d'8~ d'2. |
+		gis'8 a'8 c'8 d'8 f'8 a'4. | c''4 b'8 a'8~ a'4. e'8 | g'8 g'8 g'8 g'8~ g'4. d'8 | g'8 g'4 g'8~ g'4. a'8 |
+		c''8 a'8 c''8 a'8 c''8 c''4 a'8 | d''4 d''8 a'8~ a'2 | r8 c''8 c''8 c''8 c''8 a'4. | f'4 f'8 d'8~ d'2 |
+		f''4 f''8 d''8~ d''2 | c''4 c''8 a'8~ a'4. a'8 | d''8 d''8 a'8 f'8 a'8 f'8 a'4 | f'2. r4 |
+	}
+}
+{% endif %}

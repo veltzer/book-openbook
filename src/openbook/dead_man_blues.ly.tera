@@ -1,0 +1,81 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Dead Man Blues"
+style = "Jazz"
+composer = "Jelly Roll Morton"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5e3ac267-26f7-4e4f-a6c2-03021dcd3650"
+location = "Firehouse_Jazz_Band:285"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse_Jazz_Band page(s): real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 285.
+	- form as printed: A (8 bars, the slow-dirge strain; the printed note says the drum-cadence intro is slow and time begins at B) - B (12 bars) - C (12 bars). No repeats printed.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: B bar 5-6 (low notes c' d' des' near the bottom of the staff), A bar 2 (first notes g' vs d'' by height), glissando bar B 7 (f' to c'').
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:m | g2:m c2:m/g | g1:m | d1:7 | \myEndLine
+	g1:m | g2.:m d4:7 | g2:m c2:m/g | g2:m f2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes2:6 bes2:7 | bes2:6 bes2:7 | bes2:6 bes2:7 | bes1:7 | \myEndLine
+	ees1:7 | ees1:7 | bes2 d2:7/a | g1:7 | \myEndLine
+	c1:7 | c2:7 f2:7 | bes2 ees2:7 | bes2. f4:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes1 | bes1 | bes1 | bes1:7 | \myEndLine
+	ees1 | ees1:7 | bes2 d2:7 | g1:7 | \myEndLine
+	c1:7 | c2:7 f2:7 | bes2 ees2:7 | bes2. f4:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key bes \major
+
+	g'2 d''4. d''8 | g'2 f''4. d''8 | g'2 \tuplet 3/2 { d''4 c''4 bes'4 } | a'1 |
+	g'2 bes'4. g'8 | d'2 bes'4. a'8 | g'2 g'2 | g'2 f'2 |
+
+	r4 bes'4 aes'2 | r4 bes'4 aes'4 f'4 | r4 bes'4 aes'4. f'8 | aes'8 f'4 d'8~ d'2 |
+	r4 g'8 fis'8 g'8 c'8~ c'4 | r8 c'8 d'8 c'8 des'8 c'8 c'4 | f'2 \glissando c''2 | b'2. r4 |
+	r8 d''8 c''8 d''8 c''8 bes'4 g'8 | bes'4 g'4 f'4 g'4 | bes'1~ | bes'2. f'4 |
+
+	f''8 e''8 ees''8 d''8 f''2 | f''8 e''8 ees''8 d''8 f''4. f''8 | f''8 e''8 ees''8 d''8 f''8 e''8 ees''8 d''8 | f''8 e''8 ees''8 d''8~ d''2 |
+	r8 bes'8 c''8 ees''8~ ees''2 | r8 bes'8 c''8 des''8~ des''8 c''8 bes'4 | r8 f'8 d''8 f'8 d''8 des''8 c''8 b'8~ | b'1 |
+	r8 d''8 c''8 d''8 c''8 bes'4 g'8 | bes'4 g'4 r4 f'8 g'8 | bes'1~ | bes'2. f'4 |
+}
+{% endif %}

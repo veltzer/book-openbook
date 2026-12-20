@@ -1,0 +1,82 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Hard Hearted Hannah"
+style = "Jazz"
+composer = "Yellen, Bigelow, Bates"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c777d7d9-4587-4050-a66d-c65c5e044012"
+location = "Firehouse_Jazz_Band:168"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 168 (index tune number 119).
+	- form as printed: A ("Verse:", 16 bars) - B ("Chorus:", repeated, 17 bars with a 1-bar break in bar 7 and a final solo-pickup bar marked "Solos at B").
+	- the printed attribution is "Yellen/Bigelow/Bates - 1924"; first names are not given on the page.
+	- tempo marking is an editorial practice suggestion; the page prints none.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- least certain bars: B bars 3, 7, 12 and 15-16 (pitches near accidentals, G-flat in B bars 8 and 15), A row 4 bars 1 and 4.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees2 bes2:7.5+ | ees2 bes2:7.5+ | ees2 bes2:7.5+ | ees2 ees2:7 | \myEndLine
+	aes2 aes2:m | ees2 ees2:7 | aes2 aes2:m | ees2 bes2:7 | \myEndLine
+	ees2 bes2:7.5+ | ees2 bes2:7.5+ | ees2 bes2:7.5+ | ees2 d2:7 | \myEndLine
+	g2:m d2:7 | g1:m | c2:7 f2:7 | bes1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		ees2 d4:7 des4:7 | c1:7 | f1:7 | f1:7 | \myEndLine
+		bes1 | bes1:7 | ees1 | b2:7 bes2:7 | \myEndLine
+		ees2 d4:7 des4:7 | c1:7 | f2:m g2:7 | c2:m ees2:7 | \myEndLine
+		c1:7 | f1:7 | bes1:7 | ees1 | ees1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	r8 g'8 bes'8 g'8 bes'8 c''4. | r8 g'8 bes'8 g'8 bes'8 c''4. | r8 g'8 bes'8 g'8 bes'8 c''4. | ees''4 c''8 bes'8~ bes'2 |
+	r8 ees'8 f'8 ees'8 f'4 ees'4 | g'8 bes'4 bes'8~ bes'2 | r8 ees'8 f'8 ees'8 f'4 ees'4 | g'8 bes'4 bes'8~ bes'2 |
+	r8 g'8 bes'8 g'8 bes'8 c''4. | r8 g'8 bes'8 g'8 bes'8 c''4. | r8 g'8 bes'8 g'8 bes'8 c''4. | ees''4 c''8 bes'8~ bes'4 c''8 cis''8 |
+	d''4 d''4 d''8 c''4 bes'8~ | bes'2. d''8 bes'8 | d''4 bes'4 g'8 f'8 g'8 bes'8~ | bes'2 r8 a'8 bes'8 b'8 |
+
+	\repeat volta 2 {
+		bes'4 c''8 bes'8 c''8 bes'4 bes'8 | c''4 c''8 bes'8 d''8 c''4. | r8 fis'8 g'8 f'8 g'8 c''4 f'8~ | f'1 |
+		g'4 g'8 f'8 g'4. f'8 | g'8 bes'8 g'8 f'8 g'8 bes'4. | ees''8 ees''4 ees'8~ ees'8 ees'8 f'8 ees'8 | ges'4 g'4 g'8 f'4 bes'8 |
+		c''4 c''8 bes'8 c''8 bes'4 bes'8 | c''4 c''8 bes'8 d''8 c''4. | r8 g'8 aes'8 f'8 g'8 f'4. | ees'2. ees'4 |
+		bes'8 bes'4 g'8~ g'4 c''4 | ees''4 ees''8 c''8 ees''8 c''4 c''8 | ees''4 ees''8 c''8 bes'8 ges'8 f'4 | ees'4 r4 r2 | r2 r8 a'8 bes'8 b'8 |
+	}
+}
+{% endif %}

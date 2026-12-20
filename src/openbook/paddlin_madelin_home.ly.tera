@@ -1,0 +1,100 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Paddlin' Madelin' Home"
+style = "Jazz"
+composer = "Harry Woods"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d5692457-b1f9-483f-a31c-aaba8e3503e2"
+location = "Firehouse_Jazz_Band:55"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 55-56 (concert pitch).
+	- form as printed: Verse (A, pickup and 16 bars), Chorus B (16 bars) and C (16 bars) repeated ("Solos at B").
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- chord changes that fall inside a bar are placed from their horizontal position over the notes; check them.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 c4 |
+
+	\myMark "A"
+	\startPart
+	f4 c4 c4:dim c4 | g1:7 | s1 | c1 | \myEndLine
+	c1 | c1:dim | d1:m7 | d2.:m7 g4:7 | \myEndLine
+	f4 c4 c4:dim c4 | g1:7 | s1 | a2.:m a4:7.5- | \myEndLine
+	g2 d2:7 | g2 d2:7 | s1 | g1:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "B"
+		\startPart
+		c2. g4:7.5+ | s1 | c1 | s1 | \myEndLine
+		d2.:7 d4:dim | s1 | d1:7 | s1 | \myEndLine
+		g1:7 | g2.:7 g4:7.5+ | c1 | a2.:m a4:7 | \myEndLine
+		d1:7 | s1 | g1:7 | s1 | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		c2. g4:7.5+ | s1 | c1 | s1 | \myEndLine
+		d2.:7 d4:dim | s1 | d1:7 | d2:7 d2:7.5- | \myEndLine
+		c1 | e1:m | a2:m a2:m7 | d2 f2:m6 | \myEndLine
+		c2 c2:dim | g2:7 g2:7.5+ | c2 c4:7 a4:7 | a2:7 a2:7.5- | \myEndLine
+		d2.:7 g4:7 | g2:7 g2:7.5+ | c1 | s1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 4 e'4 |
+
+	f'4 e'4 dis'4 e'4 | g'8 fis'8 g'2 g'4 | a'4 g'4 fis'4 g'4 | c''2. e''4 |
+	b'4 d''4 c''4. a'8 | b'4 c''4 b'4. g'8 | a'4 g'4 f'4 e'4 | d'2. e'4 |
+	f'4 e'4 dis'4 e'4 | g'4 g'2 g'4 | a'4 g'4 fis'4 g'4 | c''2. dis''4 |
+	d''4 b'4 c''4 a'4 | d''4 b'4 c''4 a'4 | d''4 c''4 b'4 a'4 | g'4 e'4 f'4 fis'4 |
+
+	\repeat volta 2 {
+		g'4 a'4 g'4 a'4~ | a'4 g'4 a'2 | a'1~ | a'4 g'4 e'4 c'4 |
+		d'4 e'4 d'4 e'4~ | e'4 d'4 e'2 | e'1~ | e'2 d'4 c'4 |
+		b4 d'4 f'4 a'4~ | a'2. a'4 | a'4 g'4 e'4 c'4~ | c'2. cis'4 |
+		d'4 fis'4 g'4 a'4~ | a'4 b'2 c''4 | d''4 b'4 a'4 g'4~ | g'4 e'4 f'4 fis'4 |
+
+		g'4 a'4 g'4 a'4~ | a'4 g'4 a'2 | a'1~ | a'4 g'4 e'4 c'4 |
+		d'4 e'4 d'4 e'4~ | e'4 d'4 e'2 | e'1~ | e'2 c'4 d'4 |
+		e'4 c'4 e'4 g'4~ | g'4 e'2 g'4 | c''4 a'4 c''4 d''4~ | d''1 |
+		c''4 a'4 c''4 a'4~ | a'4 g'4 a'2 | c''4 r4 c''4 a'4~ | a'4 g'4 a'2 |
+		c''4 a'4 c''4 a'4~ | a'4 g'4 a'2 | c''1~ | c''4 e'4 f'4 fis'4 |
+	}
+}
+{% endif %}

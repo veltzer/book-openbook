@@ -1,0 +1,105 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Ol' Man Mose"
+style = "Jazz"
+composer = "Louis Armstrong, Zilner Randolph"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "fb33e1d9-6f67-40d1-83d5-486ddd4bc5b6"
+location = "Firehouse_Jazz_Band:279"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 279.
+	- form as printed: 1-beat pickup, A (16 bars) - B (7 bars + 1st/2nd endings, repeated) - C (7 bars + 1st ending, repeated; 2nd ending 'On Cue' with fermatas).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: chord symbol positions in the last bars of C (Dm/A, Ab, G7 placed by their offset above the notes).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	a2:m d2:m6/b | a2:m/c d4:m6 e4:7 | a2:m d2:m6/b | a2:m/c d4:m e4:7 | \myEndLine
+	a2:m g2:7 | b2:7.5-/f a2:m/e | d2:m7 e2:7.5+ | a2.:m e4:7 | \myEndLine
+	a2:m d2:m6/b | a2:m/c d4:m6 e4:7 | a2:m d2:m6/b | a2:m/c d4:m e4:7 | \myEndLine
+	a2:m g2:7 | b2:7.5-/f a2:m/e | d2:m7 e2:7.5+ | a2.:m e4:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		a1:m | f2:7 e2:7 | a1:m | f2:7 e2:7 | \myEndLine
+		a1:m | d2:m7 e2:7 | f2:7 e2:7.5+ |
+	} \alternative {
+		{ a2:m d2:m6 | \myEndLineVolta }
+		{ a2:m g2:7 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		c1 | c2. ees4:dim | g1:7 | g1:7 | \myEndLine
+		c1 | c1 | c8 d2:m/a aes8 g4:7 |
+	} \alternative {
+		{ c2 g2:7.5+ | \myEndLineVolta }
+		{ f2 c2 | \myEndLine }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key c \major
+
+	\partial 4 e'4 |
+
+	a'4 a'4 a'4 a'4 | a'4 a'2 e'8 e'8 | a'4 a'4 a'8 a'4 a'8~ | a'2 r4 e'4 |
+	a'4 a'4 a'4 a'4 | a'4 a'2 a'8 b'8 | c''4 a'4 c''8 c''4 a'8~ | a'2. e'4 |
+	a'4 a'4 a'4 a'4 | a'4 a'2 e'4 | a'4 a'4 a'8 a'4 a'8~ | a'2 r4 e'4 |
+	a'4 a'4 a'4 a'4 | a'4 a'4 a'4 a'8 b'8 | c''4 c''8 c''8 c''8 c''8 b'4 | a'4 r8 e'8~ e'2 |
+
+	\repeat volta 2 {
+		a'4 a'8 a'8~ a'2 | c''4. b'8~ b'2 | a'4 a'8 a'8~ a'2 | c''4. b'8~ b'2 |
+		a'4 a'8 a'8~ a'2 | c''4. b'8~ b'4. b'8 | c''4 a'4 c''4 c''4 |
+	} \alternative {
+		{ a'1 | }
+		{ a'4 r8 g'8~ g'2 | }
+	}
+
+	\repeat volta 2 {
+		c''4 c''8 a'8~ a'2 | c''4 c''8 g'8 a'8 c''4 r8 | b'4 b'8 a'8~ a'2 | b'4 b'8 g'8 a'8 b'4 r8 |
+		c''4 c''8 a'8~ a'2 | c''4 c''8 g'8 a'8 c''4 dis'8 | e'8 f'4 fis'8~ fis'8 g'4. |
+	} \alternative {
+		{ c'4 r8 g'8~ g'2 | }
+		{ f'2\fermata e'2\fermata | }
+	}
+}
+{% endif %}

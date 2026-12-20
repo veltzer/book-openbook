@@ -1,0 +1,72 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Take My Hand, Precious Lord"
+style = "Jazz"
+composer = "Thomas Dorsey"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7382c3ac-fe01-4630-a644-9fbf1ad12504"
+location = "Firehouse_Jazz_Band:411"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 411 (index tune number 284).
+	- form as printed: 2-beat pickup, then 16 bars repeated (one section, no letter on the page; written as A).
+	- the page credits Thomas Dorsey and describes it as a frequently played New Orleans hymn.
+	- tempo marking is an editorial practice suggestion; the page prints none.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- least certain bars: pickup (first note C or D flat), bars 6 and 10 (second C of each pair), bar 8 (D flat).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2 s2
+	\repeat volta 2 {
+
+	\myMark "A"
+	\startPart
+	aes1 | aes2 aes2:7 | des1 | des1 | \myEndLine
+	aes1 | aes1 | ees1:7 | ees1:7 | \myEndLine
+	aes1 | aes1:7 | des1 | des1 | \myEndLine
+	aes1 | aes2 ees2:7 | aes2 des4 des4:m | aes1 | \myEndLine
+	\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key aes \major
+
+	\partial 2 c'4 des'4
+	\repeat volta 2 {
+		ees'2 f'4 aes'4 | aes'2 c''4 bes'4 | bes'2 aes'4 bes'4 | aes'2 aes'4 f'4 |
+		ees'2 ees'4 f'4 | aes'2 c''4 c''4 | bes'1~ | bes'2 c''4 des''4 |
+		ees''2 f''4 ees''4 | c''2 c''4 c''4 | bes'2 aes'4 f'4 | aes'2 aes'4 aes'4 |
+		ees'2 aes'4 bes'4 | c''2 c''4 bes'4 | aes'1~ | aes'2. r4 |
+	}
+}
+{% endif %}

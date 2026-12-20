@@ -1,0 +1,169 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Chimes Blues"
+style = "Jazz"
+composer = "Joe King Oliver"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9a21490a-6a7c-45df-b31d-36fd19f5c217"
+location = "Firehouse_Jazz_Band:249"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Dixieland Fake Book (The Firehouse Jazz Band): real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 249 (tune) and 250 (Chimes Blues P. 2).
+	- form as printed: Intro (4 bars, pickup), A (12), B (12), C (12, repeated, piano chimes played as quarter-note arpeggios ad lib over the band downbeats), D (12, cornet solo as written, King Oliver style), E (12, as B with a different ending).
+	- in C only the written downbeat notes are transcribed; the chimes arpeggios are ad lib and left out.
+	TODO:
+	- proofread every note, rhythm, chord and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- uncertain bars: A 8 (tied half note), A 12 (rhythm of the repeated f'' and the F7 position), C 11 (pitches of the half notes), D 7 (quarter note pitch), D 12 (rip into the last notes).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 f4:7 |
+
+	\myMark "Intro"
+	\startPart
+	bes1 | bes1 | f1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes1 | bes1 | bes1 | bes1:7 | \myEndLine
+	ees1:7 | ees1:7 | bes1 | g1:7 | \myEndLine
+	c1:7 | f1:7 | bes4 bes4:7/d bes4:dim ees4:m | bes2 f2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes2. f4:7.5+ | bes2. f4:7.5+ | bes2. f4:7 | bes1:7 | \myEndLine
+	ees1 | ees1:m | bes1 | g1:7 | \myEndLine
+	c1:7 | f1:7 | bes2 ees2:7 | bes4 f4:7 c4:m f4:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "C"
+		\startPart
+		bes1 | bes1 | bes1 | bes1:7 | \myEndLine
+		ees1 | ees1:m | bes1 | g1:7 | \myEndLine
+		c1:7 | f1:7 | bes2 ees2 | bes4 ees4 bes2 | \myEndLine
+		\endPart
+	}
+
+	\myMark "D"
+	\startPart
+	bes1 | ges1:7 | bes1 | bes1:7 | \myEndLine
+	ees1 | e1:dim | bes1 | g1:7 | \myEndLine
+	c1:7 | f1:7 | bes2 c4:7 f4:7 | bes4 bes8 f8:7 f2:7 | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	bes2. f4:7.5+ | bes2. f4:7.5+ | bes2. f4:7 | bes1:7 | \myEndLine
+	ees1 | ees1:m | bes1 | g1:7 | \myEndLine
+	c1:7 | f1:7 | bes2 ees2 | bes4 ees4 bes2 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\partial 4 f'4 |
+	bes'4-> r4 cis''8 d''8 cis''8 d''8 |
+	bes'4 g'8 f'8~ f'4 r4 |
+	r8 f'4 f'8 g'4 gis'4 |
+	a'2. f'8 g'8 |
+
+	bes'4 aes'8 g'8 f'8 d'4. |
+	r4 cis''8 d''8 bes'8 g'8 f'4 |
+	d'2~ d'8 f'8 g'8 f'8 |
+	aes'1 |
+	bes'8 g'8 bes'8 g'8 bes'8 bes4. |
+	ees'8 e'8 f'8 ees'8 des'8 bes4 bes8~ |
+	bes2~ bes8 d'8 cis'8 d'8 |
+	f'2~ f'8 f'8 g'8 f'8 |
+	e'4 a'8 g'8~ g'2 |
+	cis''8 d''8 cis''8 d''8 bes'8 c''4. |
+	bes'4 \tuplet 3/2 { f'8 g'8 f'8 } e'8 f'8 ees'8 f'8 |
+	d'4 f''8-> f''8~ f''8 f''4.-> |
+
+	bes'2. f'4 |
+	d'2. f'4 |
+	d''2. c''4 |
+	bes'1 |
+	r8 bes'4.-> bes'4.-> a'8 |
+	bes'8 bes'8 a'8 bes'8~ bes'4 r4 |
+	r8 d''4. d''8 d''8 cis''8 d''8~ |
+	d''8 g'4-> g'8 aes'8 g'8 fis'8 g'8 |
+	d''8 cis''8 d''8 c''8~ c''2 |
+	d''8 cis''8 d''8 c''8 d''8 des''8 c''8 bes'8~ |
+	bes'1 |
+	bes'4 f'4 g'4 a'4 |
+
+	\repeat volta 2 {
+		bes'4-> r4 r2 |
+		bes'4-> r4 r2 |
+		bes'4-> r4 r2 |
+		bes'4-> r4 r2 |
+		bes'4-> r4 r2 |
+		bes'4-> r4 r2 |
+		bes'4-> r4 r2 |
+		b'1 |
+		bes'4-> r4 r2 |
+		a'4-> r4 r2 |
+		bes'2 g'2 |
+		bes'4-> g'4-> bes'4-> r4 |
+	}
+
+	r8 f'8 d''8 f'8 bes'8 d''4. |
+	r8 e'8 des''8 e'8 bes'8 des''4. |
+	r8 f'8 d''8 f'8 bes'8 d''4. |
+	\tuplet 3/2 { bes'8 c''8 bes'8 } a'8 bes'8 b'8 c''8 cis''8 d''8 |
+	r8 bes'8 ees''8 g'8 bes'8 ees''4. |
+	r8 dis''8 e''8 g'8 bes'8 e''4. |
+	r8 f'8 bes'8 d'8 f'8 a'4 f'8 |
+	g'8 cis'8 d'8 f'8~ f'4 d''8 d''8~ |
+	d''8 d''4.-> d''8 c''8 bes'8 g'8 |
+	d''2 d''8 c''8 a'8 f'8 |
+	bes'4 cis''8 d''8 \tuplet 3/2 { bes'8 c''8 bes'8 } c''8 a'8 |
+	bes'4 f''8-> f'8~-> f'2 |
+
+	bes'2. f'4 |
+	d'2. f'4 |
+	d''2. c''4 |
+	bes'1 |
+	r8 bes'4.-> bes'4.-> a'8 |
+	bes'8 bes'8 a'8 bes'8~ bes'4 r4 |
+	r8 d''4. d''8 d''8 cis''8 d''8~ |
+	d''8 g'4-> g'8 aes'8 g'8 fis'8 g'8 |
+	d''8 cis''8 d''8 c''8~ c''2 |
+	d''8 cis''8 d''8 c''8 d''8 des''8 c''8 bes'8~ |
+	bes'4 r4 g'4 r4 |
+	f'4 g'4 f'4 r4 |
+}
+{% endif %}

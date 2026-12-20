@@ -1,0 +1,113 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Stealin' Apples"
+style = "Jazz"
+composer = "Fats Waller"
+poet = "Andy Razaf"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "39fadf31-29da-46ab-9098-8a73a8377d35"
+location = "Firehouse_Jazz_Band:45"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Dixieland Fake Book (The Firehouse Jazz Band) page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 45.
+	- form as printed: A (16 bars: an 8-bar phrase twice, the second time ending on F), B (8 bars), then A again (8 bars), the whole tune repeated.
+	- the lyricist (Andy Razaf) is credited; lyrics are not transcribed.
+	- no tempo printed; the style marking is an editorial label.
+	TODO:
+	- proofread every note, rhythm, chord and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 3-4 (Bb7) and B bar 2: accidentals (Ab, Eb) were read by eye from the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		f1 | f1 | bes1:7 | bes1:7 | \myEndLine
+		f2 d2:7 | g2:7 c2:7 | a2:7 d2:7 | g2:7 c2:7 | \myEndLine
+		f1 | f1 | bes1:7 | bes1:7 | \myEndLine
+		f2 d2:7 | g2:7 c2:7 | f2 bes2:7 | f1 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		bes1:m7 | ees1:7 | aes1 | a1:dim | \myEndLine
+		bes1:m7 | ees1:7 | c2:7 c2:dim | c1:7 | \myEndLine
+		\endPart
+
+		\myMark "A"
+		\startPart
+		f1 | f1 | bes1:7 | bes1:7 | \myEndLine
+		f2 d2:7 | g2:7 c2:7 | f2 bes2:7 | f1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 132
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+		c''4. a'8 c''4. a'8 |
+		c''4 c''8 d''8~ d''8 c''8 a'8 f'8 |
+		c''4. aes'8 c''4. aes'8 |
+		c''4 c''8 d''8~ d''8 c''8 aes'8 f'8 |
+		c''4. a'8 d''4. c''8 |
+		a'4 f'8 g'8~ g'8 f'8 g'4 |
+		a'1~ |
+		a'2 r2 |
+		c''4. a'8 c''4. a'8 |
+		c''4 c''8 d''8~ d''8 c''8 a'8 f'8 |
+		c''4. aes'8 c''4. aes'8 |
+		c''4 c''8 d''8~ d''8 c''8 aes'8 f'8 |
+		c''4. a'8 d''4. c''8 |
+		a'4 f'8 g'8~ g'8 f'8 g'4 |
+		f'1~ |
+		f'2 r2 |
+
+		aes'4 f'4 aes'4 f'4 |
+		c''4 c''8 ees''8~ ees''8 c''8 ees''4 |
+		c''2 c''2 |
+		r1 |
+		aes'4 f'4 aes'4 f'4 |
+		c''4 c''8 ees''8~ ees''8 c''8 ees''4 |
+		c''2 c''2 |
+		r1 |
+
+		c''4. a'8 c''4. a'8 |
+		c''4 c''8 d''8~ d''8 c''8 a'8 f'8 |
+		c''4. aes'8 c''4. aes'8 |
+		c''4 c''8 d''8~ d''8 c''8 aes'8 f'8 |
+		c''4. a'8 d''4. c''8 |
+		a'4 f'8 g'8~ g'8 f'8 g'4 |
+		f'1~ |
+		f'2 r2 |
+	}
+}
+{% endif %}

@@ -1,0 +1,81 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Shake That Thing"
+style = "Jazz"
+composer = "Papa Charlie Jackson"
+piece = "In a Raucous Style"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "6e350fd3-b0e2-460b-91af-7325e451467f"
+location = "Firehouse_Jazz_Band:209"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 209 (index tune number 147).
+	- form as printed: A (pickup + 12 bars, repeated; ends at "Fine") - B ("Stop Time Charleston Lick": 8 bars of stop-time hits, then 4 bars "Rowdy 2-Beat Dixie") - back to A for solos.
+	- the page is printed in concert pitch; "Play B only on cue"; the 12-bar chorus is the A section (3 lines of 4 bars).
+	- the page prints "Papa Charlie Jackson - 1926" as source credit.
+	- tempo number is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- least certain bars: the last bars of each A line (rhythm before the next pickup), A row 2 bars 1-2 (G-flat/F/E-flat), B bars 9-12 (pitches), the stop-time hits (B-flat, written as printed on the B-flat line).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8
+	\repeat volta 2 {
+		ees1:7 | ees1:7 | ees1:7 | ees1:7 | \myEndLine
+		aes1:7 | aes1:7 | ees1:7 | ees1:7 | \myEndLine
+		bes1:7 | bes1:7 | ees2 aes2:7 | ees2 bes2:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1:7 | aes1:7 | ees1 | ees1:7 | \myEndLine
+	aes1:9 | aes1:9 | ees1:7 | c1:7 | \myEndLine
+	f1:7 | bes1:7 | ees2 aes2:7 | ees2 bes2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "In a Raucous Style" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	\partial 8 c''8
+	\repeat volta 2 {
+		des''4 c''4 bes'8 bes'8 c''4 | des''4 c''8 bes'8~ bes'8 bes'8 c''4 | des''4 c''4 bes'8 bes'8 c''8 bes'8 | des''4 c''8 bes'8~ bes'8 ees'8 f'8 ees'8 |
+		ges'4 f'4 ees'8 ees'8 f'4 | ges'4 f'8 ees'8~ ees'8 bes'8 c''8 bes'8 | des''4 c''4 bes'8 bes'8 c''8 bes'8 | des''4 c''8 bes'8~ bes'4 bes'8 c''8 |
+		des''4 c''4 bes'8 bes'8 aes'4 | r8 bes'8 bes'8 c''8 ges'4 f'8 ees'8~ | ees'1~ | ees'2~ ees'8 bes'4 c''8 |
+	}
+
+	bes'4 r8 bes'8 r2 | bes'4 r8 bes'8 r2 | bes'4 r8 bes'8 r2 | bes'4 r8 bes'8 r2 |
+	bes'4 r8 bes'8 r2 | bes'4 r8 bes'8 r2 | bes'4 r8 bes'8 r2 | bes'4 r8 bes'8 r4 r8 bes'8 |
+	c''8 ees''8 c''4 ees''8 c''4. | ges''4 f''4 ees''8 c''4 ees''8~ | ees''1 | r1 |
+}
+{% endif %}

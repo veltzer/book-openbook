@@ -1,0 +1,99 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Basin St. Stomp"
+style = "Jazz"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "73e440f8-1c19-4346-8dc5-4173bbfa955d"
+location = "Firehouse_Jazz_Band:470"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Dixieland Fake Book (The Firehouse Jazz Band) page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 470 (printed tune number 326; one page). Not the same tune as Basin Street Blues.
+	- form as printed: 8-bar Intro (marcato figure, bass answers), A (8 bars, repeated, 1st and 2nd ending), B (8 bars), C (8 bars, same as A).
+	- the scan names no composer (only the 1950s Basin St. Six recording), so no composer is given.
+	- no tempo printed; the style marking is an editorial label.
+	TODO:
+	- proofread every note, rhythm, chord and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- the bass-answer bars of the Intro (bars 2, 4, 6) are written as rests; the bass cue notes are not transcribed. No chords are printed in the Intro.
+	- B bars 1 and 5: a slide into the first note is printed on the scan and is not transcribed.
+	- the scan says Back to A for solos at the end; this is not encoded.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1 | s1 | bes1:7 | s1 | \myEndLine
+		g1:7 | c1:7 | f1 |
+	} \alternative {
+		{ s1 | \myEndLineVolta }
+		{ s1 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:7 | s1 | bes1 | s1 | \myEndLine
+	g1:7 | s1 | c1:7 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f1 | s1 | bes1:7 | s1 | \myEndLine
+	g1:7 | c1:7 | f1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key f \major
+
+	f''4 r4 r2 | r1 | f''4 f''4 r2 | r1 |
+	f''4 f''4 f''4 r4 | r1 | f''4 f''4 f''4 f''4 | r2 r8 c'8 d'8 f'8 |
+
+	\repeat volta 2 {
+		aes'8 aes'8 g'4 f'4 d'8 f'8~ | f'8 f'8~ f'4 r8 c'8 d'8 f'8 | aes'8 aes'8 g'4 f'4 d'8 f'8~ | f'2 r8 c'8 d'8 f'8 |
+		aes'8 aes'8 g'4 f'4 d'8 g'8~ | g'8 g'8~ g'4 r8 c'8 d'8 f'8 | aes'4 g'8 f'8 g'8 f'4 f'8~ |
+	} \alternative {
+		{ f'2 r8 c'8 d'8 f'8 | }
+		{ f'1 | }
+	}
+
+	c''4. f'8~ f'2 | r8 c''8~ c''4 bes'4 a'4 | bes'2. r8 cis'8 | d'8 f'8 g'8 bes'8~ bes'2 |
+	a'4. d'8~ d'2 | r8 a'8~ a'4 g'4 f'4 | g'2 r8 c''8 d''8 bes'8 | a'4. g'8~ g'8 c'8 d'8 f'8 |
+
+	aes'8 aes'8 g'4 f'4 d'8 f'8~ | f'8 f'8~ f'4 r8 c'8 d'8 f'8 | aes'8 aes'8 g'4 f'4 d'8 f'8~ | f'2 r8 c'8 d'8 f'8 |
+	aes'8 aes'8 g'4 f'4 d'8 g'8~ | g'8 g'8~ g'4 r8 c'8 d'8 f'8 | aes'4 g'8 f'8 g'8 f'4 f'8~ | f'2~ f'8 r8 r4 |
+}
+{% endif %}

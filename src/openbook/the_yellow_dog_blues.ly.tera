@@ -1,0 +1,108 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Yellow Dog Blues"
+style = "Jazz"
+composer = "W. C. Handy"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1d7fdf99-0cbe-40e5-8fea-69c8238786bf"
+location = "Firehouse_Jazz_Band:60"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Dixieland Fake Book (The Firehouse Jazz Band) page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 60 (printed title: The Yellow Dog Blues, originally the Yellow Dog Rag).
+	- form as printed: A = Verse in B-flat (12 bars with 1st/2nd endings, pickup eighth), B = Chorus in E-flat (12-bar blues, repeated; the printed note says 1x as written, then solos at B, after the last solo play A once, take the 2nd ending, play B).
+	- the page says eighth notes = dotted-eighth/sixteenths (swing feel); no tempo printed, so the tempo is an editorial label.
+	TODO:
+	- proofread every note, rhythm, chord and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bars 3-4 are marked Solo Break - 2 Bars on the scan; the printed notes are kept, accent and dynamics (pp, crescendo, f) are not transcribed.
+	- A bars 9 and 12 (2nd ending), B bars 5 and 9: check the exact pitches (C vs D, A vs A-flat).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+		bes1 | s1 | s1 | bes1:7 | \myEndLine
+		ees1:7 | s1 | bes1 | bes2. b4:dim | \myEndLine
+		f1:7 | ees2:7 f2:7 | bes4 bes4:7 ees4 ees4:m |
+	} \alternative {
+		{ bes2 f2:7 | \myEndLineVolta }
+		{ bes2 f4:7 bes4:7 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		ees1 | f2:m fis2:dim | ees1:7 | s1 | \myEndLine
+		aes1:7 | s1 | ees1 | ees2. e4:dim | \myEndLine
+		bes1:7 | aes2:7 bes2:7 | ees4 ees4:7 aes4 aes4:m | ees1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\partial 8 d'8 |
+	\repeat volta 2 {
+		f'8 f'8 g'8 f'8 aes'8 f'8 g'8 d'8 |
+		f'8 f'8 g'8 aes'8 r4 r8 d'8 |
+		f'8 f'8 g'8 f'8 aes'8 f'8 g'8 d'8 |
+		f'8 f'8 g'8 aes'8 r4 r8 g'8 |
+		bes'8 bes'8 c''8 bes'8 des''8 bes'8 c''8 g'8 |
+		bes'8 bes'8 c''8 des''8~ des''4 bes'8 f'8~ |
+		f'1~ |
+		f'2~ f'8 f'8 g'8 f'8 |
+		a'4 f'8 f''8~ f''2 |
+		g'8 bes'8 c''8 des''8 c''4 f'8 bes'8~ |
+		bes'1 |
+	} \alternative {
+		{ bes'2. r8 d'8 | }
+		{ bes'4 bes'8 bes'8 a'8 a'8 aes'4 | }
+	}
+
+	\key ees \major
+	\repeat volta 2 {
+		g'1 |
+		aes'2 a'2 |
+		bes'4 r4 bes'8 c''8 ees''8 f''8 |
+		fis''8 g''8 ees''8 d''8 des''8 f''4 ees''8 |
+		c''4 c''4 c''2 |
+		r8 ees''8 f''8 ees''8 ges''4 ees''8 bes'8~ |
+		bes'1 |
+		bes'2~ bes'8 bes'8 c''8 bes'8 |
+		d''4 bes'8 aes'8~ aes'2 |
+		c''8 ees''8 f''8 ges''8 f''4 bes'8 ees''8~ |
+		ees''1~ |
+		ees''4 r4 r2 |
+	}
+}
+{% endif %}

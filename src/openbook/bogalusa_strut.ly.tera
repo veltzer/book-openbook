@@ -1,0 +1,96 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Bogalusa Strut"
+style = "Jazz"
+composer = "Sam Morgan"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "86a7064f-025e-4fbc-a8e6-099c7012d6d9"
+location = "Firehouse_Jazz_Band:31"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Dixieland Fake Book (The Firehouse Jazz Band) page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 31.
+	- form as printed: Intro (4 bars), then A (16 bars) and B (16 bars) repeated together, then a Tag (4 bars, same as the Intro).
+	- no tempo printed; the style marking is an editorial label.
+	TODO:
+	- proofread every note, rhythm, chord and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bars 7-8 carry the printed "Solo Break - 2 Bars" instruction over a held C; the printed notes are kept.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f2 fis2:dim | c2 a2:7 | d2:7 g2:7 | c2. c4:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		f1 | f2 fis2:dim | c1 | c2 cis2:dim | \myEndLine
+		d1:m7 | g1:7 | c1 | c1:7 | \myEndLine
+		f1 | f2 fis2:dim | c1 | c2 cis2:dim | \myEndLine
+		d1:m7 | g1:7 | c2 f2:7 | c2 cis2:dim | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		d1:m6 | g1:7 | c1 | c2 cis2:dim | \myEndLine
+		d1:m6 | g1:7 | c1 | c2 cis2:dim | \myEndLine
+		d1:m6 | g1:7 | c1 | c1:7 | \myEndLine
+		f2 fis2:dim | c2 a2:7 | d2:7 g2:7 | c1 | \myEndLine
+		\endPart
+	}
+
+	\myMark "End"
+	\startPart
+	f2 fis2:dim | c2 a2:7 | d2:7 g2:7 | c2. c4 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key c \major
+
+	c''2 a'2 | g'2 e'2 | e'8 d'8 e'8 g'8~ g'8 e'8 d'4 | c'2. r4 |
+
+	\repeat volta 2 {
+		a'4 a'4 c''2 | r8 c''8 b'8 c''8 d''8 c''8 a'4 | e'8 dis'8 e'8 g'8~ g'2 | r8 g'8 fis'8 g'8 c''8 g'8 e'4 |
+		e'8 d'8 e'8 d'8~ d'2 | a'8 g'8 a'8 g'8~ g'8 gis'8 a'4 | e'1~ | e'1 |
+		a'4 a'4 c''2 | r8 c''8 b'8 c''8 d''8 c''8 a'4 | e'8 dis'8 e'8 g'8~ g'2 | r8 g'8 fis'8 g'8 c''8 g'8 e'4 |
+		e'8 d'8 e'8 d'8~ d'2 | a'8 g'8 a'8 g'8~ g'8 g'8 a'4 | c''1~ | c''2 r2 |
+
+		b'4 b'4 a'2 | r4 g'8 a'8~ a'8 g'8 a'4 | c''4 c''4 a'2 | r4 g'8 a'8~ a'8 g'8 a'4 |
+		b'4 b'4 a'2 | r4 g'8 a'8~ a'8 g'8 a'4 | c''1~ | c''2 r2 |
+		b'4 b'4 a'2 | r4 g'8 a'8~ a'8 g'8 a'4 | c''4 c''4 a'2~ | a'2 r8 c''8 b'8 bes'8 |
+		a'8 gis'8 a'8 c''8~ c''8 b'8 a'4 | g'8 fis'8 g'8 a'8~ a'8 g'8 e'4 | e'8 d'8 e'8 g'8~ g'8 e'8 d'4 | c'2. r4 |
+	}
+
+	c''2 a'2 | g'2 e'2 | e'8 d'8 e'8 g'8~ g'8 e'8 d'4 | c'2. r4 |
+}
+{% endif %}

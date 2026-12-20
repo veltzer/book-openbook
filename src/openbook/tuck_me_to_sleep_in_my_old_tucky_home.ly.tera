@@ -1,0 +1,93 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Tuck Me To Sleep In My Old 'Tucky Home"
+style = "Jazz"
+composer = "George W. Meyer"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3da369d1-22d5-4b6e-a6ed-2aee73460c1b"
+location = "Firehouse_Jazz_Band:295"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 412.
+	- form as printed: A (8 bars), A (8 bars), B (8 bars), A (8 bars), the whole repeated.
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- uncertain bars: the first eighth pair of the last bar of each A (A flat in the second A, B flat in the last A); the flats and sharps in the B section; the tied whole notes.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		f1 | f1:7 | bes2 b2:dim | f2/c f2 | \myEndLine
+		c1:7 | f2 d2:m | g1:7 | c1:7 | \myEndLine
+		\endPart
+
+		\myMark "A"
+		\startPart
+		f1 | f1:7 | bes2 b2:dim | f2/c f2 | \myEndLine
+		c1 | c1 | g1:7 | c1:7 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		f1:7 | f1:7 | bes1 | bes1 | \myEndLine
+		g1:7 | g1:7 | g1:7 | c1:7 | \myEndLine
+		\endPart
+
+		\myMark "A"
+		\startPart
+		f1 | f1:7 | bes2 b2:dim | f2/c f2 | \myEndLine
+		c1:7 | c1:7 | f1 | g2.:m7 c4:7 | \myEndLine
+		\endPart
+
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+		c''2 d''4 c''4 | a'2 g'4 f'4 | f'2 e'8 d'8~ d'4 | c'1 |
+		c'4 c'4 d'4 e'4 | f'8 c''4 a'8~ a'4 f'4 | e'4 d'4 e'8 f'8~ f'4 | g'1 |
+
+		c''2 d''4 c''4 | a'2 g'4 f'4 | f'2 e'8 d'8~ d'4 | c'2. a'8 aes'8 |
+		g'4. a'8~ a'4 a'8 a'8 | g'4. a'8~ a'4 a'8 a'8 | g'4 gis'4 a'8 b'4 c''8~ | c''1 |
+
+		f'4 fis'4 g'4 a'4 | g'8 ges'4 f'8~ f'2 | f'4 fis'4 g'4 a'4 | g'8 ges'4 f'8~ f'2 |
+		g'4 a'4 b'4 d''4 | a'8 aes'4 g'8~ g'2 | g'4 a'4 b'4 d''8 c''8~ | c''1 |
+
+		c''2 d''4 c''4 | a'2 g'4 f'4 | f'2 e'8 d'8~ d'4 | c'2. a'8 bes'8 |
+		c''4 g'4 c''4 g'4 | bes'8 c''8 bes'8 a'8~ a'4 g'8 f'8~ | f'1 | f'2. r4 |
+	}
+}
+{% endif %}

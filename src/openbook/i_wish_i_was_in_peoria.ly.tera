@@ -1,0 +1,112 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I Wish I Was In Peoria"
+style = "Jazz"
+composer = "Woods, Rose, Dixon"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b0a96e5a-028e-4676-9ba3-f2cfb94bd96a"
+location = "Firehouse_Jazz_Band:158"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Dixieland Fake Book (The Firehouse Jazz Band) pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 158-159 (printed title: I Wish I Was In Peoria; arranged by "Banjo Bob" Stevens, 1925).
+	- form as printed: Intro (4-bar Gm vamp, then 4 bars of the Morse code S.O.S. figure), A = Verse in G minor (16 bars), then the Chorus in E-flat: B (16 bars), C (8 bars), D (8 bars), repeated from B to the end of D (two verses of lyrics are printed).
+	- lyrics are printed on the scan but not transcribed.
+	- no tempo printed; the style marking is an editorial label.
+	TODO:
+	- proofread every note, rhythm, chord and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- the optional "S.O.S." ending (a lower staccato voice of E-flat quarter and eighth notes under the last two bars) is not transcribed; only the top voice (held E-flat) is kept.
+	- the vamp slashes are transcribed as rests; staccato/tenuto marks on the S.O.S. figure are not transcribed.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	g1:m | s1 | s1 | s1 | \myEndLine
+	g1:m | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g1:m | s1 | s1 | s1 | \myEndLine
+	c1:m | g1:m | d1:7 | g1:m | \myEndLine
+	g1:m | s1 | s1 | s1 | \myEndLine
+	bes1 | s1 | f1:7 | bes1:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "B"
+		\startPart
+		ees1 | aes1 | ees1 | s1 | \myEndLine
+		bes1:7 | s1 | ees1 | bes1:7 | \myEndLine
+		ees1 | aes1 | ees1 | s1 | \myEndLine
+		bes1:7 | s1 | ees1 | ees1:7 | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		aes1 | a1:dim | ees1 | ees1:7 | \myEndLine
+		aes1 | a1:dim | ees1 | bes1:7 | \myEndLine
+		\endPart
+
+		\myMark "D"
+		\startPart
+		ees1 | aes1 | ees1 | s1 | \myEndLine
+		bes1:7 | s1 | ees1 | s1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key g \minor
+
+	r1 | r1 | r1 | r1 |
+	g'8 g'8 g'8 r8 g'4 g'4 | g'4 g'8 g'8 g'8 r8 r4 | g'8 g'8 g'8 r8 g'4 g'4 | g'4 g'8 g'8 g'8 r8 r4 |
+
+	g'4 a'4 bes'2 | g'4 a'4 bes'2 | g'4 a'4 bes'4 c''4 | d''2. d''4 |
+	ees''4 ees''4 c''8 d''8 ees''4 | d''4 g'4 bes'4 ees''4 | d''4 c''4 bes'4 a'4 | g'1 |
+	g'4 a'4 bes'2 | g'4 a'4 bes'2 | g'4 a'4 bes'4 c''4 | d''2. d''4 |
+	d''4 d''4 d''4 f''4 | f''4 f''4 f''4 f''4 | f''4 ees''4 d''4 c''4 | bes'4 g'4 gis'4 a'4 |
+
+	\key ees \major
+	\repeat volta 2 {
+		bes'2. bes'4 | ees''2 d''4 c''4 | bes'4 g'4 ees'2~ | ees'2 c''2 |
+		bes'4 g'4 d'2~ | d'2 c''2 | bes'1~ | bes'4 g'4 aes'4 a'4 |
+		bes'2. bes'4 | ees''2 d''4 c''4 | bes'4 g'4 ees'2~ | ees'2 c''2 |
+		bes'4 aes'4 d'2~ | d'2 bes'2 | ees''1~ | ees''4 ees''4 ees''4 ees''4 |
+
+		ees''2 ees''2 | ees''2 f''2 | ees''4 c''4 bes'2~ | bes'4 ees''4 ees''4 ees''4 |
+		ees''2 ees''2 | ees''2 f''2 | ees''4 c''4 bes'2~ | bes'4 g'4 aes'4 a'4 |
+
+		bes'2. bes'4 | ees''2 d''4 c''4 | bes'4 g'4 ees'2~ | ees'2 c''2 |
+		bes'4 aes'4 d'2~ | d'2 bes'2 | ees''1~ | ees''2. r4 |
+	}
+}
+{% endif %}

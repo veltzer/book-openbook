@@ -1,0 +1,97 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Wolverine Blues"
+style = "Jazz"
+composer = "Jelly Roll Morton"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "da64d681-a099-4b73-9573-4c2dffd53227"
+location = "Firehouse_Jazz_Band:33"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 33 (index tune number 22).
+	- form as printed: Intro (4 bars) - A (16 bars, repeated, with 1st/2nd endings) - B (16 bars, in E-flat; bars 7-8 are a printed 2-bar solo break).
+	- the page is printed in concert pitch; the key changes from B-flat (Intro, A) to E-flat (B); the volta 2 bar carries the pickup into B.
+	- tempo marking is an editorial practice suggestion; the page prints none.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- least certain bars: bars 7-8 and 11-12 of A (rhythm of the syncopated phrases), the solo-break bars of B.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f1:7 | f1:7 | des1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes2 bes2:dim | f1:7 | bes2 bes2:dim | f1:7 | \myEndLine
+		bes1 | f2 b2:dim | c1:7 | f1:7 | \myEndLine
+		bes2 bes2:dim | f1:7 | bes2 bes2:dim | f1:7 | \myEndLine
+		bes1:7 | ees2 ees2:m | c2:7 f2:7 |
+	} \alternative {
+		{ bes1 | \myEndLineVolta }
+		{ bes1 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:7 | bes1:7 | ees1 | ees1 | \myEndLine
+	bes1:7 | bes1:7 | ees1 | ees1 | \myEndLine
+	bes1:7 | bes1:7 | ees1 | ees1 | \myEndLine
+	c1:m | g2:m7 c2:7 | f2:7 bes2:7 | ees1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	f'4 g'4 a'4 d''8 c''8~ | c''8 a'8 g'4 f'4 r4 |
+	aes'8 g'8 f'8 aes'8~ aes'8 aes'8 g'4 | f'4 r4 f''4 r4 |
+
+	\repeat volta 2 {
+		r8 cis''8 d''4 bes'4 g'4 | gis'8 a'4 f'8~ f'2 | r8 cis''8 d''4 bes'4 g'4 | gis'8 a'4 f'8~ f'2 |
+		r8 cis''8 d''8 a'8 c''8 bes'8 a'8 g'8 | a'8 g'8 f'8 e'8~ e'4 d'4 | d'8 c'4 a'8~ a'4 g'4 | f'8 f''4 d''8 c''8 a'8 g'8 f'8 |
+		r8 cis''8 d''4 bes'4 g'4 | gis'8 a'4 f'8~ f'2 | r8 cis''8 d''4 bes'4 g'4 | gis'8 a'4 f'8~ f'2 |
+		r8 bes'8 c''8 cis''8~ cis''8 c''8 d''4 | r8 bes'8 c''8 cis''8~ cis''8 c''8 d''4 | r8 bes'8 a'8 g'8 a'8 bes'8 c''4 |
+	} \alternative {
+		{ bes'4 c''4 r2 | }
+		{ bes'2 r8 bes'8 c''8 cis''8 | }
+	}
+
+	\key ees \major
+	d''4 c''4 b'8 c''8 bes'8 c''8~ | c''2 r8 bes'8 c''8 bes'8 | ees''4 c''4 b'8 c''8 bes'8 c''8~ | c''2 r8 bes'8 c''8 cis''8 |
+	d''4 c''4 b'8 c''8 bes'8 c''8~ | c''2 r8 bes'8 g'8 f'8 | ees'4 f'4 g'4 c''8 bes'8~ | bes'8 g'8 f'4 ees'8 bes'8 c''8 cis''8 |
+	d''4 c''4 b'8 c''8 bes'8 c''8~ | c''2 r8 bes'8 c''8 bes'8 | ees''4 c''4 b'8 c''8 bes'8 c''8~ | c''2 r4 \tuplet 3/2 { c''8 cis''8 d''8 } |
+	ees''8 d''8 c''8 ees''8~ ees''8 d''8 c''4 | d''8 c''8 bes'8 d''8~ d''8 c''8 bes'4 | c''8 b'8 c''8 cis''8 d''8 bes'8 c''8 d''8 | ees''2. r4 |
+}
+{% endif %}

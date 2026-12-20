@@ -1,0 +1,146 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Panama"
+style = "Jazz"
+composer = "William H. Tyers"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "19e6f22c-2f55-4887-a521-067965fe27e1"
+location = "Firehouse_Jazz_Band:94"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 94-95.
+	- form as printed: Intro (4 bars, cornet solo with band hits) - A (16 bars, repeated, with 1st/2nd endings) - B (16 bars) - C (key change to A-flat, 20 bars) - D (16 bars) - E (repeated: 11 bars, 1st ending 5 bars, 2nd ending 9 bars).
+	- the page is printed in concert pitch; page 95 is "Panama - P. 2". Instructions printed: "Intro Is Cornet Solo", "Band!" hits (not transcribed), "Solos Here:", "As Written Last 2X:", "Break!" (rests); the printed dynamics are not transcribed.
+	- the chord labels "Adim" and "Ddim" are as printed (A and D diminished); the C section has the key signature of A-flat major.
+	- tempo marking is an editorial practice suggestion; the page prints none.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- least certain bars: the intro (bar 1 chromatic figure), bars of B and C with chromatic notes, the D-flat/C-flat bars of D, the exact first note of bars 11-13 of C.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | s2 ees2 | s1 | s2 bes2:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees1 | bes1:7 | bes1:7 | ees1 | \myEndLine
+		ees1 | bes1:7 | bes1:7 | ees2 bes2:7 | \myEndLine
+		ees1 | bes1:7 | bes1:7 | ees2 ees2:7 | \myEndLine
+		aes2 a2:dim | ees2 c2:7 | f2:7 bes2:7 |
+	} \alternative {
+		{ ees1 | \myEndLineVolta }
+		{ ees2 ees2:7 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	aes1 | a1:dim | ees1 | c1:7 | f1:7 | \myEndLine
+	bes1:7 | ees1 | ees1:7 | aes1 | a1:dim | \myEndLine
+	ees1 | c1:7 | f1:7 | bes1:7 | ees1 | \myEndLine
+	ees1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	aes1 | aes1:7.5+ | des1 | des1 | \myEndLine
+	ees1:7 | ees1:7 | aes1 | aes2 ees2:7 | aes1 | \myEndLine
+	aes1 | c1:m | c1:m | g1:7 | g1:7 | \myEndLine
+	c1:m | ees1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	aes1 | aes1 | ees1:7 | \myEndLine
+	ees1:7 | ees1:7 | ees1:7 | aes1 | ees1:7 | \myEndLine
+	aes1 | aes1:7 | des1 | d1:dim | aes1 | \myEndLine
+	ees1:7 | aes1 | aes1 | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	\repeat volta 2 {
+		aes1 | aes1 | \myEndLine
+		ees1:7 | ees1:7 | ees1:7 | ees1:7 | aes1 | \myEndLine
+		aes1 | aes1 | aes1:7 | des1 | \myEndLine
+	} \alternative {
+		{ e1:7 | aes1 | ees1:7 | aes1 | aes1 | \myEndLineVolta }
+		{ e1:7 | aes1 | ees1:7 | aes1 | ees1:7 | \myEndLine
+			aes1 | ees1:7 | aes1 | aes1 | \myEndLine }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	bes'8 a'8 aes'8 g'8~ g'8 bes'8 g'4 | c''4 r4 r8 bes'8 c''8 cis''8 | d''8 d''8 des''4 c''4 b'4 | bes'4 r4 bes'4 r4 |
+
+	\repeat volta 2 {
+		r8 bes'8 c''4 ees''4. c''8 | d''4 c''8 bes'8~ bes'2 | r8 f'8 g'4 bes'8 bes'4 aes'8 | g'4 f'8 ees'8~ ees'2 |
+		r4 ees'4 ees'8 f'8 ees'8 c'8 | d'4 d'8 bes'8~ bes'2 | f'4 f'8 fis'8 g'8 f'8 ees'8 d'8 | ees'4 ees'8 bes'8~ bes'2 |
+		r4 bes'8 c''8 ees''8 ees''4 c''8 | d''4 c''8 bes'8~ bes'2 | r4 f'8 g'8 bes'8 c''8 bes'8 aes'8 | g'8 ees'8 f'8 ees'8~ ees'2 |
+		c''8 b'8 c''8 d''8 ees''8 d''8 c''8 bes'8 | bes'8 fis'8 g'8 c''8~ c''2 | f'8 e'8 f'8 fis'8 g'8 bes'8 g'4 |
+	} \alternative {
+		{ ees'4 bes'4 r2 | }
+		{ ees'4 ees''4 ees''4 ees''4 | }
+	}
+
+	ees''8 c''4 c''8~ c''2 | r4 d''4 d''4 d''4 | d''8 bes'4 bes'8~ bes'2 | r4 c''4 c''4 c''4 | g'8 f'4 f'8~ f'2 |
+	r4 aes'4 aes'4 aes'4 | g'8 fis'8 g'8 bes'8~ bes'2 | r4 ees''4 g''4. f''8 | ees''8 c''4 c''8~ c''2 | r4 d''4 d''4 d''4 |
+	d''8 bes'4 bes'8~ bes'2 | r4 c''4 c''4 c''4 | g'8 f'4 f'8~ f'4. g'8 | bes'8 a'8 aes'8 g'8 aes'4 f'8 ees'8~ | ees'1~ |
+	ees'4 ees'8 f'8 g'8 aes'8 bes'8 b'8 |
+
+	\key aes \major
+	c''2 c''2 | c''2~ c''8 b'8 c''8 des''8 | c''4 bes'4 a'8 bes'4 f'8~ | f'2 f'8 g'8 aes'8 a'8 |
+	bes'2 bes'2 | bes'2~ bes'8 a'8 bes'8 c''8 | bes'4 aes'4 g'8 aes'4 ees'8~ | ees'4 ees'8 f'8 g'8 aes'8 bes'8 b'8 | c''2 c''2 |
+	c''1 | r4 c''4 b'8 c''4 ees''8~ | ees''2 r8 ees''4 c''8 | ees''8 d''4 b'8~ b'4. g'8 | aes'8 aes'8 g'4 fis'4 g'4 |
+	c''2 b'8 c''4 ees''8~ | ees''4 c''4 ees''4. c''8 |
+
+	bes'8 aes'4 aes'8~ aes'2~ | aes'4 aes'8 g'8 bes'8 aes'8 g'8 f'8 | aes'8 g'4 g'8~ g'2 |
+	r4 des''4 f''4 des''4 | c''8 bes'4 bes'8~ bes'2~ | bes'4 bes'8 a'8 c''8 bes'8 aes'8 g'8 | bes'8 aes'8 g'8 aes'8~ aes'2 | r4 c''4 ees''4. c''8 |
+	bes'8 aes'4 aes'8~ aes'2~ | aes'4 f''4 f''4 f''4 | ees''8 des''4 des''8~ des''4 aes'8 b'8~ | b'1 | c''4 c''4 bes'8 aes'8~ aes'4 |
+	bes'8 bes'8 bes'4 aes'8 g'4 aes'8~ | aes'1~ | aes'4 aes'4 aes'4 aes'4 |
+
+	\repeat volta 2 {
+		aes'1~ | aes'8 g'8 g'8 f'8 f'8 ees'8 ees'8 des'8 |
+		des'8 c'4 bes8~ bes2 | r4 g'4 g'4 g'4 | g'1~ | g'8 f'8 f'8 ees'8 ees'8 des'8 des'8 c'8 | c'8 bes4 aes8~ aes2 |
+		r4 aes'4 aes'4 aes'4 | aes'1 | bes'4 aes'8 c''4 c''8 bes'4 | aes'2~ aes'8 g'8 ges'8 f'8 |
+	} \alternative {
+		{ e'1 | ees'8 aes'4 ees'8 aes'2 | g'8 bes'4 g'8 bes'8 bes'8 g'4 | aes'4 c''4 r2 | r4 aes'4 aes'4 aes'4 | }
+		{ e'2 r8 b'8 c''4 | aes'2 r8 b'8 c''4 | bes'2 r8 b'8 c''4 | aes'2 r8 b'8 c''4 | bes'2 r8 b'8 c''4 |
+			aes'2 r8 b'8 c''4 | bes'2 r8 b'8 c''4 | aes'4 ees'8 e'8 f'8 aes'8 f'4 | aes'2 c''4 r4 | }
+	}
+}
+{% endif %}

@@ -1,0 +1,157 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Dixie Jamboree"
+style = "Jazz"
+composer = "Joe Davis"
+poet = "Howard Johnson"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "424a39b4-06aa-47cb-882b-af5907d12c63"
+location = "Firehouse_Jazz_Band:396"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Dixieland Fake Book (The Firehouse Jazz Band): real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 396 (verse and A) and 397 (Dixie Jamboree - P.2, choruses B and C).
+	- form as printed: the 16-bar verse (marked Intro here), A (16 bars), then the chorus B and C (16 bars each) repeated ("Solos at B").
+	- the final bar of the repeat is a bar of rests.
+	TODO:
+	- proofread every note, rhythm, chord and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- uncertain bars: the hollow half and whole notes were read by eye, check Intro bars 3 and 4, B bars 9 and 10.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	g2:7 g2:dim | g1:7 | g1:7 | g1:7 | \myEndLine
+	c1 | g1:7.5+ | c1 | cis1:dim | \myEndLine
+	g1:7 | g1:dim | d1:m7 | g1:7.5+ | \myEndLine
+	c1 | g1:7.5+ | c1 | c1:dim | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g2:7 g2:dim | g1:7 | g1:7 | g1:7 | \myEndLine
+	c1 | g1:7.5+ | c1 | cis1:dim | \myEndLine
+	g1 | g1 | e1:m7 | e1:m7 | \myEndLine
+	a1:m7 | d1:7 | g1:7 | g1:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "B"
+		\startPart
+		g1:7 | g1:7 | g1:7 | g1:7.5+ | \myEndLine
+		c1 | c1 | c1 | c1 | \myEndLine
+		c1 | ees1:dim | g1:7 | g1:7 | \myEndLine
+		g1:7 | d1:m7 | c1 | c1:dim | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		g1:7 | g1:7 | g1:7 | g1:7.5+ | \myEndLine
+		e1:7 | e1:7 | a1:m | c1:7 | \myEndLine
+		f1 | f1:m | c1 | a1:7 | \myEndLine
+		d1:7 | g1:7.5+ | c1 | c1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key c \major
+
+	g'2 g'2 |
+	g'4 a'4 b'4 c''4 |
+	d''2 d''2 |
+	d''4 b'2. |
+	a'4 b'4 g'4 a'4~ |
+	a'1 |
+	a'4 b'4 g'4 a'4~ |
+	a'1 |
+	g'2 g'2 |
+	g'2 g'2 |
+	a'4 b'2 g'4~ |
+	g'1 |
+	a'2 a'2 |
+	a'2 a'2 |
+	a'4 c''2 a'4~ |
+	a'1 |
+
+	g'2 g'2 |
+	g'4 a'4 b'4 c''4 |
+	d''2 d''2 |
+	d''4 b'2. |
+	a'4 b'4 g'4 a'4~ |
+	a'1 |
+	a'4 b'4 g'4 a'4~ |
+	a'1 |
+	r4 b'4 b'4 b'4~ |
+	b'4 a'4 g'2 |
+	r4 b'4 b'4 b'4~ |
+	b'4 a'4 g'2 |
+	r4 c''4 c''4 c''4~ |
+	c''4 b'4 a'2 |
+	d''1~ |
+	d''1 |
+
+	\repeat volta 2 {
+		g'2 g'4 g'4~ |
+		g'4 gis'4 a'4 d'4 |
+		g'2 g'4 g'4~ |
+		g'1 |
+		a'2 a'4 a'4~ |
+		a'4 ais'4 b'4 e'4 |
+		a'2 a'4 a'4~ |
+		a'1 |
+		b'2 c''2 |
+		a'2 c''2 |
+		b'4 d'4 e'4 f'4~ |
+		f'1 |
+		d'4 e'4 f'4 g'4 |
+		a'4 b'4 c''4 d''4 |
+		e''4 d''4 c''4 b'4 |
+		a'4 g'4 f'4 e'4 |
+
+		g'2 g'4 g'4~ |
+		g'4 gis'4 a'4 d'4 |
+		g'2 g'4 g'4~ |
+		g'1 |
+		gis'2 a'2 |
+		b'2 d''2 |
+		c''1~ |
+		c''1 |
+		d''4 c''4 e''4 d''4~ |
+		d''4 c''4 d''2 |
+		a'4 g'4 b'4 a'4~ |
+		a'4 g'4 a'2 |
+		c''4 a'4 c''4 fis'4 |
+		a'4 g'2 c''4~ |
+		c''1 |
+		r1 |
+	}
+}
+{% endif %}

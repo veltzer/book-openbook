@@ -1,0 +1,152 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "How Could Red Riding Hood?"
+style = "Jazz"
+composer = "A. P. Randolph, R. D. Whichard"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f0a752a7-12d3-439e-9602-3aeca1f141fa"
+location = "Firehouse_Jazz_Band:218"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page(s): real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 218 (page 1 of the tune) and 217 (P.2).
+	- form as printed: 1-beat pickup, 16-bar Verse (A), then a repeated chorus of B (16 bars), C (16 bars) and D (12 bars, last bar rest; "Solos at B").
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- Verse bars 2 and 8 (position of the F#dim passing chord: beat 3 is assumed); Chorus B bar 10 (C#dim position).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	f1 | f2 fis2:dim | g2:m c2:7 | f1 | \myEndLine
+	c1:7 | f2 d2:7 | g1:7 | c2:7 fis2:dim | \myEndLine
+	g1:m | d1:7 | g2:m d2:7 | g1:m | \myEndLine
+	g1:7 | c1 | d2:7 g2:7 | c1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f1 | des1:7 | f1 | des1:7 | \myEndLine
+		f1 | bes1:9 | f1 | f2 fis2:dim | \myEndLine
+		c1:7/g | c2:7 cis2:dim | d2:m a2:7 | d1:m | \myEndLine
+		g1:7 | g1:7 | c1 | c1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+		f1:7 | f1:7 | bes1 | bes1 | \myEndLine
+		bes1:7 | bes1:7 | a1:7 | a1:7 | \myEndLine
+		d1:7 | d1:7 | d1:7 | d1:7 | \myEndLine
+		g1:7 | g1:7 | g1:7 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+		bes1 | bes1:m6 | f1 | des1:7 | \myEndLine
+		f1 | des1:7 | f1 | des1:7 | \myEndLine
+		g1:m7 | c1:7 | f1 | f1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key f \major
+	\partial 4 c''4 |
+
+	c''4 c''4 c''4 a'4 |
+	c''4 c''4 c''4 a'4 |
+	bes'4 c''4 a'8 g'4 f'8 ~ |
+	f'2. f'4 |
+	g'4 g'4 f'4 g'4 |
+	a'4 c''2 a'8 gis'8 |
+	a'4 a'4 a'8 aes'4 g'8 ~ |
+	g'2 r4 a'8 a'8 |
+	bes'4 bes'4 bes'4 bes'4 |
+	a'8 a'4 a'8 ~ a'4 a'4 |
+	bes'4 d''4 bes'4 a'4 |
+	g'2. g'4 |
+	g'4 g'4 g'8 a'4 g'8 ~ |
+	g'2. g'4 |
+	a'4 b'4 a'8 g'4 c''8 ~ |
+	c''2 r2 |
+
+	\repeat volta 2 {
+		r4 a'4 a'4 a'4 |
+		aes'8 f'4 aes'8 ~ aes'4 r4 |
+		r4 a'4 a'4 a'4 |
+		aes'8 f'4 aes'8 ~ aes'4 a'4 |
+		c''4 c''2 a'4 |
+		c''4 c''2 aes'4 |
+		c''1 ~ |
+		c''2. r4 |
+		c''4 c''4 c''4 c''4 ~ |
+		c''4 bes'2. |
+		a'4 a'2 a'4 ~ |
+		a'2. a'4 |
+		g'4 g'4 g'4 g'4 ~ |
+		g'4 a'2 g'4 |
+		a'4 g'4 a'4 g'4 ~ |
+		g'1 |
+
+		r4 d''4 d''4 c''4 |
+		d''4 c''2. |
+		r4 c''4 c''4 bes'4 |
+		c''4 bes'2 f'4 |
+		aes'4 aes'2 aes'4 ~ |
+		aes'4 g'2 f'4 |
+		a'1 ~ |
+		a'2. r4 |
+		r4 d''4 d''4 d''4 |
+		d''4 d''2 d''4 |
+		d''4 cis''4 d''4 a'4 ~ |
+		a'1 |
+		r4 d''4 d''4 d''4 |
+		d''4 d''2 d''4 |
+		d''4 cis''4 d''4 g'4 ~ |
+		g'2 r4 g'4 |
+
+		d''4 d''2 d''4 |
+		des''4 d''2 d''4 |
+		c''4 c''4 a'4 aes'4 ~ |
+		aes'1 |
+		r4 a'4 a'4 a'4 |
+		aes'8 f'4 aes'8 ~ aes'4 r4 |
+		r4 a'4 a'4 a'4 |
+		aes'8 f'4 aes'8 ~ aes'4 a'4 |
+		bes'4 bes'4 bes'4 c''4 ~ |
+		c''4 a'2 g'4 |
+		f'4 r4 r2 |
+		r1 |
+	}
+}
+{% endif %}

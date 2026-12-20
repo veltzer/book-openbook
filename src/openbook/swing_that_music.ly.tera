@@ -1,0 +1,124 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Swing That Music"
+style = "Jazz"
+composer = "Horace Gerlach"
+poet = "Louis Armstrong"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a1b033f5-acff-493d-a850-988f7731a8c8"
+location = "Firehouse_Jazz_Band:114"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page(s): real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 114.
+	- form as printed: 1-beat pickup, then a repeated chorus of A (16 bars) and B (14 bars) with 1st ending (2 bars, all except last time) and 2nd ending (4 bars, last time, extended).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- lyricist credit is printed as "Louis Armstrong(?)" in the source; pitches of the long tied d'' notes in A bars 11-12 were read by eye.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1 | bes1 | ees1:7 | ees1:7 | \myEndLine
+		bes1 | bes1 | g1:7 | g1:7 | \myEndLine
+		c1:7 | c1:7 | f1:7 | f1:7 | \myEndLine
+		bes1 | bes1:dim | c1:m7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+		bes1 | bes1 | ees1:7 | ees1:7 | \myEndLine
+		bes1 | bes1 | g1:7 | g1:7 | \myEndLine
+		ees1 | ees1:m | bes1 | g1:dim7 | \myEndLine
+		c1:m7 | f1:7 |
+	} \alternative {
+		{
+			bes1 | bes1 | \myEndLineVoltaNotLast
+		}
+		{
+			bes1 | bes1 | bes1 | bes1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key bes \major
+	\partial 4 f'4 |
+
+	\repeat volta 2 {
+		g'4 bes'4 g'4 bes'4 ~ |
+		bes'2. f'4 |
+		g'4 bes'4 g'4 bes'4 ~ |
+		bes'2. f'4 |
+		g'4 bes'4 g'4 bes'4 ~ |
+		bes'4 g'2 bes'4 |
+		d''2 d''2 |
+		a'4 g'2. |
+		bes'4 fis'4 g'4 bes'4 ~ |
+		bes'2 g'4 bes'4 |
+		d''4 d''2 d''4 ~ |
+		d''2. a'4 |
+		c''4 c''2 c''4 ~ |
+		c''4 bes'2 g'4 |
+		bes'4 g'4 bes'4 a'4 ~ |
+		a'2. f'4 |
+
+		g'4 bes'4 g'4 bes'4 ~ |
+		bes'2. f'4 |
+		g'4 bes'4 g'4 bes'4 ~ |
+		bes'2. f'4 |
+		g'4 bes'4 g'4 bes'4 ~ |
+		bes'4 g'2 bes'4 |
+		d''2 d''2 |
+		ees''4 d''2. |
+		r4 d''2. |
+		c''4 d''2 a'4 |
+		c''4 c''2 c''4 ~ |
+		c''2 g'4 bes'4 |
+		bes'2 g'4 d''4 ~ |
+		d''4 bes'4 d''2 |
+	} \alternative {
+		{
+			bes'1 ~ |
+			bes'2. r4 |
+		}
+		{
+			bes'1 ~ |
+			bes'1 ~ |
+			bes'1 ~ |
+			bes'2. r4 |
+		}
+	}
+}
+{% endif %}

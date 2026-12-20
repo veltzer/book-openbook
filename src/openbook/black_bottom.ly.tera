@@ -1,0 +1,120 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Black Bottom"
+style = "Jazz"
+composer = "DeSilva, Brown, Henderson"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2e93846e-37f0-4bd7-a081-22868e8ba879"
+location = "Firehouse_Jazz_Band:271"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Dixieland Fake Book (The Firehouse Jazz Band): real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 271 (from "George White's Scandals", 1926).
+	- form as printed: a 3-beat pickup, then A, B, C, D of 8 bars each, the whole repeated; the last bar of D holds the pickup for the repeat.
+	- the two "Break!" bars in A are rests after the first beat.
+	TODO:
+	- proofread every note, rhythm, chord and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- uncertain bars: A 2 and 4 (the 4th note c'' versus d''), chord positions in the bars that carry two chords.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2. bes2.:7 |
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		ees1 | bes2.:7 bes4:7.5+ | ees1 | bes2.:7 bes4:7.5+ | \myEndLine
+		ees2 ees2:dim | f2:m7 c2:7 | f1:m7 | bes1:7 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		ees1 | bes2.:7 bes4:7.5+ | ees1 | bes2.:7 bes4:7.5+ | \myEndLine
+		ees2 ees2:dim | f2:m7 bes2:7 | ees2 bes2:7 | ees1 | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		d2:m7 g2:7 | d2:m7 g2:7 | c1:m | c1:m | \myEndLine
+		c2:m7 f2:7 | c2:m7 f2:7 | f1:m7 | bes1:7 | \myEndLine
+		\endPart
+
+		\myMark "D"
+		\startPart
+		ees1 | bes2.:7 bes4:7.5+ | ees1 | bes2.:7 bes4:7.5+ | \myEndLine
+		ees2 ees2:dim | f2:m7 bes2:7 | ees2 c2:m7 | f2:m7 bes2:7 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	\partial 2. bes'4 bes'4 bes'4 |
+
+	\repeat volta 2 {
+		ees'4 r4 ees'8 g'4 ees'8 |
+		f'4 r4 f'8 c''4 bes'8 |
+		ees'4 r4 ees'8 g'4 ees'8 |
+		f'4 r4 f'8 c''4 bes'8 |
+		ees''4 ees''4 ees''4 ees''4 |
+		ees''4 ees''8 c''8~ c''8 bes'8 g'4 |
+		f'4-> r4 r2 |
+		bes'4-> r4 r2 |
+
+		ees'4 r4 ees'8 g'4 ees'8 |
+		f'4 r4 f'8 c''4 bes'8 |
+		ees'4 r4 ees'8 g'4 ees'8 |
+		f'4 r4 f'8 c''4 bes'8 |
+		ees''4 ees''4 ees''4 ees''4 |
+		ees''4 ees''8 c''8~ c''8 bes'8 g'4 |
+		ees'4 r4 r2 |
+		r4 ees'4 f'4 fis'4 |
+
+		g'4 g'4 g'4 g'4 |
+		g'4 g'8 g'8~ g'8 a'8 b'4 |
+		g'1 |
+		c''8 g'4 c''8 g'4 r4 |
+		f'4 f'4 f'4 f'4 |
+		f'4 f'8 f'8~ f'8 g'8 a'4 |
+		f'1 |
+		bes'8 f'4 bes'8 f'4 r4 |
+
+		ees'4 r4 ees'8 g'4 ees'8 |
+		f'4 r4 f'8 c''4 bes'8 |
+		ees'4 r4 ees'8 g'4 ees'8 |
+		f'4 r4 f'8 c''4 bes'8 |
+		ees''4 ees''4 ees''4 ees''4 |
+		ees''4 ees''8 c''8~ c''8 bes'8 g'4 |
+		ees'2. r4 |
+		r4 bes'4 bes'4 bes'4 |
+	}
+}
+{% endif %}

@@ -1,0 +1,107 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Kansas City Kitty"
+style = "Jazz"
+composer = "Walter Donaldson"
+poet = "Edgar Leslie"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cd7c2be0-f516-442e-aba3-e6b228eafef2"
+location = "Firehouse_Jazz_Band:420"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Dixieland Fake Book (The Firehouse Jazz Band): real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 420 (1929).
+	- form as printed: A (16 bars, the second 8 end on F#7), B (16 bars), the whole repeated.
+	TODO:
+	- proofread every note, rhythm, chord and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- uncertain bars: A 4 and 12 (the tied dotted half note and the last note, ees' or d'), B bars 3, 4, 7 and 8 (whole note pitches), chord positions in the A7 D7 bars.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		g1 | c1:7 | g1 | c1:7 | \myEndLine
+		g1 | a2:7 d2:7 | g1 | a2:7 d2:7 | \myEndLine
+		g1 | c1:7 | g1 | c1:7 | \myEndLine
+		g1 | a2:7 d2:7 | g1 | fis1:7 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		b1:7 | b1:7 | e1:7 | e1:7 | \myEndLine
+		a1:7 | a1:7 | d1:7 | d1:7 | \myEndLine
+		g1 | c1:7 | g1 | c1:7 | \myEndLine
+		g1 | a2:7 d2:7 | g1 | a2:7 d2:7 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+		d'4 e'4 g'8 b'4 bes'8~ |
+		bes'2~ bes'8 e''4 ees''8 |
+		d''4 b'4 g'8 d'4 e'8~ |
+		e'2. ees'4 |
+		d'4 e'4 g'8 b'4. |
+		ais'8 b'4 d'8~ d'4 e'4 |
+		g'1~ |
+		g'2. r4 |
+
+		d'4 e'4 g'8 b'4 bes'8~ |
+		bes'2~ bes'8 e''4 ees''8 |
+		d''4 b'4 g'8 d'4 e'8~ |
+		e'2. ees'4 |
+		d'4 e'4 g'8 b'4. |
+		ais'8 b'4 d'8~ d'4 e'4 |
+		g'1~ |
+		g'2. r4 |
+
+		b'4 b'4 c''4 c''4 |
+		b'4 b'4 c''4 c''4 |
+		b'1 |
+		e''1 |
+		a'4 a'4 b'4 b'4 |
+		a'4 a'4 b'4 b'4 |
+		a'1 |
+		d''1 |
+		d'4 e'4 g'8 b'4 bes'8~ |
+		bes'2~ bes'8 e''4 ees''8 |
+		d''4 b'4 g'8 d'4 e'8~ |
+		e'2. ees'4 |
+		d'4 e'4 g'8 b'4. |
+		ais'8 b'4 d'8~ d'4 e'4 |
+		g'1~ |
+		g'2. r4 |
+	}
+}
+{% endif %}

@@ -1,0 +1,90 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "San"
+style = "Jazz"
+composer = "McPhail, Michels"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0de55dc2-6f71-4531-beb9-ca8a976c824e"
+location = "Firehouse_Jazz_Band:142"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page(s): real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 142.
+	- form as printed: A (12 bars) - B (12 bars). The printed 4-bar bass-clef Intro (bass line only, no chord symbols) is not transcribed.
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the bass intro is omitted; composer credit is printed only as "McPhail/Michels"; verify first names.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1:m | g2:m a2:7 | d1:m | d1:m | \myEndLine
+	a1:7 | a1:7 | a1:7 | a1:7 | \myEndLine
+	d1:m | a1:7 | bes1:7 | a1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:m | g2:m a2:7 | d1:m | d1:m | \myEndLine
+	a1:7 | a1:7 | a1:7 | a1:7 | \myEndLine
+	d1:m | g2:m a2:7 | d2:m bes2:7 | a2:7 c2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key d \minor
+
+	a'1 |
+	g'4 g'4 f'4 g'4 |
+	d'1 ~ |
+	d'1 |
+	cis'1 |
+	e'2 a'2 |
+	bes'1 ~ |
+	bes'4 a'4 g'4 e'4 |
+	f'2. d'4 |
+	e'1 |
+	f'2. d'4 |
+	e'1 |
+
+	a'1 |
+	g'4 g'4 f'4 g'4 |
+	d'1 ~ |
+	d'1 |
+	cis'1 |
+	e'2 a'2 |
+	bes'1 ~ |
+	bes'4 a'4 g'4 e'4 |
+	f'1 ~ |
+	f'4 g'4 e'4 f'4 |
+	d'1 |
+	r1 |
+}
+{% endif %}

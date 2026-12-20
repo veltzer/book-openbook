@@ -1,0 +1,108 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Where Did Robinson Crusoe Go?"
+style = "Jazz"
+composer = "Young, Lewis, Meyer"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "26c11cb5-d057-4b0f-8d51-e32941630afc"
+location = "Firehouse_Jazz_Band:38"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 38-39 (Young/Lewis/Meyer, 1916; page marked Concert Pitch).
+	- form as printed: Verse (16 bars, printed as Verse and mapped to the Intro mark), A (16 bars), then the repeated Chorus: B (16 bars), C (8 bars) and the last 8 bars (the opening tune again, with a rest ending), which are kept inside the C part because no letter is printed for them.
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- Intro (verse) bar 3 and A bar 3: Fdim and C7 are placed on beats 2 and 4 as printed; F is assumed to continue on beat 1.
+	- B bar 16: the half note and the two quarter notes at the end (c'' c'' b natural) were read from a small scan.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f1 | f1 | f4 f2:dim c4:7 | c1:7 | \myEndLine
+	f1 | f1 | f4 f2:dim c4:7 | c1:7 | \myEndLine
+	d1:7 | d1:7 | g1:7 | g1:7 | \myEndLine
+	g1:7 | g1:7 | c1:7 | c1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f1 | f1 | f4 f2:dim c4:7 | c1:7 | \myEndLine
+	f1:7 | f1:7 | bes1 | bes1 | \myEndLine
+	g1 | d1:7 | g1 | d1:7 | \myEndLine
+	g1:7 | g1:7 | c1:7 | c1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f1 | f1 | d1:7 | d1:7 | \myEndLine
+		g1:7 | g1:7 | g1:7 | g1:7 | \myEndLine
+		c1:7 | c1:7 | c1:7 | c1:7 | \myEndLine
+		g1:7 | g1:7 | g1:m7 | c1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+		d1:7 | d1:7 | d1:7 | d1:7 | \myEndLine
+		g1:7 | g1:7 | g1:m7 | c1:7 | \myEndLine
+		f1 | f1 | d1:7 | d1:7 | \myEndLine
+		g1:7 | c1:7 | f1 | f1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 130
+	\time 4/4
+	\key f \major
+
+	c'4 d'4 f'4 c'4~ | c'4 d'4 f'4 a'4 | c''4 b'2 bes'4~ | bes'1 |
+	c'4 d'4 f'4 c'4~ | c'4 d'4 f'4 a'4 | c''4 b'2 bes'4~ | bes'1 |
+	a'4 gis'4 a'4 d''4~ | d''4 c''4 bes'4 d'4 | g'4 f'2 d'4~ | d'1 |
+	g'4 f'2 e'4 | d'2 f'4 d'4 | e'4 dis'4 e'4 c''4~ | c''1 |
+
+	c'4 d'4 f'4 c'4~ | c'4 d'4 f'4 a'4 | c''4 b'2 bes'4~ | bes'1 |
+	r4 f'4 g'4 f'4 | g'4 f'4 g'2 | d'1~ | d'1 |
+	g'4 a'4 b'4 a'4~ | a'4 fis'4 d'2 | g'4 a'4 b'4 a'4~ | a'4 fis'4 d'2 |
+	g'4 ges'4 f'4 e'4~ | e'4 ees'4 d'2 | g'1~ | g'2. d'4 |
+
+	\repeat volta 2 {
+		c'4 d'2 f'4~ | f'4 g'4 a'2 | d''4 c''2 bes'4~ | bes'2. a'4 |
+		a'4 g'4 f'4 d'4~ | d'4 cis'4 d'2 | g'1~ | g'2 f'4 d'4 |
+		e'4 g'4 bes'4 d''4~ | d''4 c''2 d'4 | e'4 g'4 bes'4 d''4~ | d''2 r2 |
+		d'4 e'4 f'4 g'4 | a'4 g'4 f'4 e'4 | g'4 fis'4 g'4 c''4~ | c''2 c''4 b'4 |
+
+		bes'4 a'4 d'4 bes'4~ | bes'4 a'2 d'4 | bes'4 a'4 d'4 bes'4~ | bes'4 a'2 a'4 |
+		a'4 g'4 d'4 a'4~ | a'4 g'2 d'4 | f'4 d'4 f'4 e'4~ | e'4 d'2 cis'4 |
+		c'2 d'4 f'4~ | f'4 g'4 a'2 | e''4 e''2 d''4~ | d''2. e''4 |
+		f''4 d''4 f''4 d''4~ | d''4 c''4 d''2 | f''4 r4 r2 | R1 |
+	}
+}
+{% endif %}

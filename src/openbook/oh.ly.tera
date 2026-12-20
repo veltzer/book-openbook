@@ -1,0 +1,90 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Oh!"
+style = "Jazz"
+composer = "Byron Gay, Arnold Johnson"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d80fecd5-8f30-411f-bfdc-e88213f3cbba"
+location = "Firehouse_Jazz_Band:153"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 153.
+	- form as printed: 3-beat pickup, A (16 bars) and B (16 bars) repeated as a whole with 1st ending, last-time 'Guy Lombardo' ending (2 bars); printed note: play 8th notes as dotted-8th/16ths.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: melody of the break bars (A bars 11-12) and the triplets in B bar 5.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2. s2. |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1 | bes1 | f1:7 | f1:7 | \myEndLine
+		bes1 | bes1 | f1:7 | f1:7 | \myEndLine
+		bes1:7 | bes1:7 | ees1 | ees1 | \myEndLine
+		c1:7 | c1:7 | f1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+		bes1 | bes1 | f1:7 | f1:7 | \myEndLine
+		bes1 | bes1 | f1:7 | f1:7 | \myEndLine
+		bes1:7 | bes1:7 | ees1 | ees1 | \myEndLine
+		bes4 bes4:aug bes4:6 bes4:aug | bes1 | f1:7 |
+	} \alternative {
+		{ bes1 | \myEndLineVolta }
+		{ bes1 | bes1 | \myEndLine }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key bes \major
+
+	\partial 2. f'8 g'8 a'8 bes'8 c''8 cis''8 |
+
+	\repeat volta 2 {
+		d''4 r4 r2 | r8 c''8 bes'8 g'8 f'8 fis'8 g'8 d'8 | ees'8 d'8 c'8 f'8~ f'8 r8 r4 | r8 g'8 a'8 f'8 g'8 a'8 g'8 f'8 |
+		d''4 r4 r2 | r8 c''8 bes'8 g'8 f'8 fis'8 g'8 d'8 | ees'8 d'8 c'8 f'8~ f'8 r8 r4 | r8 g'8 a'8 f'8 g'8 a'8 g'8 f'8 |
+		d''4 r4 r2 | r8 c''8 bes'8 a'8 gis'8 a'8 bes'8 c''8 | d''4 r4 r2 | r8 c''8 bes'8 a'8 g'8 a'8 bes'8 c''8 |
+		d''4 r4 r2 | r8 c''8 bes'8 a'8 g'8 a'8 bes'8 b'8 | \tuplet 3/2 { c''8 f'8 f'8 } f'8 f'8 \tuplet 3/2 { c''8 b'8 c''8 } \tuplet 3/2 { a'8 gis'8 a'8 } | f'4 f'8 g'8 a'8 bes'8 c''8 cis''8 |
+
+		d''4 r4 r2 | r8 c''8 bes'8 g'8 f'8 fis'8 g'8 d'8 | ees'8 d'8 c'8 f'8~ f'8 r8 r4 | r8 g'8 a'8 f'8 g'8 a'8 g'8 f'8 |
+		\tuplet 3/2 { d''8 ees''8 e''8 } \tuplet 3/2 { f''8 e''8 ees''8 } d''4 r4 | r8 c''8 bes'8 g'8 f'8 fis'8 g'8 d'8 | ees'8 d'8 c'8 f'8~ f'8 r8 r4 | r8 g'8 a'8 f'8 g'8 a'8 g'8 f'8 |
+		d''4 r4 r2 | r8 c''8 bes'8 a'8 gis'8 a'8 bes'8 c''8 | d''4 r4 r2 | r8 c''8 bes'8 a'8 g'8 a'8 bes'8 c''8 |
+		d''4 d''4 d''4 d''4 | d''8 c''8 bes'8 g'8 f'8 fis'8 g'8 d'8 | ees'8 d'8 c'8 f'8~ f'8 cis''8 d''4 |
+	} \alternative {
+		{ bes'4 r8 f'8 bes'4 c''4 | }
+		{ bes'4 r4 bes'4 r4 | r8 bes'4 bes'8 bes'4 r4 | }
+	}
+}
+{% endif %}

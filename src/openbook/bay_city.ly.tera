@@ -1,0 +1,95 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Bay City"
+style = "Jazz"
+composer = "Melvin Turk Murphy"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b05e07e1-0bcd-43d9-9011-2f78f729ffd5"
+location = "Firehouse_Jazz_Band:293"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Dixieland Fake Book (The Firehouse Jazz Band) page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 293.
+	- form as printed: A = the tune (12 bars, repeated; Fine over the last bar), B = Stop Time Clarinet Solo (8 bars, repeated, slash notation), C = Other Solos (12 bars, repeated, block chords). The page says: after solos back to A, play A twice, soft the first time.
+	- B and C have no melody (slash and block-chord solo sections) and are transcribed as rests over the printed chords.
+	- no tempo printed; the style marking is an editorial label.
+	TODO:
+	- proofread every note, rhythm, chord and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- the Fine over A bar 12 and the instruction after solos are not encoded.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		aes2 e2:7 | s1 | aes1 | aes1:7 | \myEndLine
+		des1 | des1:m | aes1 | s1 | \myEndLine
+		e1:7 | ees1:7 | des2 des2:m | aes1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f1:m | bes1:m | e2:7 ees2:7 | aes1 | \myEndLine
+		f1:m | bes1:m | e2:7 ees2:7 | aes1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		aes1 | c1:7 | f1:m | aes2 aes2:7 | \myEndLine
+		des1 | des1:m | aes1 | s1 | \myEndLine
+		e1:7 | ees1:7 | des2 des2:m | aes2 ees2:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key aes \major
+
+	\repeat volta 2 {
+		aes'2 aes'2 | r4 e'8 ges'8 aes'8 ges'8 e'4 | aes'2 aes'2 | r4 aes'8 bes'8 c''8 bes'8 aes'4 |
+		b'2 f'2 | r4 aes'8 bes'8 b'8 bes'8 aes'4 | aes'1 | r4 aes'8 bes'8 b'8 bes'8 aes'4 |
+		b'2 e'2 | r4 ees'8 f'8 g'4 ees'4 | aes'2 aes'2 | aes'2. r4 |
+	}
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+	}
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+	}
+}
+{% endif %}

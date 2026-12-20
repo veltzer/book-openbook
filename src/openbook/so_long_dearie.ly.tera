@@ -1,0 +1,185 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "So Long, Dearie"
+style = "Jazz"
+composer = "Jerry Herman"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "63fdd55b-1989-4bfd-a6ec-f94cb02ff31a"
+location = "Firehouse_Jazz_Band:453"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page(s) 453-454.
+	- form as printed: Verse (A, 25 bars including the full-bar lead-in), then chorus B and C (16 bars each, repeated).
+	- tempo is an editorial practice suggestion (no metronome mark printed); lyrics, where printed, are not transcribed.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- uncertain bars: chorus row 2 bar 3 second note (c read), the tied whole notes in chorus row 2 (b-flat); verse row 4 bar 2 chord assumed Bb; chord for the lead-in bar before the second Cm phrase.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:7 |
+	bes1:m |
+	f2:7 bes2:m |
+	bes1:m |
+	f1:7 | \myEndLine
+	bes1:m |
+	f1:7 |
+	bes1:m |
+	bes1:m | \myEndLine
+	c1:m |
+	g2:7 c2:m |
+	c1:m |
+	g1:7 | \myEndLine
+	c1:m |
+	g1:7 |
+	c1:m7.5- |
+	f1:7 | \myEndLine
+	bes1 |
+	bes1 |
+	g1:7 |
+	g1:7 | \myEndLine
+	c1:m |
+	c1:m |
+	c1:m7 |
+	f1:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "B"
+		\startPart
+		bes1 |
+		bes1:maj7 |
+		bes1:6 |
+		bes1 | \myEndLine
+		c1:m |
+		c1:m7+ |
+		c1:m7 |
+		f1:7 | \myEndLine
+		c1:m |
+		c1:m7+ |
+		c1:m7 |
+		f2:7sus4 f2:7 | \myEndLine
+		bes1 |
+		f1:7 |
+		bes1 |
+		bes1 | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		f1:m6 |
+		f1:m6 |
+		g1:7 |
+		g1:7 | \myEndLine
+		c1:m |
+		c1:m |
+		c1:m7.5- |
+		f1:7 | \myEndLine
+		bes1 |
+		bes1:maj7 |
+		f1:m6 |
+		g1:7 | \myEndLine
+		c1:m7 |
+		f1:7 |
+		bes1 |
+		bes1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	r4 a'4 bes'4 c''4 |
+	des''2 des''2 |
+	c''2 bes'2 |
+	des''4 ees''4 des''4 c''4~ |
+	c''2 bes'4 c''4 |
+	des''2 des''2 |
+	c''2 bes'4 des''4~ |
+	des''1 |
+	r4 c''4 cis''4 d''4 |
+	ees''2 ees''2 |
+	d''2 c''2 |
+	ees''4 f''4 ees''4 d''4~ |
+	d''4 b'4 c''4 d''4 |
+	ees''2 ees''2 |
+	d''2 c''4 ees''4~ |
+	ees''1 |
+	r4 a'4 bes'4 c''4 |
+	d''4 d''4 ees''4 ees''4 |
+	f''4 f''4 ees''4 ees''4 |
+	d''2 ees''4 f''4~ |
+	f''4 f''4 ees''4 d''4 |
+	c''4 c''4 d''4 d''4 |
+	ees''4 ees''4 f''4 f''4 |
+	ees''2 d''2 |
+	c''2 g'2 |
+
+	\repeat volta 2 {
+		f'4 e'4 f'4 e'4 |
+		f'4 e'4 f'4 e'4 |
+		f'2 d''2 |
+		c''2 bes'2 |
+		ees'4 d'4 ees'4 d'4 |
+		ees'4 ees'4 c''4 c''4 |
+		bes'1~ |
+		bes'1 |
+		ees'4 d'4 ees'4 d'4 |
+		ees'4 d'4 ees'4 d'4 |
+		ees'2 c''2 |
+		bes'2 a'2 |
+		bes'4 d'4 f'4 bes'4 |
+		c''4 f'4 a'4 c''4 |
+		d''1~ |
+		d''4 cis''4 d''4 ees''4 |
+
+		f''2 f''2 |
+		f''2 f''2 |
+		f''4 ees''4 d''4 c''4~ |
+		c''4 b'4 c''4 d''4 |
+		ees''2 ees''2 |
+		d''2 c''2 |
+		ees''1~ |
+		ees''2 d''2 |
+		f'4 e'4 f'4 e'4 |
+		f'4 e'4 f'4 e'4 |
+		f'2 f''2 |
+		ees''4 d''4 cis''4 d''4 |
+		ees''4 d''4 ees''4 e''4 |
+		f''4 f''4 d''4 c''4 |
+		bes'1 |
+		R1 |
+	}
+}
+{% endif %}

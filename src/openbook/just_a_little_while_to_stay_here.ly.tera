@@ -1,0 +1,81 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Just A Little While To Stay Here"
+style = "Jazz"
+composer = "Traditional"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "059c5c20-bb9f-4d27-ac56-cb5cac3b23a6"
+location = "Firehouse_Jazz_Band:407"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 407 (concert pitch).
+	- the scan prints no composer; recorded by Paul Barbarin, Bunk Johnson, Young Tuxedo Brass Band and others (a traditional New Orleans hymn).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 12 and B bar 12: the Eb+7 / second-ending notes and the placement of in-bar chords.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		aes1 | aes2 des2 | aes1 | s1 | \myEndLine
+		aes2. des4 | aes2 ees2:7 | aes1 | aes1:7 | \myEndLine
+		des1 | des2 des2:m | aes1 | f1:m7 | \myEndLine
+		bes1:7 | s1 | ees1:7 | ees1:7.5+ | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		aes1 | aes2 des2 | aes1 | s1 | \myEndLine
+		aes2. des4 | aes2 ees2:7 | aes1 | aes1:7 | \myEndLine
+		des1 | des2 des2:m | aes1 | f1:7 | \myEndLine
+		bes1:7 | bes2:7 ees2:7 | aes1 | s1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 100
+	\time 4/4
+	\key aes \major
+
+	\repeat volta 2 {
+		c''4 b'4 c''4 bes'4 | c''2 des''2 | c''1 | aes'1 |
+		c''4 b'4 c''4 des''4 | c''2 bes'2 | aes'1~ | aes'2. r4 |
+		f'4 e'4 f'4 e'4 | f'2 des''2 | c''1 | aes'1 |
+		bes'4 a'4 bes'4 a'4 | bes'4 c''2 c''4 | bes'1 | b'1 |
+
+		c''4 b'4 c''4 bes'4 | c''2 des''2 | c''1 | aes'1 |
+		c''4 b'4 c''4 des''4 | c''2 bes'2 | aes'1~ | aes'2. r4 |
+		f'4 e'4 f'4 e'4 | f'2 des''2 | c''1 | ees''1 |
+		f'4 e'4 f'4 fis'4 | g'2 c''2 | aes'1~ | aes'2. r4 |
+	}
+}
+{% endif %}

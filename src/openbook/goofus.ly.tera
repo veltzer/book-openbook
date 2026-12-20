@@ -1,0 +1,94 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Goofus"
+style = "Jazz"
+composer = "Wayne King, William Harold"
+poet = "Gus Kahn"
+piece = "Tempo di Rube"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9aee6099-cf93-4132-a03d-fcbd2767e742"
+location = "Firehouse_Jazz_Band:455"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 455-456.
+	- form as printed: A (16 bars) - B (16 bars, second 8 bars with new lyrics) - C (16 bars, same melody as A), repeated as a whole; dotted-eighth/sixteenth swing rhythm as printed.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		d1:7 | d1:7 | g1 | g1 | \myEndLine
+		d1:7 | d1:7 | g1 | e1:dim | \myEndLine
+		d1:7 | d1:7 | g1 | g1 | \myEndLine
+		e1:7 | a1:7 | d1:7 | g4 c4 g2 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		g1 | g1 | fis1 | fis1 | \myEndLine
+		f1 | f1 | e2:7 a2:7 | d1:7 | \myEndLine
+		g1 | g1 | fis1 | fis1 | \myEndLine
+		f1 | f1 | e2:7 a2:7 | d1:7 | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		d1:7 | d1:7 | g1 | g1 | \myEndLine
+		d1:7 | d1:7 | g1 | e1:dim | \myEndLine
+		d1:7 | d1:7 | g1 | g1 | \myEndLine
+		e1:7 | a1:7 | d1:7 | g4 c4 g2 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Tempo di Rube"
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+		d''4 d''4 b'4 b'8. a'16 | d''4 d''8. a'16 b'8. d''16 b'8. a'16 | g'4 g'4 e'4 e'8. d'16 | g'4 g'8. d'16 e'8. g'16 e'8. d'16 |
+		d''4 d''4 b'4 b'8. a'16 | d''4 d''4 b'4 a'4 | g'1 | r1 |
+		d''4 d''4 b'4 b'8. a'16 | d''4 d''8. a'16 b'8. d''16 b'8. a'16 | g'4 g'4 e'4 e'8. d'16 | g'4 g'8. d'16 e'8. g'16 e'8. dis'16 |
+		e'4 gis'8 b'8 e''2 | a'4 cis''8 b'8 a'2 | d'8. dis'16 e'8. eis'16 fis'8 d''4 b'8 | g'2~ g'4 r4 |
+
+		d'4 e'4 g'4 e'4 | d'4 e'8 g'8~ g'2 | cis'4 dis'4 fis'4 fis'4 | cis'4 dis'8 fis'8~ fis'2 |
+		c'4 d'4 f'4 f'4 | c'4 d'8 f'8~ f'2 | b'2 e''2 | d''2 a'2 |
+		d'4 e'4 g'4 e'4 | d'4 e'8 g'8~ g'2 | cis'4 dis'4 fis'4 fis'4 | cis'4 dis'8 fis'8~ fis'2 |
+		c'4 d'4 f'4 f'4 | c'4 d'8 f'8~ f'2 | b'2 e''2 | d''2 a'2 |
+
+		d''4 d''4 b'4 b'8. a'16 | d''4 d''8. a'16 b'8. d''16 b'8. a'16 | g'4 g'4 e'4 e'8. d'16 | g'4 g'8. d'16 e'8. g'16 e'8. d'16 |
+		d''4 d''4 b'4 b'8. a'16 | d''4 d''4 b'4 a'4 | g'1 | r1 |
+		d''4 d''4 b'4 b'8. a'16 | d''4 d''8. a'16 b'8. d''16 b'8. a'16 | g'4 g'4 e'4 e'8. d'16 | g'4 g'8. d'16 e'8. g'16 e'8. dis'16 |
+		e'4 gis'8 b'8 e''2 | a'4 cis''8 b'8 a'2 | d'8. dis'16 e'8. eis'16 fis'8 d''4 b'8 | g'2~ g'4 r4 |
+	}
+}
+{% endif %}
