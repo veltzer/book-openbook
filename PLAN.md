@@ -1,15 +1,21 @@
 # PLAN
 
 Progress notes for adding tunes to the openbook (`src/openbook/`) from the
-scanned books in `real_books_archive.gi/`. Last updated 2026-11-01.
+scanned books in `real_books_archive.gi/`. Last updated 2026-12-20.
 
 ## Status
 
-- `src/openbook/` holds 807 tunes.
-- Tunes with a Jazz Fake Book location (`jfb:`): 583.
-- Tunes with a Real Book vol 1 location (`rbk1:`): 110.
-- Duplicate uuids were removed, and `scripts/check_all.py` now fails the build
-  on any duplicate uuid (test in `tests/test_check_all.py`).
+- `src/openbook/` holds 3379 tunes.
+- 1195 of them were transcribed by eye from the scans (`typesetter =
+  "OpenBook contributors (transcribed from scan)"`, `completion = "2"`), by
+  book (location prefix): Firehouse_Jazz_Band 235, rbk2 217,
+  Latin_Real_Book 146, rbk3 100, New_Real_1 93, New_Real_3 89,
+  Hal_Leonard_Real_Jazz_Book 89, Colorado_Cookbook 77, New_Real_2 71,
+  rbk1 59, StandardsBook 18, Jazz_LTD 1.
+- None of the scan transcriptions is proofread; each file's Doc TODO lists
+  the bars whose reading was uncertain.
+- Duplicate uuids fail the build (`scripts/check_all.py`, tested in
+  `tests/test_check_all.py`).
 
 ## Jazz Fake Book (`jfb`) - done
 
@@ -34,97 +40,118 @@ Credits corrected against the page:
 
 - Sonny Boy: composer "B.G. DeSylva" (the book prints "B.D.").
 
-## Real Book vol 1 (`rbk1`) - in progress
+## Real Book vol 1-3 (`rbk1`, `rbk2`, `rbk3`) - done
 
-Source: `real_books_archive.gi/Real Book Vol 1.pdf` (the old handwritten Real
-Book), PDF page = book page + 8. The book's own printed index is on PDF pages
-2-7. Do not use `index/Real_Book_1.csv`: it belongs to a different edition.
+Every Real Book 1-3 title missing from the book has been attempted. The kept
+tunes, their uncertain readings and every skipped tune with its reason are
+listed in `doc/SCAN_TRANSCRIPTIONS.md`.
 
-Helper source for unclear notes: `real_books_archive.gi/Real Book Vol 1 in
-Bb.pdf`, the same book transposed for Bb instruments (sounding pitch = written
-pitch a major second lower), PDF page = book page + 10, scanned at a higher
-resolution. The New Real Book volumes also have some of these tunes.
+Sources: `Real Book Vol 1.pdf` (handwritten, PDF page = printed + 8; its own
+index is on PDF pages 2-7, `index/Real_Book_1.csv` belongs to another
+edition), `realbk2.pdf` (handwritten, printed + 7), `The Real Book of Jazz
+Volume III.pdf` (typeset, printed + 5). `Real Book Vol 1 in Bb.pdf` (sounding
+pitch a major second below written, PDF page = printed + 10) helps with
+unclear notes.
 
-### Done
-
-Every index title from "A Call For All Demons" (page 1) through
-"12-4 2-4/Duplicities" (page 128) has been handled: 50 tunes added in the last
-batch, the rest were already in the book.
-
-The handwriting makes many readings doubtful, so most of the new tunes are at
-completion 3; each file's TODO lists the doubtful bars:
-`12_4_2_4_duplicities`, `a_call_for_all_demons`, `a_child_is_born`,
-`african_flower`, `ana_maria`, `arise_her_eyes`, `armageddon`, `ballet`,
-`beauty_and_the_beast`, `bitter_suite_in_the_ozone`, `black_nile`,
-`blessed_relief`, `blue_comedy`, `boston_marathon`, `brainville`,
-`bright_size_life`, `broadway_blues`, `brownout`, `butterfly`,
-`captain_marvel`, `central_park_west`, `ceora`, `childrens_song`,
-`como_en_vietnam`, `conception`, `crescent`, `deluge`, `doin_the_pig`,
-`domino_biscuit`, `the_dolphin`.
-
-Needing the most work:
+Notes from the earlier rbk1 batches that still hold:
 
 - `the_dolphin`: the melody is mostly guesswork (very crowded handwriting).
-- `country_roads`: chords only (completion 1), the melody staff is empty; the
-  page is a piano arrangement whose top line did not add up.
-- `domino_biscuit`: the voice part is the bass line (the page prints only solo
-  slashes, voicings and a bass line).
+- `country_roads`: chords only (completion 1), the melody staff is empty.
+- `domino_biscuit`: the voice part is the bass line.
 - No chords in the book: `childrens_song`, `broadway_blues`,
   `a_call_for_all_demons` (doChords = false).
+- Credits that differ from the page: Afro Blue (Mongo Santamaria, the book
+  says John Coltrane), Dexterity (Charlie Parker, the book says Dexter
+  Gordon), April In Paris (poet E.Y. Harburg added), Dear Old Stockholm
+  (composer "Traditional"; the page prints "Varmland").
 
-Credits that differ from the page:
+## Other scanned books - December 2026
 
-- Afro Blue: Mongo Santamaria (the book says John Coltrane).
-- Dexterity: Charlie Parker (the book says Dexter Gordon).
-- April In Paris: poet E.Y. Harburg added (not printed).
-- Dear Old Stockholm: composer "Traditional" (the page prints the folk song
-  name "Varmland").
+Batches committed 2026-12-18 to 2026-12-20. Book key = location prefix.
+Missing = index titles not matched in the book by
+title or file name; the count includes OCR-garbled index entries and titles
+already tried and skipped, so the real backlog is smaller.
 
-### Skipped (not lead sheets, or illegible)
+| Book key | PDF | PDF page | Missing |
+| --- | --- | --- | --- |
+| New_Real_1 | `newreal1.pdf` | printed + 15 | 6 / 236 |
+| New_Real_2 | `newreal2.pdf` | printed + 12 | 14 / 218 |
+| New_Real_3 | `newreal3.pdf` | printed + 10 | 24 / 197 |
+| Latin_Real_Book | `The Latin Real Book.pdf` | printed + 19 | 18 / 177 |
+| Colorado_Cookbook | `Colorado Cookbook.pdf` | printed + 3 | 2 / 275 |
+| StandardsBook | `The Standards Real Book.pdf` | varies, find it | 24 / 264 |
+| Hal_Leonard_Real_Jazz_Book | `Hal Leonard Real Jazz Book.pdf` | printed - 2 | 87 |
+| Jazz_LTD | `jazz_ltd.pdf` | printed + 7 | 378 / 523 |
+| Firehouse_Jazz_Band | `Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf` | index page = PDF page | 30 / 531 |
 
-These pages are dense piano or ensemble arrangements, free-time pieces, or
-have runs that cannot be read in the scan. A later attempt could try the Bb
-edition or another book:
+Offsets drift by a page or two; always confirm the title on the page.
 
-- A Family Joy (4), And Now, The Queen (22), Around Again (22),
-  And On The Third Day (23), April Joy (27), Ay, Arriba! (34),
-  Batterie (38), Chelsea Bells (76), Colors Of Chloe (82),
-  Canyon Song (72, time signatures change almost every bar and cannot be
-  read).
+### New Real Book 1-3, Latin Real Book, Colorado, Standards - nearly done
 
-Already in the book under another title: Black Orpheus (=
-`a_day_in_the_life_of_a_fool`), Blue Train (= "Blue Trane"), Five Hundred
-Miles High (= `500_miles_high`), Corcovado (=
-`quiet_nights_of_quiet_stars`), Freddie The Freeloader (=
-`freddie_freeloader`).
+What is left is mostly duplicates hiding under garbled index titles, and piano
+or ensemble scores with no single melody line. Of 130 leftover candidates
+tried on 2026-12-20, about 20 were kept.
 
-### Next
+Known problem: `rio_menescal` (Latin_Real_Book:441) has voice and chords out
+of step from section C on (the C section has 5 voice bars against 4 chord
+bars). Fix it against the scan.
 
-Index titles from page 129 on that are not in the book yet (checked through
-the H section; I-Z of the index has not been checked against the book):
+### Hal Leonard Real Jazz Book - in progress
 
-Ecclusiastics (131), Eiderdown (132), Eighty One (134), El Gaucho (135),
-Elizete (136), Empathy (137), Equipoise (140), E.S.P. (141),
-Exercise #3 (142), Exercise #6 (143), Fables Of Faubus (144), Fall (146),
-Falling Grace (147), Fee-Fi-Fo-Fum (149), Feelings And Things (150),
-The Fields We Know (151), 502 Blues (153), Follow Your Heart (154),
-Flags (156), Forest Flower (158), For Heaven's Sake (159),
-Fortune Smiles (160), Four On Six (162), Four Winds (163),
-Freedom Jazz Dance (165), Gary's Waltz (166), Gemini (167),
-General Mojo's Well Laid Plan (168), Golden Lady (174),
-Good Evening Mr. And Mrs. America (176), Grand Central (178),
-Green Mountains (180), Grow Your Own (182), Hassan's Dream (185),
-Heaven (187), Henninger Flats (190), Herzog (192), Hey There (194),
-Hold Out Your Hand (195), Hotel Overture (196), Hotel Vamp (197),
-Hotel Hello (198), House Of Jade (201), How My Heart Sings (204),
-Hullo, Bolinas (205).
+Typeset and clean. It has no index CSV in `real_books_archive.gi/index/`; the
+list was made from the PDF's own index (text layer, PDF pages 1-12) with
+`pdftotext`. 89 tunes kept. Of the 87 index titles not matched, part are
+garbled index lines and part were skipped (piano scores, duplicates). These
+were skipped only for lack of time and are readable: The End Of Innocence,
+The Hawk Talks, East St. Louis Toodle-oo, Flanagan, Purple Orchids, Phoebe's
+Samba, Still Warm, Surf Ride.
 
-Before each batch, check titles against the book loosely (titles and file
-names, alternate titles like Black Orpheus / Manha de Carnaval): exact title
-matching missed several duplicates.
+Several files lack a poet although the page credits a lyricist (e.g. Gravy
+Waltz, lyrics by Steve Allen).
 
-After the Real Book vol 1: Real Book vol 2/3, the New Real Book volumes and
-the other books in `real_books_archive.gi/`.
+### Firehouse Jazz Band Dixieland Fake Book - done
+
+Typeset and clean, 235 tunes kept (2026-12-20). Before that only Wikifonia
+imports pointed at this book. The page with a tune's title carries the
+location; a tune's "P.2" page often comes before it in the PDF. The big
+circled number on each title page is a tune number, not a page.
+
+Skipped:
+
+- Too long or dense to read reliably: Kansas City Stomps, When I See All
+  The Lovin' They Waste On Babies, A Huggin' & A Chalkin', Fidgety Feet,
+  South Rampart St. Parade, Duff Campbell's Revenge, Eccentric, Cornet Chop
+  Suey, Your Feet's Too Big, Ole Miss, I Wish I Could Shimmy Like My Sister
+  Kate, Big Bear Stomp, The Bugle Call Rag, Buddy's Habit, Sobbin' Blues,
+  Lazy Daddy, The Whiteman Stomp, Wild Cherries Rag, Sidewalk Blues.
+- No single melody line: Livery Stable Blues, The Chant, I Love My Baby,
+  Skeleton Jangle, Annie Street Rock, Big Noise From Winnetka.
+- Part of the tune missing from the PDF: From Monday On (no chorus),
+  Original Dixieland One-Step (only the intro and first strain).
+- Duplicates: Doctor Jazz (`dr_jazz`), Ma (He's Making Eyes At Me), Shake It
+  & Break It (`weary_blues`).
+
+Doubtful readings to check first: Midnight Choo-Choo chorus bars 29-31 (the
+lower of two voices was kept), Grandpa's Spells, and the chromatic tunes
+(Satanic Blues, Mister Jelly Lord, Riverside Blues).
+
+### Jazz LTD - not worth continuing
+
+1-bit scans with faded staff lines: of about 90 tunes tried, 2 could be read
+(E.T.A. kept, Cariba dropped because two bars had to be guessed).
+
+## Next
+
+- Hal Leonard: the eight readable tunes above.
+- `The Book.pdf` (`TheBook`): 118 of 453 index titles not matched. Its 122
+  existing tunes are imports; the scan has not been assessed yet.
+- Other PDFs with an index in `real_books_archive.gi/index/`, not yet tried:
+  `557_Standards` (19 missing), `Just_Standards_Real_Book` (14).
+- Many index CSVs point at PDFs that are not in the archive
+  (Ultimate-Fake-Book-C, Bill Evans, Pat Metheny, Real Book of Blues, Great
+  Gig Book, Django): they cannot be used.
+- Proofreading: none of the scan transcriptions has been checked by a
+  second reader.
 
 ## How a tune is added
 
@@ -160,6 +187,33 @@ The batches were run as parallel helpers (5 tunes each) following written
 briefs. The briefs and the helper scripts (page rendering, single-tune render,
 staff-line pitch finder) lived in a temporary scratchpad under `/tmp` and are
 not kept; this section holds what they said.
+
+### Scan transcription batches (December 2026)
+
+The batches ran as about ten parallel helpers with 13-16 tunes each,
+following a written brief. What the brief said:
+
+- Check the title is not in the book (loose match on titles and file names,
+  alternate titles); skip duplicates.
+- Version "Real", `typesetter = "OpenBook contributors (transcribed from
+  scan)"`, `completion = "2"`, `location = "<book key>:<page>"`, poet only
+  when a lyricist is printed, piece = the style word on the page.
+- Doc DONE: PDF and pages, the form. TODO: proofread, verify attribution,
+  the uncertain bars.
+- One melody line only (top voice of two-voice passages); melody-less bars
+  are rests. Skip piano or ensemble scores, unreadable scans, tunes where
+  more than about a quarter would be guessed, and tunes only partly in the
+  PDF. Never invent notes or chords.
+- Validate each file with `python -m scripts.check_all --inputs <file>` and
+  a single-tune engraving with no LilyPond warnings, compared with the scan
+  bar by bar.
+- Then `rsconstruct build` cold (`rsconstruct clean outputs` first) and
+  `rsmultigit check same --terse --no-stop`.
+
+`rsconstruct.toml` sets `[build] batch_size = 1000`: with over 3000 songs, a
+single derive_metadata batch passes more than the 9000 arguments the build
+sandbox (bwrap) accepts.
+
 
 ## Lyrics - done
 
