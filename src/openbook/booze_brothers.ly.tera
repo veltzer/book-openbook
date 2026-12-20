@@ -1,0 +1,70 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Booze Brothers"
+style = "Jazz"
+composer = "Frank Foster"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2208bb5c-acd6-42c9-8af0-b6b90f6329df"
+location = "Hal_Leonard_Real_Jazz_Book:64"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page(s) 62, printed page(s) 64.
+	- form as printed: A (11 bars, repeated) with 1st ending (1 bar) and 2nd ending (2 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: exact beat positions of the chord symbols in bars 2, 4, 8 and 10; the accidental of the dotted note in the endings (ees'' assumed).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c2:9 ges2:13.5- | f2:9 bes4:9 a4:m7 | s2 aes2:9 | g2:m11 c8:7.9+ ges4.:13.11+ | \myEndLine
+		f2:9 ees2:13 | d2:9 des2:maj9 | c2:9 b2:7.9- | bes2:9 a8:7.5+ ees4.:13 | \myEndLine
+		d2:9.5- aes2:9 | g2:9sus4 f4.:m7 e8:m7.5- | s2 ees2:13 |
+	} \alternative {
+		{ aes2:maj7 g8:7.5+ des4.:13 | \myEndLineVolta }
+		{ aes2:maj7 g8:7.5+ des4.:13 | c1:9 | \myEndLine }
+	}
+	\endPart
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		c''4 r8 g'8 c''8 ees''8 c''8 c''8 | r4 r8 a'8 c''8 d''8 c''8 c''8~ | c''8 c''4 a'8 c''8 ees''8 c''8 r8 | r4 c''4 ees''8 ees''4. |
+		c''4 r8 a'8 c''8 ees''8 c''8 c''8 | r4 r8 g'8 c''8 ees''8 c''8 c''8~ | c''8 c''4 a'8 c''8 d''8 c''8 r8 | r4 c''4 f''8 ees''4. |
+		c''4 r8 aes'8 c''8 ees''8 c''8 c''8 | r4 r8 a'8 c''8 ees''8 c''8 c''8~ | c''8 c''4 g'8 c''8 ees''8 c''8 r8 |
+	} \alternative {
+		{ r4 ees''8 c''8 ees''8 ees''4. | }
+		{ r4 ees''8 c''8 ees''8 ees''4. | c''4 r4 r2 | }
+	}
+}
+{% endif %}

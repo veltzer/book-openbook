@@ -1,0 +1,94 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Ridin' High"
+style = "Jazz"
+composer = "Cole Porter"
+poet = "Cole Porter"
+piece = "Moderately fast"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b3bde75c-bdad-4287-ab03-ac696ab0572e"
+location = "Hal_Leonard_Real_Jazz_Book:291"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page(s) 289, printed page(s) 291.
+	- form as printed: A (14 bars, repeated with 1st ending of 2 bars and a 1-bar 2nd ending), B (17 bars), then D.S. al Coda; the Coda (3 bars) is written as the End part. The D.S./To Coda signs are not encoded.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: bars 9-12 (the d'' and c'' of the bridge read from the scan)
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c2:maj7 c2:7 | c1:7 | g2:dim7 g2:7 | g1:7 | \myEndLine
+		c2:maj7 c2:7 | c1:7 | g2:dim7 g2:7 | g1:7 | \myEndLine
+		b1:m7.5- | e1:7 | a1:m7 | d2:m7 g2:7 | \myEndLine
+		c1:maj7 | a1:7 |
+	} \alternative {
+		{ d2:m7 g2:7 | c1:maj7 | \myEndLineVolta }
+		{ d2:m7 g2:7 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c2 f4:m7 bes4:7 | es1:maj7 | c1:m7 | f1:m7 | \myEndLine
+	bes1:7 | es1:maj7 | c1:m7 | f1:m7 | \myEndLine
+	bes1:7 | g1:m7.5- | c1:7 | f1:m7 | \myEndLine
+	f1:m7 | b1:7 | b1:7 | g1:7 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	a1:7 | aes2:7 g2:7 | c1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately fast"
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+		b'4. bes'8~ bes'4 r4 | r1 | ais'4. b'8~ b'4 r4 | r1 |
+		b'4. bes'8~ bes'4 r4 | r1 | ais'4. b'8~ b'4 r4 | r1 |
+		b'4. d''8~ d''2~ | d''1 | d''4. b'8~ b'4 c''4 | d'2. r4 |
+		dis'4. e'8~ e'4 r4 | b'4. a'8~ a'4 g'4 |
+	} \alternative {
+		{ f'2 e'4 g'4~ | g'2 r2 | }
+		{ f'2 e'4 c'4~ | }
+	}
+
+	c'2 r2 | r1 | c''4. bes'8~ bes'4 r4 | r2 r8 g'4 f'8 |
+	g'4 f'4 d'4 bes4 | r1 | c''4. bes'8~ bes'2 | r2 r8 g'4 f'8 |
+	g'4 f'4 d'4 bes4 | r1 | aes'4. g'8~ g'2 | r2 r4 c'4 |
+	d'4 e'4 f'4 g'4 | gis'2 b'4 b'4~ | b'4 b'4~ b'8 ais'8 b'4 | a'4 r8 b8~ b8 b8 r4 | r2 r4 g'4 |
+
+	b'4. a'8~ a'4 e''4 | es''2 d''4 c''4~ | c''2. r4 |
+}
+{% endif %}

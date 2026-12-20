@@ -1,0 +1,98 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Mambo a la Savoy"
+style = "Jazz"
+composer = "Walter Fuller"
+poet = "Walter Fuller, Frank Grillo"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "50382817-a766-4ebf-ae09-a68297751c49"
+location = "Hal_Leonard_Real_Jazz_Book:232"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 230, printed page 232.
+	- form as printed: one 32-bar chorus (A 8 bars, A 8 bars, bridge 8 bars, A 8 bars), no repeats. The English and Spanish lyrics are not transcribed.
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: 22 and 23 (the flat F in the descending Gb-Fb-Eb figure is read as F flat), 3 (the pair of eighths before the last eighth), and the exact beat of the F#m7 and B7 changes in bars 3-4, 11-12 and 27-28.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	des1 | ees1:m7 | f2.:m7 s8 fis8:m7 | \myEndLine
+	s2 b2:7 | f2:m7 e2:m7 | ees2:m7 aes2:7 | \myEndLine
+	des1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	s1 | ees1:m7 | \myEndLine
+	f2.:m7 s8 fis8:m7 | s2 b2:7 | f2:m7 e2:m7 | \myEndLine
+	ees2:m7 aes2:7 | des1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	aes1:m7 | \myEndLine
+	des1:9 | ges1:maj7 | s1 | \myEndLine
+	ges1:m7 | b1:7 | e1:maj7 | \myEndLine
+	ees2:m7 aes2:9 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	des1:maj7 | ees1:m7 | \myEndLine
+	f2.:m7 s8 fis8:m7 | s2 b2:7 | f2:m7 e2:m7 | \myEndLine
+	ees2:m7 aes2:7 | des1 | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately" 2 = 100
+	\time 2/2
+	\key des \major
+
+	r8 f'4 aes'8 f'8 des'4 es'8~ | es'4 f'8 ges'8~ ges'8 aes'4 bes'8 | aes'8 f'4 es'8~ es'8 des'8 des'8 b'8~ |
+	b'4 a'8 b'8~ b'8 a'4. | r8 aes'8 aes'4 a'8 b'8 r4 | \tuplet 3/2 { r4 ges'4 es'4 } des'8 aes'4 f'8~ |
+	f'1~ | f'1 |
+
+	r8 f'4 aes'8 f'8 des'4 es'8~ | es'4 f'8 ges'8~ ges'8 aes'4 bes'8 |
+	aes'8 f'4 es'8~ es'8 des'4 b'8~ | b'4 a'8 b'8~ b'8 a'4. | r8 aes'4 aes'8 a'8 b'8 r4 |
+	r8 ges'4 es'8 des'8 c'8 f'8 des'8~ | des'1~ | des'1 |
+
+	r8 bes'4 aes'8 bes'4 aes'8 bes'8~ |
+	bes'8 aes'8 ges'8 f'8~ f'2 | r8 aes'4 ges'8 f'8 es'4 aes'8~ | aes'4 ges'4 f'8 es'4. |
+	r8 aes'4 ges'8 aes'4 ges'8 aes'8~ | aes'4 ges'4 fes'8 es'4. | r8 ges'4 fes'8 ges'4 fes'8 aes'8~ |
+	aes'8 aes'8 aes'4 g'4 r4 |
+
+	r8 f'4 aes'8 f'8 des'4 es'8~ | es'4 f'8 ges'8~ ges'8 aes'4 bes'8 |
+	aes'8 f'4 es'8~ es'8 des'4 b'8~ | b'4 a'8 b'8~ b'8 a'4. | r8 aes'8 aes'4 a'8 b'8 r8 f'8 |
+	ges'4 es'4 des'8 c'8 f'8 des'8~ | des'1~ | des'4 r4 r2 |
+}
+{% endif %}

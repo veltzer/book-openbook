@@ -1,0 +1,84 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Aunt Hagar's Blues"
+style = "Jazz"
+composer = "W.C. Handy"
+poet = "J. Tim Brymn"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cdb8bf77-d85d-425d-8df0-fdbd2346fbbd"
+location = "Hal_Leonard_Real_Jazz_Book:35"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 33, printed page 35.
+	- form as printed: 38 bars in one run (three sections of 12, 12 and 14 bars), no repeats.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain: the pitch of the whole note in bar 4 (read as B flat), the accidentals on the many chromatic eighths, and the exact beat of the chord changes in bar 22.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:7 | f1:7 | f1:7 | f1:7 | \myEndLine
+	bes1:7 | c1:7 | f1:7 | f1:7 | bes1:7 | \myEndLine
+	c1:7 | f1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:7 | f1:7 | bes1:7 | bes1:7 | \myEndLine
+	f2:7 a2:7 | d1:7 | g1:7 | c1:7 | \myEndLine
+	f1:7 | g4:7 c4:7 f2:7 | f1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f4:7 des2:7 c4:7 | f1:7 | f1:7 | des1:7 | \myEndLine
+	c1:7 | c1:7 | f1:7 | des1:7 | \myEndLine
+	c1:7 | c1:7 | f1:7 | f2:7 c2:7 | f4:7 des2:7 c4:7 | f2:7 c2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately"
+	\time 4/4
+	\key f \major
+
+	r8 f''8 f''8 c''8 des''8 c''4. | r8 f''8 f''8 c''8 des''8 c''4. | r8 f''8 f''8 c''8 des''8 c''4. | bes'1 |
+	r8 cis''8 d''8 f'8 bes'8 d'4. | r8 a'8 bes'8 b'8 c''8 g'8 gis'8 a'8~ | a'1~ | a'4 r4 r2 | r8 cis''8 d''8 f'8 bes'8 d'4. |
+	r8 a'8 bes'8 b'8 c''8 g'8 gis'8 a'8 | f'1~ | f'4 r4 r2 |
+
+	c''2. r4 | ees''8 d''8 c''8 gis'8 a'8 f'8 r4 | r8 f'8 f'8 g'8 aes'8 g'4. | r8 f'8 f'8 g'8 aes'8 g'4. |
+	r8 gis'8 a'8 g'8 a'8 g'8 a'8 g'8 | a'8 c''8 a'8 fis'8~ fis'2 | f'8 f'4 f'8~ f'2 | r8 e'8 d'8 e'8 d'8 e'8 d'8 c'8 |
+	f'4 r4 f'4 r4 | d'8 e'8 d'8 c'8 f'4 c'4 | f'4 a'4 bes'4 b'4 | c''8 a'8 bes'8 b'8 c''8 g'8 gis'8 a'8 |
+
+	f'4 aes'2 g'4 | f'2. f'4 | f''4 f''4 ees''8 c''4. | des''4 aes'4 bes'8 b'4. |
+	c''1~ | c''4 r4 r4 c''8 c''8 | f''4 f''4 ees''8 c''4 c''8 | des''4 aes'4 bes'4 b'4 |
+	c''4 c''2 aes'4 | g'2. a'8 g'8 | f'4 a'4 bes'4 b'4 | c''4 g'8 gis'8 a'8 c''8 a'8 g'8 | f'4 aes'2 g'4 | f'2 r2 |
+}
+{% endif %}

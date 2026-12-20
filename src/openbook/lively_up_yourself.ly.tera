@@ -1,0 +1,120 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Lively Up Yourself"
+style = "Jazz"
+composer = "Bob Marley"
+poet = "Bob Marley"
+piece = "Bright Reggae Shuffle"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a8083935-31f2-49aa-a1fd-3796a21aa834"
+location = "Hal_Leonard_Real_Jazz_Book:200"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF pages 198-199, printed pages 200-201.
+	- form as printed: A (one pickup and 16 bars), B (segno at the first bar, 16 bars, "To Coda" at the end of the last bar), C (32 bars), then "D.S. al Coda" (back to B, play to "To Coda", jump to the coda) and a Coda (18 bars, then a repeated 2-bar vamp "Repeat ad lib." and 2 more bars). The segno and coda signs are not encoded; the playing order is written out as printed.
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: the exact rhythm of coda bar 3 (G7 to D7: "your woman in the morning time, y'all").
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	d1:7 | g1:7 | d1:7 | g1:7 | d1:7 | \myEndLine
+	g1:7 | d1:7 | g1:7 | d1:7 | g1:7 | d1:7 | \myEndLine
+	g1:7 | d1:7 | g1:7 | d1:7 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:7 | g1:7 | d1:7 | g1:7 | d1:7 | \myEndLine
+	g1:7 | d1:7 | g1:7 | d1:7 | g1:7 | d1:7 | \myEndLine
+	g1:7 | d1:7 | g1:7 | d1:7 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d1:7 | g1:7 | d1:7 | g1:7 | d1:7 | \myEndLine
+	g1:7 | d1:7 | g1:7 | d1:7 | g1:7 | \myEndLine
+	d1:7 | g1:7 | d1:7 | g1:7 | \myEndLine
+	d1:7 | g1:7 | d1:7 | g1:7 | d1:7 | g1:7 | \myEndLine
+	d1:7 | g1:7 | d1:7 | g1:7 | d1:7 | g1:7 | \myEndLine
+	g1:7 | d1:7 | g1:7 | d1:7 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	d1:7 | g1:7 | d1:7 | g1:7 | \myEndLine
+	d1:7 | g1:7 | d1:7 | g1:7 | \myEndLine
+	d1:7 | g1:7 | d1:7 | g1:7 | d1:7 | g1:7 | \myEndLine
+	d1:7 | g1:7 | d1:7 | g1:7 | \myEndLine
+	\repeat volta 2 {
+		d1:7 | g1:7 |
+	}
+	d1:7 | g1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright Reggae Shuffle" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 8 d''8 |
+
+	fis''4 fis''8 fis''8~ fis''8 fis''4 g''8~ | g''4. d''8 \tuplet 3/2 { e''4 e''4 d''4 } | fis''2 r2 | r1 |
+	fis''4 fis''8 fis''8~ fis''8 fis''4 g''8~ |
+	g''2 d''8 d''8 e''8 d''8 | fis''8 fis''8 d''4 r2 | r1 | fis''4 fis''8 fis''8~ fis''8 fis''4 g''8~ |
+	g''4 r8 d''8 e''4 d''8 fis''8~ | fis''2 r2 |
+	r1 | fis''4 fis''8 fis''8~ fis''8 fis''4 g''8~ | g''4 r8 a'8 d''8 d''4 d''8~ | d''2 r4 r8 a''8 |
+	a''8 a''8 g''8 g''8 fis''4 r8 a'8 |
+
+	d''4 d''8 a'8 d''4 fis''4 | r2 r4 d''8 d''8 | fis''8 d''8 fis''8 fis''8 d''2 | r2 r4 r8 a'8 | d''4 d''8 a'8 d''4 fis''4 |
+	r2 r4 g''8 g''8 | \tuplet 3/2 { g''4 g''4 fis''4 } a''8 g''8 r4 | r2 r4 r8 a'8 | d''4 d''8 a'8 d''4 fis''4 | r2 r4 r8 g''8~ | g''8 fis''4. r2 |
+	r2 r4 r8 a'8 | d''4 d''8 a'8 d''4 fis''4 | r4 a''8 g''8 fis''4 d''8 d''8~ | d''2 r2 | r2 r4 r8 d''8 |
+
+	fis''4 fis''8 fis''8~ fis''8 fis''4 g''8~ |
+	g''2 r4 r8 d''8 | cis''8 d''4 d''8 cis''8 d''4 d''8 | cis''8 d''4 d''8 cis''8 d''4. | fis''4 fis''8 fis''8~ fis''8 fis''4 g''8~ | g''2 r4 fis''8 g''8 |
+	a''2 r4 fis''8 g''8 | a''2 r2 | fis''4 fis''8 fis''8~ fis''8 fis''4 g''8~ | g''4. d''8 fis''8 fis''8 fis''8 fis''8 | fis''4. a''8~ a''8 g''8 g''8 g''8 |
+	g''8 g''8 \tuplet 3/2 { a''8 g''8 fis''8 } a''2 | fis''4 fis''8 fis''8~ fis''8 fis''4 g''8~ | g''4. b'8 d''4 d''8 d''8 | cis''4 d''8 d''8 cis''4 d''8 d''8 |
+	cis''4 d''8 d''8 cis''8 d''4. | r8 a''8 g''8 fis''8 r2 | r4 r8 e''8 e''8 d''4 fis''8~ | fis''2 r2 | r1 | \tuplet 3/2 { r4 g''4 fis''4 } \tuplet 3/2 { g''4 g''4 fis''4 } |
+	g''8 g''4. r4 g''8 fis''8 | g''8 g''4. r4 r8 g''8~ | g''8 g''4. g''8 g''8 g''8 g''8 | a''4 d''4 r2 | r4 r8 d''8 e''4 e''8 d''8 | fis''2 r2 |
+	r1 | fis''4 fis''8 fis''8~ fis''8 fis''4 g''8~ | g''4. b'8 d''8 d''8 e''8 d''8 | fis''8 fis''8 d''4 r2 | r2 r8 g''8 g''8 f''8 |
+
+	fis''4 fis''8 fis''8~ fis''8 fis''4 g''8~ | g''4 g''8 g''8 g''8 fis''8 g''8 fis''8 | g''8 a''4 d''8~ d''2 | r1 |
+	a''8 a''8 g''8 fis''8 g''8 fis''8 g''8 fis''8 | a''8 a''8 g''8 fis''8 g''8 fis''8 g''8 fis''8 | r8 g''8 fis''4~ fis''8 g''4 fis''8~ | fis''8 g''4 a''8~ a''2 |
+	r8 d''8 d''4 d''8 d''4. | r4 r8 a'8 b'8 d''8 d''8 fis''8~ | fis''8 fis''8 fis''8 d''8~ d''2 | r1 | r8 a'8 d''4 d''2 | r4 r8 a'8 b'8 d''8 d''8 fis''8~ |
+	fis''8 fis''8 fis''8 d''8~ d''2 | r1 | fis''4 fis''8 fis''8~ fis''8 fis''4 g''8~ | g''2 r2 |
+	\repeat volta 2 {
+		r1 | r1 |
+	}
+	r1 | r1 |
+}
+{% endif %}

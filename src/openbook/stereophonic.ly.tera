@@ -1,0 +1,114 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Stereophonic"
+style = "Jazz"
+composer = "Ernest B. Wilkins"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "14ab809b-f82f-435d-b260-4fb855e1fe65"
+location = "Hal_Leonard_Real_Jazz_Book:331"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF pages 331, printed pages 331.
+	- form as printed: A (7 bars, repeated, 1st ending 1 bar, 2nd ending leads on) - B (8 bars) - A' (return of A, 8 bars); a pickup bar leads in.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the sequence of the chord symbols Db9b5, Bbm9 Eb9, AbM9 Ab6 and the Fm#7 / Fm7, Cm#7 / Cm7 pairs: beat placement estimated from the positions over the staff.
+	- the tie from the last eighth of the 1st ending back into the pickup note is not written (LilyPond cannot tie across the repeat bar).
+	- bars 12 (Cm#7 Cm7): descending arpeggio pitches b g eb bb read from the scan; zoom check recommended.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+		c2.:m des4:9.5- | des1:9.5- | c2.:m bes4:m9 | ees1:9 | \myEndLine
+		aes2:maj9 aes2:6 | d2:m7.5- g2:7 | c1:m | \myEndLine
+	} \alternative {
+		{
+			c1:m | \myEndLineVoltaNotLast
+		}
+		{
+			c1:m | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:m | f2:m7+ f2:m7 | c1:m | c2:m7+ c2:m7 | \myEndLine
+	f1:m | f2:m7+ f2:m7 | d1:m7 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c2.:m des4:9.5- | des1:9.5- | c2.:m bes4:m9 | ees1:9 | \myEndLine
+	aes2:maj9 aes2:6 | d2:m7.5- g2:7 | c1:m | c1:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately" 2 = 100
+	\time 2/2
+	\key c \minor
+
+	\partial 8 g'8~ |
+	\repeat volta 2 {
+		g'8 g'8 g'4 g'8 g'8 r8 g'8~ |
+		g'1 |
+		r8 g'8 g'4 g'8 g'8 r8 c''8~ |
+		c''2. bes'4 |
+		bes'4. aes'8~ aes'2 |
+		g'4. f'8~ f'8 g'4 f'8 |
+		ees'8 c'8 r8 c'8~ c'2 |
+	} \alternative {
+		{
+			r2 r4 r8 g'8 |
+		}
+		{
+			r8 c'8 c'8 c'8 c'8 c'8 c'8 f'8~ |
+		}
+	}
+	f'4 g'8 f'8 aes'4 g'8 f'8 |
+	e'8 c'8 a8 ees'8 r4 r8 c'8~ |
+	c'4 d'8 c'8 ees'4 d'8 c'8 |
+	b8 g8 ees8 bes8 r4 r8 f'8~ |
+	f'4 g'8 f'8 aes'4 g'8 f'8 |
+	e'8 c'8 a8 ees'8~ ees'4 d'8 c'8 |
+	d'8 g'8 g'8 g'8~ g'2~ |
+	g'2. r8 g'8~ |
+	g'8 g'8 g'4 g'8 g'8 r8 g'8~ |
+	g'1 |
+	r8 g'8 g'4 g'8 g'8 r8 c''8~ |
+	c''2. bes'4 |
+	bes'4. aes'8~ aes'2 |
+	g'4. f'8~ f'8 g'4 f'8 |
+	ees'8 c'8 r8 c'8~ c'2~ |
+	c'1 |
+}
+{% endif %}

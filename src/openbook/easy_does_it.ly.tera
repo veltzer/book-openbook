@@ -1,0 +1,70 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Easy Does It"
+style = "Jazz"
+composer = "Sy Oliver, Jimmy Young"
+poet = "Sy Oliver"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0a24b9bf-ed2d-4810-be25-c2eff1941245"
+location = "Hal_Leonard_Real_Jazz_Book:112"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 110, printed page 112.
+	- form as printed: 24 bars in 7 lines, no repeats.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- chord changes inside bars (bar 8 Bb7, bar 15 G7, bar 16 F7) are placed by their horizontal position over the notes: verify the beat.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes2 g2:m7 | c2:m7 f2:7 | bes2 g2:m7 | \myEndLine
+	c2:m7 f2:7 | bes2 g2:m7 | c4:m7 des4:m7 c4:m6 f4:7.9- | \myEndLine
+	bes2 d4:m des4:dim | c2:m7 bes2:7 | ees2 c2:m7 | f2:m7 bes2:7 | \myEndLine
+	ees2 c2:m7 | f2:m7 bes2:7 | ees2 c2:m7 | \myEndLine
+	c4:m7 des4:m7 c4:m6 f4:7.9- | bes2 g2:7 | ges2:7 f2:7 | bes2 g2:m7 | \myEndLine
+	c2:m7 f2:7 | bes2 g2:m7 | c2:m7 f2:7 | \myEndLine
+	bes2 g2:m7 | c4:m7 des4:m7 c4:m6 f4:7.9- | bes2 f2:7 | bes1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately"
+	\time 4/4
+	\key bes \major
+
+	bes'8. f'16 a'8. c''16 bes'2 | r8. f'16 a'8. c''16 bes'8. f'16 a'8. c''16 | bes'8. f'16 a'8. c''16 bes'2 |
+	r8. f'16 a'8. c''16 bes'8. f'16 a'8. c''16 | bes'8. f'16 a'8. c''16 bes'2~ | bes'4 e''8 ees''8~ ees''4 d''8 bes'8~ |
+	bes'8 f'4. a'4 c''4 | bes'2. bes'4 | ees''8. bes'16 d''8. f''16 ees''2 | r8. bes'16 d''8. f''16 ees''8. bes'16 d''8. f''16 |
+	ees''8. bes'16 d''8. f''16 ees''2 | r8. bes'16 d''8. f''16 ees''8. bes'16 d''8. f''16 | ees''8. bes'16 d''8. f''16 ees''2~ |
+	ees''4 e''8 ees''8~ ees''4 d''8 bes'8~ | bes'8 f'4. g'4 d''4 | des''8 bes'4 c''8~ c''2 | bes'8. f'16 a'8. c''16 bes'2 |
+	r8. f'16 a'8. c''16 bes'8. f'16 a'8. c''16 | bes'8. f'16 a'8. c''16 bes'2 | r8. f'16 a'8. c''16 bes'8. f'16 a'8. c''16 |
+	bes'8. f'16 a'8. c''16 bes'2~ | bes'4 e''8 ees''8~ ees''4 d''8 bes'8~ | bes'8 f'4. a'4 c''4 | bes'2. r4 |
+}
+{% endif %}

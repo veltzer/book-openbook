@@ -1,0 +1,90 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Bass Blues"
+style = "Jazz"
+composer = "John Coltrane"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "21e302f8-298e-49ef-82ea-4733a3b14e55"
+location = "New_Real_2:17"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody (tenor line) and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 29-30, printed pages 17-18.
+	- form as printed: A (12 bars, riff over bass line, no chords on the first bars, drums tacet) - B (12 bars, drums added) - C (12-bar solo section, repeated). After solos play B first, then A.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 1-3, 5-6, 9-12 are printed with no chord (N.C., the bass line carries the harmony) and are left empty; A bar 12 ends with an A7 label on the last eighth, check it.
+	- the tenor sounds an octave lower than written; the melody is given as written.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	r1 | r1 | r1 | aes1:7 | \myEndLine
+	r1 | r1 | aes1:7 | aes1:7 | \myEndLine
+	r1 | r1 | r1 | r2. r8 a8:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	aes1:7 | des1:7 | aes1:7 | aes1:7 | \myEndLine
+	des1:7 | des1:7 | aes1:7 | aes1:7 | \myEndLine
+	des1:7 | des1:7 | aes1:7 | aes2:7 ees2:sus4.7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		aes1:6 | des1:7 | aes1:6 | aes1:7 | \myEndLine
+		des1:7 | des1:7 | aes1:6 | aes2:6 b2:dim7 | \myEndLine
+		bes1:m7 | bes2:m7 ees2:7 | aes1:6 | bes2:m7 ees2:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 166
+	\time 4/4
+	\key ees \major
+	\partial 8 aes'8 |
+
+	ees'8 f'4 aes'8~ aes'8 bes'4 aes'8 | \tuplet 3/2 { ces''8 bes'8 aes'8 } f'8 aes'8~ aes'4. bes'8 | aes'8 ges'8 r4 r2 | r2 r4 r8 aes'8 |
+	d'8 f'4 aes'8~ aes'8 bes'4 aes'8 | \tuplet 3/2 { ces''8 bes'8 aes'8 } f'8 aes'8~ aes'4. bes'8 | aes'8 aes'8 r4 r2 | r2 r4 r8 aes'8 |
+	d'8 f'4 aes'8~ aes'8 bes'4 aes'8 | \tuplet 3/2 { ces''8 bes'8 aes'8 } f'8 aes'8~ aes'4. ees'8 | ges'4. aes'8 r4 r8 ees'8 | ges'4. aes'8 r4 r8 aes'8 |
+
+	ees'8 f'4 aes'8~ aes'8 bes'4 aes'8 | \tuplet 3/2 { ces''8 bes'8 aes'8 } f'8 aes'8~ aes'4. bes'8 | aes'8 ges'8 r4 r2 | r2 r4 r8 aes'8 |
+	d'8 f'4 aes'8~ aes'8 bes'4 aes'8 | \tuplet 3/2 { ces''8 bes'8 aes'8 } f'8 aes'8~ aes'4. bes'8 | aes'8 aes'8 r4 r2 | r2 r4 r8 aes'8 |
+	d'8 f'4 aes'8~ aes'8 bes'4 aes'8 | \tuplet 3/2 { ces''8 bes'8 aes'8 } f'8 aes'8~ aes'4. ees'8 | ges'4. aes'8 r4 r8 ees'8 | ges'4. aes'8 r2 |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+	}
+}
+{% endif %}

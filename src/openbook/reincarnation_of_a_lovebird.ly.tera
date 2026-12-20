@@ -1,0 +1,113 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Reincarnation Of A Lovebird"
+style = "Jazz"
+composer = "Charles Mingus"
+piece = "Medium-Up Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2e1bdb1e-01c5-42a3-90ec-04d046f18d0c"
+location = "New_Real_1:287"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New_Real_1 pages: real_books_archive.gi/newreal1.pdf, PDF pages 302-303, printed pages 287-288.
+	- form as printed: A (16 bars) - B (16 bars) - C (4 bars, half-time ballad) - D (8 bars, original tempo) - E (22 bars), repeated from the start of A, last time molto rit., Fine.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the printed tempo changes (half-time ballad at C, original tempo at D) are not marked in the voice.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		fis1:m | d1:maj7 | gis1:7 | cis1:7.5+ | \myEndLine
+		fis1:m | d1:9.11+ | gis1:7 | cis1:7.5+ | \myEndLine
+		fis1:m | d1:7.9+ | b1:m7 | ees1:13 | \myEndLine
+		gis1:7.9+.5+ | cis1:7.5+ | fis1:m | gis2:m7.5- cis2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	fis1:m | d1:maj7 | gis1:7 | cis1:7 | \myEndLine
+	fis1:m | d1:9.11+ | gis1:7 | cis1:7.5+ | \myEndLine
+	fis1:m | d1:7.9+ | b1:m7 | ees1:maj7 | \myEndLine
+	gis1:7 | cis1:7.9+.5+ | fis1:m | fis1:m | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	fis2:m7 b2:7 | fis2:m7 b2:7 | e2:maj7 a2:9.11+ | e2:maj7 a2:9.11+ | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	a1:m7 | d1:7 | g2:maj7 c2:7 | \myEndLine
+	b2:m7.5- bes2:7 | a1:m7 | d1:7.9- | gis1:7 | cis1:7 | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	fis1:m | d1:maj7 | gis1:7 | cis1:7.5+ | \myEndLine
+	fis1:m | d1:9.11+ | gis1:7 | cis1:7.5+ | \myEndLine
+	fis1:m | d1:7.9+ | b1:m7 | ees1:13 | \myEndLine
+	gis1:7.9+.5+ | cis1:7.5+ | fis1:m | gis2:m7.5- cis2:7 | \myEndLine
+	b1:m7 | ees1:maj7 | gis1:7 | cis1:7.9+.5+ | \myEndLine
+	fis1:m | gis2:m7.5- cis2:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium-Up Swing" 4 = 212
+	\time 4/4
+	\key a \major
+
+	\repeat volta 2 {
+		r4 \tuplet 3/2 { a''8 gis''8 fis''8 } eis''8 cis''8 a'8 b'8 | cis''1 | r8 b8 bis8 e'8 eis'8 b'8 d''8 g''8 | a''2. r8 cis''8 |
+		gis''8 fis''8 d''8 a'8 gis'8 fis'8 d'8 a8 | gis1 | r8 gis8 a8 b8 bis8 d'8 e'8 f'8 | g'8 a'8 e''8 d''8 ~ d''4 cis''4 |
+		gis''4. d''8 ~ d''4 a'4 ~ | a'2 r8 cis'8 \tuplet 3/2 { d'8 fis'8 a'8 } | cis''8 cis''8 r4 r8 cis'8 d'16 fis'16 a'16 cis''16 | c''8 c''8 r4 r8 cis'8 d'16 fis'16 a'16 c''16 |
+		b'8 b'8 r4 r8 cis'8 \tuplet 3/2 { d'8 g'8 b'8 } | a'8 a'8 r4 r4 cis''4 | gis''4 ~ \tuplet 3/2 { gis''8 g''8 fis''8 } eis''8 cis''8 a'8 b'8 | e''4. d''8 ~ d''4 r4 |
+
+		gis''8 dis''8 cis''8 a'8 d''8 a'8 g'8 d'8 | cis''8 gis'8 fis'8 d'8 gis'8 dis'8 cis'8 b8 | a8 e'8 d'8 gis'8 fis'8 b'8 a'8 d''8 | c''8 e''8 d''8 g''8 eis''4 r8 cis''8 |
+		gis''8 fis''8 d''8 a'8 gis'8 fis'8 d'8 a8 | gis1 | r8 gis8 a8 b8 bis8 d'8 e'8 f'8 | g'8 a'8 e''8 d''8 ~ d''4 cis''4 |
+		gis''4. d''8 ~ d''4 a'4 ~ | a'2 r8 cis'8 \tuplet 3/2 { d'8 fis'8 a'8 } | cis''8 cis''8 r4 r8 cis'8 d'16 fis'16 a'16 cis''16 | d''8 d''8 r4 r8 d'8 ees'16 g'16 bes'16 d''16 |
+		dis''8 dis''8 r4 r8 dis'8 fis'16 a'16 bis'16 dis''16 | e''8 e''8 r4 r4 eis''4 | gis''4 ~ \tuplet 3/2 { gis''8 g''8 fis''8 } eis''8 cis''8 a'8 b'8 | cis''1 |
+
+		cis''4 ~ cis''8 \tuplet 3/2 { c''16 b'16 bes'16 } a'4 ~ a'8 \tuplet 3/2 { bes'16 b'16 c''16 } | cis''8 cis''8 cis''8 \tuplet 3/2 { c''16 b'16 bes'16 } a'4 gis'16 a'16 gis'16 a'16 | b'4 ~ \tuplet 6/4 { b'16 bes'16 a'16 g'16 fis'16 e'16 } dis'4 ~ \tuplet 6/4 { dis'16 e'16 fis'16 gis'16 a'16 b'16 } | \tuplet 3/2 { b'8 b'8 b'8 } \tuplet 6/4 { b'16 a'16 g'16 fis'16 f'16 e'16 } dis'2 |
+
+		b'2. a'8 fis'8 ~ | fis'2 g'8 a'4 b'8 | d''8 e''4. d''8 e''8 d''8 e''8 |
+		f''2. e''8 d''8 | c''8 d''4. c''8 d''8 c''8 d''8 | ees''2. d''8 c''8 | a'8 b'4. a'8 b'8 a'8 b'8 | c''1 |
+
+		r4 \tuplet 3/2 { a''8 gis''8 fis''8 } eis''8 cis''8 a'8 b'8 | cis''1 | r8 b8 bis8 e'8 eis'8 b'8 d''8 g''8 | a''2. r8 cis''8 |
+		gis''8 fis''8 d''8 a'8 gis'8 fis'8 d'8 a8 | gis1 | r8 gis8 a8 b8 bis8 d'8 e'8 f'8 | g'8 a'8 e''8 d''8 ~ d''4 cis''4 |
+		gis''4. d''8 ~ d''4 a'4 ~ | a'2 r8 cis'8 \tuplet 3/2 { d'8 fis'8 a'8 } | cis''8 cis''8 r4 r8 cis'8 d'16 fis'16 a'16 cis''16 | c''8 c''8 r4 r8 cis'8 d'16 fis'16 a'16 c''16 |
+		b'8 b'8 r4 r8 cis'8 \tuplet 3/2 { d'8 g'8 b'8 } | a'8 a'8 r4 r4 cis''4 | gis''4 ~ \tuplet 3/2 { gis''8 g''8 fis''8 } eis''8 cis''8 a'8 b'8 | e''4. d''8 ~ d''4 r4 |
+		cis''8 cis''8 r4 r8 cis'8 d'16 fis'16 a'16 cis''16 | d''8 d''8 r4 r8 d'8 ees'16 g'16 bes'16 d''16 | dis''8 dis''8 r4 r8 dis'8 fis'16 a'16 bis'16 dis''16 | e''8 e''8 r4 r4 eis''4 |
+		gis''4 ~ \tuplet 3/2 { gis''8 g''8 fis''8 } eis''8 cis''8 a'8 b'8 | cis''1 |
+	}
+}
+{% endif %}

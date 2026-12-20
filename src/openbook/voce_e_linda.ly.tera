@@ -1,0 +1,117 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Você É Linda"
+style = "Jazz"
+composer = "Caetano Veloso"
+piece = "Samba Canção"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4f932a33-e392-4347-a0cc-ec9807a338f2"
+location = "Latin_Real_Book:537"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned The Latin Real Book pages: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 556-557, printed pages 537-538.
+	- form as printed: Intro (8 bars, synth and strings, written as rests), A (7 bars repeated, 8th bar with 1st/2nd endings), B chorus (4 bars repeated, then 4-bar 1st/2nd endings).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- road map as printed: after the first chorus D.S. for the 2nd verse (repeat A, same for optional solos), then D.C. for the 3rd verse at A (omit the 1st ending of A), vamp and fade on B with both endings; these jumps are not encoded.
+	- the intro and the written-out string and rhythm parts are omitted (the intro bars are rests); the chord symbols of the intro are read from the scan and the exact beats of the slash chords there are a guess.
+	- uncertain bars: the chords of B bar 1 (C#7(#9) D Dma9), and the chords of the 1st ending of B (A7/F and F6/9 placement); in B the 1st ending bars 6 and the matching bar of the 2nd ending use accidentals that are hard to read.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	a2/b b4:m7 fis4:m7 | b4:m/fis fis4:m7 g2:maj9 | cis1:m9.5- | c1:9.11+ | \myEndLine
+	a2/b b4:m7 fis4:m7 | b4:m/fis fis4:m7 g2:maj9 | c1:sus4.13 | c1:13 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		b1:m9.11 | fis1:m9.11 | g1:maj9 | \myEndLine
+		cis2:m9.11 fis2:7.9-.5+ | g1:maj9 | gis2:m9.5- cis2:7.9+.5+ | \myEndLine
+		fis2:m9.11 b2:7.9-.5+ | \myEndLine
+	} \alternative {
+		{ e2:m9.11 a2:sus4.13 | \myEndLineVoltaNotLast }
+		{ e2:m9.11 a2:sus4.13 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		cis4:7.9+ d4 d2:maj9 | fis1:m9.11 | g2:maj9 fis2:m7 | e2:m9 fis2:m7 | \myEndLine
+	} \alternative {
+		{ g2:m9 c2:sus4.13 | c2:13 a2:7/f | f1:6.9 | e2:m9.11 a2:sus4.13 | \myEndLineVoltaNotLast }
+		{ g1:m9 | c2:sus4.13 c2:13 | f1:maj9 | a1:sus4.13 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba Canção" 4 = 94
+	\time 2/2
+	\key d \major
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+
+	\repeat volta 2 {
+		\tuplet 3/2 { a'4 g'4 fis'4 } a'4. fis'8 |
+		\tuplet 3/2 { a'4 b'4 cis''4 } b'4 a'8 fis'8 |
+		r2 \tuplet 3/2 { fis'4 e'4 d'4 } |
+		fis'4 e'8 cis'8 ~ cis'2 |
+		\tuplet 3/2 { b'4 a'4 g'4 } b'4. gis'8 |
+		\tuplet 3/2 { b'4 cis''4 d''4 } cis''8 b'8 gis'4 |
+		\tuplet 3/2 { a'4 b'4 cis''4 } b'8 a'8 fis'4 |
+	} \alternative {
+		{ r8 g'8 a'8 b'8 e'8 fis'8 g'4 | }
+		{ r8 g'8 a'8 b'8 \tuplet 3/2 { cis''4 d''4 e''4 } | }
+	}
+
+	\repeat volta 2 {
+		d''8 e''8 fis''8 e''8 ~ e''8 d''4 d''8 |
+		cis''8 b'8 a'8 cis''8 ~ cis''2 |
+		\tuplet 3/2 { d''4 e''4 fis''4 } e''4 d''8 b'8 ~ |
+		b'2. r4 |
+	} \alternative {
+		{
+			d''8 e''8 f''8 e''8 ~ e''4. d''8 |
+			b'8 bes'8 a'8 cis''8 ~ cis''4 b'4 |
+			b'1 |
+			r1 |
+		}
+		{
+			d''8 e''8 f''8 e''8 ~ e''4. d''8 |
+			b'8 bes'8 a'8 cis''8 ~ cis''4 b'4 |
+			b'1 |
+			r1 |
+		}
+	}
+}
+{% endif %}

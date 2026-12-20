@@ -1,0 +1,85 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Aftermath (Part II)"
+style = "Jazz"
+composer = "Kevin Eubanks"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "fd24abb5-fce9-4660-bc6e-7a49197c2271"
+location = "Hal_Leonard_Real_Jazz_Book:23"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 21, printed page 23.
+	- form as printed: Intro (one N.C. bar of four quarter notes) - A (23 bars, repeated, 1st ending of 4 bars with the N.C. figure leading back, 2nd ending of 4 bars) - D.S. al Coda - Coda (one bar with fermata). The segno and the To Coda sign are not encoded.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain: position of the chord changes inside the two-chord bars.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	r2. | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees2.:7.9+ | aes2.:7.5+ | des2.:7.9+ | c2.:9.11+ | c2.:9.11+ | \myEndLine
+		cis2./eis | cis2.:m/e | b2.:9/dis | b2./dis | b2.:m/d | cis4.:7.9+.13- a4.:sus4 | \myEndLine
+		g2.:maj7.11+ | g2.:maj7.11+ | cis4.:7.9+.13- c4.:9/bes | g2.:maj7.11+ | ees2.:maj7.5- | d2.:maj7.5- | \myEndLine
+		c2.:maj7.5- | r2. | ees2.:7.9+ | aes2.:7.5+ | des2.:7.9+ | \myEndLine
+	} \alternative {
+		{ fis2.:m7 | fis2.:m7 | fis2.:m7 | r2. | \myEndLineVolta }
+		{ fis2.:m7 | fis2.:m7 | fis2.:m7 | fis2.:m7 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	g2.:maj7.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately"
+	\time 3/4
+	\key a \major
+
+	\tuplet 4/3 { gis''4 b''4 e''4 cis''4 } |
+	\repeat volta 2 {
+		fis''2. | e''2. | b'4. a'8~ a'4 | fis''2.~ | fis''2 r4 |
+		cis'''2.~ | cis'''2.~ | cis'''2 b''8 a''8 | b''2. | b''2. | a''4. e''8~ e''4 |
+		fis''2.~ | fis''2. | a''4. e''8~ e''4 | fis''2. | g''2~ g''8 a''8 | fis''2~ fis''8 cis''8 |
+		e''2~ e''8 fis''8 | \tuplet 4/3 { gis''4 a''4 e''4 cis''4 } | fis''2. | e''2. | b'4. a'8~ a'4 |
+	} \alternative {
+		{ e'2.~ | e'2.~ | e'2. | \tuplet 4/3 { gis''4 a''4 e''4 cis''4 } | }
+		{ b'2.~ | b'2.~ | b'2.~ | b'2. | }
+	}
+	b'2.\fermata |
+}
+{% endif %}

@@ -1,0 +1,97 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Visa"
+style = "Jazz"
+composer = "Charlie Parker"
+piece = "Quickly"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "bf4394c9-c201-4ed9-ad25-baf0a6b8d767"
+location = "Hal_Leonard_Real_Jazz_Book:358"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 360, printed page 358.
+	- form as printed: 11-bar strain with an eighth-note pickup tied into the repeat, then 1st and 2nd endings (12 bars).
+	TODO:
+	- proofread every note, rhythm, chord and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 2, 4 (16th-note pair des'' ees''), 5-8 (beamed eighth pitches read semi-automatically), 11; the 1st-ending g'8 is tied back to the repeat start in print but the tie is not encoded; tempo marking as printed (quarter = 200).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+		c1:7 |
+		f1:7 |
+		c1:7 |
+		c1:7.5+ | \myEndLine
+		f1:7 |
+		f1:7 |
+		c1:7 |
+		a1:7 | \myEndLine
+		d1:m |
+		g1 |
+		c1:7 |
+	} \alternative {
+		{
+			g1:7 | \myEndLineVoltaNotLast
+		}
+		{
+			g1:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Quickly" 4 = 200
+	\time 4/4
+	\key c \major
+
+	\partial 8 g'8 ~ |
+	\repeat volta 2 {
+		g'8 f'4 c'8 e'4 g'8 f'8 ~ |
+		f'8 c''4 e'8 g'8 g'8 ges'8 f'8 |
+		e'4 r8 c''8 ~ c''8 g'4 e'8 |
+		aes'8 c''8 e''8 d''8 des''16 ees''16 c''8 ~ c''8 bes'8 |
+		a'4 r8 ees''8 ~ ees''8 d''4 c''8 |
+		d''8 c''8 ees''8 aes'8 ~ aes'4 r8 g'8 ~ |
+		g'8 e''4 g'8 d''8 c''8 g'8 e'8 |
+		bes'8 f''8 ~ f''4 r8 d''4 a'8 |
+		c''8 d''16 c''16 b'8 a'8 c''4 r8 f'8 ~ |
+		f'8 f'4 f'8 ges'4 r8 g'8 |
+		b'8 aes'8 a'8 c''8 r4 r8 b'8 ~ |
+	} \alternative {
+		{
+			b'8 a'4 f'8 aes'4 r8 g'8 |
+		}
+		{
+			b'8 a'4 f'8 aes'4 r4 |
+		}
+	}
+}
+{% endif %}

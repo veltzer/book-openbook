@@ -1,0 +1,74 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Lydia"
+style = "Jazz"
+composer = "Jack DeJohnette"
+piece = "Slowly"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2573ec53-0c70-48b3-a257-c66387720f09"
+location = "Hal_Leonard_Real_Jazz_Book:218"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 216, printed page 218.
+	- form as printed: 14 bars (A 8 bars, B 6 bars) with a repeat sign at the end only (no start sign, so back to the top), then a 2-bar ending (the opening bar, then a Fmaj13 whole note with fermata).
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: 13 (the curve from F sharp to F is taken as a slur and not written), the playing order of the repeat and the 2-bar ending; chord changes printed on the last eighth of a bar are written as anticipations.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		a2.:m9 e4:m7 | f1:maj13 | g2 a4.:7 b8:7 | s1 | ees2.:7 s8 aes8 | \myEndLine
+		s2. s8 ges8:maj7 | s2. s8 e8:maj7 | e1:maj7 | \myEndLine
+		ees4 des2. | aes2. s8 ges8 | s2. s8 e8:maj7 | s1 | \myEndLine
+		des8/aes c4:m/g b8:m/fis s2 | s2 e2:7.9+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	a2.:m9 e4:m7 | f1:maj13 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Slowly" 4 = 60
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		b'8 d''8 c''8 b'8~ b'4 e'4 | f'2. c'8 d'8 | e'8 g'8 fis'8 d'8 a'8 d'8 cis'8 b'8~ | b'2. b'4 | b'4 bes'8 aes'8 g'8 f'8 g'8 aes'8~ |
+		aes'2 aes'8 es'8 g'8 bes'8~ | bes'2 bes'8 es'8 bes'8 b'8~ | b'1 |
+		bes'4 aes'4~ aes'8 es'8 aes'8 bes'8 | c''2 c''8 es'8 c''8 des''8~ | des''2 des''8 es'8 des''8 dis''8~ | dis''1 |
+		aes'8 g'4 fis'8 f'2~ | f'2 g'4 f'4 |
+	}
+	b'8 d''8 c''8 b'8~ b'4 e'4 | f'1\fermata |
+}
+{% endif %}

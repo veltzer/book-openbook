@@ -1,0 +1,106 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "New Orleans Blues"
+style = "Jazz"
+composer = "Ferdinand 'Jelly Roll' Morton"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "57caa396-bb18-42f2-aeb3-79516756b62a"
+location = "Hal_Leonard_Real_Jazz_Book:256"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page(s) 254, printed page(s) 256.
+	- form as printed: four strains: A (12 bars, repeated), B (12 bars, repeated), C (12 bars, repeated), D (14 bars, final).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: whether the last bar of strains A and B starts with d''4 or d''8 r8; chord change beat in the Dbdim bar of strain B.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1 | bes1 | bes1 | bes1:7 | \myEndLine
+		es1 | es1:7 | bes1 | bes1 | \myEndLine
+		f1:7 | f1:7 | f1:7 | f1:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		bes1 | bes1 | bes1 | bes1:7 | \myEndLine
+		es1 | es1:7 | bes1 | bes2 des2:dim | \myEndLine
+		f1:7 | f1:7 | bes1 | f1:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		bes1 | bes1 | bes1 | bes1 | \myEndLine
+		es1 | es1:7 | bes1 | bes1 | \myEndLine
+		f1:7 | f1:7 | bes4 f2.:7 | bes2. f4:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	bes1 | es1:7 | bes1 | bes1:7 | es1 | \myEndLine
+	es1:7 | bes1 | bes1 | f1:7 | \myEndLine
+	f1:7 | bes1 | bes1 | bes1 | bes1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz"
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+		r8. f''16 g''8. cis''16 d''8. f''16 g''4 | r8. f''16 g''8. cis''16 d''8. f''16 g''4 | r8. f''16 g''8. cis''16 d''8. f''16 g''4 | r8 aes''16 aes''16 aes''8 g''16 g''16 g''8 f''16 f''16 f''8 d''8 |
+		r8 bes'8 c''8 bes'8~ bes'8 bes'8 c''4 | r4 des''8 des''8~ des''8 c''8 bes'8 g'8 | r8 bes'4 g'8 bes'8 g'8 f'8 g'8 | d'4 f'8 g'8 d'8 f'8 g'4 |
+		r8 a'8 c''8 a'8 c''8 a'8 g'8 f'8 | r8 aes'8 g'8 f'8~ f'8 cis''8 d''8 bes'8~ | bes'8 r8 r4 r8 f''8 e''8 es''8 | d''8 r8 f''8 f'8~ f'8 f'8 es''4 |
+	}
+
+	\repeat volta 2 {
+		bes'8 aes'8 f'8 d'8 cis'8 d'8 c'8 d'8 | bes'8 aes'8 f'8 d'8 cis'8 d'8 c'8 d'8 | cis'8 d'8 c'8 d'8 c'8 d'8 c'8 d'8 | bes'8 a'8 bes'8 c''8~ c''8 bes'8 c''8 d''8 |
+		r8 bes'8 c''8 bes'8~ bes'8 bes'8 c''4 | r4 des''8 des''8~ des''8 c''8 bes'8 g'8 | r8 bes'4 g'8 bes'8 g'8 f'8 g'8 | d''8. a'16 c''8. bes'16 cis''8. d''16 a''8. g''16 |
+		f''4 e''8. f''16 es''8 c''8 a'8 aes'8 | g'4 r4 \tuplet 3/2 { cis''8 d''8 bes'8 } g'8 bes'8~ | bes'8 r8 r4 r8 f''8 e''8 es''8 | d''8 r8 f''8 f'8~ f'8 f'8 es''4 |
+	}
+
+	\repeat volta 2 {
+		r8 f'8 g'8 d''8~ d''2 | bes'8 bes''8 aes'8 aes''8 f'8 f''8 d'8 d''8 | bes'8 bes''8 aes'8 aes''8 f'8 f''8 d'8 d''8 | bes'8 bes''8 aes'8 aes''8 f'8 f''8 d'8 d''8 |
+		r8 bes'8 c''8 bes'8~ bes'2 | r4 des''8 des''8~ des''8 c''8 bes'8 g'8 | r8 bes'4 g'8 bes'8 g'8 f'8 g'8 | r8 f'8 g'8 d'8 f'8 g'4. |
+		r8 f'8 g'8 gis'8 a'8 c''8 a'8 g''8~ | g''4 r4 cis''8 d''8 bes'8 g'8 | bes'4 f''8 e''8 es''8 f'8 g'8 es''8 | d''4 f''8 f'8~ f'8 f'8 es''4 |
+	}
+
+	g''4 fis''8 g''8 f''8 d''4. | des''4 c''8 d''8 c''8 bes'8 g'4 | g'8 fis'8 g'8 f'8~ f'2 | d''8 r8 cis''8 r8 d''8 r8 c''8 r8 | c''8 b'8 c''8 bes'8~ bes'2 |
+	des''4 c''8 d''8 c''8 bes'8 g'4 | g'8 fis'8 g'8 f'8~ f'2 | r8 f'8 g'8 f'8 bes'8 bes'4 g'8 | a'4 gis'8 a'8 g'8 ges'8 f'4 |
+	a'4 gis'8 a'8 g'8 f'4. | cis''8 c''8 d''4 g''4 r4 | cis''8 d''8 c''8 d''8 g''4 r4 | cis''8 d''8 g''8 ges''8 f''8 c''8 d''4 | bes'8 bes'8 g'4 d''4 r4 |
+}
+{% endif %}

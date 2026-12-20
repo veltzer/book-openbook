@@ -1,0 +1,124 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "E.T.A."
+style = "Jazz"
+composer = "Bob Watson"
+piece = "Jazz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0b6e1496-6bd2-432e-bee9-c1b180147118"
+location = "Jazz_LTD:113"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Jazz LTD page (handwritten): real_books_archive.gi/jazz_ltd.pdf, PDF page 120, printed page 113.
+	- form as printed: 8-bar A (repeated, 1st/2nd endings), 8-bar B, A again (D.S., the written-out "C" part, last bar a rest) and a 7-bar Coda (D.S. al Coda).
+	- tempo is an editorial practice suggestion (no tempo or style printed); the scan carries no key signature.
+	TODO:
+	- proofread every note, rhythm, chord, repeat, coda, and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- uncertain pitches: A bar 6 last eighth and the whole notes of the endings (A4 vs G4), A 1st-ending bar 2 (Eb5), Coda bars 4-7 (high register, Bbmaj7 last quarter, Bb5/G5 notes).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		a2:m7 d2:7 | c2:m7 f2:7 | f1:m7 | bes1:7 | \myEndLine
+		ees1:maj7 | a2:m7 d2:7 | \myEndLine
+	} \alternative {
+		{ g1:maj7 | aes2:m7 des2:7 | \myEndLineVoltaNotLast }
+		{ g1:maj7 | g1:maj7 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	b1:m7 | e1:7 | a1:maj7 | bes2:m7 ees2:7.9+ | \myEndLine
+	a1:m7 | d1:7 | g1:maj7 | aes2:m7 des2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a2:m7 d2:7 | c2:m7 f2:7 | f1:m7 | bes1:7 | \myEndLine
+	ees1:maj7 | a2:m7 d2:7 | g1:maj7 | aes2:m7 des2:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	g1:maj7 | c1:maj7.11+ | f1:maj7 | bes1:maj7.11+ | \myEndLine
+	ees1:maj7 | aes1:maj7 | des1:7.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Jazz" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		d''4 r4 b'4 r4 |
+		bes'4 r4 g'4 r8 ees'8 ~ |
+		ees'2 c'4 ees'4 |
+		g'2 bes'4 d''8 bes'8 ~ |
+		bes'2 g'2 |
+		g'4 r4 b'8 r8 r8 a'8 ~ |
+	} \alternative {
+		{
+			a'1 |
+			r2 ees''2 |
+		}
+		{
+			a'1 ~ |
+			a'1 |
+		}
+	}
+
+	a'2 cis''2 |
+	b'2 a'2 |
+	gis'4 cis'8 e'8 ~ e'2 |
+	f'2 fis'2 |
+	g'2 b'2 |
+	a'2 g'2 |
+	fis'4 fis''8 d''8 ~ d''2 |
+	ees''1 |
+
+	d''4 r4 b'4 r4 |
+	bes'4 r4 g'4 r8 ees'8 ~ |
+	ees'2 c'4 ees'4 |
+	g'2 bes'4 d''8 bes'8 ~ |
+	bes'2 g'2 |
+	g'4 r4 b'8 r8 r8 a'8 ~ |
+	a'1 |
+	r1 |
+
+	a'2 fis'4 d'8 a'8 ~ |
+	a'2 fis'4 d'8 g'8 ~ |
+	g'2 e'4 c'8 g'8 ~ |
+	g'2. f''4 |
+	f''2 bes''2 |
+	g''2 ees''4 f''8 g''8 ~ |
+	g''1\fermata |
+}
+{% endif %}

@@ -1,0 +1,87 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I'm a Dreamer Aren't We All"
+style = "Jazz"
+composer = "B.G. DeSylva, Lew Brown, Ray Henderson"
+poet = "B.G. DeSylva, Lew Brown, Ray Henderson"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "bd06cb16-92a7-4d15-9f9c-1a9bbcba9316"
+location = "Hal_Leonard_Real_Jazz_Book:174"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 172, printed page 174.
+	- form as printed: four printed lines (A, B, C of 9 bars each; D of 3 bars plus 1st/2nd endings of 2 bars), the whole tune repeats (end repeat after the 1st ending).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- chord changes are placed on beats 1 and 3 next to the printed symbols.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1 | c1 | b1:7 | b1:7 | bes1:7 | bes1:7 | a2:7 a2:7.9- | a1:7.9- | d1:m7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:m7.5- | c1:6 | c1:maj7 | a2:m7 es2:aug | d1:7 | f1:m6 | g1:7 | c1 | c1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	b1:7 | b1:7 | bes1:7 | bes1:7 | a2:7 a2:7.9- | a1:7.9- | d1:m7 | d1:m7.5- | c2:6 b2:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	e2:7 a2:m7 | d1:9 | g2:7 d4:m7 g4:7 |
+	} \alternative {
+		{ c2 aes2:7 | d2:m g2:7 | \myEndLineVolta }
+		{ c2 f2:7 | c1 | \myEndLine }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately"
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	c''2. b'4 | d''2 c''2 | b'2 fis'4 b'4 ~ | b'1 | bes'2. a'4 | c''2 bes'2 | a'2 e'4 g'4 ~ | g'1 | f'2. e'4 |
+	g'2. f'4 | a'2. g'4 | b'2. a'4 | c''2. b'4 | d''2. a'4 | d''1 ~ | d''1 | c''2. b'4 | d''2 c''2 |
+	b'2 fis'4 b'4 ~ | b'1 | bes'2. a'4 | c''2 bes'2 | a'2 e'4 g'4 ~ | g'1 | f'2. e'4 | g'2. f'4 | a'4 g'4 b'4 a'4 |
+
+	c''4 b'4 d''4 c''4 | e''1 | r4 b'4 a'4 g'4 |
+	} \alternative {
+		{ c''1 ~ | c''4 r4 r2 | }
+		{ c''1 ~ | c''2. r4 | }
+	}
+}
+{% endif %}

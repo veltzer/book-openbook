@@ -1,0 +1,82 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Hucklebuck"
+style = "Jazz"
+composer = "Andy Gibson"
+poet = "Roy Alfred"
+piece = "Slow Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b0e76222-95eb-4b14-8f0e-d93c1a74642d"
+location = "Hal_Leonard_Real_Jazz_Book:152"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book pages: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF pages 150-151, printed pages 152-153.
+	- form as printed: A (12-bar slow blues verse) - B (11-bar chorus repeated, 1st ending with two bars of spoken break, 2nd ending).
+	TODO:
+	- uncertain: one dot after a C in the chorus (line 2) read as plain eighths; chord positions inside the first bars of the verse; the spoken break is written as rests.
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees1:6 | ees2:6 bes2:7 | ees1:6 | ees1:7 | \myEndLine
+	aes1:6 | aes2:6 bes2:7 | ees1:6 | ees1:6 | \myEndLine
+	bes1:7 | bes1:7 | ees1:6 | ees2:6 bes2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		ees1 | ees1 | ees1 | ees1:7 | \myEndLine
+		aes1:7 | aes1:7 | ees1 | ees1 | \myEndLine
+		bes1:7 | aes1:7 | ees1 |
+	} \alternative {
+		{ ees2 bes2:7 | s1 | s1 | \myEndLineVolta }
+		{ ees1 | \myEndLine }
+	}
+	\endPart
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Slow Blues"
+	\time 2/2
+	\key ees \major
+
+	bes'1~ | bes'4 c''4 bes'4 aes'4 | g'2.~ g'8 ees''8~ | ees''4 r4 r2 |
+	c''1~ | c''4 c''4 bes'4 aes'4 | g'2.~ g'8 ees''8~ | ees''4 r4 r2 |
+	d''1~ | d''4 c''4 bes'4 aes'4 | g'2.~ g'8 ees''8~ | ees''4 r4 r2 |
+
+	\repeat volta 2 {
+		bes'8 bes'8 c''8 a'8 bes'4 r4 | bes'8 bes'8 c''8 a'8 bes'4 r4 | bes'8 bes'8 c''8 a'8 bes'8 bes'8 c''8 aes'8 | bes'8 bes'8 c''8 a'8 bes'4 r4 |
+		bes'8 bes'8 c''8 a'8 bes'4 r4 | bes'8 bes'8 c''8 a'8 bes'4 r4 | bes'8 bes'8 c''8 a'8 bes'8 bes'8 c''8 aes'8 | bes'8 bes'8 c''8 a'8 bes'4 r4 |
+		bes'8 bes'8 c''8 a'8 bes'4 r4 | bes'8 bes'8 c''8 a'8 bes'4 r4 | bes'8 bes'8 c''8 a'8 bes'8 bes'8 c''8 aes'8 |
+	} \alternative {
+		{ bes'8 bes'8 c''8 a'8 bes'4 r4 | r1 | r1 | }
+		{ bes'8 bes'8 c''8 a'8 bes'4 r4 | }
+	}
+}
+{% endif %}

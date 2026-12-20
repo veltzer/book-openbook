@@ -1,0 +1,83 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Searching, Finding"
+style = "Jazz"
+composer = "John Patitucci"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cada932d-7dc7-480c-8784-26fd126c571c"
+location = "Hal_Leonard_Real_Jazz_Book:300"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF pages 298, printed pages 300.
+	- form as printed: one 16-bar chorus ending with a 7-bar rest, repeated (closing repeat sign).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 3-4, 11-12 and 15: exact beat placement of the chord symbols B7, Abm7#5, FM7, Ab/Bb and A/B is estimated from their position over the staff.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		e1:m | cis1:m7 | fis2:7 b2:7 | aes2:m7.5+ f2:maj7 | \myEndLine
+		e1:m | cis1:m7 | c2:7 bes2:7 | fis1:m | \myEndLine
+		f1 | cis1:m7 | f2 aes2/bes | a1/b | \myEndLine
+		e1:m | cis1:m7 | fis2:7 b2:7 | e1:m11 | \myEndLine
+		s1 | s1 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately" 4 = 100
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		b'4 b'8 cis''8 a'8 e'8 b8 fis'8~ |
+		fis'2. \tuplet 3/2 { e''8 b'8 a'8~ } |
+		a'4 \tuplet 3/2 { d''8 a'8 g'8~ } g'4 \tuplet 3/2 { b'8 e'8 fis'8~ } |
+		fis'8 gis'8 e'8 b8 d'8 g'8 d'8 e'8~ |
+		e'2 \tuplet 3/2 { r8 e''8 e'8 } \tuplet 3/2 { a'8 e''8 b'8~ } |
+		b'1 |
+		\tuplet 3/2 { a'4 d''4 fis''4 } e''4 d''8 b'8~ |
+		b'2. \tuplet 3/2 { e''8 e'8 a'8~ } |
+		a'2. g'8 e'8~ |
+		e'2. e'4 |
+		a'2 g'4. e'8~ |
+		e'1 |
+		b'4 b'8 cis''8 a'8 e'8 b8 fis'8~ |
+		fis'2. \tuplet 3/2 { e''8 b'8 a'8~ } |
+		a'4 \tuplet 3/2 { d''8 a'8 g'8~ } g'4 \tuplet 3/2 { g'8 d'8 e'8~ } |
+		e'1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 |
+	}
+}
+{% endif %}

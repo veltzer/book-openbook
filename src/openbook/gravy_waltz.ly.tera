@@ -1,0 +1,74 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Gravy Waltz"
+style = "Jazz"
+composer = "Ray Brown"
+poet = "Steve Allen"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9e4b84ba-6470-43e8-ba8b-e37434f98181"
+location = "Hal_Leonard_Real_Jazz_Book:140"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 138, printed page 140.
+	- form as printed: 32 bars in two 16-bar halves, no repeats.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 20 (C7): the scan prints a half note after e' and b-flat, which makes the bar 4 beats long; it is transcribed as a quarter note so the bar fits 3/4. Check.
+	- bar 9 carries no chord symbol in the scan; C is assumed.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2. | f2. | c2/g e4:7/gis | a2.:m | fis2:m7.5- f4:m6 | \myEndLine
+	e4:m7.5- a2:7 | d2:7 g4:7 | c2. | c2. | f2. | \myEndLine
+	c2/g e4:7/gis | a2.:m | fis2:m7.5- f4:m6 | e4:m7.5- a2:7 | d2:7 g4:7 | c2. | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f2.:7 | c2. | f2.:7 | c2.:7 | f2.:7 | \myEndLine
+	c2 a4:m | d4 c4/e d4/fis | g4 f4/a g4:7/b | c2. | f2. | \myEndLine
+	c2 e4:7 | a2.:m | fis2:m7.5- f4:m | e4:m7.5- a2:7 | d2:7 g4:7 | c2. | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately"
+	\time 3/4
+	\key c \major
+
+	e'8 g'8 a'8 g'8 a'8 g'8 | f'4 a'4 c''4 | e''4. c''8 d''4 | c''2. | r4 e''8 c''8 d''8 c''8 |
+	\tuplet 3/2 { bes'8 c''8 bes'8 } g'8 a'8 g'8 f'8 | e'4. c'8 d'4 | c'2. | e'8 g'8 a'8 g'8 a'8 g'8 | f'4 a'4 c''4 |
+	e''4. c''8 d''4 | c''2. | r4 e''8 c''8 d''8 c''8 | \tuplet 3/2 { bes'8 c''8 bes'8 } g'8 a'8 g'8 f'8 | e'4. c'8 d'4 | c'2 c'8 ees'8 |
+
+	ges'16 f'16 ees'16 c'16 e'4 f'4 | e'8 g'8 c''8 d''8 c''4 | ges'16 f'16 ees'16 c'16 e'4 f'4 | e'8 bes8~ bes4 c'8 ees'8 | ges'16 f'16 ees'16 c'16 e'4 f'4 |
+	e'8 g'8 c''8 b'8 c''4 | fis'4 g'4 a'4 | b'4 c''4 d''4 | e'8 g'8 a'8 g'8 a'8 g'8 | f'4 a'4 c''4 |
+	e''4. c''8 d''4 | c''2. | r4 e''8 c''8 d''8 c''8 | \tuplet 3/2 { bes'8 c''8 bes'8 } g'8 a'8 g'8 f'8 | e'4 c'4 d'4 | c'2 r4 |
+}
+{% endif %}

@@ -1,0 +1,173 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Wholey Earth"
+style = "Jazz"
+composer = "Abbey Lincoln"
+poet = "Abbey Lincoln"
+piece = "Moderately fast"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9bd53d2c-6422-455c-94c5-d136345e15ca"
+location = "Hal_Leonard_Real_Jazz_Book:368"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 370, printed page 368.
+	- form as printed: A: 18 bars with a 3-beat pickup, repeat, 1st ending (r4 + the pickup phrase) and 2nd ending (rest); B: repeated 25-bar section; final fermata bar.
+	TODO:
+	- proofread every note, rhythm, chord and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- hollow-note pitches in bars 8 and 15 of A and bar 15 of B; the tie from a''2 to a''8 in the 1st ending; bars with no printed chord are spacers; the printed note equivalence (eighth-note triplet swing) is not encoded and the tempo of 160 is an editorial suggestion.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2. s2. |
+	\repeat volta 2 {
+		f1:maj7 |
+		s1 |
+		bes1:6/f |
+		f1:maj7 |
+		g2:m7 c2:7 | \myEndLine
+		f2:6 d2:m7 |
+		g1:7 |
+		c1:7 |
+		f1:maj7 |
+		s1 | \myEndLine
+		s1 |
+		s1 |
+		g2:m7 c2:7 |
+		f2:6 d2:m7 |
+		g2:m7 c2:7 | \myEndLine
+		f1:maj7 |
+		bes1:6/f |
+		f1:maj7 |
+	} \alternative {
+		{
+			bes4:6/f c2.:9 | \myEndLineVoltaNotLast
+		}
+		{
+			bes1:6/f | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f1:maj7 |
+		s1 | \myEndLine
+		s1 |
+		s1 |
+		s1 |
+		s1 |
+		g1:7 |
+		c1:7 | \myEndLine
+		f1:maj7 |
+		s1 |
+		s1 |
+		s1 |
+		g2:m7 c2:7 |
+		f2:6 d2:m7 |
+		g2:m7 c2:7 | \myEndLine
+		f1:maj7 |
+		g1:m7 |
+		a1:m7 |
+		bes1:maj7 |
+		s1 |
+		g2:m7 c2:7 |
+		f1:maj7 |
+		bes1:6/f |
+		f1:maj7 |
+		bes1:6/f | \myEndLine
+	}
+	f1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately fast" 4 = 160
+	\time 4/4
+	\key f \major
+
+	\partial 2. a''2 ~ a''8 g''8 |
+	\repeat volta 2 {
+		f''4 d''4 c''4 bes'4 |
+		a'4 g'4 f'2 |
+		c''4 c''4 d''4 d''4 |
+		c''2. a''4 |
+		bes''4 bes''4 g''4 g''4 |
+		a''4 a''8 f''8 ~ f''2 |
+		g''4 f''4 e''4 d''4 |
+		c''2 a''4. g''8 |
+		f''4 d''4 c''4 bes'4 |
+		\tuplet 3/2 { a'4 g'4 f'4 } r8 f''4 d''8 |
+		c''4 bes'4 a'4 bes'8 c''8 ~ |
+		c''2. a''4 |
+		bes''4 bes''4 g''4 g''8 a''8 ~ |
+		a''8 a''4. r8 f''4 f''8 |
+		g''2 e''2 |
+		f''1 ~ |
+		f''1 |
+		r1 |
+	} \alternative {
+		{
+			r4 a''2 ~ a''8 g''8 |
+		}
+		{
+			r1 |
+		}
+	}
+
+	\repeat volta 2 {
+		a'4 g'4 a'4 g'8 a'8 ~ |
+		a'8 g'4. a'4 g'4 |
+		a'4 g'4 a'4 c''8 f''8 ~ |
+		f''4 r4 a'4 g'4 |
+		a'4 g'4 a'4 g'4 |
+		a'8 c''4. f''4 f''4 |
+		g''4 g''4 e''8 e''4 c''8 ~ |
+		c''2 a''4 g''4 |
+		f''4 d''4 c''4 bes'4 |
+		a'8 g'4 f'8 r8 f''4 d''8 |
+		c''4 bes'4 a'8 bes'4 c''8 ~ |
+		c''2 r8 a''4 a''8 |
+		bes''4 bes''4 g''4 g''4 |
+		a''4 a''4 f''4 f''4 |
+		g''4 g''4 e''4 c''4 |
+		a'2. f'4 |
+		bes'2. g'4 |
+		c''2. g'4 |
+		d''1 ~ |
+		d''2 bes''4 r8 bes''8 |
+		a''4 a''4 g''4 g''4 |
+		f''1 ~ |
+		f''1 |
+		r1 |
+		r1 |
+	}
+	r1\fermata |
+}
+{% endif %}

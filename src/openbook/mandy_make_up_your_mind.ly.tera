@@ -1,0 +1,92 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Mandy Make Up Your Mind"
+style = "Jazz"
+composer = "Grant Clarke, Roy Turk, George Meyer, Arthur Johnston"
+poet = "Grant Clarke, Roy Turk, George Meyer, Arthur Johnston"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "da833902-febf-4713-9261-de4950cc620d"
+location = "Hal_Leonard_Real_Jazz_Book:236"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 234, printed page 236.
+	- form as printed: one chorus of 32 bars after a half-note pickup (four eighth notes), no repeats; the lyrics are not transcribed.
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: 14 and 25 (F sharp and F natural are read from the key signature and one natural sign), 29 (the scan prints "Cm#7", written here as C sharp minor 7), and bars 8, 12, 20, 24 and 28 where no chord is printed and the previous chord is carried over.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2 s2 |
+
+	\myMark "A"
+	\startPart
+	g2 c2:7 | g2 c2:7 | g1 | \myEndLine
+	e1:7 | a2:7/e b2:7.9-/dis | a2:7/e b2:7.9-/dis | a2:7/e a2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	s1 | d2:7 d2:dim7 | d2/a d2:7 | d2/a d2:7 | \myEndLine
+	s1 | b2:m7 g2/b | bes1:dim7 | a1:m7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d1:7 | g2 c2:7 | g2 c2:7 | g1 | \myEndLine
+	s1 | a2:7/e b2:7.9-/dis | a2:7/e b2:7.9-/dis | a2:7/e a2:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	s1 | g2:7 c2:7 | f2:7 e2:7 | a1:7 | \myEndLine
+	s1 | a2:7/e cis2:m7 | d1:7 | g2 c2:7 | g1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately" 2 = 100
+	\time 2/2
+	\key g \major
+
+	\partial 2 d'8 e'8 g'8 b'8 |
+
+	d''2 e''2 | d''2 e''2 | d''8 e''8 b'8 d''8~ d''2~ |
+	d''2 e'8 fis'8 g'8 gis'8 | a'2 b'2 | a'2 b'2 | a'8 b'8 e'8 a'8~ a'2~ |
+
+	a'2 e'8 fis'8 g'8 gis'8 | a'2 b'2 | a'2 b'2 | d''8 b'8 d''8 a'8~ a'2~ |
+	a'2 d'8 dis'8 e'8 fis'8 | a'2 g'2 | fis'2 e'2 | g'8 e'8 g'8 e'8~ e'2~ |
+
+	e'2 d'8 e'8 g'8 b'8 | d''2 e''2 | d''2 e''2 | d''8 e''8 b'8 d''8~ d''2~ |
+	d''2 e'8 fis'8 g'8 gis'8 | a'2 b'2 | a'2 b'2 | a'8 b'8 e'8 a'8~ a'2~ |
+
+	a'2 e'8 fis'8 g'8 gis'8 | a'2 f'2 | c''2 b'2 | e''8 b'8 e''8 b'8~ b'2~ |
+	b'4 r4 e'8 fis'8 g'8 gis'8 | a'2 b'2 | d''4 a'2 b'4 | g'1~ | g'2. r4 |
+}
+{% endif %}

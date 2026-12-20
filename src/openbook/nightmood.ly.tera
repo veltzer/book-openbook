@@ -1,0 +1,84 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Nightmood"
+style = "Jazz"
+composer = "Ivan Lins, David Richardson"
+piece = "Med. Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "506aa1b3-2999-4eaf-97af-3cf180cc0b94"
+location = "New_Real_2:263"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 page: real_books_archive.gi/newreal2.pdf, PDF page 275, printed page 263.
+	- form as printed: A (8 bars, repeated for verse 2) - B (8 bars) - C (8 bars, last 2 bars close the tune). Music: Ivan Lins, English lyric: David Richardson (lyrics not transcribed).
+	- the page notes the tune may also be played as a bossa nova.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- uncertain bars: B bars 4 and 6 (first three notes of each bar: read as the Bb and Ab major triads), A bars 7-8 and C bars 7-8 (second note read as G).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:maj7 | b2:m7 e2:7 | a1:m7 | fis2:m7 b2:7 | \myEndLine
+		e1:m7 | a2:9sus4 a2:9.5+ | d2:9sus4 d2:9 | g2:13sus4 g2:9.5+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:9sus4 | c1:9.5+ | f1:m7 | \myEndLine
+	bes2:9sus4 bes2:9.5+ | ees1:m7 | aes2:9sus4 aes2:9.5+ | \myEndLine
+	des1:maj7 | d2:m7.5- g2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c1:maj7 | b2:m7 e2:7 | a1:m7 | fis2:m7 b2:7 | \myEndLine
+	e1:m7 | a2:9sus4 a2:9.5+ | d2:9sus4 d2:9 | g2:13sus4 g2:9.5+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Ballad" 4 = 66
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		e'8 g'8~g'2. | r8 e'8 gis'8 b'8 d''8 d''8 c''8 b'8 | a'8 c''8~c''2. | r8 b8 dis'8 fis'8 c''8 c''8 b'8 a'8 |
+		g'8 b'8~b'2. | r8 a8 cis'8 e'8 b'8 b'8 a'8 g'8 | e'8 g'8~g'2. | e'8 g'8~g'2. |
+	}
+
+	f'8 c''8~c''2. | r8 d'8 e'8 g'8 d''8 d''8 c''8 bes'8 | aes'8 c''8~c''2. |
+	r8 bes8 d'8 f'8 c''8 c''8 bes'8 aes'8 | ges'8 bes'8~bes'2. | r8 aes8 c'8 ees'8 bes'8 bes'8 aes'8 ges'8 |
+	f'8 aes'8~aes'2. | r8 aes'8 aes'8 g'8 bes'8 a'8 g'8 f'8 |
+
+	e'8 g'8~g'2. | r8 e'8 gis'8 b'8 d''8 d''8 c''8 b'8 | a'8 c''8~c''2. | r8 b8 dis'8 fis'8 c''8 c''8 b'8 a'8 |
+	g'8 b'8~b'2. | r8 a8 cis'8 e'8 b'8 b'8 a'8 g'8 | e'8 g'8~g'2 r8 d'8 | e'8 g'8~g'2. |
+}
+{% endif %}

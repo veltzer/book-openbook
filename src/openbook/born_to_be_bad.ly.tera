@@ -1,0 +1,106 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Born to Be Bad"
+style = "Jazz"
+composer = "Joe Sample"
+piece = "Moderately bright"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d054e91c-26f6-474a-89b6-6e28f2ef76b2"
+location = "Hal_Leonard_Real_Jazz_Book:59"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page(s) 57, printed page(s) 59.
+	- form as printed: pickup - A (4 bars, repeated) - 1st ending (12 bars) / 2nd ending (12 bars, bridge) - 8-bar rest vamp with D.S. al Coda (segno at the first bar) - Coda (4-bar vamp, repeat and fade).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: bar 1-2 and 6 rhythm of the sixteenth groups; chord changes that anticipate the beat (Cm7 in the Dm/C bars and in the bar before Dm7 G7#11); the 32nd-note figures in the vamp.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:m7 | g1:7.9+.5+ | c1:m7 | s1 | \myEndLine
+	} \alternative {
+		{
+			f1:m9 | g1:7.9+.5+ | c1:m7 | s1 | \myEndLine
+			f1:m9 | g1:7.9+.5+ | c1:m7 | s1 | \myEndLine
+			f1:m9 | g1:7.9+.5+ | d2:m/c c4:m7 d4:m/c | c1:m7 | \myEndLineVolta
+		}
+		{
+			f1:m9 | g1:7.9+.5+ | d2:m/c c2:m7 | s2 d4:m11 des4:maj7 | \myEndLine
+			aes2:maj7 g2:7.9+.5+ | des2:maj7 d4:m7.5- g4:7.9-.5+ | c2:m7 f4:7.11+ f4:13.9- | bes2:m7 d4:m7 c4:m | \myEndLine
+			des2:maj7 fis4:m7 b4:13 | b2:maj7 ees4:m7 aes4:13 | des2:maj7 des4./ges c8:m7 | d4.:m7 g4.:7.11+ s4 | \myEndLine
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:m11 | s1 | c1:m11 | s1 | \myEndLine
+	f1:m9 | s1 | c1:m11 | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		f1:m11 | s1 | c1:m11 | s1 | \myEndLine
+	}
+	\endPart
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately Bright" 4 = 112
+	\time 4/4
+	\key c \minor
+
+	\partial 4 g'8 bes'8 |
+
+	\repeat volta 2 {
+		ees''8 d''16 c''16 r16 bes'8 g'16~ g'4 g'8 bes'8 | c''8. c''16~ c''8 r16 bes'16~ bes'8. d''16~ d''16 bes'16 g'8 | f'4. aes'16 g'16 r8. g'16 bes'8 c''8 | f'4 f'8. ees'16~ ees'4 g'8 bes'8 |
+	} \alternative {
+		{
+			ees''8 d''16 c''16 r16 bes'8 g'16~ g'4 g'8 bes'8 | c''8. c''16~ c''8 r16 bes'16~ bes'8. d''16 c''16 bes'16 g'8 | f'4~ f'8. g'16~ g'8. g'16 bes'8 c''8 | f'4 f'8. ees'16~ ees'4 g'8 bes'8 |
+			ees''8 d''16 c''16 r16 bes'8 g'16~ g'4 g'8 bes'8 | c''8. c''16~ c''8 r16 bes'16~ bes'8. d''16 c''16 bes'16 g'8 | f'4~ f'8. g'16~ g'8. g'16 bes'8 c''8 | f'4 f'8. ees'16~ ees'4 g'8 bes'8 |
+			ees''8 d''16 c''16 r16 bes'8 g'16~ g'4 g'8 bes'8 | c''8. c''16~ c''8 r16 bes'16~ bes'8. d''16 c''16 bes'16 g'8 | f'4~ f'8. g'16~ g'4 f'4 | f'4~ f'8. ees'16~ ees'4 g'8 bes'8 |
+		}
+		{
+			ees''8 d''16 c''16 r16 bes'8 g'16~ g'4 g'8 bes'8 | c''8. c''16~ c''8 r16 bes'16~ bes'8. d''16 c''16 bes'16 g'8 | f'4~ f'8. g'16~ g'4 f'8. ees'16~ | ees'2 g'4 aes'4 |
+			bes'4 g'8 aes'8 bes'8. f''16~ f''8 ees''8 | aes'4 f'8 g'8 aes'8. ees''16~ ees''8 d''8 | g'4. fis'8 g'8. d''16~ d''8 c''8 | f'4. e'8 f'4 g'4 |
+			aes'2 gis'8. cis''16~ cis''8 g'8 | fis'4. f'8 ges'8. c''16~ c''8 aes'8 | f'4. ees'8 f'8 aes'8 des''8 ees''8 | f''4~ f''8 g''8~ g''2^\markup { To Coda } |
+		}
+	}
+
+	r4 r8. g''32 aes''32 g''8 ees''8 bes'8 c''8 | r1 | r4 r8. g''16 f''16 ees''16 c''8 bes'8 c''8 | r1 |
+	r4 r8. g''32 aes''32 g''8 ees''8 bes'8 c''8 | r1 | r4 r8. g''16 f''16 ees''16 c''8 bes'8 c''8 | r2^\markup { \italic { D.S. al Coda } } r4 g'8 bes'8 |
+
+	\repeat volta 2 {
+		r4 r8. g''32 aes''32 g''8 ees''8 bes'8 c''8 | r1 | r4 r8. g''16 f''16 ees''16 c''8 bes'8 c''8 | r1 |
+	}
+}
+{% endif %}

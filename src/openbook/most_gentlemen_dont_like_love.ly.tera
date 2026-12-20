@@ -1,0 +1,79 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Most Gentlemen Don't Like Love"
+style = "Jazz"
+composer = "Cole Porter"
+poet = "Cole Porter"
+piece = "Moderately slow"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a591cb89-d438-40b9-9353-1e7a2ccf26f3"
+location = "Hal_Leonard_Real_Jazz_Book:248"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 246, printed page 248.
+	- form as printed: one 38-bar chorus played for four verses, with a 2-bar ending for verses 1-3 (repeat back to the top) and a different 2-bar ending (C6) for verse 4; written as a repeat played four times. The additional lyrics are not transcribed.
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: 21 (the last eighth read as a note, a flat or a rest would also fit), 16 (the beat of the E7b9(b13) change), and the placement of the G7#5 change in bars 2 and 26.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 4 {
+		c1:maj7 | g2:11 g2:7.5+ | e1:7 | a1:7 | d1:7 | aes2:13 g2:13 | c2 a2:7.9- | d2:m7 g2:7.9- | \myEndLine
+		c1:maj7 | g2:11 g2:7.5+ | e1:7 | a1:7 | d1:7 | aes2:13 g2:13 | c2 f2:m6 | \myEndLine
+		c4 e2.:7.9-.13- | a1:m7 | s1 | b1:7.5- | e1:7.9- | a1:13 | \myEndLine
+		aes1:13 | g1:7 | s1 | c1:maj7 | g2:11 g2:7.5+ | e1:7 | \myEndLine
+		a1:7 | d1:m7 | g1:7 | d2:m7 g2:7 | a1:m7 | d1:7 | d2:m7.5- g2:7 | \myEndLine
+		e1:m7.5- | a1:7.9- | d1:7 | aes2:13 g2:13 |
+	} \alternative {
+		{ c2 a2:7.9- | d2:m7 g2:7.9- | \myEndLineVoltaNotLast }
+		{ c1:6 | s1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately slow" 2 = 80
+	\time 2/2
+	\key c \major
+
+	\repeat volta 4 {
+		e'2. c'4~ | c'4 d'4 dis'2 | e'4 b'2 a'4~ | a'2. gis'4 | a'4. c''8~ c''4 a'4 | aes'4 f'4 e'4 c'4~ | c'1~ | c'4 r4 r2 |
+		e'2. c'4~ | c'4 d'4 dis'2 | e'4 b'2 a'4~ | a'2. gis'4 | a'4. d''8~ d''8 cis''8 c''4 | aes'4 f'4 e'4 c'4~ | c'2~ c'4 r4 |
+		r4 c''4 c''4 c''4 | c''2. a'4~ | a'4 b'4 c''2 | b'4 c''2 b'4~ | b'2. e'4 | a'4 a'8 e'8 a'8 b'4 a'8 |
+		aes'4 aes'8 ees'8 aes'8 bes'4 r8 | g'4 r4 d''4. b'8 | g'8 fis'8 f'4 d'4 dis'4 | e'2. c'4~ | c'4 d'4 dis'2 | e'4 b'2 a'4~ |
+		a'2. e'4 | f'4 c''2 b'4~ | b'2. fis'4 | g'4 gis'4 a'4 b'4 | d''4 des''8 c''8~ c''4 d''4 | e''2 c''8 a'4 aes'8~ | aes'2 f'8 d'4 g'8~ |
+		g'1~ | g'2 r4 gis'4 | a'4. c''8~ c''4 a'4 | aes'4 f'4 e'4 c'4~ |
+	} \alternative {
+		{ c'1~ | c'2~ c'4 r4 | }
+		{ c'1~ | c'4 r4 r2 | }
+	}
+}
+{% endif %}

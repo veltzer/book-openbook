@@ -1,0 +1,79 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Kogun"
+style = "Jazz"
+composer = "Toshiko Akiyoshi"
+piece = "Deliberately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a677924a-0937-4a7e-8e2e-53ba6f3faa3e"
+location = "Hal_Leonard_Real_Jazz_Book:197"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page(s) 195, printed page(s) 197.
+	- form as printed: pickup and 1 bar intro (no chord), then a repeated section of 8 bars with 1st/2nd endings (the repeat returns to the Em7 bar).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- bar 4: the printed triplet bracket covers a quarter and a half note (quarter-note triplet); read as written.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\partial 2 r2 |
+	r1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		e1:m7 | s1 | s1 | \myEndLine
+		s1 | s1 | s1 | \myEndLine
+		r1 | \myEndLine
+	} \alternative {
+		{ e1:m7 | r1 | r1 | \myEndLineVolta }
+		{ e1:m7 | \myEndLine }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Deliberately"
+	\time 2/2
+	\key e \minor
+
+	\partial 2 e'2 |
+	a'4 r4 d''2 |
+
+	\repeat volta 2 {
+		b'1 | r2 b'2 | fis''2 \tuplet 3/2 { fis''4 fis''2~ } |
+		fis''2 e''2 | d''4 r4 d''16 cis''16 d''8~ d''8 e''8 | e''2 fis''2 | r4 r8 e''16 a''16 fis''16 d''16 e''16 b'16 d''16 a'8.~ |
+	} \alternative {
+		{ a'1 | b'4 r4 e'2 | a'4 r4 d''2 | }
+		{ a'1\fermata | }
+	}
+}
+{% endif %}

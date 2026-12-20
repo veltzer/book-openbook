@@ -1,0 +1,114 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Gettin' Over the Blues"
+style = "Jazz"
+composer = "Portia Nelson, Hal Hackady"
+piece = "Moderately slow"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4cae8546-e230-49c2-8ba1-da9015122009"
+location = "Hal_Leonard_Real_Jazz_Book:134"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book pages: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF pages 132-133, printed pages 134-135.
+	- form as printed: pickup, then a 10-bar section repeated with 1st/2nd endings (2 bars each), followed by the rest of the tune up to the final fermata (the written-out return of the first part is kept as printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the first system of the scan shows no key signature; G major (as on the following systems) is assumed.
+	- bars with a dotted half note followed by two eighths (the dot after the first eighth in "peo-ple") and the pitches of the dotted halves (A and B above the staff middle) should be checked.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+		g2:maj9 e2:m9 | a2:m7 d2:7 | g2:maj9 e2:m9 | a2:m7 d2:7 | \myEndLine
+		g1 | g1:aug | c1 | f1:9 | \myEndLine
+		b2:m7 e2:7.9- | a2:m7 d2:7.5+.9- |
+	} \alternative {
+		{
+			b2:m7 e2:7.9- | a2:m7 d2:7.9- | \myEndLineVolta
+		}
+		{
+			g2:maj7 g2:6 | g2:maj7 g2:6 | \myEndLine
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g2:maj7 c2:9 | f2:maj7 f2:6 | g2:m7 c2:9 | f2:maj7 f2:6 | \myEndLine
+	fis2:m7 b2:9 | e1:m | e2:m a2:9 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a2:m7 d2:7.9- | g2:maj9 e2:m9 | a2:m7 d2:7 | g2:maj9 e2:m9 | a2:m7 d2:7 | \myEndLine
+	g1 | g1:aug | c1 | f1:9 | g1 | g1:aug | c1 | f1:9.11+ | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	b2:m7 e2:7.9- | a2:m7 d2:7.5+.9- | g1 | g1 | \myEndLine
+	a2:m7 d2:7 | g1:maj7 | a2:m7 d2:7 | g1:maj7 | a2:m7 d2:7 | \myEndLine
+	b1:m7 | e1:7.9- | a1:m7 | d2:7 d2:7.5+.9- | \myEndLine
+	g2:maj7 e2:7.9- | a2:m7 d2:7.5+.9- | g1:6 | g1:6 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately slow"
+	\time 4/4
+	\key g \major
+
+	\partial 4 b8 d'8 |
+	\repeat volta 2 {
+		a'4 r8 fis'16 d'16 fis'4 r8 d'16 b16 | d'2. r8 b16 d'16 | a'8 fis'4 d'8 fis'4 r8 d'16 b16 | d'2. r8 b16 d'16 |
+		a'8. g'16 fis'8 a'8~ a'4 r8 g'16 fis'16 | a'8. g'16 fis'8 a'8~ a'4 r8 g'16 a'16 | b'8 g'4 e'8 \tuplet 3/2 { g'4 e'4 g'4 } | c''2 \tuplet 3/2 { d''4 cis''4 c''4 } |
+		d'1 | r8 d'4 e'8 f'8 ees'4 f'8 |
+	} \alternative {
+		{
+			d'1~ | d'2. r8 b16 d'16 |
+		}
+		{
+			d'1~ | d'2. r8 d'16 d'16 |
+		}
+	}
+
+	d'8 e'4 f'8 d'8 e'4 f'8 | \tuplet 3/2 { g'8 f'8 e'8 } d'2 r8 e'16 f'16 | d'4 r8 e'16 f'16 d'4 r8 e'16 f'16 | g'2. r8 g'16 g'16 |
+	fis'8 g'4 a'8 fis'8 g'4 a'8 | \tuplet 3/2 { b'8 a'8 g'8 } fis'2 dis'8 e'8 | g'8 a'4 b'8 b'8 a'8 g'4 |
+
+	e'4 a'4 ees'4 r8 b16 d'16 | a'4 r8 fis'16 d'16 fis'4 r8 d'16 b16 | d'2. r8 b16 d'16 | a'8 fis'4 d'8 fis'4 r8 d'16 b16 | d'2. r8 b16 d'16 |
+	a'8. g'16 fis'8 a'8~ a'4 r8 g'16 fis'16 | a'8. g'16 fis'8 a'8~ a'4 r8 g'16 a'16 | b'4 g'8 e'8 \tuplet 3/2 { g'4 e'4 g'4 } | c''2. b'8 c''8 |
+	\tuplet 3/2 { d''4 c''4 a'4 } g'4 fis'8 g'8 | \tuplet 3/2 { dis''4 b'4 a'4 } g'4 fis'8 g'8 | e''4 r8 d''16 c''16 \tuplet 3/2 { b'4 a'4 g'4 } | b'2 \tuplet 3/2 { d''4 cis''4 c''4 } |
+
+	d'1 | r8 d'4 e'8 f'8 ees'4 f'8 | d'1~ | d'2. d'8 d'8 |
+	d'4 r8 d'16 d'16 d'4 r8 e'16 d'16 | a'2. d'8 d'8 | d'4 r8 d'16 d'16 d'4 r8 e'16 d'16 | b'2. d'8 d'8 | d'4 r8 d'16 d'16 d'4 r8 e'16 d'16 |
+	d''1~ | d''4 r8 d''8 \tuplet 3/2 { d''4 cis''4 c''4 } | d'1 | r8 d'4 e'8 f'8 ees'4 f'8 |
+	d'1 | r8 d'4 e'8 f'8 ees'4 f'8 | d'1~ | d'1\fermata |
+}
+{% endif %}

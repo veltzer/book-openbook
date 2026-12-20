@@ -1,0 +1,105 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Tin Tin Deo"
+style = "Jazz"
+composer = "Walter Gil Fuller, Chano Pozo"
+poet = "Chano Pozo"
+piece = "Afro-Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "07c8302f-2787-4f55-a081-927fee0526cd"
+location = "Latin_Real_Book:505"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Latin_Real_Book pages: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 524-525, printed pages 505-506.
+	- form as printed: A (16 bars, repeated, with 1st/2nd endings; the last 8 bars are the Afro vamp tag), B (8 bars, opt. swing), Afro (8 bars) and the Ending vamp (as rests, with the optional fine).
+	- the printed credit is "Music - Walter 'Gil' Fuller, Lyric - Chano Pozo".
+	TODO:
+	- the 2-bar Intro vamp (bass and piano only, Fmi9(MA7) - C7(#9)) is not transcribed.
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- uncertain bars: A bar 4 (the Gmi7b5 bar), B bars 2-3 (the sixteenth-note figure and the notes after it) and B bar 8; the alternate chords in parentheses at letter A are not transcribed.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2:m6 ees2:m6 | des2:maj9 c2:7.5+.9+ | f2:m6 d2:7.5+.9+ | g2:m7.5- ges2:9.13 | \myEndLine
+		f2:m6 ees2:m6 | des2:maj9 c2:7.5+.9- | f2:m9 bes2:9 | ees2:9 d2:7.9+.5- | \myEndLine
+		c1:7.9+ | c1:7.9+ | f1:m6 | f1:m6 | c1:7.9+ | \myEndLine
+		c1:7.9+ |
+	} \alternative {
+		{ f1:m6 | f1:m6 | \myEndLineVolta }
+		{ f1:m6 | f1:m6 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:m9 | bes2:m9 ees2:13.9-.5- | aes2:maj7 des2:9.11+ | c2:m7 f2:7.9- | \myEndLine
+	bes1:m9 | bes2:m9 ees2:13.9-.5- | aes2:maj9 d2:m7.5- | g2:7.9-.5+ d2:m7.5- | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c1:7.9+ | c1:7.9+ | f1:m6 | f1:m6 | \myEndLine
+	c1:7.9+ | c1:7.9+ | f1:m6 | f1:m6 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		c1:7.9+ | c1:7.9+ | f1:m7+.9 | f1:m7+.9 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Afro-Swing"
+	\time 4/4
+	\key f \minor
+
+	\repeat volta 2 {
+		\tuplet 3/2 { c''4 c''4 bes'4 } \tuplet 3/2 { c''4 c''4 bes'4 } | c''2 r8 bes'8 c''8 bes'8 | \tuplet 3/2 { f'4 f'4 aes'4 } f'2~ | f'2 \tuplet 3/2 { r4 f'4 aes'4 } |
+		\tuplet 3/2 { c''4 c''4 bes'4 } \tuplet 3/2 { c''4 c''4 bes'4 } | c''2 bes'8 c''4 bes'8 | \tuplet 3/2 { f'4 f'4 aes'4 } f'2~ | f'2 \tuplet 3/2 { f'4 aes'4 f'4 } |
+		ees'8 ees'4.~ ees'2 | r2 \tuplet 3/2 { ees'4 c'4 ees'4 } | f'8 f'4.~ f'2 | r2 \tuplet 3/2 { f'4 aes'4 f'4 } | ees'8 ees'4.~ ees'2 |
+		r2 \tuplet 3/2 { ees'4 c'4 ees'4 } |
+	} \alternative {
+		{ f'8 f'4.~ f'2 | r2 \tuplet 3/2 { r4 f'4 aes'4 } | }
+		{ f'8 f'4.~ f'2 | r2 r4 f'4 | }
+	}
+
+	c''4. bes'8 r8 ees''4 d''8 | c''16 d''16 c''16 bes'16 c''4 r8 bes'8 aes'8 g'8~ | g'8 bes'8 aes'8 g'8~ g'8 f'8 g'4 | r2 r4 f'4 |
+	c''4. bes'8 r8 ees''4 d''8 | c''16 d''16 c''16 bes'16 c''4 \tuplet 3/2 { r4 bes'4 aes'4 } | \tuplet 3/2 { g'4 ees'4 f'4 } \tuplet 3/2 { g'4 ees'4 f'4 } | g'4 r4 \tuplet 3/2 { f'4 c'4 f'4 } |
+
+	ees'8 ees'4.~ ees'2 | r2 \tuplet 3/2 { ees'4 c'4 ees'4 } | f'8 f'4.~ f'2 | r2 \tuplet 3/2 { f'4 aes'4 f'4 } |
+	ees'8 ees'4.~ ees'2 | r2 \tuplet 3/2 { ees'4 c'4 ees'4 } | f'8 f'4.~ f'2 | r2 \tuplet 3/2 { r4 f'4 aes'4 } |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+}
+{% endif %}

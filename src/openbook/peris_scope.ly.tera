@@ -1,0 +1,96 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Peri's Scope"
+style = "Jazz"
+composer = "Bill Evans"
+piece = "Med.-Up Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ccb4a8b0-8984-49d2-9518-f1b684b3b7d2"
+location = "New_Real_2:288"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 page: real_books_archive.gi/newreal2.pdf, PDF page 300, printed page 288.
+	- form as printed: A (head, 20 bars then 4 more: Dm7 bar, F6 bar and a 2-bar solo break), B (24-bar solo chords on slashes, repeated), then "After solos, D.C. al Coda": back to the top, play to the coda sign (the F6 bar in the last head line) and finish on the End coda (F6 G13sus, Cma9 with fermata). The coda is written out once as End; the D.C. jump is not encoded.
+	- the page notes that Cma7 and Emi7 are interchangeable throughout.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- uncertain bars: A bar 7 (E7 bar, two-voice piano hits on the page: only the top voice is kept, pitches guessed), A bar 9 (grace note before the dotted quarter omitted), A bar 11 (fourth eighth, in parentheses on the page), the coda and A bar 22 (last note of the bar).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d2:m7 g2:7 | c2:maj7 a2:m7 | d2:m7 g2:7 | c2:maj7 a2:m7 | \myEndLine
+	d2:m7 g2:7 | c1:maj7 | e1:7 | e1:7 | \myEndLine
+	f2:6 g2:7 | e2:m7 a2:m7 | d2:m7 g2:7 | c2:9sus4 c2:9 | \myEndLine
+	f1:maj7 | b1:7 | bes1:7.5+ | a1:7.5+ | \myEndLine
+	d2:m7 g2:7 | e2:m7 a2:m7 | d2:m7 g2:7 | e2:m7.5- a2:7.5+ | \myEndLine
+	d2:m7 d2:m7/e | f2:6 g2:13sus4 | c1:maj9 | c1:maj9 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		d2:m7 g2:7 | e2:m7 a2:7.5+ | d2:m7 g2:7 | c2:maj7 a2:7.5+ | \myEndLine
+		d2:m7 g2:7 | c1:maj7 | e1:7.5+ | e1:7.5+ | \myEndLine
+		f2:maj7 g2:7 | e2:m7 a2:7.5+ | d2:m7 g2:7 | c2:9sus4 c2:9 | \myEndLine
+		f1:maj7 | b1:7.5+ | bes1:13 | a1:7.5+ | \myEndLine
+		d2:m7 g2:7 | e2:m7 a2:7.5+ | d2:m7 g2:7 | e2:m7.5- a2:7.5+ | \myEndLine
+		d1:m7 | g1:7 | c1:maj7 | c2:maj7 a2:7.5+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	f2:6 g2:13sus4 | c1:maj9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med.-Up Swing" 4 = 160
+	\time 4/4
+	\key c \major
+
+	g'2 f'8 e'4 d'8 | g'1 | r8 a8 \tuplet 3/2 { c'8 d'8 c'8 } b8 d'8 a'8 g'8~ | g'1 |
+	r8 a8 \tuplet 3/2 { c'8 d'8 c'8 } b8 d'8 a'8 g'8~ | g'4 \tuplet 3/2 { c'8 d'8 c'8 } b8 c'8 e'8 g'8 | ais'4. e'8~e'2 | e'1 |
+	r8 b'4. \tuplet 3/2 { b'4 c''4 d''4 } | g'1 | f'8 g'8 a'8 g'8 \tuplet 3/2 { b'4 c''4 d''4 } | g'1 |
+	b'4. a'8~a'4 b'4~ | b'8 a'4. b'4. bes'8~ | bes'4 c''4~c''8 bes'4. | cis''4. a'8~a'4 c''8 d''8~ |
+	d''8 a'8 r8 f'8 e'4 d'4 | g'1 | a'8 g'8 a'8 g'8 a'8 g'8 b'8 a'8~ | a'2 r8 gis'8 a'8 c''8~ |
+	c''8 a'4. f'4 d'4 | a4 c'4 e'8 g'8 r8 b'8 | r1 | r1 |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+	}
+
+	a4 c'4 e'8 g'8 r8 b'8~ | b'1\fermata |
+}
+{% endif %}

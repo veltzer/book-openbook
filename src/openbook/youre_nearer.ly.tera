@@ -1,0 +1,122 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "You're Nearer"
+style = "Jazz"
+composer = "Richard Rodgers"
+poet = "Lorenz Hart"
+piece = "Slowly"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9cce6b5e-4ad5-4c85-beec-2e68f98fc6b2"
+location = "Hal_Leonard_Real_Jazz_Book:376"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 378, printed page 376.
+	- form as printed: one 32-bar chorus (A) in Eb major with a quarter-note pickup; no repeats.
+	TODO:
+	- proofread every note, rhythm, chord and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- pickup ces''4 and the hollow ces'' notes in bars 16 and 28 (flat C printed); bars 15-16 tie c''1 to c''2; bar 32 has no chord (spacer); half-bar chord positions inferred from label placement.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	ees1:maj7 |
+	c1:7 |
+	f1:m7 |
+	bes1:7 |
+	ees1:maj7 | \myEndLine
+	c1:7 |
+	f2:m7 f2:m7/ees |
+	d2:m7.5- g2:7 |
+	c1:m7 |
+	f1:7 | \myEndLine
+	d2:m7.5- g2:7 |
+	c1:m7 |
+	c2:m7 f2:7 |
+	bes2:maj7 ees2:maj7 |
+	aes2:maj7 c2:7 | \myEndLine
+	f2:m7 bes2:7.9- |
+	ees1:maj7 |
+	c1:7 |
+	f2:m7 f2:m7/ees |
+	d2:m7.5- g2:7 | \myEndLine
+	c1:m7 |
+	f1:7 |
+	d2:m7.5- g2:7 |
+	d2:m7.5- g2:7 |
+	c1:m7 |
+	f2:7 fis2:dim7 | \myEndLine
+	ees1:maj7 |
+	aes2:m7 des2:7 |
+	g2:m7 c2:7 |
+	f2:m7 bes2:7 |
+	ees1:maj7 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Slowly" 4 = 60
+	\time 4/4
+	\key ees \major
+
+	\partial 4 ces''4 |
+	bes'8 bes'4. ~ bes'2 ~ |
+	bes'4 g'8 aes'8 bes'8 c''4. |
+	r4 f'8 g'8 aes'4 bes'4 ~ |
+	bes'1 |
+	bes'8 bes'4. ~ bes'2 ~ |
+	bes'4 g'8 aes'8 bes'8 c''4. |
+	r4 aes'8 bes'8 c''4 d''4 ~ |
+	d''1 |
+	ees''8 ees''4. ~ ees''2 ~ |
+	ees''4 c''8 d''8 ees''8 f''4. |
+	r4 d''8 ees''8 f''4 g''4 |
+	ees''1 |
+	r4 c''8 d''8 ees''4 f''4 |
+	d''4 bes'8 c''8 d''4 ees''4 |
+	c''1 ~ |
+	c''2 ces''2 |
+	bes'8 bes'4. ~ bes'2 ~ |
+	bes'4 g'8 aes'8 bes'8 c''4. |
+	r4 f'8 g'8 aes'4 bes'4 ~ |
+	bes'2. r4 |
+	ees''8 ees''4. ~ ees''2 ~ |
+	ees''4 c''8 d''8 ees''8 f''4. |
+	r4 d''8 ees''8 f''4 g''4 ~ |
+	g''1 |
+	g''4 g''2. ~ |
+	g''4 f''8 ees''8 d''4 c''4 |
+	ees''2. bes'4 |
+	ces''2. c''4 |
+	bes'8 bes'4. ~ bes'2 ~ |
+	bes'4 aes'8 bes'8 c''4 d''4 |
+	ees''1 ~ |
+	ees''2 r2 |
+}
+{% endif %}

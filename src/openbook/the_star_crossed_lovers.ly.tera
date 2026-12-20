@@ -1,0 +1,84 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Star-Crossed Lovers"
+style = "Jazz"
+composer = "Duke Ellington, Billy Strayhorn"
+piece = "Medium Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7b27d3aa-8526-4462-82f5-d5849cdab9b7"
+location = "New_Real_2:344"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book 2 page: real_books_archive.gi/newreal2.pdf, PDF page 356, printed page 344.
+	- form as printed: 1-beat pickup, A (8 bars), B (8 bars, over a bass pedal), C (6 bars, the last two bars are chord slashes with the turnaround chords in parentheses).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the scan prints no metronome mark: the tempo number (66) is a guess for Medium Ballad.
+	- B section bars 5-8 and C section bars 3-4 are written for two voices; only the top voice is kept.
+	- the turnaround chords in parentheses in the last two bars (Bb7, Eb7, Ab7, G9b5) are written without the parentheses.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: B section bars 5-8 (two-voice writing, accidentals and the split of the chord symbols within the bar).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 g4:9.5- |
+
+	\myMark "A"
+	\startPart
+	ges2:maj7 g2:9.5- | des2:maj7/aes bes2:m7 | ees2:m7 aes2:13 | des2:maj7 g2:7.5- | \myEndLine
+	ges2:maj7 g2:9.5- | des2:maj7/aes bes2:m7 | g2:m7.5- c2:7.9- | f1:m | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees2:m7/aes des2:maj7/aes | ees2:m7/aes des2:maj7/aes | ees2:m7.5- aes2:13 | ees2:m7.5- aes2:13 | \myEndLine
+	des1:sus4.7 | des2:sus4.9 des2:13.9- | ges2:maj7 ges2:7.9+ | d4/fis fis4:m aes2:13 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	des2:maj7 des2:9.5+ | ges2:maj7 ees2:9 | des1:maj7/aes | aes2:sus4.9 e2:3.5.9/gis | \myEndLine
+	des2:maj7 bes2:7 | ees2:7 aes4:7 g4:9.5- | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Ballad" 4 = 66
+	\time 4/4
+	\key des \major
+
+	\partial 4 des'8 ees'8 |
+
+	f'2 \tuplet 3/2 { a'4 f'4 ees'4 } | f'2 \tuplet 3/2 { bes'4 f'4 ees'4 } | f'4 bes'4 aes'4 f'8 ees'8 | f'2. des'8 ees'8 |
+	f'2 \tuplet 3/2 { a'4 f'4 ees'4 } | f'2 \tuplet 3/2 { bes'4 f'4 ees'4 } | f'4 bes'4 des''4 aes'8 e'8 | aes'2. ges'8 aes'8 |
+
+	bes'4 des''8 ees''8 c''4 aes'4 | bes'4 des''8 ees''8 c''4. aes'8 | a'4 des''8 ees''8 c''4 aes'4 | a'4 ees''8 aes'8 ~ aes'2 |
+	r4 des''8 d''8 d''2 | des''8 bes'8 bes'2. | r4 aes'8 a'8 a'2 | aes'8 f'8 f'2 des'8 ees'8 |
+
+	f'2 \tuplet 3/2 { a'4 f'4 ees'4 } | f'2 \tuplet 3/2 { bes'4 f'4 ees'4 } | f'2 aes'2 | aes'2 aes'2 |
+	aes'1 | r1 |
+}
+{% endif %}

@@ -1,0 +1,79 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Happy with the Blues"
+style = "Jazz"
+composer = "Harold Arlen"
+poet = "Peggy Lee"
+piece = "Moderately slow"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a470958d-5740-47ce-a8f2-b4b5c3c95072"
+location = "Hal_Leonard_Real_Jazz_Book:143"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 141, printed page 143.
+	- form as printed: 30 bars repeated, 1st ending 2 bars, 2nd ending 4 bars (cut time).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 12 (G7): the scan prints a dotted half note after the tied eighth, which makes the bar 5 beats long; it is transcribed like bar 10 (half note). Check.
+	- chords inside bars (bars 8, 14, 18, 27) are placed by their horizontal position over the notes: verify the beats.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:7 | f1:7 | c1:7 | f1:7 | c1:7 | f1:7 | \myEndLine
+		c2.:7 a4:13 | a2.:7.5+ d4:7sus4 | d1:7sus4 | d1:7.11+ | g1:11 | g1:7 | c1:maj7 | \myEndLine
+		f2:7 ees2:7 | aes1:9.11+ | g1:7 | c2:maj7 bes2:7 | a2:7.9- d4:m7 des4:7 | \myEndLine
+		c2:maj7 bes2:7 | a2:13.9- a2:7.5+ | d2:11 d2:7.11+ | d2:11 d2:7 | des2:7 aes2:m7 | \myEndLine
+		g1:7.5+ | c1:7 | f1:7 | c4 g2.:7 | a2:13 a2:7.5+ | d1:11 | \myEndLine
+		d2:m7 g2:7.9- |
+	} \alternative {
+		{ c1:7 | g1:7.5+ | \myEndLineVolta }
+		{ c1:7 | g1:7.5+ | f1:7 | c1 | \myEndLine }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately slow"
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+		r4 c''4 g'4 c'4 | g'8 f'8~ f'2 r4 | r4 c''4 g'4 c'4 | g'8 f'8~ f'2 r4 | r4 c''4 g'4 c'4 | g'8 f'8~ f'2 r4 |
+		e'4 f'4 g'4 a'4~ | a'1 | r4 e''4 c''4 a'4 | dis''8 e''8~ e''2 r4 | r4 f'4 a'4 c''4 | dis''8 e''8~ e''2 r4 | r4 c''4 g'4 c'4 |
+		g'4 ges'4 f'4 ees'4 | d'1~ | d'4 r4 r2 | e'4 e'8 f'8 g'4 g'8 a'8 | bes'4 bes'8 a'8 g'4 g'8 f'8 |
+		e'4 e'8 f'8 g'4 g'8 a'8 | bes'1 | r4 gis'8 a'8 ees''4 c''4 | r4 c'8 d'8 b'4 a'4 | r4 ces'8 des'8 bes'4 aes'4 |
+		d'4 g'2. | r4 c''4 g'4 c'4 | g'8 f'8~ f'2 r4 | r4 c'4 dis'4 e'4 | gis'8 a'4 a'8~ a'2 | r4 e''4 c''4 a'4 |
+		f'4 e'4 d'4 aes4 |
+	} \alternative {
+		{ c'1 | r1 | }
+		{ c'1 | r1 | r1 | r1 | }
+	}
+}
+{% endif %}

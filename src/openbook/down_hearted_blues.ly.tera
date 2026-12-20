@@ -1,0 +1,88 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Down Hearted Blues"
+style = "Jazz"
+composer = "Lovie Austin"
+poet = "Alberta Hunter"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "406314ed-d7fa-41ec-b390-a64095933f43"
+location = "Hal_Leonard_Real_Jazz_Book:105"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page(s) 103, printed page(s) 105.
+	- form as printed: A (16 bars, repeated) - B (10 bars, repeated, endings 1-5 of 2 bars and ending 6 of 2 bars); additional choruses (lyrics only) not encoded.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: none known; check bar 13 beaming/rhythm and the chord positions in bars 18 and 22.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees1 | c1:7 | f2:7 bes2:7 | ees1 | \myEndLine
+		s1 | c1:7 | f1:7 | bes1:7 | \myEndLine
+		ees1:7 | aes1 | s1 | g1:7 | \myEndLine
+		f1:7 | bes1 | c2:7 f2:7 | bes2 bes2:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		ees1 | aes2 bes2:7 | ees1 | ees1:7 | \myEndLine
+		aes1 | aes2 bes2:7 | ees1 | s1 | \myEndLine
+		bes1:7 | s1 |
+	} \alternative {
+		{ ees2 aes2 | ees2 bes2:7 | \myEndLineVolta }
+		{ ees2 aes2 | ees4 bes4:7.5+ ees2:6.9 | \myEndLine }
+	}
+	\endPart
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately" 2 = 80
+	\time 2/2
+	\key ees \major
+
+	\repeat volta 2 {
+		ees'4 f'8 fis'8 g'4. bes'8 | c''4. des''8 c''4 g'8 g'8 | g'8 g'4. c''4 g'16 f'8. | ees'2. r4 |
+		r8 ees'8 f'8 fis'8 g'8 bes'4. | c''4 c''8 bes'8 g'2 | r8 g'8 g'8 g'8 g'4 g'8 ges'8 | f'2. r4 |
+		r8 bes'8 bes'8 c''8 bes'4 ees'4 | r8 bes'4 aes'8 bes'8 aes'4 aes'8 | bes'8 aes'4 aes'8 ees'8 f'4 fis'8 | g'2. r8 ees'8 |
+		f'4 a'8 f'8 g'8 f'8 g'8 f'8 | r8 bes'4 bes'8 bes'4 f'8 fis'8 | g'2 a'2 | bes'2. r4 |
+	}
+
+	\repeat volta 2 {
+		bes'4. bes'8 g'8 ees'4. | r8 aes'8 aes'8 a'8 bes'4 g'4 | ees'1 | r1 |
+		bes'4. aes'8 bes'4 aes'4 | r8 aes'8 aes'8 a'8 bes'4. g'8 | ees'1 | r2 r4 bes'4 |
+		bes'4 bes'4 a'8 bes'4. | bes'8 bes'8 \tuplet 3/2 { bes'8 bes'8 bes'8 } bes'8 g'4 ees'8~ |
+	} \alternative {
+		{ ees'1 | r2 r4 bes'8 bes'8 | }
+		{ ees'1~ | ees'2. r4 | }
+	}
+}
+{% endif %}

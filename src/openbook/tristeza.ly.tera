@@ -1,0 +1,101 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Tristeza"
+style = "Jazz"
+composer = "Haroldo Lobo, Niltinho"
+piece = "Med. Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "77e2d4c9-8d51-4470-83c3-06d37ff1867d"
+location = "New_Real_2:386"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book 2 page: real_books_archive.gi/newreal2.pdf, PDF page 398, printed page 386.
+	- form as printed: 2-beat pickup, A (12 bars, repeated, with 1st/2nd endings of 2 bars each), B (16 bars), C (14 bars); the form is AABC, to end vamp and fade on A taking the first ending only.
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: B section bars 4 and 8 (low notes below the staff, ledger lines hard to read).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2 s2 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1:maj7 | g1:6 | g1:m6 | g1:m6 | \myEndLine
+		fis1:13.9- | fis1:7.5+ | b1:sus4.9 | b1:7.9-.5+ | \myEndLine
+		e1:13 | e1:7.5+ | a1:sus4.9 | a1:7 | \myEndLine
+	} \alternative {
+		{ d1:maj7 | d1:7 | \myEndLineVolta }
+		{ d1:maj7 | a1:13 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1 | d1 | d1:aug | b1:m/d | \myEndLine
+	e1:m | c1/e | e1:m6 | e1:m7 | \myEndLine
+	fis1:m7 | fis1:m7 | e1:m7 | a1:7 | \myEndLine
+	d1:maj7 | d1:maj7 | d1:7 | d1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1:maj7 | g1:6 | g1:m6 | g1:m6 | \myEndLine
+	fis1:13.9- | fis1:7.5+ | b1:sus4.9 | b1:7.9-.5+ | \myEndLine
+	e1:13 | e1:7.5+ | a1:sus4.9 | a1:7 | \myEndLine
+	d1:maj7 | d1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba" 2 = 116
+	\time 2/2
+	\key d \major
+
+	\partial 2 fis'4 a'4 |
+
+	\repeat volta 2 {
+		a'1 | g'1 | r8 g'4. a'4 g'4 | d''2 ~ d''8 g'4 g'8 ~ |
+		g'1 | fis'1 | r8 fis'4. g'4 fis'4 | b'2 ~ b'8 g'4 fis'8 ~ |
+		fis'1 | e'1 | r8 a'4. g'4 fis'4 | g'4. b8 ~ b8 cis'4 d'8 ~ |
+	} \alternative {
+		{ d'1 | r2 fis'4 a'4 | }
+		{ d'1 | r2 r4 a8 a8 ~ | }
+	}
+
+	a2 ~ a8 fis'4 fis'8 ~ | fis'1 | r2 e'4 d'4 | cis'4. b8 ~ b8 a4 b8 ~ |
+	b1 | g'1 | r2 g'4 g'4 | fis'4. e'8 ~ e'8 d'4 cis'8 ~ |
+	cis'1 | a'1 | r2 g'4 a'4 | g'4. fis'8 ~ fis'8 e'4 fis'8 ~ |
+	fis'1 | fis'2 r2 | r8 a'4 b'8 ~ b'8 a'4 b'8 ~ | b'8 a'4 d''8 ~ d''8 b'4 a'8 ~ |
+
+	a'8 g'4 g'8 fis'4 a'4 ~ | a'4 g'2. | r4 r8 g'8 a'8 g'4 a'8 ~ | a'8 g'4 d''8 ~ d''8 g'4 fis'8 ~ |
+	fis'1 | fis'2 r2 | r8 fis'4 g'8 ~ g'8 fis'4 g'8 ~ | g'8 fis'4 b'8 ~ b'8 g'4 fis'8 ~ |
+	fis'8 e'4 e'8 ~ e'8 dis'4 fis'8 ~ | fis'4. e'8 ~ e'2 | r8 a'4. g'4 fis'4 | g'4. b8 ~ b8 cis'4 d'8 ~ |
+	d'1 | r2 fis'4 a'4 |
+}
+{% endif %}

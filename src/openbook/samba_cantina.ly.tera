@@ -1,0 +1,88 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Samba Cantina"
+style = "Jazz"
+composer = "Paul Desmond"
+piece = "Medium Bossa Nova"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ff5bc67b-34d4-47d6-8c1f-63481dba620c"
+location = "Hal_Leonard_Real_Jazz_Book:298"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page(s) 296-297, printed page(s) 298.
+	- form as printed: pickup (triplet) and 32 bars, no repeats.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: octave of the low notes near the staff bottom (bars 3, 4, 9-10, 13-14); grace notes in bars 12, 16 and 27
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	g1:m7.5- | c1:7.9+ | f1:m7 | f1:m7 | \myEndLine
+	bes1:m7 | es1:7 | aes1:maj7 | aes1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:m7.5- | c1:7.9+ | f1:m7 | f1:m7 | \myEndLine
+	d1:m7.5- | g1:7 | c1:7 | c1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1:m7.5- | c1:7.9+ | f1:m7 | f1:m7 | \myEndLine
+	bes1:m7 | es1:7 | c1:m7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	bes1:m7 | g2:m7.5- c2:7 | f1:m7 | bes2:7/d bes2:m6/des | \myEndLine
+	c1:7sus4 | c1:7 | f1:m7 | f1:m7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Bossa Nova"
+	\time 4/4
+	\key aes \major
+
+	\partial 2 \tuplet 3/2 { c'4 f'4 aes'4 } |
+	g'8 g'4.~ g'4. f'8 | es'8 es'4.~ es'4. des'8 | c'1 | r2 r8 c'8 f'8 c''8 |
+	bes'8 bes'4.~ bes'4. aes'8 | g'8 g'8~ g'2 des''4 | c''1 | r2 des''8 c''8 bes'8 aes'8 |
+
+	c''4 bes'8 des'8~ des'2~ | des'8 c'8 es'8 e'8 f'8 g'4 aes'8~ | aes'1 | r4 r8 g'8 \acciaccatura b'8 bes'8 aes'8 g'8 f'8 |
+	aes'4 g'8 c'8~ c'4. d'16 c'16 | b4 f'2 g'8 f'8 | e'2. r4 | r4 r8 c'8 f'4 \grace { gis'16 g'16 } a'4 |
+
+	g'4 g'4~ g'4. f'8 | es'4 es'4~ es'4. des'8 | c'1~ | c'4 r4 \tuplet 3/2 { c'4 f'4 c''4 } |
+	bes'4 bes'2 aes'4 | g'4 g'2 des''4 | c''1~ | c''4 r4 r4 r8 c''8 |
+
+	es''8 des''4 c''8~ c''4. bes'8 | des''8 c''4 bes'8~ bes'4. aes'8 | \acciaccatura b'8 c''4 bes'4 aes'4 g'4 | bes'4 aes'4 g'4 f'4 |
+	c'4 f'2 e'8 des'8 | e'8 f'4. r4 r8 g'8 | aes'8 g'8 f'8 f'8~ f'2~ | f'4 r4 r2 |
+}
+{% endif %}

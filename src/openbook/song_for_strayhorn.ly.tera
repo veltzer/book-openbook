@@ -1,0 +1,148 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Song for Strayhorn"
+style = "Jazz"
+composer = "Gerry Mulligan"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "945245bb-1c23-4606-8e2c-c519931c5510"
+location = "Hal_Leonard_Real_Jazz_Book:322"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF pages 320-321, printed pages 322-323.
+	- form as printed: A (6 bars, repeated with 1st/2nd endings) - B (10 bars, segno at its start, To Coda at its end) - C (10 bars, D.S. al Coda) - Coda (12 bars, then a repeated D / Em7/A vamp, play 7 times, ending on a bar of rest).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the D.S. / To Coda navigation is written out linearly (B and C once, then the Coda); the segno and coda signs are marked in the voice only.
+	- bar 16 (EM7 Bb7): the G sharp is held through the bar; verify the third eighth.
+	- chord symbol beat positions in the F#m7 B7, EM7 Bb7 and Em7 C/E bars are estimated.
+	- the printed D(addE) chord is written as d:5.9^3 and renders as D9; check the chord symbol.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1:maj7 | e1:m7/d | d1:maj7 | e1:m7/d | d1:maj7 | \myEndLine
+		a1:m7 | \myEndLine
+	} \alternative {
+		{
+			d1:5.9^3 | a1:sus4 | \myEndLineVoltaNotLast
+		}
+		{
+			d1:5.9^3 | aes1:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:maj7 | g1:6.9+ | fis2:m7 d2/fis | f2:maj7 f2:6 | e2:m7 c2/e | \myEndLine
+	f2:maj7 f2:6 | fis2:m7 b2:7 | e2:maj7 bes2:7 | e1:m7/a | a1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d1:maj7 | e1:m7/d | d1:maj7 | e1:m7/d | d1:maj7 | \myEndLine
+	a1:m7 | d1:maj7 | a1:m7 | d1:maj7 | e1:m7/a | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	e1:m7/a | e1:m7/a | e1:m7/a | a1:7 | d1:maj7 | \myEndLine
+	e1:m7/d | d1:maj7 | e1:m7/d | d1:maj7 | a1:m7 | \myEndLine
+	d1:maj7 | a1:m7 | d1:maj7 | a1:m7 | \myEndLine
+	\repeat volta 2 {
+		d1 | e1:m7/a | \myEndLine
+	}
+	d1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately" 4 = 88
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+		fis'2. a'4 |
+		b'2. e''4 |
+		cis''2~ cis''8 a'8 fis'8 cis'8 |
+		b2~ b8 d'8 g'8 b'8 |
+		cis''8 a'8 fis'2~ fis'8 cis'8 |
+		\tuplet 3/2 { c'4 e'4 g'4 } c''4 b'8 c''8 |
+	} \alternative {
+		{
+			a'1~ |
+			a'2. a'4 |
+		}
+		{
+			a'1~ |
+			a'2~ a'8 d''4. |
+		}
+	}
+	b'2.^\segno d''4 |
+	cis''2. e''8 d''8 |
+	cis''4 d''8 e''8~ e''8 d''8 a'8 fis'8 |
+	b'2~ b'4. c''8 |
+	b'4 c''8 d''8~ d''8 c''8 g'8 e'8 |
+	a'2~ a'8 f'8 a'8 c''8 |
+	b'2. fis'4 |
+	gis'2~ gis'8 e'8 gis'8 b'8 |
+	a'1~ |
+	a'2. cis''4^\coda |
+	fis'2. a'4 |
+	b'2. e''4 |
+	cis''2~ cis''8 a'8 fis'8 cis'8 |
+	b2~ b8 d'8 g'8 b'8 |
+	cis''8 a'8 fis'2~ fis'8 cis'8 |
+	\tuplet 3/2 { c'4 e'4 g'4 } c''4 b'8 c''8 |
+	a'2. cis'8 b8 |
+	\tuplet 3/2 { c'4 e'4 g'4 } c''4 b'8 c''8 |
+	a'1~ |
+	a'2. r4 |
+	a'1~^\coda |
+	a'1~ |
+	a'1~ |
+	a'2. a'4 |
+	fis'2. a'4 |
+	b'2. e''4 |
+	cis''2~ cis''8 a'8 fis'8 cis'8 |
+	b2~ b8 d'8 g'8 b'8 |
+	cis''8 a'8 fis'2~ fis'8 cis'8 |
+	\tuplet 3/2 { c'4 e'4 g'4 } c''4 b'8 c''8 |
+	a'2. r8 cis'8 |
+	\tuplet 3/2 { c'4 e'4 g'4 } c''4 b'8 c''8 |
+	a'2. r8 cis'8 |
+	\tuplet 3/2 { c'4 e'4 g'4 } c''4 b'8 c''8 |
+	\repeat volta 2 {
+		a'1 |
+		r1 |
+	}
+	r1 |
+}
+{% endif %}

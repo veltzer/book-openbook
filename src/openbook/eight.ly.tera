@@ -1,0 +1,81 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Eight"
+style = "Jazz"
+composer = "Ron Carter"
+piece = "Moderately fast"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "92d3cd68-f721-46e1-9e99-e5ad77c5f7bb"
+location = "Hal_Leonard_Real_Jazz_Book:109"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 107, printed page 109.
+	- form as printed: A (8 bars, repeated, Dm), B (8 bars, Ebm), A (8 bars, Dm, last bar rest). The repeat sign appears only at the end of the first 8 bars.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bars 5-8: verify the low pitches of the descending line (F D D Bb, Bb, Ab F, Db Bb).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d1:m | d1:m | d1:m | d1:m | \myEndLine
+		d1:m | d1:m | d1:m | d1:m | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees1:m | ees1:m | ees1:m | ees1:m | \myEndLine
+	ees1:m | ees1:m | ees1:m | ees1:m | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d1:m | d1:m | d1:m | d1:m | \myEndLine
+	d1:m | d1:m | d1:m | d1:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately fast"
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		f''8 a'8 e''8 d''8 r4 r8 c''8~ | c''4 b'8 bes'8 a'8 d'8 r4 | gis''8 a''4. e''8 f''8 r8 d''8~ | d''1 |
+		a'2 b'2 | c''2 d''4. e''8~ | e''1 | \tuplet 3/2 { e''8 ees''8 d''8 } \tuplet 3/2 { c''8 b'8 bes'8 } \tuplet 3/2 { d''8 des''8 c''8 } \tuplet 3/2 { b'8 bes'8 a'8 } |
+	}
+
+	ges'4 bes'8 ges'8 bes'4 ges'8 ges'8 | bes'8 ges'8 bes'4 ges'4 bes'8 ges'8~ | ges'1 | r2 r4 f'8 f'8 |
+	f'4 d'4 d'4 bes4 | bes'2. r4 | aes'2 f'2 | des'2 bes2 |
+
+	f''8 a'8 e''8 d''8 r4 r8 c''8~ | c''4 b'8 bes'8 a'8 d'8 r4 | gis''8 a''4. e''8 f''8 r8 d''8~ | d''1 |
+	a'2 b'2 | c''2 d''4. e''8~ | e''1 | r1 |
+}
+{% endif %}

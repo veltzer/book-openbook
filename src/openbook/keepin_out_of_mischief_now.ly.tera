@@ -1,0 +1,63 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Keepin' Out of Mischief Now"
+style = "Jazz"
+composer = "Fats Waller"
+poet = "Andy Razaf"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cd16981d-469f-4bfd-b222-85f1db3355c3"
+location = "Hal_Leonard_Real_Jazz_Book:196"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page(s) 194, printed page(s) 196.
+	- form as printed: A (20 bars, one chorus, no repeats).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:7 | g1:7 | c2:6 g2:7.5+ | c1:6 | c2/e ees2:dim7 | \myEndLine
+	g2:7/d g2:7 | e2:m7.5- a2:7 | d2:m g2:7 | g1:7 | g1:7 | \myEndLine
+	c2:6 g2:7.5+ | c2:6 c2:7 | f2:6 f2:m6 | c2 c2:7 | fis2:m7.5- f2:m6 | \myEndLine
+	c2 ees2:dim | g2:7 e4:m7 g4:m6 | a1:7 | d2:7 g2:7 | c1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately"
+	\time 4/4
+	\key c \major
+
+	d'8. dis'16 e'8. g'16 e'4 e'4 | e'1 | g'8. gis'16 a'8. c''16 a'4 a'4 | a'1 | d''2 c''2 |
+	b'8 c''8 d''8 g'8~ g'2 | bes'2 a'2 | e'8 g'8 a'8 d'8~ d'2 | d'8. dis'16 e'8. g'16 e'4 e'4 | e'1 |
+	g'8. gis'16 a'8. c''16 a'4 a'4 | a'1 | d''4 c''4 d''8 e''4. | c''8 c''4 a'8~ a'2 | d''4 c''4 d''8 e''4. |
+	c''8 c''4 a'8~ a'2 | d'8. dis'16 e'8. g'16 e'4 e'4 | e'1 | c''8. a'16 c''8. a'16 e''4 e''4 | c''2. r4 |
+}
+{% endif %}

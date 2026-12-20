@@ -1,0 +1,111 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Segment"
+style = "Jazz"
+composer = "Charlie Parker"
+piece = "Quickly"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "066ac3f8-d320-49a6-9310-4ffc98b1f05f"
+location = "Hal_Leonard_Real_Jazz_Book:300"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF pages 298, printed pages 300.
+	- form as printed: one 32-bar chorus in minor with 1st/2nd endings, closing repeat back to the top.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- chord symbol beat positions in the Cm F7 bars are estimated from their position over the staff; B-natural/D-flat accidentals in the bebop lines (bars 4, 8, 14, 22) deserve an ear check.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:m | c2.:m f4:7 | bes1:m | c2:m f2:7 | bes1:m | \myEndLine
+		f1:7.9- | bes1:m | f1:7.9+ | bes1:m | c2:m f2:7 | \myEndLine
+		bes1:m | c2:m f2:7 | bes1:m | f1:7.9- | bes1:m | \myEndLine
+		bes1:m | f1:m | bes1:7 | ees1:m | ees1:m | \myEndLine
+		ees1:m | aes1:7 | des1 | f1:7.9- | \myEndLine
+		bes1:m | c2:m f2:7 | bes1:m | c2:m f2:7 | \myEndLine
+		bes1:m | f1:7.9- | \myEndLine
+	} \alternative {
+		{
+			bes1:m | f1:7.9- | \myEndLineVoltaNotLast
+		}
+		{
+			bes1:m | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Quickly" 4 = 220
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		r8 f''4 des''8 bes'8 f'8 r8 f'8 |
+		ees''8 g'8 bes'8 a'8 r4 r8 f'8 |
+		g'8 des''8 c''8 bes'8 ees''8 c''8 des''8 g'8~ |
+		g'8 des'4 des'8 ges'8 b8 a8 bes8~ |
+		bes8 f''4 des''8 bes'8 f'8 r8 f'8 |
+		ges'8 bes'8 c''8 bes'8 des''8 bes'8 c''8 bes'8 |
+		r2 r4 r8 f'8 |
+		aes'16 ges'16 aes'8~ aes'8 ges'8 aes'16 ges'16 aes'8~ aes'4 |
+		r8 f''4 des''8 bes'8 f'8 r8 f'8 |
+		ees''8 g'8 bes'8 a'8 r4 r8 f'8 |
+		g'8 des''8 c''8 bes'8 ees''8 c''8 des''8 g'8~ |
+		g'8 des'4 des'8 ges'8 b8 a8 bes8~ |
+		bes8 f''4 des''8 bes'8 f'8 r8 f'8 |
+		ges'8 f'8 des'8 c'8 b4 a8 bes8 |
+		r4 f16 g16 a16 bes16 c'8 bes8 \tuplet 3/2 { a8 bes8 c'8 } |
+		des'8 f'8~ f'4 r2 |
+		r8 e'8 \tuplet 3/2 { f'8 aes'8 c''8 } ees''2~ |
+		ees''4 d''8 des''8 c''8 b'8 bes'8 a'8 |
+		aes'8 g'8 ges'4 r4 ees'8 f'8~ |
+		f'4. ees'16 des'16 ges'8 ees'8~ ees'4 |
+		r2 f''8 ees''16 des''16 bes'8 ges'8 |
+		ees'8 bes8 des'8 bes8 c'8 f'4 e'8 |
+		aes'8 e'8 \tuplet 3/2 { f'8 aes'8 c''8 } ees''8 d''8 des''8 ees''16 d''16 |
+		c''8 bes'8 \tuplet 3/2 { a'8 c''8 ees''8 } ges''8 f''8 r4 |
+		r8 f''4 des''8 bes'8 f'8 r8 f'8 |
+		ees''8 g'8 bes'8 a'8 r4 r8 f'8 |
+		g'8 des''8 c''8 bes'8 ees''8 c''8 des''8 g'8~ |
+		g'8 des'4 des'8 ges'8 b8 a8 bes8~ |
+		bes8 f''4 des''8 bes'8 f'8 r8 f'8 |
+		ges'8 f'8 des'8 c'8 b4 a8 bes8 |
+	} \alternative {
+		{
+			r8 c'16 bes16 \tuplet 3/2 { f8 g8 bes8 } c'8 bes8 \tuplet 3/2 { a8 c'8 ees'8 } |
+			ges'8 f'8 des'8 c'8 b4 r4 |
+		}
+		{
+			r1 |
+		}
+	}
+}
+{% endif %}

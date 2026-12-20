@@ -1,0 +1,103 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Blues for Yna Yna"
+style = "Jazz"
+composer = "Gerald Wilson"
+piece = "Medium Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "73e877fc-3577-4214-a19b-e3ef3f919083"
+location = "New_Real_2:27"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 39-40, printed pages 27-28.
+	- form as printed: Intro (3-bar vamp with 1st/2nd endings) - A (20 bars) - B (4 bars, final bar of the head) - Coda (4-bar vamp, repeated, vamp and fade). Solo on A; after solos D.S. al Coda (not encoded).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the intro bars are brass background notes (top note of the chord), kept as printed; in the 2nd ending bar and in the coda bar 3 only the top voice is transcribed.
+	- B bars 1-2: only the upper (trumpet) voice d'' is kept; B bars 3-4 have rests in the upper voice, so the lower (saxes) line is transcribed there (r4 a'4 a'8 f'8 | g'2.); check the pitches.
+	- A bars 9-12: the chord C7(#9) is printed only on the first bar; it is held for the four bars here.
+	- scoops and slides before the notes (d'' in A bars 3 and 7) are not notated; the 16th-note triplet in those bars is the printed turn (c#'' d'' c'').
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		g2.:m | g2.:m7+ | g2.:m7 |
+	} \alternative {
+		{ g2.:m7+ | \myEndLineVolta }
+		{ g2.:m7+ | \myEndLine }
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g2.:m | g2.:m7+ | g2.:m7 | g2.:m6 | \myEndLine
+	g2.:m | g2.:m7+ | g2.:m7 | g2.:m6 | \myEndLine
+	c2.:7.9+ | c2.:7.9+ | c2.:7.9+ | c2.:7.9+ | \myEndLine
+	d2.:7.9+ | d2.:7.9+ | c2.:7.9+ | c2.:7.9+ | \myEndLine
+	g2.:m | g2.:m7+ | g2.:m7 | g2.:m6 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g2.:m | g2.:m7+ | g2.:m7 | g2.:m6 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		g2.:m | g2.:m7+ | g2.:m7 | g2.:m6 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Jazz Waltz" 4 = 111
+	\time 3/4
+	\key g \minor
+
+	\repeat volta 2 {
+		r4 g'2 | r4 fis'2 | r4 f'2 |
+	} \alternative {
+		{ r4 fis'2 | }
+		{ r4 \tuplet 3/2 { r8 g'8 bes'8 } \tuplet 3/2 { c''8 g'8 bes'8 } | }
+	}
+
+	d''2.~ | d''2. | r4 d''4 \tuplet 3/2 { cis''16 d''16 c''16 } bes'8 | c''4~ \tuplet 3/2 { c''8 g'8 bes'8 } \tuplet 3/2 { c''8 g'8 bes'8 } |
+	d''2.~ | d''2. | r4 d''4 \tuplet 3/2 { cis''16 d''16 c''16 } bes'8 | c''2~ c''8 bes'8 |
+	g'2.~ | g'2~ g'8 bes'8 | g'2.~ | g'4~ \tuplet 3/2 { g'8 g'8 bes'8 } \tuplet 3/2 { c''8 g'8 bes'8 } |
+	a'2.~ | a'2~ a'8 aes'8 | g'2.~ | g'4~ \tuplet 3/2 { g'8 g'8 bes'8 } \tuplet 3/2 { c''8 g'8 bes'8 } |
+	d''2.~ | d''2. | r4 d''4 \tuplet 3/2 { cis''16 d''16 c''16 } bes'8 | c''4~ \tuplet 3/2 { c''8 g'8 bes'8 } \tuplet 3/2 { c''8 g'8 bes'8 } |
+
+	d''2.~ | d''2. | r4 a'4 a'8 f'8 | g'2. |
+
+	\repeat volta 2 {
+		d''2.~ | d''2. | r4 d''4 \tuplet 3/2 { cis''16 d''16 c''16 } bes'8 | c''4~ \tuplet 3/2 { c''8 g'8 bes'8 } \tuplet 3/2 { c''8 g'8 bes'8 } |
+	}
+}
+{% endif %}

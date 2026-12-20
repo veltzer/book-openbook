@@ -1,0 +1,71 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Toku-Do"
+style = "Jazz"
+composer = "Buster Williams"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "029ca1ec-aa29-4351-a290-fef3761693e7"
+location = "Hal_Leonard_Real_Jazz_Book:352"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 354, printed page 352.
+	- form as printed: 12 bars (D.C. al Coda, taking the 2nd line To Coda sign at the end) - Coda (9 bars). Written out linearly: the D.C. is not engraved and the repeat of the head before the coda is not written out.
+	TODO:
+	- uncertain: where the chords change inside bars 4, 8, 11, 12 (read from label positions), and the accidentals on D and E.
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes1:7 | ees1:7 | bes1:7 | bes2.:9 e4:7.5+.9+ | \myEndLine
+	ees1:sus4.9 | ees1:9 | bes1:7 | d4.:m7 g4:7 c4.:m7 | \myEndLine
+	c1:m7 | f1:7.5+.9+ | bes4.:7 g2:9 g8:9 | c2:9 f2:7.5+.9- | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	d4.:m7 g4:7 c4.:m7 | c1:m7 | f1:7.5+.9+ | bes1:7 | \myEndLine
+	d4.:m7 g4:7 c4.:m7 | c1:m7 | f1:7.5+.9+ | bes2:7 bes8:7 bes4.:7.9+ | \myEndLine
+	bes1:7.9+ | \myEndLine
+	\endPart
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately"
+	\time 4/4
+	\key bes \major
+
+	r8 e''8 f''8 des''8 d''8 bes'4. | r8 bes'8 des''8 d''8 ees''8 aes'4. | r8 e''8 f''8 des''8 d''4 r8 g'8 | bes'4 bes'4 d''4 r4 |
+	r8 e''8 f''8 c''8 des''8 bes'4. | r8 bes'8 des''8 d''8 ees''8 aes'4. | r8 e''8 f''8 des''8 d''4 r8 g'8 | bes'4 bes'4 d''4 r8 g''8~ |
+	g''8 d''8 f''8 e''8 ees''8 bes'8 b'8 d''8 | c''8 g'8 bes'8 aes'8 a'8 f'8 r8 bes'8~ | bes'4. g'8 bes'8 g'4. | r1 |
+
+	r2 r4 r8 g''8~ | g''8 d''8 f''8 e''8 ees''8 bes'8 b'8 d''8 | c''8 g'8 bes'8 aes'8 a'8 f'8 r8 bes'8~ | bes'4. g'8 bes'8 g'4.~ |
+	g'4 r4 r4 r8 g''8~ | g''8 d''8 f''8 e''8 ees''8 bes'8 b'8 d''8 | c''8 g'8 bes'8 aes'8 a'8 f'4 bes'8~ | bes'4. g'8 bes'8 des''4.~ |
+	des''1 |
+}
+{% endif %}

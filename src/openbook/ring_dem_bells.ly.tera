@@ -1,0 +1,87 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Ring Dem Bells"
+style = "Jazz"
+composer = "Duke Ellington, Irving Mills"
+poet = "Duke Ellington, Irving Mills"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5b105c3e-b61b-4737-9240-737cf3487ac5"
+location = "Hal_Leonard_Real_Jazz_Book:294"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page(s) 292-293, printed page(s) 294.
+	- form as printed: four 8-bar strains A, B, C, D (32 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: bars 7, 23: pitches of the a'8 es'4 c'8 figure
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:maj7 | c1:maj7 | d1:7 | d1:7 | \myEndLine
+	g1:7 | d2:m7 g2:7 | c1:maj7 | c1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:m7 | c1:7 | f1:maj7 | bes1:7 | \myEndLine
+	c1:maj7 | c1:maj7 | d2:m7 g2:7 | c1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c1:maj7 | c1:maj7 | d1:7 | d1:7 | \myEndLine
+	d1:m7 | g1:7 | c1:maj7 | c1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	c1:maj7 | g2:m7 c2:7 | f1:maj7 | bes1:7 | \myEndLine
+	c1:maj7 | c1:maj7 | d2:m7 g2:7 | c1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately"
+	\time 4/4
+	\key c \major
+
+	r2 g'4 a'4 | c''4 b'8 d''8~ d''4 c''4 | r2 c''8 b'4 a'8~ | a'1 |
+	r2 g'4 a'4 | c''4 a'8 b'8~ b'4 b'4 | r2 a'8 es'4 c'8~ | c'1 |
+
+	r2 g'4 a'4 | c''4 a'4 c''8 e''4. | d''8 c''4 aes'8~ aes'8 f'4 d'8~ | d'1 |
+	r2 g'4 a'4 | c''4 a'8 c''8~ c''4 a'4 | r2 a'8 c''4 c''8~ | c''2 r2 |
+
+	r2 g'4 a'4 | c''4 b'8 d''8~ d''4 c''4 | r2 c''8 b'4 a'8~ | a'1 |
+	r2 g'4 a'4 | c''4 a'8 b'8~ b'4 b'4 | r2 a'8 es'4 c'8~ | c'1 |
+
+	r2 g'4 a'4 | c''4 a'4 c''8 e''4. | d''8 c''4 aes'8~ aes'8 f'4 d'8~ | d'1 |
+	r2 g'4 a'4 | c''4 a'8 c''8~ c''4 a'4 | r2 a'8 c''4 c''8~ | c''2 r2 |
+}
+{% endif %}

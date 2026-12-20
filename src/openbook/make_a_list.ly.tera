@@ -1,0 +1,94 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Make a List (Make a Wish)"
+style = "Jazz"
+composer = "Art Pepper"
+piece = "Moderate Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7f01503d-67d1-49f4-bffd-bd7cc4c2b585"
+location = "Hal_Leonard_Real_Jazz_Book:221"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 219, printed page 221.
+	- form as printed: A (14 bars, then a repeat with identical 1st and 2nd endings of 2 bars each), B (16 bars), and a 4-bar vamp marked "Repeat and Fade" (written here as End, repeated).
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: B bar 3 (the low notes e, f, f, g under the staff).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:13 | bes1:13 | c1:13 | bes1:13 | c1:13 | \myEndLine
+		bes1:13 | c1:13 | bes1:13 | c1:13 | bes1:13 | c1:13 | \myEndLine
+		bes1:13 | c1:13 | bes1:13 |
+	} \alternative {
+		{ c1:13 | bes1:13 | \myEndLineVoltaNotLast }
+		{ c1:13 | bes1:13 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:13 | bes1:13 | c1:13 | bes1:13 | c1:13 | bes1:13 | c1:13 | bes1:13 | \myEndLine
+	c1:13 | bes1:13 | c1:13 | bes1:13 | c1:13 | \myEndLine
+	bes1:13 | c1:13 | bes1:13 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		c1:13 | bes1:13 | c1:13 | bes1:13 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderate Latin" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		c'2. e'8 c'8 | bes8 c'4. c'8 bes4. | c'2~ c'8 e'8 c'8 bes8~ | bes4 c'8 bes8 bes8 c'8 c'8 r8 | r4 e'8 d'8 e'8 d'8 c'8 r8 |
+		r2 d'8 c'8 bes8 c'8~ | c'2 g8 bes8 c'8 f8~ | f2 f8 es'8 d'8 c'8~ | c'2~ c'4. bes8 | r2 g8 bes4 c'8~ | c'8 bes8 r4 r2 |
+		g'8 bes'8 a'8 g'8~ g'4 r4 | r4 f'8 e'8 c'4 r4 | r4 r8 g8 c'8 g8 bes8 c'8 |
+	} \alternative {
+		{ r1 | r2 es'4~ es'8 r8 | }
+		{ r1 | r2 es'4~ es'8 r8 | }
+	}
+
+	r1 | r1 | r8 e4 f8~ f8 g4 r8 | r1 | r4 e'8 d'8 r8 c'8 r4 | a'8 bes'4. ges'8 f'4. | r4 c''8 bes'8 g'8 f'8 e'8 c'8~ | c'2 r2 |
+	r4 e'8 d'8 c'8 bes8 r4 | es'8 d'8 es'8 d'8 c'8 bes8 r4 | r2 e'8 d'8 c'8 r8 | r4 c'8 es'8 r8 f'8 r4 | r4 c''8 bes'8 c''8 bes'8 g'8 f'8~ |
+	f'4 es''8 d''8 c''8 d''8 r4 | c''4 bes'8 a'8 g'8 f'8 es'8 c'8 | r1 |
+
+	\repeat volta 2 {
+		r1 | r2 e'8 c'8 r4 | r2 r4 r8 bes8 | r4 bes2. |
+	}
+}
+{% endif %}

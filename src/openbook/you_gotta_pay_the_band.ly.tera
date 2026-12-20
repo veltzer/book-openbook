@@ -1,0 +1,199 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "You Gotta Pay the Band"
+style = "Jazz"
+composer = "Abbey Lincoln"
+poet = "Abbey Lincoln"
+piece = "Medium Swing, half-time feel"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3bf04afc-1dc7-4c8e-a643-eefcc6566d53"
+location = "Hal_Leonard_Real_Jazz_Book:257"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 255, printed page 257.
+	- form as printed: A: 41 bars (cut time, A major) with no printed repeat; B: 14-bar section repeated for the second verse, then 1st ending (2 bars) and 2nd ending (5 bars, final fermata).
+	TODO:
+	- proofread every note, rhythm, chord and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- start of the repeat is not printed (taken at the F#7b9 bar where the verse lyrics divide); chord positions inside the D#dim7 bar 18 and the A / AM7 split in bar 50 are read from the label positions; bar 13 natural sign on a'; the hollow pitches of bars 5, 32-33 (e' vs d'), 35 and 37 (d'' and b' read from ties); bars with no printed chord are spacers; tempo is an editorial suggestion.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e2:sus4.7 e2:7 |
+	a1:maj7 |
+	e2:7.9- e2:7 |
+	a1:maj7 |
+	fis1:7 |
+	b1:m7 |
+	e1:7.9- | \myEndLine
+	a1:maj7 |
+	b2:m7 e2:7 |
+	a1:maj7 |
+	b1:m7 |
+	a1:maj7 |
+	fis1:7 |
+	b1:m7 | \myEndLine
+	e1:7 |
+	a1:maj7 |
+	a1:6 |
+	d4.:maj7 dis8:dim7 s2 |
+	e1:6 |
+	f1:7 |
+	fis1:m7 |
+	b1:m7 | \myEndLine
+	fis1:7 |
+	b1:m7 |
+	e1:7 |
+	a1:maj7 |
+	a1:6 |
+	gis1:m7 | \myEndLine
+	cis1:7 |
+	fis1:m7 |
+	fis1:m7/e |
+	b1:m7 |
+	e1:7 |
+	b1:m | \myEndLine
+	g1/b |
+	b1:m6 |
+	g1/b |
+	e1:7 |
+	s1 |
+	a1:maj7 | \myEndLine
+	a1:6 |
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		fis1:7.9- |
+		s1 |
+		b1:m7 |
+		s1 | \myEndLine
+		f1:7 |
+		s1 |
+		b1:m7 |
+		e1:7 |
+		a2 a2:maj7 | \myEndLine
+		a1:7 |
+		d1:maj7 |
+		b1:7 |
+		b1:m7 |
+		e1:7 | \myEndLine
+	} \alternative {
+		{
+			a2:maj7 fis2:7.9+ |
+			f2:maj7 e2:7.9- | \myEndLineVoltaNotLast
+		}
+		{
+			a2:maj7 fis2:7.9+ |
+			b1:m7 |
+			e1:7 |
+			a2:maj7 d2/a |
+			a1:maj7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing, half-time feel" 2 = 120
+	\time 2/2
+	\key a \major
+
+	a'2 b'2 |
+	cis''4. b'8 a'8 b'4. |
+	cis''8 e''4. a'4 b'4 |
+	cis''4 a'4 gis'4 fis'4 |
+	e'1 |
+	d''8 d''4. d''8 d''4. |
+	cis''8 cis''4. b'8 b'4. |
+	a'1 ~ |
+	a'1 |
+	e''8 d''4. cis''8 d''4. |
+	e''8 a''4. ~ a''4 r4 |
+	e''4. d''8 cis''8 d''4. |
+	e''2. a'4 |
+	e''8 e''4. fis''8 fis''4. |
+	d''8 d''4. b'8 b'4. |
+	a'1 ~ |
+	a'2. e''4 |
+	a''4. gis''8 fis''2 |
+	e''1 |
+	d''2 c''2 |
+	a'1 |
+	b'2 r4 r8 cis''8 |
+	d''2 cis''2 |
+	b'2 e'2 ~ |
+	e'2 r2 |
+	cis''4 cis''4 cis''8 cis''4 cis''8 ~ |
+	cis''2. r8 e'8 |
+	b'4 b'4 b'8 b'4 b'8 ~ |
+	b'2. r8 e'8 |
+	a'4 a'4 a'8 gis'4 a'8 ~ |
+	a'4. gis'8 b'4 gis'4 |
+	e'1 ~ |
+	e'1 |
+	d''4 d''4 d''8 d''4 d''8 ~ |
+	d''2. r8 cis''8 |
+	e''4 d''4 cis''8 d''4 b'8 ~ |
+	b'2. r8 fis'8 |
+	gis'4. gis'8 gis'4 gis'4 |
+	gis'4. gis'8 fis'4 e'4 |
+	a'1 ~ |
+	a'2. r8 e'8 |
+
+	\repeat volta 2 {
+		e''4. e''8 d''8 cis''4 e''8 ~ |
+		e''8 e''4 r8 r4 b'8 cis''8 |
+		e''4. e''8 cis''8 b'4 d''8 ~ |
+		d''2. r8 e'8 |
+		d''4. d''8 cis''8 b'4 d''8 ~ |
+		d''8 d''4. r4 b'8 cis''8 |
+		d''4. cis''8 b'8 a'4 b'8 ~ |
+		b'2. e'4 |
+		cis''4. c''8 cis''8 d''4 e''8 ~ |
+		e''8 e''4. r4 cis''8 a'8 |
+		d''4. cis''8 d''8 e''4 fis''8 ~ |
+		fis''2. r8 cis''8 |
+		d''4. cis''8 d''8 cis''4 d''8 ~ |
+		d''4 b'4 a'4 gis'4 |
+	} \alternative {
+		{
+			a'1 |
+			r1 |
+		}
+		{
+			a'2. r8 cis''8 |
+			d''4. cis''8 d''8 cis''4 d''8 ~ |
+			d''4 b'4 a'4 gis'4 |
+			a'1 ~ |
+			a'1 \fermata |
+		}
+	}
+}
+{% endif %}

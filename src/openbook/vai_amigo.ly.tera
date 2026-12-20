@@ -1,0 +1,161 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Vai Amigo"
+style = "Jazz"
+composer = "Cartola"
+piece = "Bossa Nova"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8059b5e7-840e-4778-b499-2e5b57709919"
+location = "Latin_Real_Book:519"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned The Latin Real Book pages: real_books_archive.gi/The Latin Real Book.pdf, PDF pages 538-539, printed pages 519-520.
+	- form as printed: Intro (10 bars, accordion ad lib, written as rests), A (16 bars), B (16 bars), C (16 bars, instrumental, ad lib on D.S.S. repeats), End (8 bars).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- the printed road map is: Intro, A (segno), B, C (second segno), D.S. al Coda (optionally insert solos A B C) - Coda (the End part, from the D9sus D9 bar at the end of B), then D.S.S. back to C and fade; these jumps are not encoded.
+	- the intro accordion line and the freely played accordion lead-in bar at the end of B are written as rests; the Emi9(maj7) chord printed for the 2nd time in B is not written.
+	- uncertain bars: the pitches of the low triplets in B (bars 9-12) and of the last two quarter notes of each End phrase.
+	- add lyrics if desired (doLyrics = false).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	g1:maj9 | e1:m9 | a1:9.5- | \myEndLine
+	c2/d d2/c | b1:7.9+.5+ | e1:7.9-.5+ | \myEndLine
+	a1:9 | d1:sus4.9 | g1/d | \myEndLine
+	d1:sus4.9 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g1:maj9 | e1:m9 | a1:9.5- | \myEndLine
+	d2:9 dis2:dim7 | e1:m9 | a1:9 | \myEndLine
+	d1:9 | b1:7.9-.5+ | e1:m9 | \myEndLine
+	d1:9 | g1:maj9 | d1:sus4.9 | \myEndLine
+	g1:maj9 | e1:m9 | a1:9 | \myEndLine
+	d1:9 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:maj9 | e1:m9 | a1:9.5- | \myEndLine
+	d2:9 dis2:dim7 | e1:m9 | a1:9 | \myEndLine
+	d1:9 | b1:7.9-.5+ | e1:m9 | \myEndLine
+	b1:7.9-.5+ | e1:m9 | g2:sus4.9 g2:9 | \myEndLine
+	cis2:m7.5- c2:maj9 | a2:m9 d2:9 | g1:maj9 | \myEndLine
+	d2:sus4.9 d2:9 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1:maj9 | b1:7.9+.5+ | e1:m9 | \myEndLine
+	d2:m9 g2:9 | c1:maj9 | cis2:m7.5- fis2:7.9-.5+ | \myEndLine
+	b2:m9.7+ b2:m9 | e1:7.9-.5+ | a1:m9 | \myEndLine
+	d1:sus4.9 | b1:m9.5- | e1:7.9-.5+ | \myEndLine
+	a1:m9 | d1:sus4.9 | g1:maj9/d | \myEndLine
+	d1:sus4.9 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	e1:m9 | a1:9 | d2:sus4.9 d2:9 | \myEndLine
+	g1:maj9 | e1:m9 | a1:9.5- | \myEndLine
+	d1:sus4.9 | d1:sus4.9 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bossa Nova" 4 = 130
+	\time 4/4
+	\key g \major
+
+	r1 | r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 | r1 |
+
+	r8 d'8 d'8 d'8 ~ d'4 d'4 |
+	r4 r8 d'8 e'8 cis'8 d'8 g'8 ~ |
+	\tuplet 3/2 { g'4 g'4 g'4 ~ } g'2 |
+	\tuplet 3/2 { r4 fis'4 e'4 } \tuplet 3/2 { d'4 c'4 b4 } |
+	g4. g8 ~ g2 |
+	r4 r8 g8 a8 g4 d'8 ~ |
+	\tuplet 3/2 { d'4 d'4 d'4 ~ } d'2 |
+	\tuplet 3/2 { r4 e'4 d'4 } \tuplet 3/2 { c'4 b4 a4 } |
+	g2 ~ \tuplet 3/2 { g4 fis4 g4 } |
+	a2 ~ a8 g8 a8 b8 |
+	b4. g8 ~ g4 a8 b8 |
+	\tuplet 3/2 { c'4 b4 c'4 } d'2 ~ |
+	d'4 b4 \tuplet 3/2 { r4 d'4 e'4 } |
+	fis'2 ~ fis'4. g'8 |
+	\tuplet 3/2 { e'4 a4 a4 } a2 |
+	r1 |
+
+	r8 d'8 d'8 d'8 d'2 |
+	r4 r8 d'8 e'8 d'8 cis'8 d'8 |
+	g'2 g'4 r4 |
+	\tuplet 3/2 { r4 fis'4 e'4 } \tuplet 3/2 { d'4 c'4 b4 } |
+	g4. g8 ~ g4 r4 |
+	r4 r8 g8 a8 g4 d'8 ~ |
+	\tuplet 3/2 { d'4 d'4 d'4 ~ } d'2 |
+	\tuplet 3/2 { r4 e'4 d'4 } \tuplet 3/2 { c'4 b4 a4 } |
+	g4. g8 ~ \tuplet 3/2 { g4 a4 b4 } |
+	g4 g4 \tuplet 3/2 { r4 a4 b4 } |
+	g4 g4 r2 |
+	\tuplet 3/2 { g4 a4 b4 } \tuplet 3/2 { a4 fis4 g4 } |
+	g'2 g'2 |
+	\tuplet 3/2 { r4 fis'4 e'4 } \tuplet 3/2 { d'4 b4 d'4 } |
+	a4 g4 g2 |
+	r1 |
+
+	\tuplet 3/2 { b'4 b'4 a'4 } b'2 ~ |
+	\tuplet 3/2 { b'4 a'4 b'4 } \tuplet 3/2 { c''4 b'4 a'4 } |
+	a'4. g'8 \tuplet 3/2 { b'4 a'4 g'4 } |
+	g'4 f'4 \tuplet 3/2 { a'4 g'4 f'4 } |
+	f'4 e'2. ~ |
+	\tuplet 3/2 { e'4 dis'4 e'4 } a'8 g'8 fis'8 e'8 |
+	e'4. e'8 \tuplet 3/2 { e'4 fis'4 d'4 ~ } |
+	d'4 f'2. |
+	\tuplet 3/2 { e'4 b'4 b'4 } b'2 ~ |
+	\tuplet 3/2 { b'4 a'4 b'4 } \tuplet 3/2 { c''4 b'4 a'4 } |
+	d''4 d''2 f'4 ~ |
+	f'8 d''4. \tuplet 3/2 { cis''4 c''4 b'4 } |
+	e'4 b'4 e'2 ~ |
+	e'4. b'8 ~ b'4 g'8 d'8 |
+	a'8 a'4. ~ a'4. e'8 |
+	\tuplet 3/2 { e'4 b'4 b'8 c''8 } a'2 |
+
+	\tuplet 3/2 { g4 a4 b4 } \tuplet 3/2 { a4 fis4 g4 } |
+	g'2 g'2 |
+	\tuplet 3/2 { r4 fis'4 e'4 } \tuplet 3/2 { d'4 b4 d'4 } |
+	a4 g4 g2 |
+	\tuplet 3/2 { g4 a4 b4 } \tuplet 3/2 { a4 fis4 g4 } |
+	g'2 g'2 |
+	\tuplet 3/2 { r4 fis'4 e'4 } \tuplet 3/2 { d'4 b4 d'4 } |
+	a4 g4 g2 |
+}
+{% endif %}

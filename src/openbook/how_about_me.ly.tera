@@ -1,0 +1,88 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "How About Me?"
+style = "Jazz"
+composer = "Irving Berlin"
+poet = "Irving Berlin"
+piece = "Slowly"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3850edb4-a36c-444f-8575-5c7a70b82357"
+location = "Hal_Leonard_Real_Jazz_Book:149"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 147, printed page 149.
+	- form as printed: 32 bars in four 8-bar groups (A, B, C, D), no repeats; lines of 4 bars.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- chord changes are placed on beats 1 and 3 next to the printed symbols.
+	- uncertain bars: 4, 12, 28 (the second note of the Db/Db pair is read as the same Db), 17 (first note).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	es1:maj7 | aes1:7 | des1:maj7 | g2:m7.5- c2:7.5+ | \myEndLine
+	f2:m f2:m7+ | f2:m7 bes2:7 | g2:m7 c2:7 | f2:m7 bes2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	es1:maj7 | aes1:7 | des1:maj7 | g2:m7.5- c2:7.5+ | \myEndLine
+	f2:m f2:m7+ | f2:m7 bes2:7 | es2:maj7 aes2:7 | es2:maj7 g2:7.5+ | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	aes1:maj7 | a2:m7.5- d2:7 | g1:m7 | c1:7 | \myEndLine
+	f1:m7 | c2:m7 f2:7 | f1:m7 | bes1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	es1:maj7 | aes1:7 | des1:maj7 | g2:m7.5- c2:7.5+ | \myEndLine
+	f2:m f2:m7+ | f2:m7 bes2:7 | es1:maj7 | es1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Slowly"
+	\time 4/4
+	\key ees \major
+
+	r4 bes'4 c''4 bes'4 | r4 bes'4 c''4 bes'4 | r4 bes'4 c''4 bes'4 | des''8 des''4 c''8 ~ c''4. bes'8 |
+	aes'4 aes'8 aes'8 ~ aes'8 bes'8 aes'4 | g'4 g'8 f'8 ~ f'8 ees'8 f'4 | g'1 ~ | g'2 r2 |
+
+	r4 bes'4 c''4 bes'4 | r4 bes'4 c''4 bes'4 | r4 bes'4 c''4 bes'4 | des''8 des''4 c''8 ~ c''4. bes'8 |
+	aes'4 aes'8 aes'8 ~ aes'8 bes'8 aes'4 | g'4 g'8 f'8 ~ f'8 ees'8 f'4 | ees'1 ~ | ees'4 ees''4 ees''4 d''4 |
+
+	d''8 c''4 c''8 ~ c''2 | r4 d''4 d''4 c''4 | c''8 bes'4 bes'8 ~ bes'2 | r4 c''4 c''4 bes'4 |
+	bes'8 aes'4 aes'8 ~ aes'2 | r4 g'8 g'8 ~ g'8 f'8 ees'4 | g'1 | f'1 |
+
+	r4 bes'4 c''4 bes'4 | r4 bes'4 c''4 bes'4 | r4 bes'4 c''4 bes'4 | des''8 des''4 c''8 ~ c''4. bes'8 |
+	aes'4 aes'8 aes'8 ~ aes'8 bes'8 aes'4 | g'4 g'8 f'8 ~ f'8 ees'8 f'4 | ees'1 ~ | ees'2 r2 |
+}
+{% endif %}

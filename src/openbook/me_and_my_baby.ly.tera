@@ -1,0 +1,97 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Me and My Baby"
+style = "Jazz"
+composer = "Horace Silver"
+poet = "Horace Silver"
+piece = "Medium Two-Beat tempo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "baf70b97-f130-436b-bfd9-c8b8a5c71b94"
+location = "Hal_Leonard_Real_Jazz_Book:222"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 220, printed page 222.
+	- form as printed: a 1-bar lead-in, then a repeated chorus (10 bars, 1st and 2nd endings of 2 bars each). The sung verses printed below the music are not transcribed.
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: the flat-C (B natural) in each sixteenth triplet, the low note (A flat below the staff) in the bars before the endings, and the placement of chord changes inside bars 3, 6, 8 and 11.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		aes1:7 | des2:7 d2:dim7 | aes2:7/ees bes2:7 | \myEndLine
+		ees2:m7 aes2:7.5- | d2:7.9+ des2:7.9+ | s1 | s2 c4:7.9+ b4:7.9+ | s1 | \myEndLine
+		s2 des2:7 | d2.:dim aes4:7 |
+	} \alternative {
+		{
+			aes2:7/ees f2:9.5+ | bes2:7 ees2:11 | \myEndLineVoltaNotLast
+		}
+		{
+			aes2:7/ees f2:9.5+ | bes2:7 ees2:11 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Two-Beat tempo" 4 = 120
+	\time 4/4
+	\key aes \major
+
+	r2 r8 f'8 aes'4 |
+
+	\repeat volta 2 {
+		c''8 r8 r8 aes'8 \tuplet 3/2 { bes'16 ces''16 bes'16 } aes'8 bes'8 f'8 |
+		aes'4. aes'8 \tuplet 3/2 { bes'16 ces''16 bes'16 } aes'8 f'8 es'8~ |
+		es'8 aes4 r8 bes'2 |
+		r4 r8 aes'8 f''8 es''8 b'8 f'8 |
+		aes'1~ |
+		aes'4. aes'8 \tuplet 3/2 { bes'16 ces''16 bes'16 } aes'8 f'8 es'8~ |
+		es'8 aes'4 r8 r2 |
+		r2 f'8 aes'8 \tuplet 3/2 { bes'16 ces''16 bes'16 } f'8 |
+		aes'1~ |
+		aes'1 |
+	} \alternative {
+		{
+			r4 r8 aes'8 \tuplet 3/2 { bes'16 ces''16 bes'16 } aes'8 f'8 es'8~ |
+			es'8 aes4 r8 r8 f'8 aes'4 |
+		}
+		{
+			r4 r8 f'8 \tuplet 3/2 { bes'16 ces''16 bes'16 } aes'8 f'8 es'8~ |
+			es'8 aes4 r8 r2 |
+		}
+	}
+}
+{% endif %}

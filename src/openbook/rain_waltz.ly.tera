@@ -1,0 +1,117 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Rain Waltz"
+style = "Jazz"
+composer = "Fred Hersch"
+piece = "Med. Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8ddd7fe7-1401-4ef3-a3c7-470ed264aad1"
+location = "New_Real_2:303"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 pages: real_books_archive.gi/newreal2.pdf, PDF pages 315-316, printed pages 303-304.
+	- form as printed: Intro (4 bars, played 4 times) - A (16 bars, segno at its start) - B (16 bars) - C (16 bars, then 4 bars of solo break). Solo on ABC; after solos D.S. al Coda. The coda (Dbmi13 and Dma7(#11)/Db vamp, "vamp & fade till cue", then a final Dbmi13 bar with fermata) is written out once as End; the D.S. jump is not encoded.
+	- bars marked with a 4 bracket (four notes in the time of three beats) are written as 4/3 tuplets.
+	- the page notes that chords in parentheses are used for solos (B bars 13-16 the solo changes are not transcribed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- uncertain bars: C bar 4 (first triplet note), C bars 9-12 (accidentals), B bar 16 (last three notes), the final fermata bar (written as a rest, the page shows a diamond note).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		ees2.:m13 | ees2.:m13 | ees2.:maj7.11+ | ees2.:maj7.11+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	ees2.:m9 | ees2.:m9 | ees2.:m9.5- | ees2.:m9.5- | \myEndLine
+	ees2.:m9 | ees2.:m9 | d2.:7.9+.5+ | d2.:7.9+.5+ | \myEndLine
+	des2.:13sus4 | des2.:13sus4 | des2.:7.9-.5- | des2.:7.9-.5- | \myEndLine
+	bes2.:13sus4 | bes2.:13sus4 | bes2.:13.5- | bes2.:13.5- | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees2.:m9 | ees2.:m9 | b2.:13.11+.9- | b2.:13.11+.9- | \myEndLine
+	aes2.:13sus4 | aes2.:13sus4 | aes2.:13.5- | aes2.:13.5- | \myEndLine
+	des2.:13sus4 | des2.:13sus4 | des2.:7.9-.5- | des2.:7.9-.5- | \myEndLine
+	ges2.:maj7.11+ | ges2.:maj7.11+ | cis2:m7.11 c4:m7 | b4:maj7 bes4:m7 a4:13sus4 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	aes2.:13sus4 | aes2.:13sus4 | aes2.:13sus4 | c2.:3.5.9-/aes | \myEndLine
+	des2.:maj9/aes | des2.:maj9/aes | bes2.:13.9- | bes2.:13.9- | \myEndLine
+	a2.:13sus4 | a2.:13sus4 | aes2.:7.5+.9+ | aes2.:7.5+.9+ | \myEndLine
+	des2.:m13 | des2.:m13 | d2.:maj7.11+/des | d2.:maj7.11+/des | \myEndLine
+	des2.:m13 | des2.:m13 | d2.:13.5- | d2.:13.5- | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		des2.:m13 | des2.:m13 | d2.:maj7.11+/des | d2.:maj7.11+/des | \myEndLine
+	}
+	des2.:m13 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Med. Jazz Waltz" 4 = 102
+	\time 3/4
+	\key c \major
+
+	\repeat volta 2 {
+		r2. | r2. | r2. | r2. |
+	}
+
+	r4 f'2~ | f'2 \tuplet 3/2 { f'8 des'8 ees'8 } | \tuplet 3/2 { f'8 aes'8 f'8 } f'2~ | f'2 r4 |
+	r8 f'8 ees'8 f'8~f'4~ | f'2 \tuplet 3/2 { f'8 des'8 ees'8 } | f'4 bes'8 f'8~f'4~ | f'2 b'4 |
+	bes'2.~ | bes'2 \tuplet 3/2 { bes'8 aes'8 bes'8 } | ces''4 des''8 d''8~d''4~ | d''4. des''4. |
+	bes'2.~ | bes'2.~ | bes'2 r4 | \tuplet 4/3 { r4 g'4 b'4 aes'4 } |
+
+	\tuplet 4/3 { f'4 ees'4 f'2~ } | f'2 \tuplet 3/2 { f'8 des'8 ees'8 } | \tuplet 3/2 { f'8 aes'8 f'8 } f'2~ | f'2 r4 |
+	r8 f'8 ees'8 f'8~f'4~ | f'2 \tuplet 3/2 { f'8 des'8 ees'8 } | f'4 bes'8 f'8~f'4~ | f'2 b'4 |
+	bes'2.~ | bes'2 \tuplet 3/2 { bes'8 aes'8 bes'8 } | ces''4 des''8 d''8~d''4~ | d''4. des''4. |
+	bes'2.~ | bes'2. | r4 fis'4 g'4 | bes'4 ees''4 aes''4 |
+
+	\tuplet 4/3 { f''4 ees''4 f''2~ } | f''2.~ | f''2 \tuplet 3/2 { f''8 ees''8 des''8 } | \tuplet 3/2 { b'8 des''8 ees''8~ } ees''4. ges'8 |
+	ees''2.~ | \tuplet 4/3 { ees''2 des''4 c''4 } | \tuplet 4/3 { c''4 b'4 g''2~ } | g''2 g'4 |
+	b'4. fis''4.~ | fis''2 b'8 bes'8 | \tuplet 4/3 { bes'4 a'4 e''2~ } | e''2 aes'8 des''8~ |
+	des''2.~ | des''2.~ | des''2.~ | des''2 r4 |
+	r2. | r2. | r2. | r2. |
+
+	\repeat volta 2 {
+		r2. | r2. | r2. | r2. |
+	}
+	r2.\fermata |
+}
+{% endif %}

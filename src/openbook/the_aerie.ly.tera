@@ -1,0 +1,110 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Aerie"
+style = "Jazz"
+composer = "Peggy Stern"
+piece = "Med. Jazz Waltz"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "6e003afb-31d3-4595-90ca-e22c0a07dbd0"
+location = "New_Real_3:3"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book 3 pages: real_books_archive.gi/newreal3.pdf, PDF pages 13-14, printed pages 3-4.
+	- form as printed: A (16 bars) and B (18 bars) repeated as the head (played twice before the solos, once after), then the solo sections C (8 bars, repeated) and D (16 bars), then D.C. al fine (the fine is at the end of the head).
+	TODO:
+	- proofread every note, rhythm, chord and repeat against the scan and check by ear; this is an unverified transcription from a scan.
+	- the scan prints a quarter note = 122; the 4-notes-in-3-beats groups (A bar 4 and 12, B bar 30) are written as 4:3 tuplets.
+	- the written-out 2-bar and 1-bar repeat signs in the solo sections C and D are expanded into full bars.
+	- the fermata on the last pass and the "last x: rit." instruction at the end of the head are not written.
+	- the piano voicings and the left-hand sample voicings printed in the bass staff are ignored; only the melody is kept.
+	- uncertain bars: the accidentals in B bars 17-30 (many chromatic notes) and the exact chord positions in B bars 24-29.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		des2.:maj7/c | c2.:maj7.5+ | bes2.:maj7.5+/c | aes2.:maj7.5+/c | \myEndLine
+		a2.:m | f2.:maj7.5-/a | a2.:m6 | f2.:maj7.5-/a | \myEndLine
+		des2.:maj7/c | c2.:maj7.5+ | bes2.:maj7.5+/c | aes2.:maj7.5+/c | \myEndLine
+		a2.:m | fis2.:m9^7/cis | bes2.:maj7 | f2.:3.5+.9+ | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+		ces2.:maj7/ees | ces2.:maj7/ees | d2.:maj7/ees | des2.:maj7/ees | \myEndLine
+		c2.:maj7.5+/ees | aes2.:m9^7/ees | aes2.:dim/ees | aes2.:dim/ees | \myEndLine
+		ces2.:maj7/ees | ces2.:maj7/ees | fis2.:m9^7/cis | des2.:maj7/c | a2.:m9^7/b | \myEndLine
+		bes2.:maj7 | a2.:m | f2.:maj7.5-/a | a2.:m6 | f2.:maj7.5-/a | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		des2.:maj7/c | c2.:maj7.5+ | bes2.:maj7.5+/c | aes2.:maj7.5+/c | \myEndLine
+		a2.:m | f2.:maj7.5-/a | a2.:m | f2.:maj7.5-/a | \myEndLine
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	cis2.:m9 | a2.:maj9.5+/cis | cis2.:m9 | a2.:maj9.5+/cis | \myEndLine
+	cis2.:m9 | a2.:maj9.5+/cis | cis2.:m9 | cis2.:m9 | \myEndLine
+	a2.:m | f2.:maj7.5-/a | a2.:m | f2.:maj7.5-/a | \myEndLine
+	a2.:m | f2.:maj7.5-/a | a2.:m | a2.:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz Waltz" 4 = 122
+	\time 3/4
+	\key c \major
+
+	\repeat volta 2 {
+		aes'4 ees''4. bes''8 | e''2 ~ e''8 a'8 | d''2 ~ d''8 cis''16 d''16 | \tuplet 4/3 { g''4 e''4 a'4 g'4 } |
+		e'2. ~ | e'2. ~ | e'2. ~ | e'2. |
+		aes'4 ees''4. bes''8 | e''2 ~ e''8 a'8 | d''2 ~ d''8 cis''16 d''16 | \tuplet 4/3 { g''4 e''4 a'4 g'4 } |
+		e'2 ~ e'8 a'8 | fis'2 ~ fis'8 gis'8 | a'2 ~ a'8 b'8 | cis''2 ~ cis''8 ees''8 |
+
+		f''2 ~ f''8 ees''16 des''16 | ces''2 ~ ces''8 bes'8 | a'8 fis''8 ~ fis''4. a'8 | aes'8 f''8 ~ f''2 |
+		aes'8 e''8 ~ e''2 | aes'8 ees''8 ~ ees''2 | aes'8 d''8 ~ d''2 ~ | d''2. |
+		f''2 ~ f''8 ees''16 des''16 | ces''2 ~ ces''8 bes'8 | a'8 fis''8 ~ fis''4. a'8 | aes'4 ees''4 bes''4 | b''4 e''4 a'4 |
+		\tuplet 4/3 { a''4 d''4 g'4 f'4 } | e'2. ~ | e'2. ~ | e'2. ~ | e'2. |
+	}
+
+	\repeat volta 2 {
+		r2. | r2. | r2. | r2. |
+		r2. | r2. | r2. | r2. |
+	}
+
+	r2. | r2. | r2. | r2. |
+	r2. | r2. | r2. | r2. |
+	r2. | r2. | r2. | r2. |
+	r2. | r2. | r2. | r2. |
+}
+{% endif %}

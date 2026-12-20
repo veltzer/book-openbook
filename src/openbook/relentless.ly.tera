@@ -1,0 +1,105 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Relentless"
+style = "Jazz"
+composer = "Bob Mintzer"
+piece = "Fast Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2d3f9772-efdf-45ce-85d1-ae66988b376e"
+location = "New_Real_3:315"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 3 pages: real_books_archive.gi/newreal3.pdf, PDF pages 325-326, printed pages 315-316.
+	- form as printed: Intro (piano solo vamp, 2 bars repeated, then a 2-bar lead-in), A (12 bars, repeated), B (12 bars, repeated; the last-bar notes in brackets are marked for the first time only), C (6-bar solo section, slashes). Solos on AABBC, then D, D.S. al Coda.
+	- tempo is the printed metronome mark.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- letter D (8-bar piano/bass/tenor interlude, 2-voice on a grand staff) and the Coda vamp (Em9 / A13, tenor fills) are not transcribed.
+	- C bars 3-4 are marked with a "2" repeat sign: transcribed as A13 repeated.
+	- B bar 11 (F#m9): second and third notes read as G#4 dotted quarter, G#4 eighth.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		e1:m9 | a1:13 |
+	}
+	e1:m9 | a1:13 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		e1:m7.11 | a1:13/e | c1:13/e | c1:13/e | \myEndLine
+		e1:m7.11 | a1:13/e | c1:13/e | d2:m9 g2:13 | \myEndLine
+		bes1:maj7/c | a1:7.5+ | fis1:m9 | b1:7.9+.5+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		d1:maj7/e | e1:9 | d1:maj7/e | e2:9 ees2:9 | \myEndLine
+		c1:maj7/d | d1:9 | c1:maj7/d | d2:9 d2:7.9+.5+ | \myEndLine
+		g1:m9 | c1:13.11+.9- | fis1:m9 | b1:7.9+.5+ | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1:maj7/a | a1:13 | a1:13 | a1:13 | \myEndLine
+	g1:maj7/a | fis2:m9 b2:7.9+.5+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast Swing" 4 = 316
+	\time 4/4
+	\key e \minor
+
+	\repeat volta 2 {
+		r1 | r1 |
+	}
+	r1 | r2 r4 e'4 |
+
+	\repeat volta 2 {
+		b'2~ b'8 a'4 g'8 | e'2. d'4 | c'4 g'4 e'2~ | e'2 d'8 e'8 g'8 a'8 |
+		b'2~ b'8 a'4 g'8 | e'2. d'4 | c'4 g'8 d'8 e'2~ | e'4. g'8 r8 e'8 r8 g'8 |
+		d'2 e'2 | f'2 g'2 | gis'2 b'2 | d''2 c''2 |
+	}
+
+	\repeat volta 2 {
+		cis''2~ cis''8 b'4 a'8 | e'4 a'4 fis'2~ | fis'4. e'8 b4 e'8 b8 | cis'4. e'8 r2 |
+		b'2~ b'8 a'4 g'8 | d'4 g'4 e'2~ | e'4. d'8 c'4 d'4 | c'4 d'4 r2 |
+		a'2~ a'8 g'4 f'8 | ees'2 r2 | gis'4. gis'8 fis'4 e'4 | d'2 g'8 a'8 b'4 |
+	}
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 |
+}
+{% endif %}

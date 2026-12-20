@@ -1,0 +1,87 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Heebie Jeebies"
+style = "Jazz"
+composer = "Boyd Atkins"
+piece = "Moderato"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d37d4fef-0ceb-418a-a9a2-a21de30065d6"
+location = "Hal_Leonard_Real_Jazz_Book:146"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 144, printed page 146.
+	- form as printed: A (7 bars) - B (8 bars) - C (2 bars with 1st/2nd endings), one repeat over the whole tune.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the pickup c'' printed at the end of the 1st ending (leading back to the top, with an Adim chord) is not transcribed; bar 1 already starts on that c''.
+	- chord changes sit on the printed chord symbols; where a symbol is printed over an anticipated eighth it is placed on the following beat.
+	- uncertain bars: 6, 13 (accidentals).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees1 | ees1:7 | aes4 des4:7 aes2 | \myEndLine
+		b1:dim7 | ees2:7 bes2:7 | fis2:dim7 ees2:7/g | aes2 f2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes2:9 ees2:7 | ees1 | ees1:7 | aes4 des4:7 aes2 | \myEndLine
+	aes1:7 | des2:6 e2:7 | aes2 f2:7 | bes2:7 ees2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	aes4 c4:7 f2:7 | bes2:7 ees2:7 |
+	} \alternative {
+		{ aes1 | \myEndLineVolta }
+		{ aes4 des4:7 aes2 | \myEndLine }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderato"
+	\time 2/2
+	\key aes \major
+
+	\repeat volta 2 {
+		c''4 c''8. bes'16 c''8 ees''4. | r8. bes'16 c''8. bes'16 c''8 ees''4. | f'4 f'8. ees'16 aes'2 |
+		r8. ees'16 f'8. ees'16 f'8 aes'4. | g'2 aes'2 | a'8 a'4 bes'8 ~ bes'2 | aes'2 c''2 |
+
+		c''8 c''4 bes'8 ~ bes'2 | c''4 c''8. bes'16 c''8 ees''4. | r8. bes'16 c''8. bes'16 c''8 ees''4. | f'4 f'8. ees'16 aes'2 |
+		r8. ees'16 f'8. ees'16 f'8 aes'4. | bes'8 bes'4 b'8 ~ b'4 b'4 | c''8 f''4 f'8 ~ f'2 | c''8. bes'16 c''8. bes'16 ees''8 c''4. |
+
+		aes'4 c''8. b'16 c''8 f'4. | c''8. bes'16 c''8. bes'16 ees''8 c''4. |
+	} \alternative {
+		{ aes'2. ~ aes'4 | }
+		{ aes'2 ~ aes'8. r16 r4 | }
+	}
+}
+{% endif %}

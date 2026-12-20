@@ -1,0 +1,78 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Inside"
+style = "Jazz"
+composer = "Kevin Eubanks"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "496e9b84-07ee-45dc-a025-2f8869e4f951"
+location = "Hal_Leonard_Real_Jazz_Book:179"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 177, printed page 179.
+	- form as printed: A (11 bars, repeated from the top after bar 11) - B (28 bars), no further repeats; 3/4.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the key signature (4 sharps) is kept throughout although the last bars use chords such as CM7#11 and FM7#11; accidentals follow the scan.
+	- chord changes are placed on beats 1 and 3 next to the printed symbols; chords such as E(add9) are written as e:3.5.9.
+	- uncertain bars: 9 and 12 (pitches above the staff: B/C# and C#/B), 19-20 (C#, B, A#, G#).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		dis2.:m7.5- | gis2.:7.5- | cis2.:m7 | fis2:7sus4 fis4:7 | b2.:m7 | e2.:11.9- | d2.:m/a | a2 e4/gis | \myEndLine
+		dis2.:7.9+.5+ | a2./e | e2.:3.5.9 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	gis2.:7/bis | cis2.:m7 | fis2.:7/ais | b2. | \myEndLine
+	e2/gis fis4/ais | b2. | cis2:m7 dis4:m7 | f2.:7.9+ | fis2./e | dis2.:m11.5- | e2.:3.5.9 | e2.:3.5.9 | \myEndLine
+	cis2.:m7 | fis2:7sus4 fis4:7 | b2 fis4/b | e2./fis | e2.:m | b2 fis4/b | e2./fis | e2.:m | \myEndLine
+	a2.:maj7.11+ | gis2.:7.9- | cis2.:m7 | c2.:maj7.11+ | f2.:maj7.11+ | f2.:maj7.11+ | f2.:maj7.11+ | f2.:maj7.11+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately"
+	\time 3/4
+	\key e \major
+
+	\repeat volta 2 {
+		gis''4. fis''8 ~ fis''4 | a''2 \tuplet 3/2 { a''8 gis''8 fis''8 } | e''4. fis''8 ~ fis''4 | cis''2 r4 | d''4. e''8 ~ e''4 | b'4. a'8 ~ a'4 | d''2 r4 | cis''4. e''8 ~ e''4 |
+		b''2 ~ \tuplet 3/2 { b''8 cis'''8 b''8 } | a''2. | gis''2 r4 |
+	}
+
+	gis''4. fis''4 e''8 | e''2 r4 | fis''4. cis''8 ~ cis''4 | dis''2. |
+	e''4. fis''8 ~ fis''4 | dis''2 r4 | e''4. fis''8 ~ fis''4 | cis'''2 b''4 | ais''2 gis''4 | fis''2. | b'2. ~ | b'2 r4 |
+	e''2. | b'4. a'8 ~ a'4 | dis''4. cis''8 ~ cis''4 | e''2. ~ | e''2 r4 | dis''4. cis''8 ~ cis''4 | e''2. ~ | e''2. |
+	gis''4. fis''8 ~ fis''4 | a''2 ~ \tuplet 3/2 { a''8 gis''8 fis''8 } | e''4. fis''8 ~ fis''4 | d''4. e''8 ~ e''4 | b'2. ~ | b'2. ~ | b'2. ~ | b'2. |
+}
+{% endif %}

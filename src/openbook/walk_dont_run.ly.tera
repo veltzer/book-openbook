@@ -1,0 +1,135 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Walk Don't Run"
+style = "Jazz"
+composer = "Johnny Smith"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0f7a0afd-0a5f-416f-96d0-d1f95069aa23"
+location = "Hal_Leonard_Real_Jazz_Book:357"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 359, printed page 357.
+	- form as printed: one 31-bar chorus (A) repeated, with 1st and 2nd endings; cut time; N.C. bar in the middle.
+	TODO:
+	- proofread every note, rhythm, chord and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 16 (N.C. run), bar 32 (1st ending) first note pitch; tempo is an editorial suggestion.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		a1:m7 |
+		f2 e4:aug e4:7 |
+		a1:m7 |
+		f2 e4:m d4:m |
+		c1 |
+		g1:7 |
+		c1 | \myEndLine
+		e1:7 |
+		a1:m7 |
+		f2 e4:aug e4:7 |
+		a1:m7 |
+		f2 e4:m d4:m |
+		c1 |
+		g1:7 | \myEndLine
+		c1 |
+		s1 |
+		c1 |
+		c1 |
+		a1:m |
+		a1:m | \myEndLine
+		f1 |
+		e1 |
+		a1:m |
+		e1 |
+		a1:m7 |
+		f2 e4:aug e4:7 | \myEndLine
+		a1:m7 |
+		f2 e4:m d4:m |
+		c1 |
+		g1:7 |
+		c2 c4:6 c4:6 |
+	} \alternative {
+		{
+			c1 | \myEndLineVoltaNotLast
+		}
+		{
+			c1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately" 2 = 120
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+		a'1 |
+		r8 g'8 a'8 c''8 ~ c''4 b'4 |
+		a'1 |
+		r8 g'8 a'4 g'4 f'4 |
+		e'4. e'8 ~ e'2 |
+		r8 d'8 e'8 f'8 e'4 d'4 |
+		c'2 c'8 d'4 e'8 |
+		r8 gis'8 g'8 g'8 g'8 g'8 g'4 |
+		a'1 |
+		r8 g'8 a'8 c''8 ~ c''4 b'4 |
+		a'1 |
+		r8 g'8 a'4 g'4 f'4 |
+		e'4. e'8 ~ e'2 |
+		r8 d'8 e'8 f'8 e'4 d'4 |
+		c'4 e'4 c'8 d'4 c'8 |
+		r8 ^ "N.C." g8 a8 b8 c'8 d'8 e'8 f'8 |
+		g'4. g'8 ~ g'2 |
+		r8 c''4 g'8 c''8 c''8 c''8 c''8 |
+		r8 c''4 r8 c''2 |
+		c''1 |
+		a'8 f'8 c'8 a'8 ~ a'8 f'8 c'4 |
+		b'8 g'8 e'8 b'8 ~ b'8 g'8 e'4 |
+		c''1 |
+		e'4 d'4 c'4 b4 |
+		a'1 |
+		r8 g'8 a'8 c''8 ~ c''4 b'4 |
+		a'1 |
+		r8 g'8 a'4 g'4 f'4 |
+		e'4. e'8 ~ e'2 |
+		r8 d'8 e'8 f'8 e'4 d'4 |
+		c'4 e'4 c'4 a4 |
+	} \alternative {
+		{
+			c'8 e'8 e'8 e'8 e'8 e'8 e'4 |
+		}
+		{
+			c'4 g'8 e''8 ~ e''2\fermata |
+		}
+	}
+}
+{% endif %}

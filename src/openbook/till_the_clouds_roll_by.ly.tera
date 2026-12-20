@@ -1,0 +1,85 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Till the Clouds Roll By"
+style = "Jazz"
+composer = "Jerome Kern"
+poet = "P.G. Wodehouse"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "82c6a3bd-da6a-4dbf-a3bf-35635c8d7aaf"
+location = "Hal_Leonard_Real_Jazz_Book:351"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 353, printed page 351.
+	- form as printed: pickup, then 30 bars (written as parts A-C) repeated with 1st/2nd endings. From the musical Oh Boy!
+	TODO:
+	- uncertain: the exact beat where chords change in the Bbm7/Eb7 bars (placed at beat 3) and the 2nd-ending chord.
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	\repeat volta 2 {
+		ees2:maj7 c2:7.9- | f2:m7 bes2:7 | ees1:6 | ees1:6 | f1:m11 | bes1:7 | \myEndLine
+		ees1:maj7 | bes2:m7 ees2:7 | aes1:maj7 | f2:m7 bes2:9 | ees1 | c1:m7 | f1:m7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:9 | f1:m7 | bes1:7 | ees2:maj7 c2:7.9- | f2:m7 bes2:7 | ees1:6 | ees1:6 | \myEndLine
+	f1:m11 | bes1:7 | ees1:maj7 | bes2:m7 ees2:7 | aes1:maj7 | f2:m7 bes2:9 | ees2 des2:13 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c1:7.9- | f1:7 | bes1:7 |
+	} \alternative {
+		{ ees1:6 | f2:m7 bes2:7 | \myEndLineVolta }
+		{ ees1 | ees1 | \myEndLine }
+	}
+	\endPart
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately"
+	\time 4/4
+	\key ees \major
+
+	\partial 2 bes4 ees'4 |
+	\repeat volta 2 {
+		g'1~ | g'4 f'8 ees'8 f'4 g'4 | ees'2 bes2~ | bes2 ees'4 g'4 | bes'1~ | bes'4 aes'8 g'8 aes'4 bes'4 |
+		g'1~ | g'2 aes'4 bes'4 | c''2 f''2~ | f''4 ees''8 d''8 c''4 d''4 | bes'2 ees''2~ | ees''4 d''8 c''8 bes'4 c''4 | aes'1 |
+		g'1 | f'1~ | f'4 r4 bes4 ees'4 | g'1~ | g'4 f'8 ees'8 f'4 g'4 | ees'2 bes2~ | bes2 ees'4 g'4 |
+		bes'1~ | bes'4 aes'8 g'8 aes'4 bes'4 | g'1~ | g'2 aes'4 bes'4 | c''2 f''2~ | f''4 ees''8 d''8 c''4 d''4 | ees''2 bes'2~ |
+		bes'2 bes'4 c''4 | g'1 | f'1 |
+	} \alternative {
+		{ ees'1 | r2 bes4 ees'4 | }
+		{ ees'1~ | ees'2. r4 | }
+	}
+}
+{% endif %}

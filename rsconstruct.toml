@@ -3,6 +3,12 @@
 [build]
 # src_dirs entries name directories; "." (the whole tree) is a config error
 reject_dot_src_dirs = true
+# The sandbox (bwrap) refuses more than 9000 arguments, and one batch of all
+# the songs (over 3100) passes about three each: a cold build then fails in
+# derive_metadata. rsconstruct splits batches by argument bytes
+# (max_arg_len) but not by argument count, so cap the batch here; 1000
+# songs stay well under the limit.
+batch_size = 1000
 
 # ─── analyzers ───────────────────────────────────────────────────────────────
 

@@ -1,0 +1,122 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "You're Mine You"
+style = "Jazz"
+composer = "John W. Green"
+poet = "Edward Heyman"
+piece = "Slowly"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4042da72-7417-4592-b1e1-277000bc5cd6"
+location = "Hal_Leonard_Real_Jazz_Book:377"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 379, printed page 377.
+	- form as printed: one 32-bar chorus (A) with a quarter-note pickup; no repeats.
+	TODO:
+	- proofread every note, rhythm, chord and ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 5 and bar 13 chord positions (Cm7 held the whole bar); half-bar chord changes placed by label position; bar 32 has no chord (spacer); the written bar-22 chord is CM7 (major) as printed.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	c2:m7 f2:7 |
+	c2:m7 f2:7 |
+	c2:m7 f2:7 |
+	d2:m7 des2:dim7 |
+	c1:m7 | \myEndLine
+	f1:7 |
+	bes2:maj7 g2:7 |
+	c2:m7 f2:7 |
+	c2:m7 f2:7 |
+	c2:m7 f2:7 |
+	c2:m7 f2:7 |
+	d2:m7 des2:dim7 | \myEndLine
+	c1:m7 |
+	f1:7 |
+	bes2:maj7 ees2:7 |
+	d2:m7 g2:7 |
+	c2:m7 f2:7 |
+	bes2:maj7 g2:m7 |
+	c2:m7 f2:7 |
+	bes1:maj7 | \myEndLine
+	d2:m7 g2:7 |
+	c1:maj7 |
+	c2:m7.5- f2:7 |
+	d2:m7 g2:7 |
+	c2:m7 f2:7 |
+	c2:m7 f2:7 | \myEndLine
+	c2:m7 f2:7 |
+	d2:m7 des2:dim7 |
+	c1:m7 |
+	f1:7 |
+	bes1:maj7 |
+	s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Slowly" 4 = 60
+	\time 4/4
+	\key bes \major
+
+	\partial 4 d'4 |
+	f'2 f'2 ~ |
+	f'2 r2 |
+	f''8 ees''8 ees''8 d''8 d''4 c''4 |
+	c''8 bes'8 bes'8 a'8 a'4 g'4 |
+	r4 g'4 bes'4 d''4 |
+	f''2. f'4 |
+	g'1 ~ |
+	g'2 r4 d'4 |
+	f'2 f'2 ~ |
+	f'2 r2 |
+	f''8 ees''8 ees''8 d''8 d''4 c''4 |
+	c''8 bes'8 bes'8 a'8 a'4 g'4 |
+	r4 g'4 bes'4 d''4 |
+	f''2. f'4 |
+	bes'1 ~ |
+	bes'2 r2 |
+	bes'4 a'8 a'8 ~ a'2 |
+	c''4 bes'8 bes'8 ~ bes'2 |
+	r8 ees''8 ees''8 ees''8 f''4. ees''8 |
+	ees''4 d''2. |
+	c''4 b'8 b'8 ~ b'2 |
+	d''4 c''8 c''8 ~ c''2 |
+	r8 c''8 c''8 c''8 bes'4. c''8 |
+	d''4 d''2 d'4 |
+	f'2 f'2 ~ |
+	f'2 r2 |
+	f''8 ees''8 ees''8 d''8 d''4 c''4 |
+	c''8 bes'8 bes'8 a'8 a'4 g'4 |
+	r4 g'4 bes'4 d''4 |
+	f''2. d''4 |
+	bes'1 ~ |
+	bes'2 r2 |
+}
+{% endif %}

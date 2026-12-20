@@ -1,0 +1,108 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Friends"
+style = "Jazz"
+composer = "Chick Corea"
+piece = "Medium Latin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "dfe03540-3fdd-4c39-86d2-95f2fe0ec229"
+location = "New_Real_2:114"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned New Real Book Vol. 2 page: real_books_archive.gi/newreal2.pdf, PDF page 126, printed page 114.
+	- form as printed: Intro (8 bars, repeated, electric piano comping) - A (12 bars) - B (15 bars) - C (11 bars) - End (two-bar C vamp, repeated, fill and fade).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the intro is piano comping (chord voicings) and is given as rests; only the head (A, B, C) is transcribed.
+	- repeats not encoded: the A-B-C form is repeated for solos (head twice before solos, once after) and the page says D.S. al Coda; the coda sign is on the last C bar, the End vamp is the printed coda.
+	- B bars 3-4: the cue-size piano chord on bar 3 and the F#/A# chord on bar 4 (placed on the whole bar here); the melody C# is held across bars 2-5 as tied notes; check this.
+	- B bar 13 chord D6/9(add #11) is written d:6.9.11+; C bar 3 chord Ami(maj7) is written a:m7+.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		c1 | f1:6/c | c1 | f1:6/c | \myEndLine
+		c1 | f1:6/c | c1 | f1:6/c | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	c1:maj7 | f1:maj7/c | c1:maj7 | d1:9/c | \myEndLine
+	bes1:maj7/c | bes1:maj7/c | f1:m6/c | f1:m6/c | \myEndLine
+	c1:maj7 | f1:maj7/c | c1:maj7 | d1:9/c | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	e1:maj7/b | a1:maj7/b | e1:maj7/b | fis1/ais | d1:maj7/a | \myEndLine
+	f1:maj7/a | bes1:maj7/a | bes1:maj7/a | aes1:maj7 | aes1:maj7 | \myEndLine
+	f1:maj7 | f1:maj7 | d1:6.9.11+ | f1:m6/c | f1:m6/c | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c1/bes | c1/bes | a1:m7+ | f1:m6/c | f1:m6/c | \myEndLine
+	c1:maj7 | f1:maj7/c | a1:maj7 | a1:m7 | d1:m7 | g1:7.9- | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	\repeat volta 2 {
+		c1 | f1:6/c |
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Latin" 2 = 94
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+	}
+
+	g'1 | a'4 b'4 c''4 d''8 g'8~ | g'1 | r4 a'4 c''4. e''8 |
+	a'1 | r4 r8 e''8 d''4 c''8 e''8~ | e''4. d''8~ d''2~ | d''4. c''8 b'4. g'8~ |
+	g'1 | a'4 b'4 c''4 d''8 g'8~ | g'1 | \tuplet 3/2 { r4 a'4 b'4 } c''4 d''4 |
+
+	e''1 | dis''4 b'4 gis'4 d''8 cis''8~ | cis''1~ | cis''1~ | cis''4 a'4 fis'4 a'8 b'8~ |
+	b'2 g'4 e'4 | a'1~ | a'4 f'4 d'4 a'4 | g'1~ | g'4 g'4 bes'4 d''4 |
+	g'1~ | g'4 a'4 b'4 c''4 | gis'4 a'4 b'4 c''4 | e''1 | d''2 c''4 b'4 |
+
+	c''1~ | c''4 e''4 d''4 c''4 | gis'2 a'4 b'4 | c'1 | d'4 e'4 f'4 g'8 e'8~ |
+	e'1 | d'4 f'4 a'4 c''4 | e''1 | d''4 b'4 g'4 e'4 | c'1 | d'1 |
+
+	\repeat volta 2 {
+		r1 | r1 |
+	}
+}
+{% endif %}

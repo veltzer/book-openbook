@@ -1,0 +1,83 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Hot Toddy"
+style = "Jazz"
+composer = "Herb Hendler, Ralph Flanagan"
+poet = "Herb Hendler, Ralph Flanagan"
+piece = "Moderately fast"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f3473037-03a6-4588-8889-aa87e1c9394b"
+location = "Hal_Leonard_Real_Jazz_Book:150"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 148, printed page 150.
+	- form as printed: A (8 bars, repeated) - B (8 bars) - A' (8 bars, last bar a whole rest).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 15 chords: E9 for half a beat, then Eb9 held (written with a skip multiplier).
+	- uncertain bars: 15 (E9/Eb9 timing).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		es2:6/bes es2:9 | es2:6/bes es2:9 | aes2:maj7 aes2:6 | aes2:maj7 aes2:6 | \myEndLine
+		es2:6/bes es2:9 | es2:6/bes es2:9 | aes2:maj7 aes2:6 | aes2:maj7 aes2:6 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	aes2:6/ees aes2:9 | aes2:6/ees aes2:9 | des2:maj7 des2:6 | des2:maj7 des2:6 | \myEndLine
+	c2:6/g c2:9 | c2:6/g c2:9 | c4:6 e8:9 es4*5/2:9 | es1:9 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	es2:6/bes es2:9 | es2:6/bes es2:9 | aes2:maj7 aes2:6 | aes2:maj7 aes2:6 | \myEndLine
+	es2:6/bes es2:9 | es2:6/bes es2:9 | es2:6/bes es2:9 | aes1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately fast"
+	\time 4/4
+	\key aes \major
+
+	\repeat volta 2 {
+		r8 ees''4. des''8 ees''8 des''4 | ees''4 ees''4 des''8 ees''8 des''4 | ees''4 ees''8 c''8 ~ c''2 | ees''4 ees''8 c''8 ~ c''2 |
+		r8 ees''4. des''8 ees''8 des''4 | ees''4 ees''4 des''8 ees''8 des''4 | ees''4 ees''8 c''8 ~ c''2 | ees''4 ees''8 c''8 ~ c''2 |
+	}
+
+	r8 aes''4. ges''8 aes''8 ges''4 | aes''4 aes''4 ges''8 aes''8 ges''4 | aes''4 aes''8 f''8 ~ f''2 | aes''4 aes''8 f''8 ~ f''2 |
+	r8 c'''4. bes''8 c'''8 bes''4 | c'''4 c'''4 bes''8 c'''8 bes''4 | c'''4 fis''8 f''8 ~ f''4. f''8 | r1 |
+
+	r8 ees''4. des''8 ees''8 des''4 | ees''4 ees''4 des''8 ees''8 des''4 | ees''4 ees''8 c''8 ~ c''2 | ees''4 ees''8 c''8 ~ c''2 |
+	r8 ees''4. des''8 ees''8 des''4 | ees''4 ees''4 des''8 ees''8 des''4 | ees''4 ees''4 des''8 ees''8 c''8 aes'8 | r1 |
+}
+{% endif %}

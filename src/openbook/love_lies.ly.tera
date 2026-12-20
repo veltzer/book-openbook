@@ -1,0 +1,85 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Love Lies"
+style = "Jazz"
+composer = "Carl Sigman, Ralph Freed, Joseph Meyer"
+poet = "Carl Sigman, Ralph Freed, Joseph Meyer"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "77ce2473-19a9-42a0-87bb-9c7a1a213670"
+location = "Hal_Leonard_Real_Jazz_Book:217"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 215, printed page 217.
+	- form as printed: A (10 bars) with 1st ending (6 bars, repeat back to the top) and 2nd ending (6 bars), 22 bars in all.
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: bar 10 (pitch of the dotted quarter and the chord change), bar 18 (the first two beats carry no printed chord; Eb/Bb is carried over).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees1:6 | ees2:6 e2:dim7 | f1:m7 | bes2:7 ees2:7 | \myEndLine
+		aes1 | aes2 d4:7/a d4:7.5-/aes | g2:7sus4 g2:7 | g1:7 | \myEndLine
+		aes1:6 | aes2:6 a2:dim7 |
+	} \alternative {
+		{
+			ees1 | ees2 ges2:dim7 | \myEndLineVoltaNotLast
+			f2.:m7 f4:aug | bes2:7 d4:7.5+ d4:7 | g4:7.5+ g4:7 c2:7 | f2:9 bes2:7.5+ | \myEndLineVoltaLast
+		}
+		{
+			ees1/bes | \myEndLineVoltaNotLast
+			ees2/bes c4:9 c4:7.5+ | f2:9 f2:7 | f2:m7/bes bes4:9 bes4:7.9- | ees4 aes2:6 aes4:7 | ees1:6 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately" 4 = 100
+	\time 4/4
+	\key ees \major
+
+	\repeat volta 2 {
+		c''2 g'2~ | g'2 fis'8 g'8 f'8 g'8 | bes'4. bes'8 f'2~ | f'2 g'2 |
+		aes'2 es'2~ | es'2 d'8 es'8 d'8 es'8 | g'4. g'8 d'2~ | d'1 |
+		f'2 c'2~ | c'8 c'8 d'8 es'8 d''4. g'8 |
+	} \alternative {
+		{
+			g'1~ | g'4 d''4 d''4 c''4 |
+			aes'4 aes'8 aes'8 aes'2~ | aes'4 d''4 d''4 c''4 | g'2 bes'2 | b'2 es''2 |
+		}
+		{
+			es''1~ |
+			es''4 d''8 es''8 d''4 c''4 | g'2 c'2~ | c'8 c'8 d'8 es'8 g'4. g'8 | es'1~ | es'2. r4 |
+		}
+	}
+}
+{% endif %}

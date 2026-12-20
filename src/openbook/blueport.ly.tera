@@ -1,0 +1,82 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Blueport"
+style = "Jazz"
+composer = "Art Farmer"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3eb23ce3-bc77-4a2b-a8db-e48028492085"
+location = "Hal_Leonard_Real_Jazz_Book:55"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 53, printed page 55.
+	- form as printed: a 12-bar blues in cut time, repeated (1st ending a whole-bar rest, 2nd ending with a short fill), followed by a second 12-bar chorus.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain: whether the last eighth of bars 16 and 17 of the second chorus carries a sharp, and the bar and chord split of the first-ending bar.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1 | f1 | f1 | \myEndLine
+		f1 | bes1:7 | bes1:7 | f1 | \myEndLine
+		f1 | c1:7 | c1:7 | f1 | \myEndLine
+	} \alternative {
+		{ f1 | \myEndLineVolta }
+		{ f1 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1 | f1 | f1 | f1 | \myEndLine
+	bes1:7 | bes1:7 | f1 | f1 | \myEndLine
+	c1:7 | c1:7 | f1 | c1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately"
+	\time 2/2
+	\key f \major
+
+	\repeat volta 2 {
+		f''8 f''8 r4 r4 f'8 f'8~ | f'8 f'8 a'8 f'8 bes'4. f'8 | a'8 f'8 bes'8 a'8~ a'8 f'8 r4 |
+		r1 | f''8 f''8 r4 r4 f'8 f'8~ | f'8 f'8 aes'8 f'8 bes'4. f'8 | a'8 f'8 bes'8 a'8~ a'8 f'8 r4 |
+		r1 | f''8 f''8 r4 r4 f'8 f'8 | f'8 f'8 a'8 f'8 bes'4. f'8 | a'8 f'8 bes'4~ bes'8 f'8 a'8 f'8 |
+	} \alternative {
+		{ r1 | }
+		{ bes'4. f'8 a'8 bes'8 a'8 gis'8 | }
+	}
+
+	a'8 c''8 d''4 c''4. gis'8 | a'8 c''8 d''8 c''8~ c''4. gis'8 | a'8 c''8 d''4 c''8 gis'8 \tuplet 3/2 { a'8 c''8 d''8 } | f''4 g''8 f''8~ f''4 r8 g'8 |
+	aes'8 c''8 d''4 c''4. g'8 | aes'8 c''8 d''8 c''8~ c''4 r8 gis'8 | a'8 c''8 d''4 c''8 gis'8 \tuplet 3/2 { a'8 c''8 d''8 } | f''4 g''8 f''8~ f''4 r8 a'8 |
+	bes'8 c''8 d''8 c''8~ c''8 d''16 c''16 bes'8 c''8 | d''8 c''8~ c''8 d''16 c''16 bes'8 c''8 d''8 c''8~ | c''8 d''16 c''16 a'8 c''8 d''8 c''8~ c''8 d''16 c''16 | bes'8 c''8 d''8 c''8~ c''8 d''16 c''16 bes'8 c''8 |
+}
+{% endif %}

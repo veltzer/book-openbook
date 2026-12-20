@@ -1,0 +1,80 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I'm Gonna Go Fishin'"
+style = "Jazz"
+composer = "Duke Ellington, Peggy Lee"
+poet = "Duke Ellington, Peggy Lee"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7077138b-55f3-4339-bcca-da70e0f79e25"
+location = "Hal_Leonard_Real_Jazz_Book:175"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 173, printed page 175.
+	- form as printed: 4 printed lines (7, 7, 6 and 4 bars), verse repeated three times; 1st/2nd ending and 3rd ending carry the same notes.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- chord labels sit over only some bars; the chord is held until the next printed symbol (Fm6 bars 1-5, Eb7 bars 6-8, etc.).
+	- written as a three-time repeat (volta 3) with a shared 1st/2nd ending and a 3rd ending.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 3 {
+		f2.:m6 | f2.:m6 | f2.:m6 | f2.:m6 | f2.:m6 | es2.:7 | es2.:7 | \myEndLine
+		es2.:7 | f2.:m6 | f2.:m6 | f2.:m6 | f2.:m6 | f2.:m6 | es2.:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	es2.:7 | es2.:7 | des2.:6 | des2.:6 | d2.:dim | d2.:dim | \myEndLine
+	f2.:m6 | f2.:m6 |
+	} \alternative {
+		{ des2:9 c4:9 | f2.:m6 | \myEndLineVolta }
+		{ des2:9 c4:9 | f2.:m6 | \myEndLine }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately"
+	\time 3/4
+	\key aes \major
+
+	\repeat volta 3 {
+		f'4 aes'4 f'4 | aes'4 f'4 r4 | r2. | r2. | aes'4 f'4 f'4 | ees'4 f'4 r4 | r2. |
+		r2. | f'4 aes'4 f'4 | aes'4 f'4 r4 | r2. | r2. | aes'4 f'4 f'4 | ees'4 f'4 r4 |
+
+		r2. | r2. | r4 c''8 c''8 bes'4 | aes'4 f'4 des'4 | aes'4 f'4 d'4 | b4 r4 r4 |
+		f'8 f'8 aes'8 f'8 aes'4 | f'4 aes'4 f'4 |
+	} \alternative {
+		{ ees'4 ees'4 e'4 | f'4 r4 r4 | }
+		{ ees'4 ees'4 e'4 | f'4 r4 r4 | }
+	}
+}
+{% endif %}

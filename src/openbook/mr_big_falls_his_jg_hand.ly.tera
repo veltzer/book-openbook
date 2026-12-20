@@ -1,0 +1,70 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Mr. Big Falls His J.G. Hand"
+style = "Jazz"
+composer = "Art Pepper"
+piece = "Medium Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "eb2b01c0-24a4-4e97-85d3-1c5f4da9cb43"
+location = "Hal_Leonard_Real_Jazz_Book:226"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page(s) 224, printed page(s) 226.
+	- form as printed: 12-bar blues, repeated with 1st/2nd endings (the 2nd ending closes on a fermata).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1:7 | g1:7 | g1:7 | g1:7 | \myEndLine
+		c1:7 | c1:7 | g1:7 | g1:7 | \myEndLine
+		d1:7 | c1:7 |
+	} \alternative {
+		{ g1:7 | g1:7 | \myEndLineVolta }
+		{ g1:7 | g1:7 | \myEndLine }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Blues"
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+		f''8 r8 e''8 r8 f''8 e''8 r8 f''8~ | f''4 e''8 r8 d''8 e''8 r4 | r8 g'8 g'8 g'8 b'8 d''8 e''8 g''8~ | g''4. f''16 d'' f'' g'' r8 r4 |
+		r2 r8 g'8 a'8 c''8~ | c''4 f''8 e''8 c''8 bes'8 r4 | f''8 r8 e''8 r8 f''8 e''8 r8 f''8~ | f''4 e''8 r8 d''8 g'8 r4 |
+		r8 a'8 a'8 a'8 c''8 a''8 r4 | c''8 c''8 c''8 c''8 e''8 bes''8 r4 |
+	} \alternative {
+		{ f''8 r8 e''8 r8 f''8 e''8 r8 f''8~ | f''4 es''4~ es''8 r8 r4 | }
+		{ f''8 r8 e''8 r8 f''8 e''8 r8 f''8~ | f''4 d''8 r8 c''8 bes'4. | }
+	}
+}
+{% endif %}

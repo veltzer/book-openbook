@@ -1,0 +1,81 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Lonely Girl"
+style = "Jazz"
+composer = "Neal Hefti"
+poet = "Ray Evans, Jay Livingston"
+piece = "Slow Bossa Nova"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "688427cf-888f-4a4c-a67c-6538aadc0e3d"
+location = "Hal_Leonard_Real_Jazz_Book:210"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 208, printed page 210.
+	- form as printed: one 40-bar chorus (no repeats), written here as A (12 bars), B (12 bars) and C (16 bars).
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: bar 24 (the last bar of the fourth line) has no chord printed in the scan; Db is carried over from the previous bar.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:m | des1:maj7 | g1:m7.5- | c1:m7 | bes1:m6 | c1:m7 | \myEndLine
+	des1 | g1:7.9+ | c1:7 | des1:maj7 | bes2:m7 ees2:9 | aes1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:m6 | c1:m7 | f1:m | e1:dim7 | ees1:m7 | aes1:7.9- | \myEndLine
+	des1 | bes1:m7 | ees1:m7 | aes1:7.9- | des1 | des1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1:m7.5- | c1:7.9- | f1:m | des1:maj7 | g1:7.9+ | c1:m7 | \myEndLine
+	f1:m | f1:m | f1:m | des1:maj7 | g1:m7.5- | \myEndLine
+	c1:m7 | bes1:m6 | c1:m7 | f1:m | f1:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Slow Bossa Nova" 4 = 80
+	\time 4/4
+	\key f \minor
+
+	c''2. bes'4 | aes'2. g'4 | f'2. bes'4 | g'4 es'2. | f'2. bes'4 | g'2. es'4 |
+	f'4 bes'2.~ | bes'1 | c''2. bes'4 | aes'2. g'4 | f'2. bes'4 | g'4 es'2. |
+
+	f'2. bes'4 | g'2. es'4 | bes'4 c''2.~ | c''2 des''2 | es''2. des''4 | c''2. es''4 |
+	des''2 \tuplet 3/2 { aes'4 aes'4 aes'4 } | aes'4 aes'2. | es''2. des''4 | c''2. es''4 | des''2 \tuplet 3/2 { aes'4 aes'4 aes'4 } | aes'4 aes'2. |
+
+	des''2. c''4 | bes'2. des''4 | c''2 \tuplet 3/2 { f'4 f'4 f'4 } | f'4 f'2. | bes'2. aes'4 | g'2 c'4 es'4 |
+	es'4 f'2.~ | f'2 r2 | c''2. bes'4 | aes'2. g'4 | f'2. bes'4 |
+	g'4 es'2. | f'2. bes'4 | g'2. es'4 | es'4 f'2.~ | f'2 r2 |
+}
+{% endif %}

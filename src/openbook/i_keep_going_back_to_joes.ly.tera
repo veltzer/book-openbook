@@ -1,0 +1,93 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I Keep Going Back to Joe's"
+style = "Jazz"
+composer = "Marvin Fisher, Jack Segal"
+poet = "Marvin Fisher, Jack Segal"
+piece = "Slow Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "25e7dbd6-a1df-4028-a42b-71c2d66843f4"
+location = "Hal_Leonard_Real_Jazz_Book:162"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 160, printed page 162.
+	- form as printed: 2-sixteenth pickup, A (7 bars with 1st/2nd endings, repeat) - B (6 bars) - C (8 bars, ends on a fermata).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- chord changes are placed on the beats they are printed over; bars with 3 or 4 chords per bar follow the symbol spacing.
+	- uncertain bars: 7 and 10 (low B/C below the staff), 11 (the two low notes).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c2:maj9 des2:9 | d2:9 es2:9 | aes2:maj7 d4:m7.5- des4:maj7 | \myEndLine
+		c2:maj7 c2:9 | f2:maj7 bes2:13 | e2:m7 a2:m | fis2:m7.5- b2:7.9- | \myEndLine
+	} \alternative {
+		{ e4:m ees4:dim7 d4:m7 g4:7 | \myEndLineVolta }
+		{ e1:maj7 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f4:maj7 f4:6 e2:m | f4:maj7 f4 e2:m | \myEndLine
+	fis2:m7.5- b2:7.9- | e2:maj7 d4:m7 g4:7 | c2:maj9 des2:9 | d2:9 es2:9 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	aes2:maj7 d4:m7.5- des4:maj7 | c2:maj7 c2:9 | f2:maj7 bes2:13 | e2:m a2:9 | \myEndLine
+	d2:9 d4:m7 g4:9 | c2:maj7 des2:9 | d2:9 d4:7.9+ des4:7.9+ | c1:7.9+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Slow Blues"
+	\time 4/4
+	\key c \major
+
+	\partial 8 g'16 a'16 |
+
+	\repeat volta 2 {
+		b'8 c''8 b'8 g'8 bes'4. g'16 a'16 | b'8 c''8 b'8 g'8 bes'8 g'4. | r4 bes'16 a'16 aes'16 ees'16 g'8 ges'8 f'8 c'8 |
+		e'1 | e'8 c'8 c'8 g'8 e'8 c'8 c'4 | g'8 e'8 e'8 b'8 g'8 e'8 e'4 | a'8 fis'8 f'8 c''8 a'8 f'8 f'8 c'8 |
+	} \alternative {
+		{ b'2. r8 g'16 a'16 | }
+		{ b'2. r8 b'16 c''16 | }
+	}
+
+	d''8 c''8 b'8 a'8 b'4. b'16 c''16 | d''8 c''8 b'8 a'8 b'4. b'16 c''16 |
+	d''8 c''8 b'8 a'8 b'8 b8 c'8 b'8 | gis'2 g'4. g'16 a'16 | b'8 c''8 b'8 g'8 bes'4. g'16 a'16 | b'8 c''8 b'8 g'8 bes'8 g'4. |
+
+	r4 bes'16 a'16 aes'16 ees'16 g'8 ges'8 f'8 c'8 | e'1 | e'8 c'8 c'8 g'8 e'8 c'8 c'4 | g'8 e'8 e'8 b'8 g'8 e'8 e'4 |
+	c''8 a'8 a'8 e''8 c''8 a'8 a'8 e''8 | c''1 ~ | c''1 ~ | c''1\fermata |
+}
+{% endif %}

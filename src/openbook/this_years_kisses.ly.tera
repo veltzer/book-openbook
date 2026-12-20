@@ -1,0 +1,79 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "This Year's Kisses"
+style = "Jazz"
+composer = "Irving Berlin"
+piece = "Slowly"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2ea9a055-a7e1-4335-bca7-f7c7b8701b2e"
+location = "Hal_Leonard_Real_Jazz_Book:349"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 351, printed page 349.
+	- form as printed: 32 bars (written as parts A and B), repeated from the top with 1st/2nd endings. From the film On the Avenue.
+	TODO:
+	- uncertain: the chord change points inside the bars with two chords (read as beat 3) and the Ebdim bar of the 1st ending.
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:maj7 | e2:m7 a2:7 | d2:m7 g2:7 | d2:m7 g2:7 | c1:maj7 | d2:m7 g2:7 | \myEndLine
+		c1:maj7 | e2:m7 a2:7 | d2:m7 g2:7 | d2:m7 g2:7 | c1:maj7 | g2:m7 c2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:maj7 | f1:maj7 | f1:m7 | bes1:7 | c1:maj7 | \myEndLine
+	d1:7 | d1:m7 | g1:7 | c1:maj7 | e2:m7 a2:7 | d2:m7 g2:7 | \myEndLine
+	d2:m7 g2:7 | e2:m7.5- a2:7 | d2:m7 g2:7 |
+	} \alternative {
+		{ c2:maj7 ees2:dim | d2:m7 g2:7 | \myEndLineVolta }
+		{ c1:6 | c1:6 | \myEndLine }
+	}
+	\endPart
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Slowly"
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		g'2 g'2 | fis'8 g'4 a'8~ a'8 g'4. | r4 g'4 g'8 d'4 g'8~ | g'2 f'2 | e'1~ | e'2. r4 |
+		g'2 g'2 | fis'8 g'4 a'8~ a'8 g'4. | r4 g'4 g'8 d'4 g'8~ | g'2 f'2 | e'1~ | e'2. r4 |
+
+		c''2 c''2 | b'8 c''4 d''8~ d''2 | r8 c''4 b'8 c''4 c''4 | b'8 c''4 d''8~ d''2 | r8 c''4 b'8 c''4 c''4 |
+		b'8 c''4 d''8~ d''4 c''4 | d'1~ | d'2. r4 | g'2 g'2 | fis'8 g'4 a'8~ a'8 g'4. | r4 g'4 g'8 d'4 g'8~ |
+		g'2 f'2 | e'2 e'2 | f'8 d'4 c'8~ c'4 b4 |
+	} \alternative {
+		{ c'2 r2 | r1 | }
+		{ c'1~ | c'2. r4 | }
+	}
+}
+{% endif %}

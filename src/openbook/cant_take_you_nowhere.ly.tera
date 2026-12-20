@@ -1,0 +1,121 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Can't Take You Nowhere"
+style = "Jazz"
+composer = "Tiny Kahn, Al Cohen"
+poet = "Dave Frishberg"
+piece = "Loose Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1781f931-0d54-46ea-bd45-5a4774d851f0"
+location = "Hal_Leonard_Real_Jazz_Book:67"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal_Leonard_Real_Jazz_Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page(s) 65, printed page(s) 67.
+	- form as printed: pickup - A (28 bars with a repeat: 1st ending 6 bars, 2nd ending 2 bars) - B in E flat major (11 bars, repeated, 1st ending 1 bar, 2nd ending 3 bars with fermata, last bar tied into an open ending).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: the printed bar lines are missing in the middle of the two-bar phrases (assumed after 4 beats); exact beat positions of many chord symbols (anticipated by an eighth in the two-bar phrases); bar 8 of B (d'' or des'' on the last eighth); chord changes in the 2nd ending of B.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g2 g2:7 | c2 cis2:dim7 | g1 | \myEndLine
+		g2:7 s8 des4:9 c8:7 | s1 | s1 | s4 g2. | \myEndLine
+		b2:m7.5- e2:7 | a2:7 a2:m7 | d2:7sus4 d2:7 | g2 e2:m7 | \myEndLine
+		a4.:m7 d2:7sus4 s8 | g2 g2:7 | c2 s8 cis4.:dim7 | s4 g2./d | \myEndLine
+		g1:7 | c1:7 | s2 cis2:dim7 | g2/d c2:9 | \myEndLine
+		g4. e2:7.9+ s8 | a2:m7 d2:7sus4 | s4. a4:m7 ais4:dim7 g8 |
+	} \alternative {
+		{
+			s4 e2.:m7 | \myEndLineVolta
+			s2. s8 cis8:dim7 | cis4:dim7 c2.:m | g4/b bes4:dim7 a4:m7 g4 | d1:7.9+ | s1 | \myEndLineVolta
+		}
+		{
+			s1 | ces4:9 bes4:9 bes2:7.9- | \myEndLine
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		ees2 c2:m7 | f2:m7 fis2:dim7 | \myEndLine
+		g2:m7 c2:m7 | bes2:m7 ees2:7 | aes1:9 | des1:9 | ees1/g | \myEndLine
+		g2:m7 ges2:m7 | f2:m7sus4 c2:7.9- | des8:9 c4:9 ces8:9 bes2:9 | a2:m7.5- aes2:m |
+	} \alternative {
+		{
+			ees4/g ges4:m7 f8:m7 bes4.:7.9- | \myEndLineVolta
+		}
+		{
+			ees2/g ges4.:m7 f8:m7 | s2. e8:7.9+ ees8:maj9 | s1 | \myEndLine
+		}
+	}
+	\endPart
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Loose Swing" 4 = 140
+	\time 4/4
+	\key g \major
+
+	\partial 8 d'8 |
+
+	\repeat volta 2 {
+		g'4 bes'8 g'8 a'4 r8 e'8 | g'4 bes'8 g'8 a'4 r8 e'8 | g'4 bes'8 g'8 a'8 g'8 e'8 d'8 |
+		bes8 b4 g'8~ g'8 g'4 g'8~ | g'4 e'8 ees'8 d'8 g4. | r4 r8 g'8~ g'8 g'4 g'8~ | g'4 e'8 ees'8 d'8 g4. |
+		r2 r4 r8 e'8 | g'4 bes'8 g'8 a'4 r8 e'8 | g'4 bes'8 g'8 a'4 r4 | g'4 bes'8 g'8 a'8 g'8 e'8 d'8 |
+		bes8 b4 g'8~ g'8 g'4 g'8~ | g'4 e'8 ees'8 d'8 g4. | r4 r8 g'8~ g'8 g'4 g'8~ | g'4 e'8 ees'8 d'8 g4. |
+		r2 r4 r8 e'8 | g'4 bes'8 g'8 a'4 r8 e'8 | g'4 bes'8 g'8 a'4 r8 e'8 | g'4 bes'8 g'8 a'8 g'8 e'8 d'8 |
+		bes8 b4 g'8~ g'8 g'4 g'8~ | g'4 e'8 ees'8 d'8 g4. | r4 r8 g'8~ g'8 g'4 g'8~ |
+	} \alternative {
+		{
+			g'4 e'8 ees'8 d'8 g8 b8 d'8 |
+			c'8^"N.C." d'8 e'8 g'8 b'8 d''8 b'8 g'8~ | g'4 r4 r2 | r1 | r1 | r2 r4 r8 d'8 |
+		}
+		{
+			g'4 e'8 ees'8 d'8 g4. | r2 r4 g'4 |
+		}
+	}
+
+	\key ees \major
+	\repeat volta 2 {
+		bes'4 r4 r4 g'4 | aes'4 g'4 aes'8 a'4 bes'8~ |
+		bes'4 r4 r4 g'4 | aes'4 g'4 aes'4 g'8 aes'8~ | aes'8 bes'4.~ bes'2 | r8 ees'8 ees'8 ees'8 r8 ees'8 ees'8 ees'8~ | ees'4 r8 ees'8 g'4 bes'4 |
+		d''4 d''8 des''8~ des''4. des''8 | c''8 c''8 c''4 r4 g'8 bes'8~ | bes'8 a'4 aes'8 g'4 r8 ees'8~ | ees'8 ees'4 ees'8 ees'4 ees'4 |
+	} \alternative {
+		{
+			ees'4 ees'4 ees'8 g'4. |
+		}
+		{
+			ees'4 ees'4 ees'4 ees'8 ees'8~ | ees'8 c'16 d'16 \tuplet 3/2 { ees'8 c'8 d'8 } ees'4\fermata g'8 bes'8~ | bes'2~ bes'8 r8 r4 |
+		}
+	}
+}
+{% endif %}
