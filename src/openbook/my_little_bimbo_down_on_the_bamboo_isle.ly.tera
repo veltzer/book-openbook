@@ -1,0 +1,99 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "My Little Bimbo Down on the Bamboo Isle"
+style = "Jazz"
+composer = "Walter Donaldson, H. Grant Clarke"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "fcb02b89-7365-4a31-bc8f-2e7edb4dc386"
+location = "Firehouse_Jazz_Band:727"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 727 (title page: verse A and the first 16 bars of the chorus B) and 726 ("P.2", placed before the title page in the PDF: the last 8 bars of B and the 16 bars of C), concert pitch, 1920 tune.
+	- form as printed: verse A (16 bars), then the chorus B (24 bars) and C (16 bars) inside one repeat (the repeat opens at the start of B and closes at the end of C).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the accents on B bar 8 are not notated.
+	- chord changes that fall inside a bar are placed from their horizontal position over the notes; check them (B bar 8 and B bar 12 in particular).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees1 | s1 | f1:7 | s1 | \myEndLine
+	bes1:7 | s1 | ees2 e2:dim | bes2:7/f bes2:7 | \myEndLine
+	ees1 | s1 | bes1:7 | s1 | \myEndLine
+	f1:7 | s1 | s1 | bes1:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "B"
+		\startPart
+		ees2 e2:dim | bes2:7/f bes2:7 | ees1 | ees2 ees2:dim | \myEndLine
+		bes1:7 | s1 | ees1 | s2 bes4:7 c4:dim | \myEndLine
+		ees2 e2:dim | bes2/f g2:7 | c1:m | s2. ges4:7 | \myEndLine
+		bes1:7 | f1:7 | bes1 | s1 | \myEndLine
+		ees2 e2:dim | bes2:7/f bes2:7 | ees1 | ees2 ees2:dim | \myEndLine
+		bes1:7 | bes2:7 aes2:7 | g1:7 | bes1:7 | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		ees1 | ees1:7 | s1 | s1 | \myEndLine
+		aes1 | aes1:m | s1 | s2 b2:7 | \myEndLine
+		ees1 | s1 | ees2:7 des2:7 | c1:7 | \myEndLine
+		f1:7 | bes1:7 | ees2 aes2:7 | ees1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key ees \major
+
+	ees'4 ees'4 ees'4 g'4 | c''2. bes'8 g'8 | f'4 f'4 f'4 d''4 | c''2. c''4 |
+	d''4 aes'4 aes'4 aes'4 | aes'2. d''8 d''8 | c''4 g'4 g'4 g'4 | bes'2. bes'4 |
+	ees'4 ees'4 ees'4 g'4 | c''2. g'4 | f'4 f'4 f'4 bes'4 | d''2. r4 |
+	r4 ees''4 d''4 c''4 | ees''4 d''8 ees''8 d''8 c''8 r8 c''8 | ees''4 ees''4 d''4 c''4 | bes'1 |
+
+	\repeat volta 2 {
+		bes'4 bes'8 c''8 bes'4 g'4 | bes'4 aes'8 bes'8 g'4 f'4 | ees'4 g'2. | r4 bes'4 ees''4 c''4 |
+		d''4 aes'4 aes'2~ | aes'4 bes'4 d''4 bes'4 | c''4 g'4 g'2~ | g'4 g'4 aes'4 a'4 |
+		bes'4 bes'8 c''8 bes'4 g'4 | bes'4 aes'4 g'4 f'4 | ees'4 g'2 r4 | r4 g'4 g'4 ges'4 |
+		f'2 d''8 r8 r4 | ees'2 c''8 r8 r4 | d''4 d''8 cis''8 d''4 c''8 c''8 | d''4 c''4 aes'4 f'4 |
+		bes'4 bes'8 c''8 bes'4 g'4 | bes'4 aes'8 bes'8 g'4 f'4 | ees'4 g'2 g'4~ | g'4 bes'4 ees''4 c''4 |
+		d''4 aes'4 aes'2~ | aes'4 d''4 c''4 d''4 | b'1~ | b'4 r4 bes'2 |
+
+		bes'4 bes'4 bes'8 ees''8~ ees''4 | des''8 des''8 des''4 des''4 bes'4 | des''4 bes'4 bes'4 bes'4 | bes'2. r4 |
+		ees'4 ees'4 c''4. c''8 | ces''4 aes'8 aes'8~ aes'4 r8 bes'8 | ces''4 aes'4 aes'8 aes'4 aes'8~ | aes'4 r4 a'2 |
+		bes'4 bes'4 bes'4 bes'8 g'8 | bes'4 aes'4 g'4 f'4 | bes'1~ | bes'2. r4 |
+		c''4 c''8 d''8 c''4 d''4 | c''4 c''8 d''8 c''4 bes'4 | ees''1~ | ees''2. r4 |
+	}
+}
+{% endif %}

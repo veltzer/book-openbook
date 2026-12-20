@@ -1,0 +1,86 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "You're A Million Miles From Nowhere (When You're One Little Mile From Home)"
+style = "Jazz"
+composer = "Walter Donaldson"
+poet = "Sam Lewis, Joe Young"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "edb6c64f-dc57-470e-8280-81f5e354f1f7"
+location = "Firehouse_Jazz_Band:539"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 539 (index tune number 374; page marked Concert Pitch).
+	- form as printed: 2-beat pickup (the last two beats of the final bar are the same pickup notes), then A (16 bars) - B (16 bars), repeated.
+	- the credits printed are "Walter Donaldson - 1919", "Lyrics: Sam Lewis & Joe Young".
+	- tempo marking is an editorial practice suggestion; the page prints none.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- least certain bars: chord change positions in bars printed with two or more symbols (A row 4 bar 4, B row 2 bar 3, B row 4 bar 1), the accidentals in B row 3 bars 1-2 (E flats over D7) and B row 3 bar 4.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2 s2
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		g1:m7 | c1:7 | f1:maj7 | f2:maj7 aes2:dim | \myEndLine
+		c1:7/g | c1:7 | f1 | f1 | \myEndLine
+		g1:m7 | c1:7 | g1:m7 | c1:7 | \myEndLine
+		bes1/f | a1:m/c | f1 | f2. aes4:dim | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		g1:m7 | c1:7 | f1:maj7 | f2:maj7 aes2:dim | \myEndLine
+		c1:7 | c2:7 e2:m7.5- | a2:7 b4:m7 c4:dim | a1:7/cis | \myEndLine
+		d1:7 | d1:7 | g1:m | g2:7 gis2:dim | \myEndLine
+		f2/a aes2:dim | c2:7/g c2:7 | f2 bes2:7 | f1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\partial 2 c''4 b'4
+	\repeat volta 2 {
+		bes'2. bes'4 | a'2. e'4 | g'4. g'8~ g'2~ | g'2 f'4 d'4 |
+		e'2 bes'4 e'4 | d'2 bes'4. a'8~ | a'1~ | a'4 r4 c''4 d''4 |
+		e''2. e''4 | d''2. d''4 | bes'1~ | bes'4 r4 a'4 bes'4 |
+		d''2. d''4 | c''2. c''4 | a'1~ | a'4 r4 c''4 b'4 |
+
+		bes'2. bes'4 | a'2. e'4 | g'4. g'8~ g'2~ | g'2 f'4 d'4 |
+		e'2 bes'4 e'4 | d'2 bes'4. a'8~ | a'1~ | a'4 r4 gis'4 a'4 |
+		ees''2. c''4 | a'2. ees''4 | d''4 g'2.~ | g'2 e''4 d''4 |
+		c''2 b'4 bes'4 | a'2 g'4. f'8~ | f'1~ | f'4 r4 c''4 b'4 |
+	}
+}
+{% endif %}

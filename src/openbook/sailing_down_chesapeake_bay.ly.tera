@@ -1,0 +1,113 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Sailing Down Chesapeake Bay"
+style = "Jazz"
+composer = "Jean Havez, George Botsford"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b6f373cc-68b3-4511-a819-d07a3c1c99e9"
+location = "Firehouse_Jazz_Band:521"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 521 (chorus) and 520 (P.2, verse), pages marked Concert Pitch; credit printed as Havez - Botsford - 1913.
+	- form as printed: Chorus A (16 bars) and B (28 bars) with a repeat sign (printed note: no repeat the first time, on to the verse), then Verse C (16 bars) and D (16 bars), then D.C. to A (stay on page 1 for solos).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms; the credit is printed as surnames only (Havez - Botsford), full names added from general knowledge.
+	- the last bar of B is printed as a dotted half note only (3 beats); a quarter rest is added to fill the bar.
+	- verse C bar 4 and D bar 4 are printed with a single quarter note and blank space after it; the missing rests are filled in. The repeat/D.C. route is written as printed, not as played.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1:7 | bes1:7 | bes1:7 | bes1:7 | \myEndLine
+		ees1 | ees1 | ees1 | ees1 | \myEndLine
+		bes1:7 | bes1:7 | bes1:7 | bes1:7 | \myEndLine
+		ees1 | ees1 | ees1 | ees1 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		bes1:7 | bes1:7 | bes1:7 | bes1:7 | \myEndLine
+		ees1 | ees1 | ees1 | ees1 | \myEndLine
+		ees1 | ees1 | ees1:dim | ees1:dim | \myEndLine
+		bes1:7 | bes1:7 | ees1 | ees1 | \myEndLine
+		ees1 | ees1 | ees1 | ees1 | \myEndLine
+		bes1:7 | bes1:7 | bes1:7 | bes1:7 | \myEndLine
+		bes1:7 | bes1:7 | ees1 | ees1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	ees1 | bes1:7 | ees1 | ees1 | \myEndLine
+	bes1:7 | bes1:7 | ees1 | ees1 | \myEndLine
+	ees1 | bes1:7 | ees1 | ees1 | \myEndLine
+	f1:7 | f1:7 | bes1:7 | bes1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	bes1:7 | bes1:7 | ees1 | ees1 | \myEndLine
+	g1:7 | g1:7 | c1:m | c1:m | \myEndLine
+	f1:7 | f1:7 | f1:7 | f1:7 | \myEndLine
+	c1:7 | f1:7 | bes1:7 | bes1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key ees \major
+
+	\repeat volta 2 {
+		bes'4 bes'2 bes'4~ | bes'4 aes'4 f'4 d'4 | c'2 cis'4 d'4~ | d'2 r2 |
+		c''4 c''2 c''4~ | c''4 bes'4 g'4 ees'4 | c''2 bes'4 c''4~ | c''2 r2 |
+		d'4 f'4 d'4 c'4 | d'4 f'4 d'4 c'4 | d'4 f'4 aes'4 c''4~ | c''1 |
+		bes'4 c''4 bes'4 g'4 | bes'4 c''4 bes'2 | bes'4 c''4 bes'4 g'4 | bes'4 c''4 bes'2 |
+
+		bes'4 bes'2 bes'4~ | bes'4 aes'4 f'4 d'4 | c'2 cis'4 d'4~ | d'2 r4 bes'4 |
+		c''4 c''2 c''4~ | c''4 bes'4 g'4 ees'4 | c''4 c''2 c''4~ | c''2 r2 |
+		bes'2 bes'2 | bes'4 ees''2 bes'4 | a'4 a'2 a'4~ | a'2 r2 |
+		aes'4 aes'2 aes'4~ | aes'4 bes'2 aes'4 | g'2 ees'4 g'4~ | g'2 r2 |
+		bes4 c'4 d'4 ees'4~ | ees'4 g'2 bes'4 | r4 c''2 bes'4 | c''2 r4 g'4 |
+		bes'4 c''4 bes'4 aes'4~ | aes'4 g'4 f'2 | bes'4 c''4 bes'4 g'4 | aes'4 g'4 f'2 |
+		bes'4 c''4 bes'4 aes'4~ | aes'4 g'4 f'2 | ees'1~ | ees'2. r4 |
+	}
+
+	g'4 fis'4 g'4 ees'4 | f'4 ees'4 f'4 g'4 | c''4 bes'2 g'4~ | g'4 r2. |
+	bes'4 aes'2 f'4~ | f'2 r2 | aes'4 g'2 ees'4~ | ees'2 r4 fis'4 |
+	g'4 fis'4 g'4 ees'4 | f'4 ees'4 f'4 g'4 | c''4 bes'2 g'4~ | g'2 g'4 g'4 |
+	f'2 a'2 | d''4 c''2 bes'4~ | bes'1 | r1 |
+
+	aes'4 g'4 aes'4 g'4 | aes'4 f'4 d'4 f'4 | aes'4 g'2 ees'4~ | ees'2 r2 |
+	g'4 g'2 d'4~ | d'1 | g'2 g'4 c'4~ | c'2 r4 f'4 |
+	f'4 g'4 a'4 f'4 | g'4 f'2. | f'4 g'4 a'4 f'4 | g'4 f'4 bes'4 g'4 |
+	bes'4 g'2 bes'4 | a'4 f'4 g'4 bes'4~ | bes'1~ | bes'4 r4 r2 |
+}
+{% endif %}

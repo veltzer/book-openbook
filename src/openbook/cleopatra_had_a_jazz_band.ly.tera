@@ -1,0 +1,97 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Cleopatra Had A Jazz Band"
+style = "Jazz"
+composer = "Jack Coogan"
+poet = "Jack Coogan, Jimmy Morgan"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "71a7a699-033b-4eec-8308-6403853b1ce6"
+location = "Firehouse_Jazz_Band:733"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 733 (title page, index tune number 504: section A) and PDF page 732 ("P.2": sections B and C; it precedes the title page in the PDF). Marked Concert Pitch.
+	- form as printed: A (16 bars) then B (16 bars) and C (16 bars) played as one repeated block (the repeat sign opens at B and closes at the end of C).
+	- credits printed: "Music by Jack Coogan - 1917; Lyrics by Jack Coogan & Jimmy Morgan".
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- the last printed bar of C holds only a G quarter note before the repeat sign: the three missing beats are filled with rests so the bar adds up.
+	- least certain bars: chord change positions in bars printed with two or three symbols; A row 3 bar 2 (the D sharp on beat 4) and bar 4 (G sharp); B row 3 bar 1 (first note) and bar 4 (chord positions); the half-step accidentals in C row 2 (bars 2 and 4).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2 e2:7 | a1:7 | d1:7 | g1 | \myEndLine
+	g2 b4:m bes4 | a1:m | a1:7 | d4:7 d4:dim d4:7 d4:aug | \myEndLine
+	g2 e2:7 | a1:7 | d2:7 ees2:dim | e2.:m f4:dim | \myEndLine
+	e2:m6 a2:7 | e2:m6 a2:7 | e2:m6 a2:7 | d2:7 b4:m bes4 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "B"
+		\startPart
+		a1:7 | d1:7 | g1 | g2 b4:m bes4 | \myEndLine
+		a1:7 | d1:7 | g1:7 | g2:7 e4:aug e4:7 | \myEndLine
+		a2:7 e4:m6 ees4:7 | d1:7 | g2/b a2:m | g4 b2:m/fis e4:m7 | \myEndLine
+		d2.:7 f4:dim | a1:7/e | a1:7 | d2:7 b4:m bes4 | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		a1:7 | d1:7 | g1 | bes1:dim | \myEndLine
+		a2:m7 d2:7 | g2:7 fis2:7.5- | b2 b2:dim | b2:7 c4:7 b4:7 | \myEndLine
+		e1:7 | a1:7 | d1:7 | g2 b4:m bes4 | \myEndLine
+		a2:m6 d2:7 | a2:m6 d2:7 | g1 | g1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 160
+	\time 4/4
+	\key g \major
+
+	d'4 b'4 b'4 b'4 | b'8 e'4 e'8~ e'2 | r4 fis'8 g'8 a'4 fis'4 | e'2. b8 c'8 |
+	d'4 e'4 fis'4 g'4 | a'8 b'4 a'8~ a'4 g'4 | fis'8 e'8 dis'8 e'8 fis'8 g'4. | a'2~ a'4 r4 |
+	d'4 b'4 b'4 b'4 | b'8 e'4 e'8~ e'4 dis'4 | fis'4 b'4 a'4 fis'4 | g'2. gis'4 |
+	a'4 b'4 a'4 b'4 | a'4 b'2 a'8 g'8 | fis'4 e'4 fis'8 g'4. | a'4 d'8 cis'8 d'8 c'8 d'8 dis'8 |
+
+	\repeat volta 2 {
+		e'2 b'2~ | b'4 a'8 b'8 d''8 b'8 a'8 fis'8 | e'1~ | e'4 d'8 cis'8 d'8 c'8 d'8 dis'8 |
+		e'2 b'2~ | b'4 a'8 b'8 d''8 b'8 a'8 fis'8 | g'1~ | g'4 b'4 c''4 b'4 |
+		c''8 a'4 a'8~ a'2 | r4 a'8 b'8 c''8 a'8 b'8 a'8 | d''8 g'4 g'8~ g'2~ | g'4 e'4 fis'4 g'4 |
+		a'2. b'4 | a'2. r4 | r8 a'8 b'8 a'8 b'8 a'8 b'8 bes'8 | a'4 d'8 cis'8 d'8 c'8 d'8 dis'8 |
+
+		e'8 b'4 a'8~ a'2 | r4 a'8 b'8 d''8 b'8 a'8 fis'8 | e'1~ | e'4 d'4 e'4 fis'4 |
+		e'8 d'4 e'8~ e'4 fis'4 | e'8 d'8 cis'8 d'8 e'8 c''4 b'8~ | b'1~ | b'4 r4 ais'4 b'4 |
+		c''4 b'4 ais'4 b'4 | e''4 a'2 a'4 | b'4 a'4 d''4 b'4 | a'4 g'4 fis'4 d'4 |
+		e'4 fis'8 d'8 e'8 fis'8 d'8 dis'8 | e'8 fis'4 d''8~ d''4 b'4 | g'1~ | g'4 r4 r2 |
+	}
+}
+{% endif %}

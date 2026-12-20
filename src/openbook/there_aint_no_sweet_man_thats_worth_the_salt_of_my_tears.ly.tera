@@ -1,0 +1,98 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "There Ain't No Sweet Man That's Worth The Salt Of My Tears"
+style = "Jazz"
+composer = "Fred Fisher"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ea778c1b-821c-49ce-9291-cea90c9a7002"
+location = "Firehouse_Jazz_Band:763"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 763 (page marked Concert Pitch; credit printed as Fred Fisher 1927).
+	- form as printed: A (8 bars in F), then in Ab a repeated section: B (16 bars, the second 8 bars with a different last bar), C (8 bars back in F) and a final 8 bars in Ab (marked D here, unmarked on the page) before the repeat sign. Key changes F - Ab - F - Ab as printed.
+	- the lower cue voice in the last bar of A (printed under the G quarter note) is not transcribed.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the ties into the Fm half and quarter notes at the ends of the B and D 8-bar groups, the chord positions in A bar 3 (Bb7 Db7 C7) and the triplet bar before C.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f2 c2:7 | f2 f2:7 | bes2:7 des8:7 c4.:7 | f2. c4:7 | \myEndLine
+	f2 c2:7 | f1 | des1:7 | c1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f2:m c2:7 | f2:m c2:7 | f1:7 | bes2.:m des4:7 | \myEndLine
+		c2:7 des2:7.5- | c1:7 | f2:m bes2:m | f2:m c2:7 | \myEndLine
+		f2:m c2:7 | f2:m c2:7 | f1:7 | bes2.:m des4:7 | \myEndLine
+		c2:7 des2:7.5- | c1:7 | f2:m bes2:m | f2:m g4:7 c4:7 | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		f2:7 e2:7 | f2:7 e2:7 | f2:7 e2:7 | f1:7 | \myEndLine
+		bes2 ees2:7 | bes2:m c2:7 | f2 c2:7 | f2. c4:7 | \myEndLine
+		\endPart
+
+		\myMark "D"
+		\startPart
+		f2:m c2:7 | f2:m c2:7 | f1:7 | bes2.:m des4:7 | \myEndLine
+		c2:7 des2:7.5- | c1:7 | f2:m bes2:m | f1:m | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key f \major
+
+	gis'8 a'8 f'8 d''8 c''8 c'8 d'8 f'8~ | f'2~ f'8 f'8 g'8 f'8 | c''4 d''4 aes'8 g'4. | f'2. r4 |
+	gis'8 a'8 f'8 d''8 c''8 c'8 d'8 f'8~ | f'2~ f'8 f'8 g'8 f'8 | aes'8 aes'4 aes'8~ aes'8 g'8 f'4 | g'4 r4 r2 |
+
+	\key aes \major
+	\repeat volta 2 {
+		c''8 c''8 aes'8 f'8 e'8 c''4. | c''8 c''8 aes'8 f'8 e'8 c''4. | r4 c''4 f''4 ees''4 | des''8 bes'8 des''4 bes'4 aes'4 |
+		g'2 g'2~ | g'8 c''8 c''8 c''8 c''8 aes'8 g'8 f'8~ | f'1~ | f'2 r2 |
+		c''8 c''8 aes'8 f'8 e'8 c''4. | c''8 c''8 aes'8 f'8 e'8 c''4. | r4 c''4 f''4 ees''4 | des''8 bes'8 des''4 bes'4 aes'4 |
+		g'2 g'2~ | g'8 c''8 c''8 c''8 c''8 aes'8 g'8 f'8~ | f'1~ | f'4 \tuplet 3/2 { c''8 des''8 c''8 } b'4 bes'4 |
+
+		\key f \major
+		a'8 c''4 d''8~ d''2 | a'8 c''4 d''8~ d''2 | a'8 c''4 d''8~ d''8 e''8 d''4 | aes'4. g'8~ g'2 |
+		d'8 f'4 g'8~ g'2 | des'8 f'4 g'8~ g'2 | gis'8 a'8 f'8 d''8 c''8 c'8 d'8 f'8~ | f'2. c''4 |
+
+		\key aes \major
+		c''8 c''8 aes'8 f'8 e'8 c''4. | c''8 c''8 aes'8 f'8 e'8 c''4. | r4 c''4 f''4 ees''4 | des''8 bes'8 des''4 bes'4 aes'4 |
+		g'2 g'2~ | g'8 c''8 c''8 c''8 c''8 aes'8 g'8 f'8~ | f'1~ | f'2. r4 |
+	}
+}
+{% endif %}

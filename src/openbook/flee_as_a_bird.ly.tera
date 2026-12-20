@@ -1,0 +1,84 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Flee As A Bird"
+style = "Jazz"
+composer = "Mary S. B. Dana"
+piece = "Slow Dirge"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1aa948a0-d784-46e5-9c5a-09247d352a16"
+location = "Firehouse_Jazz_Band:690"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 690 (index tune number 477; page marked Concert Pitch).
+	- form as printed: A (8 bars) - B (4 bars) - C (9 bars), the whole repeated (two verses of lyrics are printed under it).
+	- the composer credit printed is "Mary S. B. Dana - 1857" ("Traditional New Orleans funeral song, usually played by brass bands"); the marking printed is "Slow Dirge (Could be accompanied by drum rolls with snares off)".
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- C bar 6 is printed in two voices (a sustained D dotted half under a run of eighths): only the top voice (the run) is kept.
+	- least certain bars: the last three bars of C (the eighth-note run and the low A at the start of bar 7) and the chord change positions in those bars (A7 taken on beat 4).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		d1:m | a1:7 | d2:m g4:m7 bes4:7 | a1:7 | \myEndLine
+		d1:m | a1:7 | d2:m a2:7 | d1:m | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		f1 | c1:7 | f2 g2:m6 | d2:m a2:7 | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		d1:m | a1:7 | d2:m a2:7 | d2:m g2:m | \myEndLine
+		d2:m a2:7 | d2.:m a4:7 | d2.:m a4:7 | d2.:m a4:7 | \myEndLine
+		d1:m |
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Slow Dirge" 4 = 60
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+		d'4 a'8. a'16 a'4 bes'8. a'16 | a'4. g'16 f'16 e'2 | d'4 f'8. f'16 g'4 gis'8. g'16 | a'2 e'4 r4 |
+		d'4 a'8. a'16 a'4 bes'8. a'16 | a'4. g'16 f'16 e'4 r4 | d'4 f'8. f'16 e'4 a'8. a'16 | d'2. r4 |
+
+		f'4 a'8. g'16 f'4 d''8. c''16 | c''4. bes'16 a'16 g'4 r4 | a'4 g'8. a'16 c''8 bes'8 a'8 g'8 | f'2 e'4 r4 |
+
+		d'4 a'8. a'16 a'4 bes'8. a'16 | a'4. g'16 f'16 e'4 r4 | d'4 f'8. f'16 e'4 a'8. a'16 | d'2 bes'2 |
+		a'4 f'8. d'16 a4 f'8. e'16 | r8 g'8 a'8 d''8 f''8 d''8 e''8 cis''8 | d''8 a8 d'8 f'8 a'8 f'8 g'8 e'8 | d'2 f'8 d'8 e'8 cis'8 |
+		d'1 |
+	}
+}
+{% endif %}

@@ -1,0 +1,88 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "My Sweet Lovin' Man"
+style = "Jazz"
+composer = "Lillian Hardin, Walter Melrose"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d0d82337-4b4d-4173-be64-09fa87240de2"
+location = "Firehouse_Jazz_Band:759"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 759 (single page, credit printed as Lillian Hardin and Walter Melrose 1923, page marked Concert Pitch).
+	- form as printed: 4-bar intro, 12-bar verse, then an 18-bar chorus inside one repeat (the printed repeat spans all 18 bars; the last two bars repeat the C7 F7 Bb tag).
+	- the rhythm-section downbeat marks above the chorus bars 9 to 11 are not transcribed.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the accidentals in verse bar 7 to 8 (the naturals and B natural tied over the bar), the A in chorus bar 10, the notes of verse bar 12, the G7 chord positions in intro bar 2 and chorus bars 2, 6 and 14, and whether the chorus really repeats all 18 bars.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	bes1 | bes2 g2:7 | c2:7 f2:7 | bes1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes1 | d1:7 | g1:m | bes1:7 | \myEndLine
+	ees1:7 | ees1:7 | bes2 a4:7 aes4:7 | g1:7 | \myEndLine
+	c1:7 | c1:7 | c1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+	bes1 | bes2 g2:7 | c2:7 f2:7 | bes1 | \myEndLine
+	bes1 | bes2 g2:7 | c1:7 | f1:7 | \myEndLine
+	bes1 | bes1:7 | ees1 | e1:dim | \myEndLine
+	bes1 | bes2 g2:7 | c2:7 f2:7 | bes4 d4:7 g2:7 | \myEndLine
+	c2:7 f2:7 | bes1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key bes \major
+
+	bes'8 f'8 g'8 d'8 f'8 f'8 g'8 f'8 | aes'4 g'8 f'8~ f'4 r4 | r4 cis''8 d''8 f''4 c''8 bes'8~ | bes'8 f'8 g'4 bes'4 r4 |
+
+	cis''8 d''4 f''8~ f''4 d''4 | a'2. r4 | r8 cis''8 d''4 f''8 d''4. | d''2. r4 |
+	bes'4 c''4 des''4 c''4 | des''8 c''4 bes'8~ bes'2 | r8 cis''8 d''8 c''8 d''8 c''8 c''8 b'8~ | b'2. fis'8 g'8 |
+	c''4 c''4 c''8 c''4 c''8~ | c''2~ c''8 c''4 c''8 | d''8 c''8 d''8 c''8 d''8 c''4. | f''4 f'8 e'8 ees'4. r8 |
+
+	\repeat volta 2 {
+		f'4 g'4 a'8 g'8 f'4 | aes'8 g'4 f'8~ f'2 | r4 cis''8 d''8 f''4 f'8 g'8 | bes'2. r4 |
+		f'4 g'4 a'8 g'8 f'4 | aes'8 g'4 f'8~ f'2 | r4 d''8 c''8 d''8 c''8 d''4 | c''2. r4 |
+		bes'8 bes'8 c''4 cis''8 d''4 f'8 | bes'8 bes'8 c''4 cis''8 d''4 a'8 | bes'8 bes'8 c''4 cis''8 d''4 bes'8 | des''8 c''4 bes'8~ bes'2 |
+		f'4 g'4 a'8 g'4 f'8 | aes'8 g'4 f'8~ f'2 | r4 cis''8 d''8 f''4 f'8 g'8 | bes'4 a'4 g'8 d''4. |
+		r4 cis''8 d''8 f''4 f'8 g'8 | bes'8 g'4 f'8 bes'4 r4 |
+	}
+}
+{% endif %}

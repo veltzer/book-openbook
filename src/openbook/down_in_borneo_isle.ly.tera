@@ -1,0 +1,114 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Down In Borneo Isle"
+style = "Jazz"
+composer = "Henry Creamer, Turner Layton"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2a6056c0-2f9b-483c-bbe4-74c33e9ed279"
+location = "Firehouse_Jazz_Band:679"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 679 (title page: verse A and B) and 678 (Down In Borneo Isle - P.2: chorus C and D).
+	- form as printed: A (verse, 16 bars) - B (16 bars) - C (chorus, 16 bars) - D (24 bars), with the repeat from C to the end of D.
+	- the Tuba-Toms cue bars (low notes under a held rest) are written as rests; the melody is silent there.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:m | c1:m | c1:m | c1:m | \myEndLine
+	f1:m | f1:m | g2:7 c2:m | c1:m | \myEndLine
+	c1:m | c1:m | c1:m | c1:m | \myEndLine
+	bes1:7 | bes1:7 | f2:m7 bes2:7 | bes1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:7 | bes1:7 | bes1:7 | bes1:aug | \myEndLine
+	ees1 | ees1 | ees1 | ees1 | \myEndLine
+	c1:m | c1:m | c1:m | c1:m | \myEndLine
+	bes1 | f1:7 | bes1:7 | bes1:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "C"
+		\startPart
+		bes1:7 | bes1:7 | bes1:7 | bes1:7 | \myEndLine
+		ees1 | ees1 | ees1 | ees2 e2:dim | \myEndLine
+		bes2:7/f bes2:7/d | ees2 e2:dim | bes1:7/f | bes1:7 | \myEndLine
+		ees1 | d1:7 | ees1 | ees1 | \myEndLine
+		\endPart
+
+		\myMark "D"
+		\startPart
+		bes1:7 | bes1:7 | bes1:7 | bes1:7 | \myEndLine
+		ees1 | ees1 | c2:7 c2:dim | c1:7 | \myEndLine
+		f1:m | f1:m | f1:m | f1:m | \myEndLine
+		c1:m | c1:m | c1:m | c1:m | \myEndLine
+		bes1:7 | bes1:7 | bes1:7 | bes1:7 | \myEndLine
+		f1:7 | bes1:7 | ees2 aes2:7 | ees1 | \myEndLine
+		\endPart
+
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	r4 c''2 d''4 | c''2 d''2 | c''4 bes'4 g'2 | r1 |
+	f'4 g'2 r4 | f'4 g'2 r4 | aes'4 g'4 c''2 | r1 |
+	r4 c''2 d''4 | c''2 d''2 | c''4 bes'4 g'2 | r1 |
+	d''4 f'2 r4 | d''4 f'2 r4 | g'4 f'4 d''2 | r1 |
+
+	b'4 c''2 d''4~ | d''2 c''2 | r4 b'4 c''4 d''4~ | d''4 c''4 d''4 c''4 |
+	a'4 bes'2 c''4~ | c''2 bes'2 | r4 a'4 bes'4 c''4~ | c''4 bes'4 c''4 bes'4 |
+	r4 c''2 d''4 | c''2 d''2 | c''4 bes'4 g'2 | r1 |
+	d''4 f'2 r4 | d''4 f'2 r4 | bes'4 c''4 aes'4 bes'4 | g'4 aes'4 f'4 bes'4 |
+
+	\repeat volta 2 {
+
+		r4 c''2 aes'4 | ces''4 f'4 bes'4 r4 | r4 c''2 aes'4 | ces''4 f'4 bes'4 r4 |
+		r4 ees''2 c''4 | d''4 bes'4 c''4 g'4~ | g'1 | r4 g'4 aes'4 a'4 |
+		bes'2 bes'2 | bes'2 bes'2 | bes'4 c''4 f'4 bes'4~ | bes'1 |
+		c''2 c''2 | c''2 c''2 | c''4 d''2 bes'4 | c''4 d''2 r4 |
+
+		r4 c''2 aes'4 | ces''4 f'4 bes'2 | r4 c''2 aes'4 | ces''4 f'4 bes'2 |
+		r4 ees''2 c''4 | d''4 bes'4 d''4 c''4~ | c''1 | r1 |
+		r4 aes'4 bes'4 c''4 | bes'4 c''4 bes'4 aes'4 | r4 c''2 aes'4 | c''1 |
+		r4 c''2 d''4 | c''4 bes'4 g'2 | r4 c''2 d''4 | c''4 bes'4 g'2 |
+		r4 c''2 aes'4 | ces''4 f'4 bes'4 r4 | r4 c''2 aes'4 | ces''4 f'4 bes'4 r4 |
+		r4 ees''2 c''4 | d''4 c''4 bes'2 | ees''1~ | ees''2. r4 |
+
+	}
+}
+{% endif %}

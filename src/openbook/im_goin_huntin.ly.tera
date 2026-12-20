@@ -1,0 +1,109 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I'm Goin' Huntin'"
+style = "Jazz"
+composer = "Thomas Fats Waller, J. C. Johnson, Jimmy Bertrand"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "6f5d3360-89cd-48d8-8fce-945d7af3d92f"
+location = "Firehouse_Jazz_Band:743"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 743 (title page: intro and chorus A) and 742 (P.2: chorus B, the verse and the tag), credited Thomas "Fats" Waller, J. C. Johnson and Jimmy Bertrand 1927 (page marked Concert Pitch).
+	- form as printed: intro (8 bars with stop-time drum breaks, which are rests), chorus A and B (16 bars each, repeated for solos; "No repeat 1x - on to C"), verse C (12 bars, "Back to A for solos") and the closing tag (6 bars, marked End here).
+	- the stop-time break and clarinet break boxes, the accents and the slurs are not notated; tempo is an editorial practice suggestion (no marking is printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the sharp 5 chords (read as G sharp diminished), the chord positions in B bars 11 and 15, the last quarter of intro bar 6, and the end of A bar 16.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	c1 | c1 | g1:7 | g1:7 | \myEndLine
+	d1:7 | d1:7 | g1:7 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1 | g1:7 | c1 | c1 | \myEndLine
+		d1:7 | g2. gis4:dim | d2:7/a d2:7 | g1:7 | \myEndLine
+		c1 | g1:7 | c1 | c1 | \myEndLine
+		g1 | gis1:dim | d2:7/a d2:7 | g1:7 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		c1 | g1:7 | c1 | c1 | \myEndLine
+		c1:7 | c1:7 | c1:7 | f1 | \myEndLine
+		f1 | f1:m | c2 b4:7 bes4:7 | a1:7 | \myEndLine
+		d1:7 | g1:7 | d2:7 g2:7 | c1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c1 | aes1:7 | c1 | c1 | \myEndLine
+	g1 | g1 | d1:7 | g1 | \myEndLine
+	g1 | g1 | d1:7 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	c1 | c1 | g1:7 | g1:7 | \myEndLine
+	d2:7 g2:7 | c1 | \myEndLine
+	\endPart
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key c \major
+
+	a'8 c''8 r4 r2 | r2 r8 ais'8 b'8 a'8 | b'8 d''8 r4 r2 | r2 r4 d''8 cis''8 |
+	d''8 e''8 d''4 a'4 d''8 e''8 | d''4 a'4 d''8 e''8 d''4 | g''4 r4 r2 | r2 r8 gis'8 a'8 g'8 |
+
+	\repeat volta 2 {
+		a'8 c''4. r8 g'8 a'4 | b'8 d''8~ d''2 b'8 g'8 | a'4 b'4 a'4 g'8 e'8~ | e'2. a'8 g'8 |
+		a'8 c''8~ c''2 a'8 ais'8 | b'8 d''8~ d''2 d''8 b'8 | d''8 d''8 c''4 b'4 a'4 | g'2. a'8 g'8 |
+		a'4 a'4 a'4. g'8 | a'8 a'4 a'8~ a'4. g'8 | a'8 a'8 b'4 a'4 g'8 e'8~ | e'4 g'8 e'8~ e'4 g'8 a'8 |
+		b'8 d''8~ d''2 g'8 a'8 | b'8 d''8~ d''2~ d''8 cis''8 | d''4 c''4 b'4 a'8 g'8~ | g'2 r8 b'4 b'8 |
+
+		a'8 a'8 c''4 r4 c''4 | b'8 d''4. r8 b'4 g'8 | a'4 b'4 a'8 g'4 e'8~ | e'2. c''8 cis''8 |
+		d''4. c''8 d''4. c''8 | d''4 c''8 d''8~ d''4. c''8 | d''8 c''8 d''8 e''8 d''4 c''8 a'8~ | a'2. c''4 |
+		d''8 c''8 d''4 d''4. c''8 | d''8 e''4 d''8~ d''2 | r4 b'4 b'4. a'8 | b'8 a'4 g'8~ g'4 g'8 gis'8 |
+		a'8 c''8~ c''2 a'8 ais'8 | b'8 d''8~ d''2 b'8 g'8 | a'8 a'8 b'4 a'4 g'8 c''8~ | c''2. r4 |
+	}
+
+	g'8 g'8 a'4 g'4 r4 | aes'4 bes'8 aes'8~ aes'4 r4 | g'4 g'4 a'8 a'8 b'4 | a'4 g'8 e'8~ e'4 r4 |
+	e'4 g'8 d'8~ d'4 r4 | e'4 g'8 d'8~ d'4 r4 | r4 d'8 e'8 g'4 g'8 g'8~ | g'4 r4 r8 g'4 a'8 |
+	b'8 g'8 b'4 c''4 cis''8 d''8~ | d''2 r4 \tuplet 3/2 { b'8 c''8 cis''8 } | d''4. c''8 b'8 c''8 b'8 a'8 | g'4 ges'8 f'8~ f'4 r4 |
+
+	a'8 c''8 r4 r2 | r2 r8 ais'8 b'8 a'8 | b'8 d''8 r4 r2 | r2 r4 g'8 gis'8 |
+	a'8 b'8 a'4 a'4 g'8 c''8~ | c''2. r4 |
+}
+{% endif %}

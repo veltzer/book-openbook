@@ -1,0 +1,72 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "It's Tight Like That"
+style = "Jazz"
+composer = "Thomas A. Dorsey, H. Whittaker"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "11638d4e-7387-4772-8f6b-1c0457084c9d"
+location = "Firehouse_Jazz_Band:577"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 577, credited Thomas A. Dorsey & H. Whittaker 1928 (page marked Concert Pitch).
+	- form as printed: 12-bar blues chorus with a one-eighth-pair pickup, repeated.
+	- the printed slash (x) cue notes for the sung response "(It's tight like that!)" are written as rests; slurs and the parenthesised cue lyrics are not notated.
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- bar 2 ends with an eighth note and a quarter note that overfill the bar as printed (4.5 beats); read as aes' eighth, aes' eighth, bes' quarter - check this bar against the recordings.
+	- check the chord positions in the last two bars.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		aes1 | aes1 | aes1 | \myEndLine
+		aes1:7 | des1:7 | des1:7 | \myEndLine
+		aes1 | aes1 | ees1:7 | \myEndLine
+		bes2:7 e4:7 ees4:7 | aes1 | ees1:7 | \myEndLine
+	}
+	\endPart
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key aes \major
+
+	\partial 4 aes'8 bes'8 |
+	\repeat volta 2 {
+		c''8 b'8 c''4 aes'8 aes'8 bes'8 b'8 | c''8 b'8 c''8 c''8 aes'8 aes'8 bes'4 | c''4 c''4 aes'8 aes'8 bes'8 b'8 |
+		c''8 b'8 c''4 aes'8 aes'8 bes'8 aes'8 | b'4 aes'4 aes'2 | r2 r8 aes'8 bes'8 aes'8 |
+		c''4 aes'4 aes'2 | r1 | ges'8 ees'8 f'8 ees'8 f'8 ees'4. |
+		r8 aes'8 bes'8 aes'8 b'4 bes'4 | aes'2. r4 | r1 |
+	}
+}
+{% endif %}

@@ -1,0 +1,83 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Willie The Weeper"
+style = "Jazz"
+composer = "Grant Rymal, Walter Melrose, Marty Bloom"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cb082881-69e0-4c5f-a11e-2b4b212766d3"
+location = "Firehouse_Jazz_Band:583"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 583 (single page), copyright credit printed as Grant Rymal, Walter Melrose, Marty Bloom 1927 (page marked Concert Pitch).
+	- form as printed: A (16 bars after a one-beat pickup, two 8-bar halves) then the repeated B (16 bars, marked Solos at B).
+	- printed lyrics are not transcribed; the slurs over the eighth pairs and the accents are not notated; tempo is an editorial practice suggestion (the page prints none).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- check A bar 7 sixth eighth (read as C, printed with a natural sign), A bars 4 and 12 (read as F-sharp, A, F, D), and B bar 14 (read as D, D, D, B-flat).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 d4:7 |
+
+	\myMark "A"
+	\startPart
+	g2:m d2:7 | g1:m | d1:7 | d1:7 | \myEndLine
+	g1:m | g2:m c2:m | g1:m | ees4:7 d4:7 g2:m | \myEndLine
+	g2:m d2:7 | g1:m | d1:7 | d1:7 | \myEndLine
+	g1:m | g2:m c2:m | g1:m | ees4:7 d4:7 g2:m | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f1:7 | f1:7 | bes1 | bes1 | \myEndLine
+		f1:7 | f1:7 | bes1 | bes1 | \myEndLine
+		g1:7 | g1:7 | c1:7 | c1:7 | \myEndLine
+		f1:7 | f1:7 | bes1 | bes1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\partial 4 d''8 cis''8 |
+	d''8 cis''8 d''8 c''8 d''8 c''8 d''8 c''8 | d''8 cis''8 d''8 bes'8~ bes'8 g'4. | a'8 gis'8 a'8 g'8 a'8 g'8 a'8 g'8 | fis'8 a'4. f'8 d'4 d''8 |
+	d''8 cis''8 d''8 c''8 d''8 c''8 d''8 c''8 | d''8 d''4 c''8~ c''2 | d''8 cis''8 d''8 c''8 d''8 c''8 bes'8 g'8 | bes'4 a'8 g'8~ g'4 d''8 cis''8 |
+	d''8 cis''8 d''8 c''8 d''8 c''8 d''8 c''8 | d''8 cis''8 d''8 bes'8~ bes'8 g'4. | a'8 gis'8 a'8 g'8 a'8 g'8 a'8 g'8 | fis'8 a'4 f'8~ f'8 d'4. |
+	d''8 cis''8 d''8 c''8 d''8 c''8 d''8 c''8 | d''8 d''4 c''8~ c''2 | d''8 cis''8 d''8 c''8 d''8 c''8 bes'8 g'8 | bes'8 a'4 g'8~ g'8 bes'8 a'8 g'8 |
+
+	\repeat volta 2 {
+		f'4. a'8~ a'2 | r4 ees''4 ees''8 f''4 d''8~ | d''1 | r8 bes'4. a'4 g'4 |
+		f'4. a'8~ a'2 | r4 ees''4 ees''8 f''4 d''8~ | d''1 | r4 d''4 ees''8 ees''8 e''4 |
+		f''4. d''8~ d''2 | r4 f''8 f''8 ees''8 ees''8 d''4 | c''1 | r4 bes'4 bes'8 a'8 g'4 |
+		f'4. a'8~ a'2 | r4 d''4 d''8 d''4 bes'8~ | bes'1~ | bes'4 r4 r2 |
+	}
+}
+{% endif %}

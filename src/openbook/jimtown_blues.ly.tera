@@ -1,0 +1,81 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Jimtown Blues"
+style = "Jazz"
+composer = "Charlie Davis, Fred Rose"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a38cf790-0150-46ce-b6a8-de1bade43bc7"
+location = "Firehouse_Jazz_Band:614"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 614 (concert pitch).
+	- form as printed: A (16 bars) - B (16 bars, repeated).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bar 12 chord placement (Db7 C7 F) is read from horizontal position.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1 | f2 e2:7 | f1 | f2 e2:7 | \myEndLine
+	f1 | d1:7 | s1 | c1:7 | \myEndLine
+	f1 | f2 e2:7 | f1 | f2 e2:7 | \myEndLine
+	f1 | d1:7 | c1:7 | f2 f2:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "B"
+		\startPart
+		bes1:7 | c1:7.5+ | f1:7 | s1 | \myEndLine
+		bes1:7 | c1:7.5+ | f1:7 | s1 | \myEndLine
+		f1:7 | s1 | bes1:7 | des4:7 c4:7 f2 | \myEndLine
+		bes1:7 | c1:7.5+ | f2 des4:7 c4:7 | f1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key f \major
+
+	c''8 c''8 r8 a'8 c''8 c''8 r8 a'8 | c''8 c''8 r8 a'8 e''2 | c''8 c''8 r8 a'8 c''8 c''8 r8 a'8 | c''8 c''8 r8 a'8 e''2 |
+	c''8 c''8 r8 a'8 c''8 c''8 r8 a'8 | ees''4 d''8 c''8~ c''2 | ees''4 d''8 c''8~ c''2 | ees''4 d''8 c''8~ c''4 r4 |
+	c''8 c''8 r8 a'8 c''8 c''8 r8 a'8 | c''8 c''8 r8 a'8 e''2 | c''8 c''8 r8 a'8 c''8 c''8 r8 a'8 | c''8 c''8 r8 a'8 e''2 |
+	c''8 c''8 r8 a'8 c''8 c''8 a'8 c''8 | ees''4 d''8 c''8~ c''4. d''8 | ees''4 d''8 c''8 c''8 gis'8 a'4 | f'2. r4 |
+
+	\repeat volta 2 {
+		d'2 f'8 aes'4 c''8~ | c''2 b'8 c''4. | a'1~ | a'1 |
+		d'2 f'8 aes'4 c''8~ | c''2 b'8 c''4. | a'1~ | a'2. r4 |
+		r4 c''8 d''8 ees''8 c''4 d''8 | ees''4 d''8 c''8~ c''2 | r4 f'8 g'8 aes'8 f'4 g'8 | aes'4 g'8 f'8~ f'2 |
+		d'2 f'8 aes'4 c''8~ | c''2 gis'8 a'4. | f'1~ | f'4 r4 r2 |
+	}
+}
+{% endif %}

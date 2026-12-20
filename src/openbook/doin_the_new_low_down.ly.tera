@@ -1,0 +1,86 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Doin' the New Low-Down"
+style = "Jazz"
+composer = "Jimmie McHugh, Dorothy Fields"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "348060b3-271d-4db8-a44a-f922dab87c6a"
+location = "Firehouse_Jazz_Band:647"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 647, copyright credit printed as Jimmie McHugh & Dorothy Fields 1928 (page marked Concert Pitch).
+	- form as printed: 32-bar chorus repeated: A (16 bars as two 8-bar phrases), B (8 bars) and the last A phrase (8 bars, no letter printed, marked A again here).
+	- the lyrics are not transcribed.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the tied notes in bars 2 and 4 of each first phrase, the D-sharp in bar 16 and the chords inside the G7 bar of B (G7, G-diminished, G7).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c2 cis2:dim | g2:7 c2:dim | c2 e2:aug | f2 f2:m | \myEndLine
+		c2 c2:dim | g1:7 | c1 | c1 | \myEndLine
+		c2 cis2:dim | g2:7 c2:dim | c2 e2:aug | f2 f2:m | \myEndLine
+		c2 c2:dim | g1:7 | c1 | c1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	e1:7 | e1:7 | a1:7 | a1:7 | \myEndLine
+	d1:7 | cis2:7 d2:7 | g2:7 g4:dim g4:7 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	c2 cis2:dim | g2:7 c2:dim | c2 e2:aug | f2 f2:m | \myEndLine
+	c2 c2:dim | g1:7 | c1 | c1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		r8 e'8 e'8 e'8 e'4 e'4 | f'4 f'8 fis'8~ fis'8 f'8 f'4 | r8 g'8 g'8 g'8 e''4 e''4 | d''4 d''8 e''8~ e''8 e''8 d''4 |
+		c''2 a'2 | d'8 e'4 f'8 g'4 e'4 | c'1~ | c'2. r4 |
+		r8 e'8 e'8 e'8 e'4 e'4 | f'4 f'8 fis'8~ fis'8 f'8 f'4 | r8 g'8 g'8 g'8 e''4 e''4 | d''4 d''8 e''8~ e''8 e''8 d''4 |
+		c''2 a'2 | d'8 e'4 f'8 g'4 e'4 | c'1~ | c'4 e'4 dis'4 e'4 |
+
+		f'2 e'2 | dis'2 e'2 | b'4 a'4 a'4 a'4~ | a'4 g'4 f'4 e'4 |
+		e'2 d'2 | cis'2 d'2 | a'4 g'4 g'4 g'4~ | g'1 |
+
+		r8 e'8 e'8 e'8 e'4 e'4 | f'4 f'8 fis'8~ fis'8 f'8 f'4 | r8 g'8 g'8 g'8 e''4 e''4 | d''4 d''8 e''8~ e''8 e''8 d''4 |
+		c''2 a'2 | d'8 e'4 f'8 g'4 e'4 | c'1~ | c'2. r4 |
+	}
+}
+{% endif %}

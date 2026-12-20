@@ -1,0 +1,115 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Some Sweet Day"
+style = "Jazz"
+composer = "Tony Jackson, Ed Rose, Abe Olman"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ddcce83d-0b21-4385-9413-37651f728b23"
+location = "Firehouse_Jazz_Band:648"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 648 (page marked Concert Pitch), credit printed as Tony Jackson, Ed Rose and Abe Olman, 1917.
+	- form as printed: one beat pickup, A (20 bars) and B (16 bars), the B repeated.
+	- tempo is an editorial suggestion (no tempo mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- B bars 14-16: the scan has a second voice (a held C tied from bar 14 over the whole of bar 15, and a doubled last note); only the top voice is transcribed, and the tie from the bar 14 C is dropped. Check the last bar (read as dotted half C and a quarter rest) and the chord split in bar 15 (one chord per beat).
+	- check the sharps in B (D sharp, F sharp, C sharp) and the chord positions in A bars 1, 4, 8, 13.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 g4:aug |
+
+	\myMark "A"
+	\startPart
+	c2/e ees2:dim | g2:7/d cis2:dim | d2:m g4:7 g4:aug | c2 c4:dim g4:7 | \myEndLine
+	c2 c2:m | g2 e2:7 | a2:m d2:7 | g2.:7 g4:aug | \myEndLine
+	c2/e ees2:dim | g2:7/d cis2:dim | d2:m g4:7 g4:aug | c1 | \myEndLine
+	g2/d c2:m/ees | g2/d e2:7 | a2:m d2:7 | g1 | \myEndLine
+	d1:7 | g1:7 | d1:7 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		c1 | c2:7 c2:7/bes | d1:7/a | d1:7 | \myEndLine
+		g1:7 | g1:7 | c2 ees2:dim | g2:7/d g2:7 | \myEndLine
+		c1 | c2:7 c2:7/bes | d1:7/a | d1:7 | \myEndLine
+		g1:7 | g1:7 | c4 c4:7 c4:dim g4:7 | c1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key c \major
+
+	\partial 4 g'4 |
+
+	c''8 c''4 a'8~ a'4 a'4 |
+	b'8 b'4 g'8~ g'4 e'4 |
+	f'8 g'4 d''8~ d''4 b'4 |
+	a'2. g'4 |
+	g'8 a'4 c''8~ c''4 a'4 |
+	b'8 e''4 d''8~ d''2 |
+	r8 c''8 e''8 c''8 b'8 a'4. |
+	d''2. r8 g'8 |
+	c''8 c''4 a'8~ a'4 a'4 |
+	b'8 b'4 g'8~ g'4 e'4 |
+	f'8 g'4 d''8~ d''4 b'4 |
+	a'2. g'8 a'8 |
+	b'8 b'4 a'8~ a'4 c''4 |
+	b'8 c''4 d''8~ d''4 b'4 |
+	c''4 c''4 b'8 a'4 g'8~ |
+	g'2~ g'8 g'8 fis'8 g'8 |
+	a'4 gis'4 a'4 b'4 |
+	g'2. g'4 |
+	d''4 a'4 b'4 c''4 |
+	d''2 r8 g'8 a'8 b'8 |
+
+	\repeat volta 2 {
+		c''2 dis''8 e''4 c''8~ |
+		c''2 dis''8 e''4 c''8~ |
+		c''2 dis''8 e''4 fis'8~ |
+		fis'2 cis''8 d''4 g'8~ |
+		g'2 cis''8 d''4 f'8~ |
+		f'2 e''8 d''4 c''8~ |
+		c''4 e'4 b'8 a'4. |
+		g'2 r8 g'8 a'8 b'8 |
+		c''2 dis''8 e''4 c''8~ |
+		c''2 dis''8 e''4 c''8~ |
+		c''2 dis''8 e''4 fis'8~ |
+		fis'2 cis''8 d''4 g'8~ |
+		g'2 cis''8 d''4 f'8~ |
+		f'2 e''8 d''4 c''8 |
+		r4 e''4 dis''8 e''4. |
+		c''2. r4 |
+	}
+}
+{% endif %}

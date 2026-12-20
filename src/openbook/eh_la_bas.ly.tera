@@ -1,0 +1,84 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Eh La Bas"
+style = "Jazz"
+composer = "Traditional"
+poet = "Louis Brown, Bob Stevens"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "90cf3fde-736f-4a6d-bc37-63609b775158"
+location = "Firehouse_Jazz_Band:406"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 406 (page marked Concert Pitch, listed as Traditional, Tennessee lyrics by Louis Brown and Bob Stevens).
+	- form as printed: A (16 bars, the vocal with band echoes, pickup of two beats) then B (16 bars, repeated, "Solos Here After Vocal", "Vocal Back To Top" at the end).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the pitches of the three-note pickups before B (A bar 16) and the B bar 8 ending, the B-natural in A bars 6 and 14, and the rhythm of B bars 4, 12 and 16.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2 s2 |
+
+	\myMark "A"
+	\startPart
+	aes1 | aes1 | aes1 | aes2 aes2:dim | \myEndLine
+	ees1:7 | ees2:7 aes2 | aes1 | aes1 | \myEndLine
+	aes1 | aes1 | aes1 | aes2 aes2:dim | \myEndLine
+	ees1:7 | ees2:7 aes2 | aes1 | aes1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+	aes1 | aes1 | aes1 | ees1:7 | \myEndLine
+	ees1:7 | ees1:7 | ees1:7 | aes1 | \myEndLine
+	aes1 | aes1 | aes1 | ees1:7 | \myEndLine
+	ees1:7 | ees1:7 | ees1:7 | aes1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key aes \major
+
+	\partial 2 c''4 ees'4 |
+	aes'1 | r2 c''4 ees'4 | aes'1 | r2 c''4 c''4 |
+	c''8 bes'4 bes'8~ bes'2 | r8 b'8 c''8 b'8 c''4 ees'8 aes'8~ | aes'1 | r2 c''4 ees'4 |
+	aes'1 | r2 c''4 ees'4 | aes'1 | r2 c''4 c''4 |
+	c''8 bes'4 bes'8~ bes'2 | r8 b'8 c''8 b'8 c''4 ees'8 aes'8~ | aes'1 | r2 r8 ees'8 aes'8 c''8 |
+
+	\repeat volta 2 {
+		ees''4 c''4 ees''4 c''4 | ees''8 c''4 ees''8~ ees''4 r8 c''8 | ees''4 ees''8 ees''8 d''8 d''8 c''8 bes'8~ | bes'2 r4 r8 bes'8 |
+		d''4 bes'4 d''4 bes'4 | d''8 bes'4 d''8~ d''4 r8 bes'8 | ees''8 ees''8 d''4 c''4 bes'8 aes'8~ | aes'2 r8 ees'8 aes'8 c''8 |
+		ees''4 c''4 ees''4 c''4 | ees''8 c''4 ees''8~ ees''4 r8 c''8 | ees''4 ees''8 ees''8 d''8 d''8 c''4 | c''8 bes'8~ bes'4 r4 r8 bes'8 |
+		d''4 bes'4 d''4 bes'4 | d''8 bes'4 d''8~ d''4 r8 bes'8 | ees''8 ees''8 d''4 c''4 bes'4 | c''8 aes'8~ aes'4 c''4 ees'4 |
+	}
+}
+{% endif %}

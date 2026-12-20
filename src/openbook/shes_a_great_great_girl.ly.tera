@@ -1,0 +1,94 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "She's a Great, Great Girl"
+style = "Jazz"
+composer = "Harry Woods"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0c28e597-ed79-45f1-a9e6-663ce539afb5"
+location = "Firehouse_Jazz_Band:739"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 739 (title page: verse) and 738 (She's A Great Great Girl - P.2: chorus), copyright credit printed as Harry Woods 1928 (page marked Concert Pitch).
+	- form as printed: verse A (16 bars), then the repeated chorus B (16 bars) and C (16 bars); the staccato, tenuto, accent and marcato marks are kept.
+	- the lyrics are not transcribed.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- the scan says "1x As Written - Break 2 Bars all other x" at the end of B (the break bars are not marked, play as written); check the in-bar chord positions in the verse (C, C-diminished, C7) and the chromatic notes.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1:m | d1:m | a1:7 | d1:m | \myEndLine
+	a1:7 | d1:m | bes1:7 | a1:7 | \myEndLine
+	d1:m | d1:m | a1:7 | d2.:m c4:dim | \myEndLine
+	c2 c2:dim | c2 a2:7 | d2:7 g2:7 | c4 c4:dim c2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f1 | f2 f2:dim | c1:7 | c1:7 | \myEndLine
+		f1 | f2 f2:dim | c1:7 | c1:7 | \myEndLine
+		f1:7 | f1:7 | bes1 | bes4 bes4:7 a4:7 aes4:7 | \myEndLine
+		g1:7 | g1:7 | c2:7 c2:dim | c1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f1 | f2 f2:dim | c1:7 | c1:7 | \myEndLine
+	f1:7 | f1:7 | bes1 | bes1 | \myEndLine
+	bes4 d4:m/a g4:m7 d4:7/fis | bes2/f b2:dim | f1/c | b1:dim | \myEndLine
+	f1 | d1:7 | g2:7 c2:7 | f1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key f \major
+
+	cis''4 d''4 c''4 d''4 | a'4 a'2. | gis'4 a'4 g'4 a'4 | d'2. a'4 |
+	gis'4 a'4 g'4 e'4 | a'4 f'8 d'8~ d'8 e'8 f'8 fis'8 | g'4 g'4 gis'4 g'4 | a'4 r4 r4 d''4 |
+	cis''4 d''4 c''4 d''4 | a'4 a'2. | gis'4 a'4 g'4 a'4 | d'2. a'8 aes'8 |
+	g'4 g'4 a'4 c''4 | a'4 g'4~ g'8 fis'8 g'8 gis'8 | a'4 a'4 b'4 g'4 | c''2~ c''4 d''8 c''8 |
+
+	\repeat volta 2 {
+		d''4 d''4 c''8 a'4 f'8 | g'8 g'4 g'8 f'8 e'8 d'4 | d'4 d'4 c'4 r4 | d''4-^ d''4-^ c''8-^ d''4-> c''8 |
+		d''4 d''4 c''8 a'4 f'8 | g'8 g'4 g'8 f'8 e'8 d'4 | d'4 d'4 c'4 r4 | d''4-^ d''4-^ c''4-^ r4 |
+		r8 f'4-> f'8 g'4 gis'4 | a'4 c''4 r8 a'4 gis'8 | a'4 f'4 f'4 f'4~ | f'1 |
+		r8 g'4-> g'8 a'4 ais'4 | b'4 d''4 r8 cis''8 d''8 c''8 | d''8 c''4-. c''8-- c''4-. c''8-- c''8~ | c''4 r4 r8 d''4 c''8 |
+
+		d''4 d''4 c''8 a'4 f'8 | g'8 g'4 g'8 f'8 e'8 d'4 | d'4 d'4 c'4 r4 | d''4-^ d''4-^ c''8-^ d''4-> c''8 |
+		d''4 d''4 c''8 a'4 f'8 | g'4 g'4 g'8 gis'8 a'8 f'8 | g'4 g'4 f'4 r4 | g''4-^ g''4-^ f''4-^ g'8 fis'8 |
+		g'4 a'4 bes'4 c''4 | d''8 d''4 d''8~ d''2 | d''4 c''4 a'8 g'8 f'8 d'8 | f'8 d'4 d'8~ d'4 r4 |
+		d''4 d''4 c''4. d''8 | e''4 e''4 d''8 c''8 a'4 | a'8 f'4 a'8 c''4 a'4 | f'2. r4 |
+	}
+}
+{% endif %}

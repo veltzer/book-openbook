@@ -1,0 +1,139 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Burnin' The Iceberg"
+style = "Jazz"
+composer = "Jelly Roll Morton"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "6401010f-bb15-4089-a9f9-25dc46e546a3"
+location = "Firehouse_Jazz_Band:580"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 580 (title page: A, B, C) and 579 (Burnin' the Iceberg - P.2: D, E).
+	- form as printed (map AABBCC etc.): A (12 bars, repeated) - B (12 bars, repeated; "After repeat: play A 1x, skip B, to C for solos") - C (16 bars, repeated, solos with cued riff) - D (16 bars, stop time) - E (16 bars, climax chorus). A and B are in F major, C to E in Bb major.
+	- the whole tune is a band arrangement: where the scan stacks voices (A bars 1-3, 5-7: trombone and clarinet answers) only the top voice is written.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- C: the cued riff printed above the held notes is not transcribed, only the held notes (the dyad on the C#dim bar is reduced to its lower note).
+	- A bars 1-3 and 5-7: the trombone and clarinet harmony under the top note is omitted.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		f1 | c1:7 | f1:7 | f1:7 | \myEndLine
+		bes1 | bes1:m | f1 | f1 | \myEndLine
+		c1:7 | c1:7 | f1 | f1 | \myEndLine
+		\endPart
+
+	}
+
+	\repeat volta 2 {
+
+		\myMark "B"
+		\startPart
+		f1 | c1:7 | f1:7 | f1:7 | \myEndLine
+		bes1 | bes1:m | f1 | f1 | \myEndLine
+		c1:7 | c1:7 | f1 | f1 | \myEndLine
+		\endPart
+
+	}
+
+	\repeat volta 2 {
+
+		\myMark "C"
+		\startPart
+		bes1 | f1:7 | bes1 | bes1 | \myEndLine
+		bes1 | f1:7 | bes1 | bes4 bes4:7 a4:7 aes4:7 | \myEndLine
+		g1:7 | g1:7 | c1:m | cis1:dim | \myEndLine
+		bes1 | f1:7 | bes1 | bes1 | \myEndLine
+		\endPart
+
+	}
+
+	\myMark "D"
+	\startPart
+	bes1 | f1:7 | bes1 | bes1 | \myEndLine
+	bes1 | f1:7 | bes1 | bes1 | \myEndLine
+	g1:7 | g1:7 | c1:m | cis1:dim | \myEndLine
+	bes1 | f1:7 | bes1 | bes1 | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	bes1 | f1:7 | bes1 | bes1 | \myEndLine
+	bes1 | f1:7 | bes1 | bes4 bes4:7 a4:7 aes4:7 | \myEndLine
+	g1:7 | g1:7 | c1:m | cis1:dim | \myEndLine
+	bes1 | f1:7 | bes1 | bes1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+
+		f''4 r4 r2 | e''4 r4 r2 | ees''4 r4 r2 | r8 f''4 ees''8 f''8 f''8 e''4 |
+		d''4 r4 r2 | des''4 r4 r2 | c''4 r4 r2 | r8 a'8 gis'8 a'8 e''8 e''8 d''4 |
+		c''4. c''4 c''4 bes'8 | c''4 bes'4 c''8 bes'4 f''8~ | f''4 c''8 cis''8 d''8 des''8 c''4 | r8 a'8 c''8 cis''8 d''8 des''8 c''4 |
+
+	}
+
+	\repeat volta 2 {
+
+		c''4. c''8~ c''4 r4 | c''4. c''8~ c''4 r4 | c''4. c''8~ c''4 r4 | r8 f''4 ees''8 f''8 f''8 e''4 |
+		d''4. d''8~ d''4 r4 | des''4. des''8~ des''4 r4 | c''4. c''8~ c''4 r4 | r8 a'8 gis'8 a'8 e''8 e''8 d''4 |
+		c''8 c''8 b'4 bes'4 b'8 c''8~ | c''8 bes'4. aes'8 f'8 a'4 | f'2 d''8 aes'4 f'8~ | f'4. gis'8 a'8 c''8 d''4 |
+
+	}
+
+	\key bes \major
+
+	\repeat volta 2 {
+
+		d''2. d''4 | c''2. c''4 | bes'1 | bes'1 |
+		d''2. d''4 | c''2. c''4 | bes'1 | bes'1 |
+		g'1 | b'1 | c''1 | cis''1 |
+		d''2. d''4 | c''2. c''4 | bes'1 | bes'1 |
+
+	}
+
+	d''4 r4 r4 d''4 | c''4 r4 r4 c''4 | bes'4 f''4 r8 f''4 r8 | f''4 r8 f''8~ f''4 g''4 |
+	d''4 r4 r4 d''4 | c''4 r4 r4 c''4 | bes'4 f''4 r8 f''4 r8 | f''4 r8 f''8~ f''4 g''4 |
+	g'4 r4 r4 g'4 | b'4 r4 r4 b'4 | c''4 ees''4 r8 ees''4 r8 | e''4 r8 e''8~ e''4 g''4 |
+	d''4 r4 r4 d''4 | c''4 r4 r4 c''4 | bes'4 f''4 r8 f''4 r8 | f''4 r8 f''8~ f''4 g''4 |
+
+	d''2. d''4 | c''2. c''4 | bes'1 | r1 |
+	d''2. d''4 | c''2. c''4 | bes'1 | r8 bes'8~ bes'4 a'4 aes'4 |
+	g'1 | b'1 | c''1 | cis''1 |
+	d''2. d''4 | c''2. c''4 | bes'1~ | bes'2. r4 |
+}
+{% endif %}

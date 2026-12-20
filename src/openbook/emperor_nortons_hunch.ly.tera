@@ -1,0 +1,147 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Emperor Norton's Hunch"
+style = "Jazz"
+composer = "Lu Watters"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5e21b074-f453-4e79-8ff2-4f23a917e6a4"
+location = "Firehouse_Jazz_Band:652"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 652 (title page: intro, A, B) and 651 (Emperor Norton's - P.2: C, D and the fine ending).
+	- form as printed: Intro (4 bars, slashes, 4th bar with the pickup phrase) - A (F minor, 1st/2nd endings, then a 4 bar tag ending with a key change) - B (C major, "originally the piano solo", 16 bars) - C (F major, repeat with 1st/2nd endings, "repeat for solos") - D (unison, 12 bars, top voice only) - End (the printed "3. Fine ending", 4 bars).
+	- the printed route is: after D go D.S. back to C and play the 3rd ("Fine") ending; here the fine ending is written after D as End. The "Break - 2 Bars" in C bars 15-16 is kept as written.
+	- D has no chord symbols printed, so it carries none here. In D bars 9-12 only the top voice is written (the Tuba and Trombone line below is omitted).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 7 (flats on the two C notes) and the Tromb. 1 Bar in the A tag: verify pitches.
+	- verify the beat of the chord changes inside bars (A bars 3, 11, 14, 15; B bar 4; C bars 8, 19).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f1:m | f1:m | f1:m | f1:m | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:m | f1:m | f2.:m c4:7 | f1:m | \myEndLine
+		f1:m | f1:m | des1:7 | c1:7 | \myEndLine
+		f1:m | f1:m | f2.:m c4:7 | f1:m | \myEndLine
+		des1 | f2.:m c4:7 | f2.:m c4:7 |
+	} \alternative {
+		{ f1:m | \myEndLineVoltaNotLast }
+		{ f1:m | \myEndLineVoltaLast }
+	}
+	f1:m | f1:m | des1 | c1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1 | c2. cis4:dim | g1:7 | g2.:7 cis4:dim | \myEndLine
+	g1:7 | g1:7 | c1 | c1 | \myEndLine
+	c1 | c2 c2:7 | f1 | fis1:dim | \myEndLine
+	c1/g | d1:7 | g1:7 | c2 c2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		f1 | f1 | f1 | f1 | \myEndLine
+		c1:7 | c1:7 | f1 | f2. f4:aug | \myEndLine
+		bes1 | bes1 | f1 | f1 | \myEndLine
+		g1:7 | g1:7 | c1:7 | c1:7 | \myEndLine
+		f1 | f1 | f2. f4/c | b1:dim | \myEndLine
+		c1:7 | c1:7 |
+	} \alternative {
+		{ f1 | c1:7 | \myEndLineVoltaNotLast }
+		{ f2 c2:7 | f1 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "D"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	f1 | f1 | f1 | f1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key f \minor
+
+	r1 | r1 | r1 | r2 r4 c''8 b'8 |
+
+	\repeat volta 2 {
+		c''4 aes'4 aes'4 f'4 | aes'8 g'8 aes'4 aes'8 f'4. | r4 aes'4 aes'4 g'8 aes'8~ | aes'2. f'8 g'8 |
+		aes'8 g'8 aes'8 g'8 f'4 aes'4 | f'4 aes'4 f'8 aes'4. | r4 ces''4 ces''8 bes'8 aes'4 | g'8 c''4 g'8 c''8 c''8 c''4 |
+		c''4 aes'4 aes'4 f'4 | aes'8 g'8 aes'4 aes'8 f'4. | r4 f'4 f'4 e'4 | f'2. c''4 |
+		des''4. ees''8 f''8 ees''8 des''4 | c''4 c''2 bes'4 | aes'8 g'8 aes'8 g'8 f'4 e'4 |
+	} \alternative {
+		{ f'2. c''8 b'8 | }
+		{ f'2. f''4 | }
+	}
+	aes''8 g''8 f''4 g''2 | aes'4 f'4 g'2 | aes'8 g'8 f'8 aes'8 g'8 f'8 aes'4 | g'4 r4 g'4 r4 |
+
+	\key c \major
+
+	r4 c''4 c''8 g'8 a'8 b'8 | c''8 g'8 a'8 b'8 c''8 g'8 a'8 ais'8 | b'8 g'8 a'8 ais'8 b'8 g'8 a'8 ais'8 | b'8 g'8 a'8 g'8~ g'4 r4 |
+	r8 g'8 a'8 ais'8 b'8 g'8 a'8 ais'8 | b'8 g'8 a'8 ais'8 b'8 g'8 a'8 ais'8 | c''8 g'8 a'8 b'8 c''8 g'8 a'8 b'8 | c''8 g'8 a'8 g'8~ g'4 r4 |
+	r8 g'8 a'8 b'8 c''8 g'8 a'8 b'8 | c''8 c''8 e''4 d''4 c''4 | d''8 c''8 d''4 d''4 c''4 | c''2. dis''4 |
+	e''4 e''4 c''2 | e''8 dis''8 e''8 c''8~ c''2 | e''8 dis''8 e''8 d''8 e''4 d''4 | c''2 bes'2 |
+
+	\key f \major
+
+	\repeat volta 2 {
+		a'2 gis'4 a'4 | c''2. c''8 cis''8 | d''8 des''8 c''4 c''4 f'4 | a'2. f'4 |
+		e'2. c'4 | bes'2. c'8 c'8 | f'8 e'8 f'8 g'8 a'4 f'4 | c''2. cis''4 |
+		d''4 cis''4 d''4. c''8 | d''8 cis''8 d''4 d''2 | r4 c''4 c''4 cis''4 | d''4 des''8 c''8~ c''2 |
+		r4 d''4 d''4. cis''8 | d''8 cis''8 d''8 e''8 f''8 e''8 d''4 | c''4 r4 r2 | r2 r4 bes'4 |
+		a'2 gis'4 a'4 | c''2. c''8 cis''8 | d''8 des''8 c''4 c''4 a'4 | f''2. d''4 |
+		d''8 cis''8 d''8 c''8~ c''2 | d''8 cis''8 d''4 c''4 a'4 |
+	} \alternative {
+		{ f'2 c''4 cis''4 | d''4 des''8 c''8~ c''2 | }
+		{ f'8 c'8 f'8 a'8 c''4 a'4 | f'2. c''8 c''8 | }
+	}
+
+	c''2. a'4 | c''2. f'8 f'8 | c''2. c'4 | c''2. c''8 c''8 |
+	c''4 f''4 c''4 a'4 | f'8 c'8 f'8 a'8 c''4 a'4 | c''4 f''4 c''8 a'8 f'8 a'8 | c''2. c''8 c''8 |
+	c''4 r4 r4 c''8 c''8 | c''4 r4 r4 c''8 c''8 | c''4 r4 r4 c''8 c''8 | c''4 r4 r2 |
+
+	r8 cis''8 d''4 c''8 d''8 c''8 cis''8 | d''8 des''8 c''4 d''4 r4 | c''8 cis''8 d''8 c''8 cis''8 d''8 c''8 cis''8 | d''8 f''4 d''8 f''4 r4 |
+}
+{% endif %}

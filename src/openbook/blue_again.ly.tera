@@ -1,0 +1,86 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Blue Again"
+style = "Jazz"
+composer = "Jimmy McHugh, Dorothy Fields"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "026be116-d0f3-408b-94b0-fa9829c5b07b"
+location = "Firehouse_Jazz_Band:713"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 713, copyright credit printed as Dorothy Fields & Jimmy McHugh 1930 (page marked Concert Pitch; "This version more similar to Wild Bill's than to original sheet music").
+	- form as printed: 32 bars with a repeat around all of it: A (16 bars), B (8 bars) and the return of the opening 8 bars (no letter printed, marked A again here).
+	- the lyrics are not transcribed.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the chord changes inside bars (D half-diminished, G7 to G-augmented) and the chromatic notes in B (C-sharp, natural, A-flat).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c2 a2:m7 | d2:m7 g2:7 | c2 a2:m7 | d2:m7 g2:7 | \myEndLine
+		c2 c2:aug | f2 d2:m7.5- | d1:7 | g2:7 g2:aug | \myEndLine
+		c2 a2:m7 | d2:m7 g2:7 | c2 a2:m7 | d2:m7 g2:7 | \myEndLine
+		c2 c2:aug | f1 | d2:7 g2:7 | c2 c2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:m | f1:m | f1:m | f1:m | \myEndLine
+	d1:7 | d1:7 | d1:7 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	c2 a2:m7 | d2:m7 g2:7 | c2 a2:m7 | d2:m7 g2:7 | \myEndLine
+	c2 c2:aug | f1 | d2:7 g2:7 | c1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		e'8 d'8 c'2 d'8 e'8 | f'8 e'8 d'2 e'8 f'8 | g'4 c''4 c''4 g'8 e'8 | f'8 e'8 d'2 e'8 f'8 |
+		g'4 c''4 c''4 c''8 d''8 | e''8 d''8 c''4~ c''8 aes'8 g'8 f'8 | e'8 e'8 d'2.~ | d'2 r4 g'8 f'8 |
+		e'8 d'8 c'2 d'8 e'8 | f'8 e'8 d'2 e'8 f'8 | g'4 c''4 c''4 g'8 e'8 | f'8 e'8 d'2 e'8 f'8 |
+		g'4 c''4 e''4 e''8 e''8 | e''8 d''8 c''4~ c''8 a'8 g'8 f'8 | e'8 d'8 c'4 c'4 d'8 c'8~ | c'2. r4 |
+
+		c'4 d'4 f'4 aes'4 | c''4 c''2. | c''8 cis''8 d''8 c''8~ c''8 cis''8 d''4 | aes'1 |
+		d'4 e'4 fis'4 a'4 | c''4 c''2. | c''8 cis''8 d''8 c''8~ c''8 cis''8 d''4 | g'2 a'4 g'4 |
+
+		e'8 d'8 c'2 d'8 e'8 | f'8 e'8 d'2 e'8 f'8 | g'4 c''4 c''4 g'8 e'8 | f'8 e'8 d'2 e'8 f'8 |
+		g'4 e''4 e''4 e''8 e''8 | e''8 d''8 c''4~ c''8 a'8 g'8 f'8 | e'8 d'8 c'4 c'4 d'8 c'8~ | c'2. r4 |
+	}
+}
+{% endif %}

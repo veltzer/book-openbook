@@ -1,0 +1,94 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Aggravatin' Papa (Don't You Try To Two-Time Me)"
+style = "Jazz"
+composer = "Roy Turk, J. Russell Robinson"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5d998c33-bba0-4ad4-95fc-fbc7635630af"
+location = "Firehouse_Jazz_Band:568"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 568 (verse, title page) and 567 (P.2, chorus), copyright credit printed as Roy Turk and J. Russell Robinson 1922 (pages marked Concert Pitch).
+	- form as printed: Verse A (16 bars), then the chorus B (16 bars) and C (16 bars) repeated together.
+	- the "Break! - 2 Bars" in B is written as printed notes; the stop-time bars of C (beats 1 and 4 hits) carry the printed melody and the chord symbols as printed on beats 1 and 4.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the A-flat versus A-natural in B bar 16 (read as A-flat), the slurred notes in B and C bar 2 (written without slurs), and the chord positions in verse bar 8 (E diminished on beat 4).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees1 | ees1 | aes1 | ees1 | \myEndLine
+	ees1 | ees1 | bes1:7 | ees2. e4:dim | \myEndLine
+	bes1:7 | f1:7 | bes2 c2:7 | f1:7 | \myEndLine
+	bes1 | f1:7 | c2:m7 f2:7 | bes1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+	ees2 c2:7 | f2:7 bes2:7 | ees1 | ees1 | \myEndLine
+	ees2 c2:7 | f2:7 bes2:7 | ees1 | ees2 ees2:7 | \myEndLine
+	aes1 | ees2 ees2:7 | aes1 | ees2 c2:7 | \myEndLine
+	f1:7 | f1:7 | bes1:7 | bes1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	ees2 c2:7 | f2:7 bes2:7 | ees1 | ees2 ees2:7 | \myEndLine
+	aes1 | aes1 | g2 d2:7 | bes1:7 | \myEndLine
+	ees2. ees4:7 | ees2.:7 ees4:7 | aes2. aes4 | aes2.:dim aes4:dim | \myEndLine
+	ees2 c2:7 | f2:7 bes2:7 | ees4 ees4:7 aes4 aes4:m | ees2 bes2:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key ees \major
+
+	r8 bes'8 c''8 bes'8 des''4. c''8 | c''8 bes'4.~ bes'2 | r8 ees'8 f'8 ees'8 ges'4. f'8 | f'8 ees'4.~ ees'2 |
+	r8 bes'8 c''8 bes'8 des''4. c''8 | c''8 bes'4.~ bes'2 | r8 g'8 aes'8 a'8 bes'4. g'8 | g'8 ees'4.~ ees'4 g'8 ges'8 |
+	f'8 g'4 bes'8~ bes'4. g'8 | a'8 c''4 g'8~ g'4 g'8 ges'8 | f'4 g'4 bes'8 g'4. | c''2. g'8 ges'8 |
+	f'4 g'8 bes'8~ bes'8 g'8 bes'8 g'8 | a'4 c''8 g'8~ g'8 f'8 e'8 f'8 | ees''4 ees''4 d''8 c''4. | bes'2. r4 |
+
+	\repeat volta 2 {
+		g'8 bes'8 g'8 bes'8 c''8 d''4. | d''8 c''8 d''8 c''8 bes'8 ges'8 f'8 ees'8~ | ees'2~ ees'8 c''8 c''8 c''8 | c''8 bes'4 ees'8~ ees'2 |
+		g'8 bes'8 g'8 bes'8 c''8 d''4. | d''8 c''8 d''8 c''8 bes'8 ges'8 f'8 ees'8~ | ees'2~ ees'8 c''8 c''8 c''8 | c''8 bes'4 ees'8~ ees'2 |
+		c''4 b'4 c''4 ees''4 | c''8 bes'4 g'8~ g'2 | r8 c''8 c''8 b'8 c''4 ees''4 | c''8 bes'4 g'8~ g'4. gis'8 |
+		a'4 a'4 g'4 f'8 g'8 | a'4 a'4 g'8 f'4. | r8 d''8 d''8 d''8 f''4 f'8 g'8 | aes'4 aes'4 g'8 f'4. |
+
+		g'8 bes'8 g'8 bes'8 c''8 d''4. | d''8 c''8 d''8 c''8 bes'8 ges'8 f'8 ees'8~ | ees'2~ ees'8 c''8 c''8 c''8 | c''8 bes'4 ees'8~ ees'2 |
+		c''8 ees''8 c''8 ees''8 c''8 ees''4. | c''8 ees''8 c''8 ees''8 c''4 ees''4 | d''1~ | d''4 bes'4 c''4 d''4 |
+		r8 ees''8 des''8 c''8 bes'8 ees'4. | r8 ees''8 des''8 c''8 bes'4. c''8 | ees''8 c''8 ees''8 c''8 ees''8 c''8 aes'8 ees'8 | ges'4. f'8 f'8 ees'4. |
+		g'8 bes'8 g'8 bes'8 c''8 d''4. | c''8 d''8 c''8 d''8 c''8 bes'4 ees''8~ | ees''1~ | ees''4 r4 r2 |
+	}
+}
+{% endif %}

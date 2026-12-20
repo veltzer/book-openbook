@@ -1,0 +1,112 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Waitin' For The Robert E. Lee"
+style = "Jazz"
+composer = "Lewis F. Muir, L. Wolfe Gilbert"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "543a94da-8d09-40a5-8bcb-8d05df2c7d79"
+location = "Firehouse_Jazz_Band:702"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 702-703 (concert pitch).
+	- form as printed: Verse (A and B, 16 bars each, key of C, with a one-beat pickup) - Chorus (C and D, 16 bars each, key of F), the whole thing repeated back to A.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the repeat: only a repeat-start sign is printed at A and the end repeat is after D ("Repeat Back to A"); the verse lyrics have two verses, so the verse may be intended to repeat on its own. The "For Repeat" bracket over the last two bars (F#7, G7) is not marked as a volta.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		c1 | c2 g2:aug | c1 | c2 c2:7 | \myEndLine
+		f1 | f2 c2:aug | f1 | s1 | \myEndLine
+		c1 | e1:7 | f1 | c1 | \myEndLine
+		d1:7 | s1 | g1:7 | s1 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		c1 | c2 g2:aug | c1 | c2 c2:7 | \myEndLine
+		f1 | f2 c2:aug | f1 | s1 | \myEndLine
+		c1 | e1:7 | f1 | c1 | \myEndLine
+		d1:7 | g1:7 | c1 | g2:7/d c2:7/e | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		f1 | s1 | s1 | s1 | \myEndLine
+		c1:7 | s1 | s1 | s1 | \myEndLine
+		c1:7 | s1 | s1 | s1 | \myEndLine
+		f1 | f2 c2:aug | f1 | f2 c2:7 | \myEndLine
+		\endPart
+
+		\myMark "D"
+		\startPart
+		f1 | s1 | s1 | s1 | \myEndLine
+		c1:7 | s1 | s1 | s1 | \myEndLine
+		c1:7 | s1 | s1 | s1 | \myEndLine
+		c1:7 | s1 | f2 fis2:7 | g1:7 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 4 dis'4 |
+
+	\repeat volta 2 {
+		e'4 g'4 dis'4 e'4~ | e'4 g'2 dis'4 | e'4 g'4 dis'4 e'4~ | e'4 g'2 gis'4 |
+		a'4 c''4 gis'4 a'4~ | a'4 c''2 gis'4 | a'4 c''4 gis'4 a'4~ | a'4 b'4 c''4 d''4 |
+		e''1 | d''1 | c''4 a'4 c''4 a'4~ | a'4 g'4 e'2 |
+		d'4 e'4 eis'4 fis'4~ | fis'4 d''2 c''4 | b'4 c''4 cis''4 d''4~ | d''4 b'4 g'4 f'4 |
+
+		e'4 g'4 dis'4 e'4~ | e'4 g'2 dis'4 | e'4 g'4 dis'4 e'4~ | e'4 g'2 gis'4 |
+		a'4 c''4 gis'4 a'4~ | a'4 c''2 gis'4 | a'4 c''4 gis'4 a'4~ | a'4 b'4 c''4 d''4 |
+		e''1 | d''1 | c''4 a'4 c''4 a'4~ | a'4 g'4 e'4 g'4 |
+		c''4 c''2 c''4 | d''4 c''4 d''4 c''4~ | c''2 c''2 | b'2 bes'2 |
+
+		\key f \major
+		a'4 d''2 d''4~ | d''4 c''4 a'2 | f'1~ | f'2 d'4 dis'4 |
+		e'4 g'2 bes'4~ | bes'4 c''4 e''2 | d''1~ | d''4 c''4 d''4 cis''4 |
+		e''1 | d''1 | c''1 | bes'2. gis'4 |
+		a'4 c''4 gis'4 a'4~ | a'4 c''2 gis'4 | a'4 c''4 gis'4 a'4~ | a'4 c''4 b'4 bes'4 |
+
+		a'4 d''2 d''4~ | d''4 c''4 a'2 | f'1~ | f'2 d'4 dis'4 |
+		e'4 g'2 bes'4~ | bes'4 c''4 e''2 | d''1~ | d''4 c''4 d''4 cis''4 |
+		e''1 | d''1 | c''4 d''4 e''4 c''4 | d''4 e''2. |
+		c''4 d''4 e''4 c''4 | d''4 c''4 d''4 f''4~ | f''2 fis''2 | g''4 r4 r2 |
+	}
+}
+{% endif %}

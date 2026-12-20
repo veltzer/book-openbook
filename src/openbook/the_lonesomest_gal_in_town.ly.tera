@@ -1,0 +1,99 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Lonesomest Gal In Town"
+style = "Jazz"
+composer = "Irving Mills, Jimmy McHugh, Al Dubin"
+piece = "Medium Stomp Tempo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "35ff15bd-1494-48e5-ad55-c2b82af869f1"
+location = "Firehouse_Jazz_Band:513"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 513 (intro and verse) and 514 ("P.2", chorus), concert pitch.
+	- form as printed: 8-bar intro, 14-bar verse (rubato, a tempo at the end), then the chorus: A (16 bars) and B (16 bars) repeated. The intro and the unlettered verse are both marked Intro here.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the two eighth notes that lead into the verse stand in the last intro bar, as printed; the fermatas and the rubato sign there and on the verse bar 10 (Bbm) are not notated.
+	- chord changes that fall inside a bar are placed from their horizontal position over the notes; check them.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	des1 | des1:dim | des2:7 c4:7 b4:7 | bes1:7 | \myEndLine
+	ees1:7 | aes1:7 | des2 a2:7 | aes1:7 | \myEndLine
+	des4 aes4:m bes2:7 | ees1:7 | aes1:7 | des1 | \myEndLine
+	des2. des4:m | aes2 f2:7 | bes2:m7 ees2:7 | aes1:7 | \myEndLine
+	ees2:m f2:7 | bes1:m | \myEndLine
+	bes1:m7 | ees1:7 | aes1 | aes1:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		des1 | des1:dim | des2:7 c4:7 b4:7 | bes1:7 | \myEndLine
+		ees1:7 | s1 | ees1:7 | s1 | \myEndLine
+		aes1 | s1 | des2. a4:dim | bes1:m | \myEndLine
+		aes1 | ees1:7 | aes1 | aes1:7 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		des1:7 | s1 | ges1 | s4 ges4:7 f4:7 e4:7 | \myEndLine
+		ees1:7 | s1 | aes1:7 | s1 | \myEndLine
+		des1 | des1:dim | des2:7 c4:7 b4:7 | bes1:7 | \myEndLine
+		ees1:7 | aes1:7 | des2 ges2:7 | des1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Stomp"
+	\time 4/4
+	\key des \major
+
+	des''2 c''4 bes'4 | des''4 c''2 bes'4 | aes'2 g'4 ges'4 | f'2 bes'4 c''4 |
+	des''2 bes'4 des''4 | bes'2 aes'2 | des''2 a'4 cis''4 | c''2. f'8 ges'8 |
+	aes'4 aes'8 aes'8 aes'4 ges'8 f'8 | bes'4 bes'8 bes'8 bes'4. bes'8 | c''4 bes'8 aes'8 c''4 bes'4 | aes'2. f'8 ges'8 |
+	aes'4 aes'8 aes'8 aes'4 bes'8 b'8 | c''4 c''8 c''8 c''4. c''8 | des''4 des''8 des''8 c''4 bes'8 bes'8 | aes'2. aes'8 aes'8 |
+	bes'4 ges'8 ees'8 c''4 a'8 f'8 | des''2 bes'4 c''4 |
+	des''2 des''4 des''4 | c''2 c''4 ees'4 | aes'1~ | aes'2. aes'4 |
+
+	\repeat volta 2 {
+		des''2 c''4 bes'4 | des''4 c''2 bes'4 | aes'2 g'4 ges'4 | f'2 f'4 f'4 |
+		f'2 ees'4 d'4 | ees'2 c''2 | bes'1~ | bes'1 |
+		c''4 bes'2 aes'4 | c''4 bes'2 aes'4 | aes'2 bes'4 c''4 | des''2 des''4 des''4 |
+		c''2 ees'4 c''4 | bes'2 ees'2 | aes'1~ | aes'1 |
+
+		aes'2 aes'4 bes'4 | ces''4 bes'2 aes'4 | ges'2 aes'8 a'4 bes'8~ | bes'2. bes'4 |
+		bes'2 c''4 des''4 | c''4 bes'2 bes'4 | aes'2 bes'8 b'4 c''8~ | c''2. c''4 |
+		des''2 c''4 bes'4 | des''4 c''2 bes'4 | aes'2 g'4 ges'4 | f'2 bes'4 c''4 |
+		des''2 bes'4 des''4 | bes'2 aes'2 | des''1~ | des''2. r4 |
+	}
+}
+{% endif %}

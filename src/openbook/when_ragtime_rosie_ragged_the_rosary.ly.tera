@@ -1,0 +1,157 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "When Ragtime Rosie Ragged The Rosary"
+style = "Jazz"
+composer = "Lewis F. Muir"
+poet = "Edgar Leslie"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "31f8562a-f43b-4048-ae01-9a929f44c06c"
+location = "Firehouse_Jazz_Band:552"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 552 (title page: intro and the verse, printed twice; page marked Concert Pitch) and PDF page 551 (Ragtime Rosie - P.2: the chorus), which comes before the title page in the PDF. Credit printed as Lewis F. Muir, lyrics by Edgar Leslie, 1911.
+	- form as printed: Intro (4 bars), verse A (12 bars), verse B (the same verse again, 12 bars, ending on the F+ pickup into the chorus), chorus C (16 bars) and chorus D (16 bars), the chorus C and D repeated.
+	- the bars marked "Break only for Vocal" (C and D bars 3-4 and 7-8 of the first eight bars) are rhythm slashes in the scan and are transcribed as rests after the first eighth note.
+	- tempo is an editorial suggestion (no tempo mark printed); the accent on the intro F is not notated.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the flatted D notes in the chorus D bars 6, 9, 10, 11 and 14 (read as Db) and the F augmented chord positions.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f2:7 aes2:7 | c2:m aes2:7 | f4:7 aes4:7 c4:m aes4:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	bes1 | bes1 | bes1:7 | bes1:7 | \myEndLine
+	ees1 | ees1 | ees1 | bes1 | \myEndLine
+	f1:7 | f1:7 | bes2 f2:7 | bes1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1 | bes1 | bes1:7 | bes1:7 | \myEndLine
+	ees1 | ees1 | ees1 | bes1 | \myEndLine
+	f1:7 | f1:7 | bes2 f2:7 | bes2. f4:aug | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		bes1 | bes1 | f1:7 | f1:7 | \myEndLine
+		bes1 | bes1 | f1:7 | f1:7 | \myEndLine
+		bes1 | bes1:7 | ees1 | ees1 | \myEndLine
+		c1:7 | c1:7 | f1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+		bes1 | bes1 | f1:7 | f1:7 | \myEndLine
+		bes1 | bes1:7 | ees1 | f2.:7 f4:aug | \myEndLine
+		bes1 | bes1:7 | ees1 | e1:dim | \myEndLine
+		bes1 | c2:7 f2:7 | bes2 ees2:7 | bes1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key bes \major
+
+	f'2 ges'2 |
+	g'2 aes'2 |
+	a'4 aes'4 g'4 ges'4 |
+	f'4 r4 f''4 r4 |
+
+	f'4 f'4 f'4 g'4 |
+	bes'4 bes'4 bes'4 c''4 |
+	d''4 d''4 bes'8 g'4 bes'8~ |
+	bes'2. bes'4 |
+	bes'4 bes'4 bes'4 g'4 |
+	bes'4 bes'4 bes'4 g'4 |
+	bes'4 bes'4 bes'4 g'4 |
+	f'2~ f'8 g'8 g'4 |
+	f'4 g'4 a'4 c''8 f'8~ |
+	f'8 f'8 g'4 a'8 f'4 bes'8~ |
+	bes'2~ bes'8 f'8 g'8 f'8 |
+	bes'2. bes'8 g'8 |
+
+	f'4 f'4 f'4 g'4 |
+	bes'4 bes'4 bes'8 bes'4 c''8 |
+	d''4 d''4 bes'8 g'4 bes'8~ |
+	bes'2. bes'4 |
+	bes'4 bes'4 bes'4 g'4 |
+	bes'4 bes'4 bes'4 g'4 |
+	bes'4 bes'4 bes'4 g'4 |
+	f'2~ f'8 g'8 g'4 |
+	f'4 g'4 a'4 c''8 f'8~ |
+	f'8 f'8 g'4 a'8 f'4 bes'8~ |
+	bes'2~ bes'8 f'8 g'8 f'8 |
+	bes'2. cis''4 |
+
+	\repeat volta 2 {
+		d''4 bes'4 g'4 f'4 |
+		d'4 f'4 g'4 gis'8 a'8~ |
+		a'8 r8 r2. |
+		r1 |
+		d''4 bes'4 g'4 f'4 |
+		d'4 f'4 g'4 gis'8 a'8~ |
+		a'8 r8 r2. |
+		r1 |
+		r8 bes'8 bes'4 bes'4 bes'8 bes'8~ |
+		bes'1 |
+		r8 bes'8 bes'4 c''4 bes'8 g'8~ |
+		g'1 |
+		r8 c''4. c''4 bes'4 |
+		a'4 g'4 fis'8 g'8~ g'4 |
+		bes'4. a'8~ a'8 a'8~ a'4 |
+		g'4. f'8~ f'4 c''8 cis''8 |
+
+		d''4 bes'4 g'4 f'4 |
+		d'4 f'4 g'4 gis'8 a'8~ |
+		a'8 r8 r2. |
+		r1 |
+		bes'4 bes'4 bes'4 bes'4 |
+		des''4 bes'4 c''4 bes'8 g'8~ |
+		g'2. gis'4 |
+		a'2 c''4 cis''4 |
+		d''4 des''4 bes'4 g'8 bes'8~ |
+		bes'2. c''8 des''8 |
+		c''4 bes'4 des''4 bes'4 |
+		bes'2. cis''4 |
+		d''4 bes'4 g'4 f'4 |
+		des''4 c''4 bes'4 g'8 bes'8~ |
+		bes'1~ |
+		bes'2. r4 |
+	}
+}
+{% endif %}

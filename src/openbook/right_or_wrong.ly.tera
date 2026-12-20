@@ -1,0 +1,96 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Right Or Wrong"
+style = "Jazz"
+composer = "Arthur Sizemore, Haven Gillespie"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2c5a5b78-80e4-4813-804c-90820e7f0083"
+location = "Firehouse_Jazz_Band:667"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 667 (title page, index tune number 463: the opening 16 bars, unlabelled, written here as "Intro") and PDF page 666 ("P.2": A and B; it precedes the title page in the PDF, with the note "Chorus melody similar to the Bob Wills version"). Pages marked Concert Pitch.
+	- form as printed: opening 16 bars (Intro) - A (16 bars) - B (16 bars), A and B repeated.
+	- the composer credit printed is "Arthur Sizemore & Haven Gillespie - 1928 (Also listed as 1921 by some sources)".
+	- tempo marking is an editorial practice suggestion; the page prints none.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- least certain bars: Intro row 3 bar 4 (G whole note), Intro row 4 bar 1 (last note C sharp vs C), chord change positions in bars printed with two symbols, the whole-note pitches in B rows 3 and 4.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	g2 e2 | a1:7 | d1:7 | g1 | \myEndLine
+	g2 g2:dim | d1:7 | d1:7 | g1 | \myEndLine
+	g2 e2 | a1:7 | d2 b2:7 | e1:m | \myEndLine
+	d2 d2:dim | a1:7 | a2:7 a2:7.5- | d1:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		e1:aug7 | e1:aug7 | a1:7 | a1:7 | \myEndLine
+		d1:7 | d1:7 | g1 | g1 | \myEndLine
+		g1 | g1 | d1 | d1 | \myEndLine
+		a1:7 | a1:7 | d1:7 | d1:7 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		e1:aug7 | e1:aug7 | a1:7 | a1:7 | \myEndLine
+		d1:7 | d2.:7 c4:7 | b1:7 | b1:7 | \myEndLine
+		e1:7 | e1:7 | a1:7 | a1:7 | \myEndLine
+		g1 | d1:7 | g1 | g1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key g \major
+
+	ais'8 b'4 c''8~ c''4 b'4 | a'1 | gis'8 a'4 b'8~ b'4 a'4 | g'2. g'4 |
+	a'8 g'4 a'8~ a'4 g'4 | g'8 e'4 fis'8~ fis'4 d'4 | b'8 a'4 b'8~ b'4 a'4 | a'8 fis'4 g'8~ g'2 |
+	ais'8 b'4 c''8~ c''4 b'4 | a'1 | gis'8 a'4 b'8~ b'4 a'4 | g'1 |
+	d''8 d''4 cis''8~ cis''4 cis''4 | b'8 b'4 a'8~ a'4 a'4 | a'4 a'4 a'4 a'4 | a'2 ais'4 b'4 |
+
+	\repeat volta 2 {
+		c''1~ | c''4 b'4 gis'4 e'4 | b'2 a'2~ | a'2 gis'4 a'4 |
+		b'1~ | b'4 a'4 fis'4 d'4 | e'1~ | e'4 r4 cis'4 d'4 |
+		a'1~ | a'4 g'4 fis'4 e'4 | fis'2 a'2~ | a'2 fis'4 a'4 |
+		fis'2 e'4 fis'4 | e'2 b'4 bes'4 | a'1~ | a'4 r4 ais'4 b'4 |
+
+		c''1~ | c''4 b'4 gis'4 e'4 | b'2 a'2~ | a'2 gis'4 a'4 |
+		b'1~ | b'4 a'4 b'4 c''4 | b'1~ | b'2 ais'4 b'4 |
+		d''1~ | d''4 b'4 b'4 d''4 | b'2 a'2~ | a'2 g'4 a'4 |
+		b'2. ais'4 | b'4 c''4 a'4 b'4 | g'1~ | g'4 r4 r2 |
+	}
+}
+{% endif %}

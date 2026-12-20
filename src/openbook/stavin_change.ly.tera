@@ -1,0 +1,95 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Stavin' Change"
+style = "Jazz"
+composer = "Al Bernard"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "64d6ab89-8d05-420f-92df-26565f718bea"
+location = "Firehouse_Jazz_Band:634"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 634 (title page: verse and A) and PDF page 633 (Stavin' Change - P.2: B). Page marked Concert Pitch, credit printed as Al Bernard 1923.
+	- form as printed: the 16-bar verse (printed without a letter, marked Intro here since the allowed marks have no Verse), then the repeated chorus A (16 bars) and B (16 bars), with Solos at A.
+	- printed lyrics (two verses) are not transcribed; tempo is an editorial practice suggestion (the page prints none).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution (the scan prints only Al Bernard).
+	- check the verse bars 11 and 12 (g and a eighths, a-sharp), the e-sharp walk-ups in A bars 2, 6 and B bars 2, 6, and A bar 8 (f natural).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	g1 | e1:m | a2:7 d2:7 | g1 | \myEndLine
+	g1 | e1:m | a1:7 | d1:7 | \myEndLine
+	g1:7 | g1:7 | c1 | g1 | \myEndLine
+	a1:7 | d1 | a1 | d1:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		d1:7 | d1:7 | g1 | g1 | \myEndLine
+		d1:7 | d1:7 | g1 | g1:7 | \myEndLine
+		c1 | c2 c2:m | g2 b2:7 | e1:m | \myEndLine
+		a1:7 | a1:7 | d1:7 | d1:7 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		d1:7 | d1:7 | g1 | g1 | \myEndLine
+		d1:7 | d1:7 | b1:7 | b1:7 | \myEndLine
+		e1:7 | e1:7 | a1:7 | a1:7 | \myEndLine
+		d1:7 | d1:7 | g2 c2:7 | g1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r8 d'8 e'8 d'8 e'8 d'8 e'8 fis'8 | g'2 b'2 | b'4 b'4 b'8 b'4 g'8~ | g'1 |
+	r8 d'8 e'8 d'8 e'8 d'8 e'8 fis'8 | g'8 a'4 b'8~ b'4 b'4 | b'4 b'4 g'8 e'4 a'8~ | a'2. a'4 |
+	b'8 g'4 g'8~ g'8 g'8 a'8 ais'8 | b'8 g'4 g'8~ g'2 | a'8 g'8 a'8 g'8 a'8 ais'4 b'8~ | b'2~ b'8 b'8 b'8 c''8 |
+	cis''2 b'2 | fis'8 a'4 a'8~ a'4 a'8 gis'8 | a'4 a'4 fis'8 e'4 a'8~ | a'1 |
+
+	\repeat volta 2 {
+		d''8 d''4 d''8~ d''2 | r8 d'8 e'8 eis'8 fis'8 b'8 a'8 g'8~ | g'1~ | g'1 |
+		d''8 d''4 d''8~ d''2 | r8 d'8 e'8 eis'8 fis'8 b'8 a'8 g'8~ | g'2. fis'4 | f'1 |
+		d''4 d''8 c''8 d''4 d''8 c''8 | d''8 c''8 d''8 c''8 g'4. a'8 | b'4 b'8 ais'8 b'4 b'8 a'8 | b'8 a'4 g'8~ g'2 |
+		cis''8 e''8 cis''8 b'8 a'8 e'4. | cis''8 e''8 cis''8 b'8 a'8 e'4 a'8~ | a'1~ | a'1 |
+
+		d''8 d''4 d''8~ d''2 | r8 d'8 e'8 eis'8 fis'8 b'8 b'8 a'8 | g'1~ | g'1 |
+		d''8 d''4 d''8~ d''2 | r8 d'8 e'8 eis'8 fis'8 g'8 a'8 ais'8 | b'1~ | b'4 b'4 c''4 cis''4 |
+		d''8 d''8 b'8 b'8 gis'8 e'4. | d''8 d''8 b'8 b'8 gis'2 | g'8 e'8 g'8 e'8 g'4 g'8 e'8 | g'8 fis'4 e'8~ e'4 d''8 d''8 |
+		d''8 d''4 d''8~ d''2 | r8 d'8 e'8 eis'8 fis'8 b'8 b'8 a'8 | g'1~ | g'2. r4 |
+	}
+}
+{% endif %}

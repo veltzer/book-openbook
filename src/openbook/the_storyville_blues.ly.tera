@@ -1,0 +1,166 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Storyville Blues"
+style = "Jazz"
+composer = "Traditional"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9cc2812b-0c78-4a55-85eb-3554dba1087f"
+location = "Firehouse_Jazz_Band:525"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 525 (title page: intro, A, B; page marked Concert Pitch, listed as Traditional - PD) and PDF page 524 (The Storyville Blues - P.2: C and tag), which comes before the title page in the PDF.
+	- form as printed: Intro (4 bars with pickup), A (16 bars), B (16 bars repeated, first time first ending, then second ending, on to C), C (16 bars: drum roll, piano roll and sustained bass for the first 2 bars of each 4, then time; back to B for solos), and the tag.
+	- dynamics (mp, f, rit.) and the drum roll text are not notated.
+	- tempo is an editorial suggestion (no tempo mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the accidentals (natural B and D, Cb) and the chord positions in bars 4, 12 and 16 of each section.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "Intro"
+	\startPart
+	aes1 | ees1:7 | aes4 aes4:7 des4 des4:m | aes2. ees4:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	aes1 | aes2 aes2:7 | des1 | aes2. ees4:7 | \myEndLine
+	aes1 | aes1 | bes1:7 | ees1:7 | \myEndLine
+	aes1 | aes2 aes2:7 | des1 | aes1 | \myEndLine
+	des1 | f1:7 | bes1:7 | ees1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		aes1 | aes1:7 | des2 des2:m | aes2. ees4:7 | \myEndLine
+		aes1 | aes1 | bes1:7 | ees1:7 | \myEndLine
+		aes1 | aes1:7 | des2 des2:m | aes2. ees4:7 | \myEndLine
+		aes1 | ees1:7 | aes4 aes4:7 des4 des4:m | \myEndLine
+	} \alternative {
+		{
+			aes2. ees4:7 | \myEndLineVoltaNotLast
+		}
+		{
+			aes2 ees2:7 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	aes1 | aes2 aes2:7 | des2 des2:m | aes1 | \myEndLine
+	aes1 | aes2 f2:7 | bes1:7 | ees1:7 | \myEndLine
+	aes1 | aes2 aes2:7 | des2 des2:m | aes2. ees4:7 | \myEndLine
+	aes1 | ees1:7 | aes4 aes4:7 des4 des4:m | aes1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	aes2 des2 | aes4 aes4:7 des4 des4:m | aes1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key aes \major
+
+	\partial 4 b'8 c''8 |
+	ees''2. b'8 c''8 |
+	ees'2. ces''8 bes'8 |
+	aes'1~ |
+	aes'2. ees'8 ees'8 |
+
+	c''8 ees''8 c''8 bes'8 aes'4 f'8 ees'8 |
+	aes'8 aes'8~ aes'4. aes'8 bes'8 c''8 |
+	des''4 des''4 aes'4 bes'8 c''8~ |
+	c''2. ees'8 ees'8 |
+	c''8 ees''8 c''8 bes'8 aes'4 f'8 ees'8 |
+	aes'8 aes'8~ aes'2 bes'8 aes'8 |
+	g'8 bes'8 d''8 c''8 g'4 f'8 bes'8~ |
+	bes'2. ees'8 ees'8 |
+	c''8 ees''8 c''8 bes'8 aes'4 f'8 ees'8 |
+	aes'8 aes'8~ aes'4. aes'8 bes'8 c''8 |
+	des''4 des''4 aes'8 aes'8 bes'8 c''8~ |
+	c''2. b'8 c''8 |
+	des''8 des''4 des''8~ des''4 b'8 c''8 |
+	ees''4 c''8 f'8~ f'2 |
+	bes'8 aes'8 f'4 bes'4 bes'8 bes'8~ |
+	bes'2. b'8 c''8 |
+
+	\repeat volta 2 {
+		ees''2. b'8 c''8 |
+		aes'2 r8 aes'8 bes'8 c''8 |
+		ees''8 des''4. aes'4 bes'8 c''8~ |
+		c''2. b'8 c''8 |
+		ees''2. b'8 c''8 |
+		aes'2. bes'8 aes'8 |
+		g'8 bes'8 d''8 c''8 g'4 f'8 bes'8~ |
+		bes'2. b'8 c''8 |
+		ees''2. b'8 c''8 |
+		aes'2. b'8 c''8 |
+		ees''8 des''4. aes'8 aes'8 bes'8 c''8~ |
+		c''2. b'8 c''8 |
+		ees''2. b'8 c''8 |
+		ees'2. ces''8 bes'8 |
+		aes'1~ |
+	} \alternative {
+		{
+			aes'2. b'8 c''8 |
+		}
+		{
+			aes'2 r4 ees'8 ees'8 |
+		}
+	}
+
+	ees'2 f'2 |
+	aes'2 c''2 |
+	ees''8 des''4. aes'4 bes'8 c''8~ |
+	c''2. ees'8 ees'8 |
+	ees'2 f'2 |
+	aes'2 c''2 |
+	g'8 bes'8 d''8 c''8 g'4 f'8 bes'8~ |
+	bes'2. ees'8 ees'8 |
+	ees'2 f'2 |
+	aes'2 c''2 |
+	ees''8 des''4. aes'4 bes'8 c''8~ |
+	c''2. b'8 c''8 |
+	ees''2. b'8 c''8 |
+	ees'2. ces''8 bes'8 |
+	aes'1~ |
+	aes'2 r4 b'8 c''8 |
+
+	ees''4 b'8 c''8 aes'4 ces''8 bes'8 |
+	aes'1~ |
+	aes'2. r4 |
+}
+{% endif %}

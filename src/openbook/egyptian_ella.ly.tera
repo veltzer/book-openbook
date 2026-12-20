@@ -1,0 +1,97 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Egyptian Ella"
+style = "Jazz"
+composer = "Walter Doyle"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "efd734b2-0701-4190-81b0-2968e1e42780"
+location = "Firehouse_Jazz_Band:677"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 677 (title page: section A) and 676 (P.2: sections B and C), credited Walter Doyle 1931 (page marked Concert Pitch).
+	- form as printed: A (24 bars), then B (8 bars, the same 8 bars again), C (8 bars) and the B melody once more (8 bars) inside one repeat; the first bars of the P.2 page continue the last A bar.
+	- lyrics are not transcribed; tempo is an editorial practice suggestion (no marking is printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the last quarter of A bar 3 (printed without an accidental, so read as A flat although the chord is D7), the chord positions inside bars, and the repeat (it is printed with a start sign at B and an end sign after the last bar only).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:m | c1:m | d1:7 | g1:7 | \myEndLine
+	g2:7 d2:7 | g1:7 | c1:m | g1:7 | \myEndLine
+	c1:m | c1:m | d1:7 | g1:7 | \myEndLine
+	g2:7 d2:7 | g1:7 | c1:m | c2:m c2:m | \myEndLine
+	f1:m | f1:m | c1:m | c1:m | \myEndLine
+	d1:7 | d1:7 | g2:7 f2:m6 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		c1:m | c1:m | c1:m | c1:m | \myEndLine
+		g2:7 f4:m6 g4:7 | g1:7 | c1:m | g1:7 | \myEndLine
+		c1:m | c1:m | c1:m | c1:m | \myEndLine
+		g2:7 f4:m6 g4:7 | g1:7 | c1:m | g1:7 | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		f1:m | f1:m | c1:m | c1:m | \myEndLine
+		f1:m | f1:m | d1:7 | g2:7 g2:aug | \myEndLine
+		c1:m | c1:m | c1:m | c1:m | \myEndLine
+		g2:7 f4:m6 g4:7 | g1:7 | c1:m | c1:m | \myEndLine
+	}
+	\endPart
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key c \minor
+
+	g'4 c''4 g'4 c''4 | g'4 c''4 g'4 c''4 | d''4 c''4 b'4 aes'4 | g'1 |
+	g'4 a'4 b'4 c''4 | d''4 g'4 a'4 b'4 | c''4 g'2.~ | g'2 r2 |
+	g'4 c''4 g'4 c''4 | g'4 c''4 g'4 c''4 | d''4 c''4 b'4 aes'4 | g'1 |
+	g'4 a'4 b'4 c''4 | d''4 g'4 a'4 b'4 | c''4 c'2.~ | c'4 r4 r4 g'4 |
+	c''4 c''4 bes'4 aes'4 | c''4 c''4 bes'4 aes'4 | g'1~ | g'2 r4 g'4 |
+	d''4 d''4 d''4 d''4 | d''4 a'4 b'4 c''4 | d''1~ | d''2. g'8 g'8 |
+
+	\repeat volta 2 {
+		c''4 c''8 c''8 b'4 b'8 b'8 | bes'4 bes'4 a'4 a'8 a'8 | aes'4 aes'4 g'4 g'8 g'8 | fis'4 f'4 g'4. ees'8 |
+		g'4 aes'4 g'2~ | g'4 d'4 f'4 ees'4 | \tuplet 3/2 { d'8 ees'8 d'8 } c'2.~ | c'2 r4 g'4 |
+		c''4 c''8 c''8 b'4 b'8 b'8 | bes'4 bes'4 a'4 a'8 a'8 | aes'4 aes'4 g'4 g'8 g'8 | fis'4 f'4 g'4. ees'8 |
+		g'4 aes'4 g'2~ | g'4 d'4 f'4 ees'4 | \tuplet 3/2 { d'8 ees'8 d'8 } c'2.~ | c'2 r4 g'4 |
+
+		c''4 c''4 aes'4 aes'4 | c''4 c''4 aes'2 | g'4. f'8 ees'4 f'4 | g'2. g'4 |
+		c''4 c''4 aes'4 aes'4 | c''4 c''4 aes'4. c''8 | d''4. c''8 b'4 c''4 | d''4 g'4 g'4 g'4 |
+		c''4 c''8 c''8 b'4 b'8 b'8 | bes'4 bes'4 a'4 a'8 a'8 | aes'4 aes'4 g'4 g'8 g'8 | fis'4 f'4 g'4. ees'8 |
+		g'4 aes'4 g'2~ | g'4 d'4 f'4 ees'4 | \tuplet 3/2 { d'8 ees'8 d'8 } c'2.~ | c'4 r4 r2 |
+	}
+}
+{% endif %}

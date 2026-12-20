@@ -1,0 +1,94 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Minor Drag"
+style = "Jazz"
+composer = "Fats Waller"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "899276f3-c009-4084-99b2-ef0b3142b622"
+location = "Firehouse_Jazz_Band:522"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 522, copyright credit printed as Thomas "Fats" Waller 1929 (page marked Concert Pitch).
+	- form as printed: Intro (one bar each for cornet, clarinet, trombone and tuba, then a 2-bar piano and banjo vamp and a 2-bar drum solo), A (16 bars, repeated), B (16 bars, repeated; solos return to A).
+	- the vamp bars and the accented drum-solo note are transcribed as printed; the accents, the printed etc..... over A bar 4 and the other boxed notes are not notated.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the flat-marked G in B bar 14, the chromatic bar 7 of A (E natural, F, G, A-flat) and the tied-note rhythms in B bars 3, 7 and 15.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	c1:m | f1:m | c1:m | f1:m | \myEndLine
+	c1:m | c1:m | c1:m | c1:m | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:m | c1:m | c1:m | c1:m | \myEndLine
+		c1:m | c1:m | d1:7 | g1:7 | \myEndLine
+		c1:7 | c1:7 | f1:m | f1:m | \myEndLine
+		c1:m | c1:m | g1:7 | c1:m | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		ees1 | ees1 | ees1 | ees1 | \myEndLine
+		ees1 | ees1 | f1:7 | bes1:7 | \myEndLine
+		ees1 | ees1 | ees1 | ees1 | \myEndLine
+		bes1:7 | bes1:7 | ees1 | ees1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key c \minor
+
+	c''8 d''4 ees''8~ ees''8 d''8 c''4 | f'8 g'4 aes'8~ aes'8 g'8 f'4 | c'8 d'4 ees'8~ ees'8 d'8 c'4 | f'8 g'4 aes'8~ aes'8 g'8 f'4 |
+	aes'4. g'8~ g'2 | aes'4. g'8~ g'2 | g'4 r4 r2 | r1 |
+
+	\repeat volta 2 {
+		ees''8 ees''8 ees''4 ees''4 c''4 | ees''4 c''4 ees''8 c''8 r4 | r8 ees''4 c''8 ees''4 c''4 | ees''4 r4 r2 |
+		r8 ees''4 c''8 ees''4 c''4 | ees''8 ees''8 c''4 ees''4 \tuplet 3/2 { b'8 c''8 cis''8 } | d''2 c''4 d''8 b'8~ | b'8 g'8~ g'4 r2 |
+		r8 e''4 c''8 e''8 e''8 c''4 | e''4 c''4 e''8 c''4 f''8~ | f''4. e''8 f''8 g''4 aes''8~ | aes''2 r2 |
+		r4 g''2 f''4 | ees''8 d''4 c''8~ c''8 g'8~ g'4 | g'8 fis'8 g'8 aes'8 g'4 ees'8 c'8~ | c'4 r4 r2 |
+	}
+
+	\repeat volta 2 {
+		r4 ees''4 r8 ees''4 r8 | ees''4 r8 ees''4 r8 ees''4 | r4 ees''4 ees''4 ees''8 ees''8~ | ees''2 r2 |
+		r4 ees''4 r8 ees''4 r8 | ees''4 r8 ees''4 r8 ees''4 | r4 f''4 d''4 c''8 bes'8~ | bes'2 r2 |
+		r4 ees''4 r8 ees''4 r8 | ees''4 r8 ees''4 r8 ees''4 | r4 ees''4 ees''4 ees''8 ees''8~ | ees''2 r4 r8 ees''8 |
+		f''8 f''8 d''4 c''8 bes'8~ bes'4 | bes'8 c''4 ges''8~ ges''8 ees''8 c''8 ees''8~ | ees''2. r4 | r1 |
+	}
+}
+{% endif %}

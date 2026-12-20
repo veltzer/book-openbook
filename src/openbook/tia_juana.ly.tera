@@ -1,0 +1,126 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Tia Juana"
+style = "Jazz"
+composer = "Larry Conley, Gene Rodemich"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "42e2031c-6803-4d17-b742-71990bf2e06d"
+location = "Firehouse_Jazz_Band:488"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 488 (title page: intro, A, B, last A) and 487 (P.2: chorus C and D in B-flat, coda), copyright credit printed as Larry Conley & Gene Rodemich 1924 (page marked Concert Pitch).
+	- form as printed: 4-bar Intro with a one-beat pickup (the tuba line is not transcribed), A (16 bars: two 8-bar phrases), B (8 bars), then A again (8 bars, To Coda at its bar 7), then the chorus in B-flat: repeated C (16 bars, break in the last two bars) and D (16 bars) with the repeat back to C for solos, then the Coda in F.
+	- printed instructions: back to C for solos; after the last solo D.S. to A; play A and B, take the Coda. Segno is on the first note of A and the Coda sign on the To Coda bar and the first Coda bar.
+	- breath marks, accents and tenuto marks are not notated; tempo is an editorial practice suggestion (the page prints none).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- check the last note of D bar 6 (read as B-flat below the staff, could be C), the whole note and dotted half in C bars 4 and 8 (read as B-flat below the staff), and the sharp note in A bar 8 (read as G-sharp).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "Intro"
+	\startPart
+	s4 f4:7 e2:7 | s4 f4:7 e2:7 | s4 f4:7 e2:7 | s4 f4:7 e2:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f1 | e1:7 | f2:7 e4:7 ees4:7 | d1:7 | \myEndLine
+	g1:7 | c1:7 | f2 bes2:7 | f2 c2:7 | \myEndLine
+	f1 | e1:7 | f2:7 e4:7 ees4:7 | d1:7 | \myEndLine
+	g1:7 | c1:7 | f2 bes2:7 | f2 f2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1 | bes1:m | f1 | f1:7 | \myEndLine
+	bes1 | bes1:m | f2 g2:7 | c1:7 | \myEndLine
+	f1 | e1:7 | f2:7 e4:7 ees4:7 | d1:7 | \myEndLine
+	g1:7 | c1:7 | f2 bes2:7 | f2 f2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		bes1 | f1:7 | f1:7 | bes1 | \myEndLine
+		bes1 | f1:7 | f1:7 | bes1 | \myEndLine
+		g1:m | d1:7 | g1:m | g1:7 | \myEndLine
+		c1:7 | c1:7 | ges1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+		bes1 | f1:7 | f1:7 | bes1 | \myEndLine
+		bes1:7 | bes1:7 | ees2 bes2:7 | ees1 | \myEndLine
+		g1:m | d1:7 | g1:m | g1:9 | \myEndLine
+		c1:7 | f1:7 | bes2 ees2:7 | bes1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	f1 | f1 | f1 | f1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\partial 4 r4 |
+	r4 a'8 f'8 aes'4 r4 | r4 a'8 f'8 aes'4 r4 | r4 a'8 f'8 aes'4 r4 | r4 a'8 f'8 aes'4 r4 |
+
+	c''8^\segno c''4 c''8~ c''2 | d''8 d''4 d''8~ d''2 | r8 d''4 c''8 b'8 b'8 bes'4 | a'8 a'4 a'8~ a'2 |
+	\tuplet 3/2 { g'8 aes'8 g'8 } f'8 d'8 aes'8 g'4. | \tuplet 3/2 { g'8 aes'8 g'8 } e'8 c'8 aes'8 g'4. | f'4 f'8 g'8 bes'8 c'8 d'4 | f'4 d''8 des''8 c''8 gis'8 a'4 |
+	c''8 c''4 c''8~ c''2 | d''8 d''4 d''8~ d''2 | r8 d''4 c''8 b'8 b'8 bes'4 | a'8 a'4 a'8~ a'2 |
+	\tuplet 3/2 { g'8 aes'8 g'8 } f'8 d'8 aes'8 g'4. | \tuplet 3/2 { g'8 aes'8 g'8 } e'8 c'8 aes'8 g'4. | f'4 f'8 g'8 bes'8 c'8 d'4 | f'4 f'8 g'8~ g'8 a'8 bes'8 c''8 |
+
+	bes'8 f'8 g'8 bes'8~ bes'8 f'8 g'4 | bes'8 f'8 g'8 bes'8~ bes'8 f'8 g'4 | a'8 f'8 g'8 a'8~ a'8 f'8 g'4 | a'2 r8 f'8 g'4 |
+	bes'8 f'8 g'8 bes'8~ bes'8 f'8 g'4 | bes'8 f'8 g'8 bes'8~ bes'8 f'8 g'4 | a'8 a'4 a'8~ a'8 g'8 f'4 | g'2 r8 a'8 bes'8 b'8 |
+	c''8 c''4 c''8~ c''2 | d''8 d''4 d''8~ d''2 | r8 d''4 c''8 b'8 b'8 bes'4 | a'8 a'4 a'8~ a'2 |
+	\tuplet 3/2 { g'8 aes'8 g'8 } f'8 d'8 aes'8 g'4. | \tuplet 3/2 { g'8 aes'8 g'8 } e'8 c'8 aes'8 g'4. | f'4^\coda f'8 g'8 bes'8 c'8 d'4 | f'4 f'4 f'4 f'4 |
+
+	\key bes \major
+	\repeat volta 2 {
+		d''4. c''8~ c''4 bes'4 | a'4. g'8~ g'4 f'4 | ees'4. d'8~ d'4 c'4 | bes1 |
+		d''4. c''8~ c''4 bes'4 | a'4. g'8~ g'4 f'4 | ees'4. d'8~ d'4 c'4 | bes2. d'4 |
+		d''2 c''4 bes'4 | a'2 bes'4 c''4 | bes'2 c''4 d''4 | g'1 |
+		e'2 g'4 bes'4 | g'2 bes'2 | bes'4 r4 r2 | a'4 r4 r2 |
+
+		d''4. c''8~ c''4 bes'4 | a'4. g'8~ g'4 f'4 | ees'4. d'8~ d'4 c'4 | bes1 |
+		c''4. bes'8~ bes'4 aes'4 | f'4. d'8~ d'4 bes4 | g'4. aes'8~ aes'4 bes'4 | g'2 r8 bes'8 c''4 |
+		d''4 r4 c''8 d''4 c''8~ | c''2 a'4 fis'4 | bes'1 | a'1 |
+		d''2 c''4 bes'4 | a'2 f'4 g'4 | bes'2 bes'4 g'4 | bes'2. r4 |
+	}
+
+	\key f \major
+	f'4^\coda g'8 aes'8 g'8 c'8 d'4 | f'4 g'8 aes'8 g'8 c'8 d'4 | f'4 g'8 aes'8 g'8 c'8 d'4 | f'4. f'8 r2 |
+}
+{% endif %}

@@ -1,0 +1,100 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Hesitating Blues"
+style = "Jazz"
+composer = "W. C. Handy"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e3f961d4-6dde-4211-8241-5d9d5f15efba"
+location = "Firehouse_Jazz_Band:554"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 554 (title page: verse sections A and B) and 553 (P.2: chorus sections C and D), credited W. C. Handy 1915 (page marked Concert Pitch).
+	- form as printed: verse A and B (12 bars each, in F, repeated; the last bar carries the pick-ups to the chorus), then the chorus C and D (12 bars each, in B flat). The printed note says the chorus is often omitted completely.
+	- the printed slurs, the extra verse lyrics and the performance notes are not notated.
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the chord positions inside bars (verse bars 4, 11, 12, 16 and chorus bar 23) and the chorus accidentals in bars 7 and 19 (D flat read as carried over to the second eighth).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2:dim f2 | f2:dim f2 | f2:dim f2 | f4/c cis4:dim d2:m | \myEndLine
+		bes1 | bes1 | f1 | f1 | \myEndLine
+		c1:7 | g2:7 c2:7 | f2 bes2:7 | f2 f2:7 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		bes2 f2 | bes2 f2 | bes2 f2 | f4/c cis4:dim d2:m | \myEndLine
+		bes1 | bes1 | f1 | f1 | \myEndLine
+		c1:7 | g2:7 c2:7 | f2 bes2:7 | f2 f2:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes1 | bes1 | bes1 | bes1:7 | \myEndLine
+	ees1 | ees1 | ees1 | bes1 | \myEndLine
+	f1:7 | f1:7 | bes1 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	bes1 | bes1 | bes1 | bes1:7 | \myEndLine
+	ees1 | ees1 | ees1 | bes1 | \myEndLine
+	f1:7 | f1:7 | bes2 ees2:7 | bes1 | \myEndLine
+	\endPart
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 100
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+		d''8 d''4. c''8 a'8 gis'8 a'8 | d''8 d''8 d''8 d''8 d''2 | d''8 e''8 d''8 c''8~ c''8 a'8 gis'8 a'8 | c''8 a'8 g'8 f'8~ f'8 g'4 a'8 |
+		g'2 f'2 | r8 cis'8 d'8 f'8 g'4. f'8 | c'2. r4 | r2 r8 f'8 g'8 a'8 |
+		c''8 b'4 bes'8~ bes'4 r4 | r8 f'8 g'8 a'8 c''8 a'4 g'8 | f'2. r4 | r1 |
+
+		d''4 d''4 c''4 a'4 | d''8 e''8 d''8 c''8~ c''4. a'8 | d''8 e''8 d''8 c''8~ c''4 gis'8 a'8 | c''8 a'8 g'8 f'8~ f'8 g'4 a'8 |
+		g'2 f'2 | r8 cis'8 d'8 f'8 g'4. f'8 | d'2. r4 | r2 r8 f'8 g'8 a'8 |
+		c''8 b'4 bes'8~ bes'4. r8 | r8 f'8 g'8 a'8 c''8 a'4 g'8 | f'2. r4 | r2 r8 d'8 cis'8 d'8 |
+	}
+
+	\key bes \major
+	f'4. g'8 g'2 | r8 f'8 fis'8 g'8 g'2 | r8 d''8 cis''8 d''8 bes'4 bes'4 | bes'2. bes'4 |
+	bes'4. c''8 c''2 | r8 bes'8 c''8 c''8~ c''2 | r8 des''8 des''8 c''8 bes'8 bes'4 bes'8~ | bes'2 r8 fis'8 g'8 gis'8 |
+	a'4. g'8~ g'2 | r8 f'8 fis'8 g'8 bes'8 bes'4 bes'8~ | bes'2. r4 | r1 |
+
+	f'4. g'8~ g'2 | r8 f'8 fis'8 g'8~ g'2 | r8 d''8 cis''8 d''8 bes'4 bes'8 bes'8~ | bes'2. r4 |
+	bes'4. c''8 c''2 | r8 bes'8 bes'8 c''8 c''2 | r8 des''8 des''8 c''8 bes'8 bes'4. | bes'2 r8 fis'8 g'8 gis'8 |
+	a'2 g'2 | r8 f'8 fis'8 g'8 bes'8 bes'4. | bes'1~ | bes'4 r4 r2 |
+}
+{% endif %}

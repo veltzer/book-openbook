@@ -1,0 +1,105 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "New Orleans Wiggle"
+style = "Jazz"
+composer = "Peter Bocage, Armand J. Piron, Clarence Williams"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8a26ef1b-dd97-4a06-9af3-e8d02d474c7e"
+location = "Firehouse_Jazz_Band:758"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 758 (title page: intro and verse A) and 757 ("P.2", placed before the title page in the PDF: chorus B and C), concert pitch, 1923 tune.
+	- form as printed: an 8-bar intro (unlettered, marked Intro), verse A (16 bars), then the chorus B and C (16 bars each) inside one repeat.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the sharps in the A7 and B7 bars follow the accidental rule (a sharp holds through the bar), so every C or D in those bars is sharp.
+	- the chord printed as B in the intro is written as B major.
+	- chord changes that fall inside a bar are placed from their horizontal position over the notes; check them.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f1 | fis1:dim | c2 b2 | c2. aes4:7/ees | \myEndLine
+	d1:7 | g1:7 | c1 | g2:7.5+ c2 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	c1 | d1:m | g1:7 | c1 | \myEndLine
+	a1:7 | d1:m | b1:7 | c2 g2:7 | \myEndLine
+	c1 | d1:m | e1:7 | a1:m | \myEndLine
+	a1:7 | d1:m | d2:7/a d2:7.5-/aes | g1:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "B"
+		\startPart
+		c1 | s1 | d1:m | s1 | \myEndLine
+		g1:7 | g2:7 g2:aug | c2 c2:dim | c2 e2:7 | \myEndLine
+		a1:7 | s1 | d1:m | s1 | \myEndLine
+		d1:7 | s1 | g1:7 | s2 g2:aug | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		c1 | s1 | d1:m | s1 | \myEndLine
+		g1:7 | s1 | e1:7 | s1 | \myEndLine
+		f1 | fis1:dim | c2 b2 | c2. aes4:7/ees | \myEndLine
+		d1:7 | g1:7 | c2 f2:7 | c1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key c \major
+
+	a'4. c''8~ c''4 r4 | a'4. c''8~ c''4 r4 | a'4 c''4 b'4 a'4 | g'4 fis'4 g'4 gis'4 |
+	a'2 c''2 | a'2 g'2 | c''4 dis'8 e'8~ e'8 fis'8 g'4 | r8 g'8 a'8 g'8 c''4 r4 |
+
+	g'4 g'8 c'8 e'8 g'4. | a'4 a'8 d'8 f'8 a'4. | b'4 b'8 f'8 g'8 b'4. | c''4 c''8 e'8 g'8 c''4. |
+	cis''4 cis''8 e'8 a'8 cis''4. | d''4 d''8 f'8 a'8 d''4. | dis''4 dis''8 fis'8 a'8 dis''4. | e''4 e''4 d''8 b'8 a'8 aes'8 |
+	g'4 g'8 c'8 e'8 g'4. | a'4 a'8 d'8 f'8 a'4. | b'4 b'8 e'8 gis'8 b'4. | c''4 c''8 e'8 a'8 c''4. |
+	cis''4 cis''8 e'8 a'8 cis''4. | d''4 d''8 f'8 a'8 d''4. | d''4 d''4 d''4 d''4 | d''1 |
+
+	\repeat volta 2 {
+		c''4. dis'8 e'8 g'4. | a'4. g'8 a'8 b'4. | r4 a'4 a'4 d'4 | f'2 g'4 a'4 |
+		b'4. g'8 a'8 b'4. | a'4. g'8 a'8 g'4. | e'4 c''4 a'4 b'4 | g'2 e'2 |
+		a'2 g'8 e'4. | a'2 g'8 e'4. | a'2 d'8 f'4. | a'4 gis'4 a'4 b'4 |
+		c''2 fis'8 a'4. | c''4 c''4 b'8 a'4. | g'1~ | g'4 g'4 a'4 b'4 |
+
+		c''4. dis'8 e'8 g'4. | a'4. g'8 a'8 b'4. | r4 a'4 a'4 d'4 | f'2 g'4 a'4 |
+		b'2 a'8 b'4.~ | b'4 a'4 g'4 f'4 | e'1 | gis'1 |
+		a'4. c''8~ c''4 r4 | a'4. c''8~ c''4 r4 | a'4 c''4 b'4 a'4 | g'4 fis'4 g'4 gis'4 |
+		a'2 c''2 | a'2 g'2 | c''1~ | c''2. r4 |
+	}
+}
+{% endif %}

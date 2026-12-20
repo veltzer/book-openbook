@@ -1,0 +1,97 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Bessie Couldn't Help It"
+style = "Jazz"
+composer = "Byron Warner, J. L. Richmond, Charles Bayha"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "99774ce9-03cc-4b03-95a5-b2a32e033990"
+location = "Firehouse_Jazz_Band:642"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 642 (title page, index tune number 447, verse A) and PDF page 641 ("P.2", chorus B and C; it precedes the title page in the PDF). Pages marked Concert Pitch.
+	- form as printed: verse A (16 bars), then chorus B (16 bars) - C (16 bars), the chorus repeated.
+	- the composer credit printed is "Byron Warner, J. L. Richmond & Chas. Bayha - 1925".
+	- the tuba notes printed under the chorus rests are not transcribed.
+	- tempo marking is an editorial practice suggestion; the page prints none.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- least certain bars: chord change positions in bars printed with two symbols, the natural/flat B accidentals in the chorus bars 1 and 2 (second B taken as natural), the D sharp in chorus B row 4 bar 2.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1 | f2 fis2:dim | c2:7/g c2:7 | c1:7 | \myEndLine
+	c1:7 | c2:7/g gis2:dim | f1 | f1:7 | \myEndLine
+	bes2 c2:7 | f2 bes2 | g2:m7 c2:7 | f1 | \myEndLine
+	g1:7 | c1 | g1:7 | c2 c2:dim | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "B"
+		\startPart
+		c1:7 | c1:7 | f1 | f1 | \myEndLine
+		c1:7 | c1:7 | f1 | f1 | \myEndLine
+		bes1 | bes1 | f2 c2:m/ees | d1:7 | \myEndLine
+		g1:7 | g1:7 | c1:7 | c2. c4:dim | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		c1:7 | c1:7 | f1 | f1 | \myEndLine
+		f1:7 | f1:7 | bes1 | des1:7/b | \myEndLine
+		f1/c | d1:7 | g1:7 | g1:7 | \myEndLine
+		c1:7 | c1:7 | f1 | f1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key f \major
+
+	f'8 g'8 a'8 bes'8 c''4 c''4 | a'2. d''8 c''8 | bes'2 g'2 | g'1 |
+	g'8 a'8 bes'8 c''8 d''4 d''4 | bes'2. e''8 d''8 | c''2 a'2 | a'2. bes'8 c''8 |
+	d''4 d''4 d''8 e''4. | c''4 c''4 c''8 d''4. | bes'4 bes'2 c''4 | a'1 |
+	g'4 r4 b'4. g'8 | a'4 a'4 a'8 e''4 c''8 | d''4 b'4 a'4 g'4 | c''2 c''2 |
+
+	\repeat volta 2 {
+		c''8 b'8 c''8 b'8 c''4 c''4 | r4 c''8 b'8 c''4 bes'4 | a'4 f'4 r4 c''4 | a'4 f'4 r2 |
+		c''8 b'8 c''8 b'8 c''4 c''4 | r4 c''8 b'8 c''4 bes'4 | a'4 f'4 r4 c''4 | a'4 f'4 r2 |
+		d''4 d''4 d''8 cis''8 d''8 c''8 | d''8 cis''8 d''8 bes'8~ bes'2 | c''2 c''4. b'8 | c''8 b'8 c''8 a'8~ a'2 |
+		g'8 g'8 a'8 a'8 b'8 d''4. | r4 d''8 cis''8 d''4 dis''4 | e''8 d''8 c''2. | bes'8 a'8 g'2 a'4 |
+
+		c''8 b'8 c''8 b'8 c''4 c''4 | r4 c''8 b'8 c''4 bes'4 | a'4 f'4 r4 c''4 | a'4 f'4 r2 |
+		f'8 g'4 a'8~ a'2 | r4 g'8 a'8 g'4 f'4 | d''4 r4 r4 d''4 | des''4 r4 r4 d''4 |
+		c''4 c''4 c''8 b'8 c''8 b'8 | c''8 b'8 c''8 a'8~ a'2 | d''4 d''4 d''4 d''8 cis''8 | d''8 cis''8 d''8 b'8~ b'2 |
+		c''8 b'8 c''8 b'8 c''4 c''4 | r4 c''8 b'8 c''4 bes'4 | a'4 f'4 r4 c''4 | a'4 f'4 r2 |
+	}
+}
+{% endif %}

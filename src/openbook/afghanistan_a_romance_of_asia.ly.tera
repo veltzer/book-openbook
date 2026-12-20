@@ -1,0 +1,82 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Afghanistan (A Romance of Asia)"
+style = "Jazz"
+composer = "William Wilander, Harry Donelly"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f2d9531e-dd72-4065-892b-87296fe24ae9"
+location = "Firehouse_Jazz_Band:685"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 685 (concert pitch), 1920 tune.
+	- form as printed: verse A (16 bars), then the chorus B (16 bars, repeated).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the printed "Break" boxes (A bars 7-8 and B bar 8) are not notated; the melody printed in those bars is written.
+	- chord changes that fall inside a bar are placed from their horizontal position over the notes; check them.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:m | f1:dim | bes1:m/f | f1:m | \myEndLine
+	f1:7 | bes1:m | f1:m | c1:7 | \myEndLine
+	f1:m | f1:dim | bes1:m/f | f1:m | \myEndLine
+	f1:7 | bes1:m | c2:7/e c2:7 | f2:m ees2:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "B"
+		\startPart
+		ees1:7 | ees2:maj7 ees2:7 | aes1 | s2 aes4/c aes4:m/ces | \myEndLine
+		bes2.:m bes4:m7 | ees1:7 | aes2 b2:dim | s1 | \myEndLine
+		ees1:7 | ees2:maj7 ees2:7 | aes1 | s2 g2:7/b | \myEndLine
+		bes2:m c2:7/e | f2:m bes2:7 | ees1:7 | aes1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key aes \major
+
+	f'8 g'8 aes'8 bes'8 c''8 aes'8 c''4 | b'1 | e'8 f'8 g'8 aes'8 bes'8 g'8 bes'4 | aes'1 |
+	f'8 g'8 a'8 bes'8 c''4 aes'8 c''8 | f''2 des''2 | c''4 aes'4 g'4 f'4 | g'4 e'4 d'4 c'4 |
+	f'8 g'8 aes'8 bes'8 c''8 aes'8 c''4 | b'1 | e'8 f'8 g'8 aes'8 bes'8 g'8 bes'4 | aes'1 |
+	f'8 g'8 a'8 bes'8 c''4 aes'8 c''8 | f''2 des''4 bes'4 | c''4 bes'4 aes'4 g'4 | f'4 r4 g'2 |
+
+	\repeat volta 2 {
+		f'2. ees'4 | d'8 ees'4. bes'2 | bes'2. aes'4 | g'8 aes'4. ees''2 |
+		f''2. des''4 | c''4 bes'4 a'4 bes'4 | c''4 aes'4 g'4 f'4 | r8 ees'8 f'8 g'8 f'4 ees'4 |
+		f'2. ees'4 | d'8 ees'4. bes'2 | bes'2. aes'4 | g'8 aes'4. g'4 f'4 |
+		des''8 ees''8 f''8 des''8 c''4 bes'4 | aes'8 bes'8 c''8 aes'8 g'4 f'4 | f'4 ees'4 des''4 c''4 | aes'2. r4 |
+	}
+}
+{% endif %}

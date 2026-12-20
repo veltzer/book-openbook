@@ -1,0 +1,109 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Long Gone (From Bowlin' Green)"
+style = "Jazz"
+composer = "W. C. Handy, Chris Smith"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d6abd586-bb27-488c-b1db-b87e1fc9b956"
+location = "Firehouse_Jazz_Band:562"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 562 (title page: intro, verse A, chorus B, interlude) and 561 (P.2: C and D), copyright credit printed as W. C. Handy & Chris Smith 1920 (page marked Concert Pitch).
+	- form as printed: 4-bar Intro, then the repeated block of Verse A (8 bars) and Chorus B (8 bars), a 4-bar Interlude (marked To C for vocal or solos), then the repeated block C (8 bars, same tune as the verse with a different third bar) and D (8 bars, same as B).
+	- the final eighth of the interlude's last bar is the pickup eighth printed at the start of C on the next page; printed lyrics are not transcribed.
+	- tempo is an editorial practice suggestion (the page prints none).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- check the natural D in the Db bars (read as D natural after the printed natural sign) and the high notes in A bar 8 and C bar 8 (read as F and G).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	aes2 aes2:7/c | des2 e2:7/d | aes1 | ees2:7 aes2 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		aes1 | ees1:7 | ees1:7 | aes1 | \myEndLine
+		aes2 aes2:7/c | des2 e2:7/d | aes2 f2:m7 | bes4:7 ees4:7 aes2 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+		aes2 f2:m7 | bes2:m7 ees2:7 | aes2 f2:m7 | bes2:m7 ees2:7 | \myEndLine
+		aes2 aes2:7/c | des2 e2:7/d | aes1 | ees2:7 aes2 | \myEndLine
+	}
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	aes2 f2:m7 | bes2:m7 ees2:7 | aes2 f2:m7 | bes2:m7 ees2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		aes1 | ees1:7 | ees1:7 | aes1 | \myEndLine
+		aes2 aes2:7/c | des2 e2:7/d | aes2 f2:m7 | bes4:7 ees4:7 aes2 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+		aes2 f2:m7 | bes2:m7 ees2:7 | aes2 f2:m7 | bes2:m7 ees2:7 | \myEndLine
+		aes2 aes2:7/c | des2 e2:7/d | aes1 | ees2:7 aes2 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key aes \major
+
+	aes'4 aes'4 c''8 aes'8~ aes'4 | des''8 des''4 d''8~ d''4 r8 d''8 | ees''4 ees''4 ees''4 des''4 | b'8 c''4 aes'8~ aes'4 ees''8 ees''8 |
+
+	\repeat volta 2 {
+		c''8 c''8 c''8 c''8 ees''8 ees''4 ees''8 | des''4 des''8 bes'8~ bes'4 r8 ees''8 | bes'4 bes'4 des''8 des''8 des''4 | b'8 c''4 aes'8~ aes'4. ees''8 |
+		aes'4 aes'8 aes'8 c''8 c''4. | des''4 des''8 d''8~ d''4. d''8 | ees''4 ees''4 ees''8 f''8 ees''8 des''8 | c''8 c''4 aes'8~ aes'8 f''8 g''4 |
+
+		c''4. aes'8~ aes'2 | bes'4 bes'4 bes'8 c''8~ c''4 | c''4. aes'8~ aes'2 | bes'4 g'4 f'8 ees'8~ ees'4 |
+		c''4. aes'8~ aes'4. aes'8 | des''8 des''4 d''8~ d''2 | ees''4 ees''4 ees''4 des''4 | b'8 c''4 aes'8~ aes'2 |
+	}
+
+	aes'4 aes'4 c''8 aes'8~ aes'4 | bes'8 bes'4 ees'8~ ees'4 r4 | aes'4 aes'4 c''8 aes'8~ aes'4 | bes'8 bes'4 ees'8~ ees'4 r8 ees''8 |
+
+	\repeat volta 2 {
+		c''8 c''8 c''8 c''8 ees''8 ees''4 ees''8 | des''4 des''8 bes'8~ bes'4 r8 ees''8 | bes'8 bes'8 bes'8 bes'8 des''4 des''4 | b'8 c''4 aes'8~ aes'4. c''8 |
+		aes'8 aes'8 aes'8 aes'8 c''8 c''4. | des''4 des''8 d''8~ d''4. d''8 | ees''8 ees''8 ees''8 ees''8 ees''4 f''4 | c''8 c''4 aes'8~ aes'8 f''8 g''4 |
+
+		c''4. aes'8~ aes'2 | bes'4 bes'4 bes'8 c''8~ c''4 | c''4. aes'8~ aes'2 | bes'4 g'4 f'8 ees'8~ ees'4 |
+		c''4. aes'8~ aes'4. aes'8 | des''8 des''4 d''8~ d''2 | ees''4 ees''4 ees''4 des''4 | b'8 c''4 aes'8~ aes'2 |
+	}
+}
+{% endif %}

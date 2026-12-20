@@ -1,0 +1,83 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Borneo"
+style = "Jazz"
+composer = "Walter Donaldson"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "07ddd7dc-f254-42df-88a5-c97fea799604"
+location = "Firehouse_Jazz_Band:691"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 691 (page marked Concert Pitch; credit printed as Walter Donaldson 1928).
+	- form as printed: A (16 bars) and B (16 bars), the whole 32 bars repeated.
+	- the printed Tuba cue before the second line of A is not notated.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- the second note of the last bar of A is printed on the F line without an accidental (so F sharp by the key signature); it is read here as F natural, the chromatic E F Gb G over F#7 G7 Ab7 A7.
+	- the last notes of the Ab7 bars of B (printed on the G line after a G flat in the same bar, no natural sign) are read as G flat, the Ab7 chord tones.
+	- check the chord positions in the chromatic bars (A bars 7, 8, 15, 16) and the A7(b5)/Eb and A half-diminished/Eb chord readings.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1:7 | g1:7 | g1:7 | g2:7 e2:7 | \myEndLine
+		a2:7 a2:7.5-/ees | d1:7 | g2 ees2:7 | d1:7 | \myEndLine
+		g1:7 | g1:7 | g1:7 | g2:7 e2:7 | \myEndLine
+		a2:7 a2:7.5-/ees | d1:7 | g4 ees4:7 e4:7 f4:7 | fis4:7 g4:7 aes4:7 a4:7 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		aes1:7 | aes1:7 | aes1:7 | aes1:7 | \myEndLine
+		e1:m | a1:7 | a2:m/e a2:m7.5-/ees | d1:7 | \myEndLine
+		g1:7 | g1:7 | g1:7 | g2:7 e2:7 | \myEndLine
+		a2:7 a2:7.5-/ees | d1:7 | g2 ees2:7 | g1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+		g'4 f'4 d'4 f'4 | g'4 f'8 d'8~ d'8 d'8 f'4 | g'4 f'4 d'4 f'4 | g'4 f'8 d'8~ d'8 d'8 e'4 |
+		r4 b'4 b'2 | r4 b'8 a'8~ a'8 g'8 a'4 | g'1 | r4 d'4 e'4 fis'4 |
+		g'4 f'4 d'4 f'4 | g'4 f'8 d'8~ d'8 d'8 f'4 | g'4 f'4 d'4 f'4 | g'4 f'8 d'8~ d'8 d'8 e'4 |
+		r4 b'4 b'2 | r4 b'8 a'8~ a'8 g'8 a'4 | g'4 des'4 d'4 ees'4 | e'4 f'4 ges'4 g'4 |
+
+		aes'4 ges'4 ees'4 ges'8 ges'8 | aes'4 ges'8 ees'8~ ees'8 ees'8 ges'4 | aes'4 ges'4 ees'4 ges'8 ges'8 | aes'4 ges'8 ees'8~ ees'8 ees'8 ges'4 |
+		r4 b'8 b'8 b'4 b'4 | b'4 b'4 a'4 g'4 | a'1~ | a'2. r4 |
+		g'4 f'4 d'4 f'4 | g'4 f'8 d'8~ d'8 d'8 f'4 | g'4 f'4 d'4 f'4 | g'4 f'8 d'8~ d'8 d'8 e'4 |
+		r4 b'4 b'2 | r4 b'8 a'8~ a'8 g'8 a'4 | g'1~ | g'2. r4 |
+	}
+}
+{% endif %}

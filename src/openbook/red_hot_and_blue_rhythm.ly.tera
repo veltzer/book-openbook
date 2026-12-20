@@ -1,0 +1,98 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Red Hot & Blue Rhythm"
+style = "Jazz"
+composer = "J. Fred Coots, Arthur Swanstrom, Benny Davis"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "cc766e47-4ef5-47f7-aa87-a61aa853963a"
+location = "Firehouse_Jazz_Band:699"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 699 (title page: A) and 698 (Red Hot & Blue - P.2: B and C).
+	- form as printed: A (16 bars) - B (16 bars) - C (16 bars), with the repeat from B to the end of C.
+	- A bars 15-16: the small cue-size notes above the sung line are not transcribed; the sung line (whole note, then the pickup bar) is kept.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify the beats of the chord changes inside bars (B bars 4, 6, 14; C bars 2, 8, 14).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees2 ees2:7 | aes2 aes2:m | ees2 bes2:7.5+ | ees1 | \myEndLine
+	bes2:7 bes2:7.5+ | ees1 | a2:m7.5- d4:7.5+ d4:7 | g2:m bes2:7 | \myEndLine
+	ees2 ees2:7 | aes2 aes2:m | ees2 bes2:7.5+ | g2:m7 c2:7 | \myEndLine
+	bes2/f g2:m | ges2:6 f2:7 | bes2.:7 bes4:dim | bes2:7 f4:7 bes4:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "B"
+		\startPart
+		ees1 | des1:7 | ees1 | b2:7 bes2:7 | \myEndLine
+		ees1 | ees2 b4:7 bes4:7 | ees2 ees2:dim | f2:m7 bes2:7 | \myEndLine
+		ees1 | des1:7 | ees1 | b2:7 bes2:7 | \myEndLine
+		ees1 | ees2 b4:7 bes4:7 | ees2 des2:7 | ees2 f4:m7 fis4:dim | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		g2:m g2:m7 | c2 a4:m7 d4:7 | g2:m g2:m7 | c1 | \myEndLine
+		g1:7 | a2:m7 d2:7 | g2 ges2:dim | f2:m6 f4:7 bes4:7 | \myEndLine
+		ees1 | des1:7 | ees1 | b2:7 bes2:7 | \myEndLine
+		ees1 | g4:m fis4:m f4:m7 bes4:7 | ees2 b2:7 | ees1 | \myEndLine
+		\endPart
+
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	ees''4 ees''4 ees''4 ees''4 | ees''8 ees''4 ees''8~ ees''2 | bes'8 bes'4 bes'8 c''4 c''4 | g'1 |
+	bes'8 bes'4 bes'8 c''4 c''4 | g'1 | c''8 c''4 c''8 d''4 d''4 | bes'1 |
+	ees''4 ees''4 ees''4 ees''4 | ees''8 ees''4 ees''8~ ees''2 | bes'8 bes'4 bes'8 c''4 c''4 | g'1 |
+	f'4 f'4 bes'4 bes'4 | c''8 c''4 c''8 d''4 f'4 | bes'1 | r4 bes'4 c''4 d''4 |
+
+	\repeat volta 2 {
+
+		ees''2 bes'4 c''4 | des''2 des''8 ces''4. | bes'8 c''4 bes'8 c''4 bes'4 | ges'2 ges'8 f'4. |
+		ees'4 ees'4 ees'8 f'8 g'8 aes'8 | bes'4 bes'4 ges'8 f'4 ees'8~ | ees'1 | r4 bes'4 c''4 d''4 |
+		ees''2 bes'4 c''4 | des''2 des''8 ces''4. | bes'8 c''4 bes'8 c''4 bes'4 | ges'2 ges'8 f'4. |
+		ees'4 ees'4 ees'8 f'8 g'8 aes'8 | bes'4 bes'4 ges'8 f'4 ees'8~ | ees'1 | r4 ees'4 f'4 fis'4 |
+
+		g'8 bes'4 g'8 bes'4 g'4 | c''4 c''2. | g'8 bes'4 g'8 bes'4 g'4 | c''1 |
+		b'2 g'8 bes'4 g'8 | c''2 a'8 c''4 a'8 | d''1~ | d''4 bes'4 c''4 d''4 |
+		ees''2 bes'4 c''4 | des''2 des''8 ces''4. | bes'8 c''4 bes'8 c''4 bes'4 | ges'2 ges'8 f'4. |
+		ees'4 ees'4 ees'8 f'8 g'8 aes'8 | bes'4 b'4 c''8 d''4 ees''8~ | ees''1 | ees''2. r4 |
+
+	}
+}
+{% endif %}

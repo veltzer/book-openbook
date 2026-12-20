@@ -1,0 +1,109 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "My Window Faces The South"
+style = "Jazz"
+composer = "Jerry Livingston, Abner Silver, Mitchell Parish"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2c50b641-5352-426b-802c-1cb3040e0c3a"
+location = "Firehouse_Jazz_Band:655"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 655 (title page: verse A and B, in A-flat) and PDF page 656 (My Window Faces - P.2: the chorus C and D, in C, repeated). Page marked Concert Pitch, credit printed as Jerry Livingston, Abner Silver, Mitchell Parish 1938.
+	- form as printed: verse A (16 bars) and B (16 bars) in A-flat major, then the key changes to C major for the Chorus C (16 bars) and D (16 bars) which are repeated.
+	- printed lyrics are not transcribed; tempo is an editorial practice suggestion (the page prints none).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution (the scan prints the three names with the year 1938).
+	- check B-flat in the chorus C bars 7 and 8 (read as B-flat held through the bar, the second note printed without a flat), the chord C7+ read as C7 with a raised fifth, and the C diminished chord in B bar 7.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:m6 | bes1:m6/f | f1:m6 | bes1:m7 | \myEndLine
+	f1:m/c | des2:7 c2:7.5+ | f2:m7 bes2:m/f | f2:m7 f2:dim | \myEndLine
+	f1:m6 | bes1:m6/f | f1:m6 | bes1:m7 | \myEndLine
+	f1:m/c | des2:7 c2:7.5+ | f2:m7 bes2:m/f | f2:m7 f2:dim | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:m7 | ees1:7 | bes1:m7 | ees1:7 | \myEndLine
+	bes1:m7 | ees1:7 | aes4 c2.:dim | c1:7 | \myEndLine
+	f1:m6 | bes1:m6/f | f1:m6 | bes1:m7 | \myEndLine
+	f1:m/c | d1:m7.5- | g1:7 | g1:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "C"
+		\startPart
+		c1 | c1 | c1 | c1 | \myEndLine
+		c1 | c1 | c1:7 | c1:7 | \myEndLine
+		f1 | fis1:dim7 | c1 | a1:7 | \myEndLine
+		d1:7 | d1:7 | g1:7 | g1:7 | \myEndLine
+		\endPart
+
+		\myMark "D"
+		\startPart
+		c1 | c1 | c1 | c1 | \myEndLine
+		c1 | c1 | c1:7 | c1:7 | \myEndLine
+		f1 | fis1:dim7 | c1 | a1:7 | \myEndLine
+		d1:7 | g1:7 | c1 | c1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key aes \major
+
+	c''2 c''2 | c''2 c''2 | c''4 bes'4 aes'4 f'4 | c''4 bes'4 aes'4 f'4 |
+	aes'4 f'4 r4 aes'4~ | aes'4 f'4 aes'2 | f'1~ | f'2. r4 |
+	c''2 c''2 | c''2 c''2 | c''4 bes'4 aes'4 f'4 | c''4 bes'4 aes'4 f'4 |
+	aes'4 f'4 r4 aes'4~ | aes'4 f'4 aes'2 | f'1~ | f'2. r4 |
+
+	r4 ees'4 ees'4 ees'4 | ees'4 ees'4 ees'4 ees'4 | ees'4 bes'2.~ | bes'2. r4 |
+	r4 ees'4 ees'4 ees'4 | ees'4 ees'4 ees'4 ees'4 | ees'4 c''2.~ | c''2. r4 |
+	c''2 c''2 | c''2 c''2 | c''4 bes'4 aes'4 f'4 | c''4 bes'4 aes'4 f'4 |
+	aes'4 f'4 r4 aes'4~ | aes'2 f'4 aes'4 | g'1~ | g'4 r4 r4 g'4 |
+
+	\key c \major
+	\repeat volta 2 {
+		c''4. c''8~ c''2 | c''4. g'8~ g'4 a'8 e'8~ | e'1~ | e'2. g'4 |
+		c''2 c''4 c''4 | c''4. g'8~ g'4 a'4 | bes'4 bes'2.~ | bes'1 |
+		a'2 c''4 d''4 | ees''4 c''2. | e''4 dis''4 e''4 a'4~ | a'1 |
+		r4 d''2 d''4 | d''4 b'2. | b'4 c''4 cis''4 d''4~ | d''2. c''4 |
+
+		c''4. c''8~ c''2 | c''4. g'8~ g'4 a'8 e'8~ | e'1~ | e'2. g'4 |
+		c''2 c''4 c''4 | c''4. g'8~ g'4 a'4 | bes'4 bes'2.~ | bes'1 |
+		a'2 c''4 d''4 | ees''4 c''2. | e''4 dis''4 e''4 a'4~ | a'2. a'4 |
+		e''2 e''2 | e''2 e''4 e''4 | c''1~ | c''2. r4 |
+	}
+}
+{% endif %}

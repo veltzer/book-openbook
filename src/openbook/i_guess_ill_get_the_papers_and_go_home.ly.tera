@@ -1,0 +1,109 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I Guess I'll Get The Papers & Go Home"
+style = "Jazz"
+composer = "Hughie Prince, Hal Kanner, D. Rogers"
+piece = "Very slow and laid back"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "31f343f7-f933-4a63-b525-7211d01b3059"
+location = "Firehouse_Jazz_Band:768"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 768 (page marked Concert Pitch, marked Very slow and laid back), credit printed as Hughie Prince, Hal Kanner and D. Rogers, 1946.
+	- form as printed: one eighth note pickup, A (16 bars) and B (16 bars, repeated).
+	- tempo is an editorial suggestion (no metronome mark printed); the staccato dots in B bar 15 are not notated.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the sixteenth note runs (bars 3, 9 and 15 of A and 3, 9 of B) and the low D, C sharp and C notes in bars 3 and 11, and the chord positions in bars 6 and 15 (one chord per half beat there).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	f2 a2:7 | d1:7 | g1:7 | g1:7 | \myEndLine
+	c1:7 | c2:7 c4:7 c4:7/bes | f2/a f2:dim/aes | g2:m7 c2:7 | \myEndLine
+	f2 a2:7 | d1:7 | g1:7 | g1:7 | \myEndLine
+	f2 d2:m7 | f2 des2:7 | f8 e8:7 ees8:7 d8:7 g4:7 c4:7 | f2 c2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f2 a2:7 | d1:7 | g1:7 | g1:7 | \myEndLine
+		c1:7 | c2:7 c4:7 c4:7/bes | f2/a f2:dim/aes | g2:m7 c2:7 | \myEndLine
+		f2 a2:7 | d1:7 | g1:7 | g1:7 | \myEndLine
+		f2 d2:m7 | f2 des2:7 | f8 e8:7 ees8:7 d8:7 g4:7 c4:7 | f2 c2:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Very slow and laid back"
+	\time 4/4
+	\key f \major
+
+	\partial 8 gis'8 |
+
+	a'8 gis'8 a'8 g'8 a'8 a'4 c''16 cis''16 |
+	d''2 r8 c''8 bes'8 a'8 |
+	d'8 d'8~ d'8 a'16 a'16 a'4~ a'16 a'16 a'16 d'16 |
+	g'2. r8 dis'8 |
+	e'8 dis'8 e'8 d'8 e'8 c''8~ c''4 |
+	r8 a'8 c''8 a'8~ a'4. e'8 |
+	f'8 g'8 a'8 c''8~ c''4 d''8 d''8 |
+	c''4 d'8 a'8~ a'4 r8 c''16 c''16 |
+	a'8 a'4 a'16 gis'16 a'4~ a'16 g'16 a'16 g'16 |
+	a'2 r8 d''8 d''8 d''8 |
+	d'8 cis'8 d'8 c'8 d'8 d'4 a'16 a'16 |
+	g'2. r8 e'8 |
+	f'8 g'8 a'8 c''8 d''16 e''16 d''4 d'8 |
+	f'8 g'8 a'8 c''8 des''4. gis'8 |
+	a'8 gis'8 a'8 g'8 a'8 a'4 e'16 e'16 |
+	f'2. r8 gis'8 |
+
+	\repeat volta 2 {
+		a'8 gis'8 a'8 g'8 a'8 a'4 c''16 cis''16 |
+		d''2 r8 c''8 bes'8 a'8 |
+		d'8 d'8~ d'8 a'16 a'16 a'4~ a'16 a'16 a'16 d'16 |
+		g'2. r8 dis'8 |
+		e'8 dis'8 e'8 d'8 e'8 c''8~ c''4 |
+		r8 a'8 c''8 a'8~ a'4. e'8 |
+		f'8 g'8 a'8 c''8~ c''4 d''8 d''8 |
+		c''4 d'8 a'8~ a'4 r8 c''16 c''16 |
+		a'8 a'4 a'16 gis'16 a'4 a'16 bes'16 c''16 cis''16 |
+		a'2 r8 d''8 d''8 d''8 |
+		d'8 cis'8 d'8 c'8 d'8 d'4 a'16 a'16 |
+		g'2. r8 e'8 |
+		f'8 g'8 a'8 c''8 d''16 e''16 d''4 d'8 |
+		f'8 g'8 a'8 c''8 des''4. gis'8 |
+		c''8 b'8 bes'8 a'8 d''8 d'4 e'8 |
+		f'2. r4 |
+	}
+}
+{% endif %}

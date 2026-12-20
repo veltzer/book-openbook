@@ -1,0 +1,105 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Sunset Cafe Stomp"
+style = "Jazz"
+composer = "Percy Venable, Louis Armstrong"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f716fe61-adcf-4b33-b09e-a49d16460695"
+location = "Firehouse_Jazz_Band:574"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 574 (title page: intro and chorus) and 573 (Sunset Cafe Stomp - P.2: verse and interlude), copyright credit printed as Percy Venable & Louis Armstrong 1926 (page marked Concert Pitch; the title page notes that this version is similar to the Lu Watters recording).
+	- form as printed: Intro (4 bars, marked etc.), chorus A (16 bars) and B (18 bars) repeated, then the verse C (16 bars, clarinet solo in Watters' arrangement, then ensemble) and a 4-bar interlude before going back to A for solos and the out chorus.
+	- the interlude has no rehearsal letter and is notated at the end of C; the boxed performance notes, accents, staccato dot and slur are not notated.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- A bar 6 shows only three beats of notes in the scan (a quarter rest was added to fill the bar), and check the chord placement in B bars 2 and 4, the accidentals in the intro and the last low note of A bar 8.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	f2 c2:7 | f1 | f2 c2:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1 | bes1 | f1:7 | f1:7 | \myEndLine
+		f1:7 | f1:7 | bes1 | bes1 | \myEndLine
+		d1:7 | d1:7 | g1:7 | g1:7 | \myEndLine
+		c1:7 | c1:7 | f1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1 | bes4 bes4:6 c4:dim bes4:7/d | ees1 | ees4 ees4:7 d4:7 des4:7 | \myEndLine
+	c1:7 | c1:7 | f1:7 | f1:7 | \myEndLine
+	bes1 | bes1:7 | ees1 | ees1 | \myEndLine
+	ees2 e2:dim | bes2 g2:7 | c2:7 f2:7 | bes2 g2:7 | \myEndLine
+	c2:7 f2:7 | bes1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes1 | f1:7 | bes1 | f1:7 | \myEndLine
+	bes1 | g1:7 | c1:7 | f1:7 | \myEndLine
+	f1:7 | bes1 | f1:7 | bes1 | \myEndLine
+	f1:7 | bes2 g2:7 | c1:7 | f1:7 | \myEndLine
+	f2:7 f2:dim | f1:7 | f1:7 | f1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key bes \major
+
+	c''8 c''8 c''4 c''8 c''8 c''4 | c''2 r8 a'8 g'8 ges'8 | f'4 fis'4 g'4 gis'4 | a'4 r4 r8 f'8 g'8 f'8 |
+
+	\repeat volta 2 {
+		g'4 f'4 bes'2 | r8 f'8 g'8 f'8 g'4 f'4 | g'8 g'8 f'4 c'2 | r2 f'8 f'8 g'8 gis'8 |
+		a'4 a'4 g'8 f'8~ f'4 | a'4 g'8 f'8~ f'4 r4 | bes'8 a'8 bes'4 f'4 d'8 cis'8 | d'8 cis'8 d'4 bes4 r4 |
+		fis'4. f'8~ f'2 | a'4. a'8~ a'2 | a'4 a'4 g'8 gis'8 a'4 | g'2 r8 c'8 d'8 c'8 |
+		d'4. c'8~ c'2 | a'4 a'4 a'8 g'8~ g'4 | a'8 a'8 c''4 a'4 g'4 | f'4 r8 cis''8 d''8 f''8 d''4 |
+
+		bes'4 bes'4 bes'2~ | bes'4 bes'8 bes'8 a'8 a'8 aes'4 | g'1 | r4 cis''8 d''8~ d''8 c''8 d''4 |
+		c''4. c''8~ c''2 | r8 d''4 cis''8 d''8 c''8 bes'4 | a'4 a'8 a'8 bes'8 bes'8 b'4 | c''2 r4 c''8 cis''8 |
+		d''4 c''4 bes'2 | f''8 cis''8 d''8 bes'8~ bes'2 | c''8 c''8 d''4 c''4 bes'8 g'8~ | g'2 r8 c''4 bes'8 |
+		c''8 bes'8 c''4 des''2 | d''4 a'8 g'8~ g'2 | d''8 cis''8 d''4 d''8 c''8 d''4 | bes'4 c''8 d''8~ d''2 |
+		d''8 cis''8 d''4 f''8 c''8 d''4 | bes'2. r4 |
+	}
+
+	bes'8 bes'8 g'4 f'8 g'8~ g'4 | des'4. c'8~ c'2 | bes'4 bes'4 g'8 f'8 g'4 | d'2. r4 |
+	bes'8 f'4 bes'8 a'8 a'8 g'4 | f'8 f'8 e'8 ees'8 d'2 | c'8 e'4 f'8 g'4 a'4 | f'2 r8 f'8 g'8 gis'8 |
+	a'4 a'4 a'4 a'4 | bes'4 a'8 g'8~ g'4 r4 | c''8 g'8 fis'8 g'8 d''8 c''4 a'8 | g'2 r8 f'8 g'8 gis'8 |
+	a'4 a'4 a'4 a'4 | bes'4 a'8 g'8~ g'4. g'8 | a'8 a'8 c''4 g'4 c''4 | f'2 r8 f'4 f'8 |
+	f'4 f'4 f'4 f'4 | f'2 r8 f'4 f'8 | f'4 f'4 f'4 f'8 f'8~ | f'8 r8 f'8 f'8 g'8 f'8 g'8 f'8 |
+}
+{% endif %}

@@ -1,0 +1,106 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "He May Be Your Man (But He Comes To See Me Sometimes)"
+style = "Jazz"
+composer = "Lemuel Fowler"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e9c1792e-0d4e-4a8a-b567-0d1d257e47e7"
+location = "Firehouse_Jazz_Band:603"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 603 (title page: intro and verse A) and 602 (P.2: chorus B and C), credited Lemuel Fowler 1922 (page marked Concert Pitch).
+	- form as printed: intro (eighth-note pickup and 4 bars), verse A (20 bars), then the chorus B (16 bars) and C (16 bars) repeated; the last bar carries the pickup to the chorus start.
+	- the printed slurs and the extra verse lyrics are not notated; courtesy accidentals are not reproduced.
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the carried-over flats on the G eighths in chorus B bar 6 and C bar 22 (read as G flat), the chord positions inside bars, and that the verse is not meant to be repeated (no repeat signs printed).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "Intro"
+	\startPart
+	ees1 | f2:7 bes2:7 | ees2 aes2:7 | ees4 bes4:7 ees2 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	ees2 c2:dim | ees2 b2:7 | ees1 | ees1:7 | \myEndLine
+	aes1 | ees2 c2:7 | f1:7 | bes1:7 | \myEndLine
+	ees2 c2:dim | ees2 b2:7 | ees1 | ees1:7 | \myEndLine
+	f1:7 | bes1:7 | f1:7 | bes1:7 | \myEndLine
+	bes1:7 | bes1:7 | bes2:7 g2:dim | bes1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		ees1 | f2:7 bes2:7 | ees1 | ees1:7 | \myEndLine
+		aes1 | aes2:7 bes2:7 | ees2 aes2:7 | ees1 | \myEndLine
+		g1:7 | g1:7 | c1:m | c1:m | \myEndLine
+		bes1:7 | bes1:7 | ees1 | bes2:7 ees2 | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		ees1 | f2:7 bes2:7 | ees1 | ees1:7 | \myEndLine
+		aes1 | aes1 | g1:7 | g1:7 | \myEndLine
+		c1:7 | c1:7 | f1:7 | f2.:7 bes4:aug | \myEndLine
+		ees1 | f2:7 bes2:7 | ees2 aes2:7 | ees2. bes4:7 | \myEndLine
+	}
+	\endPart
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	\partial 8 bes'8 |
+	ees''4 des''8 c''8 bes'4 ees'8 f'8 | g'8 aes'8 a'8 bes'8~ bes'4 ges'4 | ees'1~ | ees'8 bes'8 c''8 bes'8 ees''4 r8 fis'8 |
+
+	g'8 g'4 fis'8~ fis'4. fis'8 | g'8 g'4 fis'8~ fis'4. fis'8 | g'8 g'4 g'8~ g'4 g'4 | bes'1 |
+	c''8 c''4 ees''8~ ees''4 c''4 | bes'8 bes'4 g'8~ g'2 | g'8 fis'8 g'8 f'8 g'8 ges'4. | f'2. r8 fis'8 |
+	g'8 g'4 fis'8~ fis'4. fis'8 | g'8 g'4 fis'8~ fis'4. fis'8 | g'8 g'4 g'8~ g'4 g'4 | bes'1 |
+	r4 f'8 g'8 a'8 f'4. | r4 f'8 g'8 aes'8 f'4 d''8 | ees''4 ees''4 d''4 c''4 | bes'2. r4 |
+	bes'8 c''8 d''8 c''8~ c''8 d''8 bes'4 | f'8 g'8 aes'8 g'8~ g'8 aes'8 f'4 | bes'4 bes'4 bes'4 bes'4 | bes'2. r8 bes'8 |
+
+	\repeat volta 2 {
+		ees''4 des''8 c''8 bes'4 ees'8 f'8 | g'8 aes'8 a'8 bes'8~ bes'4 ges'4 | ees'1~ | ees'2. r4 |
+		r8 c''8 ees''8 c''8 ees''8 ees'4 f'8 | ges'8 ees'8 ges'8 ees'8 bes'4. ges'8 | ees'1~ | ees'2. r8 fis'8 |
+		g'8 g'4. g'8 g'4. | d''8 d''4 d''8~ d''4. c''8 | ees''8 c''8 ees''8 c''8 ees''8 c''4. | ees''8 ees''4 c''8~ c''4 r4 |
+		r8 d''8 d''8 d''8 f''2 | r8 c''8 c''8 c''8 d''4. bes'8 | ees'8 ees'8 f'8 fis'8 g'8 bes'4. | g'4. f'8 ees'4 r8 bes'8 |
+
+		ees''4 des''8 c''8 bes'4 ees'8 f'8 | g'8 aes'8 a'8 bes'8~ bes'4 ges'4 | ees'1~ | ees'2. r4 |
+		r8 c''8 ees''8 c''8 ees''8 c''4 ees'8 | ges'8 ees'8 ges'8 f'8 ees'8 f'4. | g'2. g'4 | g'2. r4 |
+		r8 c''8 c''8 c''8~ c''2 | r8 c''8 c''8 c''8 c''2 | r8 c''8 c''8 c''8 c''2 | r8 c''8 c''8 c''8 c''4 bes'4 |
+		ees''4 des''8 c''8 bes'4 ees'8 f'8 | g'8 aes'8 a'8 bes'8~ bes'4 ges'4 | ees'1~ | ees'2. bes'4 |
+	}
+}
+{% endif %}

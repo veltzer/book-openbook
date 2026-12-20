@@ -1,0 +1,85 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Down Home Rag"
+style = "Jazz"
+composer = "Wilbur C. Sweatman"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9ef75d1d-2ba8-4602-9579-d8d389bfa4fb"
+location = "Firehouse_Jazz_Band:498"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 498 (page marked Concert Pitch), copyright credit printed as Wilbur C. Sweatman 1911.
+	- form as printed: A (8 bars) and B (8 bars), the whole 16 bars repeated.
+	- tempo is an editorial suggestion (no tempo mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the pitches of the quarter and last eighth after the tie in bars 8, 10, 12 and 14 (read as Eb5 and C5) and of the quarter in bar 9, 11 and 13.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees2 f2:m7 | ees2/g aes2:m6/f | ees2 c2:m7 | f2:7 bes2:7 | \myEndLine
+		ees2 f2:m7 | ees2/g aes2:m6/f | ees2 c2:m7 | f4:7 bes4:7 ees2 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+		ees1:6 | ees1:6 | ees1:6 | f2:7 bes2:7 | \myEndLine
+		ees1:6 | ees2.:6 aes4:m6 | ees1 | f4:7 bes4:7 ees2 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key ees \major
+
+	\repeat volta 2 {
+		ees'8 f'8 g'8 ees'8 f'8 g'8 ees'8 f'8 |
+		g'8 ees'8 f'8 g'8 ees'8 f'8 g'4 |
+		ees'8 f'8 g'8 ees'8 f'8 g'8 ees'8 f'8 |
+		g'8 f'8 g'8 f'8~ f'2 |
+		ees'8 f'8 g'8 ees'8 f'8 g'8 ees'8 f'8 |
+		g'8 ees'8 f'8 g'8 ees'8 f'8 g'4 |
+		ees'8 f'8 g'8 ees'8 f'8 g'8 ees'8 f'8 |
+		g'8 ees'8 f'8 ees'8~ ees'8 ees''4 c''8 |
+
+		ees''2~ ees''8 c''4 bes'8 |
+		c''8 bes'8 g'8 ees'8~ ees'8 ees''4 c''8 |
+		ees''2~ ees''8 c''4 bes'8 |
+		c''8 bes'8 g'8 f'8~ f'8 ees''4 c''8 |
+		ees''2~ ees''8 c''4 bes'8 |
+		c''8 bes'8 g'8 ees'8~ ees'4 g'8 f'8 |
+		ees'8 f'8 g'8 ees'8 f'8 g'8 ees'8 f'8 |
+		g'8 ees'8 f'8 ees'8~ ees'4 r4 |
+	}
+}
+{% endif %}

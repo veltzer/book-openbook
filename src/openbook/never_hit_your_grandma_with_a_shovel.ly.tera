@@ -1,0 +1,98 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Never Hit Your Grandma With A Shovel"
+style = "Jazz"
+composer = "H.W. Hanemann"
+piece = "Verse: Rubato; Chorus: Moderato Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "91ac015e-e8db-4c7b-93cd-0b84dea41258"
+location = "Firehouse_Jazz_Band:344"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 344-345 (concert pitch).
+	- form as printed: Verse (A, 24 bars, rubato, first bar is rests) - Chorus (B and C, 16 bars each, key of Ab, repeated).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- chord for the first (rest) bar of the verse is not printed; left empty.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 | aes1 | des1 | ees1:7 | aes1 | \myEndLine
+	aes1 | bes1:7 | ees1:7 | s1 | \myEndLine
+	aes1 | des1 | ees1:7 | aes1 | \myEndLine
+	bes1:7 | s1 | ees1:7 | s1 | \myEndLine
+	c1:7 | s1 | f1:m | s1 | \myEndLine
+	bes1:7 | ees1 | f2:m7 bes2:7 | ees1:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "B"
+		\startPart
+		aes1 | s1 | des1 | s1 | \myEndLine
+		ees1:7 | s1 | aes1 | s2 g4:7 ges4:7 | \myEndLine
+		f1:7 | s1 | bes1:7 | s1 | \myEndLine
+		bes1:7 | s1 | ees1:7 | s1 | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		aes1 | s1 | des1 | s1 | \myEndLine
+		ees1:7 | s1 | c1:7 | s1 | \myEndLine
+		f1:7 | s1 | bes1:m | s1 | \myEndLine
+		ees1:7 | s1 | aes1 | s1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderato Swing" 4 = 120
+	\time 4/4
+	\key aes \major
+
+	r2 r4 ees'4 | ees'4 aes'4 bes'4 c''4 | bes'4 f'2 aes'4 | g'4 ees'4 des'4 bes'4 | c''2 ees''4 f''4 |
+	ees''4 f''4 ees''4 c''4 | bes'4 aes'4 g'4 aes'4 | bes'1~ | bes'2. ees'4 |
+	ees'4 aes'4 bes'4 c''4 | bes'4 f'2 aes'4 | g'4 ees'4 des'4 bes'4 | c''2 ees''4 d''4 |
+	bes'4 d''4 c''4 aes'4 | g'4 f'4 e'4 f'4 | bes'1~ | bes'2. ees''4 |
+	c''4 g'4 e'4 g'4 | c''4 des''4 c''4 c''4 | c''4 bes'4 aes'4 g'4 | f'2 c''4 c''4 |
+	bes'4 bes'4 c''4 d''4 | ees''4 bes'4 g'4 bes'4 | c''4 ees''4 ees''4 d''4 | ees''1 |
+
+	\repeat volta 2 {
+		ees''4 d''4 des''4 c''4 | bes'4 aes'4 g'4 aes'4 | bes'4 f'2.~ | f'2. fis'4 |
+		g'4 g'4 fis'4 g'4 | ees''4 des''4 f'4 des''4 | c''1~ | c''2 b'4 bes'4 |
+		a'4 g'4 f'4 g'4 | a'2 c''4 cis''4 | d''4 c''4 bes'4 c''4 | d''2 d''4 c''4 |
+		bes'4 aes'4 f'4 aes'4 | bes'4 aes'4 f'4 c''4 | bes'1~ | bes'2. ees''4 |
+
+		ees''4 d''4 des''4 c''4 | bes'4 aes'4 g'4 aes'4 | bes'4 f'2.~ | f'2. fis'4 |
+		g'4 g'4 fis'4 g'4 | des''4 des''4 c''4 b'4 | c''1~ | c''2 c''4 bes'4 |
+		a'4 gis'4 a'4 bes'4 | c''2 a'4 f'4 | bes'4 a'4 bes'4 c''4 | des''2 f''4 e''4 |
+		ees''4 c''4 des''4 bes'4 | f'4 aes'4 g'4 c''4 | aes'1~ | aes'2 r2 |
+	}
+}
+{% endif %}

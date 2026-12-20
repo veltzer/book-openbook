@@ -1,0 +1,80 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Red Hot Mama"
+style = "Jazz"
+composer = "Gilbert Wells, Bob Cooper, Fred Rose"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "95844711-66a9-4ec2-afcb-bc84dd460c5d"
+location = "Firehouse_Jazz_Band:572"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 572 (page marked Concert Pitch; credit printed as Gilbert Wells-Bob Cooper-Fred Rose 1924).
+	- form as printed: A (16 bars) and B (16 bars), the whole 32 bars repeated.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the chord positions inside bars 2 and 3 of the last line of B (C, Gm6, A7 and D7, G7) and the accidentals (Bb in A bar 3, F#/G# in A bars 13-14).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1 | c1 | d1:7 | d1:7 | \myEndLine
+		g1:7 | g1:7 | c1 | c1 | \myEndLine
+		e1:7 | e1:7 | a1:m | a1:m | \myEndLine
+		d1:7 | d1:7 | g1:7 | g1:7 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		c1 | c1 | d1:7 | d1:7 | \myEndLine
+		g1:7 | g2:7 d2:m | e1:7 | e1:7 | \myEndLine
+		a1:7 | a1:7 | d1:7 | d1:7 | \myEndLine
+		c1 | c4 g4:m6 a2:7 | d2:7 g2:7 | c1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		c''4 c''4 b'8 a'4. | c''4 c''4 b'8 a'4. | d''4 c''4 b'8 bes'4 a'8~ | a'1 |
+		b'4 b'4 a'8 g'4. | b'4 b'4 a'8 g'4. | r4 c''2 a'4 | g'1 |
+		r4 e'4 fis'4 g'4 | gis'8 a'4 b'8~ b'2 | c''4 c''4 b'8 a'4. | c''4 c''4 b'8 a'4. |
+		r4 fis'4 g'4 gis'4 | a'8 b'4 c''8~ c''2 | r4 d''2 a'4 | c''4 b'4 a'8 g'4. |
+
+		c''4. g'8 b'4. a'8 | c''4. g'8 b'4. c''8 | d''4 d''4 c''8 b'4 a'8~ | a'1 |
+		b'4 b'4 a'4 g'4 | b'4 b'4 c''4 d''4 | e''4 e''4 d''4 d''4 | c''4 c''4 b'8 ais'8 b'8 e'8 |
+		a'4 b'4 cis''4 a'4 | b'8 cis''4 b'8~ b'8 a'8 b'8 a'8 | c''4 c''8 a'8 b'4 b'8 a'8 | c''4 c''8 a'8 b'8 a'4. |
+		c''4 c''4 a'8 g'4. | c''4 c''4 a'8 g'4. | dis''4 e''4 g'8 a'4. | c''4 r4 r2 |
+	}
+}
+{% endif %}

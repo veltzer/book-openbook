@@ -1,0 +1,142 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Palesteena (Lena The Queen's Palesteena)"
+style = "Jazz"
+composer = "Con Conrad, J. Russell Robinson"
+piece = "In a Palesteenian style"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a91fd90a-3219-4b02-87b0-4fc5010fe681"
+location = "Firehouse_Jazz_Band:512"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 512 (title page: intro, verse A and B) and 511 (P.2: chorus C and D, tag), copyright credit printed as Con Conrad & J. Russell Robinson 1920 (page marked Concert Pitch).
+	- form as printed: 4-bar Intro (repeated; only the cornet line of the cornet and trombone pair is transcribed), Verse A (16 bars) and B (16 bars) in C minor, then the Chorus in C: C (16 bars) and D (16 bars) repeated, with 1st and 2nd endings in the last two bars, and a Tag (4 bars of Palesteenian sustained notes, then 4 bars of melody).
+	- printed lyrics are not transcribed; the printed repeat sign in front of the intro and the end of the chorus is kept.
+	- tempo is an editorial practice suggestion (the page prints none).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- B last verse line bar 2: the A has no printed natural sign (read as A natural over D7); chorus C bar 12 and C bar 16 last pickup quarter (read as C-sharp and F).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		c1:m | c1:m | c1:m | c1:m | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	c1:m | aes2:7 g2:7 | c1:m | aes2:7 g2:7 | \myEndLine
+	c1:m | c1:m | c1:m | c1:m | \myEndLine
+	f1:m | f1:m | c1 | c1 | \myEndLine
+	d1:7 | d1:7 | g1 | g1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:7 | d2.:sus4 d4:7 | g1 | g1:maj7 | \myEndLine
+	d1:7 | d1:7 | g1:7 | g1:7 | \myEndLine
+	d1:7 | d2.:sus4 d4:7 | g1 | g1:maj7 | \myEndLine
+	d1:7 | d1:7 | g2 ees2:7 | d2:7 g2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		c1:m | c1:m | c1:m | c1:m | \myEndLine
+		c1:m | c1:m | c1:m | c1:m | \myEndLine
+		g1:7 | g1:7 | c1 | c1 | \myEndLine
+		d1:7 | d1:7 | g1:7 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+		c1 | c1:7 | f1:m | f1:m | \myEndLine
+		d1 | d1:7 | g1:7 | g1:7 | \myEndLine
+		c1:m | c1:m | c1:m | c1:m | \myEndLine
+		c1 | d2:7 g2:7 |
+	} \alternative {
+		{
+			c2 ees2:7 | d2:7 g2:7 | \myEndLineVoltaNotLast
+		}
+		{
+			c1 | c1 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	c1:m | c1:m | c1:m | c1:m | \myEndLine
+	c1 | d2:7 g2:7 | c2 f2:7 | c1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "In a Palesteenian style" 4 = 120
+	\time 4/4
+	\key c \minor
+
+	\repeat volta 2 {
+		g'1~ | g'1 | g'1~ | g'1 |
+	}
+
+	c'4 g'4 g'4 g'4 | fis'4 ees'4 d'4 ees'4 | c'4 g'4 g'4 g'4 | fis'4 ees'4 d'4 ees'4 |
+	c'2 ees'2 | g'2 c''2 | g'1~ | g'2. r4 |
+	d''4 c''4 d''4 c''4 | d''4 c''4 aes'4 f'4 | a'4 g'4 a'4 g'4 | a'4 g'4 e'4 c'4 |
+	ees'2 d'2 | cis'2 d'2 | g'1~ | g'2. g'4 |
+
+	fis'4 fis'4 fis'4 e'4 | g'4 g'2 fis'4 | e'4 e'4 e'4 d'4 | fis'4 fis'2 e'4 |
+	c'4 b4 c'4 d'4 | e'4 fis'4 g'4 a'4 | d'1~ | d'2. g'4 |
+	fis'4 fis'4 fis'4 e'4 | g'4 g'2 fis'4 | e'4 e'4 e'4 d'4 | fis'4 fis'2 e'4 |
+	c'4 d'4 e'4 fis'4 | a'4 fis'4 e'4 d'4 | g'4 r4 g'2 | a'2 b'2 |
+
+	\key c \major
+	\repeat volta 2 {
+		c''4 g'4 c''4 bes'4 | a'4 g'4 bes'4 a'4 | g'1 | c'1 |
+		c''4 g'4 c''4 bes'4 | a'4 g'4 bes'4 a'4 | g'1 | c'2. cis'4 |
+		d'4 g'4 g'4 g'4 | b'2. dis'4 | e'4 a'4 a'4 a'4 | a'2. f'4 |
+		fis'4 d''4 d''4 d''4 | d''2. c''4 | b'4 g'4 a'4 c''4 | b'4 g'4 a'4 b'4 |
+
+		r4 c''2. | bes'4 g'4 r2 | c''4 aes'4 g'4 f'4~ | f'1 |
+		r4 d''2. | c''4 a'4 r2 | d''4 b'4 a'4 g'4~ | g'1 |
+		c''4 g'4 c''4 bes'4 | a'4 g'4 bes'4 a'4 | g'4 fis'4 a'4 g'4 | fis'4 ees'4 d'4 c'4 |
+		g'2 c''2 | d''4 b'4 a'4 g'4 |
+	} \alternative {
+		{
+			c''4 r4 g'2 | a'2 b'2 |
+		}
+		{
+			c''1~ | c''2. r4 |
+		}
+	}
+
+	g'1~ | g'1 | g'1~ | g'1 |
+	g'2 c''2 | d''4 b'4 a'4 g'4 | c''1~ | c''2. r4 |
+}
+{% endif %}

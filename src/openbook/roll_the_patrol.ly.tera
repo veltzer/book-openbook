@@ -1,0 +1,92 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Roll The Patrol"
+style = "Jazz"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ca513dc8-07f4-495d-8345-174f8b3ef585"
+location = "Firehouse_Jazz_Band:607"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 607 (title page, Rubato intro and A) and PDF page 606 (Roll the Patrol - P.2, B). Page marked Concert Pitch.
+	- form as printed: rubato intro (9 bars, the fermatas are not notated), then the repeated A (Moderato, 16 bars) and B (16 bars); the two printed lyric verses are not transcribed.
+	- tempo is an editorial practice suggestion (the page prints none).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution: no composer is printed on the scan, so no composer is given (only the Black Dog Jazz Band 1989 recording is credited).
+	- check the unmetered intro bars (intro bars 4 and 6, the filler rest in bar 4 is guessed) and A bar 7 (g and a eighths before the b), A bar 3 (last eighth read as c), B bar 8 (the three d eighths).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	c2 a2:7 | d2:7 g2:7 | c2 a2:7 | d2:7 g2:7 | \myEndLine
+	c2 a2:7 | d1:7 | d1:7 | g1:7 | \myEndLine
+	g1:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		c1 | a1:7 | d1:7 | d1:7 | \myEndLine
+		g1:7 | g1:aug | c1 | c2:7 b4:7 bes4:7 | \myEndLine
+		a1:7 | a1:7 | d1:m | d1:m | \myEndLine
+		d1:7 | d1:7 | g1:7 | g1:7 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		c1 | a1:7 | d1:7 | d1:7 | \myEndLine
+		g1:7 | g1:7 | e1:7 | e1:7 | \myEndLine
+		f1 | fis1:dim | c4/g c4:7 b4:7 bes4:7 | a1:7 | \myEndLine
+		d1:7 | g1:7 | c1 | c1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r8 e'8 e'8 e'8 a'8 a'4. | r8 d'8 d'8 d'8 d'8 a'8 g'8 g'8 | c''8 c''4 c''8 b'4 e'8 e'8 | d'2 a'8 g'8 g'8 r8 |
+	c''8 c''8 c''8 c''8 b'8 a'8 a'8 d'16 d'16 | d'8 d'8 b'8 b'8 a'8 d'8 d'8 d'8 | d'8 d'8 d'8 d'8 b'8 a'8 d'8 d'8 | g'8 g'8 a'8 ais'8 b'2 |
+	r4 g'4 a'4 b'4 |
+
+	\repeat volta 2 {
+		c''2 b'8 c''4 g'8~ | g'2 r8 e'8 e'8 ees'8 | d'8 d'4.~ d'4 d'8 c''8 | a'2 r4 ais'4 |
+		b'8 a'8 g'2 r4 | r4 b'4 a'4 g'4 | e'4 \tuplet 3/2 { e'8 f'8 fis'8 } g'8 a'8 b'4 | c''4 c''4 b'4 bes'4 |
+		r4 a'4 gis'8 a'8~ a'4 | a'4. gis'8 a'4 e'4 | f'8 a'8 r4 r2 | r1 |
+		r8 d''4 d''8 d''8 d''8~ d''8 b'8 | d''8 b'4.~ b'4 a'4 | b'8 d''8 r4 r2 | r2 r4 c''8 e''8 |
+
+		c''4 r4 r4 b'8 c''8 | g'4 r4 r2 | r4 r8 d'8 d'8 d'4 d'16 d''16 | a'4 r4 r4 r8 g'8 |
+		b'8 b'8 a'8 g'8~ g'2 | b'4 b'4 c''4 d''4 | e''2. r4 | r2 r8 d''8 d''8 d''8 |
+		d''2~ d''8 c''8 b'8 d''8~ | d''2~ d''8 c''8 c''8 c''8 | b'8 b'8~ b'4~ b'8 b'8 a'8 b'8~ | b'4 a'2 r4 |
+		r4 d''4 d''8 a'8 c''4 | r4 b'4 c''4 d''4 | c''2. r4 | r1 |
+	}
+}
+{% endif %}

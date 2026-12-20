@@ -1,0 +1,72 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Winin' Boy"
+style = "Jazz"
+composer = "Ferd 'Jelly Roll' Morton"
+piece = "Slow Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4af1f333-7a93-4339-b047-e65670b7ea2e"
+location = "Firehouse_Jazz_Band:496"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 496 (page marked Concert Pitch, Slow Blues).
+	- form as printed: a single 16-bar blues chorus (4 lines of 4 bars) repeated, with the pickup "I'm the" before the repeat sign; the pickup is also written into the last bar of the chorus.
+	- the "ad lib" second lyric line is not transcribed.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- bar 12 (Fm, "cry-in' shame") adds up to only 2.5 beats as printed (eighth, quarter, tied eighths); it is written as a short bar with \partial.
+	- bars 2 and 6 (read as eb'' c'' bb' c'' f#' g' eighths) and the pickup eighth before bar 9 (read as c'' g').
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2 ges2:dim |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2:m7 bes2:7 | f2:7 bes2:7 | ees1 | ees2 ges2:dim | \myEndLine
+		f2:m7 bes2:7 | f2:7 bes2:7 | ees1 | g1:7 | \myEndLine
+		c1:7 | c1:7 | f4:m c4:7 f4:m c4:7 | \partial 8*5 f8*5:m | \partial 2 ges2:dim | \myEndLine
+		f2:m7 bes2:7 | f2:7 bes2:7 | ees2 aes2:7 | ees2 ges2:dim | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Slow Blues"
+	\time 4/4
+	\key ees \major
+
+	\partial 2 d''4. c''8 |
+	\repeat volta 2 {
+		bes'4 a'8 aes'8~ aes'2 | r4 ees''8 c''8 bes'8 c''8 fis'8 g'8 | ees'1~ | ees'4 r4 d''4. c''8 |
+		bes'4 a'8 aes'8~ aes'2 | r4 ees''8 c''8 bes'8 c''8 fis'8 g'8 | ees'2. g'8 f'8~ | f'2. c''8 g'8 |
+		c''4 g'8 c''8~ c''4 c''8 g'8 | c''4 bes'8 g'8~ g'4. g'8 | aes'8 aes'8 f'8 g'8 f'8 g'8 aes'8 bes'8 | \partial 8*5 aes'8 g'4 f'8~ f'8 | \partial 2 d''4. c''8 |
+		bes'4 a'8 aes'8~ aes'4 c''8 bes'8 | ees''4~ ees''8 c''8 ges'4 f'4 | ees'1~ | ees'4 r4 d''4. c''8 |
+	}
+}
+{% endif %}

@@ -1,0 +1,84 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Take Your Tomorrow"
+style = "Jazz"
+composer = "J. C. Johnson, Andy Razaf"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "0e9fc6c0-d238-4ee2-b863-9529c484bde6"
+location = "Firehouse_Jazz_Band:663"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 663 (the music page; the following page 664 only carries the spoken dialogue), credit printed as J. C. "Jimmy" Johnson and Andy Razaf 1928 (page marked Concert Pitch).
+	- form as printed: pickup of three beats, then A (16 bars) and B (16 bars) repeated together.
+	- the dialogue page and the italic second lyric lines are not transcribed.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the three-beat pickup (read as C, D, A), the chromatic notes in A bars 10 and 14 and the chord positions of C diminished (A bar 10) and the D7 at the end of A bars 4 and 16.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 2. d2.:7 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g1:7 | c1:7 | f1 | f2 d2:7 | \myEndLine
+	g1:7 | c1:7 | f1 | a1:7 | \myEndLine
+	d1:7 | d2:7 c2:dim | g1:7 | g1:7 | \myEndLine
+	g1:7 | g1:7 | c1:7 | c2:7 d2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:7 | c1:7 | f1 | a1:7 | \myEndLine
+	d1:7 | d1:7 | g2:m d2:7 | g1:m | \myEndLine
+	bes1 | b1:dim | f1/c | d1:7 | \myEndLine
+	g1:7 | c1:7 | f1 | f1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key f \major
+
+	\partial 2. c''4 d''4 a'4 |
+	\repeat volta 2 {
+		f'2 d'2~ | d'4 c'8 d'8~ d'8 c'8 d'4 | a'1~ | a'4 c''4 d''4 a'4 |
+		f'2 d'2~ | d'4 c'8 d'8~ d'8 c'8 d'4 | a'1~ | a'4 a'4 gis'4 a'4 |
+		ees''2 d''2~ | d''4 ees''8 d''8~ d''8 c''8 a'4 | g'1~ | g'4 g'4 fis'4 g'4 |
+		e''2 d''2~ | d''4 e''4 ees''4 d''4 | c''1~ | c''4 c''4 d''4 a'4 |
+
+		f'2 d'2~ | d'4 c'8 d'8~ d'8 c'8 d'4 | a'1~ | a'4 a'4 gis'4 a'4 |
+		ees''2 d''2~ | d''4 ees''8 d''8~ d''8 c''8 a'4 | g'1~ | g'4 f'4 e'4 f'4 |
+		g'8 f'8 f'8 f'8~ f'2 | g'8 f'8 f'8 f'8~ f'2 | d''8 c''8 a'8 c''8~ c''4 e''4 | d''4 c''4 d''4 a'4 |
+		f'2 d'2~ | d'8 r8 c''8 d''8~ d''8 c''8 d''4 | f''1~ | f''4 r4 r2 |
+	}
+}
+{% endif %}

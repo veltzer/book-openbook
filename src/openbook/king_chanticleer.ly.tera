@@ -1,0 +1,137 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "King Chanticleer"
+style = "Jazz"
+composer = "Nat D. Ayer, A. Seymour Brown"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "be1cebf5-ad70-4f33-809a-47be7922b5e0"
+location = "Firehouse_Jazz_Band:745"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 745 (title page: A, B, C, D) and 744 (King Chanticleer - P.2: rest of D, E and F).
+	- form as printed: A (8 bars, repeated) - B (16 bars) - C (8 bars) - D (trombone solo, 16 bars) - E (chorus, 16 bars) - F (16 bars), with the repeat from E to the end of F (solos at E).
+	- the small cue notes in the last two bars of A ("play cues 1x for repeat") are not transcribed.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bars 7-8: the tie of the low C and the cue notes above them; C bars 7-8: tie of the C whole note to the next bar.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		c2:m b2:aug | c2:m/bes c2:m/a | aes2 c2:m/g | aes2:7/ges c2:m/g | \myEndLine
+		d1:7 | g1:7 | c1:m | d2:7 g2:7 | \myEndLine
+		\endPart
+
+	}
+
+	\myMark "B"
+	\startPart
+	g1 | g1 | d1:7 | d1:7 | \myEndLine
+	g1 | g1 | d1:7 | d1:7 | \myEndLine
+	g1 | g1 | d1:7 | d1:7 | \myEndLine
+	d1:7 | d1:7.5- | g1:7 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c2:m b2:aug | c2:m/bes c2:m/a | aes2 c2:m/g | aes2:7/ges c2:m/g | \myEndLine
+	d1:7 | g1:7 | c1:m | c1:m | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	f1:m | f1:m | f1:m | f1:m | \myEndLine
+	c1:m | c1:m | c1:m | c1:m | \myEndLine
+	f1:m | f1:m | f1:m | f1:m | \myEndLine
+	d1:7 | d1:7.5- | g1:7 | bes1:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "E"
+		\startPart
+		ees1 | ees1 | f1:7 | f1:7 | \myEndLine
+		bes1:7 | bes1:7 | ees1 | ees1 | \myEndLine
+		ees1 | ees1 | g1:m | g1:m | \myEndLine
+		bes1 | f1:7 | bes1:7 | bes1:7 | \myEndLine
+		\endPart
+
+		\myMark "F"
+		\startPart
+		ees1 | ees1 | f1:7 | f1:7 | \myEndLine
+		bes1:7 | bes1:7 | ees1 | ees1 | \myEndLine
+		ees1 | ees1:7 | aes1 | aes1 | \myEndLine
+		f1:7 | bes1:7 | ees2 aes2:7 | ees1 | \myEndLine
+		\endPart
+
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	\repeat volta 2 {
+
+		c''4 c''8 c''8 b'4 b'8 b'8 | bes'4 bes'8 bes'8 a'4 a'8 a'8 | aes'4 aes'8 aes'8 g'4 g'8 g'8 | fis'4 fis'4 g'4 g'4 |
+		d'1~ | d'4 g'4 fis'4 g'4 | c'1~ | c'2 r2 |
+
+	}
+
+	d'4 e'2 fis'4 | g'2 e'2 | f'4 fis'2 d''4~ | d''1 |
+	d'4 e'2 fis'4 | g'2 e'2 | f'4 fis'2 d''4~ | d''1 |
+	d'4 e'2 fis'4 | g'2 e'2 | f'4 fis'2 d''4~ | d''1 |
+	d''4 d''2 d''4 | d''2 d''2 | d''1~ | d''2. r4 |
+
+	c''4 c''8 c''8 b'4 b'8 b'8 | bes'4 bes'8 bes'8 a'4 a'8 a'8 | aes'4 aes'8 aes'8 g'4 g'8 g'8 | fis'4 fis'4 g'4 g'4 |
+	d'1~ | d'4 g'4 fis'4 g'4 | c''1~ | c''4 r4 r4 c''4 |
+
+	c''4 d''2 ees''4 | d''2 c''2 | ees''2 d''4 c''4~ | c''1 |
+	c''4 d''4 ees''4 d''4~ | d''4 c''2 d''4 | ees''2 d''4 c''4~ | c''1 |
+	c''4 d''4 ees''4 d''4~ | d''4 c''4 d''2 | ees''2 d''4 c''4~ | c''4 b'2 c''4 |
+	d''2 d''2 | d''2 d''2 | d''1~ | d''4 r4 r2 |
+
+	\repeat volta 2 {
+
+		ees''2 c''4 bes'4~ | bes'4 g'4 f'4 ees'4 | f'2 e'4 f'4~ | f'4 e'4 f'2 |
+		bes'2 a'4 bes'4~ | bes'4 a'4 bes'2 | c''2 b'4 c''4~ | c''4 b'4 c''2 |
+		ees''2 c''4 bes'4~ | bes'4 g'4 bes'4 c''4 | d''2 cis''4 d''4~ | d''4 d''2 ees''4 |
+		f''4 f''2. | f''2 f''2 | f''1~ | f''4 r4 r2 |
+
+		ees''2 c''4 bes'4~ | bes'4 g'4 f'4 ees'4 | f'2 e'4 f'4~ | f'4 e'4 f'2 |
+		bes'2 a'4 bes'4~ | bes'4 a'4 bes'2 | c''2 b'4 c''4~ | c''4 b'4 c''2 |
+		ees''2 c''4 bes'4~ | bes'4 g'4 f'4 ees'4 | ees''2 c''4 bes'4~ | bes'4 aes'4 bes'4 c''4 |
+		ees''1 | f''1 | ees''1~ | ees''2. r4 |
+
+	}
+}
+{% endif %}

@@ -1,0 +1,113 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Melancholy Blues"
+style = "Jazz"
+composer = "Walter Melrose, Marty Bloom"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "530301b2-d539-4f76-9a42-fd6ae76d4b08"
+location = "Firehouse_Jazz_Band:475"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 475 (chorus) and 476 (P.2, verse), copyright credit printed as Walter Melrose & Marty Bloom 1927 (page marked Concert Pitch).
+	- form as printed: Intro (pickup and 4 bars, the first 3 bars cornet, trombone and tuba alone with no rhythm section), A (16 bars, repeat sign at its start), B (16 bars) closing with 1st and 2nd endings, then the verse C (16 bars).
+	- the printed endings are in reverse of the usual order: the 1st ending (1x, no repeat) goes on to the verse C, the 2nd ending (for solos) goes back to A; it is notated here as an ordinary volta repeat with those two endings.
+	- the optional break, stop-time cornet solo and other boxed performance notes are not notated.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the flat-marked whole note and half note over Db7 and E7 (read as C-flat), the intro pitches, and the chords of bar 14 of the second half of A (Bb7 assumed for beats 1-2 before the printed E7).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\partial 8 s8 |
+	s1 | s1 | s1 | bes2:m7 ees2:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		aes1:7 | aes1:7 | des1:7 | des1:7 | \myEndLine
+		aes2 f2:7 | bes2:7 ees2:7 | aes1 | e2:7 ees2:7 | \myEndLine
+		aes1:7 | aes1:7 | des1:7 | des1:7 | \myEndLine
+		bes1:7 | bes2:7 e2:7 | ees1:7 | ees1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	aes1:7 | aes1:7 | des1 | des1 | \myEndLine
+	f1:7 | f1:7 | bes1:7 | ees1:7 | \myEndLine
+	aes1:7 | aes1:7 | des1:7 | des1:7 | \myEndLine
+	aes2 f2:7 | bes2:7 ees2:7 | aes2 des2:7 |
+	} \alternative {
+		{ aes2 c2:7 | \myEndLineVolta }
+		{ aes1 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f1:m | c1:7 | f1:m | c1:7 | \myEndLine
+	f1:m | f2:m des8:7 c4.:7 | f1:m | des2:7 c2:7 | \myEndLine
+	f1:m | c1:7 | f1:m | c1:7 | \myEndLine
+	des1:7 | des1:7 | c1:7 | ees1:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key aes \major
+
+	\partial 8 b'8 |
+	c''8 ees''8 c''4 aes'4. b'8 |
+	c''8 ees''8 c''4 aes'4. b'8 |
+	c''8 ees''8 c''4 aes'4. r8 |
+	f'8 f'4 f'8 ees'4. b'16 c''16 |
+
+	\repeat volta 2 {
+		ees''1~ | ees''4 f''4 ees''4 c''4 | ces''1 | aes'2~ aes'8 aes'8 bes'8 b'8 |
+		c''4 f''4 ees''4 c''4 | aes'2 bes'8 bes'4 aes'8~ | aes'1~ | aes'4 r4 r2 |
+		ees''1~ | ees''4 f''4 ees''4 c''4 | ces''1 | aes'1 |
+		c''4 bes'4 aes'8 f'4. | c''2 ces''2 | bes'1~ | bes'2 r2 |
+
+		r8 ees''8 f''8 ees''8 f''4. ees''8 | f''8 ees''4 aes'8~ aes'2 | r8 des''8 ees''8 des''8 ees''4. des''8 | ees''8 des''4 aes'8~ aes'2 |
+		r8 c''8 des''8 c''8 des''4. c''8 | des''8 c''4 f''8~ f''4 c''4 | bes'1~ | bes'4 c''4 des''4 d''4 |
+		ees''1~ | ees''4 f''4 ees''4 c''4 | ces''1 | aes'2~ aes'8 aes'8 bes'8 b'8 |
+		c''4 f''4 ees''4 c''4 | aes'2 bes'2 | aes'1~ |
+	} \alternative {
+		{ aes'2 r2 | }
+		{ aes'2. r4 | }
+	}
+
+	r4 c''4 c''4. aes'8 | bes'4 aes'8 g'8~ g'2 | r8 b'8 c''8 ees''8 c''4. aes'8 | bes'4 aes'8 g'8~ g'2 |
+	r8 e'8 f'8 g'8 aes'8 f'8~ f'4 | r4 f'8 g'8 aes'8 g'4. | f'2. r4 | r1 |
+	r4 c''4 c''4. aes'8 | bes'4 aes'8 g'8~ g'2 | r4 c''4 c''4. aes'8 | bes'4 aes'8 g'8~ g'2 |
+	r8 e'8 f'8 g'8 aes'8 f'8~ f'4 | r4 aes'4 bes'8 b'4. | c''2 c''8 c''8 b'8 c''8 | ees''2. r4 |
+}
+{% endif %}

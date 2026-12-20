@@ -1,0 +1,83 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Farewell To Storyville"
+style = "Jazz"
+composer = "Clarence Williams, Spencer Williams"
+piece = "Medium Blues"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c4ebd179-5380-4031-aec8-9e784f9b5829"
+location = "Firehouse_Jazz_Band:595"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 595 (page marked Concert Pitch, Medium Blues; printed title "Farewell To Storyville (The Good Time Flat Blues)", credit Clarence & Spencer Williams 1925).
+	- form as printed: a 2-eighth pickup, A (16 bars, the verse, two lyric verses of 8 bars each) and B (16 bars, the chorus, repeated).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the chord positions inside bars (A bars 3, 11 with G7 Db7 C7; B bar 8 with F7 E7 Eb7; B bars 6 and 14 with Db7 C7; B bar 15 with F Bb Bbm) and the last-bar pickups of A.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	f2 c2:7 | f2 d2:7 | g2:7 des8:7 c4.:7 | f2. c4:7 | \myEndLine
+	f2 c2:7 | f2 d2:7 | g2:7 g2:7.5- | c1:7 | \myEndLine
+	f2 c2:7 | f2 d2:7 | g2:7 des8:7 c4.:7 | f1 | \myEndLine
+	c1 | cis1:dim | g2:7 g2:7.5- | c1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		d1:7 | d1:7 | g1:7 | g1:7 | \myEndLine
+		c1:7 | des2:7 s8 c4.:7 | f1 | f4.:7 e4.:7 ees4:7 | \myEndLine
+		d1:7 | d1:7 | g1:7 | g1:7 | \myEndLine
+		c1:7 | des2.:7 c4:7 | f2 bes4 bes4:m | f1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Blues"
+	\time 4/4
+	\key f \major
+
+	\partial 4 c'8 d'8 |
+	f'8 f'4 d'8~ d'4. c'8 | f'8 f'4 d'8~ d'4. d'8 | a'8 f'4. aes'8 g'4 f'8~ | f'2. c'4 |
+	f'8 f'4 d'8~ d'4. c'8 | f'8 f'4 d'8~ d'4. d'8 | g'4 g'4 g'8 g'4 g'8~ | g'2 r4 c'8 d'8 |
+	f'8 f'4 d'8~ d'4. c'8 | f'8 f'4 d'8~ d'4 d'8 d'8 | a'8 f'4. aes'8 g'4 f'8~ | f'2. c'8 d'8 |
+	e'8 g'4 g'8~ g'4. d'8 | e'8 g'4 g'8~ g'4. e'8 | g'4 g'4 g'8 g'4. | g'1 |
+
+	\repeat volta 2 {
+		r8 a'8 a'8 a'8 fis'8 d'4. | r8 a'4 a'8 fis'4 f'8 d'8~ | d'2 r8 d'8 e'8 d'8 | f'4 f'8 d'8~ d'2 |
+		r8 g'8 g'8 g'8 e'8 c'4. | r8 aes'4 f'8 a'8 g'4 f'8~ | f'2. r8 c'8 | f'4 f'8 f'8 e'8 e'8 ees'8 e'8 |
+		r8 a'8 a'8 a'8 fis'8 d'4. | r8 a'8 a'8 d'8 a'8 a'4 g'8~ | g'2 r8 d'8 e'8 d'8 | f'4 f'8 d'8~ d'2 |
+		r8 g'8 g'8 g'8 e'8 c'4. | r8 aes'8 a'8 f'8 a'4 g'4 | f'1~ | f'4 r4 r2 |
+	}
+}
+{% endif %}

@@ -1,0 +1,129 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Hyena Stomp"
+style = "Jazz"
+composer = "Jelly Roll Morton"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "249b17f2-6b0e-43d0-9aca-6af2771741a4"
+location = "Firehouse_Jazz_Band:658"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 658 (title page, pickup and A, B, first half of C) and 657 ("P.2", placed before the title page in the PDF: second half of C, D, E and the coda), concert pitch, 1927 tune.
+	- form as printed, written out once through: A, B, C (16 bars each), D and E (16 bars each), coda (2 bars, marked End).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the printed repeat signs are not written: D carries a segno and E ends with "D.S. (Back to D)"; D bar 15 carries the coda sign (the coda is played after it the last time).
+	- the "Thud!" mark after A bar 16 and the accents are not notated.
+	- the C sharp notes in the chromatic C D C D bars (B bar 8, D bar 8) follow the accidental rule (sharps persist through the bar); the printed natural on the third C in D bar 8 is written.
+	- chord changes that fall inside a bar are placed from their horizontal position over the notes; check them.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4. bes4.:aug |
+
+	\myMark "A"
+	\startPart
+	ees2 e2:dim | bes2:7/f bes2:7 | ees2 e2:dim | bes2:7/f bes2:7 | \myEndLine
+	ees2 e2:dim | bes2/f g2:7 | c1:7 | ges2:7.5+ f4:7 bes4:7 | \myEndLine
+	ees2 e2:dim | bes2:7/f bes2:7 | ees2 e2:dim | bes2:7/f bes2:7 | \myEndLine
+	ees2 e2:dim | bes2/f g2:7 | c2:7 f2:7 | bes1 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees2 e2:dim | bes2:7/f bes2:7.5+ | ees2 e2:dim | bes2:7/f bes2:7.5+ | \myEndLine
+	ees2 e2:dim | bes2/f g2:7 | c1:7 | g4:m7 ges4:7 f4:7 bes4:7 | \myEndLine
+	ees2 e2:dim | bes2:7/f bes2:7.5+ | ees2 e2:dim | bes2:7/f bes2:7.5+ | \myEndLine
+	ees2 e2:dim | bes2/f g2:7 | c2:7 f2:7 | bes1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	ees2 e2:dim | bes2/f bes2:7 | ees2 e2:dim | bes2/f bes2:7 | \myEndLine
+	ees2 e2:dim | bes2/f bes2:7 | c1:7 | c2:7 f4:7 bes4:7 | \myEndLine
+	ees2 e2:dim | bes2/f bes2:7 | ees2 e2:dim | bes2/f bes2:7 | \myEndLine
+	ees2 e2:dim | bes2/f bes2 | c2:7 f2:7 | bes1 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	ees2 e2:dim | bes2/f bes2:7 | ees2 e2:dim | bes2/f bes2:7 | \myEndLine
+	ees2 e2:dim | bes2/f g2:7 | c2:7 g2:m7 | ges2:7 f4:7 bes4:7 | \myEndLine
+	ees2 e2:dim | bes2/f bes2:7 | ees2 e2:dim | bes2/f bes2:7 | \myEndLine
+	ees2 e2:dim | bes2/f g2:7 | c2:7 f2:7 | bes1 | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	ees2.:7 e4:dim | bes2/f bes2 | ees2.:7 e4:dim | bes2/f bes2 | \myEndLine
+	ees2.:7 e4:dim | bes1/f | c2:7/e g2:m7 | ges2:7 f4:7 bes4:7 | \myEndLine
+	ees2.:7 e4:dim | bes2/f bes2 | ees2.:7 e4:dim | bes2/f bes2 | \myEndLine
+	ees2.:7 e4:dim | bes2/f g2:7 | c2:7 f2:7 | bes1 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	c2:7 f2:7 | bes1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key bes \major
+
+	\partial 4. bes'8 c''4 |
+
+	ees''2 des''2 | c''4 r8 f'8~ f'8 bes'8 c''4 | ees''2 des''2 | c''4 r8 f'8~ f'8 bes'8 c''4 |
+	ees''2 des''2 | d''2 g'2 | d''2 g'2 | d''2 c''4 bes'4 |
+	ees''2 des''2 | c''4 r8 f'8~ f'8 bes'8 c''4 | ees''2 des''2 | c''4 r8 f'8~ f'8 bes'8 c''4 |
+	ees''2 des''2 | d''2 g'2 | e'8 g'8 bes'8 d''8 ees'8 f'8 a'8 c''8 | bes'4 r4 r2 |
+
+	bes'4 r4 bes'4 r4 | bes'4 e'8 f'8~ f'8 bes'8 c''4 | bes'4 r4 bes'4 r4 | bes'4 e'8 f'8~ f'8 bes'8 c''4 |
+	bes'4 r4 bes'4 r4 | cis''8 d''4 g'8~ g'2 | r8 e'8 g'8 bes'8 d''8 c''8 bes'8 g'8 | cis''8 d''8 cis''8 d''8 cis''8 d''4. |
+	bes'4 r4 bes'4 r4 | bes'4 e'8 f'8~ f'8 bes'8 c''4 | bes'4 r4 bes'4 r4 | bes'4 e'8 f'8~ f'8 bes'8 c''4 |
+	bes'4 r4 bes'4 r4 | cis''8 d''4 g'8~ g'2 | e'8 g'8 bes'8 d''8 ees'8 f'8 a'8 c''8 | bes'4 r4 r2 |
+
+	\tuplet 3/2 { bes'8 c''8 bes'8 } g'8 des''8~ des''8 c''8 bes'8 g'8 | bes'4 f'8 aes'8~ aes'2 | \tuplet 3/2 { bes'8 c''8 bes'8 } g'8 des''8~ des''8 c''8 bes'8 g'8 | bes'4 f'8 aes'8~ aes'2 |
+	\tuplet 3/2 { bes'8 c''8 bes'8 } g'8 des''8~ des''8 c''8 bes'8 g'8 | des''8 c''8 bes'8 g'8 bes'8 g'4. | r8 e'8 d''8 des''8 c''8 bes'8 g'8 e'8 | bes'8 g'8 d''8 des''8 c''8 a'4. |
+	\tuplet 3/2 { bes'8 c''8 bes'8 } g'8 des''8~ des''8 c''8 bes'8 g'8 | bes'4 f'8 aes'8~ aes'2 | \tuplet 3/2 { bes'8 c''8 bes'8 } g'8 des''8~ des''8 c''8 bes'8 g'8 | bes'4 f'8 aes'8~ aes'2 |
+	\tuplet 3/2 { bes'8 c''8 bes'8 } g'8 c''8 \tuplet 3/2 { bes'8 c''8 bes'8 } e'8 c''8 | \tuplet 3/2 { bes'8 c''8 bes'8 } g'8 d''8~ d''2 | e'8 g'8 bes'8 d''8 ees'8 f'8 a'8 c''8 | bes'4 r4 r8 des''4 bes'8 |
+
+	des''4 c''4 bes'8 g'4 f'8~ | f'4 cis''8 d''8~ d''8 des''4 bes'8 | des''4 c''4 bes'8 g'4 f'8~ | f'4 cis''8 d''8~ d''8 des''4 bes'8 |
+	des''4 c''4 bes'8 g'4 f'8~ | f'4 cis''8 d''8 g'2 | r8 e'8 g'8 bes'8 d''8 c''8 bes'8 g'8 | cis''8 d''8 cis''8 d''8 c''8 des''4 bes'8 |
+	des''4 c''4 bes'8 g'4 f'8~ | f'4 cis''8 d''8~ d''8 des''4 bes'8 | des''4 c''4 bes'8 g'4 f'8~ | f'4 cis''8 d''8~ d''8 des''4 bes'8 |
+	des''4 c''4 bes'8 g'4 f'8 | cis''8 d''4 g'8~ g'2 | e'8 g'8 bes'8 d''8 ees'8 f'8 a'8 c''8 | bes'4 r8 des''8 c''8 bes'8 c''4 |
+
+	bes'2. g'4 | f'8 d'4.~ d'2 | bes'2. g'4 | f'8 d'4.~ d'2 |
+	bes'2. g'4 | f'4 r4 g'4 r4 | bes'2 g'2 | bes'2 a'4 aes'4 |
+	bes'2. g'4 | f'8 d'4.~ d'2 | bes'2. g'4 | f'8 d'4.~ d'2 |
+	bes'2. g'4 | cis'8 d'4 g'8~ g'2 | bes'2 a'2 | bes'4 r4 r8 des''4 bes'8 |
+
+	bes'4 bes'4 bes'8 bes'4 g'8 | bes'2 d''4 r4 |
+}
+{% endif %}

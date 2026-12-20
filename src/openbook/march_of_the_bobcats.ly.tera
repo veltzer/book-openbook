@@ -1,0 +1,92 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "March Of The Bobcats"
+style = "Jazz"
+composer = "Bob Haggart, Bob Crosby, Ray Bauduc"
+piece = "Dixie 2-Beat Style"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3cb62e26-2540-44e2-8b63-65b9a2f8c5c7"
+location = "Firehouse_Jazz_Band:635"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 635 (concert pitch), 1938 tune, based on "Maryland, My Maryland".
+	- form as printed: Intro (4-bar drum cadence, 3-bar drum roll-off, one bar with a held note), then A and B (16 bars each) repeated; B ends with a 2-bar ensemble figure.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the drum cadence and roll-off bars are written as rests; the accents, the printed "Back to A for Solos" and the trombone half note under the last bar (second voice, not transcribed) are not notated.
+	- check the flat or natural of the B notes in A bars 13-14 and B bars 20-21 (read from the key signature and the printed accidentals).
+	- chord changes that fall inside a bar are placed from their horizontal position over the notes.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	s1 | s1 | s1 | s1 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		f1 | s1 | s1 | s1 | \myEndLine
+		c1:7 | s1 | f1 | s2 c2:7 | \myEndLine
+		f1 | s1 | s1 | s1 | \myEndLine
+		c1:7 | s1 | f1 | s1 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		f1 | s1 | c1:7 | s1 | \myEndLine
+		c1:7 | s1 | f1 | s1 | \myEndLine
+		f1 | s1 | s1 | s1 | \myEndLine
+		c1:7 | s1 | f1 | s1 | \myEndLine
+		\endPart
+	}
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixie 2-Beat"
+	\time 4/4
+	\key f \major
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r2 c'2 |
+
+	\repeat volta 2 {
+		f'8 c'8 f'4 f'2~ | f'4. f'8 g'8 g'8 gis'8 a'8 | d''8 c''8 a'8 f'8 c'2~ | c'2 f'8 f'8 d'8 dis'8 |
+		e'2 d''4 c''8 b'8~ | b'8 bes'4 gis'8 a'8 g'8 a'8 f'8~ | f'8 f'4. r2 | d''4 c''8 gis'8 a'8 c''8 a'4 |
+		f'4 f'4 f'2~ | f'4 r4 f'8 f'8 g'8 a'8 | d''8 c''8 a'8 f'8 c'2~ | c'4 c''2 c''8 e''8~ |
+		e''2. d''8 bes'8~ | bes'8 d'8~ d'4 a'4 a'4 | f'8 g'8 f'4 f'2 | r4 c''2.~ |
+
+		c''4 a'4 d''4 a'4 | c''4 a'8 d''8~ d''8 a'4 c''8~ | c''8 a'8~ a'4 e''4 d''4 | c''4 b'8 bes'8~ bes'8 g'8~ g'4 |
+		bes'4 g'4 c''4 bes'8 cis''8 | d''8 a'8~ a'8 fis'8 g'8 f'8 g'4 | f'4 f'4 f'2 | r4 d''8 aes'8~ aes'8 f'8 d'8 c'8 |
+		f'8 c'8 f'4 f'2~ | f'4. f'8 g'8 g'8 gis'8 a'8 | d''8 c''8 a'8 f'8 c'2~ | c'2 f'8 f'8 d'8 dis'8 |
+		e'2 d''4 c''8 b'8~ | b'8 bes'4 gis'8 a'8 g'8 a'8 f'8~ | f'4 c''4 r8 c''4 r8 | c''4 r8 c''4 r8 r4 |
+	}
+}
+{% endif %}

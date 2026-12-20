@@ -1,0 +1,76 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "She's Crying For Me"
+style = "Jazz"
+composer = "Santo Pecora"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b63b606f-c2a0-4226-bd05-a8ffb3924c0a"
+location = "Firehouse_Jazz_Band:756"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 755-756 (concert pitch).
+	- form as printed: A (16 bars) - B (16 bars: ensemble 8 bars + cornet solo 8 bars). Page 2 (solo choruses written as improvisation slashes, breaks) not transcribed.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars of B with the flat-C (ces) note; 'Cb' accidentals in A bar 16 and B bars 2, 6, 8, 10, 14, 16.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:m | des2:7 c2:7 | f1:m | des2:7 c2:7 | \myEndLine
+	f1:m | des2:7 c2:7 | f1:m | des2:7 c2:7 | \myEndLine
+	g2:dim f2:m | g2:dim c2:7 | g2:dim f2:m | des2:7 c2:7 | \myEndLine
+	f1:m | des2:7 c2:7 | f2:m7 bes2:7 | ees1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	aes1 | s1 | s1 | s1 | \myEndLine
+	ees1:7 | s1 | aes1 | s1 | \myEndLine
+	aes1 | s1 | s1 | s1 | \myEndLine
+	ees1:7 | s1 | aes2 des2:7 | aes1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key f \minor
+
+	f''8 c''8 aes'8 f'8 c''8 aes'8 f'8 c'8 | aes'2 g'4 r4 | f''8 c''8 aes'8 f'8 c''8 aes'8 f'8 c'8 | aes'2 g'4 r4 |
+	f'8 g'8 aes'8 f'8 g'8 aes'8 f'8 g'8 | aes'2 g'4 r4 | f'8 g'8 aes'8 f'8 g'8 aes'4 f'8 | aes'2 g'4 r4 |
+	des''8 bes'8 des''8 bes'8 c''8 aes'8 r4 | des''8 bes'8 des''8 bes'8 c''2 | des''8 bes'8 des''8 bes'8 c''8 aes'4 f'8 | aes'2 g'4 r4 |
+	f'8 g'8 aes'8 f'8 g'8 aes'8 f'8 g'8 | aes'2 g'4 r4 | bes'8 aes'8 e'8 f'8 bes'8 bes'4 bes'8~ | bes'4 ces''8 ces''8~ces''8 bes'8 aes'8 f'8 |
+
+	aes'1~ | aes'4 ces''4~ces''8 bes'8 aes'8 f'8 | aes'1~ | aes'4 ges'4~ges'8 f'8 ees'8 c'8 |
+	ees'1~ | ees'4 ces''4~ces''8 bes'8 aes'8 g'8 | aes'1~ | aes'4 ces''4~ces''8 bes'8 aes'8 f'8 |
+	aes'1~ | aes'4 ces''4~ces''8 bes'8 aes'8 f'8 | aes'1~ | aes'4 ges'4~ges'8 f'8 ees'8 c'8 |
+	ees'1~ | ees'4 ces''4~ces''8 bes'8 aes'8 g'8 | aes'2 f'2 | aes'4 ees''8 ces''8~ces''8 bes'8 aes'8 f'8 |
+}
+{% endif %}

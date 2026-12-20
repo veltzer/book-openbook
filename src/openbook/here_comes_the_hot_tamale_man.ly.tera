@@ -1,0 +1,94 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Here Comes the Hot Tamale Man"
+style = "Jazz"
+composer = "Rose, Harrison"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1d0e9d98-30a0-4117-a802-38f5870df8a8"
+location = "Firehouse_Jazz_Band:596"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 596 (title page: verse) and 597 (Hot Tamale Man - P.2: chorus), copyright credit printed as Rose & Harrison 1926 (page marked Concert Pitch).
+	- form as printed: verse A (16 bars), then the 32-bar chorus B (16 bars) and C (16 bars) repeated.
+	- the two printed lyric versions (original and politically correct) are not transcribed; the boxed performance notes (Cornet Break - 2 Bars, Splash!), accents, tenutos and slurs are not notated.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms; the credit gives only the surnames Rose and Harrison.
+	- check the slash chords in the last verse line (Bb/F, D7/F-sharp, F7/A) and the A-natural in the D7 bars of the chorus.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2:m aes2:7 | c2:m aes2:7 | c1:m | c1:7 | \myEndLine
+	f1:7 | f1:7 | bes1:7 | ees2 bes2:7 | \myEndLine
+	c2:m aes2:7 | c2:m aes2:7 | c1:m | c1:7 | \myEndLine
+	bes2/f d2:7/fis | g2:m aes2:dim | f2:7/a f2:7 | bes1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		ees1 | d1:7 | g1:7 | c1:7 | \myEndLine
+		f1:7 | bes1:7 | ees1 | bes1:7 | \myEndLine
+		ees1 | d1:7 | g1:7 | c1:7 | \myEndLine
+		f1:7 | bes1:7 | ees1 | ees1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	ees1:7 | ees1:7 | aes1 | aes1 | \myEndLine
+	f1:7 | f1:7 | bes1:7 | bes1:7 | \myEndLine
+	ees1 | d1:7 | g1:7 | c1:7 | \myEndLine
+	f1:7 | bes1:7 | ees2 aes2:7 | ees2 bes2:7 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key c \minor
+
+	ees''4 ees''8 c''8~ c''4. bes'8 | ees''4 ees''8 c''8~ c''4. bes'8 | ees''4 c''4 bes'4 aes'4 | g'2. g'4 |
+	c''4 c''4 g'4 f'4 | c''4 c''2 g'4 | bes'8 bes'8 aes'4 g'4 f'4 | ees'2 bes'8 c''8 d''4 |
+	ees''4 ees''8 c''8~ c''4. bes'8 | ees''4 ees''8 c''8~ c''4. bes'8 | ees''4 c''4 bes'4 aes'4 | g'2. g'4 |
+	d''8 d''4 d''8 d''4 r4 | d''8 d''4 d''8 d''4 r4 | ees''4 ees''8 ees''8 d''4 c''4 | bes'2. r4 |
+
+	\repeat volta 2 {
+		r4 ees''4 ees''4 f''4 | d''4 d''4 d''8 a'4. | r4 d''4 d''4 ees''4 | c''4 c''4 c''8 g'4. |
+		r8 ees''4. c''4 g'4 | bes'4 c''4 ges'8 f'4. | ees'2. r4 | r4 c''8 c''4 c''8 bes'4 |
+		r4 ees''4 ees''4 f''4 | d''4 d''4 d''8 a'4. | r4 d''4 d''4 ees''4 | c''4 c''4 c''8 g'4. |
+		r8 ees''4. c''4 g'4 | bes'4 c''4 ges'8 f'4. | ees'4 r4 r2 | r1 |
+
+		ees'4 g'4 bes'4 c''4 | des''4 c''4 bes'4 g'8 g'8 | aes'8 r8 r8 aes'8 r2 | aes'8 r8 r8 aes'8 r2 |
+		f'4 a'4 c''4 d''4 | ees''4 d''4 c''4 a'4 | bes'8 r8 r8 bes'8 r2 | bes'8 r8 r8 bes'8 r2 |
+		ees''4 ees''4 ees''4 f''4 | d''4 d''4 d''8 a'4. | d''4 d''4 d''4 ees''4 | c''4 c''4 c''8 g'4. |
+		r8 ees''4. c''4 g'4 | bes'4 c''4 ges'8 f'4. | ees'1~ | ees'2. r4 |
+	}
+}
+{% endif %}

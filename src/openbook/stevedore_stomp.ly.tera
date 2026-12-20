@@ -1,0 +1,139 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Stevedore Stomp"
+style = "Jazz"
+composer = "Duke Ellington"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c6c08cd6-f483-4556-b826-2580f8c944cf"
+location = "Firehouse_Jazz_Band:762"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 762 (title page, index tune number 522: Intro, A and B) and PDF page 761 ("P.2": C, D, the bass solo and E; it precedes the title page in the PDF). Marked Concert Pitch.
+	- form as printed: Intro (9 bars); then A (16 bars), B (14 bars, with the 2-bar break) and C (8 bars) repeated ("Back to A for Solos"); then "Play D after last Solo": D (8 bars, repeated); the Bass Solo (ad lib, band plays the written hits, 8 bars, written here as the Instr part); finally E (12 bars, "Ensemble"). B ends with "Segue:" into C on the next page.
+	- the printed credits: "Duke Ellington - 1929; Rec: Ellington Orch. (Barney Bigard, etc.) 1929, Chris Barber Jazz Band 1961, etc."
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- the page notes bass and guitar play in four through the intro, and drums accent the rhythms in bars 1 and 5: not transcribed. The Break (2 bars) in B is written out as melody.
+	- least certain bars: B bar 1 (the A flat on beat 4), B break bar 4 (the flat note on beat 2: written as C flat) and the tuplet pitches in the break bar 3.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	ees1 | ees1 | ees1 | ees1 | \myEndLine
+	ees1 | ees1 | ees1 | bes1:aug | \myEndLine
+	bes1:aug |
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		ees1 | ees1:7 | aes1:9 | aes1:9 | \myEndLine
+		ees2 c2:m7 | f2:m7 bes2:7 | ees1 | bes1:7 | \myEndLine
+		ees1 | ees1:7 | aes1:9 | aes1:9 | \myEndLine
+		ees2 c2:m7 | f2:m7 bes2:7 | ees2 aes2:7 | ees1 | \myEndLine
+		\endPart
+
+		\myMark "B"
+		\startPart
+		g1:7 | g1:7 | c1:m7 | c1:m7 | \myEndLine
+		f1:7 | f1:7 | bes1:7 | bes1:7 | \myEndLine
+		ees1 | ees1:7 | aes1:9 | aes1:9 | \myEndLine
+		ees2 c2:m7 | f2:m7 bes2:7 | \myEndLine
+		\endPart
+
+		\myMark "C"
+		\startPart
+		ees1 | ees1 | ees1 | ees1 | \myEndLine
+		ees1 | ees1 | ees1 | bes1:aug | \myEndLine
+		\endPart
+	}
+
+	\repeat volta 2 {
+
+		\myMark "D"
+		\startPart
+		ees1 | ees1 | ees1 | ees1 | \myEndLine
+		ees1 | f2:7 bes2:7 | ees1 | ees1 | \myEndLine
+		\endPart
+	}
+
+	\myMark "Instr"
+	\startPart
+	g1:7 | g1:7 | c1:m7 | c1:m7 | \myEndLine
+	f1:7 | f1:7 | bes1:7 | bes1:7 | \myEndLine
+	\endPart
+
+	\myMark "E"
+	\startPart
+	ees1 | ees1 | ees1 | ees1 | \myEndLine
+	ees1 | f2:7 bes2:7 | ees1 | ees1 | \myEndLine
+	f2:7 bes2:7 | ees1 | f2:7 bes2:7 | ees1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 140
+	\time 4/4
+	\key ees \major
+
+	ees''4 r4 ees'4 r8 ees'8 | ges'4 f'8 ees'8~ ees'4 r4 | r8 f'4 ees'8 f'8 f'8 ees'4 | ges'4 f'8 ees'8~ ees'4 r4 |
+	ees''4 r4 ees'4 r8 ees'8 | ges'4 f'8 ees'8~ ees'4 r4 | r8 f'4 ees'8 f'8 f'8 ees'4 | bes'1~ |
+	bes'1 |
+
+	\repeat volta 2 {
+
+		r4 bes'4 bes'4. g'8 | bes'8 g'4 bes'8~ bes'2 | r4 bes'4 bes'4. aes'8 | bes'8 aes'4 ees'8~ ees'2 |
+		r4 g'4 g'4. ees'8 | g'8 ees'4 g'8~ g'4 g'4 | ees'1 | bes'8 b'8 c''8 bes'8 g'8 g'8 f'4 |
+		r4 bes'4 bes'4. g'8 | bes'8 g'4 bes'8~ bes'2 | r4 bes'4 bes'4. aes'8 | bes'8 aes'4 ees'8~ ees'2 |
+		r4 g'4 g'4. ees'8 | g'8 ees'4 g'8~ g'4 g'4 | ees'1~ | ees'4 ees'8 ees'8 f'8 f'8 fis'4 |
+
+		g'8 g'4 g'8 aes'4 g'4 | d''4 g'2 fis'8 g'8 | d''8 d''8 c''4 b'8 c''4 g'8~ | g'2. r4 |
+		f'8 f'4 f'8 g'4 f'4 | c''4 f'2. | \tuplet 3/2 { d''8 ees''8 e''8 } f''8 ees''8 d''8 c''8 aes'8 f'8 | c''8 ces''4 bes'8~ bes'2 |
+		r4 bes'4 bes'4. g'8 | bes'8 g'4 bes'8~ bes'2 | r4 bes'4 bes'4. aes'8 | bes'8 aes'4 ees'8~ ees'2 |
+		r4 g'4 g'4. ees'8 | g'8 ees'4 g'8~ g'4 g'4 |
+
+		ees''4 r4 ees'4 r8 ees'8 | ges'4 f'8 ees'8~ ees'4 r4 | r8 f'4 ees'8 f'8 f'8 ees'4 | ges'4 f'8 ees'8~ ees'4 r4 |
+		ees''4 r4 ees'4 r8 ees'8 | ges'4 f'8 ees'8~ ees'4 r4 | r8 f'4 ees'8 f'8 f'8 ees'4 | bes'1 |
+	}
+
+	\repeat volta 2 {
+
+		r4 ees''2 ees'4 | ges'4 f'8 ees'8~ ees'4 r4 | r4 ees''2 ees'4 | ges'4 f'8 ees'8~ ees'4 r4 |
+		r4 ees''2 ees'4 | g'4 aes'4 a'8 bes'4 ees'8~ | ees'1 | ees'2. r4 |
+	}
+
+	b'4 r4 r2 | b'4 r4 r2 | c''4 r4 r2 | r1 |
+	c''4 r4 r2 | c''4 r4 r2 | bes'4 r4 r2 | r1 |
+
+	r4 ees''2 ees'4 | ges'4 f'8 ees'8~ ees'4 r4 | r4 ees''2 ees'4 | ges'4 f'8 ees'8~ ees'4 r4 |
+	r4 ees''2 ees'4 | g'4 aes'4 a'8 bes'4 ees'8~ | ees'1 | ees'2. r4 |
+	g'4 aes'4 a'8 bes'4 ees'8~ | ees'1 | g'4 aes'4 a'8 bes'4. | ees''4 r8 ees''8 r2 |
+}
+{% endif %}

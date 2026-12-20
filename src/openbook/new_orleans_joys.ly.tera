@@ -1,0 +1,120 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "New Orleans Joys"
+style = "Jazz"
+composer = "Jelly Roll Morton"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8939476b-6e75-4871-9ec3-5c746184b247"
+location = "Firehouse_Jazz_Band:533"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 533 (title page) and 532 ("P.2", placed before the title page in the PDF), concert pitch.
+	- form as printed: unison intro (5 bars after a 3-eighth pickup), A (12 bars, repeated), B (12 bars, repeated; ensemble sustains the first 4 bars while the soloist plays), C out chorus (12 bars, repeated), unison tag (4 bars).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- B bars 1-4 are written with two voices (sustained ensemble chord notes above, the soloist line below); only the top voice is transcribed here, so the soloist line of those four bars is missing. B bar 5 starts with two stacked notes and the top one is kept.
+	- B bar 6 (second d'' read as D-flat by the accidental rule, no accidental is printed) and the chord positions in A bar 11 and C bar 12 are placed from their horizontal position.
+	- the "Ensemble plays 4 bars sustained..." and "After last solo - On to C" instructions and the articulation marks in the tag are not notated.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4. s4. |
+
+	\myMark "Intro"
+	\startPart
+	s1 | s1 | s1 | s1 | \myEndLine
+	bes2 f2:7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+		\myMark "A"
+		\startPart
+		bes1 | s1 | s1 | bes1:7 | \myEndLine
+		ees1 | s1 | bes1 | s1 | \myEndLine
+		f1:7 | s1 | bes2. f4:7 | bes1 | \myEndLine
+		\endPart
+	}
+
+	\repeat volta 2 {
+
+		\myMark "B"
+		\startPart
+		bes1:7 | s1 | s1 | ees2. bes4:7 | \myEndLine
+		ees1 | s1 | bes1 | s1 | \myEndLine
+		f1:7 | s1 | bes2 ees2:7 | bes2 f2:7 | \myEndLine
+		\endPart
+	}
+
+	\repeat volta 2 {
+
+		\myMark "C"
+		\startPart
+		bes2 bes2:7 | ees1 | bes1 | bes1:7 | \myEndLine
+		ees1 | s1 | bes1 | s1 | \myEndLine
+		f1:7 | s1 | bes2 ees2:7 | bes2 s8 f4.:7 | \myEndLine
+		\endPart
+	}
+
+	\myMark "End"
+	\startPart
+	s1 | s1 | s1 | bes1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key bes \major
+
+	\partial 4. f'8 g'8 a'8 |
+
+	bes'4 f'8 d'8~ d'8 d'8 ees'8 f'8 | g'4 ees'8 c'8~ c'2 | f'8 a'4 g'8 f'8 ees'8 d'8 c'8 | bes2. r4 |
+	r4 f''8 f'8~ f'8 f'8 g'4 |
+
+	\repeat volta 2 {
+		r8 f'8 g'8 cis'8 d'8 f'8 g'4 | r8 f'8 g'8 cis'8 d'8 f'8 g'4 | r8 f'8 g'8 cis'8 d'8 f'8 g'8 f'8 | c''4. f'8 g'8 fis'8 g'8 f'8 |
+		r8 bes'8 c''8 fis'8 g'8 bes'8 c''4 | r8 bes'8 c''8 bes'8 des''8 c''8 bes'4 | r8 f'8 g'8 cis'8 d'8 f'8 g'4 | f'8 g'8 f'8 g'8 f'8 d'8 f'8 g'8 |
+		r8 a'8 c''8 a'8 c''8 a'8 g'8 f'8 | r8 aes'4 g'8 f'8 g'8 f'8 g'8 | bes'4. g'8 f'8 g'8 ees'8 f'8 | d'4 f'8 f'8~ f'8 f'8 g'4 |
+	}
+
+	\repeat volta 2 {
+		aes''1 | aes''1 | aes''1 | g''2. aes''4 |
+		g''4 des''4 c''8 fis'8 g'4 | r8 bes'8 des''8 c''8 bes'8 des''8 c''8 bes'8 | d''8 f''8 bes'8 d''8 f'4. bes'8 | d''8 a'8 c''8 bes'8 cis'8 d'8 a'8 g'8 |
+		f'4 e'8 ees'8~ ees'4 f''8 e''8 | ees''8 c''8 gis'8 a'8 d''8 f'8 c''4 | bes'2 f''8 g''8 f''8 g''8 | d''4 f''8 f'8~ f'8 f'8 g'4 |
+	}
+
+	\repeat volta 2 {
+		d''8 cis''8 d''4 f'2 | g'4 bes'4 f''4 ees''4 | d''8 cis''8 d''4 f'2 | r8 d''8 cis''8 d''8 f'4 g'4 |
+		c''8 bes'8 c''8 bes'8~ bes'2 | c''8 bes'4 c''8 des''8 c''8 bes'4 | g'8 fis'8 g'8 f'8~ f'2 | r8 f'8 g'8 f'8 bes'8 bes'4 g'8 |
+		a'4 g'8 f'8 g'8 f'4. | r8 f'8 g'8 f'8 d''8 des''8 c''4 | bes'4. g'8 bes'4 bes'8 bes'8~ | bes'2 r8 f'8 g'8 a'8 |
+	}
+
+	bes'4 f'8 d'8~ d'8 d'8 ees'8 f'8 | g'4 ees'8 c'8~ c'2 | f'8 a'4 g'8 f'8 ees'8 d'8 c'8 | bes4 f'4 bes'4 r4 |
+}
+{% endif %}

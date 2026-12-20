@@ -1,0 +1,129 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Yes I'm In The Barrel"
+style = "Jazz"
+composer = "Louis Armstrong"
+piece = "Medium Blues Tempo"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "eb59244b-268e-47d6-a661-26ac2e39292f"
+location = "Firehouse_Jazz_Band:630"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 630 (title page: intro, A, B and the first half of C) and 629 (P.2: second half of C, D and E), credited Louis Armstrong 1925 (page marked Concert Pitch, Medium Blues Tempo).
+	- form as printed: 2-bar rhythm vamp intro, A (16 bars of muted cornet solo, written as rests, with a 1-bar pickup into B), B (20 bars), C (16 bars), D (12-bar solo chorus on slashes, repeated, the last bar is the pickup to E), E (20 bars, "After Last Solo", same melody as B with the two printed breaks).
+	- the solo and vamp slash bars and the block-chord bar at the start of the A rows are written as rests; the printed accents, slurs and the break boxes are not notated.
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the F5 versus F4 quarter at the end of the first bar of B and E (B read as F5 in bars 1 and 9, E read as F4), the chord positions inside bars, and the accidentals in C bar 6 and 7.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	d4:m a4:7 d2:m | d4:m a4:7 d2:m | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	d1:m | d1:m | d1:m | d1:m | \myEndLine
+	d1:m | d1:m | d1:m | d1:m | \myEndLine
+	d1:m | d1:m | d1:m | d1:m | \myEndLine
+	d1:m | d1:m | d1:m | c1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1 | f1 | d1:m | d1:m | \myEndLine
+	c1:7 | c1:7 | f1 | f1 | \myEndLine
+	f1 | f1 | f1:7 | bes1 | \myEndLine
+	f1:7 | f1:7 | bes1 | bes1:7 | \myEndLine
+	f1 | f1 | bes4 bes4:m f2 | g4:7 c4:7 f2 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d1:m | d1:m | d2:m a2:7 | d1:m | \myEndLine
+	f1 | a1:m | a2:m e2:7 | a2:m a2:7 | \myEndLine
+	d1:m | d1:m | d2:m a2:7 | d1:m | \myEndLine
+	bes2 f2 | c2:7 f2 | g2:7 c2:dim | c1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		f1 | bes1:7 | f1 | f1:7 | \myEndLine
+		bes1 | bes1:m | f1 | f1 | \myEndLine
+		c1:7 | c1:7 | f2 f4:dim c4:7 | f4 c2.:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "E"
+	\startPart
+	f1 | f1 | d1:m | d1:m | \myEndLine
+	c1:7 | c1:7 | f1 | f1 | \myEndLine
+	f1 | f1 | f1:7 | bes1 | \myEndLine
+	f1:7 | f1:7 | bes1 | bes1:7 | \myEndLine
+	f1 | f1 | bes4 bes4:m f2 | g4:7 c4:7 f2 | \myEndLine
+	\endPart
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Blues" 4 = 100
+	\time 4/4
+	\key f \major
+
+	d'4 cis'4 d'4 r4 | d'4 cis'4 d'4 r4 |
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r4 c''8 c''4 c''8 d''4 |
+
+	gis'8 a'8 d''8 c''8 f''4 r8 g'8 | a'8 a'8 gis'4 a'8 c''8 r8 e'8 | f'8 a'8 f'8 e'8 d'4 r8 e'8 | f'8 f'8 e'4 f'8 a'4. |
+	r4 c''8 c''8~ c''8 c''4 g'8 | c''4 c''8 c''8~ c''8 c''8 d''8 e''8 | f''8 ees''4. c''8 aes'4 f'8 | c''4 aes'4 f'4. c''8 |
+	gis'8 a'8 d''8 c''8 f''4 r8 g'8 | a'8 a'8 gis'4 a'8 c''4. | c''4 \tuplet 3/2 { cis''8 d''8 cis''8 } d''8 c''8 a'8 f'8 | bes'4 c''8 d''8 r4 \tuplet 3/2 { c''8 d''8 e''8 } |
+	f''8 ees''4. c''8 a'8 f'8 ees'8 | d''4 aes'4 f'8 ees'4. | r4 gis'8 a'8 g'8 f'8 d'8 c''8~ | c''8 c''8 bes'8 aes'8 f'4 c''4 |
+	gis'8 a'8 d''8 c''8 f'4. g'8 | a'8 a'8 gis'4 a'8 c''4. | d''8 d''8 des''4 c''4 a'8 f'8 | gis'8 a'8 c'8 d'8 f'4 d'8 e'8 |
+
+	f'8 f'4 a'8 r4 a'8 a'8 | d''8 d''4 a'8 r4 d''8 bes'8 | a'8 f'8 d'8 a8 f'4 e'8 d'8~ | d'2. f'8 g'8 |
+	a'8 a'4 c''8~ c''4 c''8 d''8 | c''8 c''8 a'4 e'8 e''8 f''8 ees''8 | e''8 c''8 a'8 e'8 c''4 b'4 | a'2 r8 a'8 aes'8 g'8 |
+	f'8 f'4 a'8 r4 a'8 a'8 | d''8 d''4 a'8 r4 cis''8 d''8 | a'8 f'8 d'8 a8 f'4 e'8 d'8~ | d'2 r8 a'8 bes'8 a'8 |
+	d''4 d''8 c''8~ c''8 f''8~ f''8 c''8 | bes'4 bes'8 a'8~ a'4 c''8 a'8 | c''8 a'8 c''8 a'8 c''8 c''4 c''8~ | c''2. r4 |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r4 c''8 c''4 c''8 d''4 |
+	}
+
+	gis'8 a'8 d''8 c''8 f'4 r8 g'8 | a'8 a'8 gis'4 a'8 c''8 r8 e'8 | f'8 a'8 f'8 e'8 d'4 r8 e'8 | f'8 f'8 e'4 f'8 a'4. |
+	r4 c''8 c''8~ c''8 c''4 g'8 | c''4 c''8 c''8~ c''8 c''8 d''8 e''8 | f''8 ees''4. c''8 aes'4 f'8 | c''4 aes'4 f'4. c''8 |
+	gis'8 a'8 d''8 c''8 f'4 r8 g'8 | a'8 a'8 gis'4 a'8 c''4. | c''4 \tuplet 3/2 { cis''8 d''8 cis''8 } d''8 c''8 a'8 f'8 | bes'4 c''8 d''8 r4 \tuplet 3/2 { c''8 d''8 e''8 } |
+	f''8 ees''4. c''8 a'8 f'8 ees'8 | d''4 aes'4 f'8 ees'4. | r4 gis'8 a'8 g'8 f'8 d'8 c''8~ | c''8 c''8 bes'8 aes'8 f'4 c''4 |
+	gis'8 a'8 d''8 c''8 f'4. g'8 | a'8 a'8 gis'4 a'8 c''4. | d''8 d''8 des''4 c''4 a'8 f'8 | gis'8 a'8 c'8 d'8 f'4 f''4 |
+}
+{% endif %}

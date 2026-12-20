@@ -1,0 +1,100 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Yerba Buena Blues"
+style = "Jazz"
+composer = "Sanford Newbauer"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "858f838c-8965-4c9e-ae54-fdaac35383c5"
+location = "Firehouse_Jazz_Band:480"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 480 (page marked Concert Pitch).
+	- form as printed: A (12 bars), then B: the 4-bar ensemble interlude plus the 12-bar solo chorus, repeated (ensemble plays the interlude every time, solos begin after it, last time play as written, back to B).
+	- tempo is an editorial suggestion (no tempo mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the exact pitches of A bar 10 (Ab/F/C/D/Ab/G run) and of the tied half notes in A bar 8 and B bars 7 and 12.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f2 f2:7 | bes2 bes2:m | des1:7 | c1:7 | \myEndLine
+	f2 f2:7 | bes2 bes2:m | f1 | f1 | \myEndLine
+	c1:7 | des2:7 c2:7 | f2 bes2:7 | f2 c2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f2 f2:7 | bes2 bes2:m | des1:7 | c1:7 | \myEndLine
+		f2 f2:7 | bes1 | f1 | f1:7 | \myEndLine
+		bes1 | bes1:m | f1 | f1 | \myEndLine
+		c1:7 | bes1:7 | f4 f4:7 bes4 bes4:m | f1 | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key f \major
+
+	c''4 c''8 d''8 c''8 a'4. |
+	f''4 f''8 d''8 bes'8 f'4. |
+	r8 f'8 aes'8 f'8 aes'8 bes'4 c''8~ |
+	c''2. \tuplet 3/2 { c''8 d''8 c''8 } |
+	a'4. f'8 a'8 c''4. |
+	d''4. bes'8 f''8 f''4 d''8 |
+	d''2 r8 f'8 d''8 d''8 |
+	c''2~ c''8 c''8 d''8 c''8 |
+	e''4 c''4 bes'8 c''4. |
+	r8 aes'8 aes'8 f'8 c''8 d''8 aes'8 g'8 |
+	f'2 f'2 |
+	f'4 d'8 des'8 c'2 |
+
+	\repeat volta 2 {
+		c''4 c''8 d''8 c''8 a'4. |
+		f''4 f''8 d''8 bes'8 f'4. |
+		r8 f'8 aes'8 f'8 aes'8 bes'4 c''8~ |
+		c''2. r4 |
+		r8 a'8 d''8 f'8 a'8 d''4. |
+		r8 d''8 f''8 bes'8 d''8 f''4 d''8 |
+		d''2~ d''8 f'8 d''8 d''8 |
+		d''2 r8 f'8 g'8 f'8 |
+		g'4 g'8 f'8 d''8 d''4 f'8 |
+		g'4 f'8 des''8~ des''2 |
+		a'8 bes'8 b'8 c''8 a'8 c''4. |
+		a'8 bes'8 b'8 c''8 a'4 c''8 d''8 |
+		e''4 d''8 c''8 d''8 c''4. |
+		bes'8 a'8 bes'8 b'8 d''8 d''8 aes'8 g'8 |
+		f'2 f'2 |
+		f'2. r4 |
+	}
+}
+{% endif %}

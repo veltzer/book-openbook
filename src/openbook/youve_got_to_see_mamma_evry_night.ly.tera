@@ -1,0 +1,70 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "You've Got To See Mamma Ev'ry Night"
+style = "Jazz"
+composer = "Billy Rose, Con Conrad"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2908d993-eaa6-482b-a237-f8587a1c116a"
+location = "Firehouse_Jazz_Band:542"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 542 (page marked Concert Pitch; printed title "You've Got To See Mamma Ev'ry Night (Or You Can't See Mamma At All)", credit Billy Rose & Con Conrad 1923).
+	- form as printed: a 3-eighth pickup, then one 16-bar chorus (four lines of 4 bars) with a repeat; the pickup is also written into the last bar.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the chord positions inside bars 2, 6, 14 (C, Bb7, A7) and the pitches of the bar 12 eighths (read as Eb, D, C, C, G, A, G).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4. g4.:aug |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c2 g2:aug | c4 bes4:7 a2:7 | d2:7 g2:7 | c2 g2:aug | \myEndLine
+		c2 g2:aug | c4 bes4:7 a2:7 | g2 d2:7 | g2 g2:7 | \myEndLine
+		c1:7 | c1:7 | f1:7 | fis1:dim | \myEndLine
+		c2 g2:aug | c4 bes4:7 a2:7 | d2:7 g2:7 | c2 g2:aug | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key c \major
+
+	\partial 4. g'8 a'8 g'8 |
+	\repeat volta 2 {
+		c''2 a'8 g'4. | c''8 c''4 a'8~ a'4 e'8 dis'8 | e'4 e'4 g'8 e'8 d'8 c'8~ | c'2 r8 g'8 a'8 g'8 |
+		c''2 a'8 g'4. | c''8 c''4 a'8~ a'4 g'8 a'8 | b'4 b'4 d''8 b'8 a'8 g'8~ | g'2. r4 |
+		c''4 d''4 c''4 d''4 | c''8 d''4 c''8~ c''2 | c''4 d''4 c''4 d''4 | ees''8 d''4 c''8~ c''8 g'8 a'8 g'8 |
+		c''2 a'8 g'4. | c''8 c''4 a'8~ a'4 e'8 dis'8 | e'4 e'4 g'8 e'8 d'8 c'8~ | c'2 r8 g'8 a'8 g'8 |
+	}
+}
+{% endif %}

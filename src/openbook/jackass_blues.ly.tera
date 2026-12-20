@@ -1,0 +1,80 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Jackass Blues"
+style = "Jazz"
+composer = "Art Kassel, Mel Stitzel"
+piece = "Fast Stomp"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "17e7136c-7c60-4aec-b3e3-02e2fd9f33b3"
+location = "Firehouse_Jazz_Band:715"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 715 (a single page), credited Art Kassel and Mel Stitzel 1926 (page marked Concert Pitch, "Fast Stomp").
+	- form as printed: A (12 bars, repeated) and B (12 bars, "Repeat B as written then solos at B").
+	- tempo number is an editorial practice suggestion; the printed marking is only "Fast Stomp".
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the chord positions inside bars and the chromatic eighth-note runs in B (accidentals read as printed).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1 | f2 c2:7 | f1 | f1:7 | \myEndLine
+		bes1:7 | bes1:7 | f1 | f1 | \myEndLine
+		c1:7 | c1:7 | f4 f4:7 f4:dim bes4:m | f2 c2:7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f1 | f1 | f1 | f1:7 | \myEndLine
+		bes1:7 | bes1:7 | bes1:7 | f1 | \myEndLine
+		c1:7 | c1:7 | f4 f4:7 f4:dim bes4:m | f2 c2:7 | \myEndLine
+	}
+	\endPart
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast Stomp" 4 = 180
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+		c''8 c''4 c''8~ c''2 | r8 f'8 g'8 f'8 aes'8 g'4 f'8~ | f'1~ | f'2. r8 a'8 |
+		c''8 c''4 c''8~ c''2 | r8 f'8 g'8 f'8 aes'8 g'4 f'8~ | f'1~ | f'2. gis'8 a'8 |
+		c''8 c''4 c''8~ c''2 | r8 f'8 g'8 f'8 aes'8 g'4 f'8~ | f'1 | f'2. r4 |
+	}
+
+	\repeat volta 2 {
+		f'8 g'8 gis'8 a'8 c'8 d'8 e'8 f'8 | a8 bes8 b8 c'8~ c'2 | r8 c'8 d'8 c'8 f'8 e'4 ees'8~ | ees'1 |
+		d'8 ees'8 e'8 f'8 bes8 c'8 cis'8 d'8 | f'8 g'4 aes'8~ aes'2 | r4 aes'8 a'8~ a'8 g'8 f'8 d'8 | f'2~ f'8 gis'8 a'8 bes'8 |
+		c''8 c''4 c''8~ c''4 gis'8 a'8 | c''8 c''4. aes'4 g'4 | f'1 | f'4 r4 r2 |
+	}
+}
+{% endif %}

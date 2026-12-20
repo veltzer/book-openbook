@@ -1,0 +1,109 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Washboard Blues"
+style = "Jazz"
+composer = "Hoagy Carmichael, Fred Callahan, Irving Mills"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2b37dd9f-300f-4729-bdf4-57599a49ad15"
+location = "Firehouse_Jazz_Band:697"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book pages: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF pages 697 (title page: intro, chorus A repeated for solos, and "After Solos" B) and 696 (P.2: C and D), credited Hoagy Carmichael, Fred Callahan, Irving Mills 1925 (page marked Concert Pitch).
+	- form as printed: intro (8 bars), chorus A (17 bars, repeated for solos), B (4 bars, "After Solos"), then on P.2 the chorus C (12 bars) and chorus D (19 bars, the melody of A with a tag of repeated closing bars).
+	- the sectional letters inside the book run A, B on the title page and C, D on P.2; the printed slurs and the courtesy accidentals are not reproduced; tempo is an editorial practice suggestion (no marking is printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the chord positions inside bars (the changes under the eighth-note pairs, especially in C), the accidentals in the B7 and F sharp 7 bars (read as A sharp and B natural), and whether B and C really follow each other as laid out.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	ees4 bes4:7 ees4 bes4:7 | ees1:7 | aes2 aes2/c | b1:7 | \myEndLine
+	ees2 bes2:7 | ees2 bes2:7 | ees2 bes2:7 | ees4 aes4:7 ees2 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees2. des4 | c2:7 f4:m7 bes4:7 | ees2 aes4 aes4:m | ees2 bes2:7 | \myEndLine
+		ees2. des4 | c2:7 f4:m7 bes4:7 | ees2 aes4 aes4:m | ees2 ees2:7 | \myEndLine
+		aes2 ees2:7 | aes1 | ees2:7 b4:7 fis4:7 | b2 fis4:7 b4:7 | \myEndLine
+		bes1:7 | ees2. des4 | c2:7 f4:m7 bes4:7 | ees2 aes4 aes4:m | ees1 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ees8:7 d8:7 des8:7 c8:7 b2:7 | ees1 | ees8:7 d8:7 des8:7 c8:7 b2:7 | ees1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	ees2 aes4:m bes4:7 | ees2 aes4:m bes4:7 | ees2 aes4:m bes4:7 | ees2 e2:dim | \myEndLine
+	aes2. ees4 | f2:m7 bes2:7 | ees2 g2:m7 | c2:7 c2:7.5- | \myEndLine
+	f1:7 | bes1:7 | ees4 f4:m7 bes2:7 | ees2 bes2:aug | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	ees2. des4 | c2:7 f4:m7 bes4:7 | ees2 aes4 aes4:m | ees2 bes2:7 | \myEndLine
+	ees2. des4 | c2:7 f4:m7 bes4:7 | ees2 aes4 aes4:m | ees2 ees2:7 | \myEndLine
+	aes2 ees2:7 | aes1 | ees2:7 b4:7 fis4:7 | b2 fis4:7 b4:7 | \myEndLine
+	bes1:7 | ees2. des4 | c2:7 f4:m7 bes4:7 | ees2 aes2:7 | \myEndLine
+	ees2 aes2:7 | ees2 aes2:7 | ees2 aes4:7 ees4 | \myEndLine
+	\endPart
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland" 4 = 120
+	\time 4/4
+	\key ees \major
+
+	ees'4 f'4 g'4 aes'4 | bes'8 c''8 bes'8 c''8 bes'2 | ees'4 f'4 g'4 aes'4 | a'4 ees'8 ees''8~ ees''2 |
+	g''8 ees''8 bes'8 g'8 f''8 d''8 bes'8 aes'8 | ees''8 bes'8 g'8 ees'8 d''8 bes'8 aes'8 f'8 | bes'8 g'8 ees'8 bes8 aes'8 f'8 d'8 bes8 | ees'8 ees'4 ees'8~ ees'4 r4 |
+
+	\repeat volta 2 {
+		ees''8 ees''4 bes'8 c''8 ees'8 f'4 | e'8 g'4 c''8 bes'8 bes8 c'4 | ees'2 ees'8 ees'4 ees'8~ | ees'4. ees'8 c'8 bes4. |
+		ees''8 ees''4 bes'8 c''8 ees'8 f'4 | e'8 g'4 c''8 bes'8 bes8 c'4 | ees'4 ees'8 c'8 ees'8 ees'4 ees'8~ | ees'4 r4 r2 |
+		r4 aes'4 g'4 ees'4 | aes'4 g'4 ees'4 aes'4 | g'4 ees'4 b'4 ais'4 | fis'4 b'4 ais'8 ais'8 fis'4 |
+		aes'1 | ees''8 ees''4 bes'8 c''8 ees'8 f'4 | e'8 g'4 c''8 bes'8 bes8 c'4 | ees'2 ees'8 ees'4 ees'8~ | ees'2. r4 |
+	}
+
+	bes'8 a'8 aes'8 g'8 fis'4 f'4 | g'1 | bes'8 a'8 aes'8 g'8 fis'4 b'4 | bes'1 |
+
+	g'4 r8 aes'8~ aes'8 aes'4. | g'4 r8 aes'8~ aes'8 aes'4. | g'4 r8 aes'8~ aes'8 aes'4. | g'4 r8 bes'8~ bes'8 g'4. |
+	ees'4 r8 ees'8~ ees'8 ees'4. | ees'4 r8 ees'8~ ees'8 ees'4. | ees'4 r8 g'8~ g'8 g'4. | bes'1 |
+	ees''8 f''8 ees''2. | c''4 b'4 bes'8 g'4. | ees'4 r8 ees'8~ ees'8 ees'4. | ees'4. bes'8 c''8 bes'8 c''4 |
+
+	ees''8 ees''4 bes'8 c''8 ees'8 f'4 | e'8 g'4 c''8 bes'8 bes8 c'4 | ees'2 ees'8 ees'4 ees'8~ | ees'4. ees'8 c'8 bes4. |
+	ees''8 ees''4 bes'8 c''8 ees'8 f'4 | e'8 g'4 c''8 bes'8 bes8 c'4 | ees'4 ees'8 c'8 ees'8 ees'4 ees'8~ | ees'4 r4 r2 |
+	r4 aes'4 g'4 ees'4 | aes'4 g'4 ees'4 aes'4 | g'4 ees'4 b'4 ais'4 | fis'4 b'4 ais'8 ais'8 fis'4 |
+	aes'1 | ees''8 ees''4 bes'8 c''8 ees'8 f'4 | e'8 g'4 c''8 bes'8 bes8 c'4 | ees'2 ees'8 c'4 ees'8~ |
+	ees'2 ees'8 c'4 ees'8~ | ees'2 ees'8 c'4 ees'8~ | ees'2 ees'8 ees'4. |
+}
+{% endif %}

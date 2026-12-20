@@ -1,0 +1,77 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Jamboree Jones"
+style = "Jazz"
+composer = "Johnny Mercer"
+piece = "Dixieland"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "040d1017-ef06-4e12-8936-017844690ce2"
+location = "Firehouse_Jazz_Band:517"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Firehouse Jazz Band Dixieland Fake Book page: real_books_archive.gi/Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf, PDF page 517 (single page, marked Concert Pitch, Johnny Mercer 1937).
+	- form as printed: A (16 bars) and B (16 bars, the "Tag" lyric is the last verse of B).
+	- the spoken "(Rah! Rah!)" bars, the x-headed ad lib passages and the "ad lib fill first 3x" bar are written as rests.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- check the chord positions in A bar 16 (read as Dm, A7, Dm, Bdim on beats 1 to 4), the notes of B bar 13 (D7) and the Bb/Bdim chords of B bar 8.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a1:7 | a1:7 | d1:m | d1:m | \myEndLine
+	a1:7 | a1:7 | d1:m | d1:m | \myEndLine
+	d1:7 | d1:7 | g2:m d2:7 | g1:m | \myEndLine
+	a1:7 | a1:7 | d1:m | d4:m a4:7 d4:m b4:dim | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:7 | c1:7 | f1 | f1 | \myEndLine
+	c1:7 | c1:7 | f1 | b1:dim | \myEndLine
+	c1:7 | c1:7 | f1 | f2 e4:7 ees4:7 | \myEndLine
+	d1:7 | g2:m c2:7 | f1 | c2:7 f2 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Dixieland"
+	\time 4/4
+	\key f \major
+
+	a'8 aes'8 g'8 ges'8 f'8 e'4. | a'8 aes'8 g'8 ges'8 f'8 e'4. | d'8 des'8 c'8 ces'8 bes8 a4. | r1 |
+	a'8 aes'8 g'8 ges'8 f'8 e'4. | a'8 aes'8 g'8 ges'8 f'8 e'4. | d'8 des'8 c'8 ces'8 bes8 a4. | r1 |
+	d''8 des''8 c''8 ces''8 bes'8 a'4. | d''8 des''8 c''8 ces''8 bes'8 a'4. | bes'8 g'8 bes'8 g'8 a'8 bes'4. | g'1 |
+	a'8 aes'8 g'8 ges'8 f'8 e'4. | a'8 aes'8 g'8 ges'8 f'8 e'4. | d'8 e'8 f'8 d'8 e'8 f'8 d'8 e'8 | f'8 d'8 e'8 d'8~ d'4 r4 |
+
+	r8 c'4. e'4 g'4 | c''8 bes'4 a'8~ a'4 g'4 | f'8 a'4 c'8~ c'4 r4 | r8 a'4. g'4 f'4 |
+	e'8 g'4 c'8~ c'4 r4 | r8 bes'4. a'4 g'4 | f'8 a'4 c'8~ c'4 r4 | r1 |
+	r8 c'4. e'4 g'4 | c''8 bes'4 a'8~ a'4 g'4 | f'8 a'4 c'8~ c'4 r4 | r8 f'4. e'4 ees'4 |
+	d'8 fis'4 a'8 d''4 c''4 | bes'4 a'8 g'8~ g'4 r4 | r1 | r1 |
+}
+{% endif %}
