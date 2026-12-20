@@ -1,0 +1,92 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Ça, C'est L'amour"
+style = "Jazz"
+composer = "Cole Porter"
+piece = "Medium"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ae569a23-9e74-4a1f-a406-c97416db10f3"
+location = "Jazz_Bible_50s:36"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Jazz Bible Fakebook - Best Of 50s page: real_books_archive.gi/Jazz Bible Fakebook - Best Of 50s.pdf, PDF page 36 (from the musical Les Girls).
+	- form as printed: A (8 bars with 1st/2nd endings, repeated), B (8 bars), A2 (16 bars; marked C here).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		ees1:m7 | ees1:m7 | f1:m7.5- | bes1:7 | \myEndLine
+	} \alternative {
+		{ f1:m7.5- | bes1:7.5+ | ees1:m7 | f2:m7.5- bes2:7 | \myEndLineVolta }
+		{ f1:m7.5- | bes1:7 | ees1:maj7 | bes2:m7 ees2:7 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	aes1:m7 | des1:7 | ees1:m7 | ees1:m7 | \myEndLine
+	f1:7 | f1:7 | f1:m7.5- | bes1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	ees1:maj7 | ees1:maj7 | f1:m7 | bes1:7 | \myEndLine
+	f1:m7 | bes1:7 | ees1:maj7 | g2:m7.5- c2:7 | \myEndLine
+	f1:m7 | bes1:7 | g1:m7 | c1:7 | \myEndLine
+	f1:m7.5- | bes1:7.5+ | ees1:maj7 | f2:m7 bes2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium"
+	\time 4/4
+	\key ees \major
+
+	\partial 4 bes4 |
+
+	\repeat volta 2 {
+		ees'4. d'8 ees'4 f'4 | ges'2 r4 ees'4 | f'4. e'8 f'4 ges'4 | aes'1 |
+	} \alternative {
+		{ aes'2 r2 | ges'2. f'4 | ees'1 | r2 r4 bes4 | }
+		{ aes'2 r2 | g'2. f'4 | ees'1 | r2 r4 ees'4 | }
+	}
+
+	aes'4. g'8 aes'4 bes'4 | ces''2. aes'4 | bes'4. aes'8 ges'4 aes'4 | bes'2. ges'4 |
+	a'2. ges'4 | a'4 ges'4 f'4. ees'8 | f'1~ | f'4 r4 r4 bes4 |
+
+	ees'4. d'8 ees'4 f'4 | g'2. ees'4 | f'4. e'8 f'4 g'4 | aes'2. bes4 |
+	f'4. e'8 f'4 g'4 | aes'4. g'8 aes'4 f'4 | g'4. fis'8 g'4 aes'4 | bes'1 |
+	c''2 r2 | d''2. c''4 | bes'1~ | bes'4 r4 r2 |
+	aes'2 r2 | ges'2. f'4 | ees'1~ | ees'2 r2 |
+}
+{% endif %}

@@ -1,0 +1,114 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Cool Aide"
+style = "Jazz"
+composer = "Phil Woods"
+piece = "Medium-Up Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b2a4f49a-d3fe-4a33-8cfa-e481ba45bfc9"
+location = "Worlds_Greatest_Fake_Book:81"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Worlds_Greatest_Fake_Book page: real_books_archive.gi/The World's Greatest Fake Book.pdf, PDF page 95, printed page 81.
+	- form as printed: A (8 bars, repeated, bars 7-8 drum break) - B (8 bars, solo vamp with stop time) - C (the head again, unlettered in the print, ending on a solo break, "fine") - D (printed C, 8 bars plus 1st/2nd endings, solos) - E (printed D, 16 bars, solos, "after solos D.C. al fine").
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain: bar 6 of A (the D-flat/C quarters and the A-flat B-flat A-flat A-flat eighths are read literally from the key signature, no accidentals printed), and the beat placement of the chord symbols in bars 3-6 of A.
+	- the closing repeat sign at the end of the last solo line (E) has no matching opening repeat and is not transcribed; the bass figure in the first bar of B is not transcribed.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2:m f2:m/e | f2:m/ees d2:m7.5- | des2:7 c4:m7 f4:7 | b2:7.5- bes4:m7 ees4:7.9- | \myEndLine
+		aes2:6 des4:m9 ees4:7 | b4:m9 bes4:m9 a4:maj7 aes4:6 | aes1:6 | aes1:6 | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:m | aes1/c | c1:m6 | aes1/c | \myEndLine
+	c1:m | aes1/c | c1:m6 | c1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f2:m f2:m/e | f2:m/ees d2:m7.5- | des2:7 c4:m7 f4:7 | b2:7.5- bes4:m7 ees4:7.9- | \myEndLine
+	aes2:6 des4:m9 ees4:7 | b4:m9 bes4:m9 a4:maj7 aes4:6 | aes1:6 | g2:m7.5- c2:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		f1:m | c1:7.9- | f1:m | bes2:m7 ees2:7 | \myEndLine
+		aes2:6 f2:7 | bes2:m7 ees2:7 | aes1:6 |
+	} \alternative {
+		{ g2:m7.5- c2:7 | \myEndLineVolta }
+		{ aes1:6 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "E"
+	\startPart
+	c1:m | aes1/c | c1:m6 | aes1/c | \myEndLine
+	c1:m | aes1/c | c1:m6 | c1:7 | \myEndLine
+	f1:m | c1:7.9- | f1:m | bes2:m7 ees2:7 | \myEndLine
+	aes2:6 f2:7 | bes2:m7 ees2:7 | aes1:6 | g2:m7.5- c2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium-Up Swing" 4 = 222
+	\time 4/4
+	\key aes \major
+
+	\repeat volta 2 {
+		c'8 f'8 aes'8 c''8 r8 b'8 r8 c''8 | r8 b'8 r8 c''8 r8 bes'8 aes'4-. | f'4. f'8 r4 f'4~ | f'8 f'8 r4 \tuplet 3/2 { f'8 g'8 f'8 } fes'4-. |
+		ees'8 aes'8 c''8 ees''8~ ees''4 des''4 | des''4 c''4 aes'8 bes'8 aes'8 aes'8 | r1 | r1 |
+	}
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+
+	c'8 f'8 aes'8 c''8 r8 b'8 r8 c''8 | r8 b'8 r8 c''8 r8 bes'8 aes'4-. | f'4. f'8 r4 f'4~ | f'8 f'8 r4 \tuplet 3/2 { f'8 g'8 f'8 } fes'4-. |
+	ees'8 aes'8 c''8 ees''8~ ees''4 des''4 | des''4 c''4 aes'8 bes'8 aes'8 aes'8 | r1 | r1 |
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 |
+	} \alternative {
+		{ r1 | }
+		{ r1 | }
+	}
+
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+	r1 | r1 | r1 | r1 |
+}
+{% endif %}

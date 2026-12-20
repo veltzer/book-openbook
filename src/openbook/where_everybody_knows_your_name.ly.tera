@@ -1,0 +1,79 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Where Everybody Knows Your Name"
+style = "Pop"
+composer = "Gary Portnoy, Judy Hart Angelo"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4816fcdc-5de1-45b6-aada-10de015ecab2"
+location = "TV_Fakebook:20"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned TV_Fakebook page: real_books_archive.gi/The TV Fakebook - Hal Leonard.pdf, PDF page 20, theme from the television series Cheers.
+	- form as printed: one 19-bar strain, repeated with 1st/2nd endings (the 2nd ending adds a final fermata bar). Instrumental fill-in cue notes in the endings and in the last bar are written as rests.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a low-resolution scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain: final bar of the strain and the two endings (printed with a second cue voice, only the top voice kept; fills left out); bar 5 pitch of the 4th sixteenth (Bb or other).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes2 f2 | bes2 f2 | bes2 f2 | \myEndLine
+		bes2 f2 | d2:m7.5-/aes g2:7 | c1:m | \myEndLine
+		ees1/f | bes2 aes2 | ees2 f4 g8:m7 f8/a | \myEndLine
+		bes2 aes2 | ees2 f4 g8:m7 f8/a | d2:m ees2 | \myEndLine
+		d2:m ees2 | d2:m ees4 f4 | bes2 f2/bes | \myEndLine
+		d2:m ees2 | d2:m ees2 | d2:m ees4 f4 | \myEndLine
+		bes2 f2/bes |
+	} \alternative {
+		{ bes2 f2/bes | \myEndLineVolta }
+		{ bes2 f2/bes | bes1 | \myEndLine }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately"
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+		f'16 f'16 f'16 f'16~ f'16 f'16 f'16 g'16~ g'8 f'16 f'16~ f'8 f'8 | f'8 f'16 bes'16~ bes'8 bes'16 c''16~ c''4 r4 | f'16 f'16 f'16 f'16~ f'8 f'16 g'16~ g'16 a'8 g'16 f'4 |
+		f'8 f'16 bes'16~ bes'8 bes'16 c''16~ c''4 r4 | r4 c''16 c''16 c''16 bes'16~ bes'8 bes'16 c''16~ c''8 d''16 g'16~ | g'4 r4 r2 |
+		r4 r8 d''8 d''8 c''8 d''8 ees''16 f''16~ | f''8 f''8 d''8 f''16 g''16~ g''8 f''16 ees''16~ ees''8 d''8 | ees''8. c''16 bes'4 r2 |
+		r4 f''8 f''16 g''16~ g''8 f''8 ees''8 d''16 ees''16~ | ees''8. c''16 bes'4 r2 | f''16 f''16 f''16 f''16~ f''8 d''8 c''8 bes'8 g'8 bes'8 |
+		f''16 f''16 f''8 f''8 d''16 c''16~ c''8 bes'8 r4 | f''16 f''16 f''16 f''16~ f''8 d''8 c''16 bes'16 bes'16 bes'16 c''4 | bes'8 bes'4. r2 |
+		f''16 f''16 f''16 f''16~ f''16 d''8 c''16~ c''16 bes'16 c''8 r4 | f''16 f''16 f''8 f''8 d''16 c''16~ c''8 bes'8 r4 | f''16 f''16 f''16 f''16~ f''8 d''8 c''16 bes'16 bes'16 bes'16 c''4 |
+		bes'8 bes'4. r2 |
+	} \alternative {
+		{ r1 | }
+		{ r1 | r1 | }
+	}
+}
+{% endif %}

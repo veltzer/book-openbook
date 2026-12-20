@@ -1,0 +1,71 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Purple Orchids"
+style = "Jazz"
+composer = "Al Di Meola"
+piece = "Moderately slow"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a2876263-fd9f-4d3b-a363-19b6404e99f1"
+location = "Hal_Leonard_Real_Jazz_Book:283"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 281, printed page 283 (lower half).
+	- form as printed: through-composed, 36 bars after a half-bar pickup; cut time (2/2) with one bar of 6/4 (bar 32), key signature of four sharps (E major / C sharp minor, ends on EM7).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+	\partial 2 s2 |
+
+	\myMark "A"
+	\startPart
+	cis1:m7 | cis1:m7 | cis1:m7 | cis1:m7 | fis1:m7 | \myEndLine
+	fis1:m7 | fis1:m7 | fis1:m7 | fis1:m7 | \myEndLine
+	fis1:m7 | dis1:7 | dis1:7 | gis1:m7 | gis1:m7 | cis1:m7 | \myEndLine
+	cis1:m7 | cis1:m7 | cis1:m7 | fis1:m7 | fis1:m7 | fis1:m7 | \myEndLine
+	fis1:m7 | fis1:m7 | fis1:m7 | dis1:7 | dis1:7 | \myEndLine
+	gis1:m7 | gis1:m7 | e1:maj7 | e1:maj7 | a1:maj7 | \myEndLine
+	dis1.:7 | gis1:m7 | gis1:m7 | e1:maj7 | e1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately slow"
+	\time 2/2
+	\key e \major
+
+	\partial 2 \tuplet 3/2 { r4 gis'4 b'4 } |
+	cis''4. cis''8~ cis''2~ | cis''1 | r2 \tuplet 3/2 { r4 gis'4 b'4 } | \tuplet 3/2 { cis''4 dis''4 cis''4 } \tuplet 3/2 { b'4 gis'4 e'4 } | fis'2. e'8 fis'8 |
+	gis'8 fis'8 e'8 cis'8~ cis'8 gis'4 gis'8 | fis'2~ fis'8 cis'8 e'8 fis'8 | gis'8 fis'8 e'8 cis'8~ cis'8 gis'4 gis'8 | fis'2~ fis'8 cis'8 e'8 fis'8 |
+	\tuplet 3/2 { gis'4 fis'4 cis'4 } e'8 fis'4. | dis'1 | r8 b'8 cis''8 dis''8 e''4 \tuplet 3/2 { dis''8 cis''8 b'8 } | ais'4. ais'16 cis''16 b'2~ | b'2 gis''4. b''8 | cis'''4. b''8 b''2~ |
+	b''2~ b''8 cis'''8 cis'''8 b''8 | cis'''1 | \tuplet 3/2 { cis'''4 dis'''4 cis'''4 } \tuplet 3/2 { b''4 gis''2 } | fis''2. e''8 gis''8 | gis''8 fis''8 e''8 cis''8~ cis''8 e''4. | fis''2~ fis''8 cis''8 e''8 fis''8 |
+	gis''8 fis''8 e''8 cis''8 a''4. gis''8 | gis''4 fis''4 r8 cis''8 e''8 fis''8 | \tuplet 3/2 { gis''4 fis''4 cis''4 } \tuplet 3/2 { e''4 fis''2 } | dis''1 | r8 b'8 cis''8 dis''8 e''4 \tuplet 3/2 { dis''8 cis''8 b'8 } |
+	ais'2~ ais'8 b'4.~ | b'4. b'8 \tuplet 3/2 { ais'4 gis'4 dis'4 } | e'2. gis''4~ | gis''2~ \tuplet 3/2 { gis''4 fis''4 cis''4 } | cis''2.~ \tuplet 3/2 { cis''8 b'8 cis''8 } |
+	\time 6/4 dis''1 \tuplet 3/2 { r8 dis''8 e''8 } \tuplet 3/2 { dis''8 cis''8 b'8 } |
+	\time 2/2 ais'4 b'8 dis'8~ dis'8 fis'4.~ | fis'4. ais'8 ais'8 b'8 dis'8 fis'8 | gis'1~ | gis'1 |
+}
+{% endif %}

@@ -1,0 +1,70 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Hatikvah"
+style = "Israeli"
+composer = "Traditional"
+piece = "Slow"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2bf10780-f352-4899-ba57-dea12cbdf394"
+location = "TheBook:305"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the handwritten scan of The Book (C instruments): real_books_archive.gi/The Book.pdf, PDF page 305 (printed page 294). Titled "Hatikvoh", marked "Jewish - National Anthem - Israel".
+	- form as printed: A (8 bars, ends with a double bar) - B (12 bars); "Rit." over the last two bars.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: 9 and 11 (first note D4, could be a lower pickup note); 2 and 6 (the Bb-A-Bb-D figure).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1:m | g2:m d2:m | g2:m d2:m | a2:7 d2:m | \myEndLine
+	d1:m | g2:m d2:m | g2:m d2:m | a2:7 d2:m | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:m | c2:7 f2 | d1:m | c2:7 f2 | \myEndLine
+	a2:7 d2:m | c2:7 f2 | g2:m d2:m | a2:7 d2:m | \myEndLine
+	a2:7 d2:m | c2:7 f2 | a2:7 d2:m | a2:7 d2:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Slow" 4 = 96
+	\time 4/4
+	\key d \minor
+
+	d'8 e'8 f'8 g'8 a'4 a'8. a'16 | bes'8 a'8 bes'8 d''8 a'2 | g'4 g'8. g'16 f'4 f'4 | e'8 d'8 e'8 f'8 d'4. a8 |
+	d'8 e'8 f'8 g'8 a'4 a'8. a'16 | bes'8 a'8 bes'8 d''8 a'2 | g'4 g'8. g'16 f'4 f'4 | e'8 d'8 e'8 f'8 d'2 |
+
+	d'4 d''4 d''4 d''4 | c''8 d''8 c''8 bes'8 a'2 | d'4 d''4 d''4 d''4 | c''8 d''8 c''8 bes'8 a'2 |
+	e'4 g'8. g'16 f'4 f'8. f'16 | g'8 a'8 bes'8 c''8 a'8. g'16 f'4 | g'4 g'8. g'16 f'4 f'4 | e'8 d'8 e'8 f'8 d'2 |
+	g'4 g'8. g'16 f'4 f'8. f'16 | g'8 a'8 bes'8 c''8 a'8. g'16 f'4 | g'4 g'4 f'4 f'4 | e'8 d'8 e'8 f'8 d'2 |
+}
+{% endif %}

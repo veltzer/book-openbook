@@ -1,0 +1,127 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Petticoat Junction"
+style = "Pop"
+composer = "Curt Massey"
+poet = "Paul Henning"
+piece = "Theme from the Television Series"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a8b10157-14e6-4f09-8301-4905d5f24d59"
+location = "TV_Fakebook:70"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned TV Fakebook (Hal Leonard) page: real_books_archive.gi/The TV Fakebook - Hal Leonard.pdf, PDF page 70 (printed page 70).
+	- form as printed: one chorus of 55 bars in 7 lines after a half-note pickup, written as a single part.
+	- no tempo is printed; the tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord, and tie against the scan and check by ear; this is an unverified transcription from a very low resolution scan.
+	- the Ab4 notes on the Bb chord (line 2 bar 2, line 6 bar 1), the B natural / A of line 3 bar 6, and the G4 pickup before line 6 (it may be F4).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 c2:aug |
+	f1 | f1 | bes1 | bes1 | f1 | f1 | f1 | \myEndLine
+	f1 | bes1 | bes1 | bes1 | bes1 | f1 | f1 | \myEndLine
+	f1 | f1 | c1:7 | c1:7 | c1:7 | c1:7 | bes1 | bes1 | \myEndLine
+	bes1 | bes1 | f1 | f1 | f1 | f1 | f1 | f1 | f1 | \myEndLine
+	f1 | f1 | f1 | bes1 | bes1 | f1 | f1 | f1 | \myEndLine
+	bes1 | bes1 | bes1 | bes1 | f1 | f1 | f1 | f1 | \myEndLine
+	c1:7 | c1:7 | bes1 | bes1 | f1 | f1 | f1 | f1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately" 4 = 108
+	\time 4/4
+	\key f \major
+
+	\partial 2 gis'2 |
+	a'4 f'4 f'4 f'4 |
+	f'2 d'4 c'4 |
+	f'4 f'4 f'4 f'4 |
+	f'2 d'4 c'4 |
+	f'2 f'2~ |
+	f'1 |
+	r1 |
+
+	r2 g'2 |
+	aes'4 f'4 f'4 f'4 |
+	f'2 d'4 c'4 |
+	f'2 f'4 f'4 |
+	f'2 d'4 c'4 |
+	f'2 f'2~ |
+	f'1 |
+
+	r1 |
+	r2 c''4 c''4 |
+	c''1~ |
+	c''2 c''4 b'4 |
+	c''4 r4 r2 |
+	r2 c''4 b'4 |
+	bes'1~ |
+	bes'2 bes'4 a'4 |
+
+	bes'4 a'4 r2 |
+	r2 bes'4 bes'4 |
+	f'2 f'2~ |
+	f'1 |
+	f'4 f'4 f'2 |
+	f'2 f'2 |
+	r1 |
+	r1 |
+	r1 |
+
+	r2 a'4 gis'4 |
+	a'4 f'4 f'2 |
+	f'2 d'4 c'4 |
+	f'2 f'2 |
+	f'2 d'4 c'4 |
+	f'2 f'2~ |
+	f'1 |
+	r2 g'4 g'4 |
+
+	aes'2 f'2 |
+	f'2 d'4 c'4 |
+	f'2 f'2 |
+	f'2 d'4 c'4 |
+	f'2 f'2~ |
+	f'1 |
+	r1 |
+	r2 r4 c''4 |
+
+	c''2 c''4 c''4 |
+	c''2 c''4 c''4 |
+	bes'4 bes'4 bes'4 bes'4 |
+	bes'2 bes'4 bes'4 |
+	f'2 f'2~ |
+	f'1 |
+	f'4 f'4 f'2 |
+	f'2 f'2 |
+}
+{% endif %}

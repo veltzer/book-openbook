@@ -1,0 +1,105 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Flanagan"
+style = "Jazz"
+composer = "Billy Childs"
+piece = "Quickly"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "4a36b56d-8e8a-4239-aaa9-4dee053c1f26"
+location = "Hal_Leonard_Real_Jazz_Book:125"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 123, printed page 125.
+	- form as printed: A (8 bars, repeated with 1st/2nd endings), B (8 bars), C (8 bars, the head again with a new ending), D (8 bars, the last two bars are rests, D.C. al Coda), End/Coda (2 bars with fermata). The To Coda sign is at the end of D bar 6.
+	- the page prints no key signature: accidentals are written out; tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- chord symbols are printed on offbeat eighths in many bars; their placement here follows the note each symbol is centred over.
+	- A bar 8 (1st ending): last eighth note (A) before the repeat sign, check its pitch.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d2:m b2:m11.5- | e4.:m11.5- a2:7.9-.5- d8:m | d2:m b2:m11.5- | e4.:m11.5- a2:7.9-.5- d8:m11 | \myEndLine
+		d4.:m11 g2:7.9-.11+ c8:m11 | c4.:m11 f2:7.9-.11+ bes8:m11 | bes2:m11 ees4.:7.9-.5+ aes8:maj7 |
+	} \alternative {
+		{ aes2:maj7 aes8:maj7 a4:13.9- d8:m | \myEndLineVolta }
+		{ aes1:maj7 | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a2:m9 d4.:13 g8:m11 | g4.:m11 c2:13.9- f8:maj7 | f1:maj7 | fis4:m7 b2.:7 | \myEndLine
+	f2:m9 bes4.:13 ees8:m11 | ees4:m11 aes2:13.9- aes8:13.9- des8:maj7 | des1:maj7 | e2:7.9+ a4.:7.9+.5+ d8:m | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d2:m b2:m11.5- | e4.:m11.5- a2:7.9-.5- d8:m | d2:m b2:m11.5- | e4.:m11.5- a2:7.9-.5- d8:m11 | \myEndLine
+	d4.:m11 g2:7.9-.11+ c8:m11 | c4.:m11 f2:7.9-.11+ bes8:m11 | bes2:m11 ees4.:7.9-.5+ aes8:maj9 | aes1:maj9 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	aes2:maj9 f2:maj7 | cis2:m9 fis4.:7.9- ais8:m7 | ais4.:m7 a2:maj13.11+ a8:maj13.11+ | a2.:maj13.11+ a8:maj13.11+ bes8:m11 | \myEndLine
+	bes4.:m11 ees2:13.11+.9- e8:m11.5- | e4.:m11.5- a2:7.5+ d8:m | d1:m | d1:m | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	d1:m | a4:7.9+.5+ d2.:m13 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Quickly" 4 = 200
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		r8 a8 b8 c'8 e'8 cis'8 d'8 e'8 | a'4. ees'8~ ees'4 des'8 d'8 | r8 a8 b8 c'8 e'8 cis'8 d'8 e'8 | a'4. ees'8~ ees'4 e'8 g'8~ |
+		g'4 f'8 des'8~ des'4 d'8 f'8~ | f'4 ees'8 b8~ b8 c'4 e'8 | r8 des'8 \tuplet 3/2 { f'8 aes'8 c''8 } bes'8 g'4 bes'8~ |
+	} \alternative {
+		{ bes'2 r8 bes'8 r8 a'8 | }
+		{ bes'1\repeatTie | }
+	}
+
+	r8 b'8 \tuplet 3/2 { g'8 e'8 c'8 } b'8 aes'8 a'8 c''8~ | c''4 bes'8 a'8~ a'4 g'8 a'8~ | a'1 | e'8 fis'8 e'8 dis'8~ dis'2 |
+	r8 g'8 \tuplet 3/2 { ees'8 c'8 aes8 } g'8 e'8 f'8 aes'8~ | aes'4 ges'8 f'8~ f'4 ees'8 f'8~ | f'2. r8 g'8 | g''8 fis''8 f''8 c''8~ c''4. r8 |
+
+	r8 a8 b8 c'8 e'8 cis'8 d'8 e'8 | a'4. ees'8~ ees'4 des'8 d'8 | r8 a8 b8 c'8 e'8 cis'8 d'8 e'8 | a'4. ees'8~ ees'4 e'8 g'8~ |
+	g'4 f'8 des'8~ des'4 d'8 f'8~ | f'4 ees'8 b8~ b8 c'4 e'8 | r8 des'8 \tuplet 3/2 { f'8 aes'8 c''8 } bes'8 g'4 bes'8 | r8 ees'8 f'8 g'8 bes'8 g'8 aes'8 bes'8 |
+
+	b'2~ b'8 a'8 g'8 fis'8~ | fis'2~ fis'8 e'8 dis'8 cis'8~ | cis'8 dis'8 eis'8 fis'8 r8 a8 cis'8 e'8 | gis'8 eis'8 fis'8 gis'8 a'8 b'8 cis''8 ees''8~ |
+	ees''4 des''8 c''8~ c''4 bes'8 a'8~ | a'4 g'8 f'8~ f'4 des'8 d'8 | r1 | r1 |
+
+	r1 | c'''8 r8 d'''2. |
+}
+{% endif %}

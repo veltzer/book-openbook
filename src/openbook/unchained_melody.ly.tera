@@ -1,0 +1,97 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Unchained Melody"
+style = "Jazz"
+composer = "Alex North"
+poet = "Hy Zaret"
+piece = "Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1e3ae63f-9b8a-4d9b-9c43-6b8629522e3a"
+location = "Jazz_Bible_50s:196"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Jazz Bible Fakebook - Best Of 50s page: real_books_archive.gi/Jazz Bible Fakebook - Best Of 50s.pdf, PDF page 196 (from the motion picture Unchained).
+	- form as printed: A (8 bars), A1 (8 bars), B (8 bars, marked Fine), C (8 bars with repeat and 1st/2nd endings), D.C. al Fine. Marked A, B, C, D here; the D.C. al Fine is not expanded.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 3: an italic Am7 is printed above CMa7; A1 bar 3 the same; A1 bar 7: E7 is printed in italics.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:maj7 | e1:m7 | c1:maj7 | d1:7 | \myEndLine
+	g1:maj7 | e1:m7 | a1:m7 | d1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:maj7 | e1:m7 | c1:maj7 | d1:7 | \myEndLine
+	g1:maj7 | e1:m7 | b2:m7 e2:7 | a2:m7 d2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1:maj7 | g1:maj7 | e1:m7 | e1:m7 | \myEndLine
+	a1:m7 | d1:7 | g1:maj7 | g1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	\repeat volta 2 {
+		c1:maj7 | d1:7 | c1:maj7 | bes1:maj7 | \myEndLine
+		c1:maj7 | d1:7 |
+	} \alternative {
+		{ g1:maj7 | g1:maj7 | \myEndLineVolta }
+		{ g1:maj7 | g1:maj7 | \myEndLine }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Ballad"
+	\time 4/4
+	\key g \major
+
+	g'2. a'4 | g'2. a'4 | b'4 g'2 g'4 | d'4 fis'4 a'4 b'4 |
+	g'2. a'4 | g'2 b4 c'4 | d'1~ | d'2 r2 |
+
+	g'2. a'4 | g'2. a'4 | b'4 g'2 g'4 | d'4 fis'4 a'4 b'4 |
+	g'2. a'4 | g'2. g'4 | d''1~ | d''2 r4 c''4 |
+
+	b'4 g'4 d'2~ | d'2 a'2 | g'4 d'4 b2~ | b2 fis'2 |
+	e'4 c'4 a2~ | a2 a'2 | g'1~ | g'2 r2 |
+
+	\repeat volta 2 {
+		c'4 d'4 e'4 g'4 | fis'2~ \tuplet 3/2 { fis'4 g'4 fis'4 } | e'2~ \tuplet 3/2 { e'4 c'4 e'4 } | d'1 |
+		c'4 d'4 e'4 g'4 | a'2~ \tuplet 3/2 { a'4 b'4 a'4 } |
+	} \alternative {
+		{ d'1~ | d'2 r2 | }
+		{ g'1~ | g'2 r2 | }
+	}
+}
+{% endif %}

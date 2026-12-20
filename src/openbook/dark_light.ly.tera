@@ -1,0 +1,79 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Dark Light"
+style = "Jazz"
+composer = "Mike Nock"
+piece = "Straight Eighths"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "2abe54e5-6fdb-4080-8538-613441a45832"
+location = "Worlds_Greatest_Fake_Book:93"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Worlds_Greatest_Fake_Book page: real_books_archive.gi/The World's Greatest Fake Book.pdf, PDF page 107, printed page 93.
+	- form as printed: one 43-bar strain in 3/4, repeated (repeat signs at both ends), no rehearsal letters.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain: the start of the tempo marking is cropped in the scan (only "Straight Eighths" readable); the key signature is cropped (read as none, accidentals written out); the bar with the two-voice descending sixths (B/Bb) keeps only the top voice (bar 21); pitches of the sustained E4/G4/B4 notes in the last bars were read from hand-drawn staves.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		a2.:m9.13- | bes2./a | a2.:m9.13- | bes2./a | \myEndLine
+		a2.:m9.13- | bes2./a | a2.:m9.13- | bes2./a | \myEndLine
+		bes2./a | ees2./d | ees2./d | d2.:m9.13- | \myEndLine
+		a2.:m9.13- | bes2./a | a2.:m9.13- | bes2./a | ees2./d | \myEndLine
+		aes2./g | des2./c | des2./c | g2/aes a4:m9.13- | a2.:m9.13- | \myEndLine
+		b2./bes | bes2.:7sus4 | bes2.:7sus4 | bes2.:7sus4 | bes2.:7sus4 | \myEndLine
+		d2.:13sus4 | d2.:13sus4 | d2.:13sus4 | d2.:13sus4 | \myEndLine
+		d2.:maj7.11+ | d2.:maj7.11+ | d2.:maj7.11+ | d2.:maj7.11+ | \myEndLine
+		d2.:13sus4 | d2.:13sus4 | d2.:13sus4 | d2.:13sus4 | \myEndLine
+		e2./a | e2./a | e2./a | e2./a | \myEndLine
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Straight Eighths" 4 = 128
+	\time 3/4
+	\key a \minor
+
+	\repeat volta 2 {
+		g'2.~ | g'2. | g'8 a'8 f'2 | e'8 f'8 d'2 |
+		e'2.~ | e'2.~ | e'2.~ | e'2. |
+		g'2. | \tuplet 4/3 { c''4 a'4 g'4 f'4 } | \tuplet 4/3 { g'2 a'4 f'4 } | e'2 r8 d'8 |
+		e'2.~ | e'2.~ | e'2.~ | e'2. | b'2. |
+		ees''2~ ees''8 d''8 | des''2.~ | \tuplet 4/3 { des''4 c''4 bes'4 aes'4 } | g'4 r4 f''4~ | f''2 r8 e''8 |
+		\tuplet 4/3 { ees''4 des''4 ces''4 bes'4 } | aes'2.~ | aes'2.~ | aes'2.~ | aes'2 r4 |
+		g'2. | a'2. | b'2.~ | b'2~ b'8 a'8 |
+		e'2.~ | e'2.~ | e'2.~ | e'2 r4 |
+		g'2. | g''2.~ | g''2. | r4 dis''4 dis''4 |
+		gis''2.~ | gis''2.~ | gis''2.~ | gis''2. |
+	}
+}
+{% endif %}

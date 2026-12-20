@@ -1,0 +1,135 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "One At A Time"
+style = "Jazz"
+composer = "Michel Legrand"
+poet = "Alan Bergman, Marilyn Bergman"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e59919ad-ef0d-5671-8fd6-e80fc173ec91"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Michel Legrand, Alan and Marilyn Bergman - One At A Time.mxl.
+	- source revision: http://wikifonia.org/node/22817/revisions/30004/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:maj7 |
+	d2:m7 g2:7 |
+	c2:maj7 a2:m7 |
+	d2:m7 g4:7 g4:7.5- | \myEndLine
+	g1:m7 |
+	d2:m7 g2:7 |
+	c1 |
+	g2:m7 g2:7 | \myEndLine
+	c1:maj7 |
+	d2:m7 g2:7 |
+	c1:maj7 |
+	s1 | \myEndLine
+	e1:m |
+	e1:m7 |
+	a1:7 |
+	a1:7.9- | \myEndLine
+	d1:m7 |
+	e2:7 b4:m7 e4:7 |
+	a1:m7 |
+	d1:7 | \myEndLine
+	c2/g a2:m7 |
+	d2:m7 f4/c b4:m7.5- |
+	e1:7 |
+	a2:7 a2:7.9- | \myEndLine
+	d1:m7 |
+	s2 g4:11 g4:7 |
+	c2 bes2/c |
+	aes1/c | \myEndLine
+	c1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	g'4 ~ \once \omit TupletBracket \times 2/3 { g'8 e'8 d'8 } e'2 ~ |
+	e'4 e'8 d'8 e'4 f'4 |
+	g'4 ~ \once \omit TupletBracket \times 2/3 { g'8 e'8 d'8 } e'2 ~ |
+	e'4 e'8 d'8 e'4 f'4 |
+	d'4 ~ \once \omit TupletBracket \times 2/3 { d'8 d'8 c'8 } d'2 ~ |
+	d'4 d'8 c'8 d'4 e'4 |
+	c'2 ~ c'8 b4. |
+	bes4 a4 as4 g4 |
+	g'4 ~ \once \omit TupletBracket \times 2/3 { g'8 e'8 d'8 } e'2 ~ |
+	e'4 e'8 d'8 e'4 f'4 |
+	g'4 ~ \once \omit TupletBracket \times 2/3 { g'8 e'8 d'8 } e'2 ~ |
+	e'4 e'8 fis'8 g'8 a'4. |
+	b'4 ~ \once \omit TupletBracket \times 2/3 { b'8 g'8 fis'8 } g'4. a'8 |
+	b'4 ~ \once \omit TupletBracket \times 2/3 { b'8 g'8 fis'8 } g'4. a'8 |
+	b'4 ~ \once \omit TupletBracket \times 2/3 { b'8 g'8 fis'8 } g'2 ~ |
+	g'4 g'4 g'4 g'4 |
+	g'4 ~ \once \omit TupletBracket \times 2/3 { g'8 e'8 d'8 } e'4. f'8 |
+	g'4 gis'4 a'4 b'4 |
+	c''4 ~ \once \omit TupletBracket \times 2/3 { c''8 a'8 g'8 } a'2 ~ |
+	a'4 a'8 b'8 c''8 d''4. |
+	e''4 ~ \once \omit TupletBracket \times 2/3 { e''8 c''8 b'8 } c''4. d''8 |
+	e''4 ~ \once \omit TupletBracket \times 2/3 { e''8 c''8 b'8 } c''4 d''4 |
+	e''1 ~ |
+	e''4 e''4 g''4 f''4 |
+	e''4 ~ \once \omit TupletBracket \times 2/3 { e''8 c''8 b'8 } c''4 c''8 d''8 |
+	e''4 ~ \once \omit TupletBracket \times 2/3 { e''8 c''8 b'8 } c''4 d''4 |
+	c''1 ~ |
+	c''1 ~ |
+	c''1 ~ |
+	c''1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	One __ at a time, __ let me have one smile __ at a time __ Give me just one kiss __ at a
+	time, __ so we'll have e -- nough __ to last a life -- time. One __ at a time __ Let there
+	be some one __ at a time, __ let the stars take turns __ up a -- bove, while we're __
+	mak -- ing love one night __ at a time. __ One sip of wine __ ev "'ry" day, like hear ing
+	that you're mine __ ev "'ry" "day;" __ on -- ly fools would will __ it a -- way, or
+	spill __ it the way they do. __ So till there's one __ at a time, give me one __ at a time
+	with you. __
+}
+{% endif %}

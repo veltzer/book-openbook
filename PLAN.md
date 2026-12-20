@@ -5,13 +5,16 @@ scanned books in `real_books_archive.gi/`. Last updated 2026-12-20.
 
 ## Status
 
-- `src/openbook/` holds 3379 tunes.
-- 1195 of them were transcribed by eye from the scans (`typesetter =
+- `src/openbook/` holds 3492 tunes.
+- 1274 of them were transcribed by eye from the scans (`typesetter =
   "OpenBook contributors (transcribed from scan)"`, `completion = "2"`), by
   book (location prefix): Firehouse_Jazz_Band 235, rbk2 217,
-  Latin_Real_Book 146, rbk3 100, New_Real_1 93, New_Real_3 89,
-  Hal_Leonard_Real_Jazz_Book 89, Colorado_Cookbook 77, New_Real_2 71,
-  rbk1 59, StandardsBook 18, Jazz_LTD 1.
+  Latin_Real_Book 146, rbk3 100, Hal_Leonard_Real_Jazz_Book 97,
+  New_Real_1 93, New_Real_3 89, Colorado_Cookbook 77, New_Real_2 71,
+  rbk1 59, Jazz_Bible_50s 25, StandardsBook 18, TV_Fakebook 15,
+  TheBook 12, 557_Standards 12, Worlds_Greatest_Fake_Book 7, Jazz_LTD 1.
+- 34 more Wikifonia imports (batch 8) are recorded in
+  `doc/IMPORT_PROOFREADING.md`.
 - None of the scan transcriptions is proofread; each file's Doc TODO lists
   the bars whose reading was uncertain.
 - Duplicate uuids fail the build (`scripts/check_all.py`, tested in
@@ -82,6 +85,11 @@ already tried and skipped, so the real backlog is smaller.
 | StandardsBook | `The Standards Real Book.pdf` | varies, find it | 24 / 264 |
 | Hal_Leonard_Real_Jazz_Book | `Hal Leonard Real Jazz Book.pdf` | printed - 2 | 87 |
 | Jazz_LTD | `jazz_ltd.pdf` | printed + 7 | 378 / 523 |
+| TheBook | `The Book.pdf` | location = PDF page (index) | |
+| 557_Standards | `Guitar - 557 Standards.pdf` | location = PDF page (index) | |
+| Jazz_Bible_50s | `Jazz Bible Fakebook - Best Of 50s.pdf` | printed | no index |
+| TV_Fakebook | `The TV Fakebook - Hal Leonard.pdf` | printed | no index |
+| Worlds_Greatest_Fake_Book | `The World's Greatest Fake Book.pdf` | printed + 14 | no index |
 | Firehouse_Jazz_Band | `Dixieland - The Firehouse Jazz Band - Dixieland Fake Book - 778 S Noten Sheets Score Songs Lieder.pdf` | index page = PDF page | 30 / 531 |
 
 Offsets drift by a page or two; always confirm the title on the page.
@@ -96,15 +104,17 @@ Known problem: `rio_menescal` (Latin_Real_Book:441) has voice and chords out
 of step from section C on (the C section has 5 voice bars against 4 chord
 bars). Fix it against the scan.
 
-### Hal Leonard Real Jazz Book - in progress
+### Hal Leonard Real Jazz Book - done
 
 Typeset and clean. It has no index CSV in `real_books_archive.gi/index/`; the
 list was made from the PDF's own index (text layer, PDF pages 1-12) with
 `pdftotext`. 89 tunes kept. Of the 87 index titles not matched, part are
-garbled index lines and part were skipped (piano scores, duplicates). These
-were skipped only for lack of time and are readable: The End Of Innocence,
+garbled index lines and part were skipped (piano scores, duplicates). The
+eight that had been skipped only for lack of time (The End Of Innocence,
 The Hawk Talks, East St. Louis Toodle-oo, Flanagan, Purple Orchids, Phoebe's
-Samba, Still Warm, Surf Ride.
+Samba, Still Warm, Surf Ride) were added on 2026-12-20 (97 kept). The
+location is the printed page; printed = PDF + 2 in most of the book, but
+the offset drifts to 0 near the end (PDF 328 and 330 print 328 and 330).
 
 Several files lack a poet although the page credits a lyricist (e.g. Gravy
 Waltz, lyrics by Steve Allen).
@@ -140,13 +150,20 @@ lower of two voices was kept), Grandpa's Spells, and the chromatic tunes
 1-bit scans with faded staff lines: of about 90 tunes tried, 2 could be read
 (E.T.A. kept, Cariba dropped because two bars had to be guessed).
 
+### The Book, 557 Standards, Jazz Bible 50s, TV Fakebook, World's Greatest - started
+
+First batches added 2026-12-20: TheBook 12 (handwritten; many leftover
+index titles are pop or ethnic tunes), 557_Standards 12, Jazz_Bible_50s 25,
+TV_Fakebook 15, Worlds_Greatest_Fake_Book 7. The last three have no index
+CSV; their candidate lists came from the PDFs themselves. How much of each
+is left has not been counted.
+
 ## Next
 
-- Hal Leonard: the eight readable tunes above.
-- `The Book.pdf` (`TheBook`): 118 of 453 index titles not matched. Its 122
-  existing tunes are imports; the scan has not been assessed yet.
-- Other PDFs with an index in `real_books_archive.gi/index/`, not yet tried:
-  `557_Standards` (19 missing), `Just_Standards_Real_Book` (14).
+- Count what is left in TheBook, 557_Standards, Jazz_Bible_50s,
+  TV_Fakebook and Worlds_Greatest_Fake_Book, and continue them.
+- `Just_Standards_Real_Book` (14 missing) has an index but has not been
+  tried.
 - Many index CSVs point at PDFs that are not in the archive
   (Ultimate-Fake-Book-C, Bill Evans, Pat Metheny, Real Book of Blues, Great
   Gig Book, Django): they cannot be used.

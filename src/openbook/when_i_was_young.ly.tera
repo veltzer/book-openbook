@@ -1,0 +1,160 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "When I Was Young"
+style = "Jazz"
+composer = "Dave Brubeck"
+poet = "Iola Brubeck"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "dae45787-b938-5b87-9664-f7e02bb8bca6"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Dave Brubeck, Iola Brubeck - When I Was Young.mxl.
+	- source revision: http://wikifonia.org/node/11405/revisions/15374/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 26, 30, 32; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	bes2:maj7 ees2:maj7 |
+	bes2:maj7 g2:7 |
+	c2:m7 aes2:7 | \myEndLine
+	f2:maj7 a2:7 |
+	d2:m ees2 |
+	bes2:maj7 ees2:11 |
+	} \alternative {
+	{
+	s2 g2:m7 | \myEndLine
+	c4.:m7 b1*5/8:7 | \myEndLineVoltaNotLast
+	}
+	{
+	d2:m7 g2:m7 | \myEndLine
+	g4.:m7 c1*5/8:7 | \myEndLineVoltaLast
+	}
+	}
+	f1:7 |
+	d1:7 |
+	g1:7 | \myEndLine
+	c1:7 |
+	f1:m7 |
+	bes1:7 |
+	ees1:maj7 | \myEndLine
+	aes1:7 |
+	bes2:maj7 ees2:maj7 |
+	bes2:maj7 g2:7 |
+	c2:m7 aes2:7 | \myEndLine
+	f2:maj7 a2:7 |
+	d2:m ees2 |
+	bes2:maj7 ees2:7 |
+	d2:7 g2:7 | \myEndLine
+	c2:7 f2:7 |
+	g1:m7 |
+	c2:m f2:7 |
+	bes2 g2:m7 | \myEndLine
+	c2:m f2:7 |
+	bes2 g2:m7 |
+	c2:m f2:7 |
+	bes1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	r2 r4 r8 f'8 |
+	\repeat volta 2 {
+	d'4. f'8 g'4. es'8 |
+	\times 2/3 { d'4 f'4 a'4 } g'4. d'8 |
+	d'4. g'8 as'4. ges'8 |
+	\times 2/3 { f'4 a'4 bes'4 } a'4. g'8 |
+	f'4. a'8 bes'4. f'8 |
+	\times 2/3 { d'4 f'4 a'4 } c''4. bes'8 |
+	} \alternative {
+	{
+	a'4 f'4 f'4 r4 |
+	g'4 es'8 es'8 ~ es'4 r8 f'8 |
+	}
+	{
+	a'4 f'4 f'4. f'8 |
+	bes'4 g'8 g'8 ~ g'4 r4 |
+	}
+	}
+	c''4 a'4 c''4 a'4 |
+	c''4 c''8 d''8 c''8 bes'8 a'8 c''8 |
+	b'4 g'4 g'4. a'8 |
+	bes'4 g'4 g'2 |
+	as'4 f'4 as'4 f'4 |
+	as'4 as'8 bes'8 as'8 g'8 f'8 as'8 |
+	g'4 es'4 es'4. f'8 |
+	ges'4 es'4 es'4. f'8 |
+	d'4. f'8 g'4. es'8 |
+	\times 2/3 { d'4 f'4 a'4 } g'4. d'8 |
+	d'4. g'8 as'4. ges'8 |
+	\times 2/3 { f'4 a'4 bes'4 } a'4. g'8 |
+	f'4. a'8 bes'4. f'8 |
+	\times 2/3 { d'4 f'4 a'4 } es''4 d''8 des''8 |
+	d''1 ~ |
+	d''4 r4 bes'4 g'8 bes'8 ~ |
+	bes'1 ~ |
+	bes'4 r4 bes'4 g'8 bes'8 ~ |
+	bes'1 ~ |
+	bes'4 r4 bes'4 g'8 bes'8 ~ |
+	bes'1 ~ |
+	bes'4 r4 bes'4 g'8 bes'8 ~ |
+	bes'1 ~ |
+	bes'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	When I was young the world seemed so gay. The lol -- li -- pops would last for a day. The
+	mo -- vies has a dime ma -- ti -- nee when I was young. Life was gay. Re you once dream
+	we'd go this far? Ding dong ding dong Who put a ring up -- on my fin -- ger? Say, can you
+	guess who? Ding dong ding dong I'm gon -- na sing up -- on my wed -- ding day how I love
+	you. When I was young, so pro -- per and nice, a lit -- tle girl all su -- gar and spice,
+	I ra -- tioned kis -- ses took ma's ad -- vice Here we are. Shoes and rice. It's so nice.
+	Shoes and rice. We'll stay young.
+}
+{% endif %}

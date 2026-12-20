@@ -1,0 +1,82 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Pinocchio"
+style = "Jazz"
+composer = "Wayne Shorter"
+piece = "Medium Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "548553d6-504c-4113-9eba-54ffae67de2c"
+location = "Worlds_Greatest_Fake_Book:314"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Worlds_Greatest_Fake_Book page: real_books_archive.gi/The World's Greatest Fake Book.pdf, PDF page 328, printed page 314.
+	- form as printed: one 18-bar section (4/4, no repeat), "Play head between solos", ends on Fine.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain: bar 4 melody (dotted quarter read as B natural), bar 5 beamed eighths (D Gb B Bb), accidentals of the last eighth and whole notes (read as G sharp).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ges1:maj7.5- | ges2:maj7.5- g2:7 | ges1:7 | ges2:7 g2:7 | \myEndLine
+	ees1:m7+ | ees1:m7+ | g1:m7+ | g1:m7+ | \myEndLine
+	g1:m6 | f2:7 a2:7 | aes1:7 | aes1:7 | \myEndLine
+	cis1:m9 | e1:m9 | g1:7 | fis1:7 | \myEndLine
+	fis1:m7+ | fis1:m7+ | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium Swing" 4 = 226
+	\time 4/4
+	\key c \major
+
+	f''4~ \tuplet 3/2 { f''8 ees''8 c''8 } bes'4-> r4 |
+	r4 \tuplet 3/2 { f''8 ees''8 c''8 } b'4. bes'8~ |
+	bes'4. ges'8~ ges'2 |
+	r4 \tuplet 3/2 { f''8 ees''8 c''8 } b'4. bes'8~ |
+
+	bes'4. ges'8 d'8 ges'8 b'8 bes'8~ |
+	bes'4. ges'8~ ges'4. a'8~ |
+	a'1~ |
+	a'1 |
+
+	a'4~ \tuplet 3/2 { a'8 dis''8 e''8 } g''4-> r4 |
+	r4 \tuplet 3/2 { g''8 f''8 d''8 } cis''4. c''8~ |
+	c''4. aes'8~ aes'2 |
+	R1 |
+
+	dis''2. b'8 fis'8~ |
+	fis'4. d''8~ d''4. b'8~ |
+	b'4. g'8~ g'4. fis'8~ |
+	fis'4. gis'8~ gis'4. gis'8~ |
+
+	gis'1~ |
+	gis'1 |
+}
+{% endif %}

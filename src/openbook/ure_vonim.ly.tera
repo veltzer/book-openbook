@@ -1,0 +1,107 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Ur'e Vonim"
+style = "Israeli"
+piece = "Mod."
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "40ed261d-d304-4b58-9d2c-d95ef6518b64"
+location = "TheBook:309"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned handwritten The Book (Commercial Music Fakebook) page: real_books_archive.gi/The Book.pdf, PDF page 309, printed page 298 ("C Instruments", Jewish; shares the page with Simka Dance).
+	- form as printed: three 4-bar sections A, B and C, each repeated with a 1st and a 2nd ending (A: bar 2 is a repeat sign and is written out), D.C. at the end.
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a handwritten scan.
+	- verify source attribution, copyright notice and reuse terms (no composer is printed on the page).
+	- uncertain: the start of repeat A is assumed to be the first bar; the rests at the start of section B (bar 1 carries a stray mark before the second rest); the rhythm of the 1st-ending bars (16ths).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f4 c4 f2 | f4 c4 f2 | f4 c4 f4 g4:m | \myEndLine
+	} \alternative {
+		{ d4:m g4:m c2:7 | \myEndLineVoltaNotLast }
+		{ f4 g8:m c8:7 f2 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f2 g2:m | c2 f2 | bes2 g2:m | \myEndLine
+	} \alternative {
+		{ c2:7 a2:m | \myEndLineVoltaNotLast }
+		{ g4:m c4:7 f2 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		f1 | c1:7 | f2 c2:7 | a4:m g4:m f4 c4:7 | \myEndLine
+	} \alternative {
+		{ g2:m c2:7 | \myEndLineVoltaNotLast }
+		{ g4:m c4:7 f2 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Mod." 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+		c'8 f'8 e'8 g'8 f'2 |
+		c'8 f'8 e'8 g'8 f'2 |
+		c'8 f'8 e'8 g'8 f'8 a'8 g'8 bes'8 |
+	} \alternative {
+		{ a'8 f'16 f'16 g'8 d'8 c'2 | }
+		{ a'8 f'16 f'16 g'8 e'8 f'2 | }
+	}
+
+	\repeat volta 2 {
+		r8 a'4 a'8 bes'4 bes'4 |
+		r8 g'4 g'8 a'4 a'4 |
+		r8 f'4 f'8 g'4 g'4 |
+	} \alternative {
+		{ f'8 e'8 d'8 c'8 c''2 | }
+		{ f'8 e'8 d'8 e'8 f'4. a'8 | }
+	}
+
+	\repeat volta 2 {
+		c''4. a'8 c''4. a'8 |
+		c''8. bes'16 a'8 bes'8 c''4 g'4 |
+		c''8. bes'16 a'8 bes'8 c''4 g'4 |
+		c''8 c''8 bes'8 bes'8 a'8 a'8 g'8 g'8 |
+	} \alternative {
+		{ f'8 e'8 d'8 c'8 c''2 | }
+		{ f'8 e'8 d'8 e'8 f'2 | }
+	}
+}
+{% endif %}

@@ -1,0 +1,119 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Battlestar Galactica"
+style = "Pop"
+composer = "Stu Phillips, Glen Larson"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "fafbcc9a-e1ef-4dc7-affc-4980baefa2f1"
+location = "TV_Fakebook:16"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned TV Fakebook (Hal Leonard) page: real_books_archive.gi/The TV Fakebook - Hal Leonard.pdf, PDF page 16 (printed page 16).
+	- form as printed: Intro (7 bars, N.C.), A (12 bars), B (7 bars, repeated, 1st ending of 5 bars, 2nd ending of 1 bar with fermata).
+	- tempo is an editorial practice suggestion (no metronome mark printed).
+	TODO:
+	- proofread every note, rhythm, chord, repeat, and ending against the scan and check by ear; this is an unverified transcription from a very low resolution scan.
+	- Intro bar 3 (B natural read from the scan), and the chord changes anticipated on the last eighth of A bars 2 and 6 and B bar 2 (read by label position).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	r1 | r1 | r1 | r1 | r1 | r1 | \myEndLine
+	r1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	f1 | ees2.. f8 | f1 | aes2 f2 | f1 | \myEndLine
+	ees2.. f8 | f1 | aes2 f2 | ees1 | g1 | ees1 | d2.:7sus4 d4:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		g1 | f2.. g8 | g1 | bes2 g2 | g1 | f2 g2 | g1 | \myEndLine
+	} \alternative {
+		{
+			bes2 g2 | ees1 | g1 | ees1 | d2.:7sus4 d4:7 | \myEndLineVoltaNotLast
+		}
+		{
+			bes2 g2 | \myEndLineVoltaLast
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately" 4 = 112
+	\time 4/4
+	\key c \major
+
+	c'4 f'4 g'4 c''4 |
+	f''4 ees''16 d''16 c''8 ees''4 d''16 c''16 bes'8 |
+	d''8 b'8 c''2. |
+	f'8 f'16 f'16 c''8 c''16 c''16 f''8 f''16 f''16 ees''16 d''16 c''8 |
+	ees''8 ees''8 d''16 c''16 bes'8 d''8 bes'8 c''4 |
+	f'8 f'16 f'16 c''8 c''16 c''16 f''8 f''16 f''16 ees''16 d''16 c''8 |
+	ees''8 d''8 bes'8 d''8 c''8 f'4 f'8 |
+
+	c''4. c''8 bes'8 a'8 g'8 f'8 |
+	bes'4. c''16 d''16 c''4. f'8 |
+	c''4. c''8 bes'8 a'8 g'8 f'8 |
+	ees''4. f''16 g''16 f''4. f'8 |
+	c''4. c''8 bes'8 a'8 g'8 f'8 |
+	bes'4. c''16 d''16 c''4. f'8 |
+	c''4. c''8 bes'8 a'8 g'8 f'8 |
+	ees''4. f''16 g''16 f''4. bes8 |
+	a'4. g'8 bes'8 a'8 g'8 f'8 |
+	g'4 d'2. |
+	a'4. g'8 c''8 bes'8 a'8 g'8 |
+	d''2.~ d''8 d'8 |
+
+	\repeat volta 2 {
+		d''4. d''8 c''8 b'8 a'8 g'8 |
+		c''4. d''16 e''16 d''4. g'8 |
+		d''4. d''8 c''8 b'8 a'8 g'8 |
+		f''4. g''16 a''16 g''4. d''8 |
+		d'''4. d'''8 c'''8 b''8 a''8 g''8 |
+		c'''4. d'''16 e'''16 d'''4. g''8 |
+		d'''4. d'''8 c'''8 b''8 a''8 g''8 |
+	} \alternative {
+		{
+			f''4. g''16 a''16 g''4. bes8 |
+			a'4. g'8 bes'8 a'8 g'8 f'8 |
+			g'4 d'2. |
+			a'4. g'8 c''8 bes'8 a'8 g'8 |
+			d''2.~ d''8 d'8 |
+		}
+		{
+			f''4. g''16 a''16 g''2\fermata |
+		}
+	}
+}
+{% endif %}

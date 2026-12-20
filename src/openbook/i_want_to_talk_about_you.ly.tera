@@ -1,0 +1,91 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I Want To Talk About You"
+style = "Jazz"
+composer = "Billy Eckstine"
+poet = "Billy Eckstine"
+piece = "Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "22158b79-af16-4b25-96ae-1a2a28b0cb3d"
+location = "Jazz_Bible_50s:88"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Jazz_Bible_50s page: real_books_archive.gi/Jazz Bible Fakebook - Best Of 50s.pdf, PDF page 88 (printed page 68).
+	- form as printed: A (8 bars, 1st-bar pickup), A (8 bars), B (8 bars), A (8 bars with the final ending); AABA.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- the italic chords (Fm7 Bb7sus4) at the end of B are alternates printed in the scan; the final Fm7 Bb7 turnaround bar is written as printed.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	ees1:maj7 | bes2:m7 ees2:7 | aes1:maj7 | aes2:m7 des2:7 | \myEndLine
+	g2:m7 c2:7 | f2:m7 bes2:7 | g2:7.5+ c2:7 | f2:m7 bes2:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	ees1:maj7 | bes2:m7 ees2:7 | aes1:maj7 | aes2:m7 des2:7 | \myEndLine
+	g2:m7 c2:7 | f2:m7 bes2:7 | ees2:maj7 aes2:7 | ees1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes2:m7 ees2:7 | bes2:m7 ees2:7 | bes2:m7 ees2:7 | aes1:maj7 | \myEndLine
+	d4:m7 g2.:7 | c2:maj7 a2:m7 | d2:m7 g2:7 | c2:maj7 f4:m7 bes4:7sus4 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	ees1:maj7 | bes2:m7 ees2:7 | aes1:maj7 | aes2:m7 des2:7 | \myEndLine
+	g2:m7 c2:7 | f2:m7 bes2:7 | ees1:maj7 | f2:m7 bes2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Ballad"
+	\time 4/4
+	\key ees \major
+
+	\partial 4 ees''4 |
+
+	d''4 bes'4 r8 g'8 bes'8 c''8 | des''8 ees''8 des''2 ees''8 des''8 | c''8 aes'8 ees'4~ ees'8 f'8 aes'8 bes'8 | ces''8 des''8 ces''2 ces''4 |
+	bes'4 g'2.~ | g'8 c'8 g'8 g'16 ees'16 f'4~ \tuplet 3/2 { f'8 ees'8 f'8 } | g'1~ | g'2 r4 ees''4 |
+
+	d''4 bes'2 c''4 | des''8 ees''8 des''2 ees''8 des''8 | c''8 aes'8 ees'4~ ees'8 f'8 aes'8 bes'8 | ces''8 des''8 ces''2 ces''4 |
+	bes'4 g'2.~ | g'8 c'8 g'8 g'16 ees'16 f'4~ \tuplet 3/2 { f'8 ees'8 f'8 } | ees'1~ | ees'2 r4 ees'4 |
+
+	c''4~ \tuplet 3/2 { c''8 bes'8 g'8 } f'4. ees'8 | c''8 bes'8 g'8 f'8~ f'4. ees'8 | \tuplet 3/2 { c''4 c''4 aes'4 } \tuplet 3/2 { bes'4 c''4 des''4 } | ees''2. ees''4 |
+	\tuplet 3/2 { e''!8 e''8 e''8 } e''2 d''8 c''8 | e'!8 g'4.~ g'4. a'!8 | \tuplet 3/2 { d''4 d''4 d''4 } d''4 a'!8 d''8 | e''!2. ees''4 |
+
+	d''4 bes'4 r8 g'8 bes'8 c''8 | des''8 ees''8 des''2 ees''8 des''8 | c''8 aes'8 ees'4~ ees'8 f'8 aes'8 bes'8 | ces''8 des''8 ces''2 ces''8 ces''8 |
+	bes'4 g'2.~ | g'8 c'8 g'8 g'16 ees'16 f'4~ \tuplet 3/2 { f'8 ees'8 f'8 } | ees'1~ | ees'2 r2 |
+}
+{% endif %}

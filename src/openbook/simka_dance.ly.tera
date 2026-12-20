@@ -1,0 +1,63 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Simka Dance"
+style = "Folk"
+composer = "Traditional"
+piece = "Mod. Slow"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1d050147-d1b0-4d3a-981d-f78ae7198edf"
+location = "TheBook:309"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned TheBook page: real_books_archive.gi/The Book.pdf, PDF page 309 (printed page 298), labelled Jewish.
+	- form as printed: 18 bars in D minor, marked D.C. at the end (play again from the top); the D.C. repeat is not written out.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: 12 and 18 (low notes below the staff), 14 (dotted half on A3, one octave below the other cadences).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1:m | d1:m | d1:m | a1:7 | \myEndLine
+	a1:7 | a1:7 | d1:m | d1:m | \myEndLine
+	a1:7 | a1:7 | a1:7 | d1:m | \myEndLine
+	a1:7 | d1:m | a1:7 | d1:m | \myEndLine
+	a1:7 | d1:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Mod. Slow" 4 = 100
+	\time 4/4
+	\key d \minor
+
+	a'2 a'2 | bes'4 a'2 a'4 | bes'4 a'4 bes'4 a'4 | a'4 g'2. | g'2 g'2 | g'8 f'8 e'8 f'8 g'2 |
+	a'4 f'4 f'4 f'4 | f'8 e'8 d'8 e'8 f'2 | g'4 e'4 e'4 e'4 | e'8 d'8 cis'8 d'8 e'2 | e'4 g'4 f'4 e'4 | d'4 a'2. |
+	e'4 g'4 f'4 e'4 | d'4 a2. | e'4 g'4 f'4 e'4 | d'4 a'2. | e'4 g'4 f'4 e'4 | d'4 c'4 d'4 f'4 |
+}
+{% endif %}

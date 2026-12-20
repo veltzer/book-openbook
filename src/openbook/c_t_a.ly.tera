@@ -1,0 +1,94 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "C.T.A."
+style = "Jazz"
+composer = "Jimmy Heath, Miles Davis"
+piece = "Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "f52da37c-1864-4344-91e8-8641ec626f2f"
+location = "557_Standards:73"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Guitar - 557 Standards page: real_books_archive.gi/Guitar - 557 Standards.pdf, PDF page 73 (printed page 66).
+	- form as printed: A (6 bars, repeated, 1st/2nd endings), B (8-bar bridge on D9, G9, C9 and F9 sharp 11 chords), A (6 bars) and the 2nd ending.
+	- no tempo or style marking is printed; the tempo is an editorial practice suggestion.
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 6 (3rd note, F or G), bridge notes and the 2nd ending bar with the misplaced bar line: re-check against the scan.
+	- the glissandi at the end of the G9 and F9 bridge bars are not transcribed.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes2:7 aes2:7 | ges2:7 f2:7 | bes2:7 aes2:7 | ges2:7 f2:7 | \myEndLine
+		bes2:7 bes2:7/d | ees2:maj7 e2:dim |
+	} \alternative {
+		{ bes2/f g2:7 | c2:m7 f2:7 | \myEndLineVoltaNotLast }
+		{ bes4/f g4:7 c4:m7 f4:7 | bes1:6 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d1:9.11+ | s1 | g1:9.11+ | s1 | \myEndLine
+	c1:9.11+ | s1 | f1:9.11+ | s1 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes2:7 aes2:7 | ges2:7 f2:7 | bes2:7 aes2:7 | ges2:7 f2:7 | \myEndLine
+	bes2:7 bes2:7/d | ees2:maj7 e2:dim | bes4/f g4:7 c4:m7 f4:7 | bes1:6 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Swing" 4 = 160
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+		r8 bes'4. aes'8 ees'8~ ees'8 aes'8 | ges'8 des'8 ees'8 f'8 r2 |
+		bes'8 c''8 r4 aes'8 bes'8 r4 | ges'8 aes'8 r8 f'8~ f'4 r4 |
+		f'8 r8 r8 g'8 aes'8 aes'8 g'8 f'8 | g'8 bes'8 f'8 ees'8 d'8 c'8 r4 |
+	} \alternative {
+		{ f'4. g'8 r2 | g'8 fis'8 g'8 bes'8 a'8 d''8 r4 | }
+		{ f'4 d''4 ees'4 c''8 bes'8~ | bes'2. r4 | }
+	}
+
+	r8 g''8 g''8 g''8 g''8 r8 r8 g''8 | r4 r8 g''8~ g''8 g''4 g''8 |
+	e''2.~ e''8 e''8 | r1 |
+	r8 ees''8 ees''8 ees''8 ees''8 r8 r8 ees''8 | r4 r8 ees''8~ ees''8 ees''4 ees''8 |
+	d''2.~ d''8 d''8 | r1 |
+
+	r8 bes'4. aes'8 ees'8~ ees'8 aes'8 | ges'8 des'8 ees'8 f'8 r2 |
+	bes'8 c''8 r4 aes'8 bes'8 r4 | ges'8 aes'8 r8 f'8~ f'4 r4 |
+	f'8 r8 r8 g'8 aes'8 aes'8 g'8 f'8 | g'8 bes'8 f'8 ees'8 d'8 c'8 r4 |
+	f'4 d''4 ees'4 c''8 bes'8~ | bes'2. r4 |
+}
+{% endif %}

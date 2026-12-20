@@ -1,0 +1,65 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "S.K.J."
+style = "Jazz"
+composer = "Milt Jackson"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a9ad6b98-1668-44e0-99ce-423de1701a17"
+location = "557_Standards:322"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned 557 Standards page: real_books_archive.gi/Guitar - 557 Standards.pdf, PDF page 322 (printed page 315, lower half).
+	- form as printed: 12-bar blues in Bb (one chorus).
+	- no tempo or style marking is printed; "Jazz" is an editorial choice.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the last eighth of bars 3, 7 and 11 (low G) sits on ledger lines; check its pitch against a recording.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes1:7 | bes1:7 | bes1:7 | bes1:7 | \myEndLine
+	ees1:7 | ees1:7 | bes1:7 | g1:7.9-.5- | \myEndLine
+	c1:m7 | f1:7.9+ | bes1:7 | f2:7.9+ bes2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz"
+	\time 4/4
+	\key bes \major
+
+	\tuplet 3/2 { r8 bes'8 aes'8 } \tuplet 3/2 { f'8 ees'8 c'8 } \tuplet 3/2 { des'8 ees'8 c'8~ } c'4 | r1 |
+	\tuplet 3/2 { r8 bes'8 aes'8 } \tuplet 3/2 { f'8 ees'8 c'8 } \tuplet 3/2 { des'8 ees'8 c'8~ } c'8 g8 | aes'2 c''2 |
+	\tuplet 3/2 { r8 bes'8 aes'8 } \tuplet 3/2 { f'8 ees'8 c'8 } \tuplet 3/2 { des'8 ees'8 c'8~ } c'4 | r1 |
+	\tuplet 3/2 { r8 bes'8 aes'8 } \tuplet 3/2 { f'8 ees'8 c'8 } \tuplet 3/2 { des'8 ees'8 c'8~ } c'8 g8 | aes'2 des''2 |
+	\tuplet 3/2 { r8 bes'8 aes'8 } \tuplet 3/2 { f'8 ees'8 c'8 } \tuplet 3/2 { des'8 ees'8 c'8~ } c'4 | r1 |
+	\tuplet 3/2 { r8 bes'8 aes'8 } \tuplet 3/2 { f'8 ees'8 c'8 } \tuplet 3/2 { des'8 ees'8 c'8~ } c'8 g8 | aes'2 bes'2 |
+}
+{% endif %}
+

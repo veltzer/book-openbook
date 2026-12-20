@@ -1,0 +1,81 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Vienna Dreams"
+style = "Folk"
+piece = "Lively"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5b353cda-2ac1-4b2c-b742-61a3eac0f361"
+location = "TheBook:513"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned (handwritten) The Book page: real_books_archive.gi/The Book.pdf, PDF page 513 (printed page 502), "C Instruments", marked Viennese.
+	- form as printed: the whole tune is repeated (repeat sign at the start) with 1st/2nd endings: 16 bars, 8 bars (double bars between), 6 bars, then 1st ending (2 bars) or 2nd ending (note bar and a bar rest).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan of poor quality (broken staff lines, tiny noteheads).
+	- no composer is printed on the page; the tempo mark is read as dotted quarter = 168.
+	- uncertain: the pitch of the last note of the 1st ending (read as D), the third bar of ending 2 (one bar rest assumed from the printed multi-measure rest mark), and the octave jump e'' to e' in the first bar of the last line (bar 28).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g2. | b2.:m | a2.:m7 | d2.:9 | \myEndLine
+		a2.:m | d2.:aug | g2.:maj7 | g2.:6 | \myEndLine
+		g2. | g2.:dim | a2.:m7 | d2.:9 | \myEndLine
+		d2.:7 | d2.:7 | c2:m6 d4:7.9- | g2. | \myEndLine
+		g2. | b2.:m | a2.:m | d2.:7 | \myEndLine
+		a2.:m | d2.:aug | g2. | g2.:6 | \myEndLine
+		g2. | g2.:dim | a2.:m7 | a2.:m7 | \myEndLine
+		a2.:m7 | d2.:9 | \myEndLine
+	} \alternative {
+		{ g2. | g2. | \myEndLineVolta }
+		{ g2. | g2. | \myEndLine }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Lively" 4. = 168
+	\time 3/4
+	\key g \major
+
+	\repeat volta 2 {
+		d''2. | d''2 e''4 | d''2 c''4 | c''2. |
+		b'4 d''4 b'4 | d''4 bes'4 d''4 | a'2 g'4 | g'2. |
+		e'4 g'4 e'4 | g'2 e'4 | g'2 e'4 | e'2. |
+		fis'4 fis'4 g'4 | a'4 b'4 c''4 | c''2 b'4 | b'2. |
+		d''2. | d''2 e''4 | d''2 c''4 | c''2. |
+		b'4 d''4 b'4 | d''4 bes'4 d''4 | a'2 g'4 | g'2. |
+		d'4 cis'4 d'4 | g'2 fis'4 | e'4 a'4 c''4 | e''2 e'4 |
+		c''2. | b'2. |
+	} \alternative {
+		{ g'4 d'8 cis'8 d'8 e'8 | d'2. | }
+		{ g'4 r8 g'8 g'4 | r2. | }
+	}
+}
+{% endif %}

@@ -1,0 +1,91 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I'm Late"
+style = "Jazz"
+composer = "Sammy Fain"
+poet = "Bob Hilliard"
+piece = "Bright"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e9832ce6-1ee5-4357-8807-26564234fe93"
+location = "Jazz_Bible_50s:97"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Jazz Bible Fakebook - Best Of 50s page: real_books_archive.gi/Jazz Bible Fakebook - Best Of 50s.pdf, PDF page 97.
+	- form as printed: pickup, A - B - C - D (each 8 bars). From Walt Disney's Alice in Wonderland.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- D bar 4 / bar 5: the italic cue chords (F#m7b5 B7 over bar 4, Em7 over bar 5) are not transcribed.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	f1:7 | f1:7 | f1:7 | f1:7 | \myEndLine
+	c2:maj7 a2:m7 | d2:m7 g2:7 | c1:maj7 | c1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:7 | f1:7 | f1:7 | f1:7 | \myEndLine
+	e1:m7 | fis2:m7.5- b2:7.5+ | e1:m7 | a1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d2:m7 g2:7 | c1:maj7 | d2:m7 g2:7 | c1:maj7 | \myEndLine
+	fis2:m7.5- b2:7 | e1:m7 | a2:m7 d2:7 | d2:m7 g2:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	f1:7 | f1:7 | f1:7 | d1:7 | \myEndLine
+	c2:maj7 a2:7 | d2:m7 g2:7 | c2:maj7 f2:7 | c1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright"
+	\time 4/4
+	\key c \major
+
+	\partial 4 c'4 |
+
+	d'4 r4 r4 c'4 | d'4 r4 r4 c'8 c'8 | d'8 d'8 a'4 g'4 c'4 | d'4 r4 r4 g'4 |
+	e'4 g'4 c''4 e'4 | f'4 g'4 a'4 b'4 | c''4 g'4 a'4 e'4 | g'4 c'4 e'4 g'4 |
+
+	r4 d'2 c'4 | d'2. c'4 | d'4 a'4 g'4 c'4 | d'2 r4 g'4 |
+	e'4 fis'4 g'4 e'4 | fis'4 c''4 b'4 g'4 | e'4 e'4 e'4 e'4 | e'2. e'4 |
+
+	g'4 f'4 e'4 d'4 | c'4 c'4 c'4 a'4 | g'4 f'4 e'4 d'4 | c'2. c''4 |
+	b'4 a'4 g'4 fis'4 | e'4 e'4 e'4 e''4 | d''4 c''4 b'4 a'4 | g'4 ges'4 f'4 e'4 |
+
+	r4 d'2 c'4 | d'2. c'4 | d'4 c'4 a'4 g'4 | d''2. dis''4 |
+	e''4 c''4 g'4 e'4 | f'4 e''4 d''4 g'4 | c''4 c''4 c''4 c''4 | c''2. r4 |
+}
+{% endif %}

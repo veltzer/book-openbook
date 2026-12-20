@@ -1,0 +1,131 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "A Sassy Samba"
+style = "Jazz"
+composer = "Jimmy Heath"
+piece = "Relaxed Samba"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "bdda404b-49f4-4d91-ba34-49264d196543"
+location = "Worlds_Greatest_Fake_Book:361"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Worlds_Greatest_Fake_Book pages: real_books_archive.gi/The World's Greatest Fake Book.pdf, PDF pages 375-376, printed pages 361-362.
+	- form as printed: Intro (4-bar N.C. vamp, repeated, then 12 bars of band hits) - A (12 bars, 1st/2nd endings of 4 bars) - B (30 bars, ends with a repeat sign) - End (coda, 12 bars). Printed as "solos on form (AAB); after solos D.S. al Coda"; the segno, the To Coda sign and the D.S. are not encoded, the repeat sign at the end of B is encoded as one outer repeat around A and B.
+	- the "(2)" slash bars are two bars of rest; the piano fills marked "(pn)" (break bar, bars under the Eb7 and D7 hits) are not melody and are written as rests.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- the left edge of the scan is cropped (clef and time signature); key G major (one sharp, F#) and 4/4 were worked out from the visible sharp, the accidentals and the bar lengths. The tempo mark is read as half note = 85.
+	- uncertain: the held E5 whole note tied to a half note in the first bar of B (read as E5 both times; the scan could be read as F#5 on page 361); the dotted halves of the F#7 bars (read as A4); the pitch of the quarter notes B4 in B bars 9 and 10 (B or C); the D4 quarter at the end of B bar 10; B bar 12 half notes (B4, A4) and B bar 3 and 7 half notes (G4); the E5 or D5 in the G#o7 bars.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		s1 | s1 | s1 | s1 | \myEndLine
+	}
+	fis1:7.9+.5+ | fis1:7.9+.5+ | g1:maj7 | g1:maj7 | \myEndLine
+	fis1:7.9+.5+ | fis1:7.9+.5+ | g1:maj7 | g1:maj7 | \myEndLine
+	\endPart
+
+	\repeat volta 2 {
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1:maj7 | g1:maj7 | c1:m7 | f2:7sus4 f2:7 | \myEndLine
+		bes1:maj7 | bes1:maj7 | bes1:m7 | ees2:7sus4 ees2:7 | \myEndLine
+		aes1:maj7 | aes1:maj7 | a1:m7.5- | d1:7 | \myEndLine
+	} \alternative {
+		{
+			fis1:7.9+.5+ | fis1:7.9+.5+ | g1:maj7 | g1:maj7 | \myEndLineVolta
+		}
+		{
+			fis1:7.9+.5+ | fis1:7.9+.5+ | g1:maj7 | g1:maj7 | \myEndLine
+		}
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+		cis1:m7.5- | cis1:m7.5- | c1:7.11+ | c1:7.11+ | \myEndLine
+		b1:7.9+ | b1:7.9+ | e1:7.9+ | gis1:m7.5- | \myEndLine
+		a2:m7 g2/b | c2:maj7 d2:7 | g1:maj7 | g1:maj7 | \myEndLine
+		cis1:m7.5- | cis1:m7.5- | c1:7.11+ | c1:7.11+ | \myEndLine
+		b1:7.9+ | b1:7.9+ | e1:7.9+ | gis1:m7.5- | \myEndLine
+		a2:m7 g2/b | c2:maj7 d2:7 | fis1:7.5+ | fis1:7.5+ | \myEndLine
+		g1:maj7 | g1:maj7 | fis1:7.9+.5+ | fis1:7.9+.5+ | \myEndLine
+		g1:maj7 | g1:maj7 | \myEndLine
+	\endPart
+	}
+
+	\myMark "End"
+	\startPart
+	fis1:7.9+.5+ | fis1:7.9+.5+ | g1:maj7 | g1:maj7 | \myEndLine
+	fis1:7.9+.5+ | fis1:7.9+.5+ | g1:maj7 | g1:6 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Relaxed Samba" 2 = 85
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+		d''4 a'8 d''8~ d''8 a'4 d''8~ | d''8 a'4 d''8 d''4 a'4 | d''4 a'8 d''8~ d''8 a'4 d''8~ | d''8 a'4 d''8 d''4 a'4 |
+	}
+	d''4 a'8 d''8~ d''8 a'4 d''8~ | d''8 a'4 d''8 d''4 a'4 | r1 | r1 |
+	r1 | r1 | d''4 a'8 d''8~ d''8 a'4 d''8 | r1 |
+
+	\repeat volta 2 {
+	\repeat volta 2 {
+		r4 r8 d'8 g'4 b'4 | e''4-. d''4-. \tuplet 3/2 { b'8 c''8 b'8 } g'8 bes'8~ | bes'1~ | bes'2 r8 a'8 bes'8 c''8 |
+		a'4. f'8 f'4 g'8 f'8~ | f'2. r8 g'8 | \tuplet 3/2 { aes'8 bes'8 g'8 } aes'2.~ | aes'2 r2 |
+		r4 r8 ees'8 aes'4 bes'4 | des''4-. c''4-. \tuplet 3/2 { aes'8 bes'8 aes'8 } ees'8 g'8~ | g'1 | r4 r8 fis'8 g'4 gis'4 |
+	} \alternative {
+		{
+			a'2. g'8 a'8 | r4 r8 g'8 d''4-. ais'4 | a'4. a'8~ a'2~ | a'1 |
+		}
+		{
+			a'2. g'8 a'8 | r4 r8 g'8 e''4-. ais'4 | a'4. a'8~ a'2~ | a'2. g'4 |
+		}
+	}
+
+		e''1~ | e''2 d''4 e''4 | fis''16 g''16 fis''16 e''16 fis''2. | r4 r8 e''8 a''4 fis''8 bes'8 |
+		d''2 d''2 | r4 r8 a'8 d''4 b'8 dis'8 | g'2 g'2 | r2 e''4. d''8 |
+		b'4 g'8 e'8 g'8 a'8 g'8 a'8 | b'4 g'8 e'8 a'4-. d'4 | b'2 a'2 | r4 r8 b'8 c''4-. d''4-. |
+		e''1~ | e''2 d''4 e''4 | fis''16 g''16 fis''16 e''16 fis''2. | r4 r8 e''8 a''4 fis''8 bes'8 |
+		d''2 d''2 | r4 r8 a'8 d''4 b'8 dis'8 | g'2 g'2 | r2 e''4. d''8 |
+		b'4 g'8 e'8 g'8 a'8 g'8 a'8 | b'4 g'8 e'8 a'4-. d''4-. | a'2. g'8 a'8 | r4 r8 g'8 d''4-. ais'4 |
+		a'4. a'8~ a'2~ | a'2 r4 d''4-. | a'2. g'8 a'8 | r4 r8 g'8 e''4-. ais'4 |
+		a'4. a'8~ a'2~ | a'1 |
+	}
+
+	d''4 a'8 d''8~ d''8 a'4 d''8~ | d''8 a'4 d''8 d''4 a'4 | r1 | r1 |
+	r1 | r1 | d''4 a'8 d''8~ d''8 a'4 d''8 | r8 d''8 g''4 r2 |
+}
+{% endif %}

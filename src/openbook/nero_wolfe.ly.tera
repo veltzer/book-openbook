@@ -1,0 +1,91 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Nero Wolfe"
+style = "Pop"
+composer = "John Addison"
+piece = "Allegro"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3b310cc8-ab57-4473-a5d4-84f1c798104b"
+location = "TV_Fakebook:63"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned TV Fakebook page: real_books_archive.gi/The TV Fakebook - Hal Leonard.pdf, PDF page 63 (low-resolution scan).
+	- form as printed: pickup, 5 bars, 1st ending (3 bars) with repeat, 2nd ending (7 bars) then D.S. al Coda (To Coda after bar 5 of the second pass), Coda (3 bars). The segno and coda signs are not encoded; the Coda is the End part.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars (blurry scan): 1st ending bar 1 and 2nd ending bar 1 (c' a bes c'), 1st ending bar 2 (c' quarter on beat 3), the two sixteenths bes bes before the last 2nd-ending bar, Coda bar 1 (last note e').
+	- chord placement inside bars 7 (1st ending) and the Coda is approximate (labels sit between notes on the scan).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes1 | c1:7 | f1:maj7 | bes2.:maj7 bes4 | \myEndLine
+		c1 |
+	} \alternative {
+		{
+			c1 | f2:maj7 bes4.:maj7 f8:maj7 | f2:maj7 d2:7 | \myEndLineVolta
+		}
+		{
+			c1 | f2:maj7 bes4.:maj7 f8:maj7 | f1:maj7 | bes2 f2/a | \myEndLine
+			g4:m7 c4:7 f2 | c4/g f4 c4:7/e d4:m | a2.:7/cis d4:7.9- | \myEndLine
+		}
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	c1 | f2:maj7 bes4.:maj7 f8:maj7 | f4:maj7 f8 c8 f8 bes8 bes8 f8 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Allegro"
+	\time 4/4
+	\key f \major
+
+	\partial 4 g'8 a'8 |
+
+	\repeat volta 2 {
+		bes'4 bes'8 a'8 g'8 g'4 f'8 | e'2. f'8 g'8 | a'4 a'8 g'8 f'8 f'4 e'8 | d'2. g'8 f'8 |
+		e'4 g'4 f'4 d'4 |
+	} \alternative {
+		{
+			c'4 a4 c'4 g4 | a4 a8 g8 a8 c'4 a'8 ~ | a'2 r4 g'8 a'8 |
+		}
+		{
+			c'4 a4 bes4 c'4 | f'4 f'8 d'8 f'8 g'4 a'8 ~ | a'2 r2 | f'1 ~ |
+			f'4 g'4 a'4 c'4 | e'4 f'4 c'4. bes16 bes16 | a2. g'8 a'8 |
+		}
+	}
+
+	c'4 a4 bes4 e'4 | f'4 f'8 d'8 f'8 g'4 a'8 ~ | a'8 r8 a'8 g'8 a'8 bes'8 r8 a'8 |
+}
+{% endif %}

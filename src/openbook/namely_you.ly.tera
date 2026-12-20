@@ -1,0 +1,86 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Namely You"
+style = "Jazz"
+composer = "Gene de Paul"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "88c12079-e99d-43d5-91b2-933d911f81fe"
+location = "557_Standards:271"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned 557 Standards page: real_books_archive.gi/Guitar - 557 Standards.pdf, PDF page 271 (printed page 264).
+	- form as printed: 6 bars, then a 1st ending of 10 bars (bars 7-8 plus the 8-bar bridge) and a 2nd ending of 10 bars (a different bars 7-8 and a varied bridge) with a repeat between them.
+	- no tempo or style marking is printed; "Jazz" is an editorial choice.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the slashes over Dm7 D7(b9) Gm7 in the 2nd-ending bar 14 are read as chord rhythm only; the alternative chord Cm7/F over the last bar is not transcribed.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		bes2:maj7 ees2:7 | d2:m7 g2:m7 | c2:m7 f2:7 | bes2:maj7 d2:7.9+ | \myEndLine
+		g2:m g2:m7+ | g2:m7 c2:7 | \myEndLine
+	} \alternative {
+		{
+			c2:m7 f2:7 | bes2:maj7 bes2:7 | \myEndLineVolta
+			ees2:maj7 ees2:maj7/d | c2:m7 f2:7 | a2:m7.5- d2:7.9+ | g1:m7 | \myEndLineVolta
+			g2:m7 c2:7.9- | f2:maj7 d2:7 | g2:m7 c2:7 | c2:m7 f2:7 | \myEndLineVolta
+		}
+		{
+			c2:m7 f2:7 | f2:m7 bes2:7 | \myEndLine
+			ees2:maj7 ees2:maj7/d | c2:m7 f2:7 | a2:m7.5- d2:7.9- | g2:m7 aes2:7 | \myEndLine
+			bes2:maj7 ees2:7 | d4:m7 d4:7.9- g2:m7 | c2:m7 f2:7 | bes1:6 | \myEndLine
+		}
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz"
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+		f'4. e'8 f'4. ees'8 | f'4 c''4 bes'4 f'4~ | f'2 ees'4 g'4 | f'2. r4 |
+		d'4. cis'8 d'4. c'8 | d'4 a'4 g'4 d'4~ |
+	} \alternative {
+		{
+			d'2 c'4 ees'4 | d'2. r4 |
+			g'4. fis'8 g'4 a'8 bes'8 | d''4 c''4 a'4 f'4 | c''4. a'8 d'4 c''4 | bes'1 |
+			bes'4. g'8 c'4 bes'4 | a'2. c'4 | a'4 g'8 f'8 e'4 g'4 | f'1 |
+		}
+		{
+			d'2 c'4 g'4 | f'2. r4 |
+			g'4. fis'8 g'4 a'8 bes'8 | d''4 c''4 a'4 f'4 | ees''4 d''8 c''8 bes'4 a'4 | bes'2. aes'4 |
+			f'4. e'8 f'4. ees'8 | f'4 c''4 bes'2~ |
+			bes'4 c''2 a'4 | bes'2. r4 |
+		}
+	}
+}
+{% endif %}

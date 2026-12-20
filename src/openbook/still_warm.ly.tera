@@ -1,0 +1,72 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Still Warm"
+style = "Jazz"
+composer = "John Scofield"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "ec37a971-f7c7-4fef-8d7f-b321f629e95a"
+location = "Hal_Leonard_Real_Jazz_Book:330"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 330, printed page 330.
+	- form as printed: one through-composed 32-bar chorus in 4/4 (no rehearsal letters printed), ending with a fermata.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 32 (last bar): printed as tied two-note clusters (C and D); only the top voice (D, E, D, D) is kept.
+	- verify the exact beat on which the printed chord symbols change (bars 24 to 27).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e2/g aes2:6.9 | a2:m f2:maj7sus4 | d2/fis g2:7sus4.6 | g1:7sus4.6 | \myEndLine
+	e2/g aes2:6.9 | a2:m f2:maj7sus4 | d2/fis g2:7sus4.6 | c2/aes f2:sus4/a | \myEndLine
+	b1:m7.5+ | e2/c d2/c | d1/c | f1:m6/c | \myEndLine
+	f1:m6/c | g2/bes e2:13sus4 | d2:m7.5+ des2:9.11+ | bes1:7.5- | \myEndLine
+	a1:m7 | aes1:maj7.5+ | aes1:maj7.5+ | e2/g aes2:6.9 | \myEndLine
+	a2.:m a4:m/b | c2 c4./d c8/e | c2/e f2 | g2 f4./a g8/b | \myEndLine
+	g2/b c4. c8/d | c2./d c8/e f8 | f2 dis2/f | g1:7sus4 | \myEndLine
+	g1:7sus4 | g1:7sus4 | g1:7sus4 | g1:7sus4 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately"
+	\time 4/4
+	\key c \major
+
+	e''8 g''8 f''8 e''8 c''4. c''8~ | c''2 c''8 e''8 d''8 c''8 | d''4. e''8~ e''2~ | e''2. r4 |
+	e''8 g''8 f''8 e''8 c''4. c''8~ | c''4. g'8 c''8 e''8 d''16 e''16 c''8 | d''4. e''8~ e''2 | e''8 g''8 f''8 e''8 bes''4. g''8~ |
+	g''1 | e''8 g''8 f''8 e''8 d''2~ | d''1 | d''1~ |
+	d''2. r8 ees''8 | g''8 bes''8 aes''8 g''8 des'''4. bes''8~ | bes''2 g''4 bes''8 e''8~ | e''2~ e''4. e''8~ |
+	e''1 | e''1~ | e''1 | e''8 g''8 f''8 e''8 c''4. c''8~ |
+	c''2 c''4 b'16 bes'16 c''8~ | c''8 g'8 e'8 g'8 d'4 g'8 e'8~ | e'8 c''8~ c''4 c''4 g''4 | d''4 c''4 g''4. c''8~ |
+	c''4 f''4 g''16 a''16 d'''8 c'''8 g'8 | g''2 c'''4 g'''8 d'''8~ | d'''8 c'''4.~ c'''2 | e''8 g''8 f''8 e''8 c''8 a'8 e'8 f'8 |
+	a'8 c''8 e''8 g''8 r4 b''4 | b''8 c'''8 b''8 a''8 g''8 e''8 g''4 | g''8 f''8 d''8 e''8 e''8 a'8 c''4 | d''8 e''8 d''4 d''2\fermata |
+}
+{% endif %}

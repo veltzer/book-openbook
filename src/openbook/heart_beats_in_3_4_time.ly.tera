@@ -1,0 +1,116 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Heart Beats In 3/4 Time"
+style = "Waltz"
+piece = "Lively"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "39bdbf4a-d172-49eb-a200-a21517bed653"
+location = "TheBook:511"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned handwritten The Book (Commercial Music Fakebook) page: real_books_archive.gi/The Book.pdf, PDF page 511, printed page 500 ("C Instruments", Viennese waltz).
+	- form as printed: 1-beat pickup, then the whole tune (30 bars) repeated with a 1st ending (2 bars, the last beat is the pickup back into the repeat) and a 2nd ending (2 bars).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a handwritten scan.
+	- verify source attribution, copyright notice and reuse terms (no composer is printed on the page).
+	- uncertain: the first note of bar 28 (G5 or F5), the chord (C) shown over bars 4-5, the accent marks of the 2nd ending (not transcribed), and the tempo (read as quarter = 168).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+		c2:dim c4 | c4 c4:dim c4 | c2. | s2. | s2. | \myEndLine
+		c2.:dim | g2.:7 | s2. | f2:dim f4 | f4 f4:dim f4 | \myEndLine
+		d2.:m7 | g2.:7 | d2.:m | d2:m g4:7 | c2. | s2. | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c2.:7 | s2. | f2. | s2. | a2.:m7 | \myEndLine
+	d2.:9 | d2.:m7 | g2.:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c2:dim c4 | c4 c4:dim c4 | \myEndLine
+	a2.:7 | s2. | d2.:9 | d2:m g4:7 | \myEndLine
+	} \alternative {
+		{ c2. | s2. | \myEndLineVoltaNotLast }
+		{ c2. | s2. | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Lively" 4 = 168
+	\time 3/4
+	\key c \major
+
+	\partial 4 g'4 |
+	\repeat volta 2 {
+		gis'2 g'4 ~ |
+		g'4 fis'4 g'4 |
+		c''4 r4 c''4 |
+		c''2 e''4 |
+		b'2 d''4 |
+
+		g'2 c''4 |
+		g'4 b'4. b'8 |
+		b'2 a'4 |
+		gis'2 a'4 ~ |
+		a'4 gis'4 a'4 |
+
+		d''4 r4 d''4 |
+		d''2 f''4 |
+		e''2 d''4 |
+		c''2 d''4 |
+		e''2. ~ |
+		e''2. |
+
+		d''4 g'4 g'4 |
+		g'4 d''4 d''4 |
+		d''4 a'4 a'4 |
+		a'2. |
+		e''4 a'4 a'4 |
+
+		a'4 e''4 e''4 |
+		e''4 d''4 c''4 |
+		b'2 g'4 |
+
+		fis'2 g'4 ~ |
+		g'4 fis'4 g'4 |
+		e''4 r4 e''4 |
+		g''4 f''4 e''4 |
+		a'2 e''4 |
+		d''4 c''4 d''4 |
+	} \alternative {
+		{ c''2. ~ | c''2 g'4 | }
+		{ c''4 r8 c''8 c''4 | r2. | }
+	}
+}
+{% endif %}

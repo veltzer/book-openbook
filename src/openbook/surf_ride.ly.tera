@@ -1,0 +1,97 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Surf Ride"
+style = "Jazz"
+composer = "Art Pepper"
+piece = "Very fast"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "5ab17b6f-da00-4414-b0c0-a8c31cf394c9"
+location = "Hal_Leonard_Real_Jazz_Book:336"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF pages 338-339, printed pages 336-337.
+	- form as printed: 12-bar A (repeated, 1st ending C9 turnaround, 2nd ending in Bb), 8-bar bridge, D.C. al Coda, and a 3-bar Coda.
+	- the D.C. al Coda is not expanded; the Coda is written after the bridge as the End part.
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify the key change to Bb at the 2nd ending (printed key signature) and the accidentals in the 2nd ending (Abm7 Db7 bar, last note) and in the Gbm7 Cb7 bar (double flat, last two notes).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:6 | f2:9 fis2:dim7 | c1:6/g | fis1:7 | \myEndLine
+		f1:7 | f2:7 fis2:dim7 | c2:6/g f2:7 | e2:m7 a2:7.9- | \myEndLine
+		d2:m7 g2:7.5+.9- | g1:7.5+.9- |
+	} \alternative {
+		{ c1:9 | d2:m7 g2:7.5+.9- | \myEndLineVoltaNotLast }
+		{ bes1:9 | aes2:m7 des2:7 | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	ges1:maj7 | ges2:m7 ces2:7 | \myEndLine
+	e1:m7 | a1:7 | d1:m7 | g1:7.9- | \myEndLine
+	c1:m7 | f1:7 | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	c2:m7 f2:7 | bes1:9.11+ | s1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Very fast" 4 = 240
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+		c''8 d''8 e''8 c''8 r4 g'8 fis'8 | f'8 a'8 c''8 ees''8 r4 g'8 a'8 |
+		c''8 d''8 e''8 c''8 r8 g'8 a'8 bes'8~ | bes'2 r4 g'8 a'8 |
+		c''8 d''8 ees''8 c''8 r4 g'8 fis'8 | f'8 a'8 c''8 ees''8 r4 g'8 a'8 |
+		c''8 d''8 e''8 c''8 r8 g'8 a'8 b'8 | r8 e'8 d'8 cis'8 r8 bes'8 a'8 g'8 |
+		f'8 a'8 c''8 e''8 r4 g'8 b'8 | ees''8 g''8 r4 r4 g''8 f''8 |
+	} \alternative {
+		{
+			e''4 c''8 a'8 c''4 r4 | d''8 c''8 d''8 ees''8 r4 g'8 a'8 |
+		}
+		{
+			\key bes \major
+			d''4 bes'8 g'8 bes'4 r4 | ces''8 bes'8 aes'8 des''8 r8 des''8 ces''4 |
+		}
+	}
+
+	bes'4 ges'8 ees'8 ges'4 r4 | beses'8 aes'8 ges'8 ces''8 r4 ces''8 bes'8 |
+	g'4 e'8 d'8 e'4 r4 | g'8 fis'8 e'8 a'8 r8 a'8 g'4 | f'4 d'8 c'8 d'4 r4 | f'8 e'8 d'8 g'8 r4 g'8 f'8 |
+	ees'4 c'8 bes8 c'4 r4 | ees'8 d'8 c'8 f'8 r4 f'8 g'8 |
+
+	ees'8 d'8 c'8 f'8 r8 f'8 \tuplet 3/2 { g'8 bes'8 c''8 } | d''4 bes'8 g'8 c''2~ | c''1\fermata |
+}
+{% endif %}

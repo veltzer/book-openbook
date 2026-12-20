@@ -1,0 +1,250 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Granada"
+style = "Jazz"
+composer = "Agustin Lara"
+poet = "English by Dorothy Dodd"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "317d1795-f172-56e3-94ad-02fc80047eb4"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Agustin Lara, English by Dorothy Dodd - Granada.mxl.
+	- source revision: http://wikifonia.org/node/5078/revisions/6893/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 15, 16.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 81, 82, 83; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	a1:m |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	e1 |
+	f2 e2 |
+	s1 | \myEndLine
+	s1 |
+	f1 |
+	s2. |
+	e1 | \myEndLine
+	d4:m7 g2.:7 |
+	c1 |
+	c1:6 |
+	e1:m | \myEndLine
+	c4 c2:maj9 ees4:dim |
+	d8:m7 g2..:7 |
+	s1 |
+	g1:7 | \myEndLine
+	s1 |
+	s1 |
+	g1:9 |
+	g1:7 | \myEndLine
+	d4:m7 g2.:7 |
+	c4 c2.:6 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	c1 |
+	c1:6 |
+	e1:m | \myEndLine
+	c1 |
+	e1:m |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	b2.:7 b4:aug7 |
+	b1:7 |
+	c4 e2.:m | \myEndLine
+	s4 c2 e4:m |
+	b2.:7 b4:aug7 |
+	b2.:7 b4:aug7 |
+	e2:m cis2:dim | \myEndLine
+	g1:7 |
+	s1 |
+	c1 |
+	c1:6 | \myEndLine
+	e1:m |
+	c4 c2:maj7 ees4:dim |
+	d8:m7 g2..:7 |
+	s1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	g1:9 | \myEndLine
+	g1:7 |
+	d4:m7 g2.:7 |
+	c4 c2.:6 |
+	c1:6 | \myEndLine
+	s1 |
+	s1 |
+	c1 |
+	c1:7 | \myEndLine
+	f1 |
+	f1:m |
+	c1 |
+	f1:m6 | \myEndLine
+	c1 |
+	s1 |
+	f1:m |
+	s1 | \myEndLine
+	c1 |
+	s2. ees4:dim |
+	g1:7 |
+	s2. g4:9.5+ | \myEndLine
+	c2 f2:m |
+	c2 f2:m |
+	c2 f2:m |
+	c1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4. e'8 |
+	a'2 g'2 ~ |
+	g'4 e'4 c'4 d'4 |
+	e'8 g'4 f'8 e'2 ~ |
+	e'2. e'8 e'8 |
+	a'4. a'8 b'4 b'8 b'8 |
+	g'8 g'8 g'8 g'8 a'4 a'8 a'8 |
+	e'1 ~ |
+	e'2. e'8 gis'8 |
+	b'2 ~ b'8 b'8 b'8 b'8 |
+	c''4 d''4 \once \omit TupletBracket \times 2/3 { c''16 d''16 c''16 } b'8 ~ b'4 ~ |
+	b'2. e'8 gis'8 |
+	b'2 ~ b'8 b'8 b'8 c''8 |
+	b'8 b'8 c''4 ~ c''8 c''8 c''8 c''8 |
+	\time 3/4 f''4 \fermata c''4 a'4 |
+	\time 2/2 e''8 \once \omit TupletBracket \times 2/3 { e'16 gis'16 b'16 } e''8 e''8 r8 e''8 r8 e''8 |
+	f''4 g''4 r4 e'4 |
+	g'4 g'2 g'4 |
+	a'4 a'2 a'4 |
+	b'4 b'2 b'4 |
+	c''4 d''2 b'4 |
+	\once \omit TupletBracket \times 2/3 { a'16 b'16 a'16 } g'4. ~ g'2 ~ |
+	g'1 ~ |
+	g'1 ~ |
+	g'2 d'4 r4 |
+	g'4 g'2 g'4 |
+	a'4 a'2 a'4 |
+	b'4 b'2 b'4 |
+	c''4 d''2 b'4 |
+	c''16 d''16 c''16 b'16 a'4 ~ a'2 ~ |
+	a'1 ~ |
+	a'1 ~ |
+	a'2 r4 e'4 |
+	g'4 g'2 g'4 |
+	a'4 a'2 a'4 |
+	b'4 b'2 b'4 |
+	c''4 d''2 c''4 |
+	e''8 d''16 c''16 b'2. ~ |
+	b'1 ~ |
+	b'1 ~ |
+	b'2 r4 b'4 |
+	b'4 fis'2 g'4 |
+	a'4 b'2 d''4 |
+	\once \omit TupletBracket \times 2/3 { c''16 d''16 c''16 } b'8 ~ b'2 b'4 |
+	b'4 c''2 b'4 |
+	b'4 fis'2 g'4 |
+	a'4 fis'2 g'4 |
+	e'2 dis'4 e'4 |
+	g'1 ~ |
+	g'2 r4 e'4 |
+	g'4 g'2 g'4 |
+	a'4 a'2 a'4 |
+	b'4 b'2 b'4 |
+	c''4 d''2 b'4 |
+	\once \omit TupletBracket \times 2/3 { a'16 b'16 a'16 } g'4. ~ g'2 ~ |
+	g'1 ~ |
+	g'1 ~ |
+	g'2 d'4 r4 |
+	g'4 g'2 g'4 |
+	a'4 a'2 a'4 |
+	b'4 b'2 b'4 |
+	c''4 d''2 b'4 |
+	c''16 d''16 c''16 b'16 a'4 ~ a'2 ~ |
+	a'1 ~ |
+	a'1 ~ |
+	a'2 r4 g'4 |
+	c''4 c''2 c''4 |
+	bes'4 bes'2 bes'4 |
+	a'4 a'2 a'4 |
+	as'4 as'2 as'4 |
+	g'4 g'2 g'4 |
+	f'4 f'2 f'4 |
+	e'8 f'8 g'2. ~ |
+	g'2 r4 g'4 |
+	c''4 c''2 c''4 |
+	d''4 c''2 d''4 |
+	e''8 d''8 c''2 b'4 |
+	d''4 c''2 a'4 |
+	b'8 a'8 g'2 g'4 |
+	a'4 g'2 a'4 |
+	c''1 ~ |
+	c''1 ~ |
+	c''1 ~ |
+	c''4 r8 g'8 c'4. r8 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Gra -- na -- da, __ I'm fall -- ing un -- der your spell, __ And if you could speak what a
+	fas -- cin -- a -- ting tale you would tell, __ Of an age __ the world has long for --
+	got -- _ _ ten, __ Of an age __ that weaves a si -- lent mag -- ic in Gra -- na -- da
+	to -- day! _ _ _ _ _ _ _ _ _ The dawn in the sky greets the day with a sigh for Gra --
+	na -- _ _ da, __ For she can re -- mem -- ber the splen -- dour that once was Gra -- na --
+	_ _ _ da, __ It still can be found in the hills all a -- round as I wand -- er a --
+	long, __ En -- tranc'd by the beau -- ty be -- fore __ _ _ me, __ En tranc'd by a land
+	full of sun -- shine and flow -- ers and song. __ And when day is done and the sun starts
+	to set in Gra na -- _ _ da __ I en -- vy the blush of the snow -- clad Si -- er -- ra
+	Ne -- va -- _ _ _ da, __ For soon it will wel -- come the stars while a thou -- sand
+	gui -- tar play a soft hab -- an -- er -- _ ra, __ Then moon -- lit Gra -- na -- da will
+	live a -- gain the glor -- y of yes -- ter -- day, Ro -- man -- tic an gay! __
+}
+{% endif %}

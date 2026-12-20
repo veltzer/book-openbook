@@ -1,0 +1,85 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Li'l Liza Jane"
+style = "Jazz"
+composer = "Countess Ada De Lachau"
+piece = "Bright"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "36a63de6-b272-4f47-a2d2-8269da1eb029"
+location = "Jazz_Bible_50s:119"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Jazz Bible Fakebook - Best Of 50s page: real_books_archive.gi/Jazz Bible Fakebook - Best Of 50s.pdf, PDF page 119 (also titled Go Li'l Liza).
+	- form as printed: A (8 bars), B (8 bars), A (8 bars), B (8 bars); marked A, B, C, D here.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:maj7 | c1:maj7 | d1:m7 | g1:7 | \myEndLine
+	c1:maj7 | c1:maj7 | d2:m7 g2:7 | c1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c1:maj7 | f2:maj7 c2:maj7 | f2:maj7 c2:maj7 | d2:m7 g2:7 | \myEndLine
+	c1:maj7 | f2:maj7 c2:maj7 | d2:m7 g2:7 | c1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	c1:maj7 | c1:maj7 | d1:m7 | g1:7 | \myEndLine
+	c1:maj7 | c1:maj7 | d2:m7 g2:7 | c1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	c1:maj7 | f2:maj7 c2:maj7 | f2:maj7 c2:maj7 | d2:m7 g2:7 | \myEndLine
+	c1:maj7 | f2:maj7 c2:maj7 | d2:m7 g2:7 | c1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright"
+	\time 4/4
+	\key c \major
+
+	e'4 e'8 e'8 d'4 c'4 | e'4 g'4 g'2 | a'4 g'2 e'4 | g'1 |
+	e'4 e'4 d'4 c'4 | e'4 g'4 g'2 | e'4 e'2 d'4 | c'1 |
+
+	c''2. g'4 | a'2 g'2 | a'4 g'2 e'4 | g'2. r4 |
+	c''2. g'4 | a'2 g'2 | e'4 e'2 d'4 | c'2. r4 |
+
+	e'4 e'8 e'8 d'4 c'4 | e'4 g'4 g'2 | a'4 g'2 e'4 | g'1 |
+	e'4 e'4 d'4 c'4 | e'4 g'4 g'2 | e'4 e'2 d'4 | c'1 |
+
+	c''2. g'4 | a'2 g'2 | a'4 g'2 e'4 | g'2. r4 |
+	c''2. g'4 | a'2 g'2 | e'4 e'2 d'4 | c'2. r4 |
+}
+{% endif %}

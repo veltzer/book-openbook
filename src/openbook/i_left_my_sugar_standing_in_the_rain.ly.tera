@@ -1,0 +1,78 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I Left My Sugar Standing in the Rain"
+style = "Jazz"
+composer = "Sammy Fain"
+poet = "Irving Kahal"
+piece = "Medium"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "bf376245-3c0b-4d8d-8190-45e0ee5dff24"
+location = "Jazz_Bible_50s:82"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Jazz_Bible_50s page: real_books_archive.gi/Jazz Bible Fakebook - Best Of 50s.pdf, PDF page 82 (printed page 82).
+	- form as printed: 16 bars with a pickup, printed as A - A - B - A (four bars each, last bar ending on a half note and a half rest).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: the half note over Cm7 in bar 2 of each A (read as C5), the held G in bar 2 of B, and the second pickup note (read as F).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	c2:m7 d2:7 | d4:m7.5- g4:7 c2:m7 | d2:m7.5- g2:7 | c2:m7 d4:m7.5- g4:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c2:m7 d2:7 | d4:m7.5- g4:7 c2:m7 | d2:m7.5- g2:7 | c1:m7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f1:7 | c1:7 | a2:m7.5- d2:7 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	c2:m7 d2:7 | d4:m7.5- g4:7 c2:m7 | d2:m7.5- g2:7 | c2:m7 d4:m7.5- g4:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium"
+	\time 4/4
+	\key c \minor
+
+	\partial 4 ees'8 f'8 |
+	g'4 ees''4 fis'4 d''4 | d'8 f'8 aes'8 d''8 c''2 | d'8 ees'8 f'8 aes'8 g'8 d'8 ees'8 c'8~ | c'2 r4 ees'8 f'8 |
+	g'4 ees''4 fis'4 d''4 | d'8 f'8 aes'8 d''8 c''2 | d'8 ees'8 f'8 aes'8 g'8 d'8 ees'8 c'8~ | c'2 r4 gis'4 |
+	a'8 c''8 d''8 c''8 ees''8 d''8 c''8 a'8 | c''8 c''4 g'8~ g'2 | a'8 c''8 d''8 c''8 ees''8 d''8 c''8 a'8 | b'8 b'4 g'8~ g'4 ees'8 f'8 |
+	g'4 ees''4 fis'4 d''4 | d'8 f'8 aes'8 d''8 c''2 | d'8 ees'8 f'8 aes'8 g'8 c''8 b'8 c''8~ | c''2 r2 |
+}
+{% endif %}

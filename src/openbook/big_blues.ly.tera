@@ -1,0 +1,72 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Big Blues"
+style = "Jazz"
+composer = "Jim Hall"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7c021990-755a-48e4-9b24-89a1f058a1e7"
+location = "557_Standards:40"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned 557 Standards page: real_books_archive.gi/Guitar - 557 Standards.pdf, PDF page 40 (printed page 33, lower half).
+	- form as printed: 12-bar blues in F, repeated with 1st ending (bars 10-12) and 2nd ending (3 bars).
+	- no tempo or style marking is printed; "Jazz" is an editorial choice.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars 1 and 9 (last note) are printed as a flatted C (Cb); check against a recording.
+	- the chord of the 1st-ending bar 10 (Bb7) is not printed in the scan, so the bar carries no chord (a blues would have Bb7 there).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f1:7.9+ | bes1:7 | f1:7.9+ | f1:7.9+ | \myEndLine
+		bes1:7 | bes1:7 | f1:7.9+ | f1:7.9+ | \myEndLine
+		c1:7.9+ |
+	} \alternative {
+		{ s1 | f1:7.9+ | f1:7 | \myEndLineVolta }
+		{ c1:7.9+ | f1:7.9+ | f1:7.9+ | \myEndLine }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz"
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+		aes'4 f'2 ces''4 | bes'2 aes'4 bes'4 | f'2 f'8 f'8 r4 | r1 |
+		f''4 f'2 aes'4 | bes'2 d'4 f'4 | aes'2 f'8 f'8 r4 | r1 |
+		ees''4 c''2 ces''4 |
+	} \alternative {
+		{ bes'2 aes'4 bes'4 | f'2 f'8 f'8 r4 | r1 | }
+		{ bes'2 c''4 ees''4 | f''2 f''8 bes''8 r4 | r1 | }
+	}
+}
+{% endif %}

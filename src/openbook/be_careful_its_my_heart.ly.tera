@@ -1,0 +1,159 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Be Careful, It's My Heart"
+style = "Jazz"
+composer = "Irving Berlin"
+poet = "Irving Berlin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "4b8830ff-d0cc-5c35-b422-bcbfa9d85449"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Irving Berlin - Be Careful, It's My Heart.mxl.
+	- source revision: http://wikifonia.org/node/4899/revisions/6640/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 4, 8, 13, 20, 32, 34; the archive places successive symbols at the same offset.
+	- check the first ending at source measure 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	g2:m7/c c2:7 |
+	g2:m7/c c2:7 |
+	f2:6 g2:m7 | \myEndLine
+	gis2.:dim7 f4/a |
+	g2:m7/c c2:7 |
+	g2:m7/c c2:7 |
+	f2:6 g2:m | \myEndLine
+	gis2.:dim7 f4/a |
+	f2 e2:aug |
+	a2.:m7.5- d4:7.9- |
+	g2.:m7.5- c4:7 | \myEndLine
+	f2:maj7 f2:6 |
+	aes1/ees |
+	a1:6 |
+	g2:7 g2:9 | \myEndLine
+	g2.:m7/c c4:7 |
+	g2:m7/c c2:7 |
+	g2:m7/c c2:7 |
+	f2:6 g2:m7 | \myEndLine
+	gis2.:dim7 f4/a |
+	g2:m7/c c2:7 |
+	g2.:m7/c c4:7 |
+	a1:m7 | \myEndLine
+	d2.:7/a d4:7 |
+	g2:m g2:m9/d |
+	g1:m7.5- |
+	f2/c d2:m7 | \myEndLine
+	g1:7 |
+	g1:m7 |
+	g2:m7 c8:9 c4:7.9- f8:6 |
+	} \alternative {
+	{
+	b2:9 bes2:maj7 | \myEndLine
+	c2.:7sus4 c4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f2:6 ees2:6.9 | \myEndLineVoltaLast
+	}
+	}
+	f1:6 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r2 r4 c'4 |
+	\repeat volta 2 {
+	g'2 g'2 ~ |
+	g'2 f'8 e'4 f'8 ~ |
+	f'1 ~ |
+	f'2. c'4 |
+	g'4 g'4 g'4 g'4 |
+	g'4 g'4 f'8 e'4 d'8 ~ |
+	d'1 ~ |
+	d'2. c'4 |
+	c''4 c''4 c''4 c''4 |
+	c''4 es''2 d''4 |
+	bes'4 des''2 c''4 |
+	a'1 |
+	\times 2/3 { as'4 es'4 f'4 } as'4 bes'4 |
+	c''4 es''2 as'4 |
+	g'2 \times 2/3 { f'4 e'4 d'4 } |
+	c'2. c'4 |
+	g'2 g'2 ~ |
+	g'2 f'8 e'4 f'8 ~ |
+	f'1 ~ |
+	f'2. c'4 |
+	g'4 g'4 g'4 g'4 |
+	g'8 g'4 f'8 ~ f'4 e'4 |
+	d''1 ~ |
+	d''2. a'4 |
+	c''8 bes'4 a'8 ~ a'4 g'4 |
+	bes'8 a'4 g'8 ~ g'4 f'4 |
+	a'8 g'4 f'8 ~ f'4 e'4 |
+	g'2. d'4 |
+	f'2 f'2 ~ |
+	f'2 e'8 e'4 f'8 ~ |
+	} \alternative {
+	{
+	f'1 |
+	r2. r4 |
+	}
+	{
+	f'1 ~ |
+	}
+	}
+	f'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Be care -- ful, it's my heart. It's not my watch you're hold -- ing, it's my heart. It's
+	not the note I sent you that you quick -- ly burned. It's not the book I lent you that you
+	nev -- er re -- turned. Re -- mem -- ber, it's my heart. The heart with which so will --
+	ing -- ly I part. It's yours to take to keep or break, but please, be -- fore you start,
+	be care -- ful, it's my heart. heart.
+}
+{% endif %}

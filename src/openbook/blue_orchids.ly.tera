@@ -1,0 +1,83 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Blue Orchids"
+style = "Jazz"
+composer = "Hoagy Carmichael"
+poet = "Hoagy Carmichael"
+piece = "Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8fd6efb2-a793-46cc-a62b-c1e92febe169"
+location = "Jazz_Bible_50s:29"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Jazz_Bible_50s page: real_books_archive.gi/Jazz Bible Fakebook - Best Of 50s.pdf, PDF page 29 (printed page 29).
+	- form as printed: A (8 bars, pickup), B (8 bars), C (9 bars, printed as A2; the last bar is a half note and a half rest).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- no uncertain bars noted.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	f2:m7 bes2:7.9- | ees2:maj7 fis2:dim7 | f2:m7 bes2:7 | ees2:maj7 e2:dim7 | \myEndLine
+	f2:m7 bes2:7.9- | ees2:maj7 f2:7 | g2:maj7 d2:7 | g2:maj7 f4:m7 bes4:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d2:m7.5- g2:7 | c2:m7 fis2:dim7 | f2:m7 bes2:7 | ees1:maj7 | \myEndLine
+	d2:m7.5- g2:7 | c1:m7 | f1:7 | f2:m7 bes2:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	f2:m7 bes2:7.9- | ees2:maj7 fis2:dim7 | f2:m7 bes2:7 | g2:7.5+ c2:7 | \myEndLine
+	f2:m7 des2:7 | g2:m7 c2:7.5+ | f2:m7 bes2:7 | \myEndLine
+	ees1:maj7 | g2:m7 c2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Ballad"
+	\time 4/4
+	\key ees \major
+
+	\partial 8 bes8 |
+
+	c'8 c'8 bes'8 aes'8 ces'8 g'4 f'8 | d'8 ees'8 g'8 bes'8 ees''8 c''8 d''4 | bes'2~ bes'16 bes16 d'16 f'16 aes'8 g'8 | bes'2. r8 bes8 |
+	c'8 c'8 bes'8 aes'8 ces'8 g'4 f'8 | d'8 ees'8 g'8 bes'8 ees''4. c''8 | d''2 d'16 e'16 fis'16 a'16 e''8 d''8 | c''8 b'4. bes'2 |
+
+	aes'8 bes'8 c''8 aes'8 g'4. f'8 | ees'8 g'8 c''8 ees''8 d''4. c''8 | bes'8 bes4. r16 bes16 d'16 f'16 aes'8 g'8 | bes'1 |
+	aes'8 bes'8 c''8 aes'8 c''4 bes'8 aes'8 | g'8 bes'8 ees''4~ ees''4. ees''8 | d''8 c''8 a'8 f'8 ees'8 ees'8 c''8 c''8 | d'2. r8 bes8 |
+
+	c'8 c'8 bes'8 aes'8 ces'8 g'4 f'8 | d'8 ees'8 g'8 bes'8 ees''8 c''8 d''4 | bes'2~ bes'16 bes16 d'16 f'16 aes'8 bes'8 | g'1 |
+	f'8 f'8 aes'8 c''8 ees''2 | d''8 d''8 bes'8 bes'8 aes'4. g'8 | c'8 c'8 bes'8 aes'8 g'8 ees'8 f'4 |
+	ees'1~ | ees'2 r2 |
+}
+{% endif %}

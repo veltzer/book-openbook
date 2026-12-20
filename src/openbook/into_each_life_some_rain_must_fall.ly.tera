@@ -1,0 +1,86 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Into Each Life Some Rain Must Fall"
+style = "Jazz"
+composer = "Doris Fisher, Allan Roberts"
+piece = "Medium"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "3a5bd8f6-e6af-480c-a2c6-ea0773b07dfd"
+location = "Jazz_Bible_50s:102"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Jazz_Bible_50s page: real_books_archive.gi/Jazz Bible Fakebook - Best Of 50s.pdf, PDF page 102 (printed page 102).
+	- form as printed: A (8 bars) - A (8 bars) - B (8 bars) - A (8 bars), each part ending with a half note and a half rest or a held note.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: the chords of the last bar of each held ending (read as a continuation of the previous bar),.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:maj7 | b2:m7.5- bes2:m7 | a4:m7 d4:7 g4:m7 c4:7 | f1:maj7 | \myEndLine
+	f1:maj7 | ees2:7 d2:7 | g1:m7 | a2:m7.5- d2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:m7 | a2:m7 aes2:m7 | g1:m7 | c1:7 | \myEndLine
+	g2:m7 c2:7 | g2:m7 c2:7 | f1:maj7 | f1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a1:7 | a1:7 | d1:7 | d1:7 | \myEndLine
+	g1:7 | g1:7 | c1:7 | c1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	f1:maj7 | b2:m7.5- bes2:m7 | a1:m7 | d1:7 | \myEndLine
+	g1:m7 | c1:7 | f1:maj7 | g2:m7 c2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium"
+	\time 4/4
+	\key f \major
+
+	r8 c'4. f'4 a'4 | d''2~ d''8 des''4. | c''2. c'8 a'8~ | a'2. c'4 |
+	c'4 f'2 a'4 | bes'8 bes'4. r8 a'4. | g'1~ | g'2 r2 |
+
+	r8 d'4. g'4 bes'4 | d''2~ d''8 des''4. | d''2. g'8 bes'8~ | bes'2. d'4 |
+	c'2 e'4 g'4 | d''2. des''4 | c''1~ | c''2 r2 |
+
+	a'2 gis'4 a'4 | e''2. a'4 | e''2 c''4 a'4 | fis'2. fis'4 |
+	g'8 a'4. fis'4 g'4 | d''2. g'4 | d''4 c''4 c''4 b'4 | c''1 |
+
+	r8 c'4. f'4 a'4 | d''2~ d''8 des''4. | c''2. a'4 | e''2. d''4 |
+	d'2 g'4 bes'4 | d''4 bes'2 e'4 | f'1~ | f'2 r2 |
+}
+{% endif %}

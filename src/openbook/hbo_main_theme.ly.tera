@@ -1,0 +1,70 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "HBO Main Theme"
+style = "Pop"
+composer = "Ferdinand Jay Smith III"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "9f0fcf41-10eb-4795-a0e1-68d290b7c614"
+location = "TV_Fakebook:40"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned TV Fakebook page: real_books_archive.gi/The TV Fakebook - Hal Leonard.pdf, PDF page 40 (low-resolution scan).
+	- form as printed: pickup and 14 bars, one pass, ending on two tied whole notes over A.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars (blurry scan): bar 11 (triplet pitches e'' b'' b'') and bar 12 (first note a'' of the beamed group).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	e1:m | e1:m | a1 | a1 | \myEndLine
+	e1:m | e1:m | a1 | a1 | \myEndLine
+	e1:m | e1:m | a1 | a1 | \myEndLine
+	a1 | a1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately"
+	\time 4/4
+	\key e \minor
+
+	\partial 4 e'8 fis'8 |
+
+	g'4. fis'8 g'4. fis'8 | g'8 fis'8 e'2 e'8 b'8 |
+	a'8 e'16 a'16 b'8 a'16 b'16 \tuplet 3/2 { d''4 g'4 b'4 } | a'2 g'4 fis'4 |
+	g'8 fis'8 e'2. | g'8 fis'8 e'2 e'8 b'8 |
+	a'8 e'16 a'16 b'8 a'16 b'16 \tuplet 3/2 { e''4 b'4 b'4 } | a'2 g'4 fis'4 |
+	g'8 fis'8 e'2. | g'8 fis'8 e'2 e'8 b'8 |
+	a'8 e'16 a'16 b'8 a'16 b'16 \tuplet 3/2 { e''4 b''4 b''4 } | a''8 e'16 a'16 b'8 a'16 b'16 \tuplet 3/2 { e''4 b'4 d''4 } |
+	e''1 ~ | e''1 |
+}
+{% endif %}

@@ -1,0 +1,80 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Phoebe's Samba"
+style = "Jazz"
+composer = "Benny Green"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "7488218a-8f79-4945-a830-91f8b8f10182"
+location = "Hal_Leonard_Real_Jazz_Book:276"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned page of the Hal Leonard Real Jazz Book: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 274 (printed page 276), the second tune on the page.
+	- form as printed: bar 1 (C7#9(b13) turnaround) - repeated strain of 38 bars with 1st/2nd endings (Fm, Fm).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- the page prints only the tempo mark (quarter = 136) and no style marking; "Samba" is taken from the title.
+	- bar 1 has no chord printed; C7#9(b13) is copied from the identical last bar of the 1st ending.
+	- uncertain bars: 3 and 19 (the note under the natural sign: read as F in bar 3 and as D natural in bar 19, they may be the same), 8, 24, 39 (low notes below the staff).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:7.9+.13- |
+	\repeat volta 2 {
+	f1:m7 | f1:m7 | bes2:m7 ees2:7 | ees1:7 | aes2.:maj7 ees4/des | \myEndLine
+	ees1/des | c2:m7 ges2:7 | f2:7 f2:7.13- | bes1:m7 | c1:m7 | des1:m7 | ges2:13 c2:9.11+ | b2:maj7 e2:maj7 | bes2:m7 a2:7 | \myEndLine
+	aes1:maj7 | c1:7.9+.13- | f1:m7 | f1:m7 | bes2:m7 ees2:7 | ees1:7 | \myEndLine
+	aes2.:maj7 c4/d | c1/d | c2:m7 ges2:7 | f2:7 f2:7.13- | bes1:m7 | c1:m7 | des1:maj7 | \myEndLine
+	c2:m7 f2:7.13- | bes1:m7 | c1:m7 | b1:m7 | d2/e f2:7.13- | bes1:m7 | c1:m7 | \myEndLine
+	des1:maj7 | ees2/g ees2/c | f2:m f2/a | bes2:m7 c2:7 |
+	} \alternative {
+	{ f1:m | c1:7.9+.13- | \myEndLineVolta }
+	{ f1:m | \myEndLine }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Samba" 4 = 136
+	\time 4/4
+	\key aes \major
+
+	r8 c''4. bes'8 r8 aes'8 r8 |
+	\repeat volta 2 {
+		bes'4 r8 bes'8 r4 aes'4~ | aes'4 r4 ees'4 f'4 | des'4 r8 des'8 r4 des'4~ | des'8 aes'4. g'8 r8 f'8 r8 | f'4 r8 bes'8 r4 g'4~ |
+		g'1 | ees'2 bes2 | a2 f'2 | c''4. aes'8~ aes'4 f'8 r8 | bes'4. g'8~ g'4 ees'8 r8 | aes'4 r8 f'8~ f'4 d'8 r8 | ges'2 ges'2 | dis'1 | des'1 |
+		c'4 r8 c'8 r4 c'4 | r8 c''4. bes'8 r8 aes'8 r8 | bes'4 r8 bes'8 r4 aes'4~ | aes'4 r4 ees'4 d'4 | des'4 r8 des'8 r4 des'4~ | des'8 aes'4. g'8 r8 f'8 r8 |
+		f'4 r8 bes'8 r4 g'4~ | g'1 | ees'2 bes2 | a2 f'2 | c''4. aes'8~ aes'4 f'8 r8 | bes'4. g'8~ g'4 ees'8 r8 | f'1 |
+		ees'4 r4 f'2 | c''4. aes'8~ aes'4 f'8 r8 | bes'4. g'8~ g'4 ees'8 r8 | fis'4 r8 aes'8 r8 aes'8 r4 | fis'4 r4 f'2 | c''4. aes'8~ aes'4 f'8 r8 | bes'4. g'8~ g'4 ees'8 r8 |
+		aes'4 r8 f'8~ f'4 des'8 r8 | g'2 ees'2 | f'2 a2 | \tuplet 3/2 { des'4 c'4 ees'4 } \tuplet 3/2 { bes4 c'4 aes4 } |
+	} \alternative {
+		{ f4 r4 r2 | r8 c''4. bes'8 r8 aes'8 r8 | }
+		{ f4 r4 r2 | }
+	}
+}
+{% endif %}

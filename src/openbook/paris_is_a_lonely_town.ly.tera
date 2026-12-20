@@ -1,0 +1,172 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Paris is a Lonely Town"
+style = "Jazz"
+composer = "Harold Arlen"
+poet = "Yip Harburg"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c4366750-b1b7-57c3-8258-a6eb5fb5cae2"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Harold Arlen, Yip Harburg - Paris is a Lonely Town.mxl.
+	- source revision: http://wikifonia.org/node/11422/revisions/15395/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 24, 43; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	f2 c2:aug7 |
+	f2:9 c2:aug7 |
+	f1:9 | \myEndLine
+	d2:m6 c2:aug7 |
+	f2:9 c2:aug7 |
+	f2 c2:aug7 |
+	ees1:m6 | \myEndLine
+	g1:aug7 |
+	bes2:9 des2:9 |
+	s2 g4:m7 c4:aug7 |
+	f2:6 ees2:9 | \myEndLine
+	des2. c4:7 |
+	f2:maj7 d2:7 |
+	g2:aug7 c2:9 |
+	f2 c2:aug7 | \myEndLine
+	f1:9 |
+	f2 fis2:dim |
+	aes2:dim c2:7 |
+	d2:aug7 g2:9 | \myEndLine
+	aes2.:9 g4:9 |
+	bes2:9 des2:9 |
+	bes2:m6 g4:m7 c4:aug7 |
+	f2:6 fis2:9 | \myEndLine
+	d1:7 |
+	ges2:7 f2:7 |
+	ges2:7 f2:9 |
+	bes2. f4:aug7 | \myEndLine
+	c4:9 f4:aug7 bes8:9 f4.:aug7 |
+	aes2:7 g2:7 |
+	aes2:7 g2:9 |
+	bes1:m | \myEndLine
+	bes2. des8:9 c8:9 |
+	f2 fis2:dim |
+	aes2:dim c2:aug7 |
+	f2:6 c2:aug7 | \myEndLine
+	f2:9 d2:aug7 |
+	g1:9 |
+	des1:7.5- |
+	aes2:9 g2:9 | \myEndLine
+	bes2:9 g2:aug7 |
+	c1:7.9- |
+	f2:m f2:m5+ |
+	f2:m6 f2:m5+ | \myEndLine
+	f2:m f2:m5+ |
+	f1:6 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r2 r4 r8 c'8 |
+	gis'8. a'16 f'8. c'16 gis'8. a'16 c''8. c'16 |
+	\once \omit TupletBracket \times 2/3 { gis'8 a'8 gis'8 } \once \omit TupletBracket \times 2/3 { g'8 f'8 c'8 } gis'8. g'16 c''4 |
+	d''8 d''4. ~ d''2 |
+	r2 r4 r8 c'8 |
+	gis'8. a'16 f'8. c'16 gis'8. a'16 c''8. c'16 |
+	\once \omit TupletBracket \times 2/3 { gis'8 a'8 gis'8 } \once \omit TupletBracket \times 2/3 { g'8 f'8 c'8 } gis'8. g'16 c''4 |
+	es''8 es''4. ~ es''2 |
+	R1 |
+	d'8. f'16 g'8. f'16 g'4. f'8 |
+	g'4. f'8 c''8. bes'16 \once \omit TupletBracket \times 2/3 { gis'8 f'8 es'8 } |
+	f'4. es'8 f'4. es'8 |
+	f'2. r8 c'8 |
+	gis'8 a'4 c'8 gis'8 a'4 c'8 |
+	gis'8. a'16 a'8. c'16 gis'8 a'4. |
+	d''4 c''4 d''4 es''4 |
+	d''2. r8 f'8 |
+	b'8 c''4 f'8 bes'8 c''4 f'8 |
+	b'8. c''16 c''8. f'16 bes'8 c''4. |
+	es''4 d''4 es''4 f''4 |
+	es''2. r4 |
+	d'8. f'16 g'8. f'16 g'4. f'8 |
+	g'4. f'8 c''8. bes'16 \once \omit TupletBracket \times 2/3 { gis'8 f'8 es'8 } |
+	f'1 ~ |
+	f'4 r4 r2 |
+	c''8. c''16 c''8. c''16 c''8 f'4. |
+	c''8. d''16 es''8. d''16 c''8 f'4. |
+	d''2. r8 f'8 |
+	as'8. as'16 as'8. f'16 as'8 f'4. |
+	d''8. d''16 d''8. d''16 d''8 g'4. |
+	d''8. e''16 f''8. e''16 d''8 g'4. |
+	d''2. \once \omit TupletBracket \times 2/3 { a'8 bes'8 a'8 } |
+	g'2. r8 c'8 |
+	gis'8. a'16 f'8. c'16 gis'8. a'16 c''8. c'16 |
+	\once \omit TupletBracket \times 2/3 { gis'8 a'8 gis'8 } \once \omit TupletBracket \times 2/3 { g'8 f'8 c'8 } gis'8. g'16 c''4 |
+	r8 d''4 c''8 d''4 es''4 |
+	d''8 d''8 c''8 c''8 d''4 e''4 |
+	f''2 ~ \times 2/3 { f''4 d''4 f'4 } |
+	g'2. f'4 |
+	f''2 d''2 |
+	r8 d'8 f'8 g'8 as'8 g'8 f'4 |
+	a'8 g'8 f'2. |
+	r2 r2 |
+	r2 r2 |
+	r2 r2 |
+	f'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	The glam -- our's gone the shades are down and Par -- is is on -- ly a lone -- ly town
+	lone -- ly. When love's a laugh and you're the clown, then Par -- is is on -- ly a
+	drear -- y town, drear -- y! For the love -- less clown this town's a wear -- y mer --
+	ry -- go round, and round, and round. The chest -- nut, the wil -- low, the col -- ors of
+	U -- tril -- lo turn to grey, grey hues. The band play -- ing Be -- zet a -- long the
+	Champs El -- y -- see sounds like way down blues. Par -- is is a drear -- y lone -- ly oh
+	so lone -- _ ly town. Where's that shi -- ning flow -- er "'neath" the Eif -- fel To --
+	wer? Where's that fair -- y land of gold. _ Is -- n't it a pi -- ty that this ma -- gic
+	ci -- ty turned su -- den -- ly cold. The chim -- ney's moan, the riv -- er cries, each
+	glam -- or -- ous bridge is a bridge of sighs Ri -- ver, ri -- ver, won't you be my lo --
+	ver? Don't turn me down. For Pa -- ris is such a lone -- ly ly Lone _ ly town.
+}
+{% endif %}

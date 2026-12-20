@@ -1,0 +1,161 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Wanna Be Loved"
+style = "Jazz"
+composer = "John Green"
+poet = "Billy Rose, Edward Heyman"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6045ed66-1db6-56e5-aafd-1f5225eb79a6"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Green, Billy Rose and Edward Heyman - I Wanna Be Loved.mxl.
+	- source revision: http://wikifonia.org/node/3871/revisions/15933/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 34; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 g4:7 g4:aug7 |
+	\repeat volta 2 {
+	c1:maj7 |
+	f1:7 |
+	c1:maj7 | \myEndLine
+	ees2.:m7 aes4:7 |
+	d4:m7 aes4:7 g4:7 cis4:dim7 |
+	d2:m7 g2:7 |
+	c2.:maj7 cis4:dim7 | \myEndLine
+	d2:m7 g4:7 g4:aug7 |
+	c1:maj7 |
+	s1*5/8 f4.:7 |
+	c1:maj7 | \myEndLine
+	ees2.:m7 aes4:7 |
+	d4:m7 aes4:7 g4:7 cis4:dim7 |
+	d2:m7 g2:7 |
+	c1:maj7 | \myEndLine
+	g2:m7 c2:7 |
+	f1:maj7 |
+	s1 |
+	b2:m7 e2:7 | \myEndLine
+	b2:m7 e2:7 |
+	a1:m7 |
+	s1 |
+	d1:7 | \myEndLine
+	d2:m7 g4:7 g4:aug7 |
+	c1:maj7 |
+	f1:7 |
+	c1:maj7 | \myEndLine
+	ees2.:m7 aes4 |
+	d4:m7 aes4:7 g4:7 cis4:dim7 |
+	d1:m7 |
+	c2:maj7 aes2:7 | \myEndLine
+	} \alternative {
+	{
+	d2:m7 g4:7 g4:aug7 | \myEndLineVoltaNotLast
+	}
+	{
+	c2 f2:m | \myEndLineVoltaLast
+	}
+	}
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r8 g'8 \once \omit TupletBracket \times 2/3 { g'8 g'8 g'8 } |
+	\repeat volta 2 {
+	g'2 ~ g'8 c'8 e'8 g'8 |
+	b'4 b'4 ~ b'8 d''8 \once \omit TupletBracket \times 2/3 { d''8 d''8 d''8 } |
+	d''2 c''8 e'4 g'8 |
+	bes'2. as'4 |
+	g'8 g'8 bes'8 bes'8 g'8 g'8 f'8 e'8 |
+	d'4 d'4 ~ d'8 c''4 c''8 |
+	c''2. r4 |
+	r2 r8 g'8 \once \omit TupletBracket \times 2/3 { g'8 g'8 g'8 } |
+	g'2 ~ g'8 c'8 e'8 g'8 |
+	b'4 b'4 ~ b'8 d''8 \once \omit TupletBracket \times 2/3 { d''8 d''8 d''8 } |
+	d''2 c''8 e'4 g'8 |
+	bes'2. as'4 |
+	g'8 g'8 bes'8 bes'8 g'8 g'8 f'8 e'8 |
+	d'4 d'4 ~ d'8 c''4 c''8 |
+	c''1 ~ |
+	c''4 r4 r8 c'8 d'8 dis'8 |
+	e'8 g'8 f'8 e'8 ~ e'8 c'8 d'8 dis'8 |
+	e'8 g'4 f'8 ~ f'8 e'8 d'8 c'8 |
+	e'2 e'2 ~ |
+	e'2 r8 e'8 fis'8 gis'8 |
+	a'8 c''8 b'8 a'8 ~ a'8 e'8 fis'8 gis'8 |
+	a'8 b'4 c''8 ~ c''8 a'8 b'8 c''8 |
+	d''2 d''2 ~ |
+	d''2 r8 g'8 \once \omit TupletBracket \times 2/3 { g'8 g'8 g'8 } |
+	g'2 ~ g'8 c'8 e'8 g'8 |
+	b'4 b'4 ~ b'8 d''8 \once \omit TupletBracket \times 2/3 { d''8 d''8 d''8 } |
+	d''2 c''8 e'4 g'8 |
+	bes'2. as'4 |
+	g'8 g'8 bes'8 bes'8 g'8 g'8 f'8 e'8 |
+	d'4 d'4 ~ d'8 c''8 \once \omit TupletBracket \times 2/3 { c''8 c''8 c''8 } |
+	c''2 r2 |
+	} \alternative {
+	{
+	r2 r8 g'8 \once \omit TupletBracket \times 2/3 { g'8 g'8 g'8 } |
+	}
+	{
+	c''1 ~ |
+	}
+	}
+	c''2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I wan -- na be loved with in -- spir -- a -- tion, I wan -- na be loved start -- ing to --
+	night. In -- stead of mere -- ly hold -- ing con -- ver -- sa -- tion, hold me tight. I
+	wan -- na be loved I crave af -- fec -- tion, those kiss -- es of yours I'd glad -- ly
+	share. I want your eyes to shine in my dir -- ec -- tion, make me care! I want the kind of
+	ro -- mance that should be strong and e -- qual -- ly as tend -- er I on -- ly ask for the
+	chance to know the mean -- ing of the word sur -- ren -- "\"der.\"" I wan -- na be
+	thrilled by on -- ly you dear. I wan -- na be thrilled by your car -- ess. I wan -- na
+	find each dream of mine come true, dear, I wan -- na be loved. I wan -- na be
+}
+{% endif %}

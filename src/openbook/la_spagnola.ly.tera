@@ -1,0 +1,143 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "La Spagnola"
+style = "Waltz"
+piece = "Brightly"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "d9ef093c-593e-48ca-a746-26f3238fad6e"
+location = "TheBook:467"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned handwritten The Book (Commercial Music Fakebook) page: real_books_archive.gi/The Book.pdf, PDF page 467, printed page 456 ("C Instruments", Italian waltz).
+	- form as printed: 8-bar section in F minor repeated, 20-bar section in F minor, then (key signature changes to F major) an 11-bar section repeated with a 1st ending (5 bars) and a 2nd ending (5 bars).
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a handwritten scan.
+	- verify source attribution, copyright notice and reuse terms (no composer is printed on the page).
+	- the two bars of rhythm slashes (bars 25-26) are written as rests; the tempo mark is read as quarter = 152; staccato dots and accents are not transcribed.
+	- uncertain: the pitches of the low notes in bars 29-33 (F major section) and the chord of bar 28 (read as C7).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		f2.:m | bes2.:m | f2.:m | s2. | \myEndLine
+		c2.:7 | s2. | f2.:m | s2. | \myEndLine
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	c2.:7 | s2. | f2.:m | s2. | \myEndLine
+	c2.:7 | s2. | f2.:m | s2. | \myEndLine
+	bes2.:m | s2. | f2.:m | s2. | \myEndLine
+	g2.:7 | s2. | c4 des2 | c4 des2 | \myEndLine
+	s2. | s2. | c2. | c2.:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	\repeat volta 2 {
+		f2. | s2. | c2.:7 | s2. | \myEndLine
+		c2.:7 | s2. | f2. | s2. | \myEndLine
+		f2. | s2. | g2.:m | \myEndLine
+	} \alternative {
+		{ c2.:7 | s2. | s2. | f2. | s2. | \myEndLineVoltaNotLast }
+		{ c2.:7 | c2.:7 | s2. | f2. | s2. | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Brightly" 4 = 152
+	\time 3/4
+	\key f \minor
+
+	\repeat volta 2 {
+		c''4 c''4 c''4 |
+		c''4 des''4 ees''4 |
+		\tuplet 3/2 { des''8 ees''8 des''8 } c''2 ~ |
+		c''2. |
+		bes'4 bes'4 bes'4 |
+		\tuplet 3/2 { bes'8 c''8 bes'8 } aes'4 g'4 |
+		f'2. ~ |
+		f'2. |
+	}
+
+	g'4 g'4 g'4 |
+	g'4 aes'4 bes'4 |
+	c''2 aes'4 |
+	c''2. |
+	g'4 g'4 g'4 |
+	g'4 aes'4 bes'4 |
+	c''2. ~ |
+	c''2. |
+
+	f''4 f''4 f''4 |
+	\tuplet 3/2 { f''8 g''8 f''8 } ees''4 des''4 |
+	c''4 aes'4 bes'4 |
+	c''2. |
+	b'4 b'4 b'4 |
+	\tuplet 3/2 { b'8 c''8 b'8 } aes'4 g'4 |
+	c''4 des''4 des''4 |
+
+	c''4 des''4 des''4 |
+	r2. |
+	r2. |
+	c''4 r4 r4 |
+	c''2. |
+
+	\key f \major
+	\repeat volta 2 {
+		a'2. |
+		c''2. |
+		c''2. |
+		e'2. |
+		e'4 g'4 bes'4 |
+		d''2 e''4 |
+		c''2. ~ |
+		c''2. |
+		f''4 r4 f''4 |
+		f''4 e''4 d''4 |
+		e''4 r4 e''4 |
+	} \alternative {
+		{
+			bes'2. |
+			e''4 r4 e''4 |
+			e''4 d''4 c''4 |
+			d''4 r4 d''4 |
+			a'2. |
+		}
+		{
+			bes'4 a'4 bes'4 |
+			c''4 bes'4 a'4 |
+			bes'2 g'4 |
+			f'2. ~ |
+			f'4 r4 r4 |
+		}
+	}
+}
+{% endif %}

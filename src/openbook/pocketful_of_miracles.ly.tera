@@ -1,0 +1,162 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Pocketful of Miracles"
+style = "Jazz"
+composer = "James Van Heusen"
+poet = "Sammy Cahn"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b17ae738-d9b7-5522-b4a3-0a1d7d6034d6"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/James Van Heusen, Sammy Cahn - Pocketful of Miracles.mxl.
+	- source revision: http://wikifonia.org/node/16595/revisions/22049/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g2:6 c2:9 |
+	g2:6 c2:9 |
+	s8 g4.:6 c2:9 |
+	s2 e2:7 | \myEndLine
+	a2:m7 bes2:dim |
+	g2/b ges4 gis4:dim |
+	s4 a4:m7 bes2:dim |
+	g2/b ges4 gis4:dim | \myEndLine
+	a2:m7 bes2:dim |
+	g2/b e4.:m a8:7 |
+	s1 |
+	} \alternative {
+	{
+	d1:7 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	d1:m7 |
+	g1:7 |
+	c2 d4:m c4:dim | \myEndLine
+	c1*5/8 b4.:7 |
+	e4.:m e1*5/8:m7 |
+	a1:7 |
+	d2 c2/e | \myEndLine
+	f2:dim d2:7 |
+	g2:6 c2:9 |
+	g2:6 c2:9 |
+	s8 g4.:6 c2:9 | \myEndLine
+	s2 e2:7 |
+	a2:m7 bes2:dim |
+	g2/b ges4 gis4:dim |
+	a2:m7 bes2:dim | \myEndLine
+	g2/b ges4 gis4:dim |
+	a2:m7 bes2:dim |
+	g4/b d4:m6/f e2:7 |
+	a1:7 | \myEndLine
+	d1:7 |
+	g1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	b'8 b'4 g'8 a'8. g'16 a'4 |
+	b'8 b'4 g'8 a'8. g'16 a'4 |
+	r8 b'4 g'8 a'8. g'16 a'8 d'8 ~ |
+	d'2 ~ d'2 |
+	r4 e'4 fis'4 g'4 |
+	d''8. d''16 b'8. b'16 g'8. g'16 d'4 |
+	r4 e'4 fis'4 g'4 |
+	d''8. d''16 b'8. b'16 g'8. g'16 d'4 |
+	r4 e'4 fis'4 g'4 |
+	d''8. d''16 b'8. b'16 g'8. a'16 b'8 a'8 ~ |
+	a'2. b'8 a'8 ~ |
+	} \alternative {
+	{
+	a'1 |
+	}
+	{
+	a'2. b'8 g'8 ~ |
+	}
+	}
+	g'2. r4 |
+	f'2 d''2 |
+	c''4 b'4 a'4 g'4 |
+	e'8 r8 a'8. e'16 f'8. b'16 fis'8 g'8 ~ |
+	g'2 r8 a'4. |
+	b'4 ais'8 b'8 ~ \times 2/3 { b'4 ais'4 b'4 } |
+	cis''4 bis'8 cis''8 ~ cis''4 cis''4 |
+	d''4 d'4 c''4 d'4 |
+	b'8. c''16 b'8. bes'16 a'2 |
+	b'8 b'4 g'8 a'8. g'16 a'4 |
+	b'8 b'4 g'8 a'8. g'16 a'4 |
+	r8 b'4 g'8 a'8. g'16 a'8 d''8 ~ |
+	d''2 ~ d''2 |
+	r4 e'4 fis'4 g'4 |
+	d''8. d''16 b'8. b'16 g'8. g'16 d'4 |
+	r4 e'4 fis'4 g'4 |
+	d''8. d''16 b'8. b'16 g'8. g'16 d'4 |
+	r4 e'4 fis'4 g'4 |
+	d''8. d''16 b'8. b'16 g'4 d'4 |
+	e''1 |
+	fis'1 |
+	g'1 ~ |
+	g'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Pee -- rac -- ti -- cal -- i -- ty dee -- uz -- n't in -- t'rest me. Love the life that I
+	lead. I've got a pock -- et -- ful of mir -- a -- cles, and with a pock -- et -- ful of
+	mir -- a -- cles one lit -- tle mir -- a -- cle to -- day _ is all I need. _ all mine. I
+	hear sleigh bells ring -- ing smack in the mid -- dle of May. I go a -- round like there's
+	snow a -- round, I feel so good, it's Christ -- mas ev -- ery day. Lee -- ifes a car --
+	ou -- sel fee -- ar as I can tell, and I'm rid -- ing for free! So if you're down and out
+	of mir -- a -- cles, I've got a pock -- et -- ful of mir -- a -- cles. And there'll be
+	mir -- a -- cles e -- nough for you and me.
+}
+{% endif %}

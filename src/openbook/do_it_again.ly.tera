@@ -1,0 +1,159 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Do It Again!"
+style = "Jazz"
+composer = "George Gershwin"
+poet = "B.G.De Sylva"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "31a87dc9-7384-57ae-87c3-7c324ae7b7f3"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/George Gershwin, B.G.De Sylva - Do It Again!.mxl.
+	- source revision: http://wikifonia.org/node/19382/revisions/25596/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check source measure 11: the MusicXML ties into a note that carries its own lyric syllable; the tie was dropped so the lyric stays aligned.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f1 |
+	s1 |
+	f1:6 |
+	s4 f4:maj7 f2 | \myEndLine
+	f2:6 f2:aug |
+	f2 d2:m |
+	g1:7 |
+	s4 e4:dim g4:7 c4:dim | \myEndLine
+	c2:7 d2:7 |
+	g2:m7 c2:7 |
+	bes2 f4 c4:m6 |
+	d1:7 | \myEndLine
+	g1:7 |
+	s1 |
+	c1 |
+	c4 g4:m c4:dim c4:7 | \myEndLine
+	f1 |
+	s1 |
+	f1:6 |
+	s4 f4:maj7 f2 | \myEndLine
+	f2:6 f2:aug |
+	f2 d2:m |
+	g1:7 |
+	s4 e4:dim g4:7 c4:dim | \myEndLine
+	c2:7 d2:7 |
+	g2:m7 c2:m6 |
+	d1:7 |
+	s1 | \myEndLine
+	g1:7 |
+	} \alternative {
+	{
+	bes2:m c2:7 |
+	f1 |
+	d4:9 c2:9 c4:aug7 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 |
+	s1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key f \major
+
+	\repeat volta 2 {
+	a'1 ~ |
+	a'2 g'8 f'8 e'8 d'8 ~ |
+	d'1 ~ |
+	d'4 e'4 f'4 g'4 |
+	a'4 a'4 a'4 a'4 |
+	a'4 a'4 g'8 f'8 e'8 d'8 ~ |
+	d'1 ~ |
+	d'4 e'4 f'4 fis'4 |
+	g'4 g'4 a'4 a'4 |
+	bes'4 bes'4 c''4 c''4 |
+	d''8 c''8 bes'8 a'8 a'2 ~ |
+	a'4 d''4 d''8 c''8 bes'8 a'8 ~ |
+	a'1 |
+	f'1 |
+	g'4 c''4 g'4 c''4 |
+	e''4 d''4 c''4 bes'4 |
+	a'1 ~ |
+	a'2 g'8 f'8 e'8 d'8 ~ |
+	d'1 ~ |
+	d'4 e'4 f'4 g'4 |
+	a'4 a'4 a'4 a'4 |
+	a'4 a'4 g'8 f'8 e'8 d'8 ~ |
+	d'1 ~ |
+	d'4 e'4 f'4 fis'4 |
+	g'4 g'4 a'4 a'4 |
+	bes'4 bes'4 c''4 c''4 |
+	d''8 c''8 bes'8 a'8 ~ a'2 ~ |
+	a'4 d''4 d''8 c''8 bes'8 a'8 ~ |
+	a'1 |
+	} \alternative {
+	{
+	r4 bes'4 bes'8 a'8 g'8 f'8 ~ |
+	f'8. f''16 g''8. f''16 g''4 f''4 |
+	e''4 d''2 gis'4 |
+	}
+	{
+	r4 bes'4 bes'8 a'8 g'8 f'8 ~ |
+	f'1 ~ |
+	f'4 r4 r2 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Oh, __ do it a -- gain, __ I may say, "\"No," no, no. no, "no,\"" But do it a -- gain. __
+	My lips just ache to have you take, The kiss that's wait -- ing just for you. __ You know
+	if you do, __ You won't re -- gret it, come and get it. Oh, __ no one is near, __ I may
+	cry, "\"Oh," oh, oh, oh, "oh,\"" But no one will hear. __ Ma -- ma may scold me "'cause"
+	she told me It is naugh -- ty, but then, __ Oh, do it a -- gain, __ Please do it a --
+	gain! __ _ _ _ _ _ _ _ _ Please do it a -- gain! __
+}
+{% endif %}

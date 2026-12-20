@@ -1,0 +1,65 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Uska Dara"
+style = "Folk"
+composer = "Traditional"
+piece = "Mod."
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c339e786-8851-415c-84d5-044b526e036c"
+location = "TheBook:474"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the handwritten scan of The Book (C instruments): real_books_archive.gi/The Book.pdf, PDF page 474 (printed page 463). Marked "Greek-Turkish".
+	- form as printed: one strain of 16 bars, then "D.C." (back to the top).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: 11 (the last two eighth-note pairs are low and hard to tell apart, F F E E), 14-15 (second pair of 14 and the chromatic last bar), 16 (printed as an open note, read as a half note in 2/4).
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d2:m | d2:m | g4:m d8:m g8:m | \myEndLine
+	d2:m | d2:m | d2:m | g4:m d8:m g8:m | \myEndLine
+	d2:m | d2:m | d2:m | a4:9 d4:m | \myEndLine
+	a2:7 | d2:m | d2:m | a4:7 a8:aug a8:7 | \myEndLine
+	d2:m |
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Mod." 4 = 120
+	\time 2/4
+	\key d \minor
+
+	d'8. a'16 a'8 a'8 | a'8 a'8 a'8. a'16 | g'8 g'8 f'8 g'8 |
+	g'4. d'8 | d'8. a'16 a'8 a'8 | a'8 a'8 a'8. a'16 | g'8 g'8 f'8 g'8 |
+	g'4. d'8 | d'8. e'16 f'8 g'8 | a'8 g'8 f'8 d'8 | f'8 f'8 e'8 e'8 |
+	e'4. e'8 | d'8. e'16 f'8 g'8 | a'8 g'8 f'8 d'8 | f'8 a'8 g'8 cis'8 |
+	d'2 |
+}
+{% endif %}

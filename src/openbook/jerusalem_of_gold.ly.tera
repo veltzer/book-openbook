@@ -1,0 +1,94 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Jerusalem Of Gold"
+style = "Israeli"
+composer = "Naomi Shemer"
+poet = "Naomi Shemer"
+piece = "Slow"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "82b1bef0-9048-41a7-8ba6-2282cc87a997"
+location = "TheBook:308"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned handwritten The Book page: real_books_archive.gi/The Book.pdf, PDF page 308 (printed page 297).
+	- form as printed: pickup, then 34 bars in eight printed lines (3, 4, 5, 4, 5, 4, 4, 5 bars); grouped here into four parts (A-D).
+	- the page prints only "Jewish" in place of a composer; the song is by Naomi Shemer (words and music, 1967), credited here from that knowledge.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the scan is small and handwritten: pitches were read from the note-head heights, the low notes of bars 1, 10 and 17-18 (C4) and the repeated notes of the second half should be checked by ear.
+	- the 2nd and 4th printed lines (bars 4-7 and 13-16) carry a signature of a single F-sharp and no B-flat: F is written as F-sharp and B as B-natural, exactly as printed (B natural against the G- chord is odd, check by ear).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 8 s8 |
+
+	\myMark "A"
+	\startPart
+	d2.:m | g2.:m | g2:m a4:7 | \myEndLine
+	d2. | d2.:m | g2.:m | d2:m a4:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	d2.:m | d2.:m | d2.:m | g2.:m | g2:m a4:7 | \myEndLine
+	d2. | d2.:m | g2.:m | d2:m a4:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	d2.:m | d2.:m | g2.:m | d2.:m | g2:m7 c4:7 | \myEndLine
+	f2. | g2:m7 c4:7 | f2 a4:7 | d2:m a4:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	d2.:m | g2:m7 c4:7 | f2. | g2:m7 c4:7 | \myEndLine
+	f2. | g2:m7 c4:7 | f2 a4:7 | d2:m a4:7 | d2.:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Slow" 4 = 96
+	\time 3/4
+	\key d \minor
+
+	\partial 8 a'8 |
+
+	a'8 a'8 a'8 c'8 c'8 a'8 | a'4 g'4. g'8 | g'8 bes'8 a'4 g'4 |
+	fis'2~ fis'8 a'8 | a'8 a'8 a'8 a'8 b'8 a'8 | a'4 g'8 b'8 a'8 g'8 | fis'2 e'4 |
+
+	c'2.~ | c'2 r8 a'8 | a'8 a'8 a'8 c'8 c'8 a'8 | a'4 g'4. g'8 | g'8 bes'8 a'4 g'4 |
+	fis'2~ fis'8 a'8 | a'8 a'8 a'8 a'8 b'8 a'8 | a'4 g'8 b'8 a'8 g'8 | fis'2 e'4 |
+
+	c'2.~ | c'4 r8 c'8 c'8 c'8 | g'4. g'8 g'8 g'8 | f'4. f'8 f'8 f'8 | bes'4 bes'8 bes'8 bes'8 bes'8 |
+	a'4. a'8 a'8 a'8 | d''4. d''8 e''8 d''8 | c''4 a'4 g'4 | f'2 e'4 |
+
+	f'4. c'8 c'8 c'8 | g'4. g'8 g'8 g'8 | f'4. f'8 f'8 f'8 | bes'4. bes'8 bes'8 bes'8 |
+	a'4. a'8 a'8 a'8 | d''4. d''8 e''8 d''8 | c''4 a'4 g'4 | f'2 e'4 | c'2. |
+}
+{% endif %}
+

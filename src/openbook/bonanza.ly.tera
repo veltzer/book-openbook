@@ -1,0 +1,75 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Bonanza"
+style = "Pop"
+composer = "Ray Evans, Jay Livingston"
+piece = "Brightly"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b288e89d-6a0a-4c34-9370-6ee3363f20fd"
+location = "TV_Fakebook:18"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned TV Fakebook page: real_books_archive.gi/The TV Fakebook - Hal Leonard.pdf, PDF page 18 (the page is low resolution).
+	- form as printed: one 26-bar chorus, repeated with 1st/2nd endings (G whole bar plus rest bar / G whole tied to a quarter).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- bar 20 ("Four for one"): the last C4 is read as a half note (only three beats are otherwise present); bar 22 whole note read as B4.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1 | g1 | g1 | g1 | d1:7sus4 | d1:7 | \myEndLine
+		d1:7 | g1 | g1 | c1 | c1 | c1 | c1 | \myEndLine
+		g1:7sus4 | g1:7 | g1:7 | c1 | c1 | g1 | \myEndLine
+		c1 | g2 a2:9 | d1:9 | g1 | g1 | g1 | g1 | \myEndLine
+		d1:7sus4 | d1:7 | d1:7 |
+	} \alternative {
+		{ g1 | g1 | \myEndLineVolta }
+		{ g1 | g1 | \myEndLine }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Brightly"
+	\time 2/2
+	\key g \major
+
+	\repeat volta 2 {
+		d'4 d'8 d'8 d'4 d'4 | d'8 d'8 d'8 d'8 d'4 d'4 | g'2 b'2~ | b'2. r4 | d'4 d'8 d'8 d'4 d'4 | d'8 d'8 d'8 d'8 d'2 |
+		d'4 d'8 d'8 e'4 fis'4 | g'1~ | g'2. r4 | g'4 g'8 g'8 g'4 g'4 | g'8 g'8 g'8 g'8 g'4 g'4 | b'2 e''2~ | e''2. r4 |
+		g'8 g'8 g'8 g'8 g'4 g'4 | g'8 g'8 g'8 g'8 g'2 | g'4 g'8 g'8 a'4 b'4 | c''1~ | c''2. r4 | b'4 d''4 g'2 |
+		e'4 g'4 c'2 | d'4 g'4 b'4 g'4 | b'1 | d'4 d'8 d'8 d'4 d'4 | d'8 d'8 d'8 d'8 d'4 d'4 | g'2 b'2~ | b'2. r4 |
+		d'4 d'8 d'8 d'4 d'4 | d'8 d'8 d'8 d'8 d'2 | d'4 d'8 d'8 e'4 fis'4 |
+	} \alternative {
+		{ g'1 | r1 | }
+		{ g'1~ | g'4 r4 r2 | }
+	}
+}
+{% endif %}

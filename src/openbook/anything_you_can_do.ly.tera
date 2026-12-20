@@ -1,0 +1,95 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Anything You Can Do"
+style = "Jazz"
+composer = "Irving Berlin"
+piece = "Medium"
+poet = "Irving Berlin"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "b51bca1c-57c8-4251-a636-fd0e31ff5609"
+location = "Jazz_Bible_50s:21"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Jazz Bible Fakebook - Best Of 50s page: real_books_archive.gi/Jazz Bible Fakebook - Best Of 50s.pdf, PDF page 21 (printed page 21). From the stage production Annie Get Your Gun.
+	- form as printed: A (8 bars) - A1 (8 bars) - B (8 bars) - A1 (8 bars); the second A1 ends on a final C major seventh. Marks A, B, C, D stand for the printed A, A1, B, A1.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- A1 bar 8 (F sharp half-diminished seventh and B7 chords over the held C) and the chord placement in the B section: re-check against the scan.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2:7 c2:maj7 | g2:7 c2:maj7 | g2:7 c2:maj7 | g2:7 c2:maj7 | \myEndLine
+	g2:7 c2:maj7 | g2:7 c2:maj7 | d1:m7 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g2:7 c2:maj7 | g2:7 c2:maj7 | g2:7 c2:maj7 | g2:7 c2:maj7 | \myEndLine
+	g2:7 c2:maj7 | g2:7 c2:maj7 | d2:m7 g2:7 | c2:maj7 fis4:m7.5- b4:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	e1:m7 | a1:7 | d1:m7 | b2:m7.5- e2:7.9- | \myEndLine
+	a1:m7 | d1:7 | d1:m7 | g1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	g2:7 c2:maj7 | g2:7 c2:maj7 | g2:7 c2:maj7 | g2:7 c2:maj7 | \myEndLine
+	g2:7 c2:maj7 | g2:7 c2:maj7 | d2:m7 g2:7 | c1:maj7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium"
+	\time 4/4
+	\key c \major
+
+	g'8 b'8 d''8 c''8 r8 g'8 e'8 a'8 | r8 f'8 d'8 e'8 r8 g'4. |
+	g'8 b'8 d''8 c''8 r8 g'8 e'8 a'8 | r8 f'8 d'8 c'8~ c'8 g'8 g'8 g'8~ |
+	g'8 f'8 d'8 c'8~ c'8 g'8 g'8 g'8~ | g'8 f'8 d'8 c'8~ c'8 g'8 g'8 g'8~ |
+	g'8 a'8 a'8 a'8~ a'8 b'8 b'8 b'8~ | b'2. r4 |
+
+	g'8 b'8 d''8 c''8 r8 g'8 e'8 a'8 | r8 f'8 d'8 e'8 r8 g'4. |
+	g'8 b'8 d''8 c''8 r8 g'8 e'8 a'8 | r8 f'8 d'8 c'8~ c'8 g'8 g'8 g'8~ |
+	g'8 f'8 d'8 c'8~ c'8 g'8 g'8 g'8~ | g'8 f'8 d'8 c'8~ c'8 g'8 g'8 g'8~ |
+	g'8 a'8 a'8 a'8~ a'8 b'8 b'8 c''8~ | c''2. r4 |
+
+	b'8 b'8 g'8 g'8 e'8 g'4 b'8~ | b'8 b'8 g'8 g'8 e'8 g'4 a'8~ |
+	a'8 a'8 f'8 f'8 d'8 f'4 a'8~ | a'8 a'8 f'8 f'8 d'8 f'4. |
+	d'4 e'4 fis'4 g'4 | a'8 b'4 a'8~ a'4. ais'8 |
+	b'8 b'8 c''8 d''8 r8 f'4. | f'8 f'8 g'8 a'8 r2 |
+
+	g'8 b'8 d''8 c''8 r8 g'8 e'8 a'8 | r8 f'8 d'8 e'8 r8 g'4. |
+	g'8 b'8 d''8 c''8 r8 g'8 e'8 a'8 | r8 f'8 d'8 c'8~ c'8 g'8 g'8 g'8~ |
+	g'8 f'8 d'8 c'8~ c'8 g'8 g'8 g'8~ | g'8 f'8 d'8 c'8~ c'8 g'8 g'8 g'8~ |
+	g'8 a'8 a'8 a'8~ a'8 b'8 b'8 c''8~ | c''2. r4 |
+}
+{% endif %}

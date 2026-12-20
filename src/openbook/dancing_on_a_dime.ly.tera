@@ -1,0 +1,87 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Dancing on a Dime"
+style = "Jazz"
+composer = "Burton Lane, Frank Loesser"
+piece = "Medium"
+poet = "Frank Loesser"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e81d9265-ffc6-421a-a521-314c7f6f63ab"
+location = "Jazz_Bible_50s:43"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Jazz Bible Fakebook - Best Of 50s page: real_books_archive.gi/Jazz Bible Fakebook - Best Of 50s.pdf, PDF page 43 (printed page 43). From the motion picture Dancing on a Dime.
+	- form as printed: A (8 bars) - B (8 bars) - A (8 bars) - C (8 bars, ending on a held G with an Am7 D7 turnaround).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the small italic substitute chords (Bm7 E7 over bar 5 of C) are not transcribed; the last turnaround bar (Am7 D7) is also printed in italics.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:maj7 | g1:maj7 | g1:maj7 | c1:7 | \myEndLine
+	g1:maj7 | g1:maj7 | b1:m7.5- | e1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a1:7 | a2:m7 d2:7 | g1:maj7 | g1:maj7 | \myEndLine
+	a1:7 | a1:7 | a1:m7 | d1:7 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	g1:maj7 | g1:maj7 | g1:maj7 | c1:7 | \myEndLine
+	g1:maj7 | g1:maj7 | b1:m7.5- | e1:7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a1:m7 | f1:7 | g1:maj7 | a2:7 bes2:dim7 | \myEndLine
+	g1:maj7 | a2:m7 d2:7 | g1:maj7 | a2:m7 d2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium"
+	\time 4/4
+	\key g \major
+
+	b4 d'4 e'4 g'4 | a'2. b'4 | d''4 b'4 a'4 g'4 | a'2. g'4 |
+	fis'4 g'4 fis'4. e'8 | fis'4 g'4 fis'4. e'8 | d'4 e'4 d'8 c'4 e'8~ | e'2. d'4 |
+
+	cis'8 e'4 g'8 b'4 b'4 | b'4 c'8 c'8~ c'2 | b8 d'4 fis'8 a'4 a'8 a'8~ | a'2. g'4 |
+	d'8 cis'4 e'8 a'4 a'8 a'8~ | a'2. g'4 | a'8 b'8 g'8 a'8~ a'2 | fis'8 g'8 e'8 fis'8~ fis'2 |
+
+	b4 d'4 e'4 g'4 | a'2. b'4 | d''4 b'4 a'4 g'4 | a'2. g'4 |
+	fis'4 g'4 fis'4. e'8 | fis'4 g'4 fis'4. e'8 | d'4 e'4 d'8 c'4 e'8~ | e'2. d'4 |
+
+	c'8 e'4 g'8 c''4 b'4 | d''8 c''4 d''8 c''4. b'8 | a'8 g'4 a'8 g'4 fis'4 | a'2. g'4 |
+	b4 d'4 e'4 g'4 | d''2 b'8 bes'8 \tuplet 3/2 { a'8 aes'8 g'8~ } | g'1~ | g'2 r2 |
+}
+{% endif %}

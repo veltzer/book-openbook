@@ -1,0 +1,105 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Scoochie"
+style = "Jazz"
+composer = "Booker Ervin"
+piece = "Fast Swing"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "096dba80-4444-46c9-bb6a-bc0fe9b48a46"
+location = "Worlds_Greatest_Fake_Book:364"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Worlds_Greatest_Fake_Book page: real_books_archive.gi/The World's Greatest Fake Book.pdf, PDF page 378, printed page 364.
+	- form as printed: Intro (8 bars, preceded by a 4-bar drum rest that is not transcribed) - A (16 bars, repeated, with 1st/2nd endings) - B (16 bars) - Coda (8 bars). Printed directions: D.S. al 2nd ending, solos AABA, after the solos play the head (AABA) to the Coda.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain bars: A section bars 3 and 7 (the high half note is printed with a wavy shake line, not transcribed), A section bar 12 (the descending chromatic quarters), B section bars 7, 11 and 15 (wavy fall line over the whole note, not transcribed).
+	- the B section has a chord symbol only at its start (Bbma7(#11)); it is repeated for every bar.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	ees1:maj7.5- | ees1:maj7.5- | bes1:maj7.5- | bes1:maj7.5- | \myEndLine
+	ees1:maj7.5- | ees1:maj7.5- | bes1:maj7.5- | bes1:maj7.5- | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		g1:m7 | g1:m7 | g1:m7 | g1:m7 | \myEndLine
+		aes1:m7 | aes1:m7 | aes1:m7 | aes1:m7 | \myEndLine
+		f1:m7 | f1:m7 | bes1:7.9-.5+ | bes1:7.9-.5+ | \myEndLine
+		ees1:maj7.11+ | ees1:maj7.11+ | ees1:maj7.11+ |
+	} \alternative {
+		{ ees1:maj7.11+ | \myEndLineVolta }
+		{ ees1:maj7.11+ | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	bes1:maj7.11+ | bes1:maj7.11+ | bes1:maj7.11+ | bes1:maj7.11+ | \myEndLine
+	bes1:maj7.11+ | bes1:maj7.11+ | bes1:maj7.11+ | bes1:maj7.11+ | \myEndLine
+	bes1:maj7.11+ | bes1:maj7.11+ | bes1:maj7.11+ | bes1:maj7.11+ | \myEndLine
+	bes1:maj7.11+ | bes1:maj7.11+ | bes1:maj7.11+ | bes1:maj7.11+ | \myEndLine
+	\endPart
+
+	\myMark "End"
+	\startPart
+	ees1:maj7.5- | ees1:maj7.5- | bes1:maj7.5- | bes1:maj7.5- | \myEndLine
+	ees1:maj7.5- | ees1:maj7.5- | bes1:maj7.5- | bes1:maj7.5- | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Fast Swing" 4 = 326
+	\time 4/4
+	\key ees \major
+
+	d'2 d'4. d'8 | r4 r8 d'8 r8 g'8 f'4 | e'2 e'4. e'8 | r1 |
+	d'2 d'4. d'8 | r4 r8 d'8 r8 g'8 f'4 | e'2 e'4. e'8 | r2 f'8 g'8 a'8 bes'8 |
+
+	\repeat volta 2 {
+		c''2.. c''8~ | c''2 a'8 c''8 r8 e''8 | aes''2 e''2 | c''4. a'8~ a'2 |
+		des''2.. des''8 | r2 bes'8 des''8 r8 f''8 | aes''2 f''2 | des''4. bes'8~ bes'2 |
+		bes'2.. bes'8 | r4 r8 des''8~ des''8 bes'4 aes'8 | bes'2. des''4 | e''4 d''4 des''4 ces''4 |
+		a'4 g'8 f'8~ f'2 | f'1~ | f'1 |
+	} \alternative {
+		{ r2 f'8 g'8 a'8 bes'8 | }
+		{ r1 | }
+	}
+
+	a''1 | g''2 c'''2 | a''2.. g''8~ | g''1 |
+	a''1 | g''2 c'''2 | a''1 | r1 |
+	a''1 | g''2 c'''2 | a''2.. g''8~ | g''1 |
+	a''1 | g''2 c'''2 | a''1 | r2 f'8 g'8 a'8 bes'8 |
+
+	d'2 d'4. d'8 | r4 r8 d'8 r8 g'8 f'4 | e'2 e'4. e'8 | r1 |
+	d'2 d'4. d'8 | r4 r8 d'8 r8 g'8 f'4 | e'2 e'4. e'8~ | e'1\fermata |
+}
+{% endif %}

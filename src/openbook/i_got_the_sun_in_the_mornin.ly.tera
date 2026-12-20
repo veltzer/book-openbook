@@ -1,0 +1,159 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Got the Sun in the Mornin'"
+style = "Jazz"
+composer = "Irving Berlin"
+poet = "Irving Berlin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "ceb0170f-d55b-5f51-9760-fe43db38bbdf"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Irving Berlin - I Got the Sun in the Mornin'.mxl.
+	- source revision: http://wikifonia.org/node/5454/revisions/7418/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check source measure 16: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+	- check source measures 1, 9, 10, 15, 23: the MusicXML ties into a note that carries its own lyric syllable; the tie was dropped so the lyric stays aligned.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c2:7 f2 |
+	c2:7 f2 |
+	c2:7 f2 |
+	s2. f4:7 | \myEndLine
+	bes2 f2 |
+	g2:m7 f2 |
+	bes1 |
+	c2:7 f2 | \myEndLine
+	c2:7 f2 |
+	c2:7 f2 |
+	s2. f4:7 |
+	bes2 f2 | \myEndLine
+	g2:m7 f2 |
+	bes1 |
+	a1:7 |
+	s1 | \myEndLine
+	a1:m7 |
+	d1:7 |
+	g1:7 |
+	s1 | \myEndLine
+	g1:m7 |
+	c1:7 |
+	c2:7 f2 |
+	c2:7 f2 | \myEndLine
+	c2:7 f2 |
+	s2. f4:7 |
+	bes2 f2 |
+	g2:m7 f2 | \myEndLine
+	bes2 f4 f4:7 |
+	bes2 f2 |
+	s2 g2:m7 |
+	s2 c2:7 | \myEndLine
+	} \alternative {
+	{
+	f1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	c'4 e'8 f'8 f'8 f'4. |
+	c'4 e'8 f'8 ~ f'2 |
+	c'4 e'8 f'8 ~ f'8 f'4 e'8 |
+	g'8 f'4 a'8 ~ a'8 c''8 c''8 c''8 |
+	c''4 bes'8 a'8 bes'8 a'8 g'8 f'8 |
+	g'4 d'8 f'8 ~ f'2 ~ |
+	f'4 r4 r2 |
+	c'4 e'8 f'8 ~ f'8 f'4. |
+	c'4 e'8 f'8 f'2 |
+	c'4 e'8 f'8 f'8 f'4 e'8 |
+	g'8 f'4 a'8 ~ a'8 c''8 c''8 c''8 |
+	c''4 bes'8 a'8 bes'8 a'8 g'8 f'8 |
+	g'4 d'8 f'8 ~ f'2 ~ |
+	f'4 r4 r2 |
+	a'4. a'8 ~ a'2 |
+	a'2 a'8 fis'8 a'8 b'8 |
+	bes'8 b'4 b'8 bes'2 ~ |
+	bes'2. r4 |
+	g'4. g'8 ~ g'2 ~ |
+	g'2 g'8 e'8 g'8 a'8 ~ |
+	a'8 a'4 a'8 ~ a'2 ~ |
+	a'2 ~ a'4 r4 |
+	c'4 e'8 f'8 f'8 f'4. |
+	c'4 e'8 f'8 ~ f'2 |
+	c'4 e'8 f'8 ~ f'8 f'4 e'8 |
+	g'8 f'4 a'8 ~ a'8 c''8 c''8 c''8 |
+	c''4 bes'8 a'8 bes'8 a'8 g'8 f'8 |
+	g'4 d'8 f'8 ~ f'2 ~ |
+	f'4 r4 r8 c''8 c''8 c''8 |
+	c''4 bes'8 a'8 bes'8 a'8 g'8 f'8 |
+	g'4 f'8 e'8 f'8 e'8 r8 d'8 ~ |
+	d'2 e'4. f'8 ~ |
+	} \alternative {
+	{
+	f'2 r2 |
+	}
+	{
+	f'2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Got no dia -- mond got no pearl _ Still I think I'm a luck -- y girl I got the sun in the
+	morn -- ing and the moon at night Got no man -- sion -- got no _ yacht still I'm hap -- py
+	_ with what I've got I got the sun in the morn -- ing and the moon at night Sun -- shine
+	gives me a love -- ly day _ _ _ Moon -- light gives me the milk y way got no cheque books
+	_ got no banks still I'd like to ex -- press my thanks I got the sun in the morn -- ing
+	and the moon at night and with the sun in the morn -- ing -- and the moon in the ev'ning _
+	I'm all right.
+}
+{% endif %}

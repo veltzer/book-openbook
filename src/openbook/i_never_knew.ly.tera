@@ -1,0 +1,72 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I Never Knew"
+style = "Jazz"
+composer = "T. Fiorito"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "8b431551-ee36-4fcd-8655-d7f2c67f7f76"
+location = "557_Standards:173"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Guitar - 557 Standards page: real_books_archive.gi/Guitar - 557 Standards.pdf, PDF page 173, printed page 166 (second tune on the page).
+	- form as printed: 6-bar section repeated, 1st ending (2 bars) and 2nd ending (2 bars); the book prints the tune only in this short form.
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- the parenthesised substitute chords (Gb9 in bars 2 and 4) are not transcribed.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		aes1:maj7 | des1:m6 | aes1:maj7 | des1:m6 | \myEndLine
+		c2.:m7 f4:7 | bes2:m7 ees2:7 | \myEndLine
+	} \alternative {
+		{ aes2:6 f2:m7 | bes2:m7 ees2:7 | \myEndLineVoltaNotLast }
+		{ aes1:6 | d2:m7.5- g2:7.9- | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Jazz" 4 = 120
+	\time 4/4
+	\key aes \major
+
+	\repeat volta 2 {
+		ees'2 aes'4 c''4 |
+		des''2. c''4 |
+		ees''2. c''4 |
+		des''2. c''8 des''8 |
+		ees''2. c''4 |
+		bes'2. f'4 |
+	} \alternative {
+		{ aes'1 ~ | aes'2. r4 | }
+		{ aes'1 ~ | aes'1 | }
+	}
+}
+{% endif %}

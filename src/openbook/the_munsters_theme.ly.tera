@@ -1,0 +1,65 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Munsters Theme"
+style = "Pop"
+composer = "Jack Marshall"
+piece = "Moderately slow"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "c7d39500-8ca4-487f-8642-9219aaeee51b"
+location = "TV_Fakebook:61"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned TV Fakebook page: real_books_archive.gi/The TV Fakebook - Hal Leonard.pdf, PDF page 61 (the page is low resolution).
+	- form as printed: one through-composed 26-bar chorus in five lines, no repeats.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- bars with the sharp/natural accidentals (A sharp 4, D sharp 4, the natural signs on A and D) and the low B3/C sharp 4 figure in bar 7 should be checked.
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e1:m | f1 | e2:m d2 | e1:m | e1:m | \myEndLine
+	f1 | b1 | e1:m | d1:7 | g4 d4:7 g2 | \myEndLine
+	a1:7 | d4:7 c4:7 b2:7 | e1:m | f1 | e1:m | \myEndLine
+	e1:m | d1:7 | g4 d4:7 g2 | a1:7 | d4:7 c4:7 b2:7 | \myEndLine
+	e1:m | f1 | e1:m | e2.:m b4:7 | e2:m b2:7 | e1:m | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately slow"
+	\time 4/4
+	\key e \minor
+
+	e'4 g'8 e'8 ais'8 b'8 e''4 | c''8 b'8 a'4 r4 b'8 a'8 | g'4 a'8 g'8 fis'8 e'8 d'4 | e'4 r4 r2 | e'4 g'8 e'8 ais'8 b'8 e''4 |
+	c''8 b'8 a'4 r4 g'8 a'8 | b'4 b8 b8 b8 cis'8 dis'4 | e'4 r4 e'4 d'4 | d''4 d''4 d''4 c''4 | b'8 c''8 a'8 b'8 g'4 r4 |
+	a'4 a'4 a'4 g'4 | fis'8 g'8 e'8 fis'8 dis'4 b4 | e'4 g'8 e'8 ais'8 b'8 e''4 | c''8 b'8 a'4 r4 b'8 a'8 | g'4 e'4 r4 b'8 a'8 |
+	g'4 e'4 e'4 d'4 | d''4 d''4 d''4 c''4 | b'8 c''8 a'8 b'8 g'4 r4 | a'4 a'4 a'4 g'4 | fis'8 g'8 e'8 fis'8 dis'4 r4 |
+	e'4 g'8 e'8 ais'8 b'8 e''4 | c''8 b'8 a'4 r4 b'8 a'8 | g'4 e'4 r4 b'8 a'8 | g'4 e'4 r4 b'4 | e''4 r4 b'4 r4 | e''4 b'4 e'4 r4 |
+}
+{% endif %}

@@ -1,0 +1,83 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Winter Moon"
+style = "Jazz"
+composer = "Hoagy Carmichael, Harold Adamson"
+piece = "Ballad"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "1cb4d84d-6500-47fc-8282-244c1cd22521"
+location = "Jazz_Bible_50s:206"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Jazz Bible Fakebook - Best Of 50s page: real_books_archive.gi/Jazz Bible Fakebook - Best Of 50s.pdf, PDF page 206.
+	- form as printed: pickup, A (8 bars) - B (12 bars) - A (8 bars); the printed letters are A, B, A and are marked A, B, C here.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- A bar 5: the half note E is printed without a natural sign (so ees' by the key signature), while the same bar of the last A carries a natural (e').
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	a2:m7 d2:7 | g1:m7 | a2:m7 d2:7 | g1:m7 | \myEndLine
+	a2:m7 d2:7.5- | g1:m7 | a2:m7 d2:7 | g1:m7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	a2:m7 d2:7 | g1:m7 | a1:m7 | d1:7 | \myEndLine
+	g1:m7 | d1:7 | g1:m7 | a2:m7.5- d2:7 | \myEndLine
+	g1:m7 | a1:7.5- | a2:m7.5- d2:7 | g1:m7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	a2:m7 d2:7 | g1:m7 | a2:m7 d2:7 | g1:m7 | \myEndLine
+	a2:m7 d2:7.5- | g1:m7 | a2:m7 d2:7 | g1:m7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Ballad"
+	\time 4/4
+	\key g \minor
+
+	\partial 4 g'8 d''8 |
+
+	c''2~ c''8 a'8 bes'8 fis'8 | a'2. g'8 d'8 | e'2~ e'8 a'8 bes'8 fis'8 | a'2. g'8 d'8 |
+	ees'2 aes'2 | g'1~ | g'4 r4 r2 | r2 r4 g'8 d''8 |
+
+	c''2~ c''8 a'8 bes'8 fis'8 | a'2~ a'8 g'8 bes'8 d''8 | e''1 | fis''2~ \tuplet 3/2 { fis''4 ees''4 d''4 } |
+	g''8 d''4.~ d''2 | fis''2~ \tuplet 3/2 { fis''4 ees''4 d''4 } | g''2. g''8 g''8 | g''2. f''8 ees''8 |
+	d''8 bes'8 g'2 d'4 | ees'2~ \tuplet 3/2 { ees'4 f''4 ees''4 } | d''1 | r2 r4 g'8 d''8 |
+
+	c''2~ c''8 a'8 bes'8 fis'8 | a'2. g'8 d'8 | e'2~ e'8 a'8 bes'8 fis'8 | a'8 g'4.~ g'4 d'4 |
+	e'2 aes'2 | g'1~ | g'2 r2 | r1 |
+}
+{% endif %}

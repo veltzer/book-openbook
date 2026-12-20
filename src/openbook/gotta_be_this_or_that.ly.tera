@@ -1,0 +1,86 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Gotta Be This Or That"
+style = "Jazz"
+composer = "Sunny Skylar"
+piece = "Medium"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "e400aaa4-c0c2-442a-85f3-a6b2178ee5de"
+location = "Jazz_Bible_50s:63"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Jazz Bible Fakebook - Best Of 50s page: real_books_archive.gi/Jazz Bible Fakebook - Best Of 50s.pdf, PDF page 63.
+	- form as printed: A (8 bars), A (8 bars), B (8 bars), A (8 bars); marked A, B, C, D here.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- C bar 1: the scan has an italic Dm7 printed above G7 (not transcribed).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:maj7 | g1:maj7 | e1:7 | e1:7 | \myEndLine
+	a1:m7 | f1:7 | a2:m7 d2:7 | g2:maj7 a4:m7 d4:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1:maj7 | g1:maj7 | e1:7 | e1:7 | \myEndLine
+	a1:m7 | f1:7 | a2:m7 d2:7 | g1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	g1:7 | g1:7 | c1:maj7 | c1:maj7 | \myEndLine
+	a1:7 | a1:7 | a1:m7 | d1:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	g1:maj7 | g1:maj7 | e1:7 | e1:7 | \myEndLine
+	a1:m7 | f1:7 | a2:m7 d2:7 | g2:maj7 a4:m7 d4:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium"
+	\time 4/4
+	\key g \major
+
+	b8 d'8 e'4 fis'2~ | fis'4 e'8 b8~ b2 | b8 d'8 e'4 fis'2~ | fis'4 e'8 b8~ b2 |
+	e'8 g'8 a'4 b'2~ | b'4 a'8 ees'8~ ees'2 | ais'8 b'8 g'4 g'4 g'8 g'8~ | g'2 r2 |
+
+	b8 d'8 e'4 fis'2~ | fis'4 e'8 b8~ b2 | b8 d'8 e'4 fis'2~ | fis'4 e'8 b8~ b2 |
+	e'8 g'8 a'4 b'2~ | b'4 a'8 ees'8~ ees'2 | ais'8 b'8 g'4 g'4 g'8 g'8~ | g'2. ais'4 |
+
+	b'8 g'4 a'8~ a'4. g'8 | b'8 g'4 a'8~ a'4. g'8 | e'4 g'4 b'4 a'4 | e'8 g'4.~ g'2 |
+	cis''8 a'4 b'8~ b'4. a'8 | cis''8 a'4 b'8~ b'2 | d''4 c''4 e'4 g'8 b'8~ | b'8 a'4.~ a'2 |
+
+	b8 d'8 e'4 fis'2~ | fis'4 e'8 b8~ b2 | b8 d'8 e'4 fis'2~ | fis'4 e'8 b8~ b2 |
+	e'8 g'8 a'4 b'2~ | b'4 a'8 ees'8~ ees'2 | ais'8 b'8 g'4 g'4 g'8 g'8~ | g'2 r2 |
+}
+{% endif %}

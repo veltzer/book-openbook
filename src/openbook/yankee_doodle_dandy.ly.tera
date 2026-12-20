@@ -1,0 +1,77 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Yankee Doodle Dandy"
+style = "Broadway"
+composer = "George M. Cohan"
+piece = "Bright"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "72151ac1-4dbd-438c-9deb-60d8b86df8c2"
+location = "TheBook:441"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned The Book page: real_books_archive.gi/The Book.pdf, PDF page 441 (printed page 430, handwritten, key of G, cut time).
+	- form as printed: A (16 bars) - B (16 bars); no rehearsal letters are printed, the split is editorial.
+	- no composer is printed on the page: the composer credit is from general knowledge.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the low notes below the staff (end of the descending A F# E C figures, A bars 6 and B bars 6, 8, 10, 12) are drawn two steps under the bottom line without a ledger line and were read as C: check whether they are C or D.
+	- verify the composer, source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 | g1 | a1:7 | a1:7 | \myEndLine
+	d1:7 | d1:7 | g1 | g1 | \myEndLine
+	e1:7 | e1:7 | a2:m e2:7 | a1:m | \myEndLine
+	a1:7 | a1:7 | d1:7 | d1:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	g1 | g1 | a1:7 | a1:7 | \myEndLine
+	d1:7 | d1:7 | g1 | g1 | \myEndLine
+	g1 | g2 d2:7 | g1 | g2 e2:7 | \myEndLine
+	a1:7 | d1:7 | g1 | g1 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Bright" 2 = 108
+	\time 2/2
+	\key g \major
+
+	b'2. a'4 | a'4 g'4 fis'4 g'4 | a'1 | e'2. a'4 |
+	a'2. b'4 | a'4 fis'4 e'4 c'4 | g'1~ | g'2. b'4 |
+	b'2 b'2 | gis'4 a'4 b'4 d''4 | c''2 b'2 | a'2. r4 |
+	b'4 a'2 g'4 | e'4 g'2 b'4 | a'1~ | a'2. a'4 |
+
+	b'2. a'4 | a'4 g'4 fis'4 g'4 | a'1 | e'1 |
+	a'2. b'4 | a'4 fis'4 e'4 c'4 | g'1~ | g'2. c'4 |
+	g'4 g'4 a'4 b'4 | g'4 b'4 a'4 c'4 | g'4 g'4 a'4 b'4 | g'2 c'2 |
+	e'4 a'2 e'4 | fis'4. g'8 a'4 fis'4 | g'1~ | g'4 r4 g'4 r4 |
+}
+{% endif %}

@@ -1,0 +1,138 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The End of Innocence"
+style = "Jazz"
+composer = "Billy Childs"
+piece = "Moderately slow"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "fc469ff8-7f98-43df-83b8-7ae43526fc81"
+location = "Hal_Leonard_Real_Jazz_Book:117"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Hal Leonard Real Jazz Book page: real_books_archive.gi/Hal Leonard Real Jazz Book.pdf, PDF page 115, printed page 117.
+	- form as printed: 8-bar intro, 8-bar A section repeated (with a 6-bar 1st ending), 2nd ending leading into the rest of the tune (48 bars in all), ending on a held D.
+	TODO:
+	- proofread every note, rhythm, chord and repeat/ending against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms (the page prints "Copyright 1992 Lunacy Music (BMI)").
+	- uncertain: the chord E7(add11)/D in bar 11 is written as E11/D; the position of some chord changes inside the bars (bars 11, 12, 37, 38), the tempo number (none printed) and the enharmonic spelling of the A#4 / D#5 in bars 39-40.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	d1:m | c1/d | bes2:maj7 a4.:m7 d8:m | s1 | c1/d | \myEndLine
+	b2:m7.5- c4./bes g8/a | s1 | s1 | \myEndLine
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		d2:m9.7+ d4.:m9 ees8:maj7.5+/d | s2 d4.:maj7.13- d8:m7 | s2 e2:11/d | ees4./d d2:m s8 | \myEndLine
+		d2:m9.7+ d4.:m9 ees8:maj7.5+/d | s2 d4.:maj7.13- d8:m7 | ees2..:maj7.11+ b8:m11 | s1 | \myEndLine
+	} \alternative {
+		{
+			e2:m11.5- a4.:7.5+ d8:m | s1 | c1/d | \myEndLine
+			b2:m7.5- c4./bes g8/a | s1 | s1 | \myEndLineVoltaNotLast
+		}
+		{ bes2:m7+.6 aes4.:m7.5+ g8:m6.7+.5+ | \myEndLineVoltaLast }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	s2 ges4.:maj7.11+ c8:m11 | s1 | s1 | f2..:13.11+.9+ bes8:m9 | \myEndLine
+	ges1:maj7/bes | bes1:m9 | ges1:maj7/bes | bes1:m9 | \myEndLine
+	ges1:maj7/bes | bes1:m7 | s1 | aes2:m7+ g4.:7.9+.5+ fis8:m13 | \myEndLine
+	s2 f4.:m11 e8:maj7.11+ | s4. ees2:m11 s8 | d4.:7.11+.9+ c2:7.11+.9+ s8 | b2:m7+ bes4.:m11.5- a8:13.11+ | \myEndLine
+	s2 des4.:maj13 f8:m11 | s2.. e8:maj7.11+ | s1 | e2:7.11+.9+ a4.:7.5+ d8:m | \myEndLine
+	s1 | c1/d | b2:m7.5- c4./bes g8/a | s1 | s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately slow" 4 = 66
+	\time 4/4
+	\key c \major
+
+	d'1 |
+	e'1 |
+	a'4 ~ \tuplet 3/2 { a'8 g'8 f'8 } e'8 c'4 d'8 ~ |
+	d'1 |
+	e'1 |
+	a'4 ~ \tuplet 3/2 { a'8 g'8 f'8 } e'8 c'4 d'8 ~ |
+	d'1 ~ |
+	d'1 |
+
+	\repeat volta 2 {
+		a'2 d''4. d''8 ~ |
+		d''4. c''16 bes'16 a'4 g'8 a'8 ~ |
+		a'4. a'8 ~ a'4 g'8 f'8 |
+		g'4 a'8 f'8 ~ f'8 d'4. |
+		a'2 d''4. d''8 ~ |
+		d''4. c''16 bes'16 a'4 g'8 a'8 ~ |
+		a'2. r8 e'8 ~ |
+		e'1 |
+	} \alternative {
+		{
+			a'4 ~ \tuplet 3/2 { a'8 g'8 ges'8 } f'4 cis'8 d'8 ~ |
+			d'1 |
+			e'1 |
+			a'4 ~ \tuplet 3/2 { a'8 g'8 f'8 } e'8 c'4 d'8 ~ |
+			d'1 ~ |
+			d'1 |
+		}
+		{ a'4 ~ \tuplet 3/2 { a'8 g'8 f'8 } e'8 b4 fis'8 ~ | }
+	}
+
+	fis'4 ~ \tuplet 3/2 { fis'8 e'8 ees'8 } c'8 a4 f'8 ~ |
+	f'1 ~ |
+	f'1 |
+	f''4 ~ \tuplet 3/2 { f''8 ees''8 d''8 } des''8 a'4 bes'8 ~ |
+	bes'1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	r1 |
+	bes'2 ees''4. dis''8 ~ |
+	dis''4. cis''16 b'16 bes'4 aes'8 bes'8 ~ |
+	bes'4. bes'8 ~ bes'4 aes'8 ges'8 |
+	aes'4 bes'8 ges'8 ~ ges'8 ees'4. |
+	ais'2 dis''4. dis''8 ~ |
+	dis''4. cis''16 b'16 bes'4 aes'8 bes'8 ~ |
+	bes'2. r8 bes'8 ~ |
+	bes'1 |
+	bes'4 ~ \tuplet 3/2 { bes'8 aes'8 g'8 } f'8 cis'4 d'8 ~ |
+	d'1 |
+	e'1 |
+	a'4 ~ \tuplet 3/2 { a'8 g'8 f'8 } e'8 c'4 d'8 ~ |
+	d'1 ~ |
+	d'1 |
+	\endBar
+}
+{% endif %}

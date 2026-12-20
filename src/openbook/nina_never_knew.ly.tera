@@ -1,0 +1,137 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Nina Never Knew"
+style = "Jazz"
+composer = "Louis Alter"
+poet = "Milton Drake"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d814d375-93d1-5da7-8f84-b0e73a841f38"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Louis Alter, Milton Drake - Nina Never Knew.mxl.
+	- source revision: http://wikifonia.org/node/11088/revisions/14989/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 12, 16; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees1 |
+	des2.:7 c4:7 |
+	f1:m7 |
+	s1 | \myEndLine
+	f1:m7 |
+	bes1:9 |
+	ees1:7 |
+	s1 | \myEndLine
+	aes1 |
+	aes1:m |
+	ees1 |
+	g2:m7 c2:7 | \myEndLine
+	f1:m6 |
+	a2.:m7 d4:7 |
+	g2:m7 c2:7.9- |
+	f2:m b4:7 bes4:7 | \myEndLine
+	ees1 |
+	des2.:7 c4:7 |
+	f1:m7 |
+	s1 | \myEndLine
+	f1:m7 |
+	bes1:7 |
+	ees1:7 |
+	s2. aes4 | \myEndLine
+	s1 |
+	aes1:m |
+	ees1 |
+	des2.:7 c4:7 | \myEndLine
+	f1:m |
+	s2 bes2:7 |
+	ees1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	bes'4 b'4 d''4 c''4 |
+	as'2. g'4 |
+	as'8 a'8 as'8 c'8 g'2 ~ |
+	g'2 r2 |
+	f'4 g'4 bes'4 as'4 |
+	g'2. d'4 |
+	f'8 g'8 f'8 bes8 f'2 ~ |
+	f'2 r2 |
+	f'8 g'8 f'2 es'4 |
+	f'8 g'8 f'2 g'4 |
+	d'4 es'4 g'4 bes'4 |
+	c''1 |
+	e'4 f'4 as'4 c''4 |
+	d''2. c''4 |
+	bes'8 bes'8 ~ \once \omit TupletBracket \times 2/3 { bes'8 bes'8 bes'8 } bes'4 a'4 |
+	as'8 as'8 ~ \once \omit TupletBracket \times 2/3 { as'8 as'8 bes'8 } g'2 |
+	bes'4 b'4 d''4 c''4 |
+	as'2. g'4 |
+	bes'8 a'8 as'8 c'8 g'2 ~ |
+	g'2 r2 |
+	f'4 g'4 bes'4 as'4 |
+	g'2. d'4 |
+	f'8 g'8 f'8 bes8 f'2 ~ |
+	f'2 r4 es'4 |
+	f'8 g'8 f'2 g'4 |
+	f'8 g'8 f'2 g'4 |
+	d'4 es'4 d''4 bes'4 |
+	as'2. g'4 |
+	e'4 f'4 as'4 c''4 |
+	e'8 f'8 as'8 c''8 g'4 g'4 |
+	es'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Girls were made to kiss, but Ni -- na Ne -- ver knew. Girls were made for this, but Ni --
+	na ne -- ver knew. Sweet sur -- prise filled Ni -- na's eyes, she did not un -- der --
+	stand. When I kissed her hand, then dreams be -- gan to stir down deep in -- side of her.
+	When I whis -- pered things that Ni -- na ne -- ver heard, Ni -- na's heart took wings
+	with ev -- ry ten -- der word. Then sud -- den -- ly she clung to me she learned to love
+	some -- how. And I'm so glad that Ni -- na ne -- ver knew, till now.
+}
+{% endif %}

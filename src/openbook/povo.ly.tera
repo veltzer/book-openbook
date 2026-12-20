@@ -1,0 +1,113 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "Povo"
+style = "Jazz"
+composer = "Freddie Hubbard"
+piece = "Medium Funk/Rock"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "343190b5-6c3f-42ab-9ef6-280693a8728f"
+location = "Worlds_Greatest_Fake_Book:323"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Worlds_Greatest_Fake_Book page: real_books_archive.gi/The World's Greatest Fake Book.pdf, PDF page 337, printed page 323.
+	- form as printed: Intro (4-bar vamp, repeated till cue) - head (24 bars, repeated) - solos (24 bars of slashes, repeated) - coda (5 bars, taken after the solos with D.S. al Coda).
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- the D.S. al Coda is written out linearly (head, solos, coda); the bar before the coda (end of the head) carries the coda sign.
+	- uncertain: the last note of the coda turnaround (A#3 over Bma7) and the pitch of the E-major bar-2 melody notes; the printed chords over the half-rest in bar 3 of the turnaround are held over from the previous bar.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "Intro"
+	\startPart
+	\repeat volta 2 {
+		c1:m7 | c1:m7 | c1:m7 | c1:m7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+		c1:m7 | c1:m7 | c1:m7 | c1:m7 | \myEndLine
+		c1:m7 | c1:m7 | c1:m7 | c1:m7 | \myEndLine
+		aes1:7 | aes1:7 | aes1:7 | aes1:7 | \myEndLine
+		c1:m7 | c1:m7 | c1:m7 | c1:m7 | \myEndLine
+		b1:maj7.5- | a4:maj7 b4:maj7 d4:maj7 e4:maj7 | e2:maj7 des4:maj7 b4:maj7 | aes4:maj7 ges4:maj7 e4:maj7 b4:maj7 | \myEndLine
+		c1:m7 | c1:m7 | c1:m7 | c1:m7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "Instr"
+	\startPart
+	\repeat volta 2 {
+		c1:m7 | c1:m7 | c1:m7 | c1:m7 | \myEndLine
+		c1:m7 | c1:m7 | c1:m7 | c1:m7 | \myEndLine
+		aes1:7 | aes1:7 | aes1:7 | aes1:7 | \myEndLine
+		c1:m7 | c1:m7 | c1:m7 | c1:m7 | \myEndLine
+		b1:maj7.5- | b1:maj7.5- | a1:maj7.5- | a1:maj7.5- | \myEndLine
+		c1:m7 | c1:m7 | c1:m7 | c1:m7 | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	b1:maj7.5- | a4:maj7 b4:maj7 d4:maj7 e4:maj7 | e2:maj7 des4:maj7 b4:maj7 | aes4:maj7 ges4:maj7 e4:maj7 b4:maj7 | \myEndLine
+	c1:m7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Funk/Rock" 4 = 174
+	\time 4/4
+	\key c \minor
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+	}
+
+	\repeat volta 2 {
+		c''8 bes'8 g'4 f'2~ | f'1~ | f'1~ | f'2. f'8 e'8 |
+		f'8 g'8 bes8 c'8~ c'2~ | c'1~ | c'1 | r2 r4 c''8 bes'8 |
+		c''8 bes'8 ges'4 f'2~ | f'1~ | f'1~ | f'2. f'8 e'8 |
+		f'8 g'8 bes8 c'8~ c'2~ | c'1~ | c'1 | r1 |
+		ais'2 ais'4. ais'8~ | ais'4 gis'8 ais'8 cis''4 dis''4 | r2 c''4 ais'4 | g'4 f'4 dis'4 ais4 |
+		c'1~ | c'1~ | c'1 | r2 r4 c''8 bes'8 |
+	}
+
+	\repeat volta 2 {
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+		r1 | r1 | r1 | r1 |
+	}
+
+	ais'2 ais'4. ais'8~ | ais'4 gis'8 ais'8 cis''4 dis''4 | r2 c''4 ais'4 | g'4 f'4 dis'4 ais4 |
+	c'1\fermata |
+}
+{% endif %}

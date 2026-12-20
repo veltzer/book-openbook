@@ -1,0 +1,212 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Down In The Depths"
+style = "Jazz"
+composer = "Cole Porter"
+poet = "Cole Porter"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "ad5a4cca-7a98-5566-a0e7-7bf17a5e1769"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Cole Porter - Down In The Depths.mxl.
+	- source revision: http://wikifonia.org/node/21849/revisions/28867/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check the first ending at source measure 54: the archived bracket stops before its repeat sign and was extended to it.
+	- check source measures 15, 23, 24: the MusicXML ties into a note that carries its own lyric syllable; the tie was dropped so the lyric stays aligned.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	d1 |
+	s1 |
+	a2:7 d2 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	e1:m7 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	e1:m7.5- | \myEndLine
+	s1 |
+	a1:7 |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	a2:7 d2 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	e1:m7 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	e1:m7.5- | \myEndLine
+	s1 |
+	a1:7 |
+	s1 |
+	d2 a2:7sus4 | \myEndLine
+	f2:dim d2:7 |
+	s1 |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	b1:7.9- |
+	s1 |
+	e1:m | \myEndLine
+	s1 |
+	cis1:7 |
+	fis1:7 |
+	b1:7 | \myEndLine
+	e1:7 |
+	e1:m7.5- |
+	a1:7.9- |
+	d1 | \myEndLine
+	d1:m7 |
+	a1:m |
+	b1:7 |
+	e1:m7 | \myEndLine
+	g1 |
+	} \alternative {
+	{
+	d1 |
+	a2.:11 d4 | \myEndLineVoltaNotLast
+	}
+	{
+	s4 d2. | \myEndLineVoltaLast
+	}
+	}
+	c1 |
+	d1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 4 fis'8 g'8 |
+	\repeat volta 2 {
+	a'4 a'4 a'4 a'4 |
+	a'4 a'4 a'8 fis'4 d'8 |
+	e'2 fis'2 ~ |
+	fis'2 r4 fis'8 g'8 |
+	a'4 a'4 a'4 a'4 |
+	a'4 a'4 a'8 fis'4 d'8 |
+	e'1 ~ |
+	e'2 r4 e'8 fis'8 |
+	g'4 g'4 g'4 g'4 |
+	g'2 ~ g'8 fis'4 f'8 |
+	e'4 e'4 e'4 e'4 |
+	e'2 e'8 es'4 d'8 |
+	cis'2 ~ cis'8 e'4 g'8 |
+	b'2 b'8 a'8 g'4 |
+	fis'1 ~ |
+	fis'2 r4 fis'8 g'8 |
+	a'4 a'4 a'4 a'4 |
+	a'4 a'4 a'8 fis'4 d'8 |
+	e'2 fis'2 ~ |
+	fis'2 r4 fis'8 g'8 |
+	a'4 a'4 a'4 a'4 |
+	a'8 b'4 a'8 a'8 g'8 fis'4 |
+	e'1 |
+	e'2. e'8 fis'8 |
+	g'4 g'4 g'4 g'4 |
+	g'2 ~ g'8 fis'4 f'8 |
+	e'4 e'4 e'4 e'4 |
+	e'2 e'8 es'4 d'8 |
+	cis'2 ~ cis'8 e'4 g'8 |
+	b'2 ~ b'8 a'8 cis'4 |
+	d'1 ~ |
+	d'2 r4 a'8 b'8 |
+	c''4 c''4 c''4 c''4 |
+	c''4 c''4 c''4. d''8 |
+	c''2 a'2 ~ |
+	a'2 r4 a'8 b'8 |
+	c''4 c''4 c''4 c''4 |
+	c''8 d''4 c''8 d''4. d''8 |
+	b'1 ~ |
+	b'2 r4 b'4 |
+	cis''8 cis''4 cis''8 cis''4 cis''8 cis''8 |
+	c''2. fis'8 fis'8 |
+	b'4 b'8 b'8 b'4 b'4 |
+	b'4 e'4 e'4 e'4 |
+	bes'1 ~ |
+	bes'2 a'8 a'4 a'8 |
+	a'2 a'2 ~ |
+	a'4 a'4 a'4 a'8 a'8 |
+	a'2 a'2 ~ |
+	a'2 b'8 b'4 b'8 |
+	b'2 ~ b'8 d''4 d''8 |
+	d''2 ~ d''8 d''8 d''4 |
+	} \alternative {
+	{
+	d''1 ~ |
+	d''4 r4 r4 fis'8 g'8 |
+	}
+	{
+	d''1 ~ |
+	}
+	}
+	d''1 ~ |
+	d''1 ~ |
+	d''2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	With a mil -- lion ne -- on rain -- bows burn -- ing be -- low me, __ and a mil -- lion
+	blaz -- ing tax -- is rais -- ing a roar, here I sit a -- bove the town, in my pet pall --
+	at -- ted gown, down in the depths on the nine -- ti -- eth floor. _ "{While" the crowds
+	in all the night -- clubs pun -- ish the par -- quet, and the bars are packed with coup --
+	les call -- ing for more, _ "}" I'm de -- sert -- ed and de -- pressed in my re -- gal
+	ea -- gle nest, down in the depths, _ the nine -- ti -- eth floor, When the on -- ly one
+	you want -- ed wants an -- oth -- er, what's the use of swank and cash in the bank ga --
+	lore? Why ev -- en the jan -- i -- tor's wife has a per -- fect -- ly good love -- life
+	and here am I, fac -- ing to -- mor -- row. A -- lone with my sor -- row, down in the
+	depths, on the nine ti -- eth floor.
+}
+{% endif %}

@@ -1,0 +1,94 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "The Lonely Ones"
+style = "Jazz"
+composer = "Duke Ellington"
+poet = "Don George"
+piece = "Medium"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "16c003d8-45e9-4711-896e-12d55b476ded"
+location = "Jazz_Bible_50s:121"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned Jazz Bible Fakebook - Best Of 50s page: real_books_archive.gi/Jazz Bible Fakebook - Best Of 50s.pdf, PDF page 121.
+	- form as printed: pickup, A (8 bars) - A1 (8 bars) - B (8 bars) - A2 (12 bars, the last 4 bars on the final line). Printed rehearsal letters A, A1, B, A2 are marked A, B, C, D here.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a scan.
+	- the C-flat (ces'') notes in the second bar of the last line of A, A1 and A2 are printed with a flat sign on the C line.
+	- B bar 2: a slur joins ces'' and the following bes' (not transcribed).
+	- verify source attribution, copyright notice and reuse terms.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\partial 4 s4 |
+
+	\myMark "A"
+	\startPart
+	f1:maj7 | c2:m7 f2:7 | bes1:maj7 | bes2:m7 ees2:7 | \myEndLine
+	f2:maj7 d2:7 | g2:7 c2:7 | f1:maj7 | g2:m7 c2:7 | \myEndLine
+	\endPart
+
+	\myMark "B"
+	\startPart
+	f1:maj7 | c2:m7 f2:7 | bes1:maj7 | bes2:m7 ees2:7 | \myEndLine
+	f2:maj7 d2:7 | g2:7 c2:7 | f2:maj7 bes2:7 | f1:maj7 | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+	bes1:7 | bes1:7 | f2:maj7 g4:m7 c4:7 | f1:maj7 | \myEndLine
+	bes1:7 | bes1:7 | a2:m7 d2:7 | g2:m7 c2:7 | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+	f1:maj7 | c2:m7 f2:7 | bes1:maj7 | bes2:m7 ees2:7 | \myEndLine
+	f2:maj7 d2:m7 | g1:7 | e2:m7.5- a2:7 | d2:m7 c4:m7 f4:7 | \myEndLine
+	bes2:maj7 b2:dim7 | g2:7 c2:7 | f1:maj7 | g2:m7 c2:7 | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Medium"
+	\time 4/4
+	\key f \major
+
+	\partial 4 f'4 |
+
+	d''2~ d''8 c''8 a'8 f'8 | d''2~ d''8 c''8 a'8 f'8 | a'2~ a'8 a'8 f'8 d'8 | f'2. f'4 |
+	a'1 | f'8 ces''4 bes'8 aes'4 f'8 f'8~ | f'1 | f'2 r4 f'4 |
+
+	d''2~ d''8 c''8 a'8 f'8 | d''2~ d''8 c''8 a'8 f'8 | a'2~ a'8 a'8 f'8 d'8 | f'2. f'4 |
+	a'1 | f'8 ces''4 bes'8 aes'4 f'8 f'8~ | f'1 | f'2 r4 d'4 |
+
+	f'8 f'8 aes'8 aes'8 f'8 f'8 d'8 d'8 | f'8 aes'4. ces''8 bes'4. | aes'8 f'4 f'8~ f'2~ | f'2. r4 |
+	f'8 f'8 aes'8 aes'8 f'8 f'8 d'8 d'8 | f'8 aes'8 ces''8 bes'8~ bes'4 aes'4 | b'4 c''2.~ | c''2 r4 f'4 |
+
+	d''2~ d''8 c''8 a'8 f'8 | d''2~ d''8 c''8 a'8 f'8 | a'2~ a'8 a'8 f'8 d'8 | f'2. f'4 |
+	a'2~ a'8 a'8 g'8 f'8 | a'2. a'8 a'8~ | a'2~ a'8 a'8 a'8 a'8 | f'2. f'4 |
+	g'4 f'4 aes'4 f'8 c''8~ | c''8 ces''4 bes'8 aes'4 f'8 f'8~ | f'1~ | f'2 r2 |
+}
+{% endif %}

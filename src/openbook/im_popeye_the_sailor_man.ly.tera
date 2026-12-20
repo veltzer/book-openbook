@@ -1,0 +1,117 @@
+{#
+default_version = "Real"
+
+[attributes]
+title = "I'm Popeye The Sailor Man"
+style = "Pop"
+composer = "Sammy Lerner"
+piece = "Moderately"
+typesetter = "OpenBook contributors (transcribed from scan)"
+completion = "2"
+uuid = "a8ccc24f-3965-4b24-88f8-3309a08c6c80"
+location = "TV_Fakebook:44"
+
+[versions.Real]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- transcribed melody and chord changes by eye from the scanned TV_Fakebook page: real_books_archive.gi/The TV Fakebook - Hal Leonard.pdf, PDF page 44, theme from the Paramount cartoon Popeye The Sailor.
+	- form as printed: pickup, A (15 bars + 1st/2nd endings, repeated) - B (32 bars as four marked phrases, in a repeat) - Coda (3 bars). Printed with D.S. al Coda (with repeat), To Coda printed over the 14th bar of A: the Coda bars are placed at the end.
+	TODO:
+	- proofread every note, rhythm and chord against the scan and check by ear; this is an unverified transcription from a low-resolution scan.
+	- verify source attribution, copyright notice and reuse terms.
+	- uncertain: the exact end of the B repeat (written as closing after the 32 bars, unclear on the scan); the notes of the 'an-y-one' bar (B phrase D, bar 1); the chords of the Coda (not printed over its first bar, copied from the equivalent bar of A); chord positions inside bars.
+{% endif %}
+{% if part == "ChordsReal" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+		ees2. | bes2.:7 | ees2. | ees2.:7 | \myEndLine
+		aes2. | aes2. | ees2. | ees2. | \myEndLine
+		aes2. | aes2 fis4:dim | ees2. | c2:m a4:dim | \myEndLine
+		bes2.:7 | bes2.:7 | ees2. |
+	} \alternative {
+		{ ees2. | \myEndLineVolta }
+		{ ees2. | \myEndLine }
+	}
+	\endPart
+
+	\myMark "B"
+	\startPart
+	\repeat volta 2 {
+		f2.:m7 | bes2.:7 | ees2. | c2.:m | \myEndLine
+		f2.:m7 | bes2.:7 | ees2. | ees2. | \myEndLine
+	\endPart
+
+	\myMark "C"
+	\startPart
+		f2.:m7 | bes2.:7 | ees2. | c2.:m | \myEndLine
+		f2.:m7 | bes2.:7 | ees2. | ees2. | \myEndLine
+	\endPart
+
+	\myMark "D"
+	\startPart
+		aes2. | aes2 fis4:dim | ees2. | ees2. | \myEndLine
+		ees2. | ees2.:7 | aes2. | aes2 c4:7 | \myEndLine
+		f2:m f4:m7 | bes2.:7 | ees2. | c2.:m | \myEndLine
+		f2.:m7 | bes2.:7 | ees2. | ees2. | \myEndLine
+	}
+	\endPart
+
+	\myMark "End"
+	\startPart
+	bes2.:7 | ees2. | ees2. | \myEndLine
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceReal" %}\absolute {
+	\tempo "Moderately"
+	\time 3/4
+	\key ees \major
+
+	\partial 4 g'4 |
+	\repeat volta 2 {
+		bes'4 bes'4 bes'4 | aes'2 g'4 | bes'2.~ | bes'2 bes'4 |
+		c''4 aes'4 c''4 | ees''2 c''4 | bes'2.~ | bes'2 bes'4 |
+		c''4 aes'4 c''4 | ees''8 d''4 r8 c''4 | bes'4 c''4 bes'4 | g'8 ees'4 r8 c'4 |
+		bes4 c''4 bes'4 | aes'2 d'4 | ees'2.~ |
+	} \alternative {
+		{ ees'4 r4 bes'4 | }
+		{ ees'4 r4 bes'4 | }
+	}
+
+	\repeat volta 2 {
+		c''4 c''4 c''4 | f'4 g'4 aes'4 | bes'4 bes'4 bes'4 | ees'4 f'4 g'4 |
+		aes'4 aes'4 aes'4 | d'4 r4 d'4 | bes'2.~ | bes'2 bes'4 |
+
+		c''4 c''4 c''4 | f'4 g'4 aes'4 | bes'4 bes'4 bes'4 | ees'4 f'4 g'4 |
+		aes'4 aes'4 aes'4 | d'4 r4 d'4 | ees'2.~ | ees'2 bes'4 |
+
+		c''4 aes'4 aes'4 | aes'4 bes'4 c''4 | ees''4 r4 g'4 | g'4 r4 g'4 |
+		bes'4 g'4 g'4 | g'4 aes'4 bes'4 | c''2.~ | c''4 r4 bes'4 |
+		c''4 c''4 c''4 | f'4 g'4 aes'4 | bes'4 bes'4 bes'4 | ees'4 f'4 g'4 |
+		aes'4 aes'4 aes'4 | d'4 r4 d'4 | ees'2.~ | ees'4 r4 bes'4 |
+	}
+
+	aes'2 d'4 | ees'2.~ | ees'4 r2 |
+}
+{% endif %}
