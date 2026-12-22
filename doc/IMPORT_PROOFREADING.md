@@ -8,9 +8,12 @@ sixth batch on the same day. A 34-tune eighth batch was added on
 2026-12-20, and on 2026-12-22 a
 200-tune ninth batch, and a 504-tune tenth and a 200-tune eleventh batch,
 most of them for the genre books.
-Scope: the **2315 MusicXML imports** in `src/openbook` and the genre books
+Scope: the **2302 MusicXML imports** in `src/openbook` and the genre books
 (`src/country`, `src/pop`, `src/folk`, `src/gospel`, `src/christmas` and
-`src/rockbook`), not the rest of the books.
+`src/rockbook`), not the rest of the books. On 2026-12-22, 13 imports were
+removed from `src/openbook` because the tune was already there under another
+file (a spelling variant or an alternate title); their rows are gone, and the
+per-batch and per-flag counts below still describe the batches as imported.
 No tune in this register has completed full musical proofreading.
 
 This is a historical record of checks actually performed, not a claim that the
@@ -538,7 +541,6 @@ Additional pending-review labels:
 | [Black And Tan Fantasy](../src/openbook/black_and_tan_fantasy.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Black Coffee](../src/openbook/black_coffee.ly.tera) | Initial 328 | M, S, B | Spacing: 8, 9, 12, 20, 24, 40, 44; Notice |
 | [Black Magic Woman](../src/rockbook/santana/black_magic_woman.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
-| [Black Orpheus](../src/openbook/black_orpheus.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page; Route: coda at 32, coda at 34 |
 | [Blame It On My Youth](../src/openbook/blame_it_on_my_youth.ly.tera) | Initial 328 | M, S, B | Spacing: 4, 8, 12, 20, 24, 28, 32 |
 | [Blame It On The Bossa Nova](../src/pop/blame_it_on_the_bossa_nova.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 39; Notice; Index |
 | [Blanket On The Ground](../src/country/blanket_on_the_ground.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
@@ -560,7 +562,6 @@ Additional pending-review labels:
 | [Blue Star (The "Medic" Theme)](../src/openbook/blue_star_the_medic_theme.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Blue Suede Shoes](../src/rockbook/carl_perkins/blue_suede_shoes.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Blue Tango](../src/openbook/blue_tango.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
-| [Blue Train](../src/openbook/blue_train.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Blue Velvet](../src/openbook/blue_velvet.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 8, 36; Notice; Page; Endings: 36 |
 | [Bluebells Of Scotland](../src/folk/bluebells_of_scotland.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Bluebird](../src/openbook/bluebird.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
@@ -1186,7 +1187,6 @@ Additional pending-review labels:
 | [I'm All Smiles](../src/openbook/im_all_smiles.ly.tera) | Initial 328 | M, S, B | - |
 | [I'm Always Chasing Rainbows](../src/openbook/im_always_chasing_rainbows.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 20, 27; Notice; Page |
 | [I'm an Old Cowhand](../src/openbook/im_an_old_cowhand.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
-| [I'm confessin'](../src/openbook/im_confessin.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [I'm Forever Blowing Bubbles](../src/openbook/im_forever_blowing_bubbles.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [I'm Getting Nuttin' For Christmas](../src/christmas/im_getting_nuttin_for_christmas.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [I'm Getting Sentimental Over You](../src/openbook/im_getting_sentimental_over_you.ly.tera) | Initial 328 | M, S, B | - |
@@ -1269,7 +1269,6 @@ Additional pending-review labels:
 | [Isn't This A Lovely Day](../src/openbook/isnt_this_a_lovely_day.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Israel](../src/openbook/israel.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Istanbul](../src/openbook/istanbul.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
-| [It Ain't What You Do (It's The Way That You Do It)](../src/openbook/it_aint_what_you_do_its_the_way_that_you_do_it.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 17, 31, 33, 41; Notice; Index |
 | [It All Depends On You](../src/openbook/it_all_depends_on_you.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 7, 15, 16, 31; Notice; Page; Endings: 31 |
 | [It Came Upon the Midnight Clear](../src/christmas/it_came_upon_the_midnight_clear.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [It Can't Be Wrong](../src/openbook/it_cant_be_wrong.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
@@ -1426,7 +1425,6 @@ Additional pending-review labels:
 | [Little is Much When God is In It](../src/gospel/little_is_much_when_god_is_in_it.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Little Rootie Tootie](../src/openbook/little_rootie_tootie.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Little White Lies](../src/openbook/little_white_lies.ly.tera) | Initial 328 | M, S, B | Spacing: 33 |
-| [Little Willie Leaps](../src/openbook/little_willie_leaps.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Living Next Door To Alice](../src/pop/living_next_door_to_alice.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "To Coda" at 29, "D.S. al Coda" at 46, coda at 47 |
 | [Liza (All the Clouds'll Roll Away)](../src/openbook/liza_all_the_cloudsll_roll_away.ly.tera) | Initial 328 | M, S, B | Spacing: 15, 16, 18, 22, 26, 30, 34, 35, 38, 39, 46, 50 |
 | [Lo, How A Rose E'er Blooming](../src/christmas/lo_how_a_rose_eer_blooming.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 3, 8, 9, 14, 16; Notice; Index |
@@ -1482,7 +1480,6 @@ Additional pending-review labels:
 | [Ma he's making eyes at me](../src/openbook/ma_hes_making_eyes_at_me.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Ma première guitare](../src/openbook/ma_premiere_guitare.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [MacNamara's Band](../src/openbook/macnamaras_band.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
-| [Mad About Him, Sad Without Him,](../src/openbook/mad_about_him_sad_without_him.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 12; Notice; Page |
 | [Mad World](../src/pop/mad_world.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Magic Is The Moonlight](../src/openbook/magic_is_the_moonlight.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 8, 12, 24, 32, 34; Notice; Page |
 | [Mairi's Wedding](../src/folk/mairis_wedding.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -1639,7 +1636,6 @@ Additional pending-review labels:
 | [Nightmare](../src/openbook/nightmare.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 36; Notice; Page |
 | [Nina Never Knew](../src/openbook/nina_never_knew.ly.tera) | Batch 8 (34) | M, S, B, E | Spacing: 12, 16; Notice; Index |
 | [No Love No Nothin'](../src/openbook/no_love_no_nothin.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
-| [No Me Esqueca](../src/openbook/no_me_esqueca.ly.tera) | Initial 328 | M, S, B | - |
 | [No Moe](../src/openbook/no_moe.ly.tera) | Initial 328 | M, S, B | Notice |
 | [No One But You](../src/openbook/no_one_but_you.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index; Endings: 32; Ties: 25 |
 | [No Other Love](../src/openbook/no_other_love.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
@@ -1791,7 +1787,6 @@ Additional pending-review labels:
 | [Put Your Head on My Shoulder](../src/pop/put_your_head_on_my_shoulder.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 16; Notice; Index; Endings: 33 |
 | [Puttin' on the Ritz](../src/openbook/puttin_on_the_ritz.ly.tera) | Initial 328 | M, S, B | Spacing: 16, 23, 31, 48, 49 |
 | [Quando, Quando, Quando (Tell Me When)](../src/openbook/quando_quando_quando_tell_me_when.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
-| [Que reste-t-il de nos amours?](../src/openbook/que_reste_t_il_de_nos_amours.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 25, 49; Notice; Page |
 | [Que Sera, Sera](../src/openbook/que_sera_sera.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Question Mark](../src/openbook/question_mark.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page; Route: segno at 2, Fine at 5, D.S. at 14 |
 | [Rags To Riches](../src/openbook/rags_to_riches.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 4, 8, 12, 16, 28; Notice; Index |
@@ -1874,7 +1869,6 @@ Additional pending-review labels:
 | [Seasons In The Sun](../src/pop/seasons_in_the_sun.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 2, "To Coda" at 8, "D.S. al Coda" at 48, coda at 49 |
 | [Secret Love](../src/openbook/secret_love.ly.tera) | Initial 328 | M, S, B | Notice |
 | [See Amid The Winter's Snow](../src/christmas/see_amid_the_winters_snow.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
-| [See See Rider](../src/openbook/see_see_rider.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 19, 20, 23, 24, 25, 26; Notice; Page |
 | [See You Later, Alligator](../src/rockbook/bill_haley/see_you_later_alligator.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Seems Like Old Times](../src/openbook/seems_like_old_times.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 9, 16, 48, 50; Notice; Page |
 | [Self-Portrait in Three Colors](../src/openbook/self_portrait_in_three_colors.ly.tera) | Batch 7 (149) | M, S, B, E | Spacing: 2, 4, 5, 16, 17; Notice; Page; Ties: 11 |
@@ -2230,7 +2224,6 @@ Additional pending-review labels:
 | [The Sweetest Sounds](../src/openbook/the_sweetest_sounds.ly.tera) | Initial 328 | M, S, B | Spacing: 16; Notice |
 | [The Sweetheart Of Sigma Chi](../src/openbook/the_sweetheart_of_sigma_chi.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 8, 13, 16, 17, 23, 24, 31, 34; Notice; Page |
 | [The Sweetheart Tree](../src/openbook/the_sweetheart_tree.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 32; Notice; Index |
-| [The Swingin' Shepherd Blues](../src/openbook/the_swingin_shepherd_blues.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [The Things I Love](../src/openbook/the_things_i_love.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [The Third Man Theme](../src/openbook/the_third_man_theme.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [The Three Bells](../src/folk/the_three_bells.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
@@ -2374,7 +2367,6 @@ Additional pending-review labels:
 | [Up Jumped Spring](../src/openbook/up_jumped_spring.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Up On The Housetop](../src/christmas/up_on_the_housetop.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Ties: 1, 18, 20 |
 | [Up, Up And Away](../src/pop/up_up_and_away.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "D.C. al Fine" at 44 |
-| [Upper Manhattan Medical Group](../src/openbook/upper_manhattan_medical_group.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page; Route: "To Coda" at 23, "D.C. al Coda" at 27, coda at 28 |
 | [Uptown Girl](../src/pop/uptown_girl.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Vincent](../src/pop/vincent.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 2, "To Coda" at 23, "D.S. al Coda" at 41, coda at 42 |
 | [Viper's Dream](../src/openbook/vipers_dream.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
@@ -2471,7 +2463,6 @@ Additional pending-review labels:
 | [When You're Smiling](../src/openbook/when_youre_smiling.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 32; Notice; Page |
 | [When Your Hair Has Turned To Silver](../src/openbook/when_your_hair_has_turned_to_silver.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Where Are You?](../src/openbook/where_are_you.ly.tera) | Initial 328 | M, S, B | - |
-| [Where Do I Begin](../src/openbook/where_do_i_begin.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Where Do You Start](../src/openbook/where_do_you_start.ly.tera) | Batch 5 (100) | M, S, B, E | Notice; Page |
 | [Where Have All The Flowers Gone?](../src/folk/where_have_all_the_flowers_gone.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Where is Your Heart](../src/openbook/where_is_your_heart.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
@@ -2549,7 +2540,6 @@ Additional pending-review labels:
 | [You are the sunshine of my life](../src/openbook/you_are_the_sunshine_of_my_life.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [You Are Too Beautiful](../src/openbook/you_are_too_beautiful.ly.tera) | Initial 328 | M, S, B | Spacing: 4, 8, 12, 15, 16, 24, 28, 31, 32 |
 | [You Belong To Me](../src/openbook/you_belong_to_me.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 21; Notice; Index; Ties: 10 |
-| [You Belong To My Heart](../src/openbook/you_belong_to_my_heart.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [You Brought A New Kind Of Love To Me](../src/openbook/you_brought_a_new_kind_of_love_to_me.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 16, 34; Notice; Page |
 | [You Can Depend On Me](../src/openbook/you_can_depend_on_me.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 16; Notice; Page |
 | [You Can't Be True Dear](../src/openbook/you_cant_be_true_dear.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |

@@ -22,6 +22,7 @@ import argparse
 import json
 import re
 import sys
+import unicodedata
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
@@ -46,6 +47,49 @@ PART_IF = re.compile(r"\{%-?\s*if part == \"(\w+)\"")
 PART_END = re.compile(r"\{%-?\s*endif")
 # every song has a uuid of its own (front matter line `uuid = "..."`)
 UUID_LINE = re.compile(r"^uuid\s*=\s*\"([^\"]*)\"")
+# a tune appears once in a book: the front matter title, subtitle and
+# composer lines (the first of each in a file; later tables have none)
+TITLE_LINE = re.compile(r"^title\s*=\s*\"(.*)\"\s*$")
+SUBTITLE_LINE = re.compile(r"^subtitle\s*=\s*\"(.*)\"\s*$")
+COMPOSER_LINE = re.compile(r"^composer\s*=\s*\"(.*)\"\s*$")
+# leading words that do not tell two titles apart
+ARTICLES = ("the", "a", "an")
+# composer entries that name nobody
+NOBODY = ("traditional", "unknown", "anonymous")
+
+
+def title_key(title: str) -> str:
+    """ a title reduced to what tells tunes apart: "The Moontrane" and
+    "Moontrane", "Pfrancing (No Blues)" and "Pfrancing" are one tune """
+    text = "".join(
+        char for char in unicodedata.normalize("NFKD", title)
+        if not unicodedata.combining(char)
+    )
+    text = re.sub(r"\([^)]*\)", " ", text.lower().replace("&", " and "))
+    words = re.sub(r"[^\w ]", "", text.replace("-", " ").replace("_", " ")).split()
+    while len(words) > 1 and words[0] in ARTICLES:
+        words = words[1:]
+    return " ".join(words)
+
+
+def composer_names(composer: str) -> frozenset[str]:
+    """ the surnames of a composer attribute, for telling apart two tunes
+    that share a title (Victor Feldman's "Rio" and Roberto Menescal's) """
+    names = set()
+    for person in composer.split(","):
+        words = re.sub(r"[^\w ]", "", person.lower()).split()
+        if words and words[-1] not in NOBODY:
+            names.add(words[-1])
+    return frozenset(names)
+
+
+def book_of(path: Path) -> str:
+    """ the book a song belongs to: its directory under src/ (the rockbook
+    nests by artist), or the song's own directory outside the tree """
+    parts = path.parts
+    if "src" in parts[:-2]:
+        return parts[parts.index("src") + 1]
+    return str(path.parent)
 
 
 @dataclass(frozen=True)
@@ -64,6 +108,9 @@ class Checker:
         self.findings: list[Finding] = []
         # uuid -> first file that declared it, for the cross-file check
         self.uuids: dict[str, str] = {}
+        # (book, title key) -> the (file, composer surnames, is it the
+        # title) of the tunes seen under that name, for the cross-file check
+        self.titles: dict[tuple[str, str], list[tuple[str, frozenset[str], bool]]] = {}
 
     @property
     def errors(self) -> int:
@@ -108,6 +155,31 @@ class Checker:
         if first != file:
             self.error(file, num, f"duplicate uuid (also in {first})", uuid)
 
+    def check_title(
+        self, path: Path, num: int, title: str, subtitle: str, composer: str,
+    ) -> None:
+        """ a tune may appear once in a book, under its title or under an
+        alternate title that another tune carries as its subtitle
+        ("The Peanut Vendor", subtitle "El Manisero"). Two tunes may share
+        a name only when their composers show that they are different
+        tunes; two subtitles may be equal (songs of one show) """
+        names = composer_names(composer)
+        book = book_of(path)
+        aliases = [(title_key(title), True)]
+        aliases += [(title_key(part), False) for part in subtitle.split("/")]
+        reported = False
+        for key, is_title in aliases:
+            if not key:
+                continue
+            seen = self.titles.setdefault((book, key), [])
+            for first, first_names, first_is_title in seen:
+                if reported or first == str(path) or not (is_title or first_is_title):
+                    continue
+                if not names or not first_names or names & first_names:
+                    self.error(str(path), num, f"duplicate tune (also in {first})", title)
+                    reported = True
+            seen.append((str(path), names, is_title))
+
     def check_jazz_line(self, file: str, num: int, line: str) -> None:
         """ per-line checks that only apply to the jazz tunes """
         if "\\key" in line and "major" not in line and "minor" not in line:
@@ -137,6 +209,9 @@ class Checker:
         prev = None
         prevprev = None
         tempo_time_key = 0
+        title: tuple[int, str] | None = None
+        subtitle = ""
+        composer = ""
         for num, line in enumerate(lines, start=1):
             if match := PART_IF.search(line):
                 part = match.group(1)
@@ -145,6 +220,12 @@ class Checker:
             self.check_line(file, num, line)
             if match := UUID_LINE.match(line):
                 self.check_uuid(file, num, match.group(1))
+            if title is None and (match := TITLE_LINE.match(line)):
+                title = (num, match.group(1))
+            if not subtitle and (match := SUBTITLE_LINE.match(line)):
+                subtitle = match.group(1)
+            if not composer and (match := COMPOSER_LINE.match(line)):
+                composer = match.group(1)
             if jazz:
                 self.check_jazz_line(file, num, line)
             if part is not None and part.startswith("Voice") and "\\myEndLine" in line:
@@ -159,6 +240,8 @@ class Checker:
                 file, num, line, tempo_time_key)
             prevprev = prev
             prev = line
+        if title is not None:
+            self.check_title(path, title[0], title[1], subtitle, composer)
         if jazz:
             if "\\myMark" not in text:
                 self.error(file, 0, "no myMark in jazz tune")

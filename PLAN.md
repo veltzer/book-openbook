@@ -5,7 +5,7 @@ genre books from the scanned books in `real_books_archive.gi/`. Last updated 202
 
 ## Status
 
-- `src/openbook/` holds 3545 tunes, jazz and standards only. A song of
+- `src/openbook/` holds 3510 tunes, jazz and standards only. A song of
   another genre goes to that genre's book, a directory of its own:
   `src/country/` (147), `src/pop/` (297, TV themes too), `src/rockbook/`
   (114, one directory per artist), `src/folk/` (126), `src/gospel/` (78,
@@ -15,12 +15,12 @@ genre books from the scanned books in `real_books_archive.gi/`. Last updated 202
   `rsconstruct.toml`, a title in `BOOK_TITLES` (`scripts/drivers.py`), its
   prefix in `scripts/check_all.py`, and a card and an entry in the search
   list in `tera.templates/docs/index.html.tera`.
-- 1274 tunes, in all the books, were transcribed by eye from the scans (`typesetter =
+- 1252 tunes, in all the books, were transcribed by eye from the scans (`typesetter =
   "OpenBook contributors (transcribed from scan)"`, `completion = "2"`), by
-  book (location prefix): Firehouse_Jazz_Band 235, rbk2 217,
-  Latin_Real_Book 146, rbk3 100, Hal_Leonard_Real_Jazz_Book 97,
-  New_Real_1 93, New_Real_3 89, Colorado_Cookbook 77, New_Real_2 71,
-  rbk1 59, Jazz_Bible_50s 25, StandardsBook 18, TV_Fakebook 15,
+  book (location prefix): Firehouse_Jazz_Band 233, rbk2 217,
+  Latin_Real_Book 144, rbk3 100, Hal_Leonard_Real_Jazz_Book 96,
+  New_Real_1 93, New_Real_3 89, New_Real_2 71, Colorado_Cookbook 64,
+  rbk1 58, Jazz_Bible_50s 24, StandardsBook 16, TV_Fakebook 15,
   TheBook 12, 557_Standards 12, Worlds_Greatest_Fake_Book 7, Jazz_LTD 1.
 - 938 more Wikifonia imports (batch 8 with 34 tunes, batch 9 with 200,
   batch 10 with 504 and batch 11 with 200, mostly for the genre books) are recorded in
@@ -32,6 +32,17 @@ genre books from the scanned books in `real_books_archive.gi/`. Last updated 202
   the bars whose reading was uncertain.
 - Duplicate uuids fail the build (`scripts/check_all.py`, tested in
   `tests/test_check_all.py`).
+- A tune appears once in a book, and a duplicate fails the build (same
+  check, same tests): two files of one book may not share a title (articles,
+  case, punctuation and parenthesised parts ignored), nor may one's title
+  be an alternate title in another's `subtitle`, unless their composers
+  differ (Victor Feldman's Rio and Roberto Menescal's). So a tune known
+  under two titles is ONE file, the second title in `subtitle` ("Brazil",
+  subtitle "Aquarela Do Brasil"); that is what lets the check catch a later
+  import of it. On 2026-12-22, 35 duplicate files were removed from the
+  openbook (the better copy kept, the other's `location` merged in). A
+  spelling variant with no subtitle to match (Hi-Fly, High Fly) still gets
+  past the check: look for the tune before adding it.
 
 ## Jazz Fake Book (`jfb`) - done
 

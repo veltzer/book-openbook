@@ -271,7 +271,6 @@ After the pilot, every remaining Real Book 1-3 title missing from the book was a
 | [Mr. Sims](../src/openbook/mr_sims.ly.tera) | rbk2:255 | A bar 3 beat 4: `d''4` over Db has no accidental printed (could be `des''4`); A bar 10 beat 3: `aes'2` over B7 (enharmonic G#) has no accidental printed (could be `a'2`); B (Solos) bars 11-12: printed as a two-staff chordal turnaround over bass C-D-Eb-F without chord symbols; written here as rests with `c2:m d2:m7.5- | ees2:maj7 f2:m7` |
 | [Mrs. Miniver](../src/openbook/mrs_miniver.ly.tera) | rbk2:256 | A/C bars 1-3 two eighth rests transcribed as r4 r8; B bar 4 beat 3 a'4 notehead |
 | [Muezzin'](../src/openbook/muezzin.ly.tera) | rbk3:205 | last chorus D7 bar: last two eighths aes/aes (maybe a natural); tie over first-ending repeat omitted; solo repeat sign and coda route not encoded |
-| [My Little Boat](../src/openbook/my_little_boat.ly.tera) | rbk1:309 | composer name damaged (read Roberto Menescal); bar 4 chords both Gb7; ledger-line eighths in bars 3/7/11; small accidentals in bars 2/6/10 |
 | [Mystic Touch](../src/openbook/mystic_touch.ly.tera) | rbk2:243 | bar 2 dyad/single notes; bar 6 ges'8 vs Bb f'8; bar 15 e'1 vs Bb ees'1; bar 16 bes'4. a'8 |
 | [Nancy Joe](../src/openbook/nancy_joe.ly.tera) | rbk2:265 | bar 12 turnaround (Bm7b5) |
 | [Neal's Blues](../src/openbook/neals_blues.ly.tera) | rbk3:209 | bars 11-12 chord stabs: only top notes guessed; bar 4 lower voice omitted |
