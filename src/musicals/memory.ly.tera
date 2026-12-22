@@ -44,7 +44,7 @@ doOwn = true
 		- too much space between the systems on the page.
 		- add a macro that says 'Music by' and then the composer and the same for the lyrics to be preceeded by 'Text by'.
 {% endif %}
-{% if part == "Own" %}PartChords=\chordmode {
+{% if part == "Defs" %}PartChords=\chordmode {
 	\startChords
 
 	\startSong
@@ -234,7 +234,8 @@ PartLyrics=\lyricmode {
 	Look
 	A new day has begun
 }
-% score for printing
+{% endif %}
+{% if part == "Own" %}% score for printing
 \score {
 	<<
 		\new Voice="voice" \voiceVocal
@@ -246,7 +247,7 @@ PartLyrics=\lyricmode {
 		\context { \Staff \RemoveEmptyStaves }
 	}
 }
-% score for midi
+{% if midi %}% score for midi
 \score {
 	\unfoldRepeats
 	<<
@@ -256,4 +257,5 @@ PartLyrics=\lyricmode {
 	\midi {
 	}
 }
+{% endif %}
 {% endif %}

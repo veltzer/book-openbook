@@ -38,6 +38,9 @@ dep_inputs = [
     "src/include/common.ly.weave",
     "src/test/demo.ly.tera",
     "tests/expected_demo_driver.ly.tera",
+    # tests/test_books.py reads the list of books and the stanzas building them
+    "config/books.toml",
+    "rsconstruct.toml",
 ]
 
 # ─── shell ───────────────────────────────────────────────────────────────────
@@ -53,7 +56,7 @@ src_dirs = ["config"]
 # ─── toml / yaml / json ──────────────────────────────────────────────────────
 
 [processor.checker.taplo]
-src_files = [".ruff.toml", ".rumdl.toml", "pyproject.toml", "rsconstruct.toml"]
+src_files = [".ruff.toml", ".rumdl.toml", "config/books.toml", "pyproject.toml", "rsconstruct.toml"]
 
 # ─── derived song metadata ───────────────────────────────────────────────────
 
@@ -166,6 +169,34 @@ args = ["-m", "scripts.drivers", "book"]
 inputs = ["src/include/common.ly.weave", "scripts/drivers.py"]
 input_globs = ["out/derived/christmas/**/*.ly.toml"]
 output_files = ["out/drivers/out/tera/books/christmas.ly.tera"]
+
+[processor.explicit.generic.classical_driver]
+command = "python"
+args = ["-m", "scripts.drivers", "book"]
+inputs = ["src/include/common.ly.weave", "scripts/drivers.py"]
+input_globs = ["out/derived/classical/**/*.ly.toml"]
+output_files = ["out/drivers/out/tera/books/classical.ly.tera"]
+
+[processor.explicit.generic.musicals_driver]
+command = "python"
+args = ["-m", "scripts.drivers", "book"]
+inputs = ["src/include/common.ly.weave", "scripts/drivers.py"]
+input_globs = ["out/derived/musicals/**/*.ly.toml"]
+output_files = ["out/drivers/out/tera/books/musicals.ly.tera"]
+
+[processor.explicit.generic.study_driver]
+command = "python"
+args = ["-m", "scripts.drivers", "book"]
+inputs = ["src/include/common.ly.weave", "scripts/drivers.py"]
+input_globs = ["out/derived/study/**/*.ly.toml"]
+output_files = ["out/drivers/out/tera/books/study.ly.tera"]
+
+[processor.explicit.generic.tango_driver]
+command = "python"
+args = ["-m", "scripts.drivers", "book"]
+inputs = ["src/include/common.ly.weave", "scripts/drivers.py"]
+input_globs = ["out/derived/tango/**/*.ly.toml"]
+output_files = ["out/drivers/out/tera/books/tango.ly.tera"]
 
 # ─── books ───────────────────────────────────────────────────────────────────
 
@@ -460,7 +491,35 @@ inputs = ["out/tera/books/christmas.ly", "images/logo.eps", "scripts/wrapper_lil
 required_tools = ["lilypond"]
 output_files = ["out/tera/books/christmas.pdf", "out/tera/books/christmas.ps"]
 
-# Tune indexes of the genre books: the website's tune search loads them
+[processor.explicit.generic.classical]
+command = "python"
+args = ["-m", "scripts.wrapper_lilypond_explicit"]
+inputs = ["out/tera/books/classical.ly", "images/logo.eps", "scripts/wrapper_lilypond_explicit.py"]
+required_tools = ["lilypond"]
+output_files = ["out/tera/books/classical.pdf", "out/tera/books/classical.ps"]
+
+[processor.explicit.generic.musicals]
+command = "python"
+args = ["-m", "scripts.wrapper_lilypond_explicit"]
+inputs = ["out/tera/books/musicals.ly", "images/logo.eps", "scripts/wrapper_lilypond_explicit.py"]
+required_tools = ["lilypond"]
+output_files = ["out/tera/books/musicals.pdf", "out/tera/books/musicals.ps"]
+
+[processor.explicit.generic.study]
+command = "python"
+args = ["-m", "scripts.wrapper_lilypond_explicit"]
+inputs = ["out/tera/books/study.ly", "images/logo.eps", "scripts/wrapper_lilypond_explicit.py"]
+required_tools = ["lilypond"]
+output_files = ["out/tera/books/study.pdf", "out/tera/books/study.ps"]
+
+[processor.explicit.generic.tango]
+command = "python"
+args = ["-m", "scripts.wrapper_lilypond_explicit"]
+inputs = ["out/tera/books/tango.ly", "images/logo.eps", "scripts/wrapper_lilypond_explicit.py"]
+required_tools = ["lilypond"]
+output_files = ["out/tera/books/tango.pdf", "out/tera/books/tango.ps"]
+
+# Tune indexes of the other books: the website's tune search loads them
 # next to openbook.csv.
 [processor.explicit.generic.rockbook_index_csv]
 command = "python"
@@ -503,6 +562,42 @@ command = "python"
 args = ["-m", "scripts.gen_index_csv"]
 inputs = ["out/tera/books/christmas.pdf", "out/tera/books/christmas.ly", "scripts/gen_index_csv.py"]
 output_files = ["out/tera/books/christmas.csv"]
+
+[processor.explicit.generic.classical_index_csv]
+command = "python"
+args = ["-m", "scripts.gen_index_csv"]
+inputs = ["out/tera/books/classical.pdf", "out/tera/books/classical.ly", "scripts/gen_index_csv.py"]
+output_files = ["out/tera/books/classical.csv"]
+
+[processor.explicit.generic.musicals_index_csv]
+command = "python"
+args = ["-m", "scripts.gen_index_csv"]
+inputs = ["out/tera/books/musicals.pdf", "out/tera/books/musicals.ly", "scripts/gen_index_csv.py"]
+output_files = ["out/tera/books/musicals.csv"]
+
+[processor.explicit.generic.study_index_csv]
+command = "python"
+args = ["-m", "scripts.gen_index_csv"]
+inputs = ["out/tera/books/study.pdf", "out/tera/books/study.ly", "scripts/gen_index_csv.py"]
+output_files = ["out/tera/books/study.csv"]
+
+[processor.explicit.generic.tango_index_csv]
+command = "python"
+args = ["-m", "scripts.gen_index_csv"]
+inputs = ["out/tera/books/tango.pdf", "out/tera/books/tango.ly", "scripts/gen_index_csv.py"]
+output_files = ["out/tera/books/tango.csv"]
+
+[processor.explicit.generic.drumming_index_csv]
+command = "python"
+args = ["-m", "scripts.gen_index_csv"]
+inputs = ["out/tera/books/drumming.pdf", "out/tera/books/drumming.ly", "scripts/gen_index_csv.py"]
+output_files = ["out/tera/books/drumming.csv"]
+
+[processor.explicit.generic.guitar_album_index_csv]
+command = "python"
+args = ["-m", "scripts.gen_index_csv"]
+inputs = ["out/tera/books/guitar_album.pdf", "out/tera/books/guitar_album.ly", "scripts/gen_index_csv.py"]
+output_files = ["out/tera/books/guitar_album.csv"]
 
 # ─── github pages ────────────────────────────────────────────────────────────
 

@@ -140,6 +140,12 @@ BOOK_TITLES = {
     "folk": ("Folk book", "An open source Folk songbook"),
     "gospel": ("Gospel book", "An open source Gospel songbook"),
     "christmas": ("Christmas book", "An open source Christmas songbook"),
+    "classical": ("Classical book", "An open source book of classical pieces"),
+    "musicals": ("Musicals book", "An open source book of songs from musicals"),
+    "tango": ("Tango book", "An open source Tango book"),
+    "study": ("Study book", "Open source exercises and study material"),
+    "drumming": ("Drumming book", "Open source drum beats to practice"),
+    "guitar_album": ("Guitar album", "An open source album of guitar pieces"),
 }
 
 # The attribute-presence conditionals that stay live in the driver.

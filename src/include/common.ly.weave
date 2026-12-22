@@ -67,14 +67,14 @@ ${self.defs()}
 				\fill-line {
 					\huge \bold \concat {
 						"Website: "
-						\with-url #"https://veltzer.github.io/openbook" https://veltzer.github.io/openbook
+						\with-url #"https://veltzer.github.io/book-openbook" https://veltzer.github.io/book-openbook
 					}
 				}
 				\null
 				\fill-line {
 					\huge \bold \concat {
 						"Development: "
-						\with-url #"https://github.com/veltzer/openbook" https://github.com/veltzer/openbook
+						\with-url #"https://github.com/veltzer/book-openbook" https://github.com/veltzer/book-openbook
 					}
 				}
 				\null
@@ -141,6 +141,14 @@ ${self.defs()}
 
 %% from here everything needs to go into a loop
 % for file in gattr['files']:
+
+%% a tune that writes scores of its own (an Own part) asks this before it
+%% writes a \midi block: a book engraves no midi, a single tune does
+% if gattr['midi']:
+{% set midi = true %}
+% else:
+{% set midi = false %}
+% endif
 
 %% include anything the user wants before the bookpart starts
 <%include file="/${file}" args="part='Defs'"/>
@@ -528,7 +536,7 @@ Lyricsmoremore=<%include file="/${file}" args="part=Lyricsmoremore"/>
 		\smaller \smaller { "${scratch['tagline']}" }
 	}
 	\fill-line {
-		\smaller \smaller { \with-url #"https://veltzer.github.io/openbook" https://veltzer.github.io/openbook }
+		\smaller \smaller { \with-url #"https://veltzer.github.io/book-openbook" https://veltzer.github.io/book-openbook }
 	}
 % endif
 }

@@ -40,7 +40,7 @@ doOwn = true
 	DONE:
 	TODO:
 {% endif %}
-{% if part == "Own" %}PartChords=\chordmode {
+{% if part == "Defs" %}PartChords=\chordmode {
 	\startChords
 
 	\startSong
@@ -243,7 +243,8 @@ PartPiano={
 		}
 	>>
 }
-% score for printing
+{% endif %}
+{% if part == "Own" %}% score for printing
 \score {
 	<<
 		\new ChordNames="chords" \PartChords
@@ -252,7 +253,7 @@ PartPiano={
 	\layout {
 	}
 }
-% score for midi
+{% if midi %}% score for midi
 \score {
 	<<
 		\new PianoStaff="piano" \PartPiano
@@ -260,4 +261,5 @@ PartPiano={
 	\midi {
 	}
 }
+{% endif %}
 {% endif %}

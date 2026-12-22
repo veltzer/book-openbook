@@ -28,6 +28,28 @@ OpenBook is a Jazz real book constructed with free software. A real book simply 
 
 <https://veltzer.github.io/book-openbook>
 
+## What books are there?
+
+The project builds 14 books. Each one is published on the website as a PDF,
+as PostScript, as its LilyPond source and as a [forScore](https://forscore.co/) tune index:
+
+| Book | What is in it | Download |
+| --- | --- | --- |
+| 🎷 OpenBook | The jazz real book: standards with melody, chords and, where available, lyrics. | [PDF](https://veltzer.github.io/book-openbook/output/openbook.pdf), [PostScript](https://veltzer.github.io/book-openbook/output/openbook.ps), [LilyPond](https://veltzer.github.io/book-openbook/output/openbook.ly), [index](https://veltzer.github.io/book-openbook/output/openbook.csv) |
+| 🇮🇱 Israeli songbook | Israeli songs with melody and chords. | [PDF](https://veltzer.github.io/book-openbook/output/israeli.pdf), [PostScript](https://veltzer.github.io/book-openbook/output/israeli.ps), [LilyPond](https://veltzer.github.io/book-openbook/output/israeli.ly), [index](https://veltzer.github.io/book-openbook/output/israeli.csv) |
+| 🎸 Rock book | Rock songs with melody and chords. | [PDF](https://veltzer.github.io/book-openbook/output/rockbook.pdf), [PostScript](https://veltzer.github.io/book-openbook/output/rockbook.ps), [LilyPond](https://veltzer.github.io/book-openbook/output/rockbook.ly), [index](https://veltzer.github.io/book-openbook/output/rockbook.csv) |
+| 🤠 Country book | Country songs with melody and chords. | [PDF](https://veltzer.github.io/book-openbook/output/country.pdf), [PostScript](https://veltzer.github.io/book-openbook/output/country.ps), [LilyPond](https://veltzer.github.io/book-openbook/output/country.ly), [index](https://veltzer.github.io/book-openbook/output/country.csv) |
+| 🎤 Pop book | Pop songs and television themes with melody and chords. | [PDF](https://veltzer.github.io/book-openbook/output/pop.pdf), [PostScript](https://veltzer.github.io/book-openbook/output/pop.ps), [LilyPond](https://veltzer.github.io/book-openbook/output/pop.ly), [index](https://veltzer.github.io/book-openbook/output/pop.csv) |
+| 🪕 Folk book | Folk and traditional songs with melody and chords. | [PDF](https://veltzer.github.io/book-openbook/output/folk.pdf), [PostScript](https://veltzer.github.io/book-openbook/output/folk.ps), [LilyPond](https://veltzer.github.io/book-openbook/output/folk.ly), [index](https://veltzer.github.io/book-openbook/output/folk.csv) |
+| 🙏 Gospel book | Gospel songs, spirituals and hymns with melody and chords. | [PDF](https://veltzer.github.io/book-openbook/output/gospel.pdf), [PostScript](https://veltzer.github.io/book-openbook/output/gospel.ps), [LilyPond](https://veltzer.github.io/book-openbook/output/gospel.ly), [index](https://veltzer.github.io/book-openbook/output/gospel.csv) |
+| 🎄 Christmas book | Christmas songs and carols with melody and chords. | [PDF](https://veltzer.github.io/book-openbook/output/christmas.pdf), [PostScript](https://veltzer.github.io/book-openbook/output/christmas.ps), [LilyPond](https://veltzer.github.io/book-openbook/output/christmas.ly), [index](https://veltzer.github.io/book-openbook/output/christmas.csv) |
+| 🎭 Musicals book | Songs from musicals with melody and chords. | [PDF](https://veltzer.github.io/book-openbook/output/musicals.pdf), [PostScript](https://veltzer.github.io/book-openbook/output/musicals.ps), [LilyPond](https://veltzer.github.io/book-openbook/output/musicals.ly), [index](https://veltzer.github.io/book-openbook/output/musicals.csv) |
+| 💃 Tango book | Tangos with melody and chords. | [PDF](https://veltzer.github.io/book-openbook/output/tango.pdf), [PostScript](https://veltzer.github.io/book-openbook/output/tango.ps), [LilyPond](https://veltzer.github.io/book-openbook/output/tango.ly), [index](https://veltzer.github.io/book-openbook/output/tango.csv) |
+| 🎻 Classical book | Classical pieces. | [PDF](https://veltzer.github.io/book-openbook/output/classical.pdf), [PostScript](https://veltzer.github.io/book-openbook/output/classical.ps), [LilyPond](https://veltzer.github.io/book-openbook/output/classical.ly), [index](https://veltzer.github.io/book-openbook/output/classical.csv) |
+| 🎼 Guitar album | Classical guitar pieces. | [PDF](https://veltzer.github.io/book-openbook/output/guitar_album.pdf), [PostScript](https://veltzer.github.io/book-openbook/output/guitar_album.ps), [LilyPond](https://veltzer.github.io/book-openbook/output/guitar_album.ly), [index](https://veltzer.github.io/book-openbook/output/guitar_album.csv) |
+| 📚 Study book | Exercises and study material: scales, bass lines, comping and drum patterns. | [PDF](https://veltzer.github.io/book-openbook/output/study.pdf), [PostScript](https://veltzer.github.io/book-openbook/output/study.ps), [LilyPond](https://veltzer.github.io/book-openbook/output/study.ly), [index](https://veltzer.github.io/book-openbook/output/study.csv) |
+| 🥁 Drumming book | Rock drum beats to practice. | [PDF](https://veltzer.github.io/book-openbook/output/drumming.pdf), [PostScript](https://veltzer.github.io/book-openbook/output/drumming.ps), [LilyPond](https://veltzer.github.io/book-openbook/output/drumming.ly), [index](https://veltzer.github.io/book-openbook/output/drumming.csv) |
+
 ## Why did you start this?
 
 Because of many reasons:
@@ -111,8 +133,8 @@ format as input format - so there could not be much co-operation there.
 
 ## Do you only allow Jazz tunes?
 
-No. Rock, pop, country, folk, gospel and Christmas songs have books of their
-own, and classical would be welcome too.
+No. Rock, pop, country, folk, gospel, Christmas and Israeli songs, musicals,
+tangos and classical pieces all have books of their own: see the list of books above.
 If you are really into classical lilypond production, you may alternatively
 wish to contribute to the mutopia project at <http://www.mutopiaproject.org/>.
 

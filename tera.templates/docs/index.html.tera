@@ -1,5 +1,6 @@
 {% set project = load_lua(path="config/project.lua") -%}
 {% set personal = load_lua(path="config/personal.lua") -%}
+{% set books = load_toml(path="config/books.toml") -%}
 <!DOCTYPE html>
 <html lang="en">
 	<head>
@@ -278,7 +279,7 @@
 			<p class="sub">Hundreds of jazz standards, beautifully engraved with LilyPond, free forever.</p>
 			<div class="stats">
 				<span class="stat"><b id="tune-count">Hundreds of</b> tunes</span>
-				<span class="stat"><b>10</b> books</span>
+				<span class="stat"><b>{{ books.book | length }}</b> books</span>
 				<span class="stat"><b>PDF</b>, PostScript and LilyPond</span>
 				<span class="stat"><b>{{ project.LICENSE_TYPE }}</b> licensed</span>
 			</div>
@@ -310,66 +311,14 @@
 				<h2>All the books</h2>
 				<p class="lead">Besides the main real book this project builds several more books, all engraved fresh on every release.</p>
 				<div class="books">
-					<div class="card book featured">
-						<span class="icon">🎷</span>
-						<h3>OpenBook</h3>
-						<p>The jazz real book: standards with melody, chords and, where available, lyrics.</p>
-						<div class="formats"><a href="output/openbook.pdf">PDF</a><a href="output/openbook.ps">PostScript</a><a href="output/openbook.ly">LilyPond</a><a href="output/openbook.csv">forScore index</a></div>
+{%- for book in books.book %}
+					<div class="card book{% if loop.first %} featured{% endif %}">
+						<span class="icon">{{ book.icon }}</span>
+						<h3>{{ book.title }}</h3>
+						<p>{{ book.description }}</p>
+						<div class="formats"><a href="output/{{ book.name }}.pdf">PDF</a><a href="output/{{ book.name }}.ps">PostScript</a><a href="output/{{ book.name }}.ly">LilyPond</a><a href="output/{{ book.name }}.csv">forScore index</a></div>
 					</div>
-					<div class="card book">
-						<span class="icon">🇮🇱</span>
-						<h3>Israeli songbook</h3>
-						<p>Israeli songs with melody and chords.</p>
-						<div class="formats"><a href="output/israeli.pdf">PDF</a><a href="output/israeli.ps">PostScript</a><a href="output/israeli.ly">LilyPond</a><a href="output/israeli.csv">forScore index</a></div>
-					</div>
-					<div class="card book">
-						<span class="icon">🎸</span>
-						<h3>Rock book</h3>
-						<p>Rock songs with melody and chords.</p>
-						<div class="formats"><a href="output/rockbook.pdf">PDF</a><a href="output/rockbook.ps">PostScript</a><a href="output/rockbook.ly">LilyPond</a><a href="output/rockbook.csv">forScore index</a></div>
-					</div>
-					<div class="card book">
-						<span class="icon">🤠</span>
-						<h3>Country book</h3>
-						<p>Country songs with melody and chords.</p>
-						<div class="formats"><a href="output/country.pdf">PDF</a><a href="output/country.ps">PostScript</a><a href="output/country.ly">LilyPond</a><a href="output/country.csv">forScore index</a></div>
-					</div>
-					<div class="card book">
-						<span class="icon">🎤</span>
-						<h3>Pop book</h3>
-						<p>Pop songs and television themes with melody and chords.</p>
-						<div class="formats"><a href="output/pop.pdf">PDF</a><a href="output/pop.ps">PostScript</a><a href="output/pop.ly">LilyPond</a><a href="output/pop.csv">forScore index</a></div>
-					</div>
-					<div class="card book">
-						<span class="icon">🪕</span>
-						<h3>Folk book</h3>
-						<p>Folk and traditional songs with melody and chords.</p>
-						<div class="formats"><a href="output/folk.pdf">PDF</a><a href="output/folk.ps">PostScript</a><a href="output/folk.ly">LilyPond</a><a href="output/folk.csv">forScore index</a></div>
-					</div>
-					<div class="card book">
-						<span class="icon">🙏</span>
-						<h3>Gospel book</h3>
-						<p>Gospel songs, spirituals and hymns with melody and chords.</p>
-						<div class="formats"><a href="output/gospel.pdf">PDF</a><a href="output/gospel.ps">PostScript</a><a href="output/gospel.ly">LilyPond</a><a href="output/gospel.csv">forScore index</a></div>
-					</div>
-					<div class="card book">
-						<span class="icon">🎄</span>
-						<h3>Christmas book</h3>
-						<p>Christmas songs and carols with melody and chords.</p>
-						<div class="formats"><a href="output/christmas.pdf">PDF</a><a href="output/christmas.ps">PostScript</a><a href="output/christmas.ly">LilyPond</a><a href="output/christmas.csv">forScore index</a></div>
-					</div>
-					<div class="card book">
-						<span class="icon">🥁</span>
-						<h3>Drumming</h3>
-						<p>Rock drum beats to practice.</p>
-						<div class="formats"><a href="output/drumming.pdf">PDF</a><a href="output/drumming.ps">PostScript</a><a href="output/drumming.ly">LilyPond</a></div>
-					</div>
-					<div class="card book">
-						<span class="icon">🎼</span>
-						<h3>Guitar album</h3>
-						<p>Classical guitar pieces.</p>
-						<div class="formats"><a href="output/guitar_album.pdf">PDF</a><a href="output/guitar_album.ps">PostScript</a><a href="output/guitar_album.ly">LilyPond</a></div>
-					</div>
+{%- endfor %}
 				</div>
 			</section>
 
@@ -489,7 +438,7 @@
 					.then(text => parseCsv(text).slice(1).filter(r => r.length >= 5 && r[0]).map(r => ({ book: book, title: r[0], page: r[2], composer: r[4] })))
 					.catch(() => []);
 			}
-			Promise.all(["openbook", "country", "pop", "rockbook", "folk", "gospel", "christmas", "israeli"].map(loadBook))
+			Promise.all([{% for book in books.book %}"{{ book.name }}"{% if not loop.last %}, {% endif %}{% endfor %}].map(loadBook))
 				.then(books => {
 					const tunes = books.flat();
 					if (!tunes.length) { return; }

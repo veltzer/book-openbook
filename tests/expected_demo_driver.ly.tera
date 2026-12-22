@@ -13,6 +13,10 @@
 
 % from here everything needs to go into a loop
 {% set meta = load_toml(path="out/derived/test/demo.ly.toml") %}
+% a tune that writes scores of its own (an Own part) asks this before it
+% writes a \midi block: a book engraves no midi, a single tune does
+{% set midi = true %}
+
 % include anything the user wants before the bookpart starts
 {% set part = "Defs" %}{% include "src/test/demo.ly.tera" %}
 
@@ -86,7 +90,7 @@
 		\smaller \smaller { "Typeset by {{ meta.attributes.typesetter }}, Built at {{ date }}, Engraved by lilypond {{ lilypond_version }}" }
 	}
 	\fill-line {
-		\smaller \smaller { \with-url #"https://veltzer.github.io/openbook" https://veltzer.github.io/openbook }
+		\smaller \smaller { \with-url #"https://veltzer.github.io/book-openbook" https://veltzer.github.io/book-openbook }
 	}
 }
 
