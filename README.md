@@ -146,8 +146,10 @@ wish to contribute to the mutopia project at <http://www.mutopiaproject.org/>.
 Yes. To add a tune named [tunename] just add single file named
 
 ```text
-src/openbook/[tunename].ly.tera
+src/openbook/[letter]/[tunename].ly.tera
 ```
+
+where [letter] is the first character of [tunename]: `src/openbook/b/blue_bossa.ly.tera`.
 
 The extension is .tera since I use "tera" for templating: the file carries the
 tune's metadata as TOML front matter followed by sections. Just copy them from

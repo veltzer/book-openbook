@@ -5,7 +5,9 @@ genre books from the scanned books in `real_books_archive.gi/`. Last updated 202
 
 ## Status
 
-- `src/openbook/` holds 3510 tunes, jazz and standards only. A song of
+- `src/openbook/` holds 3510 tunes, jazz and standards only, in one
+  directory per first character of the file name
+  (`src/openbook/b/blue_bossa.ly.tera`, `src/openbook/7/728.ly.tera`). A song of
   another genre goes to that genre's book, a directory of its own:
   `src/country/` (147), `src/pop/` (297, TV themes too), `src/rockbook/`
   (114, one directory per artist), `src/folk/` (126), `src/gospel/` (78,
@@ -199,7 +201,7 @@ is left has not been counted.
 Conventions (see `four.ly.tera`, `god_bless_the_child.ly.tera`,
 `all_blues.ly.tera`, and for Real Book tunes `round_midnight.ly.tera`):
 
-- One file `src/openbook/<snake_name>.ly.tera`: TOML front matter, Doc
+- One file `src/openbook/<first character>/<snake_name>.ly.tera`: TOML front matter, Doc
   DONE/TODO, `Chords<Ver>` / `Voice<Ver>` parts. Version "Fake" for the fake
   book, "Real" for the real book. The voice part is `{ ... }` without
   `\relative` (the driver adds it).
