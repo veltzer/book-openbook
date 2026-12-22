@@ -1,0 +1,132 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Listen To The Mocking Bird"
+style = "Folk"
+composer = "Richard Milburn"
+poet = "Septimus Winner"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "63667638-fb95-5570-86c6-50807c985b14"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Richard Milburn, Septimus Winner - Listen to the Mockingbird.mxl.
+	- source revision: http://wikifonia.org/node/8275/revisions/11455/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measure 6: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	d1:m |
+	g1:7 |
+	c1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	f1 |
+	g1:7 |
+	c1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4 g'4 |
+	g'2. g'4 |
+	b'2 a'4 b'4 |
+	d''4 c''2. ~ |
+	c''2 a'4. g'8 |
+	g'4 b'2. |
+	b'2 a'4. g'8 |
+	g'4 c''2. ~ |
+	c''2 g'2 |
+	g'2. g'4 |
+	b'2 a'4. b'8 |
+	d''4 c''2. ~ |
+	c''2 e''4 e''4 |
+	f''4 a''4 a''4 a''4 |
+	a''4 g''4 f''4 d''4 |
+	c''1 |
+	r2 e''8 e''8 e''8 e''8 |
+	e''4 d''4 d''2 |
+	r2 d''8 d''8 d''8 d''8 |
+	d''4 c''4 c''2 |
+	r2 c''2 |
+	d''4 d''4 d''2 |
+	d''4 f''4 e''4 dis''4 |
+	e''1 |
+	r2 e''8 e''8 e''8 e''8 |
+	e''4 d''4 d''2 |
+	r2 d''8 d''8 d''8 d''8 |
+	d''4 c''4 c''2 |
+	r2 e''2 |
+	f''4 a''4 a''4 a''4 |
+	a''4 g''4 f''4 d''4 |
+	c''1 ~ |
+	c''4 r4 r2 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,145 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Gesu Bambino"
+style = "Christmas"
+composer = "Pietro A. Yon"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "146f3ac9-2c59-5d55-9f31-8f189b02dd0d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Pietro A. Yon - Gesu Bambino (Infant Jesus).mxl.
+	- source revision: http://wikifonia.org/node/13700/revisions/18408/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 11, 22.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1. |
+	\repeat volta 2 {
+	f4. bes4. f4. c4.:7 |
+	f4. c4.:7 f4. c4.:7 |
+	f4. bes4. f4. c4.:7 | \myEndLine
+	f4. c4.:7 f2. |
+	bes4. g4.:m7 f2. |
+	bes4. g4.:m7 f2. |
+	s2. bes4.:m7 f4.:m7 | \myEndLine
+	c4.:7 des4. c4. aes4. |
+	ees1. |
+	aes4.:6 bes4.:m6 c4.:m7 des4.:6 |
+	aes2. bes4.:m7 ees4.:7 | \myEndLine
+	aes4. ees4. aes4. bes4.:m7 |
+	aes2. ees1*5/8 aes8 |
+	des4. ees4. bes4.:m7 aes4. |
+	ees2. aes4. des4. | \myEndLine
+	aes2. ees2.:7 |
+	} \alternative {
+	{
+	aes1. |
+	s1. | \myEndLineVoltaNotLast
+	}
+	{
+	aes1. |
+	s1. |
+	f4. bes4. f4. c4.:7 | \myEndLineVoltaLast
+	}
+	}
+	f4. c4.:7 f4. c4.:7 |
+	f4. bes4. f4. c4.:7 |
+	f4. c4.:7 f2. |
+	bes2. f2. | \myEndLine
+	bes2. f2. |
+	s2. bes4.:m aes4. |
+	c4.:7 des1*9/8/aes |
+	s4 des1*5/4 | \myEndLine
+	s1. |
+	f4. c4.:7 f2. |
+	s1. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 80
+	\time 12/8
+	\key f \major
+
+	r2. r2 r8 c''8 |
+	\repeat volta 2 {
+	c''8. bes'16 a'8 bes'8. a'16 g'8 a'8. g'16 f'8 g'4 c'8 |
+	f'4 f'8 g'8 a'8 bes'8 c''4. ~ c''4 c''8 |
+	c''8. bes'16 a'8 bes'8. a'16 g'8 a'8. g'16 f'8 g'4 c'8 |
+	f'8. g'16 a'8 bes'8. a'16 g'8 f'4. ~ f'4 f'8 |
+	d''8. e''16 f''8 f''8. e''16 d''8 c''4 a'8 c''4 f'8 |
+	d''8. e''16 f''8 f''8. e''16 d''8 c''2. ~ |
+	c''4. ~ c''4 c''8 des''8. c''16 bes'8 as'8. g'16 f'8 |
+	g'4 as'8 f'4 f'8 g'8 as'8 bes'8 c''4 c''8 |
+	es''2. ~ es''2 ~ es''8 es'8 |
+	\key as \major as'4. g'4. as'4. bes'4. |
+	as'2. es'4. ~ es'4 c''8 |
+	c''4. bes'4. c''4. des''4. |
+	c''2. bes'4. ~ bes'4 c''8 |
+	des''4. c''4. bes'4. as'4. |
+	g'2. as'4. des''4. |
+	c''2. bes'4. ~ bes'4 as'8 |
+	} \alternative {
+	{
+	as'1. ~ |
+	as'4. r2 r2 c''8 |
+	}
+	{
+	as'1. ~ |
+	as'4. r2 r2 c''8 |
+	\key f \major c''8. bes'16 a'8 bes'8. a'16 g'8 a'8. g'16 f'8 g'4 c'8 |
+	}
+	}
+	f'4 f'8 g'8 a'8 bes'8 c''4. c''4 c''8 |
+	c''8. bes'16 a'8 bes'8. a'16 g'8 a'8. g'16 f'8 g'4 c'8 |
+	f'8. g'16 a'8 bes'8. a'16 g'8 f'4. ~ f'4 f'8 |
+	f''2. c''4. ~ c''4 f'8 |
+	f''2. c''2. ~ |
+	c''4. ~ c''4 c''8 des''8. c''16 bes'8 as'8. g'16 f'8 |
+	g'4 as'8 f'4. r4 r8 r4 r8 |
+	r4 r8 as'4. des''4. f''4. |
+	as''2. f''4. des''4. \fermata |
+	c''8. bes'16 a'8 bes'8. a'16 g'8 f'2. ~ |
+	f'4. r8 r1 |
+	\endBar
+}
+{% endif %}

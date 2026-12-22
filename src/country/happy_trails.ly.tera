@@ -1,0 +1,102 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Happy Trails"
+style = "Country"
+composer = "Dale Evans"
+piece = "Country"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "166870a1-2ef1-50a7-ae83-27bac64cc786"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Dale Evans Rogers - Happy Trails to You.mxl.
+	- source revision: http://wikifonia.org/node/17817/revisions/23623/view.
+	- taken from the archive for the country book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 4 s4 |
+	ees1 |
+	s1 |
+	s2 e2:dim7 | \myEndLine
+	bes1:7 |
+	ees1 |
+	s1 |
+	s2 bes2:aug7 | \myEndLine
+	ees1 |
+	ees1:7 |
+	aes1 |
+	c1:7 | \myEndLine
+	f2:9 bes2:7 |
+	ees2 bes2:m/des |
+	c1:7 |
+	f2:9 bes2:7 | \myEndLine
+	ees2.
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	\repeat volta 2 {
+	\partial 4 bes8 bes8 |
+	bes'2. bes'4 |
+	g'2 g'4. bes8 |
+	c'4. bes8 cis'4. bes8 |
+	d'2. bes8 bes8 |
+	bes'2. bes'4 |
+	f'2. bes4 |
+	f'4. bes8 fis'4. bes8 |
+	g'2. r8 bes'8 |
+	bes'8 g'8 g'8 f'8 f'8 es'8 d'8 es'8 |
+	bes'2 as'4. g'8 |
+	g'8 e'8 e'8 d'8 d'8 c'8 b8 c'8 |
+	g'2 f'4 bes8 bes8 |
+	bes'2. bes'4 |
+	g'2. as'8 bes'8 |
+	c''2 d'2 |
+	es'2 r4
+	}
+	\endBar
+}
+{% endif %}

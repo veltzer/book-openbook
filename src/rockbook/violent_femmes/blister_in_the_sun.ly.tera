@@ -1,0 +1,100 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Blister In The Sun"
+style = "Rock"
+composer = "Gordon Gano"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c3db4787-2178-56e8-8957-b5b8895352b7"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Violent Femmes - BLISTER IN THE SUN.mxl.
+	- source revision: http://wikifonia.org/node/13191/revisions/19141/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	fis1 |
+	s1 |
+	s1 |
+	}
+	\repeat volta 2 {
+	fis1 | \myEndLine
+	s1 |
+	fis1 |
+	s1 |
+	ais1:m | \myEndLine
+	b1 |
+	dis1:m |
+	b2:6 cis2:7 |
+	fis1 | \myEndLine
+	s1 |
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key fis \major
+
+	\repeat volta 2 {
+	fis8 ais16 fis16 b8 ais8 fis8 ais16 fis16 b8 ais8 |
+	fis8 ais16 fis16 b8 ais16 fis16 ~ fis4 r4 |
+	r4 r4 r4 r4 |
+	}
+	\repeat volta 2 {
+	fis'8 ais'16 fis'16 b'8 ais'16 fis'16 ~ fis'16 ais'8 fis'16 b'8 ais'8 |
+	fis'8 ais'8 b'8 ais'16 fis'16 ~ fis'4 r8 r16 fis'16 ~ |
+	fis'16 fis'16 ais'16 fis'16 b'8 ais'16 fis'16 ~ fis'16 ais'8 b'16 ~ b'8 ais'8 |
+	fis'8 ais'16 b'16 ~ b'16 ais'8 fis'16 ~ fis'4 cis''16 cis''16 cis''8 |
+	cis''8 ais'8 ~ ais'2 cis''8 cis''8 |
+	fis'8 fis'8 fis'16 b'8 b'16 ~ b'4 b'16 b'16 b'8 |
+	ais'8 fis'8 dis'4 ~ dis'4. fis'8 |
+	gis'8 gis'16 gis'16 ~ gis'16 gis'16 fis'8 gis'2 |
+	fis8 ais16 fis16 b8 ais8 fis8 ais16 fis16 b8 ais8 |
+	fis8 ais16 fis16 b8 ais16 fis16 ~ fis4 r4 |
+	R1 |
+	}
+	\endBar
+}
+{% endif %}

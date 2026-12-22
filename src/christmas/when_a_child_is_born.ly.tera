@@ -1,0 +1,101 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "When A Child Is Born"
+style = "Christmas"
+composer = "Ciro Dammicco"
+poet = "Fred Jay"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "08f8ca78-0165-5fc6-8f80-b3269333124d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Ciro Dammico,  Fred Jay - When A Child Is Born.mxl.
+	- source revision: http://wikifonia.org/node/3737/revisions/4876/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	c1 |
+	g1:7 |
+	c1/f | \myEndLine
+	c1 |
+	e1:m |
+	a1:m |
+	d1:m | \myEndLine
+	g1:7 |
+	f1 |
+	g1:7 |
+	c1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	f2 c2 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r4 g'4 c''4 d''4 |
+	e''1 |
+	d''4 e''4 f''4 b'4 |
+	c''1 ~ |
+	c''4 g'4 c''4 e''4 |
+	g''1 |
+	a''4 b''4 a''4 e''4 |
+	d''1 ~ |
+	d''2 a''4 a''4 |
+	a''8 g''8 f''2. |
+	b''4 c'''4 d'''4 b''4 |
+	g''1 ~ |
+	g''4 e''4 d''4 c''4 |
+	g''1 |
+	d''4 e''4 f''4 b'4 |
+	c''1 ~ |
+	c''2 r2 |
+	R1 |
+	\endBar
+}
+{% endif %}

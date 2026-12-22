@@ -1,0 +1,141 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Washington Square"
+style = "Folk"
+composer = "Bob Goldstein, David Shire"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2dca4849-0537-5013-9e8a-1e0543b43b35"
+location = "Wikifonia"
+copyright = "Creative Commons BY-NC-SA"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Bobb Goldsteinn, David Shire - Washington Square.mxl.
+	- source revision: http://www.wikifonia.org/node/2253/revisions/2860/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 20.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	e2:m b2:7 |
+	e2:m b2:7 |
+	e1:m | \myEndLine
+	e1:m |
+	e1:m |
+	g1 |
+	e1:m | \myEndLine
+	e1:m |
+	c2:7 d2:7 |
+	e1:m |
+	g1 | \myEndLine
+	e1:m |
+	c1:7 |
+	b1:7 |
+	g1 | \myEndLine
+	e1:m |
+	c2:7 d2:7 |
+	e1:m |
+	\repeat volta 2 {
+	f2:m c2:7 | \myEndLine
+	f1:m |
+	f1:m |
+	f1:m |
+	aes1 | \myEndLine
+	f1:m |
+	f1:m |
+	des2:7 ees2:7 |
+	f1:m | \myEndLine
+	aes1 |
+	f1:m |
+	des1:7 |
+	c1:7 | \myEndLine
+	aes1 |
+	f1:m |
+	des2:7 ees2:7 |
+	f1:m | \myEndLine
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 e'8 e'8 |
+	bes'8 b'4. a'8 g'8 e'8 e'8 |
+	bes'8 b'4. a'8 g'8 e'8 b8 |
+	e'4 b'4 b'4. a'8 |
+	b'8 a'4 g'2 ~ g'8 |
+	e'4 e'4 g'8 e'8 g'8 b'8 ~ |
+	b'2. r8 b8 |
+	e'4 b'4 b'4. a'8 |
+	b'8 a'4 g'2 ~ g'8 |
+	e'4 e'4 fis'8 e'8 d'8 e'8 ~ |
+	e'2. b'4 |
+	d''4. d''8 b'4 d''4 |
+	e''8 d''4 b'2 ~ b'8 |
+	e'4 e'4 g'8 e'8 g'8 b'8 ~ |
+	b'2. b'4 |
+	d''4. d''8 b'4 d''4 |
+	e''8 d''4 b'2 ~ b'8 |
+	e'4 e'4 fis'8 e'8 d'8 e'8 ~ |
+	e'1 |
+	\repeat volta 2 {
+	\key as \major r2 r2 |
+	f'4 c''4 c''4. ais'8 |
+	c''8 ais'4 gis'2 ~ gis'8 |
+	f'4 f'4 gis'8 f'8 gis'8 c''8 ~ |
+	c''2. r8 c'8 |
+	f'4 c''4 c''4. ais'8 |
+	c''8 ais'4 gis'2 ~ gis'8 |
+	f'4 f'4 g'8 f'8 dis'8 f'8 ~ |
+	f'2. c''4 |
+	dis''4. dis''8 c''4 dis''4 |
+	f''8 dis''4 c''2 ~ c''8 |
+	f'4 f'4 gis'8 f'8 gis'8 c''8 ~ |
+	c''2. c''4 |
+	dis''4. dis''8 c''4 dis''4 |
+	f''8 dis''4 c''2 ~ c''8 |
+	f'4 f'4 g'8 f'8 dis'8 f'8 ~ |
+	f'1 |
+	}
+	\endBar
+}
+{% endif %}

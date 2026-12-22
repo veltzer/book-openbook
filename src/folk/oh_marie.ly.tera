@@ -1,0 +1,150 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Oh Marie"
+style = "Folk"
+composer = "Eduardo Di Capua"
+poet = "Vincenzo Russo"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c8f3e094-ff34-57c1-9cc9-bf67d827add6"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Eduardo Di Capua, English by Howard Johnson - Oh Marie.mxl.
+	- source revision: http://wikifonia.org/node/9089/revisions/12490/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 17.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2:m g4:7 |
+	c2.:m |
+	f2.:m |
+	c2.:m | \myEndLine
+	g2.:7 |
+	c4.:m aes4. |
+	f2:m g4:7 |
+	c2.:m | \myEndLine
+	s2. |
+	s2 g4:7 |
+	c2.:m |
+	f2.:m | \myEndLine
+	c2.:m |
+	g2.:7 |
+	c2.:m |
+	f2:m g4:7 | \myEndLine
+	c2. |
+	s2. |
+	\repeat volta 2 {
+	c2. |
+	s2. | \myEndLine
+	s2. |
+	g2.:7 |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	c2. |
+	s2. |
+	s2. | \myEndLine
+	a2. |
+	d2.:m |
+	s4. f4.:m |
+	c2 a4:dim | \myEndLine
+	c2 g4:7 |
+	} \alternative {
+	{
+	c2. | \myEndLineVoltaNotLast
+	}
+	{
+	c2. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 80
+	\time 6/8
+	\key es \major
+
+	es''4. ~ es''8 d''16 c''16 b'16 d''16 |
+	c''16 b'16 c''4 ~ c''4 r8 |
+	c''4. ~ c''8 c''16 b'16 c''16 as'16 |
+	g'16 fis'16 g'4 ~ g'4 r8 |
+	f'4. ~ f'8 f'16 e'16 f'16 g'16 |
+	es'4. es'4 r8 |
+	d'4. ~ d'8 d'16 cis'16 d'16 es'16 |
+	c'4. ~ c'8 r8 r8 |
+	R2. |
+	es''4. ~ es''8 d''16 c''16 b'16 d''16 |
+	c''16 b'16 c''4 ~ c''4 r8 |
+	c''4. ~ c''8 c''16 b'16 c''16 as'16 |
+	g'16 fis'16 g'4 ~ g'4 r8 |
+	f'4. ~ f'8 f'16 e'16 f'16 g'16 |
+	es'4. es'4 r8 |
+	d'4. ~ d'8 d'16 cis'16 d'16 es'16 |
+	\key c \major c'4 r8 r4 r8 |
+	r4 r8 r8 c''8 \fermata d''8 \fermata |
+	\repeat volta 2 {
+	c''4. ~ c''8 a'8 b'8 |
+	g'4. ~ g'8 g'8 a'8 |
+	a'8 a'8 b'8 b'8 b'8 g'8 |
+	a'4. ~ a'4 r8 |
+	b'4. c''4 d''8 |
+	\once \omit TupletBracket \times 2/3 { b'16 c''16 b'16 } a'4 ~ a'8 a'8 a'8 |
+	b'8 b'8 b'8 b'8 c''16 r16 d''8 |
+	\once \omit TupletBracket \times 2/3 { a'16 b'16 a'16 } g'4 ~ g'8 c''8 d''8 |
+	c''4. ~ c''8 a'8 b'8 |
+	g'4. ~ g'8 c''8 d''8 |
+	e''8 e''8 dis''8 e''8 e''8 g''8 |
+	\once \omit TupletBracket \times 2/3 { e''16 f''16 e''16 } d''4 ~ d''4 r8 |
+	f''4. d''4 e''8 |
+	c''4. ~ c''8 a'8 b'8 |
+	g'4. ~ g'8 d''8 e''8 |
+	} \alternative {
+	{
+	e''16 d''16 c''4 ~ c''8 c''8 \fermata d''8 \fermata |
+	}
+	{
+	c''4. ~ c''8 r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

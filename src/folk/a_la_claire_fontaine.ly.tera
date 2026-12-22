@@ -1,0 +1,88 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "À La Claire Fontaine"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d6ef7204-a0a0-5e42-b05b-94fa891434cc"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditionnel - A La Claire Fontaine.mxl.
+	- source revision: http://wikifonia.org/node/1165/revisions/1539/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1*5/8 c8:7 f4 |
+	s1*5/8 c8:7 f4 |
+	s4. c8:7 f2 |
+	s2. c4:7 | \myEndLine
+	f1 |
+	f1*5/8 c8:7 f4 |
+	f4 d4:m bes2:maj7 |
+	f2 bes2:maj7 | \myEndLine
+	f2. a4:m |
+	g2.:m7 c4 |
+	f4 f4:7 d4:m f4:1.5 |
+	f4 g4:7 f8 c8:7 f4 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	f'4 f'8 a'8 a'8 g'8 a'8 f'8 |
+	f'4 f'8 a'8 a'8 g'8 a'4 |
+	a'4 a'8 g'8 f'8 a'8 c''8 a'8 |
+	c''4 c''8 a'8 f'8 a'8 g'4 \fermata |
+	f'4 f'8 a'8 a'8 g'16 f'16 a'8 f'8 |
+	a'4 a'8 g'16 f'16 a'8 g'8 f'4 \fermata |
+	f'4 f'8 a'8 a'8 g'8 a'8 f'8 |
+	f'4 f'8 a'8 a'8 g'8 a'4 |
+	a'4 a'8 g'8 f'8 a'8 c''8 a'8 |
+	c''4 c''8 a'8 f'8 a'8 g'4 \fermata |
+	f'4 f'8 a'8 a'8 g'16 f'16 a'8 f'8 |
+	a'4 a'8 g'16 f'16 a'8 g'8 f'4 \fermata |
+	\endBar
+}
+{% endif %}

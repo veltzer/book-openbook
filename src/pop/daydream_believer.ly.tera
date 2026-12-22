@@ -1,0 +1,148 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Daydream Believer"
+style = "Pop"
+composer = "John Stewart"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6b1f3d71-c0b8-50c3-8565-3c918b91867f"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Stewart - Daydream  Believer.mxl.
+	- source revision: http://wikifonia.org/node/2977/revisions/15883/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	g1 |
+	a1:m |
+	b1:m | \myEndLine
+	c1 |
+	g1 |
+	e1:m |
+	s1 | \myEndLine
+	s4 d2.:7 |
+	g1 |
+	a1:m |
+	s1 | \myEndLine
+	c1 |
+	g2 e2:m |
+	d4:7 a4:m d2:7 |
+	g1 | \myEndLine
+	s1 |
+	c2 d2:7 |
+	g1 |
+	c2 d2:7 | \myEndLine
+	s1 |
+	s4 g2. |
+	c1 |
+	g1 | \myEndLine
+	d1:7 |
+	s1 |
+	g1 |
+	a1:m | \myEndLine
+	s1 |
+	c1 |
+	g1 |
+	e1:m | \myEndLine
+	s1 |
+	s4 d2.:7 |
+	s4 g2. |
+	a1:m | \myEndLine
+	s1 |
+	c1 |
+	g2 e2:m |
+	d4:7 a4:m d2:7 | \myEndLine
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r4 b'4 b'4 b'4 |
+	g'2 b'4 g'4 |
+	a'2 g'4 a'4 |
+	b'4 d''4 b'4 g'4 |
+	c'2. c''8 r8 |
+	d''4 d''4 d''4 e''4 |
+	g'4 g'4 a'4 b'4 |
+	a'1 ~ |
+	a'4 r4 b'4 b'4 |
+	g'2 b'4 g'4 |
+	a'2 g'4 a'4 |
+	b'4 d''4 b'4 g'4 |
+	c'2. c''4 |
+	b'4 b'4 c''4 b'4 |
+	a'4 g'4 fis'4 a'4 |
+	g'1 ~ |
+	g'4 r4 r2 |
+	e''4 e''4 fis''4 e''4 |
+	d''1 |
+	c''4 c''4 d''4 d''4 |
+	b'2 g'4 a'4 |
+	r4 d''4 d''4 e''4 |
+	d''4 c''4 b'4 c''4 |
+	r4 d''4 c''4 b'4 |
+	a'1 ~ |
+	a'4 r4 r2 |
+	g'4 g'4 d'4 b'4 |
+	a'2 g'4 a'4 |
+	b'4 d''4 b'4 g'4 |
+	c'2. r4 |
+	d''4 d''4 d''4 e''4 |
+	g'4 g'4 a'4 b'4 |
+	a'1 ~ |
+	a'4 r4 b'4 b'4 |
+	g'4 g'4 b'4 g'4 |
+	a'2 g'4 a'4 |
+	b'4 d''4 b'4 g'4 |
+	c'2. c''4 |
+	b'4 b'4 c''4 b'4 |
+	a'4 g'4 fis'4 ^ "D.S." a'4 |
+	g'1 |
+	\endBar
+}
+{% endif %}

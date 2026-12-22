@@ -1,0 +1,129 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Three Bells"
+style = "Folk"
+composer = "Jean Villard"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "db3d4ae2-93f3-587a-944c-1baf95885fcd"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jean Villard, Bert Reisfeld - The Three Bells.mxl.
+	- source revision: http://wikifonia.org/node/15812/revisions/21037/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 6, 16, 17.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	bes1:maj7 |
+	s1*5/8 f4 bes8:m |
+	f4 bes2.:m | \myEndLine
+	f1 |
+	s2. |
+	g4:m7 c2:7 |
+	f2. | \myEndLine
+	f2.:7 |
+	bes2. |
+	g2.:7 |
+	c2 c4:7 | \myEndLine
+	f2. |
+	s2. |
+	g4:m7 c2:7 |
+	f1 | \myEndLine
+	bes1 |
+	bes1 |
+	s1 |
+	f1 | \myEndLine
+	f1:7 |
+	s1 |
+	s1 |
+	bes1 | \myEndLine
+	bes1 |
+	s1 |
+	d1:7 |
+	g1:m | \myEndLine
+	c1:m |
+	bes1 |
+	f1:7 |
+	bes1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	s2 s4 a'8 a'8 |
+	a'8 a'8 a'8 a'8 d''4 a'8 a'8 |
+	a'4 a'4 r8 a'8 bes'8 bes'8 |
+	a'8 a'8 bes'8 bes'8 a'4 r8 a'8 |
+	a'2 a'8 a'8 a'8 a'8 |
+	\time 3/4 c''4 c''4 r4 |
+	bes'8 bes'8 bes'8 bes'8 c''8 bes'8 |
+	a'2 a'8 a'8 |
+	a'8 a'8 a'8 a'8 g'8 f'8 |
+	bes'4 bes'4 r8 bes'8 |
+	b'8 b'8 b'8 b'8 c''8 d''8 |
+	c''2 a'8 a'8 |
+	a'4 a'8 a'8 a'8 a'8 |
+	c''4 c''4 r4 |
+	bes'8 bes'8 bes'8 bes'8 c''8 bes'8 |
+	\time 4/4 a'2 r2 |
+	\key bes \major r4 d'8. d'16 f'8. f'16 bes'8. bes'16 |
+	d''2 d''2 |
+	r4 d'8. d'16 f'8. f'16 bes'8. bes'16 |
+	c''1 |
+	r4 c'8. c'16 es'8. es'16 f'8. f'16 |
+	c''2 c''2 |
+	r4 a'8. c'16 es'8. es'16 c''8. c''16 |
+	bes'2. r4 |
+	r4 d'8. d'16 f'8. f'16 bes'8. bes'16 |
+	d''2 d''2 |
+	r4 d'8. d'16 fis'8. fis'16 c''8. c''16 |
+	bes'1 |
+	r4 es'8. es'16 g'8. g'16 c''8. c''16 |
+	d''8. d''16 d'8. d'16 f'8. f'16 bes'8. bes'16 |
+	c''8. c''16 c'8. c'16 es'8 f'8 d''8 c''8 |
+	bes'2 r2 |
+	\endBar
+}
+{% endif %}

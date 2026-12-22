@@ -1,0 +1,122 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "You Can't Roller Skate In A Buffalo Herd"
+style = "Country"
+composer = "Roger Miller"
+piece = "Country"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "ea3b6fe6-685b-52e8-b342-25b4ef8c32f0"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Roger Miller - You Can't Roller Skate In A Buffalo Herd.mxl.
+	- source revision: http://wikifonia.org/node/5298/revisions/7199/view.
+	- taken from the archive for the country book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	g1 |
+	s1 |
+	d1:7 | \myEndLine
+	s1 |
+	g1 |
+	s1 |
+	d1:7 | \myEndLine
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	g1 | \myEndLineVoltaLast
+	}
+	}
+	c1 |
+	g1 |
+	a1:7 | \myEndLine
+	d1:7 |
+	g1 |
+	s1 |
+	d1:7 | \myEndLine
+	s1 |
+	g1 |
+	s1 |
+	d1:7 | \myEndLine
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4 g'8 g'8 |
+	\repeat volta 2 {
+	b'4 b'8 b'8 g'4 g'8 g'8 |
+	d'8 d'8 d'4 b4. d'8 |
+	d'4 d'8 d'8 fis'4 fis'8 fis'8 |
+	a'8 a'8 a'4 c''4 r8 c''8 |
+	b'4 b'8 b'8 g'4 g'8 g'8 |
+	d'8 d'8 d'4 b4 r8 d'8 |
+	d'4 d'8 d'8 fis'8 e'4 e'8 |
+	} \alternative {
+	{
+	d'8 d'8 des'4 c'4 r8 a'8 |
+	}
+	{
+	g'8 g'8 fis'4 f'2 |
+	}
+	}
+	e'8 dis'8 e'8 e'8 g'4. e'8 |
+	g'8 fis'8 g'4 g'8 g'4. |
+	e'8 dis'8 e'4 a'8 gis'8 a'4 |
+	d'8 d'8 d'8 d'8 d'8 d'8 r8 a'8 |
+	b'4 b'4 g'8 g'8 g'8 g'8 |
+	d'4 d'4 b4 r8 d'8 |
+	d'4 d'4 fis'8 fis'8 fis'8 fis'8 |
+	a'4 a'4 c''4 r8 c''8 |
+	b'4 b'4 g'8 g'8 g'8 g'8 |
+	d'4 d'4 b4. d'8 |
+	d'4 d'8 d'8 fis'8 e'4 fis'8 |
+	g'8 g'8 g'4 g'4 r4 |
+	\endBar
+}
+{% endif %}

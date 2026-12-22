@@ -1,0 +1,178 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Rawhide"
+style = "Pop"
+composer = "Dimitri Tiomkin"
+poet = "Ned Washington"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3e640df3-b965-5fe2-9369-a22a881e1599"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Ned Washington & Dimitri Tiomkin - Rawhide.mxl.
+	- source revision: http://wikifonia.org/node/19259/revisions/25442/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 39: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e1:m |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s2 b2:7 |
+	e1:m |
+	s2. b4:7 | \myEndLine
+	\repeat volta 2 {
+	e1:m |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	g1 |
+	s1 |
+	s1 |
+	s2. b4:7 | \myEndLine
+	e2.:m b4:m7 |
+	e1:m |
+	d1:7 |
+	e1:m | \myEndLine
+	d1 |
+	c2. a4:m6 |
+	b1:7 |
+	s1 | \myEndLine
+	e1:m |
+	s1 |
+	d2:7 b2:7 |
+	e1:m | \myEndLine
+	a1:m |
+	e2.:m b4:m7 |
+	e1:m |
+	s1 | \myEndLine
+	s1 |
+	s2 b4:7 e4:m |
+	s1 |
+	b2.:7 e4:m7 | \myEndLine
+	s1 |
+	s2 b4:7 e4:m |
+	} \alternative {
+	{
+	s2. b4:7 |
+	e2:m b2:m7 | \myEndLine
+	e2:m b2:m7 |
+	e2:m b2:m7 |
+	e2.:m b4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	e1:m | \myEndLineVoltaLast
+	}
+	}
+	b1:7 | \myEndLine
+	s2 b2:m7 |
+	e2:m b2:m7 |
+	e2:m b2:m7 |
+	e1:m | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	e'4 g'4 e'4 g'4 |
+	e'4 g'2. |
+	e'4 g'4 e'4 g'4 |
+	e'4 g'2. |
+	e'4 g'4 e'4 g'4 |
+	e'4 g'4 b'2 |
+	e''1 ~ |
+	e''2. b4 |
+	\repeat volta 2 {
+	e'4 g'4 e'4 g'4 |
+	e'4 g'2. |
+	g'4 b'4 g'4 b'4 |
+	g'4 b'2. |
+	b'4 d''4 b'4 d''4 |
+	b'4 d''2 b'4 |
+	d''1 ~ |
+	d''2. b'4 |
+	e''4 e''4 e''4 d''4 |
+	e''4 b'2 d''4 |
+	d''4 ~ d''4 d''4 c''4 |
+	b'4 e'2. |
+	d''4 d''2 d''4 |
+	e''8 e''4. g'4 a'4 |
+	b'1 ~ |
+	b'1 |
+	e''4 e''4 e''4 d''4 |
+	e''4 b'2 d''4 |
+	d''8 d''4. d''4 a'4 |
+	b'4 e'2 e'4 |
+	d''4 d''4 d''4 c''4 |
+	b'4 e'2 d'4 |
+	e'1 ~ |
+	e'2. e'8 e'8 |
+	e'4 b'8 b'8 b'4 e'8 e'8 |
+	e'4 b8 b8 b4 e'8 e'8 |
+	e'4 b'8 b'8 b'4 e'4 |
+	b'2. e'8 e'8 |
+	e'4 b'8 b'8 b'4 e'8 e'8 |
+	e'4 b8 b8 b4 e'8 e'8 |
+	} \alternative {
+	{
+	e'4 b'8 b'8 b'4 b'4 |
+	e''2 r4 d'4 |
+	r4 e'4 r4 d'4 |
+	r4 e'4 r4 d'4 |
+	r4 e'4 r4 b4 |
+	}
+	{
+	b'2 b'4 b'4 |
+	}
+	}
+	c''2 b'2 |
+	e''4 b'4 r4 a'4 |
+	r4 b'4 r4 a'4 |
+	r4 b'4 r4 a'4 |
+	e''4 e'8 e'8 e'4 r4 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,136 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "We Three Kings Of Orient Are"
+style = "Christmas"
+composer = "John Henry Hopkins"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "bb380b68-0fcd-5c0e-ad3d-8f9e0ce27ff6"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Henry Hopkins - We Three Kings of Orient Are.mxl.
+	- source revision: http://wikifonia.org/node/3228/revisions/18570/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US); typos fixed by hand.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e2.:m |
+	s2. |
+	b2.:7 |
+	e2.:m | \myEndLine
+	e2.:m |
+	s2. |
+	b2.:7 |
+	e2.:m | \myEndLine
+	g2. |
+	d2. |
+	g2. |
+	s2. | \myEndLine
+	a2.:m |
+	b2:aug b4 |
+	e2.:m |
+	d2. | \myEndLine
+	g2. |
+	s2. |
+	c2. |
+	g2. | \myEndLine
+	g2. |
+	s2. |
+	c2. |
+	g2. | \myEndLine
+	g2. |
+	a2:m g4 |
+	c2 g4 |
+	a2:m g4 | \myEndLine
+	g2. |
+	s2. |
+	c2. |
+	g2. | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	b'2 a'4 |
+	g'2 e'4 |
+	f'4 g'4 f'4 |
+	e'2. |
+	b'2 a'4 |
+	g'2 e'4 |
+	f'4 g'4 f'4 |
+	e'2. |
+	g'2 g'4 |
+	a'2 a'4 |
+	b'2 b'4 |
+	d''4 c''4 b'4 |
+	a'4 b'4 a'4 |
+	g'2 f'4 |
+	e'2. |
+	f'2 a'4 |
+	g'2 g'4 |
+	g'2 d'4 |
+	g'2 e'4 |
+	g'2. |
+	g'2 g'4 |
+	g'2 d'4 |
+	g'2 e'4 |
+	g'2. |
+	g'2 g'4 |
+	a'2 b'4 |
+	c''2 b'4 |
+	a'2 b'4 |
+	g'2 g'4 |
+	g'2 d'4 |
+	g'2 e'4 |
+	g'2. |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	We three kings of O -- ri -- ent are bear -- ing gifts we tra -- verse a -- far Field and
+	foun -- tain moor and moun -- _ tain Fol -- low -- ing yon -- der star O __ _ Star of won
+	-- der star of night star with roy -- al beau -- ty bright West -- ward lead -- ing still
+	pro -- ceed -- ing guide us to Thy per -- fect light
+}
+{% endif %}

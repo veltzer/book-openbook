@@ -1,0 +1,168 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "What's New Pussycat?"
+style = "Pop"
+composer = "Burt Bacharach"
+poet = "Hal David"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "95d3c01c-f370-56fd-9e9b-ce43514b6b1f"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Burt Bacharach, Hal David - What's New Pussycat.mxl.
+	- source revision: http://wikifonia.org/node/8656/revisions/11954/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the written key and meter changes at source measure 11.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s4 c2 |
+	f2.:6 |
+	g2.:6 |
+	s2 d4:m | \myEndLine
+	c2. |
+	f2.:6 |
+	g2.:6 |
+	s2 d4:m | \myEndLine
+	c2. |
+	s2. |
+	d2. |
+	d2.:7 | \myEndLine
+	g2. |
+	s2. |
+	bes2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	aes2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	g2. |
+	s2. | \myEndLine
+	c2.:maj7 |
+	b2.:m7 |
+	a2.:m7 |
+	d2.:6 | \myEndLine
+	b2.:m6 |
+	e2.:m7 |
+	a2.:m7 |
+	d2.:7 | \myEndLine
+	g2. |
+	s2. |
+	}
+	a2.:m7 |
+	d2.:7 | \myEndLine
+	g2. |
+	a2.:m7 |
+	d2.:7 |
+	g2. | \myEndLine
+	a2.:m7 |
+	d2.:7 |
+	g2. |
+	s2. | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	\repeat volta 2 {
+	r4 e''4 c''4 |
+	a'8 d''8 d''4 r4 |
+	e''4. d''8 e''8 d''8 |
+	e''2 d''4 |
+	r4 e''4 c''4 |
+	a'8 d''8 d''4 r4 |
+	e''4. d''8 e''8 d''8 |
+	e''2 d''4 |
+	c''2. ~ |
+	c''2. |
+	\key g \major d''2. ~ |
+	d''2. |
+	g'4 a'4 g'4 |
+	fis'4 e'4 d'4 |
+	bes2 a'4 |
+	a'4 g'4 d'4 |
+	bes2 a'4 |
+	a'4 g'4 d'4 |
+	es'2 c''4 |
+	c''2. |
+	c''4 d''4 es''4 |
+	es''4 d''4 c''4 |
+	b'4 c''4 a'4 |
+	a'8 bes'8 as'4 as'4 ~ |
+	as'2. ~ |
+	as'2. |
+	g'4 a'4 g'4 |
+	fis'4 e'4 d'4 |
+	e'2 e''4 |
+	d''2. |
+	e'2. |
+	e''2. |
+	d''2. ~ |
+	d''2. ^ "To Coda" |
+	e'2 c''8 b'8 |
+	a'8 g'8 a'4 g'4 ~ |
+	g'2. ~ |
+	g'2. ^ "D.C. al Coda" |
+	}
+	\textMark \markup { \musicglyph "scripts.coda" } e'2 c''8 b'8 |
+	a'8 g'8 a'4 g'4 ~ |
+	g'2. |
+	e'2 c''8 b'8 |
+	a'8 g'8 a'4 g'4 ~ |
+	g'2. |
+	e'2 c''8 b'8 |
+	a'4 g'4 a'4 \fermata |
+	g'2. ~ |
+	g'2. \fermata |
+	\endBar
+}
+{% endif %}

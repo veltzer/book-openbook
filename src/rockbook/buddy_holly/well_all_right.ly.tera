@@ -1,0 +1,130 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Well All Right"
+style = "Rock"
+composer = "Norman Petty, Buddy Holly, Jerry Allison, Joe B. Mauldin"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f8e3d712-a94d-59df-8757-b68176230a06"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Norman Petty, Buddy Holly, Jerry Allison, Joe Mauldin - Well All Right.mxl.
+	- source revision: http://wikifonia.org/node/23155/revisions/30367/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	f2 ees2 |
+	f1 |
+	s2 c2:7 | \myEndLine
+	f1 |
+	\repeat volta 2 {
+	f2 ees2 |
+	f1 |
+	s2 c2:7 | \myEndLine
+	f1 |
+	s2 ees2 |
+	f1 |
+	s4. c1*5/8:7 | \myEndLine
+	f1 |
+	bes1 |
+	c1:7 |
+	f2 ees2 | \myEndLine
+	f1 |
+	bes1 |
+	c1:7 |
+	f2 ees2 | \myEndLine
+	} \alternative {
+	{
+	f1 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	s2 ees2 |
+	f1 |
+	s2 c2:7 | \myEndLine
+	f1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key f \major
+
+	\partial 2 r8 c'8 d'8 f'8 ~ |
+	f'8 f'8 f'8 f'8 es'8 es'8 es'8 es'8 |
+	f'8 f'8 f'8 f'8 ~ f'8 c'8 d'8 c'8 ~ |
+	c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 |
+	c'8 c'8 c'8 c'8 c'8 c'8 d'8 f'8 |
+	\repeat volta 2 {
+	f'8 f'4 es'8 ~ es'4 es'8 es'8 |
+	f'8 f'8 c'8 c'8 ~ c'8 c'8 d'8 f'8 ~ |
+	f'8 c'8 f'8 c'8 g'8 g'4 a'8 ~ |
+	a'8 c'8 c'8 c'8 ~ c'8 c'8 d'8 c'8 |
+	f'8 c'8 f'8 c'8 es'8 g'4 f'8 ~ |
+	f'8 f'8 c'8 c'8 ~ c'8 c'8 d'8 f'8 ~ |
+	f'8 f'4 g'4 e'4 f'8 ~ |
+	f'8 c'8 c'8 c'8 ~ c'8 f'8 g'8 bes'8 ~ |
+	bes'8 f'8 f'8 f'8 f'8 a'8 bes'8 c''8 ~ |
+	c''8 bes'8 bes'8 bes'8 bes'8 c'8 d'8 c'8 |
+	f'8 c'8 f'8 c'8 es'8 bes8 bes8 c'8 |
+	f'8 f'4 f'8 ~ f'8 f'8 g'8 bes'8 ~ |
+	bes'8 f'8 f'8 f'8 f'8 a'8 bes'8 c''8 ~ |
+	c''8 bes'8 bes'8 bes'8 bes'8 c'8 d'8 f'8 ~ |
+	f'8 c'8 f'8 c'8 es'8 bes8 bes8 c'8 |
+	} \alternative {
+	{
+	f'8 f'4 f'8 ~ f'8 c'8 d'8 f'8 |
+	}
+	{
+	f'8 f'4 f'8 ~ f'8 c'8 d'8 f'8 ~ |
+	}
+	}
+	f'8 f'8 f'8 f'8 es'8 es'8 es'8 es'8 |
+	f'8 f'8 f'8 f'8 f'8 c'8 d'8 f'8 ~ |
+	f'8 f'8 f'8 f'8 g'8 g'8 g'8 g'8 |
+	f'8 f'8 f'8 f'8 ~ f'8 r8 r4 |
+	\endBar
+}
+{% endif %}

@@ -5,11 +5,11 @@ genre books from the scanned books in `real_books_archive.gi/`. Last updated 202
 
 ## Status
 
-- `src/openbook/` holds 3536 tunes, jazz and standards only. A song of
+- `src/openbook/` holds 3545 tunes, jazz and standards only. A song of
   another genre goes to that genre's book, a directory of its own:
-  `src/country/` (102), `src/pop/` (225, TV themes too), `src/rockbook/`
-  (99, one directory per artist), `src/folk/` (98), `src/gospel/` (58,
-  hymns too), `src/christmas/` (87), `src/israeli/` (12). Show tunes stay in
+  `src/country/` (147), `src/pop/` (297, TV themes too), `src/rockbook/`
+  (114, one directory per artist), `src/folk/` (126), `src/gospel/` (78,
+  hymns too), `src/christmas/` (98), `src/israeli/` (12). Show tunes stay in
   the openbook.
 - A new book needs a directory, its driver, book and index stanzas in
   `rsconstruct.toml`, a title in `BOOK_TITLES` (`scripts/drivers.py`), its
@@ -22,10 +22,11 @@ genre books from the scanned books in `real_books_archive.gi/`. Last updated 202
   New_Real_1 93, New_Real_3 89, Colorado_Cookbook 77, New_Real_2 71,
   rbk1 59, Jazz_Bible_50s 25, StandardsBook 18, TV_Fakebook 15,
   TheBook 12, 557_Standards 12, Worlds_Greatest_Fake_Book 7, Jazz_LTD 1.
-- 738 more Wikifonia imports (batch 8 with 34 tunes, batch 9 with 200,
-  batch 10 with 504 for the genre books) are recorded in
-  `doc/IMPORT_PROOFREADING.md`. The archive still holds about 2000
-  convertible tunes, mostly pop, country, gospel and folk; the converter
+- 938 more Wikifonia imports (batch 8 with 34 tunes, batch 9 with 200,
+  batch 10 with 504 and batch 11 with 200, mostly for the genre books) are recorded in
+  `doc/IMPORT_PROOFREADING.md`. The archive still holds about 1100
+  convertible tunes that are not duplicates, many of them Hungarian and
+  Dutch songs or little known; the converter
   is not in the repository.
 - None of the scan transcriptions is proofread; each file's Doc TODO lists
   the bars whose reading was uncertain.

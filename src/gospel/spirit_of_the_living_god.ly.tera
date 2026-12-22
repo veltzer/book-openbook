@@ -1,0 +1,133 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Spirit Of The Living God"
+style = "Gospel"
+composer = "Daniel Iverson"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d1a9a522-58cc-53af-8989-7a21c90ba9f8"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Daniel Iverson 1926, Daniel Iverson - Spirit of the Living God.mxl.
+	- source revision: http://wikifonia.org/node/19653/revisions/25944/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measure 16: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:3.5.9 |
+	s1 |
+	s1 |
+	s2 bes4:maj7 c4 | \myEndLine
+	\repeat volta 2 {
+	f1 |
+	g4:m/bes d4:7/a g2:m |
+	f2/c g4:m7 c4:7 |
+	f4 f4/a bes4:maj7 c4 | \myEndLine
+	f2 f2:7/c |
+	bes4:6 d4/a g2:m |
+	f2/c g4:m7 c4:7 |
+	f2 g4:m7 f4/a | \myEndLine
+	bes1 |
+	f1 |
+	g2 g2:7 |
+	c2 d4:m7 c4/e | \myEndLine
+	f1 |
+	g4:m/bes d4/a g2:m |
+	f2/c g4:m7/c c4:7 |
+	} \alternative {
+	{
+	f1 | \myEndLine
+	s4 f4/a bes4:maj7 c4 | \myEndLineVoltaNotLast
+	}
+	{
+	des1 | \myEndLineVoltaLast
+	}
+	}
+	g1:m9 |
+	bes2/c c2:7 |
+	f1 |
+	s2. c4:7 | \myEndLine
+	f1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	R1 |
+	R1 |
+	R1 |
+	r2 r4 r4 |
+	\repeat volta 2 {
+	a'4. a'8 a'4 a'4 |
+	g'4 a'4 bes'2 |
+	a'2 f'4 g'4 |
+	a'4 ~ a'4 ~ a'4 r4 |
+	a'4. a'8 a'4 a'4 |
+	g'4 a'4 bes'2 |
+	a'2 f'4 g'4 |
+	f'2 ~ f'4 r4 |
+	bes'2 bes'2 |
+	a'2 a'2 |
+	b'2 b'2 |
+	c''2 c''4 bes'4 |
+	a'4. a'8 a'4 a'4 |
+	g'4 a'4 bes'2 |
+	a'2 f'4 g'4 |
+	} \alternative {
+	{
+	f'1 |
+	r4 r4 r4 r4 |
+	}
+	{
+	f'2. r4 |
+	}
+	}
+	a'1 |
+	f'2 g'2 |
+	f'1 ~ |
+	f'4 ~ f'4 ~ f'4 ~ f'4 |
+	R1 |
+	\endBar
+}
+{% endif %}

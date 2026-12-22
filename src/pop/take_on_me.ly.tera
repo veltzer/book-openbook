@@ -1,0 +1,161 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Take On Me"
+style = "Pop"
+composer = "Paul Waaktaar-Savoy, Magne Furuholmen, Morten Harket"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a6bf13e2-1e06-5419-a326-d21d8975cf1a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/A-Ha - Take On Me.mxl.
+	- source revision: http://wikifonia.org/node/1934/revisions/2492/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the archived rehearsal letters as boxed marks in the melody.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	}
+	\repeat volta 2 {
+	b1:m |
+	e1 |
+	a1 |
+	d4. a1*5/8/cis | \myEndLine
+	b1:m |
+	e1 |
+	a1 |
+	d4. a1*5/8/cis | \myEndLine
+	b1:m |
+	e1 |
+	fis1:m |
+	d1 | \myEndLine
+	a1 |
+	e1/gis |
+	fis1:m |
+	d1 | \myEndLine
+	a1 |
+	e1/gis |
+	fis1:m |
+	d1 | \myEndLine
+	a1 |
+	e1/gis |
+	fis1:m |
+	d1 | \myEndLine
+	a1 |
+	e1/gis |
+	fis1:m |
+	d1 | \myEndLine
+	}
+	cis1:m |
+	s1 |
+	g1 |
+	s1 | \myEndLine
+	cis1:m |
+	s1 |
+	g1 |
+	s1 | \myEndLine
+	b1:m |
+	s1 |
+	e1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\repeat volta 2 {
+	fis'8 fis'8 d'8 b8 ~ b8 b4 e'8 ~ |
+	e'8 e'4 e'8 gis'8 gis'8 a'8 b'8 |
+	a'8 a'8 a'8 e'4 e'4 fis'8 ~ |
+	fis'4 fis'8 e'8 e'8 fis'8 e'8 r8 |
+	}
+	\repeat volta 2 {
+	\mark \markup { \box { A } } d'2 d'8 cis'4 b8 |
+	r2 r4 r8 cis'8 |
+	cis'4 cis'4 a4 r4 |
+	e'4 e'8 fis'4 e'4 r8 |
+	d'4 d'8 d'8 cis'8 b8 r4 |
+	r2 r4 r8 cis'8 |
+	cis'4 cis'8 b4 a4 r8 |
+	d'4 d'8 e'4 d'4 r8 |
+	d'2 d'8 cis'4 b8 |
+	R1 |
+	r2 a8 a8 a8 a8 |
+	a8 a8 a8 gis8 fis4 r4 |
+	\mark \markup { \box { B } } a1 |
+	e'1 |
+	fis'1 |
+	\times 2/3 { e'2 fis'2 e'2 } |
+	cis'1 |
+	gis'1 |
+	a'1 |
+	\times 2/3 { e'2 fis'2 e'2 } |
+	a'1 |
+	e''1 |
+	fis''1 ~ |
+	fis''4 cis'''8 cis'''8 b''4 a''4 |
+	e'''1 ~ |
+	e'''1 ~ |
+	e'''1 ~ |
+	e'''2. b8 b8 |
+	}
+	\mark \markup { \box { C } } R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}

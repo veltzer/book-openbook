@@ -1,0 +1,128 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Do, I Do, I Do, I Do, I Do"
+style = "Pop"
+composer = "Benny Andersson, Björn Ulvaeus, Stig Anderson"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "35e7c23c-c704-5c5b-8b3e-0089ac797451"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Benny Anderson, Bjorn Ulvaeus - I do I do I do I do I do.mxl.
+	- source revision: http://wikifonia.org/node/9223/revisions/12646/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2 g2:7 |
+	c1 |
+	a1:7 |
+	d1:m | \myEndLine
+	g1:7 |
+	s1 |
+	c1 |
+	g1:7 | \myEndLine
+	c2 g2:7 |
+	c1 |
+	a1:7 |
+	d1:m | \myEndLine
+	g1:7 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	g1:m |
+	c1:7 |
+	f1 |
+	s1 | \myEndLine
+	d1:7 |
+	s1 |
+	d1:m |
+	g1:7 | \myEndLine
+	c2 g2:7 |
+	c1 |
+	a1:7 |
+	d1:m | \myEndLine
+	g1:7 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	g'2 a'4 b'8 d''8 ~ |
+	d''8 c''4. f''4 e''4 |
+	a'2 b'4 cis''8 e''8 ~ |
+	e''8 d''4. ~ d''4 a''8 ais''8 |
+	b''2. ~ b''8 ais''8 |
+	b''8 g''8 a''8 f''8 g''8 e''8 f''8 d''8 |
+	e''1 |
+	R1 |
+	g'2 a'4 b'8 d''8 ~ |
+	d''8 c''4. f''4 e''4 |
+	a'2 b'4 cis''8 e''8 ~ |
+	e''8 d''4. ~ d''4 a''8 ais''8 |
+	b''2. ~ b''8 ais''8 |
+	b''8 g''8 a''8 f''8 g''8 e''8 f''8 d''8 |
+	c''1 ~ |
+	c''2 r8 c''8 b'8 bes'8 ~ |
+	bes'2 ~ bes'8 a''8 g''8 a''8 ~ |
+	a''8 g''4. e''4 c''4 |
+	a'2 ~ a'8 g''8 f''8 g''8 |
+	f''1 |
+	r4 a''4 a''4 fis''4 |
+	e''4 fis''2 d''4 |
+	a''2 f''4 e''4 |
+	d''2 b'4 a'4 |
+	g'2 a'4 b'8 d''8 ~ |
+	d''8 c''4. f''4 e''4 |
+	a'2 b'4 cis''8 e''8 ~ |
+	e''8 d''4. ~ d''4 a''8 ais''8 |
+	b''2. ~ b''8 ais''8 |
+	b''8 g''8 a''8 f''8 g''8 e''8 f''8 d''8 |
+	c''1 ~ |
+	c''2. r4 |
+	\endBar
+}
+{% endif %}

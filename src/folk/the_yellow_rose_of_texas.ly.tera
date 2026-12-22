@@ -1,0 +1,148 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Yellow Rose Of Texas"
+style = "Folk"
+composer = "Traditional, Don George"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b5535262-6954-5a80-8f1e-4acb67bb2ccf"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Don George - The Yellow Rose Of Texas.mxl.
+	- source revision: http://wikifonia.org/node/6182/revisions/8547/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. f4:7 |
+	\repeat volta 2 {
+	bes1 |
+	s2. f4:7 |
+	bes2 c4.:m f8:7 | \myEndLine
+	bes1 |
+	f1:7 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	bes1 |
+	s2. f4:7 |
+	bes2 c4.:m f8:7 | \myEndLine
+	bes1 |
+	f1:7 |
+	s1 |
+	bes2 f2:7 | \myEndLine
+	bes1 |
+	s2. f4:7 |
+	bes1 |
+	s2. f4:7 | \myEndLine
+	bes2 c4.:m7 f8:7 |
+	bes1 |
+	f1:7 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	bes1 |
+	s2 f2:7 | \myEndLine
+	bes2 c4.:m7 f8:7 |
+	bes1 |
+	f1:7 |
+	s1 | \myEndLine
+	bes2 f2:7 |
+	} \alternative {
+	{
+	bes1 | \myEndLineVoltaNotLast
+	}
+	{
+	bes1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	r2 r4 f'8 es'8 |
+	\repeat volta 2 {
+	d'4 f'4 f'4 f'4 |
+	g'4 f'2 es'4 |
+	d'4 f'4 bes'4. c''8 |
+	d''2 r4 d''4 |
+	d''4 f'4 f'4 d''4 |
+	d''4 c''2 bes'4 |
+	a'4 bes'4 c''4. d''8 |
+	c''2 r4 f'4 |
+	d'4 f'4 f'4 f'4 |
+	g'4 f'2 es'4 |
+	d'4 f'4 bes'4. c''8 |
+	d''2 r4 f'4 |
+	f'4 es''4 es''4 es''4 |
+	es''4 d''2 c''4 |
+	bes'4 f'4 d''4. c''8 |
+	bes'2. r4 |
+	r2 r4 f'8 es'8 |
+	d'4 f'4 f'4 f'4 |
+	g'4 f'2 es'4 |
+	d'4 f'4 bes'4. c''8 |
+	d''2 r4 f'4 |
+	f'4 d''4 d''4 d''4 |
+	d''4 c''2 bes'4 |
+	a'4 bes'4 c''4. d''8 |
+	c''2 r4 f'8 es'8 |
+	d'4 f'4 f'4 f'4 |
+	g'4 f'4 f'4 es'4 |
+	d'4 f'4 bes'4. c''8 |
+	d''2 r4 f'8 f'8 |
+	f'4 es''4 es''4 es''4 |
+	es''4 d''4 c''4. bes'8 |
+	bes'4 f'4 d''4. c''8 |
+	} \alternative {
+	{
+	bes'2 r4 f'8 d'8 |
+	}
+	{
+	bes'2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

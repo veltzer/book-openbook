@@ -1,0 +1,132 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Bimbo"
+style = "Country"
+composer = "Rod Morris"
+piece = "Country"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6ec4d447-c18d-5593-8559-cf0e985f6536"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Rod Morris - Bimbo.mxl.
+	- source revision: http://wikifonia.org/node/5616/revisions/7635/view.
+	- taken from the archive for the country book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g1 |
+	c2 a2:7 |
+	s1 |
+	g1 | \myEndLine
+	s1 |
+	c2 a2:7 |
+	d1:7 |
+	g1 | \myEndLine
+	d1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	d1 |
+	s1 |
+	a1:7 |
+	d1:7 | \myEndLine
+	g1 |
+	s1 |
+	d1:7 |
+	s2 g2 | \myEndLine
+	s2 g2:7 |
+	c1 |
+	s2 g2 |
+	d1:7 | \myEndLine
+	s2 g2 |
+	} \alternative {
+	{
+	a2:m7 d2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	b4 d'4 g'4 g'4 |
+	e'4 e'4 a'4. g'8 |
+	fis'4 d'4 b'4 a'4 |
+	g'2. g'4 |
+	b4 d'4 g'4 g'4 |
+	e'4 e'4 a'4. g'8 |
+	fis'4 d'4 b'4 a'4 |
+	g'2. fis'4 |
+	a'4 a'4 a'4 fis'4 |
+	a'4 a'4 a'4 fis'4 |
+	a'4 a'4 a'4 fis'4 |
+	a'2. a'8 a'8 |
+	a'4 a'8 a'8 a'4 fis'8 fis'8 |
+	a'8 a'8 a'8 a'8 a'4 a'8 a'8 |
+	a'4 g'4 fis'4 e'4 |
+	d'1 |
+	b'4 g'4 b'4 g'4 |
+	b'8 ais'8 b'8 c''8 b'8 a'8 g'4 |
+	a'4 fis'4 a'4 fis'4 |
+	a'8 gis'8 a'8 c''8 b'8 a'8 g'4 |
+	b'4 g'4 b'4 g'4 |
+	e'8 e'8 e'8 e'8 c''2 ~ |
+	c''2 r4 e'8 e'8 |
+	d'8 d'8 fis'8 fis'8 a'4. a'8 |
+	a'8 a'8 a'8 c''8 b'8 a'8 g'4 ~ |
+	} \alternative {
+	{
+	g'2 r4 d'4 |
+	}
+	{
+	g'2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

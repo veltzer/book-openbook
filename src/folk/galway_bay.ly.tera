@@ -1,0 +1,114 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Galway Bay"
+style = "Folk"
+composer = "Arthur Colahan"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e04d146b-f37a-5eff-b533-debf37e952c6"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Dr. Arthur Colahan - Galway Bay.mxl.
+	- source revision: http://wikifonia.org/node/3669/revisions/4745/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	f1 |
+	g2.:m7 c4:7 |
+	s1 | \myEndLine
+	f1 |
+	s2 d2:7 |
+	g1:7 |
+	c1:7 | \myEndLine
+	f1 |
+	s1 |
+	g2.:m7 c4:7 |
+	s1 | \myEndLine
+	f1 |
+	s2 d2:7 |
+	g1:7 |
+	c1:7 | \myEndLine
+	f1 |
+	s1 |
+	g2.:m7 c4:7 |
+	s1 | \myEndLine
+	f1 |
+	s2 d2:7 |
+	g1:7 |
+	c1:7 | \myEndLine
+	f1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\partial 4 c'8 f'8 |
+	a'8 a'8 a'8 a'8 a'8 a'8 g'8 f'8 |
+	f'4 e'2 c'4 |
+	c''8 c''8 c''8 c''8 c''8 g'8 a'8 bes'8 |
+	a'2. c'8 f'8 |
+	a'8 a'8 a'8 a'8 a'8 c''8 bes'8 a'8 |
+	g'4 d'2 g'4 |
+	g'8 fis'8 g'8 a'8 bes'8 e'8 a'8 g'8 |
+	f'2. c'8 f'8 |
+	a'8 a'8 a'8 a'8 a'8 a'8 g'8 f'8 |
+	f'4 e'2 c'4 |
+	c''8 c''8 c''8 c''8 c''8 g'8 a'8 bes'8 |
+	a'2. c'8 f'8 |
+	a'8 a'8 a'8 a'8 a'8 c''8 bes'8 a'8 |
+	g'4 d'2 g'4 |
+	g'8 fis'8 g'8 a'8 bes'8 e'8 a'8 g'8 |
+	f'2. c'8 f'8 |
+	a'8 a'8 a'8 a'8 a'8 a'8 g'8 f'8 |
+	f'4 e'2 c'4 |
+	c''8 c''8 c''8 c''8 c''8 g'8 a'8 bes'8 |
+	a'2. c'8 f'8 |
+	a'8 a'8 a'8 a'8 a'8 c''8 bes'8 a'8 |
+	g'8 d'2 g'4 r8 |
+	g'8 fis'8 g'8 a'8 bes'8 e'8 a'8 g'8 |
+	f'1 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,132 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Longer"
+style = "Pop"
+composer = "Dan Fogelberg"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d0471a8e-968c-5c9b-98f1-8d85508a6da2"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Dan Fogelberg - Longer Than.mxl.
+	- source revision: http://wikifonia.org/node/16939/revisions/22484/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2 a2:m7 |
+	g2:maj7/b c2 |
+	g2 a2:m7 |
+	g4.:maj7/b c1*5/8 | \myEndLine
+	g2 a2:m7 |
+	g2:maj7/b c2 |
+	bes4. d4:7/a g4 c8/g |
+	g1 | \myEndLine
+	s2 a2:m |
+	g2:maj7/b c2 |
+	g2 a2:m |
+	g4.:maj7/b c1*5/8 | \myEndLine
+	g2 a2:m |
+	g4.:maj7/b c1*5/8 |
+	bes4. d2:7/a g8 |
+	s1 | \myEndLine
+	f2:9/c c2 |
+	ees2:9/bes bes2 |
+	f2:9/c c2 |
+	ees2:9/bes bes2 | \myEndLine
+	f2:9/c c2 |
+	ees2:9/bes bes2 |
+	d2.:7sus4/g d8/fis d8:m7/f |
+	d1:7/fis | \myEndLine
+	g2 a2:m7 |
+	g2:maj7/b c2 |
+	g2 a2:m7 |
+	g4.:maj7/b c1*5/8 | \myEndLine
+	g2 a2:m7 |
+	g2:maj7/b c2 |
+	bes4. d2:7/a g8 |
+	s1 | \myEndLine
+	bes4. d2:7/a g8 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r4 d'8 b8 a4 b8 c'8 |
+	d'8 e'8 d'8 b8 g8 a4. |
+	r4 d'8 b8 a4 b8 c'8 |
+	d'8 e'8 fis'8 e'4. ~ e'4 |
+	r4 d'8 b8 a4 b8 c'8 |
+	d'8 e'8 d'8 b8 g8 a4. |
+	d'8 c'8 bes8 c'4 a4 g8 ~ |
+	g1 |
+	r4 d'8 b8 a4 b8 c'8 |
+	d'8 e'8 d'8 g4 a4. |
+	r4 d'8 b8 a4 b8 c'8 |
+	d'8 e'8 fis'8 e'4. ~ e'4 |
+	r4 d'8 b8 a4 b8 c'8 |
+	d'8 e'8 d'8 g4 a4. |
+	d'8 c'8 bes8 c'4 a4 g8 ~ |
+	g1 |
+	f'2 e'2 |
+	c'8 d'8 es'8 f'8 d'8 bes8 ~ bes4 |
+	f'2 e'2 |
+	f'8 es'8 d'8 c'8 es'8 d'16 c'16 bes4 |
+	f'2 e'2 |
+	c'8 d'8 es'8 f'8 d'8 bes8 ~ bes8 f8 |
+	d'2. c'8 b8 |
+	a1 |
+	r4 d'8 b8 a4 b8 c'8 |
+	d'8 e'8 d'8 b8 g8 a4. |
+	r4 d'8 b8 a4 b8 c'8 |
+	d'8 e'8 fis'8 e'4. ~ e'4 |
+	r8 d'16 d'16 d'8 b8 a4 b8 c'8 |
+	d'8 e'8 d'8 b8 g8 a4. |
+	d'8 c'8 bes8 c'4 a4 g8 ~ |
+	g1 |
+	d'8 c'8 bes8 c'4 fis'4 g'8 ~ |
+	g'1 |
+	\endBar
+}
+{% endif %}

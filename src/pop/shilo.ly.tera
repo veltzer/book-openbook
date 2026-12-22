@@ -1,0 +1,135 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Shilo"
+style = "Pop"
+composer = "Neil Diamond"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b430a701-e55b-52be-8f1b-7f2c368580ab"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Neil Diamond - Shilo.mxl.
+	- source revision: http://wikifonia.org/node/5997/revisions/8282/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 26; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	s1 |
+	s1 |
+	f1 | \myEndLine
+	s1 |
+	c1 |
+	s1 |
+	s1 | \myEndLine
+	d1:m |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	c1 |
+	s1 |
+	s1 |
+	d1:m7 | \myEndLine
+	c1 |
+	f1 |
+	s1 |
+	c1 | \myEndLine
+	f1 |
+	g1 |
+	f1 |
+	g1 | \myEndLine
+	d1:m7 |
+	\repeat volta 2 {
+	g4:7 c4 f2 |
+	c1 |
+	s2 f2 | \myEndLine
+	c1 |
+	}
+	c2 f4 c4 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	c'4. e'8 ~ e'4 f'4 |
+	g'1 ~ |
+	g'2. r4 |
+	f'4. e''8 ~ e''4 d''4 |
+	f'4 d''2 c''4 |
+	e'1 ~ |
+	e'2. r4 |
+	c'4. e'8 ~ e'4 d'4 |
+	f'1 ~ |
+	f'2 r4 r4 |
+	f'4. e''8 e''4 d''4 |
+	f'4. d''8 ~ d''4 c''4 |
+	e'1 ~ |
+	e'2. r4 |
+	r4 c''8 c''8 c''4 c''4 |
+	d''8 d''8 d''8 e''8 ~ e''8 d''4. |
+	r4 r8 g'8 c''8 c''4 g'8 |
+	f'1 ~ |
+	f'2. r4 |
+	r4 c''8 c''8 c''4 c''8 c''8 |
+	d''8 d''8 d''4 e''4 d''4 |
+	d''4 g'2. ~ |
+	g'2 c''4 d''8 c''8 |
+	g'1 ~ |
+	g'1 |
+	\repeat volta 2 {
+	c'8 g'4 c'8 f'4 c'4 |
+	e'1 |
+	c'8 g'4 c'8 f'4 c'4 |
+	e'1 |
+	}
+	e'2 f'4 e'4 |
+	c'1 ~ |
+	c'2. r4 |
+	R1 |
+	\endBar
+}
+{% endif %}

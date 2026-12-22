@@ -1,0 +1,184 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Boogie Wonderland"
+style = "Pop"
+composer = "Allee Willis, Jon Lind"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "0ed3a9d3-cd26-57ca-b429-509b99648abf"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Allee Willis, Jon Lind - Boogie Wonderland.mxl.
+	- source revision: http://wikifonia.org/node/111/revisions/9720/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1:m |
+	s1 |
+	g1:m |
+	s8 d2..:m/a | \myEndLine
+	d1:m |
+	s1 |
+	g1:m |
+	d1:m/a | \myEndLine
+	d1:m |
+	s1 |
+	g1:m7 |
+	s8 d2..:m/a | \myEndLine
+	d1:m |
+	s1 |
+	g1:m7 |
+	s8 d2..:m/a | \myEndLine
+	d1:m |
+	s1 |
+	g1:m7 |
+	s8 d2..:m/a | \myEndLine
+	d1:m |
+	s1 |
+	g1:m7 |
+	s1 | \myEndLine
+	\repeat volta 2 {
+	d1:m |
+	s1 |
+	g1:m7 |
+	d1:m/a | \myEndLine
+	}
+	g1:m7/c |
+	s1 |
+	a1*1/3:m7 d1*2/3:m7 |
+	g1:m7 | \myEndLine
+	g1:m7/c |
+	a1*1/3:m7 d1*2/3:m7 |
+	g1:m7 |
+	g1:m7/c | \myEndLine
+	a2:m7 d2:m7 |
+	g1*5/8:m7 g4.:m7/c |
+	s2 a2:m7 |
+	d1:m7 | \myEndLine
+	d1:m7/c |
+	g1:m7 |
+	d1:m/a |
+	d1:m | \myEndLine
+	s1 |
+	g1:m |
+	s8 d2..:m/a |
+	d1:m | \myEndLine
+	s1 |
+	g1:m |
+	s8 d2..:m/a |
+	\repeat volta 2 {
+	d1:m | \myEndLine
+	s1 |
+	g1:m7 |
+	d1:m/a |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	d''4 r4 r2 |
+	r2 f''8 e''8 d''8 e''8 |
+	e''4 d''8 r8 r2 |
+	a'8 r8 r4 d''8 r8 r4 |
+	d''4 r4 r2 |
+	r2 f''8 e''8 d''8 e''8 |
+	f''1 ~ |
+	f''2. r4 |
+	d'8 e'8 r8 f'8 r8 g'8 a'8 a'8 ~ |
+	a'8 d'8 r8 f'8 ~ f'8 g'8 a'8 a'8 ~ |
+	a'8 d'8 r8 f'8 ~ f'8 g'4 a'8 |
+	r8 c''8 r8 d''8 r8 c''8 d''8 \textMark \markup { \musicglyph "scripts.coda" } r8 |
+	d'8 e'8 r8 f'8 ~ f'8 g'8 a'8 a'8 ~ |
+	a'8 d'8 r8 f'8 f'8 g'8 a'8 a'8 ~ |
+	a'8 d'8 r8 f'8 f'8 g'4 a'8 ~ |
+	a'8 c''4 d''8 ~ d''8 c''8 d''8 r8 |
+	r8 f''4 e''8 ~ e''8 c''4 a'8 ~ |
+	a'8 f''4 e''8 ~ e''8 c''8 a'8 a'8 ~ |
+	a'8 a'4 a'8 ~ a'8 g'8 a'8 bes'8 |
+	r8 c''8 r8 d''8 r8 d''8 d''8 r8 |
+	r8 f''8 r8 e''8 ~ e''8 c''4 a'8 ~ |
+	a'8 f''8 r8 e''8 r8 d''8 r8 f''8 |
+	d''8 f''8 e''8 e''8 d''8 d''4 d''8 |
+	f''8 d''8 d''8 c''8 a'8 ^ "D.C. al coda" a'16 g'16 f'8 r8 |
+	\repeat volta 2 {
+	\textMark \markup { \musicglyph "scripts.coda" } r8 a'4 g'8 ~ g'8 f'4 f'8 |
+	r8 a'4 g'8 ~ g'8 f'8 d'8 g'8 |
+	f'8 a'4 g'8 f'8 f'8 r8 a'8 ~ |
+	a'8 g'8 f'8 a'8 ~ a'2 |
+	}
+	f'1 |
+	g'1 |
+	\times 2/3 { a'4 e'4 g'4 } \times 2/3 { f'4 a4 c'4 } |
+	bes2. r4 |
+	a'4 a'16 g'16 f'8 g'2 |
+	\times 2/3 { a'4 e'4 g'4 } \times 2/3 { f'4 a4 c'4 } |
+	bes2. r4 |
+	f'2 g'2 |
+	\times 2/3 { a'4 bes'4 a'4 } g'8 f'4 g'8 |
+	\times 2/3 { a'4 bes'4 a'4 } g'8 f'4 r8 |
+	\times 2/3 { a'4 bes'4 a'4 } g'8 f'8 a'8 g'8 ~ |
+	g'8 f'4. ~ f'2 ~ |
+	f'4. r8 f'4 a'4 |
+	g'4. a'16 g'16 f'2 ~ |
+	f'2 r2 |
+	d''4 r4 r2 |
+	r2 f''8 e''8 d''8 e''8 |
+	e''4 d''8 r8 r2 |
+	a'8 r8 r4 d''8 r8 r4 |
+	d''4 r4 r2 |
+	r2 f''8 e''8 d''8 e''8 |
+	e''4 d''8 r8 r2 |
+	a'8 r8 r4 d''8 r8 r4 |
+	\repeat volta 2 {
+	r8 a'4 g'8 ~ g'8 f'4 f'8 |
+	r8 a'4 g'8 ~ g'8 f'8 d'8 g'8 |
+	f'8 a'4 g'8 f'8 f'8 r8 a'8 ~ |
+	a'8 g'8 f'8 a'8 ~ a'2 |
+	}
+	\endBar
+}
+{% endif %}

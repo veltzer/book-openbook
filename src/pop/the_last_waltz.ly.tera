@@ -1,0 +1,130 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Last Waltz"
+style = "Pop"
+composer = "Les Reed, Barry Mason"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "443de1b4-99db-520c-ab44-f7f6fcb107b6"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Barry Mason, Les Reed - The Last Waltz.mxl.
+	- source revision: http://wikifonia.org/node/3708/revisions/30264/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g2.:maj7 |
+	s2. |
+	fis2.:m7 |
+	s2 f4:m7 | \myEndLine
+	e2.:m7 |
+	s2 a4:6 |
+	d2.:maj7 |
+	d2.:6 | \myEndLine
+	g2.:maj7 |
+	s2. |
+	fis2.:m7 |
+	s2 f4:m7 | \myEndLine
+	e2.:m7 |
+	s4 a2:7 |
+	d2. |
+	a4:7 e4:m7 a4:7 | \myEndLine
+	d2. |
+	d2.:maj7 |
+	g2.:maj7 |
+	g2.:6 | \myEndLine
+	a2.:7 |
+	s4 e4.:m a8:7 |
+	d2. |
+	s2. | \myEndLine
+	s2. |
+	d2.:7 |
+	g2. |
+	s2. | \myEndLine
+	e1*5/8:m7/a a8:7 |
+	a2.:7 |
+	d2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key d \major
+
+	\repeat volta 2 {
+	r8 e'8 fis'8 e'8 fis'8 e'8 |
+	fis'4. d''8 b'8 fis'8 |
+	e'2. ~ |
+	e'2 r4 |
+	r8 b8 d'8 b8 d'8 b8 |
+	b'4. a'8 fis'8 e'8 |
+	fis'2. ~ |
+	fis'2 r8 e'8 |
+	fis'8 e'8 fis'8 e'8 fis'8 e'8 |
+	fis'4. d''8 b'8 fis'8 |
+	e'2. ~ |
+	e'2 b4 |
+	d'8 b8 d'8 b8 d'8 b8 |
+	b'4 a'4 cis'4 |
+	d'2. |
+	a'4 b'4 cis''4 |
+	d''2. |
+	cis''2 a'4 |
+	b'2. ~ |
+	b'2. |
+	cis''4 cis''4. cis''8 |
+	cis''4 b'4. a'8 |
+	gis'8 b'8 a'2 ~ |
+	a'2. |
+	fis''2. |
+	e''2 d''4 |
+	e''2 d''4 |
+	e'2 r8 g'8 |
+	b'4 b'4. b'8 |
+	a'2 r8 cis'8 |
+	cis'4 d'2 |
+	}
+	\endBar
+}
+{% endif %}
