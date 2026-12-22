@@ -1,0 +1,135 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Zing! Went The Strings Of My Heart"
+style = "Jazz"
+composer = "James F. Hanley"
+poet = "James F. Hanley"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "4af9dc32-d17e-5eca-b047-9645e36192b3"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/James F. Hanley - Zing! Went The Strings Of My Heart.mxl.
+	- source revision: http://www.wikifonia.org/node/2449/revisions/3071/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 7, 8, 15, 16, 18; the archive places successive symbols at the same offset.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	ees2. bes4 |
+	ees4 bes8 ees1*5/8 |
+	c2.:m g4:7 |
+	c4:m g8:7 c1*5/8:m | \myEndLine
+	f2.:m c4:7 |
+	f1:m |
+	bes4:7 c4:9 b4:9 bes4:9 |
+	c1*1/3:9 b1*1/3:9 bes1*1/3:9 | \myEndLine
+	aes2. ees4 |
+	aes4 ees8 aes1*5/8 |
+	aes2.:m ees4 |
+	aes4:m ees8 aes1*5/8:m | \myEndLine
+	ees2 c4:m ees4 |
+	} \alternative {
+	{
+	f1:7 |
+	bes2 ees2:m6/bes |
+	bes2:dim bes2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f2:7 bes4:7 bes4:aug7 | \myEndLineVoltaLast
+	}
+	}
+	ees2 aes2:m6 |
+	ees1 | \myEndLine
+	f2:m7/c bes2:7 |
+	ees2:maj7 ees2:6 |
+	f2:m7 bes2:7 |
+	g2:m7 ees2/g | \myEndLine
+	a2:m7.5- d2:7 |
+	ees2/g f2:7 |
+	bes1:7 |
+	f2:m7 bes2:aug | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key es \major
+
+	\repeat volta 2 {
+	r4 bes'4 g'4 f'4 |
+	es'4 f'8 g'8 ~ g'4 r4 |
+	r4 c''4 g'4 f'4 |
+	es'4 f'8 g'8 ~ g'4 r4 |
+	r4 c''4 as'4 g'4 |
+	f'4 as'4 c''4 d''4 ~ |
+	d''1 ~ |
+	d''2. r4 |
+	r4 es''4 c''4 bes'4 |
+	as'4 bes'8 c''8 ~ c''2 |
+	r4 es''4 ces''4 bes'4 |
+	as'4 bes'8 ces''8 ~ ces''2 |
+	es''4 r4 c''4 bes'4 |
+	} \alternative {
+	{
+	g'2 es'4 g'4 |
+	bes'1 ~ |
+	bes'2. r4 |
+	}
+	{
+	g'2 bes'4 c''4 |
+	}
+	}
+	es'1 |
+	es'2 r4 es'4 ^ "Fine" |
+	f'4 g'4 es'4 f'4 |
+	g'8 g'8 g'4 ~ g'2 |
+	as'4 bes'4 g'4 as'4 |
+	bes'8 bes'8 bes'4 ~ bes'4 bes'4 |
+	c''4 d''4 bes'4 c''4 |
+	d''4 es''4 c''4 d''4 |
+	f''2 bes'2 |
+	c''2 fis'4 r4 ^ "D.C. al Fine" |
+	\endBar
+}
+{% endif %}

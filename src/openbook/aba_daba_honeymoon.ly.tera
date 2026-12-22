@@ -1,0 +1,159 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Aba Daba Honeymoon"
+style = "Jazz"
+composer = "Arthur Fields, Walter Donovan"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e6708bfb-10b5-5e55-b2df-ce65becc3d5f"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Arthur Fields, Walter Donovan - Aba Daba Honeymoon.mxl.
+	- source revision: http://wikifonia.org/node/6753/revisions/9345/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US); typos and missing hyphens fixed by hand.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	bes2 bes2/f |
+	bes2 bes2/f |
+	bes2 bes2/f |
+	bes2 bes2/f | \myEndLine
+	bes2 bes2/f |
+	s2 bes2 |
+	f2:7/c f2:7 |
+	f2:7/c f2 | \myEndLine
+	f2:7/c f2:7 |
+	f2:7/c f2:7 |
+	bes2 bes2/f |
+	bes2 bes2/f | \myEndLine
+	c2./e c4 |
+	c2./e c4 |
+	f2:7 f2 |
+	f1:7 | \myEndLine
+	bes2 bes2/f |
+	bes2 bes2/f |
+	bes2 bes2/f |
+	bes2 bes2/f | \myEndLine
+	d2:7/a d2:7 |
+	d4.:7/a d1*5/8:7 |
+	g2.:m g4:m/bes |
+	s1 | \myEndLine
+	c1:m7/ees |
+	s1 |
+	bes1 |
+	s2.. f8:7 | \myEndLine
+	c1:m7 |
+	} \alternative {
+	{
+	f1:7 |
+	bes1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	f1:7 |
+	bes1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+	f'8 f'8 fis'8 fis'8 g'8 g'8 ges'8 ges'8 |
+	f'8 f'8 fis'8 fis'8 g'4 f'8 fis'8 |
+	g'4 d'4 d'4 d'8 d'8 ~ |
+	d'4 r4 r2 |
+	f'8 f'8 fis'8 fis'8 g'8 g'8 ges'8 ges'8 |
+	f'8 f'8 fis'8 fis'8 g'4 f'8 fis'8 |
+	g'4 es'4 es'4 es'8 es'8 ~ |
+	es'4 r4 r2 |
+	es'4 es'4 es'4 es'8 es'8 |
+	es'8 f'8 g'8 a'8 ~ a'4 r4 |
+	d'4 g'4 d'4 g'8 g'8 |
+	d'8 es'8 f'8 g'8 ~ g'4 r4 |
+	c'4 d'2 e'4 |
+	g'4 a'2 g'8 gis'8 |
+	a'4 f'4 f'4 f'8 f'8 ~ |
+	f'4 r4 r2 |
+	f'8 f'8 fis'8 fis'8 g'8 g'8 ges'8 ges'8 |
+	f'8 f'8 fis'8 fis'8 g'4 f'8 fis'8 |
+	g'4 r8 d'8 d'4 d'8 d'8 ~ |
+	d'2 r2 |
+	d'8 d'8 cis'8 cis'8 d'4 e'4 |
+	fis'8 d'4 e'8 es'4 fis'4 |
+	g'4 r8 fis'8 g'4 a'8 bes'8 ~ |
+	bes'2 r4 a'8 bes'8 |
+	c''4 g'4 g'4 g'4 |
+	c''8 g'4 g'4 r8 a'4 |
+	bes'8 f'4. f'4 g'4 |
+	bes'8 f'4. f'4 r8 fis'8 |
+	g'4 fis'8 g'8 ~ g'4 gis'4 |
+	} \alternative {
+	{
+	a'8 a'8 a'8 as'8 a'8 f'4 bes'8 ~ |
+	bes'1 ~ |
+	bes'8 r8 r4 r2 |
+	}
+	{
+	a'8 a'8 a'8 as'8 r8 as'8 d''8 d''8 ~ |
+	d''8 bes'8 bes'2. |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Ab -- a -- da -- ba -- da -- ba -- da -- ba da -- ba -- da -- ba -- dab said the chim --
+	pie to the monk Bab -- a -- da -- ba -- da -- ba -- da -- ba -- da -- ba -- da -- ba --
+	dab said the mon -- key to the chimp all night long they would chat -- ter a -- way all
+	day long they were hap -- py and gay swing -- ing and sing -- ing in their hon -- ky ton
+	-- ky way Ab -- a -- da -- ba -- da -- ba -- da -- ba da -- ba -- da -- ba -- dab means _
+	monk I love but you Ab -- ba -- da -- bab dab in mon -- key talk _ means chimp I love you
+	too then the big ba -- boon one night in june he mar -- ried them and ve -- ry soon they
+	went up -- on their ab -- a -- da -- ba hon -- ey -- moon ab -- a -- da -- ba hon -- ey --
+	moon
+}
+{% endif %}

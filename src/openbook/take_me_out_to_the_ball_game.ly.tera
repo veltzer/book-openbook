@@ -1,0 +1,156 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Take Me Out to the Ball Game"
+style = "Jazz"
+composer = "Albert von Tilzer"
+poet = "Jack Norworth"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "78ec3c93-eb62-5e3c-b3ce-e29d8e8398eb"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Albert von Tilzer, Jack Norworth - Take Me Out to the Ball Game.mxl.
+	- source revision: http://wikifonia.org/node/7728/revisions/10827/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US); typos and missing hyphens fixed by hand.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check the first ending at source measure 31: the archived bracket stops before its repeat sign and was extended to it.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c2. |
+	s2. |
+	g2.:7 |
+	s2. | \myEndLine
+	c2. |
+	s2. |
+	g2.:7 |
+	s2. | \myEndLine
+	a2.:7 |
+	s2. |
+	d2.:m |
+	s2. | \myEndLine
+	d2.:7 |
+	s2. |
+	g2.:7 |
+	s2. | \myEndLine
+	c2. |
+	s2. |
+	g2.:7 |
+	s2. | \myEndLine
+	c2.:7 |
+	s2. |
+	f2. |
+	d2.:m | \myEndLine
+	f2. |
+	aes2. |
+	c2. |
+	s2. | \myEndLine
+	d2.:7 |
+	g2.:7 |
+	} \alternative {
+	{
+	s2. |
+	c2. | \myEndLineVoltaNotLast
+	}
+	{
+	c2. | \myEndLineVoltaLast
+	}
+	}
+	s2. | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	\repeat volta 2 {
+	c'4 r4 c''4 |
+	a'4 g'4 e'4 |
+	g'2. |
+	d'2. |
+	c'4 r4 c''4 |
+	a'4 g'4 e'4 |
+	g'2. ~ |
+	g'2 r4 |
+	a'4 gis'4 a'4 |
+	e'4 f'4 g'4 |
+	a'2 f'4 |
+	d'2. |
+	a'2 a'4 |
+	a'4 b'4 c''4 |
+	d''4 b'4 a'4 |
+	g'4 e'4 d'4 |
+	c'4 r4 c''4 |
+	a'4 g'4 e'4 |
+	g'2. |
+	d'2 d'4 |
+	c'2 d'4 |
+	e'4 f'4 g'4 |
+	a'2. ~ |
+	a'4 a'4 b'4 |
+	c''2. |
+	c''2. |
+	c''4 b'4 a'4 |
+	g'4 fis'4 g'4 |
+	a'2. |
+	b'2. |
+	} \alternative {
+	{
+	c''2. |
+	R2. |
+	}
+	{
+	c''2. ~ |
+	}
+	}
+	c''4 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Take me out to the ball game take me out to the crowd buy me some pea -- nuts and crack --
+	er -- jack I don't care if I nev -- er get back let me root, root, root for the home team
+	if they don't win it's a shame for it's one two three strikes you're out at the old ball
+	game
+}
+{% endif %}

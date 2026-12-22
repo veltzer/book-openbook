@@ -1,0 +1,151 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Who Are We To Say"
+style = "Jazz"
+composer = "Sigmund Romberg"
+poet = "Gus Kahn"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "268ee501-fa50-5e70-8eff-176e7233cc70"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Sigmund Romberg, Gus Kahn - Who Are We To Say.mxl.
+	- source revision: http://wikifonia.org/node/19445/revisions/25675/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the written key and meter changes at source measures 17, 33.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1 |
+	e1:7 |
+	f1 |
+	d1:7 | \myEndLine
+	g1:m7 |
+	c1:7 |
+	f2:maj7 f2:6 |
+	e2:m7 a2:7 | \myEndLine
+	d1 |
+	des1:7 |
+	d1 |
+	d1:7 | \myEndLine
+	g2:m g2:m7 |
+	c1:7 |
+	f2 bes2 |
+	f1 | \myEndLine
+	des1 |
+	aes1:7/ees |
+	des1/f |
+	ges1 | \myEndLine
+	des1/f |
+	aes1:7 |
+	des1:maj7 |
+	des1:6 | \myEndLine
+	des1 |
+	aes1:7/ees |
+	des1/f |
+	bes1:m6 | \myEndLine
+	f1:m/c |
+	f1:m6/c |
+	c1 |
+	c2:dim c2:7 | \myEndLine
+	a2:aug a2:7 |
+	d2:7.9- d2:7 |
+	g1:m |
+	g1:m7.5- | \myEndLine
+	f1/c |
+	g1:7 |
+	f1/c |
+	c1:7 | \myEndLine
+	f2 bes2:m |
+	f1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key f \major
+
+	c'4 d'4 f'4 a'4 |
+	d''2. r4 |
+	e''4 d''4 c''4 d''4 |
+	c''2. r4 |
+	d''4 c''4 bes'4 c''4 |
+	bes'4 bes'4 a'4 gis'4 ^ "To Coda" |
+	\textMark \markup { \musicglyph "scripts.coda" } a'1 ~ |
+	a'2. r4 |
+	d'4 e'4 fis'4 a'4 |
+	b'2. r4 |
+	cis''4 b'4 a'4 b'4 |
+	a'2. r4 |
+	bes'4 a'4 g'4 a'4 |
+	g'4 g'4 f'4 g'4 |
+	f'1 ~ |
+	f'2. r4 |
+	\key des \major f'2. des'4 |
+	ges'2. es'4 |
+	as'2. f'4 |
+	des''2. bes'4 |
+	as'2. f'4 |
+	es'2 ges'2 |
+	f'1 ~ |
+	f'2. r4 |
+	f'2. des'4 |
+	ges'2. es'4 |
+	as'2. f'4 |
+	f''2. des''4 |
+	c''2. as'4 |
+	c''2. as'4 |
+	c''1 ~ ^ "D.C. al Coda" |
+	c''2. r4 |
+	\key f \major a'1 ~ ^ "Coda" |
+	a'2. r4 |
+	cis'4 d'4 g'4 a'4 |
+	bes'2. r4 |
+	gis'4 a'4 c''4 e''4 |
+	g''2 f''2 |
+	a'4 g'4 f'4 a'4 |
+	g'4 g'4 f'4 g'4 |
+	f'1 ~ |
+	f'2. r4 |
+	\endBar
+}
+{% endif %}

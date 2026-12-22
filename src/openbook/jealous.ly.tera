@@ -1,0 +1,141 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Jealous"
+style = "Jazz"
+composer = "Jack Little"
+poet = "Tommie Malie, Dick Finch"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "565d4621-4fc5-505f-9c1f-26014506318e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jack Little, Tommie Malie & Dick Finch - Jealous.mxl.
+	- source revision: http://wikifonia.org/node/17135/revisions/22736/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US); typos and missing hyphens fixed by hand.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check the first ending at source measure 8: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	d1:7 |
+	s1 |
+	g1:maj7 | \myEndLine
+	g2:6 bes2:dim |
+	d1:7 |
+	s1 |
+	} \alternative {
+	{
+	g2:maj7 g2:6 | \myEndLine
+	g2:maj7 g2:6 |
+	d2:m7 e2:7 |
+	d2:m7 e2:7 |
+	e1:m7 | \myEndLine
+	a1:7 |
+	e2:m7 a2:7 |
+	e2:m7 a2:7 |
+	a1:m7 | \myEndLine
+	d2:7 bes2:dim | \myEndLineVoltaNotLast
+	}
+	{
+	b1:m7.5- | \myEndLineVoltaLast
+	}
+	}
+	e1:7 |
+	a1:m |
+	f1:7 |
+	g1:maj7 | \myEndLine
+	g2:6 bes2:dim |
+	d1:7 |
+	s1 |
+	g2 ees2:7 | \myEndLine
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key g \major
+
+	r2 r4 r8 cis'8 |
+	\repeat volta 2 {
+	d'4. dis'8 e'4. f'8 |
+	fis'4. g'8 a'4. ais'8 |
+	b'1 ~ |
+	b'2 ~ b'4. cis'8 |
+	d'4. dis'8 e'4. f'8 |
+	fis'4. g'8 a'4. b'8 |
+	} \alternative {
+	{
+	d''1 ~ |
+	d''2 ~ d''4. cis''8 |
+	d''4. cis''8 c''4. b'8 |
+	d''4. cis''8 c''4. b'8 |
+	e'1 ~ |
+	e'2 ~ e'4. ais'8 |
+	b'4. a'8 g'4. e'8 |
+	b'4. a'8 g'4. e'8 |
+	a'1 ~ |
+	a'2 ~ a'4. cis'8 |
+	}
+	{
+	e''1 ~ |
+	}
+	}
+	e''2 ~ e''4. b'8 |
+	d''4. c''8 d''4. c''8 |
+	d''4. c''8 d''4. c''8 |
+	b'1 ~ |
+	b'2 ~ b'4. cis'8 |
+	d'4. dis'8 e'4. f'8 |
+	fis'4. g'8 a'4. b'8 |
+	g'1 ~ |
+	g'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I'm Jeal -- ous of the moon that shines a -- bove, be -- cause it smiles up -- on the one
+	I love I'm Jeal -- ous of the bird -- ies in the trees, they're al -- ways sing -- ing
+	sweet -- est mel -- o -- dies. I'm you I'm Jeal -- ous of the "\"tick" -- "tock\"" on the
+	shelf, I'm ev -- en get -- ting Jeal -- ous of my -- self.
+}
+{% endif %}

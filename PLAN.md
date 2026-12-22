@@ -1,11 +1,11 @@
 # PLAN
 
 Progress notes for adding tunes to the openbook (`src/openbook/`) from the
-scanned books in `real_books_archive.gi/`. Last updated 2026-12-20.
+scanned books in `real_books_archive.gi/`. Last updated 2026-12-22.
 
 ## Status
 
-- `src/openbook/` holds 3492 tunes.
+- `src/openbook/` holds 3692 tunes.
 - 1274 of them were transcribed by eye from the scans (`typesetter =
   "OpenBook contributors (transcribed from scan)"`, `completion = "2"`), by
   book (location prefix): Firehouse_Jazz_Band 235, rbk2 217,
@@ -13,8 +13,10 @@ scanned books in `real_books_archive.gi/`. Last updated 2026-12-20.
   New_Real_1 93, New_Real_3 89, Colorado_Cookbook 77, New_Real_2 71,
   rbk1 59, Jazz_Bible_50s 25, StandardsBook 18, TV_Fakebook 15,
   TheBook 12, 557_Standards 12, Worlds_Greatest_Fake_Book 7, Jazz_LTD 1.
-- 34 more Wikifonia imports (batch 8) are recorded in
-  `doc/IMPORT_PROOFREADING.md`.
+- 234 more Wikifonia imports (batch 8 with 34 tunes, batch 9 with 200) are
+  recorded in `doc/IMPORT_PROOFREADING.md`. The archive still holds over
+  2000 convertible tunes, mostly pop, country, gospel and folk; the converter
+  is not in the repository.
 - None of the scan transcriptions is proofread; each file's Doc TODO lists
   the bars whose reading was uncertain.
 - Duplicate uuids fail the build (`scripts/check_all.py`, tested in

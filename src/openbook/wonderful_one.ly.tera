@@ -1,0 +1,139 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Wonderful One"
+style = "Jazz"
+composer = "Paul Whiteman, Ferde Grofe"
+poet = "Theodora Morse"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "dd4e9771-2d0a-518e-9e56-94e7ecb73ad6"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Paul Whiteman & Ferde Grofe, Theodora Morse - Wonderful One.mxl.
+	- source revision: http://wikifonia.org/node/17555/revisions/23283/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	c2.:m |
+	d2.:7 |
+	g2. | \myEndLine
+	cis2.:dim |
+	s4 d2:7 |
+	s2. |
+	g2. | \myEndLine
+	s2. |
+	c2.:m |
+	d2.:7 |
+	g2. | \myEndLine
+	e2.:m7 |
+	a2.:7 |
+	s2. |
+	d2.:7 | \myEndLine
+	s2. |
+	c2.:m |
+	d2.:7 |
+	g2. | \myEndLine
+	cis2.:dim |
+	s4 d2:7 |
+	s2. |
+	e2.:7 | \myEndLine
+	s2. |
+	c2.:m6 |
+	d2.:7 |
+	g2 b4:7 | \myEndLine
+	e2.:m7 |
+	a2.:7 |
+	d2.:7 |
+	g2. | \myEndLine
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \major
+
+	r2 b'4 |
+	c''2 b'8 c''8 |
+	b'2 a'8 b'8 |
+	a'4 g'4 fis'4 |
+	g'4 a'4 r8 e'8 |
+	g'4 fis'4 eis'4 |
+	fis'4 a'4 r8 fis'8 |
+	e'2. ~ |
+	e'2 b'4 |
+	c''2 b'8 c''8 |
+	b'2 a'8 b'8 |
+	a'4 g'4 fis'4 |
+	g'4 a'4 r8 b'8 |
+	a'4 e'4 fis'4 |
+	g'4 a'4 b'4 |
+	a'2. ~ |
+	a'4 r4 b'4 |
+	c''2 b'8 c''8 |
+	b'2 a'8 b'8 |
+	a'4 g'4 fis'4 |
+	g'4 a'4 r8 e'8 |
+	g'4 fis'4 eis'4 |
+	fis'4 a'4 c''4 |
+	e''2. ~ |
+	e''2 e''4 |
+	c''4 c''4 c''4 |
+	c''4 b'4 a'4 |
+	b'4 b'4 b'4 |
+	b'4 a'4 g'4 |
+	g'4 e'4 g'4 |
+	b'4 b'4 d'4 |
+	g'2. ~ |
+	g'2 r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	My won -- der -- ful one, When _ ev -- er I'm Dream -- ing, Love's love -- light a --
+	gleam -- ing, I see, My won -- der -- ful one, how my arms ache to hold dear, To cud --
+	dle and fold near to me. Just you, on -- ly you, in the shad -- ow -- y twi -- light, In
+	sil -- ver -- y moon -- light there's none like you, I a -- dore you, my life I live for
+	you, My won -- der -- ful, won -- der -- ful one.
+}
+{% endif %}

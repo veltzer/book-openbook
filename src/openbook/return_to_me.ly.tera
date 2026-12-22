@@ -1,0 +1,150 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Return To Me"
+style = "Jazz"
+composer = "Carmen Lombardo"
+poet = "Danny DiMinno"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b6902bb9-4038-507f-8325-1926c86cfd60"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Carmen Lombardo, Danny DiMinno - Return To Me.mxl.
+	- source revision: http://wikifonia.org/node/6511/revisions/16725/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 16, 32, 34; the archive places successive symbols at the same offset.
+	- check the first ending at source measure 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:7 |
+	\repeat volta 2 {
+	f1 |
+	s1 |
+	g4:m7 c2.:7 | \myEndLine
+	g2.:m7 c4:7 |
+	s1 |
+	s1 |
+	f1 | \myEndLine
+	s1 |
+	f1 |
+	s1 |
+	g4:m7 c2.:7 | \myEndLine
+	g2.:m7 c4:7 |
+	s1 |
+	s1 |
+	f2 bes2 | \myEndLine
+	f2 f2:7 |
+	bes1 |
+	g2:m7 c2:7 |
+	f1 | \myEndLine
+	s1 |
+	e1:7 |
+	s1 |
+	c1:7 | \myEndLine
+	s1 |
+	f1 |
+	s1 |
+	g4:m7 c2.:7 | \myEndLine
+	g2.:m7 c4:7 |
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	f2 b2:dim7 | \myEndLine
+	c1:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f2 bes2 | \myEndLineVoltaLast
+	}
+	}
+	f1:maj7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r4 r8 c'8 c''4. c''8 |
+	\repeat volta 2 {
+	a'1 ~ |
+	\times 2/3 { a'4 a'4 bes'4 } \times 2/3 { c''4 bes'4 a'4 } |
+	bes'4 c''2. ~ |
+	c''2. e''8 e''8 |
+	e''4 d''8 d''8 d''4 c''8 c''8 |
+	c''4 bes'8 bes'8 \times 2/3 { bes'4 c''4 bes'4 } |
+	a'1 ~ |
+	a'4. c'8 c''4. c''8 |
+	a'1 ~ |
+	\times 2/3 { a'4 a'4 bes'4 } \times 2/3 { c''4 bes'4 a'4 } |
+	bes'4 c''2. ~ |
+	c''2. e''8 e''8 |
+	e''4 d''8 d''8 d''4 c''8 c''8 |
+	c''4 bes'8 bes'8 \times 2/3 { bes'4 e'4 g'4 } |
+	f'1 ~ |
+	f'2 r4 f'4 |
+	d''4 d''2. ~ |
+	\times 2/3 { d''4 bes'4 c''4 } \times 2/3 { d''4 c''4 bes'4 } |
+	a'4 c''2. ~ |
+	c''2. c''4 |
+	b'4 b'2. ~ |
+	b'4 b'8 c''8 \times 2/3 { d''4 c''4 b'4 } |
+	e''1 ~ |
+	e''4. c'8 c''4. c''8 |
+	a'1 ~ |
+	\times 2/3 { a'4 a'4 bes'4 } \times 2/3 { c''4 bes'4 a'4 } |
+	bes'4 c''2. ~ |
+	c''2. e''8 e''8 |
+	e''4 d''8 d''8 d''4 c''8 c''8 |
+	c''4 bes'8 bes'8 \times 2/3 { bes'4 e'4 g'4 } |
+	} \alternative {
+	{
+	f'1 |
+	r4 r8 c'8 c''4. c''8 |
+	}
+	{
+	f'1 ~ |
+	}
+	}
+	f'2. r4 |
+	\endBar
+}
+{% endif %}

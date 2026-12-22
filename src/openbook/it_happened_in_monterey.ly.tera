@@ -1,0 +1,161 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "It Happened In Monterey"
+style = "Jazz"
+composer = "Mabel Wayne"
+poet = "Billy Rose"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "18eb6d38-2584-566e-8667-44a3bc6ad42c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Mabel Wayne, billy Rose - It Happened In Monterey.mxl.
+	- source revision: http://wikifonia.org/node/9146/revisions/12563/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 9, 13, 32; the archive places successive symbols at the same offset.
+	- check the first ending at source measure 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 f4:7 |
+	\repeat volta 2 {
+	g1*5/8:m bes8 |
+	s2. |
+	f2.:9 | \myEndLine
+	f2.:7 |
+	f2.:9 |
+	f2.:7 |
+	g1*5/8:m bes8 | \myEndLine
+	bes4.:aug bes4. |
+	s2. |
+	s2. |
+	f2.:7 | \myEndLine
+	c4.:dim f4.:7 |
+	s2. |
+	s2. |
+	bes2. | \myEndLine
+	f2:9 f4:7 |
+	g1*5/8:m bes8 |
+	s2. |
+	f2.:9 | \myEndLine
+	f2.:7 |
+	f2.:9 |
+	f2:7 a4:7.5- |
+	d2.:7 | \myEndLine
+	s2. |
+	g2.:7 |
+	s2. |
+	c2.:7 | \myEndLine
+	s2. |
+	f2.:9 |
+	f2.:7 |
+	} \alternative {
+	{
+	bes4 bes4/d des4:dim7 | \myEndLine
+	f2:7/c f4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	bes2. | \myEndLineVoltaLast
+	}
+	}
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key bes \major
+
+	r2 f'4 |
+	\repeat volta 2 {
+	g'4 g'4. f'8 |
+	a'8 bes'8 a'4. f'8 |
+	g'4 g'4. f'8 |
+	c''2 r8 f'8 |
+	g'4 g'4. f'8 |
+	a'8 bes'8 a'4. f'8 |
+	g'4 g'4. f'8 |
+	d''2. |
+	d''4 ~ d''8 c''8 bes'8 a'8 |
+	c''4 ~ c''8 bes'8 a'8 g'8 |
+	bes'4 ~ bes'8 a'8 g'8 f'8 |
+	a'2. |
+	c''4 ~ c''8 bes'8 a'8 g'8 |
+	bes'4 ~ bes'8 a'8 g'8 f'8 |
+	a'4 ~ a'8 g'8 f'8 a'8 |
+	g'2 f'4 |
+	g'4 g'4. f'8 |
+	a'8 bes'8 a'4. f'8 |
+	g'4 g'4. f'8 |
+	c''2 r8 f'8 |
+	g'4 g'4. f'8 |
+	c''8 b'8 c''4 cis''4 |
+	d''4 ~ d''8 cis''8 c''8 bes'8 |
+	a'2. |
+	g'4 d''4 es''4 |
+	d''4 g'2 |
+	g'4 c''4 d''4 |
+	c''4 g'4. f'8 |
+	g'4 g'4. f'8 |
+	c''4 c''4 d''4 |
+	} \alternative {
+	{
+	bes'2. |
+	r4 r4 f'4 |
+	}
+	{
+	bes'2. ~ |
+	}
+	}
+	bes'2. |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	It hap -- pened in Mon -- te -- rey, a long time a -- go, I met her in Mon -- te -- rey,
+	in old Mex -- i -- co Stars __ and steel gui -- tars, __ And lus -- cious lips, __ as red
+	as wine, Broke __ some -- bo -- dy's heart, __ And I'm a -- fraid __ that it was mine. It
+	hap -- pened in Mon -- te -- rey, With -- out think -- ing twice, I left her and threw
+	a -- way the key __ to Par -- a -- dise, My in -- dis -- creet heart, longs for the
+	sweet -- heart That I left in old Mon -- te -- rey. It rey. __
+}
+{% endif %}

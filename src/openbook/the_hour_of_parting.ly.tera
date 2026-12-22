@@ -1,0 +1,128 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Hour Of Parting"
+style = "Jazz"
+composer = "Mischa Spoliansky"
+poet = "Gus Kahn"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b0de1505-8089-5072-bfa5-b255b837268d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Mischa Spoliansky, Gus Kahn - The Hour Of Parting.mxl.
+	- source revision: http://wikifonia.org/node/21845/revisions/28860/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	g2:7 g2:aug |
+	c1 |
+	d1:7 | \myEndLine
+	g1:7 |
+	c1:aug7 |
+	d1:m7 |
+	ees1:m | \myEndLine
+	c1 |
+	g2:7 g2:aug |
+	c1 |
+	d1:7 | \myEndLine
+	g1:7 |
+	f2 g2:7 |
+	c1 |
+	b1:7sus4 | \myEndLine
+	e2:7 b2:m |
+	e1:7 |
+	a1:7 |
+	s1 | \myEndLine
+	d1:7 |
+	s1 |
+	g2:7 d2:m7 |
+	b2:7 g2:7 | \myEndLine
+	c1 |
+	g2:7 g2:aug |
+	c1 |
+	d1:7 | \myEndLine
+	g1:7 |
+	s2 a4:m6 g4:7 |
+	c1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key c \major
+
+	g'1 ~ |
+	g'8 g'8 a'8 b'8 dis''4 b'8 a'8 |
+	e'1 |
+	r8 e'8 fis'8 b'8 e''4 b'8 a'8 |
+	e'1 |
+	r8 d'8 e'8 gis'8 d''4 gis'8 e'8 |
+	d'1 |
+	dis'1 |
+	g'1 |
+	r8 g'8 a'8 b'8 dis''4 b'8 a'8 |
+	e'2 r2 |
+	r8 e'8 fis'8 b'8 e''4 b'8 a'8 |
+	e'1 |
+	r8 d'8 e'8 g'8 a'4 d''4 |
+	c''1 ~ |
+	c''4 e''4 e''4 e''4 |
+	e''2 b'2 |
+	r4 e''8 e''8 ~ e''8 b'8 e''4 |
+	e''2 b'2 ~ |
+	b'4 r4 r2 |
+	d''2 a'2 |
+	r4 d''8 d''8 ~ d''8 a'8 d''4 |
+	e''4 r4 d''4 r4 |
+	b'4 r4 a'4 r4 |
+	g'1 ~ |
+	g'8 g'8 a'8 b'8 dis''4 b'8 a'8 |
+	e'1 |
+	r8 e'8 fis'8 b'8 e''4 b'8 a'8 |
+	e'1 |
+	r8 d'8 e'8 g'8 a'4 d''4 |
+	c''1 ~ |
+	c''4 r4 r2 |
+	\endBar
+}
+{% endif %}

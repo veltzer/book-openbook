@@ -1,0 +1,135 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Won't Cry Anymore"
+style = "Jazz"
+composer = "Al Frisch"
+poet = "Fred Wise"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "58017dd7-5f11-51ec-9e73-a9313c311cf9"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Al Frisch, Fred Wise - I Wont Cry Anymore.mxl.
+	- source revision: http://wikifonia.org/node/16751/revisions/22250/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 c4:7 d4:dim |
+	\repeat volta 2 {
+	f1:maj7 |
+	s1*2/3 f1*1/3:m7.5- |
+	g2:m9 bes2:maj7 | \myEndLine
+	bes2:dim/a c4:7 d4:dim |
+	f1:maj7 |
+	s1*2/3 f1*1/3:m7.5- |
+	a1:m7.5- | \myEndLine
+	d1:7.5- |
+	g1:m7 |
+	bes1:m7+ |
+	a1:7sus4 | \myEndLine
+	d1:m |
+	g2:9sus4 e2:m/f |
+	f2:maj7 g2:13 |
+	g2.:m7/c c4:7 | \myEndLine
+	bes2:dim7/e c4:7 d4:dim |
+	f1:maj7 |
+	s1*2/3 f1*1/3:m7.5- |
+	g2:m9 bes2:maj7 | \myEndLine
+	bes2:dim/a c4:7 d4:dim |
+	f1:maj7 |
+	s1*2/3 f1*1/3:m7.5- |
+	a1:m7.5- | \myEndLine
+	d1:7.5- |
+	g1:m7 |
+	bes1:m7+ |
+	a2:m7 f2/d | \myEndLine
+	a2:m7 aes2:dim |
+	g1:m7 |
+	bes2:maj7/c bes2:m/e |
+	f1 | \myEndLine
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r2 c'4 \fermata d'4 \fermata |
+	\repeat volta 2 {
+	\times 2/3 { e'4 f'4 g'4 } e'2 ~ |
+	e'2 \times 2/3 { d'4 e'4 f'4 } |
+	a'2 a'2 ~ |
+	a'2 c'4 d'4 |
+	\times 2/3 { e'4 f'4 g'4 } e'2 ~ |
+	e'2 \times 2/3 { d'4 e'4 f'4 } |
+	c''1 ~ |
+	c''1 |
+	d''2 c''4 bes'4 |
+	a'4. g'8 f'4 e'4 |
+	g'2. a'4 |
+	f'1 |
+	a'2 g'4 f'4 |
+	e'4 d'4 e'4 f'4 |
+	g'2. c'4 |
+	as'2 c'4 d'4 |
+	\times 2/3 { e'4 f'4 g'4 } e'2 ~ |
+	e'2 \times 2/3 { d'4 e'4 f'4 } |
+	a'2 a'2 ~ |
+	a'2 c'4 d'4 |
+	\times 2/3 { e'4 f'4 g'4 } e'2 ~ |
+	e'2 \times 2/3 { d'4 e'4 f'4 } |
+	c''1 ~ |
+	c''1 |
+	d''2 c''4 bes'4 |
+	a'4 g'2 a'8 bes'8 |
+	c''2 \times 2/3 { c''4 a'4 f'4 } |
+	e'2 \times 2/3 { d'4 e'4 f'4 } |
+	bes'2. d'8 e'8 |
+	a'2 ~ a'4 e'8 a'8 |
+	f'1 ~ |
+	f'2 r2 |
+	}
+	\endBar
+}
+{% endif %}

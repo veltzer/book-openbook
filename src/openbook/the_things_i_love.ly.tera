@@ -1,0 +1,144 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Things I Love"
+style = "Jazz"
+composer = "Lewis Harris"
+poet = "Harold Barlow"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6d55c40d-7527-5493-8495-39bae0d5762a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Lewis Harris, Harold Barlow - The Things I Love.mxl.
+	- source revision: http://wikifonia.org/node/18701/revisions/24740/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c2 a2:m |
+	d1:7 |
+	d1:m7 |
+	f1:m6 | \myEndLine
+	c4 g4:m7 a2:7 |
+	d1:7 |
+	d2:m7 g2:aug7 |
+	c1 | \myEndLine
+	s2 a2:m |
+	d1:7 |
+	d1:m7 |
+	f1:m6 | \myEndLine
+	c4 g4:m7 a2:7 |
+	d1:7 |
+	d2:m7 g2:aug7 |
+	c1 | \myEndLine
+	aes1*5/8 f4.:m7 |
+	bes2:m7 ees2:7 |
+	aes1*5/8 f4.:m7 |
+	bes2:m7 ees2:7 | \myEndLine
+	aes1*5/8 f4.:m7 |
+	bes2:m7 ees2:7 |
+	c2 a2:m |
+	d2:m7 g2:aug7 | \myEndLine
+	c2 a2:m |
+	d1:7 |
+	d1:m7 |
+	f1:m6 | \myEndLine
+	c4 g4:m7 a2:7 |
+	d1:7 |
+	d2:m7 g2:aug7 |
+	} \alternative {
+	{
+	c2 aes4:7 g4:aug7 | \myEndLineVoltaNotLast
+	}
+	{
+	c4 aes4:7 g4:aug c4 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+	r8 e''8 d''8 c''8 b'8 a'8 b'8 c''8 |
+	d''4. a'8 d''2 |
+	r8 d''8 c''8 b'8 a'8 gis'8 a'8 b'8 |
+	c''4. as'8 c''2 |
+	r8 g'8 a'8 g'8 f'8 e'8 dis'8 e'8 |
+	a'4. cis'8 d'2 |
+	r8 d'8 e'8 f'8 g'4 g'4 |
+	g'1 |
+	r8 e''8 d''8 c''8 b'8 a'8 b'8 c''8 |
+	d''4. a'8 d''2 |
+	r8 d''8 c''8 b'8 a'8 gis'8 a'8 b'8 |
+	c''4. as'8 c''2 |
+	r8 g'8 a'8 g'8 f'8 e'8 dis'8 e'8 |
+	a'4. cis'8 d'2 |
+	r8 d'8 e'8 f'8 g'4 a'4 |
+	c''2. c''4 |
+	c''2 ~ c''8 bes'8 as'8 f'8 |
+	as'8 e'8 f'8 as'8 g'4. f'8 |
+	es'2 ~ es'8 f'8 as'8 c''8 |
+	es''2. des''4 |
+	c''2 ~ c''8 bes'8 as'8 f'8 |
+	as'8 e'8 f'8 as'8 g'4. f'8 |
+	e'2 ~ e'8 f'8 a'8 c''8 |
+	d''8 d''8 d''8 d''8 dis''2 |
+	r8 e''8 d''8 c''8 b'8 a'8 b'8 c''8 |
+	d''4. a'8 d''2 |
+	r8 d''8 c''8 b'8 a'8 gis'8 a'8 b'8 |
+	c''4. as'8 c''2 |
+	r8 g'8 a'8 g'8 f'8 e'8 dis'8 e'8 |
+	a'4. cis'8 d'2 |
+	r8 d'8 e'8 f'8 g'4 a'4 |
+	} \alternative {
+	{
+	c''2. r4 |
+	}
+	{
+	c''2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,156 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I'm Getting Tired So I Can Sleep"
+style = "Jazz"
+composer = "Irving Berlin"
+poet = "Irving Berlin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "0ddede91-ded3-5905-863b-686dc52ac6f5"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Irving Berlin - I'm Getting Tired So I Can Sleep.mxl.
+	- source revision: http://wikifonia.org/node/19141/revisions/25296/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:m7 |
+	\repeat volta 2 {
+	ees1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s2. ees4:dim |
+	f2:m7 bes2:7.9- |
+	ees1 | \myEndLine
+	bes1:7 |
+	ees1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s2. ees4:dim |
+	f2:m7 bes2:7.9- |
+	ees2 aes2/bes | \myEndLine
+	ees1 |
+	bes1:7 |
+	f2:m7 bes2:9 |
+	ees1 | \myEndLine
+	s1 |
+	d1:7 |
+	a1:m7.5- |
+	g2.:m d4:7/fis | \myEndLine
+	bes1:7/fis |
+	ees1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s2. ees4:dim |
+	f2:m7 bes2:7.9- |
+	} \alternative {
+	{
+	ees1 | \myEndLine
+	f1:m7 |
+	ees1 |
+	f1:m7 | \myEndLineVoltaNotLast
+	}
+	{
+	ees1 | \myEndLine
+	f2:m7 aes2/bes |
+	ees1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key es \major
+
+	r2. r8 bes'8 |
+	\repeat volta 2 {
+	es''8 d''4 c''8 ~ c''8 bes'8 g'8 as'8 |
+	bes'2. r8 bes'8 |
+	c''8 bes'4 as'8 ~ as'8 g'8 f'8 es'8 |
+	g'2. r8 g'8 |
+	as'8 g'4 f'8 ~ f'8 es'8 d'8 es'8 |
+	f'2 g'2 |
+	bes'1 ~ |
+	bes'2. r8 bes'8 |
+	es''8 d''4 c''8 ~ c''8 bes'8 g'8 as'8 |
+	bes'2. r8 bes'8 |
+	c''8 bes'4 as'8 ~ as'8 g'8 f'8 es'8 |
+	g'2. r8 g'8 |
+	as'8 g'4 f'8 ~ f'8 es'8 d'8 es'8 |
+	f'2 g'2 |
+	es'1 ~ |
+	es'2. r4 |
+	f'2 ~ f'8 e'8 f'8 g'8 |
+	as'2 c''2 |
+	c''8 bes'8 bes'8 bes'8 ~ bes'2 ~ |
+	bes'1 |
+	a'2 ~ a'8 gis'8 a'8 bes'8 |
+	c''2 es''2 |
+	es''8 d''8 d''8 d''8 ~ d''2 |
+	r2 r4 r8 bes'8 |
+	es''8 d''4 c''8 ~ c''8 bes'8 g'8 as'8 |
+	bes'2. r8 bes'8 |
+	c''8 bes'4 as'8 ~ as'8 g'8 f'8 es'8 |
+	g'2. r8 g'8 |
+	as'8 g'4 f'8 ~ f'8 es'8 d'8 es'8 |
+	f'2 g'2 |
+	} \alternative {
+	{
+	es'1 ~ |
+	es'1 ~ |
+	es'1 ~ |
+	es'2. r8 bes'8 |
+	}
+	{
+	es'1 ~ |
+	es'1 ~ |
+	es'1 ~ |
+	es'2 r2 |
+	}
+	}
+	\endBar
+}
+{% endif %}

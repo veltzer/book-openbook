@@ -1,0 +1,125 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Put The Blame On Mame"
+style = "Jazz"
+composer = "Doris Fisher"
+poet = "Allan Roberts"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f91c2335-3659-5dc2-b23e-a3c6bf744429"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Doris Fisher, Allan Roberts - Put The Blame On Mame.mxl.
+	- source revision: http://wikifonia.org/node/9552/revisions/13043/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 15, 23, 26; the archive places successive symbols at the same offset.
+	- check source measure 15: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a2:m7.5- d2:7.9- |
+	g1:m |
+	ees2:9 d2:9 |
+	a2:m7.5- d2:aug7 | \myEndLine
+	g2.:m aes4:9 |
+	g1:m |
+	ees1:7.5- |
+	a1:m7 | \myEndLine
+	aes1:7.5- |
+	ees2 d2:7 |
+	des2 c4.:7 bes8 |
+	a2:7.9- ees4.:9 d8:7 | \myEndLine
+	s1 |
+	g2:m a2:dim |
+	g2:m/bes a4:m7.5- aes4:9 |
+	g2:m e4:7.5- d4:7 | \myEndLine
+	g1:m |
+	c2:m aes2:9 |
+	g1:m |
+	e1:m7.5- | \myEndLine
+	a2:7.5+.9- d2:7 |
+	g2:m a2:dim |
+	g2:m/bes a4:m7.5- aes4:9 |
+	g2:m e4:7.5- d4:7 | \myEndLine
+	g2.:m aes4:9.5- |
+	}
+	g2:m d2:7.5- |
+	g4:m g2.:m7+ |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+	r2 r4 d'4 |
+	g'8 g'8 a'4 bes'4 g'4 |
+	c''4 c''8 bes'8 c''8 a'4. |
+	d''4 d''4 bes'8 bes'4 g'8 ~ |
+	g'2. d'4 |
+	g'4 a'8 bes'8 ~ bes'8 g'8 bes'4 |
+	es''8 c''4. ~ c''4 c''4 |
+	d''4 d''4 d''8 d''4 d''8 ~ |
+	d''2 r2 |
+	r8 c''4 b'8 c''8 d''4 c''8 |
+	bes'8 g'4 bes'8 ~ bes'4. g'8 |
+	bes'4 bes'4 bes'4 c''8 a'8 ~ |
+	a'1 |
+	r8 bes'4 g'8 a'4 fis'4 |
+	g'4. d'8 d'2 |
+	r8 bes'4 g'8 a'4 fis'4 |
+	g'1 |
+	c''4 c''8 b'8 c''8 d''4 c''8 |
+	bes'8 g'4 bes'8 ~ bes'2 |
+	bes'4 bes'4 bes'4. g'8 |
+	bes'8 c''4 a'8 ~ a'8 d'8 g'8 a'8 |
+	r8 bes'4 g'8 a'4 fis'4 |
+	g'4. d'8 ~ d'2 |
+	r8 bes'4 g'8 a'4 fis'4 |
+	g'2. d'4 |
+	}
+	g'1 ~ |
+	g'4 r4 r2 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,112 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Somewhere In The Night"
+style = "Jazz"
+composer = "Billy May"
+poet = "Milton Raskin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "29050a0d-16e9-587d-b601-692de737b9e7"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Billy May, Milton Raskin - Somewhere In The Night.mxl.
+	- source revision: http://wikifonia.org/node/17335/revisions/29481/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a1:m7 |
+	s2 d2:7 |
+	g1 |
+	e1:7.9- | \myEndLine
+	a1:m7 |
+	s2 c4:m7 f4:7 |
+	bes1 |
+	e2:m7 a2:7 | \myEndLine
+	g1:m7 |
+	s2 c2:7 |
+	f1 |
+	b2:m7 e2:7 | \myEndLine
+	a1 |
+	b1:9 |
+	b1:m |
+	e2. e4:aug | \myEndLine
+	a1:m7 |
+	s2 d2:7 |
+	g1 |
+	e2.:7.9- e4:7 | \myEndLine
+	a2:m7 f4:7 e4:7 |
+	ees2:7 d2:7 |
+	g1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	b8 c'8 e'8 b'8 a'2 ~ |
+	a'2 b'4 a'4 |
+	\times 2/3 { fis'4 g'4 a'4 } fis'4. d'8 |
+	f'1 |
+	b8 c'8 e'8 b'8 a'2 ~ |
+	a'2 bes'4 c''4 |
+	\times 2/3 { a'4 bes'4 c''4 } a'4. f'8 |
+	a'1 |
+	a8 bes8 d'8 a'8 g'2 ~ |
+	g'2 a'4. g'8 |
+	\times 2/3 { e'4 f'4 g'4 } e'4. c'8 |
+	e'2 ~ e'4. f'8 |
+	\times 2/3 { fis'4 gis'4 a'4 } fis'4. cis'8 |
+	eis'8 fis'8 gis'8 a'8 fis'4. cis'8 |
+	cis'8 d'8 b2 fis'4 |
+	cis'8 d'8 b2 c'4 |
+	b8 c'8 e'8 b'8 a'2 ~ |
+	a'2 b'4 a'4 |
+	\times 2/3 { fis'4 g'4 a'4 } fis'4. d'8 |
+	f'2. e'4 |
+	b8 c'8 e'8 b'8 a'4 b'4 |
+	c''2 b'2 |
+	d''1 ~ |
+	d''1 |
+	\endBar
+}
+{% endif %}

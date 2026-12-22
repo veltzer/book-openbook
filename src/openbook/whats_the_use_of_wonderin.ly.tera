@@ -1,0 +1,160 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "What's The Use Of Wonderin'"
+style = "Jazz"
+composer = "Richard Rodgers"
+poet = "Oscar Hammerstein II"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e5e52671-df5b-5266-889c-8a1d9d54f2bc"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Richard Rodgers, Oscar Hammerstein II - What's The Use Of Wonderin'.mxl.
+	- source revision: http://wikifonia.org/node/14042/revisions/18834/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 4, 9, 14, 19, 28, 37, 39; the archive places successive symbols at the same offset.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c2 a2:m |
+	d2:m g2:9 |
+	c2 a2:7 |
+	d4.:7 d4.:7.5-/aes aes4:7 | \myEndLine
+	c2/g a2:m |
+	f4 c4/e d2:m7 |
+	c2 a2:7 |
+	d2:7 d4:m7/g g4:9 | \myEndLine
+	c2 a2:m |
+	d1:m7/f |
+	c2 a2:m |
+	d2:m g2:9 | \myEndLine
+	c2 a2:7 |
+	d4.:7 d4.:7.5-/aes aes4:7 |
+	c2/g a2:m |
+	f4 c4/e d2:m7 | \myEndLine
+	c2 a2:7 |
+	d2:7 d4:m7/g g4:9 |
+	c2 a2:m |
+	d1:m7/f | \myEndLine
+	f1 |
+	c1:9 |
+	f2. fis4:dim |
+	g2.:m7 c4:13 | \myEndLine
+	f1 |
+	c1:9 |
+	f2. b4:7 |
+	e4.:9 a4.:aug7 d8:9 g8:aug7 | \myEndLine
+	c2 a2:m |
+	d2:m g2:9 |
+	c2 a2:7 |
+	d2.:7 aes4:7 | \myEndLine
+	c2/g a2:m |
+	f4 c4/e d2:m7 |
+	c2 a2:7 |
+	d2:7 d4:m7/g g4:9 | \myEndLine
+	} \alternative {
+	{
+	c2 a2:m |
+	d2:m7/f c4/g g4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c2 f2:maj7 |
+	c1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	c''8. b'16 c''8. b'16 a'8 c'4 b16 c'16 |
+	d'8. e'16 f'8. g'16 a'4. g'8 |
+	c'8. d'16 e'8. f'16 g'8. a'16 b'8. cis''16 |
+	d''2. dis''4 |
+	e''8. d''16 c''8. b'16 c''8 e'4 dis'16 e'16 |
+	b'8. a'16 g'8. f'16 c'4. c'16 d'16 |
+	e'8. f'16 g'8. a'16 b'8 cis''4. |
+	r4 d''4 c''8. b'16 a'8. b'16 |
+	c''1 ~ |
+	c''2 r2 |
+	c''8. b'16 c''8. b'16 a'8 c'4 b16 c'16 |
+	d'8. e'16 f'8. g'16 a'4. g'8 |
+	c'8. d'16 e'8. f'16 g'8. a'16 b'8. cis''16 |
+	d''2. dis''4 |
+	e''8. d''16 c''8. b'16 c''8 e'4 dis'16 e'16 |
+	b'8. a'16 g'8. f'16 c'4. c'16 d'16 |
+	e'8. f'16 g'8. a'16 b'8 cis''4. |
+	r4 d''4 c''8. b'16 a'8. b'16 |
+	c''1 ~ |
+	c''2 r2 |
+	c'4 f'2 \once \omit TupletBracket \times 2/3 { f'8 e'8 d'8 } |
+	c'8 d'8 d'8 d'8 ~ d'2 |
+	e'8 f'8 f'8 f'8 ~ f'4 a'4 |
+	bes'2. a'4 |
+	c'4 f'2 \once \omit TupletBracket \times 2/3 { f'8 e'8 d'8 } |
+	c'8 d'8 d'8 d'8 ~ d'2 |
+	e'8 f'8 f'8 f'8 ~ f'4 a'4 |
+	b'2. b'4 |
+	c''8. b'16 c''8. b'16 a'8 c'4 b16 c'16 |
+	d'8. e'16 f'8. g'16 a'4. g'8 |
+	c'8. d'16 e'8. f'16 g'8. a'16 b'8. cis''16 |
+	d''2. dis''4 |
+	e''8. d''16 c''8. b'16 c''8 e'4 dis'16 e'16 |
+	b'8. a'16 g'8. f'16 c''4. c'16 d'16 |
+	e'8. f'16 g'8. a'16 b'8 cis''4. |
+	r4 d''4 c''8. b'16 a'8. b'16 |
+	} \alternative {
+	{
+	c''1 ~ |
+	c''2 r4 r4 |
+	}
+	{
+	c''1 ~ |
+	c''2 r2 |
+	}
+	}
+	\endBar
+}
+{% endif %}

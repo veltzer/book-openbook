@@ -1,0 +1,125 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Ragtime Cowboy Joe"
+style = "Jazz"
+composer = "Lewis Muir, Maurice Abrahams"
+poet = "Grant Clarke"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "5584745c-bf6c-513f-8866-48989444797f"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Lewis Muir, Maurice Abrahams, Grant Clarke - Ragtime Cowboy Joe(1912).mxl.
+	- source revision: http://wikifonia.org/node/19377/revisions/28508/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. f4:7 |
+	\repeat volta 2 {
+	bes1 |
+	s1 |
+	c1:7 | \myEndLine
+	s1 |
+	f1:7 |
+	s1 |
+	bes2 d4 g4:m | \myEndLine
+	c2:7 f2:7 |
+	bes1 |
+	s1 |
+	c1:7 | \myEndLine
+	s2 d2:aug |
+	g4:m d4:aug g4:m d4:aug |
+	g4 d4:aug g4:m ees4:m |
+	bes4 g4:7 c4:7 f4:7 | \myEndLine
+	} \alternative {
+	{
+	bes2. f4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	bes1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key bes \major
+
+	r2 r8. f'16 g'8. a'16 |
+	\repeat volta 2 {
+	a'2. bes'8. a'16 |
+	bes'8. a'16 bes'8. a'16 bes'8. a'16 bes'8. b'16 |
+	c''2. c''8. b'16 |
+	c''8. b'16 c''8. d''16 c''8. bes'16 g'8. gis'16 |
+	a'2. a'8. gis'16 |
+	a'8. gis'16 a'8. gis'16 a'8. f'16 g'8. a'16 |
+	bes'8. a'16 bes'8. c''16 d''8. c''16 bes'8. d''16 |
+	c''8. d''16 c''8. bes'16 g'8. f'16 g'8. a'16 |
+	bes'2. bes'8. a'16 |
+	bes'8. a'16 bes'8. a'16 bes'8. a'16 bes'8. b'16 |
+	c''4 d''4 c''4 bes'4 |
+	g'2 bes'4. a'8 |
+	g'8. a'16 bes'8. a'16 g'8. a'16 bes'8. a'16 |
+	\once \omit TupletBracket \times 2/3 { g'8 g'8 a'8 } bes'8. a'16 g'8. a'16 bes'8. c''16 |
+	d''4 d''4 d''8 c''4 bes'8 ~ |
+	} \alternative {
+	{
+	bes'4 r4 r8. f'16 g'8. a'16 |
+	}
+	{
+	bes'2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	He al -- ways sings rag -- gy mu -- sic to the cat -- tle, As he swings back and for --
+	ward in the sad -- dle, On a horse that is syn -- co -- pa -- ted gait -- ed, And there's
+	such a fun -- ny me -- ter to the roar of his re -- peat -- er! How they run, when they
+	hear that fel -- low's gun, Be -- cause the West -- ern folks all know He's a high fa --
+	lu -- tin, scoot -- "in'," shoot -- "in'" son of a gun, From Ar -- i -- zo -- na, Rag --
+	time cow -- boy Joe He al -- ways
+}
+{% endif %}

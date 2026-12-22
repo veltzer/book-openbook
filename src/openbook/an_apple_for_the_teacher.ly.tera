@@ -1,0 +1,130 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "An Apple for the Teacher"
+style = "Jazz"
+composer = "James V. Monaco"
+poet = "Johnny Burke"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "89f8f747-3f8b-5679-b08d-dc220277293e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/James V. Monaco, Johnny Burke - An Apple for the Teacher.mxl.
+	- source revision: http://wikifonia.org/node/7801/revisions/10820/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	c1 |
+	s1 |
+	d1:7 | \myEndLine
+	s1 |
+	g1:7 |
+	c1 |
+	d1:7 | \myEndLine
+	g1:7 |
+	c1 |
+	d1:7 |
+	s1 | \myEndLine
+	s1 |
+	f1 |
+	c2 a2:7 |
+	d2:7 g2:7 | \myEndLine
+	c1 |
+	c1:7 |
+	f1 |
+	c1:7 | \myEndLine
+	f1 |
+	d1:7 |
+	g1 |
+	d1:7 | \myEndLine
+	g1:7 |
+	c1 |
+	s1 |
+	d1:7 | \myEndLine
+	s1 |
+	f1 |
+	c2 a2:7 |
+	d2:7 g2:7 | \myEndLine
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4 e''4 |
+	d''4 c''4 g'4 e'4 |
+	d''4 c''4 r4 e''4 |
+	d''4 c''4 d''4 c''4 |
+	d''2 r4 c''4 |
+	a'4 g'4 a'4 g'4 |
+	a'4 b'4 c''4 e''4 |
+	b'2 a'2 |
+	d''2 r4 e''4 |
+	d''4 c''4 g'4 e'4 |
+	d''4 c''4 r4 e''4 |
+	d''4 c''4 d''4 c''4 |
+	d''2 r4 c''4 |
+	d''4 c''4 es''4 c''4 |
+	e''4 g''4 f''4 e''4 |
+	c''4 a'4 c''4 a'4 |
+	c''2 r4 c''4 |
+	bes'4 c''4 bes'4 c''4 |
+	a'4 c''4 r4 c''4 |
+	bes'4 c''4 bes'4 c''4 |
+	a'2 r4 d''4 |
+	c''4 d''4 c''4 d''4 |
+	b'4 d''4 fis''4 e''4 |
+	d''4 c''4 gis'4 a'4 |
+	d''2 r4 e''4 |
+	d''4 c''4 g'4 e'4 |
+	d''4 c''4 r4 e''4 |
+	d''4 c''4 d''4 c''4 |
+	d''2 r4 c''4 |
+	d''8 d''8 c''4 es''4 c''4 |
+	e''4 g''4 f''4 e''4 |
+	c''4 a'4 c''4 a'4 |
+	c''2 r2 |
+	\endBar
+}
+{% endif %}

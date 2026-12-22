@@ -1,0 +1,150 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Kiss Me Again"
+style = "Jazz"
+composer = "Victor Herbert"
+poet = "Henry Blossom"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "226c1914-14fa-5e57-b060-12f3dfc1ba85"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Victor Herbert, Henry Blossom - Kiss Me Again.mxl.
+	- source revision: http://wikifonia.org/node/15467/revisions/20588/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US); typos and missing hyphens fixed by hand.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check source measure 37: the MusicXML ties into a note that carries its own lyric syllable; the tie was dropped so the lyric stays aligned.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2. |
+	g2.:maj7 |
+	g2.:6 |
+	g2. | \myEndLine
+	s2. |
+	g2.:7 |
+	c2. |
+	e2.:7 | \myEndLine
+	a2.:m |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	d2.:7 |
+	d2.:aug |
+	g2. |
+	d2.:7 | \myEndLine
+	g2. |
+	g2.:maj7 |
+	g2.:6 |
+	g2. | \myEndLine
+	e2.:m7 |
+	g2.:7 |
+	c2. |
+	e2.:7 | \myEndLine
+	g2.:dim7 |
+	fis2.:7 |
+	g2. |
+	e2.:7 | \myEndLine
+	a2.:7 |
+	d2.:7 |
+	g2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	a2.:7 |
+	d2.:7 | \myEndLine
+	s2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \major
+
+	b4 c'4 d'4 |
+	fis'2. |
+	e'4 d'4 e'4 |
+	b2. |
+	d'4 e'4 g'4 |
+	b'2 a'8 b'8 |
+	e'2. ~ |
+	e'2. |
+	c'4 d'4 e'4 |
+	b'2. |
+	a'4 gis'4 a'4 |
+	e'2. |
+	fis'4 g'4 a'4 |
+	fis''2 e''8 fis''8 |
+	b'2. |
+	d''4 c''4 a'4 |
+	b4 c'4 d'4 |
+	fis'2. |
+	e'4 d'4 e'4 |
+	b2. |
+	d'4 e'4 g'4 |
+	b'2 a'8 b'8 |
+	e''2. ~ |
+	e''2. |
+	g''4 fis'4 g'4 |
+	fis''2. |
+	e''4 cis'4 d'4 |
+	c''2. |
+	b'4 e'2 |
+	b'4 fis'4 b'4 |
+	g'2. ~ |
+	g'2. |
+	b'4 b'4. b'8 |
+	b'2. |
+	cis''4 cis''2 |
+	d''4 d''4. d''8 |
+	g''2. |
+	g''2. |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Sweet sum -- mer breeze whis -- per -- ing trees Stars shin -- ing soft -- ly a -- bove
+	Ros -- es in bloom Waft -- ed per -- fume Sleep -- y birds dream -- ing of love _ _ _ Safe
+	in your arms far from a -- larms day -- light shall come but in vain Ten -- der -- ly
+	pressed close to your breast Kiss me Kiss me a -- gain Kiss me a -- gain Kiss me Kiss me a
+	-- gain.
+}
+{% endif %}

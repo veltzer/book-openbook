@@ -1,0 +1,127 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "8, 9 And 10"
+style = "Jazz"
+composer = "Jimmy McHugh"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a9ae2985-780d-500e-b1bc-e27eaf84717e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jimmy McHugh - 8, 9 and 10.mxl.
+	- source revision: http://wikifonia.org/node/19794/revisions/26120/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	s1 |
+	a1:7 |
+	s1 | \myEndLine
+	d1:7 |
+	s1 |
+	g4. c1*5/8:7 |
+	g1 | \myEndLine
+	g1 |
+	s1 |
+	a1:7 |
+	s1 | \myEndLine
+	d1:7 |
+	s1 |
+	g1 |
+	s1 | \myEndLine
+	c1 |
+	s1 |
+	c1:m |
+	s1 | \myEndLine
+	a1:7 |
+	s1 |
+	d1:7 |
+	s1 | \myEndLine
+	g1 |
+	s1 |
+	a1:7 |
+	s1 | \myEndLine
+	d1:7 |
+	s1 |
+	g2 c2:7 |
+	g1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r2 r8 d'8 e'4 |
+	d'4 e'4 r2 |
+	r2 g'8 g'4. |
+	g'4 g'4 e'4 r4 |
+	r4 r8 g'8 a'4 g'4 |
+	a'4 g'4 e'4 d'4 |
+	g'8. g'8. g'4 r4. |
+	g'2 g'2 |
+	r2 bes'4 g'4 |
+	bes'1 |
+	r2 bes'2 |
+	bes'4 g'4 a'2 |
+	r2 g'4 bes'4 |
+	g'4 bes'4 g'4 e'4 |
+	d'4 g'4. g'4. |
+	g'1 |
+	r2 g'8 b'4. |
+	g'4 gis'4 a'2 |
+	r2 b'2 |
+	b'4 g'4 a'2 |
+	r2 b'4 b'4 |
+	b'4 b'2 g'8 g'8 |
+	r2 b'4 b'4 |
+	g'4 a'2 r4 |
+	r2 r8 d'8 e'4 |
+	d'4 e'4 r2 |
+	r4 g'4 g'4. g'8 |
+	g'4 e'2. |
+	a'4 g'4 a'4 g'4 |
+	a'4 g'4 a'8 g'4. |
+	bes'2 g'4 g'4 |
+	g'1 |
+	\endBar
+}
+{% endif %}

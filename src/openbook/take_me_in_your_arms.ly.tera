@@ -1,0 +1,128 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Take Me In Your Arms"
+style = "Jazz"
+composer = "Fred Markush"
+poet = "Fritz Rotter, Mitchell Parrish"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f028355d-a2c7-5e53-a495-ae58a6e5a883"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Fred Markush, Fritz Rotter, Mitchell Parrish - Take Me In Your Arms.mxl.
+	- source revision: http://wikifonia.org/node/5868/revisions/8169/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a1:m |
+	s1 |
+	d1:m |
+	s1 | \myEndLine
+	e1:7 |
+	s1 |
+	a1:m |
+	d1:m | \myEndLine
+	e8:7 a2..:m |
+	s1 |
+	d1:m |
+	s1 | \myEndLine
+	e1:7 |
+	s1 |
+	a1:m |
+	s1 | \myEndLine
+	d2:m g2:7 |
+	s1 |
+	f2 c2 |
+	s1 | \myEndLine
+	d2:m e2:7 |
+	s1 |
+	d2:m a2:m |
+	f2:7 e2:7 | \myEndLine
+	a1:m |
+	s1 |
+	d1:m |
+	s1 | \myEndLine
+	d1:7 |
+	s1 |
+	a1:m |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	e''8 f''8 g''8 f''8 e''2 ~ |
+	e''4 a'4 b'4 c''4 |
+	e''4 e''4 e''8 es''4. |
+	d''1 |
+	b'8 c''8 d''8 c''8 b'2 ~ |
+	b'4 e'4 fis'4 gis'4 |
+	a'1 |
+	R1 |
+	e''8 f''8 g''8 f''8 e''2 ~ |
+	e''4 a'4 b'4 c''4 |
+	e''4 e''4 e''8 es''4. |
+	d''1 |
+	b'8 c''8 d''8 c''8 b'2 ~ |
+	b'4 e'4 fis'4 gis'4 |
+	a'1 ~ |
+	a'4 a''4 a''4 a''4 |
+	a''2 g''2 ~ |
+	g''4 d''4 cis''4 d''4 |
+	f''4 f''4 e''2 ~ |
+	e''4 e''4 dis''4 e''4 |
+	f''2 e''2 ~ |
+	e''4 b'4 bes'4 b'4 |
+	d''4 d''4 c''2 |
+	c''4 c''4 b'2 |
+	e''8 f''8 g''8 f''8 e''2 ~ |
+	e''4 a'4 b'4 c''4 |
+	e''4 e''4 e''8 es''4. |
+	d''1 |
+	b'8 c''8 d''8 c''8 b'2 ~ |
+	b'4 e''4 fis''4 gis''4 |
+	a''1 ~ |
+	a''2. r4 |
+	\endBar
+}
+{% endif %}

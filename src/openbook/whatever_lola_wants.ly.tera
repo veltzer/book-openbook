@@ -1,0 +1,161 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Whatever Lola Wants"
+style = "Jazz"
+composer = "Jerry Ross, Richard Adler"
+poet = "Richard Adler"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "cdbc5d02-dd8c-5df7-abc1-e8f8b8ada0a9"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jerry Ross, Richard Aldler - Whatever Lola Wants.mxl.
+	- source revision: http://wikifonia.org/node/6211/revisions/8613/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+	d1:m |
+	a2.:7.5+ d4:m7 |
+	e1:7 | \myEndLine
+	s1 |
+	e1:m7.5- |
+	bes1 |
+	a1:7 | \myEndLine
+	s1 |
+	d1:m |
+	a2.:7.5+ d4:m7 |
+	e1:7 | \myEndLine
+	s1 |
+	g1:m |
+	bes2 e4:m7.5- a4:7 |
+	d1:m | \myEndLine
+	s1 |
+	ees1 |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	ees1 |
+	s1 |
+	d1 | \myEndLine
+	a1:7 |
+	d1:m |
+	a2.:7.5+ d4:m7 |
+	e1:7 | \myEndLine
+	e1:7 |
+	e1:m7.5- |
+	bes1 |
+	a1:7 | \myEndLine
+	s1 |
+	d1:m |
+	bes1 |
+	d1:m | \myEndLine
+	aes2:7 a2:7 |
+	} \alternative {
+	{
+	d1:m |
+	a1:7 | \myEndLineVoltaNotLast
+	}
+	{
+	d2:m des2 | \myEndLineVoltaLast
+	}
+	}
+	d4:m d2.:m6 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\partial 4. a8 d'8 f'8 |
+	\repeat volta 2 {
+	a'4. bes'8 a'2 ~ |
+	a'2. r4 |
+	gis'4. a'8 gis'2 |
+	gis'2 r8 gis'8 a'8 gis'8 |
+	g'2. a'8 g'8 |
+	f'4 g'4 r4 f'4 |
+	e'2. r4 |
+	r2 r8 a8 d'8 f'8 |
+	a'4. bes'8 a'2 ~ |
+	a'2. r4 |
+	gis'4. a'8 gis'2 ~ |
+	gis'2 r4 gis'4 |
+	g'4. f'8 e'4 d'4 |
+	f'4. e'8 d'4 cis'4 |
+	d'1 ~ |
+	d'2 r8 d'8 d'8 d'8 |
+	es'4 r4 r2 |
+	r2 g'4 bes'4 |
+	a'2 d'2 ~ |
+	d'2. d'8 d'8 |
+	es'8 es'8 es'4 r2 |
+	r4 g'4 bes'4 es''4 |
+	d''1 |
+	a'8 r8 r4 r8 a8 d'8 f'8 |
+	a'4. bes'8 a'2 ~ |
+	a'2. r4 |
+	gis'4. a'8 gis'2 ~ |
+	gis'2 r8 gis'8 a'8 gis'8 |
+	g'2. a'8 g'8 |
+	f'4 g'4 r4 f'4 |
+	e'2. r4 |
+	r2 r8 e'8 f'8 e'8 |
+	d'4 d'4 d'4 d'4 |
+	d'2 ~ d'8 e'8 f'8 e'8 |
+	d'4 d'4 d'4 d'4 |
+	es'2 cis'2 |
+	} \alternative {
+	{
+	d'1 ~ |
+	d'4 r4 r8 a8 d'8 f'8 |
+	}
+	{
+	d'1 ~ |
+	}
+	}
+	d'1 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,155 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "My Mother's Eyes"
+style = "Jazz"
+composer = "Abel Baer"
+poet = "L. Wolfe Gilbert"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b794b1d0-6ee4-522b-9dc0-d23ad8dbe001"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Abel Baer, Wolfe Gilbert - My Mother's Eyes.mxl.
+	- source revision: http://wikifonia.org/node/9118/revisions/22059/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 7, 15, 16, 20, 24; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c2 c2:maj7 |
+	c1:7 |
+	f1 |
+	f2:m f2:m6 | \myEndLine
+	c2 a2:m7 |
+	d2:7 d4:m7 g4:7 |
+	c2 a2:m7 |
+	d2:m7 g2:7 | \myEndLine
+	c2 c2:maj7 |
+	c1:7 |
+	f1 |
+	f2:m f2:m6 | \myEndLine
+	c1 |
+	d2:7 d4:m7 g4:7 |
+	c2 f2 |
+	c4 aes4:7 d4:m7 e4:7 | \myEndLine
+	a1:m |
+	a2:dim b4:7.9- b4:7 |
+	e1:7 |
+	e2:m7 a2:7 | \myEndLine
+	d1:7 |
+	a2:m7 d2:7 |
+	g2:7 cis2:dim |
+	d2:m7 g2:7 | \myEndLine
+	c2 c2:maj7 |
+	c1:7 |
+	f1 |
+	f2:m f2:m6 | \myEndLine
+	c2 a2:m7 |
+	d2:7 d4:m7 g4:7 |
+	} \alternative {
+	{
+	c1 | \myEndLineVoltaNotLast
+	}
+	{
+	c1 | \myEndLineVoltaLast
+	}
+	}
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+	r4 c''4 b'4 e'4 |
+	g'8 a'4 g'8 ~ g'2 |
+	r4 a'4 f'4 c'4 |
+	f'8 g'4 f'8 ~ f'2 |
+	r4 g'4 e'4 c'4 |
+	d'2 c'4 d'4 |
+	e'1 ~ |
+	e'2 r2 |
+	r4 c''4 b'4 e'4 |
+	g'8 a'4 g'8 ~ g'2 |
+	r4 a'4 f'4 c'4 |
+	f'8 g'4 f'8 ~ f'2 |
+	r4 g'4 e'4 c'4 |
+	d'2 c'4 d'4 |
+	c'1 ~ |
+	c'2 r2 |
+	r4 c''4 c''4 e'4 |
+	dis'4 c''4 c''4 b'4 |
+	r4 c''4 b'4 gis'4 |
+	e'1 |
+	r4 b'4 b'4 a'4 |
+	d'4 b'4 b'4 a'4 |
+	r4 a'4 a'4 e'4 |
+	g'1 |
+	r4 c''4 b'4 e'4 |
+	g'8 a'4 g'8 ~ g'2 |
+	r4 a'4 f'4 c'4 |
+	f'8 g'4 f'8 ~ f'2 |
+	r4 g'4 a'4 c''4 |
+	d''2 c''4 d''4 |
+	} \alternative {
+	{
+	c''1 |
+	}
+	{
+	c''1 ~ |
+	}
+	}
+	c''2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	One bright and guid -- ing light, __ that taught me wrong from right, __ I found in my
+	moth -- er's eyes. __ Those ba -- by tales she told, __ that road all paved with gold, __
+	I found in my moth -- er's eyes. __ Just like a "wand'" -- ring spar -- row one lone -- ly
+	soul, I walked the straight and nar -- row to reach my goal. God's gift sent from a --
+	bove, __ a real un -- self -- ish love, __ I found in my moth -- er's eyes. eyes. __
+}
+{% endif %}

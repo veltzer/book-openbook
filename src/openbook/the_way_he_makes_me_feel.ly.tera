@@ -1,0 +1,157 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Way He Makes Me Feel"
+style = "Jazz"
+composer = "Michel Legrand"
+poet = "Marilyn Bergman, Alan Bergman"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "ac602e3e-0e9d-59aa-b082-791c531a62ef"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Michel Legrand, Alan and Marilyn Bergman - The Way He Makes Me Feel.mxl.
+	- source revision: http://wikifonia.org/node/15381/revisions/20493/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1:m |
+	d1:m/cis |
+	d1:m/c |
+	b1:m7.5- | \myEndLine
+	bes1:maj7 |
+	g1:m7 |
+	ees1:maj7 |
+	a2:7sus4 a2:7 | \myEndLine
+	d1:m |
+	d1:m/cis |
+	f1/c |
+	b1:m7.5- | \myEndLine
+	a1:m/e |
+	b1:m7/e |
+	a1 |
+	s1 | \myEndLine
+	\repeat volta 2 {
+	d1:6/a |
+	d1:m7.5-/a |
+	a1:sus4 |
+	s1 | \myEndLine
+	s1 |
+	cis2:7sus4 cis2:7 |
+	fis2:m9 f2:9.5+ |
+	fis2:m/e f2:aug7/ees | \myEndLine
+	d1:m |
+	d1:m/cis |
+	d1:m7/c |
+	b1:m7.5- | \myEndLine
+	bes1:maj7 |
+	g1:9 |
+	bes2:maj7 a2:7sus4 |
+	} \alternative {
+	{
+	d1:m | \myEndLine
+	d1:m9/cis | \myEndLineVoltaNotLast
+	}
+	{
+	d1:m | \myEndLine
+	d1:m9/cis |
+	bes1:maj7 | \myEndLineVoltaLast
+	}
+	}
+	f2/a a2:7 |
+	d1:m | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	a4 d'4 e'4 f'4 |
+	g'4. a'8 g'8 f'4. |
+	a4 d'4 e'4 f'4 |
+	g'4. a'8 f'2 |
+	d'4 f'4 a'4 d''4 |
+	c''4 bes'4 a'4 g'8 f'8 |
+	bes2 g'2 |
+	a2 e'2 |
+	a4 d'4 e'4 f'4 |
+	g'4. a'8 g'8 f'4. |
+	c'4 f'4 g'4 a'4 |
+	b'4. c''8 b'8 a'4. |
+	e'4 a'4 b'4 c''4 |
+	d''4. e''8 d''4 a'4 |
+	cis''1 ~ |
+	cis''2. e''4 |
+	\repeat volta 2 {
+	e''8 d''8 cis''8 b'8 d''8 cis''8 b'8 a'8 |
+	cis''8 b'8 a'8 gis'8 b'4 r8 b'8 |
+	d''8 cis''8 b'8 a'8 cis''8 b'8 a'8 gis'8 |
+	b'8 a'8 gis'8 fis'8 a'2 |
+	cis''8 b'8 a'8 gis'8 b'8 a'8 gis'8 fis'8 |
+	a'8 gis'8 fis'8 eis'8 gis'4 cis'4 |
+	a'1 ~ |
+	a'1 |
+	a4 d'4 e'4 f'4 |
+	g'4. a'8 g'8 f'4. |
+	a4 d'4 e'4 f'4 |
+	g'4. a'8 f'2 |
+	d'4 f'4 a'4 d''4 |
+	e''4. f''8 d''4 a'8 f'8 |
+	d'4 f'4 g'4 g'4 |
+	} \alternative {
+	{
+	d'1 ~ |
+	d'2. e''4 |
+	}
+	{
+	d'1 ~ |
+	d'2. d'4 |
+	d'4 e'4 f'4 g'4 |
+	}
+	}
+	a'2 a'2 |
+	d''1 ~ |
+	d''1 |
+	\endBar
+}
+{% endif %}

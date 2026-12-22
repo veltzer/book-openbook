@@ -1,0 +1,157 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Wonder What's Become Of Sally"
+style = "Jazz"
+composer = "Milton Ager"
+poet = "Jack Yellen"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e77418a8-c42a-5bd7-a18a-d16154c3fc9c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Milton Ager, Jack Yellen - I Wonder What's Become Of Sally.mxl.
+	- source revision: http://wikifonia.org/node/18135/revisions/24025/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	\repeat volta 2 {
+	g2. |
+	d2.:maj7 |
+	s4 a2:7 | \myEndLine
+	s2. |
+	d2.:7 |
+	s2. |
+	g2. | \myEndLine
+	s2. |
+	s2. |
+	b2:m g4:m/ees |
+	d2./a | \myEndLine
+	b2.:7 |
+	e2.:m |
+	a2.:7 |
+	d2.:7 | \myEndLine
+	s2. |
+	g2.:7 |
+	s2. |
+	c2. | \myEndLine
+	s2. |
+	e2. |
+	e2.:7 |
+	a2.:7 | \myEndLine
+	d2.:7 |
+	g2. |
+	d2.:maj7 |
+	e2.:7 | \myEndLine
+	s2. |
+	a2.:m7 |
+	d2.:7 |
+	} \alternative {
+	{
+	g2. | \myEndLine
+	s4 d2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	g2. | \myEndLine
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \major
+
+	r2 d'4 |
+	\repeat volta 2 {
+	d''4. cis''8 c''8 b'8 |
+	a'2 g'4 |
+	fis'2. |
+	e'2 g'4 |
+	fis'2. |
+	e'2 c''4 |
+	b'2. ~ |
+	b'2 d'4 |
+	d''4. cis''8 c''8 b'8 |
+	a'2 g'4 |
+	fis'2. |
+	b'2. |
+	g'4. fis'8 g'8 a'8 |
+	b'2. |
+	a'4. gis'8 a'8 b'8 |
+	c''2 cis''4 |
+	d''8 e''8 d''4. e''8 |
+	d''2 g'4 |
+	c''8. d''16 c''4. d''8 |
+	c''2 e'4 |
+	b'8. c''16 b'4. c''8 |
+	b'2 e'4 |
+	a'8. b'16 a'4. b'8 |
+	a'2 d'4 |
+	d''4. cis''8 c''8 b'8 |
+	a'2 g'4 |
+	fis'2. |
+	e'2 e'4 |
+	c''2. |
+	d''2 b'4 |
+	} \alternative {
+	{
+	g'2. ~ |
+	g'4 r4 d'4 |
+	}
+	{
+	g'2. ~ |
+	g'2 r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I won -- der what's be -- come of Sal -- ly, That old gal of mine? __ The sun -- shine's
+	miss -- ing from our al -- ley, Ev -- er since the day Sal -- ly went a -- way. No mat --
+	ter what she is, Where -- ev -- er she may be, If no one wants her now Please send her
+	home to me. I'll al -- ways wel -- come back my Sal -- ly, That old gal of mine. __ I'll
+	mine. __
+}
+{% endif %}

@@ -1,0 +1,138 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Garden In The Rain"
+style = "Jazz"
+composer = "Carroll Gibbons"
+poet = "James Dyrenforth"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a759a3ec-5859-5f1c-bba5-bbd7081d5d62"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Carroll Gibbons, James Dyrenforth - A Garden In The Rain.mxl.
+	- source revision: http://wikifonia.org/node/4714/revisions/21293/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US); typos and missing hyphens fixed by hand.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c2 a2:m |
+	e2:m c2:7 |
+	f1 |
+	g2:m a2:7 | \myEndLine
+	f1:m |
+	c2 g2:7 |
+	c1 |
+	} \alternative {
+	{
+	g1:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c1 | \myEndLineVoltaLast
+	}
+	}
+	a2:m b2:7 |
+	e2:m b2:7 |
+	e2:m b2:7 |
+	e1:m | \myEndLine
+	s1 |
+	e2 b2:7 |
+	e2 b2:7 |
+	e2 b2:7 | \myEndLine
+	g1:7 |
+	s4 c4 a2:m |
+	e2:m c2:7 |
+	f1 | \myEndLine
+	g2:m a2:7 |
+	f1:m |
+	c2 g2:7 |
+	c1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	r4 c''4 c''4 c''4 |
+	b'8 a'8 g'8 a'8 g'2 |
+	r4 a'4 a'4 a'4 |
+	g'8 f'8 e'8 f'8 e'2 |
+	r4 d'4 e'4 f'4 |
+	g'8 a'8 c''4 c'4 d'4 |
+	e'1 ~ |
+	} \alternative {
+	{
+	e'2 r2 |
+	}
+	{
+	c'1 ~ |
+	}
+	}
+	c'2 r2 |
+	b4 cis'4 e'4 dis'4 |
+	fis'4 e'4 g'4 fis'4 |
+	b'2 b'2 |
+	b'1 |
+	b4 cis'4 e'4 dis'4 |
+	fis'4 e'4 a'4 gis'4 |
+	b'2 b'2 |
+	b'1 |
+	r4 c''4 c''4 c''4 |
+	b'8 a'8 g'8 a'8 g'2 |
+	r4 a'4 a'4 a'4 |
+	g'8 f'8 e'8 f'8 e'2 |
+	r4 d'4 e'4 f'4 |
+	g'8 a'8 c''4 c'4 d'4 |
+	c'1 ~ |
+	c'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	'Twas just A Gar -- den In The Rain Close to a lit -- tle leaf -- y lane, A touch of col
+	-- or "'neath" skies of gray. __ say. __ Sure -- ly here was charm be -- yond com -- pare
+	to view. May -- be it was just that I was there with you. 'Twas just a Gar -- den In The
+	Rain, But then the sun came out a -- gain And sent us hap -- pi -- ly on our way __
+}
+{% endif %}

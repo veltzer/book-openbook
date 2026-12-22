@@ -1,0 +1,138 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Oh, Johnny! Oh, Johnny! Oh!"
+style = "Jazz"
+composer = "Abe Olman"
+poet = "Ed Rose"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1076cc2c-fc82-51a1-b7b9-6c106e32aa5d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Abe Olman, Ed. Rose - Oh, Johnny! Oh, Johnny! Oh!.mxl.
+	- source revision: http://wikifonia.org/node/17605/revisions/23350/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	s1 |
+	g1:7 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	c1 |
+	s2 c4:dim g4:7 | \myEndLine
+	c1 |
+	c1:dim |
+	g1:7 |
+	s1 | \myEndLine
+	s1 |
+	g1:aug7 |
+	c2:6 c2:dim |
+	g2:7 c4:dim g4:7 | \myEndLine
+	c1 |
+	s1 |
+	g1:7 |
+	s1 | \myEndLine
+	f1 |
+	s2 f4:m f4 |
+	e1:7 |
+	s2 f4/g g4:7 | \myEndLine
+	c1 |
+	s2. c4:m |
+	d1:7 |
+	s2. d4:aug7 | \myEndLine
+	g1:7 |
+	s1 |
+	c2 f2:7 |
+	c1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	g'2 f'4 e'4 |
+	g'2 f'4 e'4 |
+	f'4 e'4 f'4 d'4 ~ |
+	d'2. r4 |
+	a'2 g'4 f'4 |
+	a'2 g'4 fis'4 |
+	g'4 fis'4 g'4 e'4 ~ |
+	e'4 g'4 a'4 b'4 |
+	c''2 c''2 |
+	c''2. a'4 |
+	f'1 ~ |
+	f'4 g'4 a'4 ais'4 |
+	b'2 b'2 |
+	b'2 g'2 |
+	r4 a'4 a'4 b'4 |
+	a'4 g'4 fis'4 f'4 |
+	g'2 f'4 e'4 |
+	g'2 f'4 e'4 |
+	f'4 e'4 f'4 d'4 ~ |
+	d'2. g'4 |
+	a'2 a'2 ~ |
+	a'2 gis'4 a'4 |
+	b'1 ~ |
+	b'2 a'4 b'4 |
+	c''4 b'4 c''4 g'4 ~ |
+	g'2 b'4 c''4 |
+	d''4 cis''4 d''4 a'4 ~ |
+	a'2 a'4 ais'4 |
+	b'2 a'4 g'4 |
+	b'2 a'4 g'4 |
+	c''1 ~ |
+	c''2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Oh, John -- ny! Oh, John -- ny! how you can love! Oh! John -- ny! Oh, John -- ny! Heav --
+	ens a -- bove! You make my sad heart jump with joy, And when you're near I just can't sit
+	still a min -- ute, I'm so, Oh, John -- ny! Oh, John -- ny! Please tell me, dear, What
+	makes me love you so? You're not hand -- some, it's true, But when I look at you, I just,
+	Oh, John -- ny! Oh, John -- ny! Oh!
+}
+{% endif %}

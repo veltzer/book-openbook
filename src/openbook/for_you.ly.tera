@@ -1,0 +1,143 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "For You"
+style = "Jazz"
+composer = "Joe Burke"
+poet = "Al Dubin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2782ed44-a91b-5a0d-94f5-8f97e6bed472"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Joe Burke, Al Dubin - For You.mxl.
+	- source revision: http://wikifonia.org/node/5718/revisions/7808/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US); typos and missing hyphens fixed by hand.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check source measure 3: the MusicXML ties into a note that carries its own lyric syllable; the tie was dropped so the lyric stays aligned.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	d1:m7 |
+	g1:7 |
+	d1:m7 |
+	g1:7 | \myEndLine
+	c1 |
+	d2.:m7 g4:7 |
+	c1 |
+	c1:maj7 | \myEndLine
+	d1:m7 |
+	g1:7 |
+	d1:m7 |
+	g1:7 | \myEndLine
+	c1 |
+	b1:7 |
+	e1:m |
+	a1:m | \myEndLine
+	e1:m |
+	s1 |
+	b1:7 |
+	s1 | \myEndLine
+	e1:m |
+	g1:7 |
+	c1 |
+	s1 | \myEndLine
+	d1:m7 |
+	g1:7 |
+	d1:m7 |
+	g1:7 | \myEndLine
+	c1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r4 g'4 g''2 |
+	r4 g'4 g''2 |
+	g'2 g'8 a'8 c''8 a'8 |
+	g'2 ~ g'8 c'8 d'8 e'8 |
+	g'1 ~ |
+	g'2. a'4 |
+	d''1 ~ |
+	d''2 a'2 |
+	c''1 ~ |
+	c''2. e'4 |
+	g'2 ~ g'8 a'8 c''8 a'8 |
+	g'2 ~ g'8 c'8 d'8 e'8 |
+	g'1 ~ |
+	g'2. a'4 |
+	d''1 ~ |
+	d''2 a'2 |
+	c''1 ~ |
+	c''2. r4 |
+	b'4 b'2 b'4 |
+	e''4 d''2 c''4 |
+	c''4 b'2 ais'4 |
+	b'1 |
+	b'4 a'2 a'4 |
+	a'4 g'2 fis'4 |
+	g'2 a'4 bes'4 |
+	b'2 a'4 as'4 |
+	g'2 ~ g'8 a'8 c''8 a'8 |
+	g'2 ~ g'8 c'8 d'8 e'8 |
+	g'1 ~ |
+	g'2. a'4 |
+	d''1 ~ |
+	d''2 e''2 |
+	c''1 ~ |
+	c''4 g'4 g''4 g''4 |
+	c'''2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	_ _ _ _ I will gath -- er stars _ out of the blue for you for you I'll make a string of
+	pearls out of the dew for you for you O -- ver the high -- way and -- o -- ver the street
+	car -- pets of clo -- ver I'll lay at your feet oh there's noth -- ing in this world I
+	would -- n't do for you for you
+}
+{% endif %}

@@ -1,0 +1,116 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Interlude"
+style = "Jazz"
+composer = "Pete Rugulo"
+poet = "Bob Russell"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "9b7beeab-249c-5163-b368-b9beabe02512"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Pete Rugulo, Bob Russell - Interlude.mxl.
+	- source revision: http://wikifonia.org/node/11199/revisions/15122/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s8 g2..:maj7 |
+	g1:m7 |
+	s8 g2..:maj7 |
+	aes1:9 | \myEndLine
+	s8 g2..:maj7 |
+	a1:m7 |
+	aes1:7.5- |
+	g1:maj7 | \myEndLine
+	}
+	a1:m7 |
+	c1:m7 |
+	f1:7.9- |
+	bes1:maj7 | \myEndLine
+	bes1:m7 |
+	cis1:m7 |
+	a1:m7 |
+	a2:m7 aes2:9 | \myEndLine
+	g1:maj7 |
+	g1:m7 |
+	g1:maj7 |
+	aes1:9 | \myEndLine
+	g1:maj7 |
+	a1:m7 |
+	s1 |
+	g1:maj7 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	r8 fis'8 ais8 b8 a'4. g'8 |
+	f'1 |
+	r8 fis'8 ais8 b8 a'4. g'8 |
+	f'1 |
+	r8 fis'8 ais8 b8 a'4. g'8 |
+	b'2 r8 a'8 gis'8 a'8 |
+	c''2 ~ \times 2/3 { c''4 b'4 b'4 } |
+	b'2. r4 |
+	}
+	r8 b'8 dis'8 e'8 d''4. c''8 |
+	es'1 |
+	r8 d''8 cis''8 d''8 c''4. a'8 |
+	a'1 |
+	r8 c''8 e'8 f'8 es''4 des''8 e'8 ~ |
+	e'2. cis'4 |
+	e'2 ~ \once \omit TupletBracket \times 2/3 { e'8 b'8 dis'8 } \once \omit TupletBracket \times 2/3 { e'8 g'8 a'8 } |
+	b'2 c''2 |
+	r8 fis'8 ais8 b8 a'4. g'8 |
+	f'1 |
+	r8 fis'8 ais8 b8 a'4. g'8 |
+	f'1 |
+	r8 fis'8 ais8 b8 a'4. g'8 |
+	b'2 r8 a'8 gis'8 a'8 |
+	c''2 ~ \times 2/3 { c''4 b'4 b'4 } |
+	b'2. r4 |
+	\endBar
+}
+{% endif %}

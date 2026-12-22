@@ -1,0 +1,147 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "When The Swallows Come Back To Capistrano"
+style = "Jazz"
+composer = "Leon Rene"
+poet = "Leon Rene"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c82c019f-2559-54ee-9d63-6709c2a3b1dc"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Leon Rene, Leon Rene  - When The Swallows Come Back To Capistrano .mxl.
+	- source revision: http://wikifonia.org/node/19759/revisions/26071/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check the first ending at source measure 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	ges1 |
+	ges1:7 |
+	ces1 | \myEndLine
+	ces1:m |
+	ges1 |
+	s2 ees2:7 |
+	aes1 | \myEndLine
+	des1:7 |
+	ges1 |
+	ges1:7 |
+	ces1 | \myEndLine
+	ces1:m |
+	ges1 |
+	aes2:7 des2:7 |
+	ges2 ces2 | \myEndLine
+	ges1 |
+	ces1 |
+	ges1 |
+	des1:7 | \myEndLine
+	ges1 |
+	bes1:7 |
+	ees1:m |
+	aes1:7 | \myEndLine
+	des1:7 |
+	ges1 |
+	ges1:7 |
+	ces1 | \myEndLine
+	ces1:m |
+	ges1 |
+	aes2:7 des2:7 |
+	} \alternative {
+	{
+	ges2 g2:dim | \myEndLine
+	aes2:m des2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	ges1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key ges \major
+
+	\partial 4 bes'8 ces''8 |
+	\repeat volta 2 {
+	des''4 bes'2 ges'4 |
+	e''2 ~ e''8 e''8 es''8 des''8 |
+	des''4 ces''2. |
+	r2 r4 des''8 ces''8 |
+	bes'2 ~ bes'8 des'8 ges'8 bes'8 |
+	des''2 ~ des''8 c''8 des''8 es''8 |
+	as'1 |
+	r2 r4 bes'8 ces''8 |
+	des''4 bes'2 ges'4 |
+	e''2 ~ e''8 e''8 es''8 des''8 |
+	des''4 ces''2. |
+	r2 r4 des''8 ces''8 |
+	bes'2 ~ bes'8 des'8 ges'8 bes'8 |
+	as'2 ~ as'8 des'8 f'8 as'8 |
+	ges'1 |
+	r2 r4 ces''8 des''8 |
+	es''8 ces''8 ges'2 es''4 |
+	des''1 |
+	r8 bes'8 ces''8 bes'8 ces''8 ces''8 des''4 |
+	bes'1 |
+	r8 ges'8 as'8 g'8 as'4 bes'4 |
+	ges'2. as'4 |
+	bes'4 bes'8 bes'8 bes'4 ges'4 |
+	as'2. bes'8 ces''8 |
+	des''4 bes'2 ges'4 |
+	e''2 ~ e''8 e''8 es''8 des''8 |
+	des''4 ces''2. |
+	r2 r4 des''8 ces''8 |
+	bes'2 ~ bes'8 des'8 ges'8 bes'8 |
+	as'2 ~ as'8 des'8 f'8 as'8 |
+	} \alternative {
+	{
+	ges'1 |
+	r2 r4 bes'8 ces''8 |
+	}
+	{
+	ges'1 |
+	}
+	}
+	\endBar
+}
+{% endif %}

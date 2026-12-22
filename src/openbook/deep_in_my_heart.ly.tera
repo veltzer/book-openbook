@@ -1,0 +1,135 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Deep In My Heart"
+style = "Jazz"
+composer = "Sigmund Romberg"
+poet = "Dorothy Donnelly"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "4ad077e7-88a8-5134-ab9d-151b53c87199"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Sigmund Romberg, Dorothy Donnelly - Deep In My Heart.mxl.
+	- source revision: http://wikifonia.org/node/17774/revisions/23604/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US); typos and missing hyphens fixed by hand.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f2. |
+	a2.:7/e |
+	d2.:m |
+	g2.:7 | \myEndLine
+	f2. |
+	g2:m7 c4:aug |
+	f2. |
+	s2. | \myEndLine
+	a2.:m |
+	a2.:m7/g |
+	d2.:7/ges |
+	s2. | \myEndLine
+	c4 d2:m7 |
+	g2:9 c4:7 |
+	g2.:m7 |
+	c2.:7 | \myEndLine
+	d2.:m |
+	bes2. |
+	f2./a |
+	d2.:7 | \myEndLine
+	g2.:m |
+	s4 d4:7 g4:m |
+	g2.:9 |
+	c2.:aug | \myEndLine
+	f2. |
+	a2.:7/e |
+	d2.:m |
+	g2.:9 | \myEndLine
+	f4 a4:m/e g4:9/d |
+	c2.:7 |
+	f2. |
+	s2. | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key f \major
+
+	a'2. |
+	a'2 a'4 |
+	d''2. |
+	d'2. |
+	f'4 g'4 a'4 |
+	c''2 c''4 |
+	c''2. ~ |
+	c''2. |
+	c''2. |
+	c''2 c''4 |
+	e''2. |
+	fis'2. |
+	g'4 a'4 c''4 |
+	d''4 f''4. e''8 |
+	g''2. ~ |
+	g''2. |
+	f''2. |
+	e''2 d''4 |
+	f''2. |
+	c''2. |
+	d''4 d''4 d''4 |
+	d''4 c''4 bes'4 |
+	a'2. |
+	gis'2. |
+	a'2. |
+	a'2 a'4 |
+	d''2. |
+	a''2. |
+	f''4 g''4 a''4 |
+	c'''2 a''4 |
+	f''2. ~ |
+	f''4 r4 r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Deep in my heart, dear. I have a dream of you. Fash -- ioned of star -- light, Per -- fume
+	of ros -- es and dew -- Our paths may sev -- er, But I'll re -- mem -- ber for ev -- er,
+	Deep In My Heart, dear, Al -- ways I dream of you.
+}
+{% endif %}

@@ -1,0 +1,155 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Coffee Song"
+style = "Jazz"
+composer = "Bob Hilliard, Dick Miles"
+poet = "Bob Hilliard, Dick Miles"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "4725a229-c1af-5866-8c17-2b40f1e0a652"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/B.Hilliard, D. Miles - The coffee song.mxl.
+	- source revision: http://wikifonia.org/node/8638/revisions/11932/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 g4:7 |
+	\repeat volta 2 {
+	c1 |
+	s2 cis2:dim |
+	d1:m | \myEndLine
+	f2:m g2:7 |
+	c1 |
+	s1 |
+	d1:13 | \myEndLine
+	cis1:dim |
+	c1 |
+	d2:m9 g2:13 |
+	c1:6 | \myEndLine
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s2 cis2:dim | \myEndLineVoltaLast
+	}
+	}
+	d1:m7 |
+	g1:7 |
+	c1 | \myEndLine
+	s2 cis2:dim |
+	d1:m7 |
+	g1:7 |
+	c1 | \myEndLine
+	a1:7 |
+	d1:m |
+	s1 |
+	d1:13 | \myEndLine
+	g1:7 |
+	c1 |
+	s2 cis2:dim |
+	d1:m | \myEndLine
+	f2:m g2:7 |
+	c1 |
+	s1 |
+	d1:13 | \myEndLine
+	f1:m |
+	c2 a2:m7 |
+	d2:9 des2 |
+	c1:6 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key c \major
+
+	\partial 4 g'4 |
+	\repeat volta 2 {
+	c''4 b'4 c''4 b'4 |
+	a'4 g'4 a'4 g'4 |
+	f'4 e'4 f'4 e'4 |
+	d'4 e'4 f'4 g'4 |
+	c'4 d'4 e'4 f'4 |
+	g'4 a'4 b'4 c''4 |
+	b'1 ~ |
+	b'4 a'4 b'4 c''4 |
+	c''4 c'4 d'4 c'4 |
+	e'4 c'4 e'4 e'4 |
+	e'1 ~ |
+	} \alternative {
+	{
+	e'2. g'4 |
+	}
+	{
+	c'2 g'2 |
+	}
+	}
+	d'1 ~ |
+	d'2 c'4 d'4 |
+	e'8 e'8 e'2. ~ |
+	e'2 g'2 |
+	d'1 ~ |
+	d'2 c'4 d'4 |
+	e'8 e'8 e'2. ~ |
+	e'2 f'4 e'4 |
+	d'4 e'4 f'4 g'4 |
+	a'4 b'4 c''4 cis''4 |
+	d''2 b'2 |
+	g'2. g'4 |
+	c''4 b'4 c''4 b'4 |
+	a'4 g'4 a'4 g'4 |
+	f'4 e'4 f'4 e'4 |
+	d'4 e'4 f'4 g'4 |
+	c'4 d'4 e'4 f'4 |
+	g'4 a'4 b'4 c''4 |
+	d''1 ~ |
+	d''4 c''4 d''4 c''4 |
+	e''4 c''4 d''4 c''4 |
+	e''4 c''4 c''4 c''4 |
+	c''1 ~ |
+	c''4 r4 r2 |
+	\endBar
+}
+{% endif %}

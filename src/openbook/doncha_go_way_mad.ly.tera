@@ -1,0 +1,145 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Don'cha Go 'Way Mad"
+style = "Jazz"
+composer = "Jimmy Mundy, Illinois Jacquet"
+poet = "Al Stillman"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "087a7ac7-8447-5d41-bb6b-e37ef55ee8c7"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jimmy Munday, Illinois Jacquet, Al Stillman - Don'cha Go 'Way Mad.mxl.
+	- source revision: http://wikifonia.org/node/18702/revisions/24741/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	aes1 |
+	bes1:m7 |
+	c1:m |
+	des2.:maj7 c4 | \myEndLine
+	b1:6 |
+	bes2.:7 aes4:maj7 |
+	s1 |
+	bes2:7 aes2 | \myEndLine
+	s1 |
+	bes1:m7 |
+	c1:m |
+	des2:maj7 c4 b4:6 | \myEndLine
+	s1 |
+	bes1:7 |
+	aes1:maj7 |
+	bes4.:7 aes1*5/8 | \myEndLine
+	g2:m7 c2:7 |
+	f1:m |
+	g2:m7 c2:7 |
+	f1:m | \myEndLine
+	f4.:m7 bes1*5/8:7 |
+	ees2 e2:dim |
+	f2:m7 bes2:7 |
+	ees1:7 | \myEndLine
+	aes1 |
+	bes1:m7 |
+	c1:m |
+	des2:maj7 c4 b4:6 | \myEndLine
+	s1 |
+	bes1:7 |
+	aes1:maj7 |
+	} \alternative {
+	{
+	b8:6 bes4.:7 aes2 | \myEndLineVoltaNotLast
+	}
+	{
+	b8:6 bes4.:7 aes2 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key as \major
+
+	\repeat volta 2 {
+	r8 b8 c'8 es'8 g'4 es'8 c'8 |
+	as'4 f'8 bes8 ~ bes2 |
+	r4 \once \omit TupletBracket \times 2/3 { c'8 es'8 g'8 } bes'8 g'8 es'8 c'8 |
+	c''8 as'8 bes'8 c''8 ~ c''4 r4 |
+	r8 as'4 es'8 as'8 ces''8 as'8 es'8 |
+	as'8 d'4 as'8 ~ as'2 |
+	r8 as'4 des'8 as'8 ces''8 as'8 des'8 |
+	as'8 as'4 as'8 ~ as'4 r4 |
+	r8 b8 c'8 es'8 g'4 es'8 c'8 |
+	as'4 f'8 bes8 ~ bes2 |
+	r4 \once \omit TupletBracket \times 2/3 { c'8 es'8 g'8 } bes'8 g'8 es'8 c'8 |
+	c''8 as'8 bes'8 c''8 ~ c''4 r4 |
+	r8 as'4 es'8 as'8 ces''8 as'8 es'8 |
+	as'8 d'4 as'8 ~ as'2 |
+	r8 as'4 des'8 as'8 ces''8 as'8 des'8 |
+	as'8 as'4 as'8 ~ as'4 r4 |
+	c''8 c''4 g'8 c''4. bes'8 |
+	as'8 f'4. ~ f'2 |
+	c''8 c''8 g'8 c''8 ~ c''4 bes'8 as'8 ~ |
+	as'1 |
+	bes'8 bes'8 as'8 bes'8 ~ bes'4. as'8 |
+	g'8 bes'4. ~ bes'4. bes'8 |
+	as'8 bes'8 as'8 bes'8 g'8 bes'8 c''8 es''8 ~ |
+	es''1 |
+	r8 b8 c'8 es'8 g'4 es'8 c'8 |
+	as'4 f'8 bes8 ~ bes2 |
+	r4 \once \omit TupletBracket \times 2/3 { c'8 es'8 g'8 } bes'8 g'8 es'8 c'8 |
+	c''8 as'8 bes'8 c''8 ~ c''4 r4 |
+	r8 as'4 es'8 as'8 ces''8 as'8 es'8 |
+	as'8 d'4 as'8 ~ as'2 |
+	r8 as'4 des'8 as'8 ces''8 as'8 des'8 |
+	} \alternative {
+	{
+	as'8 as'4 as'8 ~ as'4 r4 |
+	}
+	{
+	as'8 as'4 as'8 ~ as'4 r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,105 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "One Alone"
+style = "Jazz"
+composer = "Sigmund Romberg"
+poet = "Otto Harbach, Oscar Hammerstein II"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "11f65433-0773-5d82-b2c3-a4844e9a47bd"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Sigmund Romberg, Otto Harbach and Oscar Hammerstein II - One alone.mxl.
+	- source revision: http://wikifonia.org/node/10895/revisions/14708/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US); typos and missing hyphens fixed by hand.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	b1:7 |
+	e1:7 |
+	a1:7 | \myEndLine
+	d1:7 |
+	s1 |
+	a2:m7 d2:7 |
+	g2:dim g2 | \myEndLine
+	g1 |
+	b1:7 |
+	e1:7 |
+	a1:m | \myEndLine
+	c1:m |
+	g1/d |
+	a2:7 d2:7 |
+	g1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	b8. d'16 b'4 ~ b'4. b'8 |
+	b'8. fis'16 b'2. |
+	b'8. e'16 b'4 ~ b'8. b'16 \once \omit TupletBracket \times 2/3 { b'8 c''8 as'8 } |
+	b'2 a'2 |
+	b8. c'16 a'4 ~ a'4. a'8 |
+	g'8. fis'16 a'4 ~ a'4. fis'8 |
+	e'8 d'8 \once \omit TupletBracket \times 2/3 { f'8 fis'8 a'8 } d''4. a'8 |
+	bes'2 b'2 |
+	b8. d'16 b'4 ~ b'4. b'8 |
+	b'8. fis'16 b'2. |
+	b'8 e'8 f'16 e'16 as'16 b'16 e''4. b'8 |
+	d''2 c''2 |
+	g'8. es'16 g'4. a'8 g'8 a'8 |
+	b'8 d''8 d''4. d'8 e'8 g'8 |
+	a'2 b'2 |
+	g'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	One a -- lone to be my own I a -- lone to know her car -- ess -- es One to be e -- ter --
+	nal -- ly the one my wor -- ship -- ping soul pos -- sess -- es At her call I'd give my
+	all All my life and all my love en -- dur -- ing This would be a mag -- ic world to me If
+	she were mine a -- lone
+}
+{% endif %}

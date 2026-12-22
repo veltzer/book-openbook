@@ -1,0 +1,166 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Lady, Play Your Mandolin"
+style = "Jazz"
+composer = "Oscar Levant"
+poet = "Irving Caesar"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "55088830-d91c-5e44-a85b-75bb4cf41d44"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Oscar Levant, Irving Caesar - Lady, Play Your Mandolin.mxl.
+	- source revision: http://wikifonia.org/node/20676/revisions/27343/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check source measure 20: the MusicXML ties into a note that carries its own lyric syllable; the tie was dropped so the lyric stays aligned.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f2 d2:7 |
+	g1:m |
+	f2 g4:m7 c4:7 |
+	s1 | \myEndLine
+	f2 d2:7 |
+	g2.:m c4:7 |
+	a2:m f2 |
+	s4 fis4.:dim7 d8:m c4 | \myEndLine
+	s8 f4. d2:7 |
+	g1:m |
+	f2 g4:m7 c4:7 |
+	s1 | \myEndLine
+	f2 d2:7 |
+	g2.:m c4:7 |
+	a2:m f2 |
+	s4. fis4:dim7 d8:m c4 | \myEndLine
+	bes1 |
+	bes1:m |
+	f1 |
+	s1 | \myEndLine
+	s2. d4:m |
+	f1 |
+	s2. f4:dim7 |
+	c1:7 | \myEndLine
+	f2 d2:7 |
+	g1:m |
+	f2 g4:m7 c4:7 |
+	s1 | \myEndLine
+	f2 d2:7 |
+	g2:m e2:7 |
+	a1:m |
+	s1 | \myEndLine
+	g2:m bes4:aug g4:m7 |
+	c4:7 c4:9 c4:7.9- c4:7 |
+	} \alternative {
+	{
+	f1 |
+	c1:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key f \major
+
+	\repeat volta 2 {
+	r8 c''4 a'8 d''4 c''4 |
+	bes'4 a'8 g'8 ~ g'4 r4 |
+	r8 a'4 f'8 bes'4 g'4 |
+	e'4 d'8 c'8 ~ c'8 r8 r4 |
+	r8 c''4 a'8 d''4 c''4 |
+	bes'4 a'8 g'8 ~ g'8 c''4 a'8 |
+	c''4 c''4 f'2 |
+	c'8 d'8 es'8 es'8 ~ es'8 d'8 c'4 |
+	r8 c''4 a'8 d''4 c''4 |
+	bes'4 a'8 g'8 ~ g'4 r4 |
+	r8 a'4 f'8 bes'4 g'4 |
+	e'4 d'8 c'8 ~ c'8 r8 r4 |
+	r8 c''4 a'8 d''4 c''4 |
+	bes'4 a'8 g'8 ~ g'8 c''4 a'8 |
+	c''4 c''4 f'2 |
+	c'8 d'8 es'8 es'8 ~ es'8 d'8 c'4 |
+	r8 f'4 d'8 g'4 f'4 |
+	r8 f'4 des'8 g'4 f'4 |
+	r8 f'4 c'8 f'4 a'4 |
+	c''1 |
+	c''2. d''4 |
+	c''1 ~ |
+	c''2. d''4 |
+	c''2. r4 |
+	r8 c''4 a'8 d''4 c''4 |
+	bes'4 a'8 g'8 ~ g'4 r4 |
+	r8 a'4 f'8 bes'4 g'4 |
+	e'4 d'8 c'8 ~ c'8 r8 r4 |
+	r8 c''4 a'8 d''4 c''4 |
+	r8 d''4 bes'8 e''4 d''4 |
+	c''1 ~ |
+	c''1 |
+	d''1 ~ |
+	d''4 e'4 e'4 e'4 |
+	} \alternative {
+	{
+	f'1 |
+	e'4 d'8 c'8 ~ c'2 |
+	}
+	{
+	f'1 ~ |
+	f'4 r4 r2 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	La -- dy play your man -- do -- lin, __ la -- dy let that tune be -- gin, __ When you sing
+	your song of sin, __ I'm a sin -- ner too! _ _ _ _ _ _ La -- dy when you play for me, __
+	Night turns in -- to day for me, __ And though an -- gels pray for me __ I be -- long to
+	you! _ _ _ _ _ _ Se -- ño -- ri -- ta, Sweet Chi -- qui -- ta, I could eat your hear --
+	aah -- aah -- aah -- aah. -- rt. La -- dy play your man -- do -- lin, __ La -- dy sing
+	your song of sin. __ Though I fear you Let me hear you play, __ Play __ your man -- do --
+	lin. _ _ _ lin. __
+}
+{% endif %}

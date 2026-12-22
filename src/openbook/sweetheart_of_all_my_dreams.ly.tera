@@ -1,0 +1,165 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Sweetheart Of All My Dreams"
+style = "Jazz"
+composer = "Art Fitch"
+poet = "Bert Lowe, Kay Fitch"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "5218f6f6-1210-554d-afaf-0c55bbb80334"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Art Fitch, Bert Lowe, Kay Fitch - Sweetheart Of All My Dreams.mxl.
+	- source revision: http://wikifonia.org/node/17913/revisions/23738/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	aes1 |
+	s1 |
+	f1:7 | \myEndLine
+	s1 |
+	bes1:7 |
+	bes2:m7 ees2:7 |
+	aes1 | \myEndLine
+	s2 ees2 |
+	aes1 |
+	s1 |
+	f1:7 | \myEndLine
+	s1 |
+	bes1:7 |
+	s1 |
+	bes1:m7 | \myEndLine
+	ees1:7 |
+	aes1:7 |
+	s2. aes4:aug |
+	des1 | \myEndLine
+	s1 |
+	bes1 |
+	s1 |
+	ees2.:7 c4:dim | \myEndLine
+	ees2:7 ees2:aug |
+	aes1 |
+	s1 |
+	f1:7 | \myEndLine
+	s1 |
+	bes1:7 |
+	bes2:m7 ees2:7 |
+	aes2 ees2:m | \myEndLine
+	f1:7 |
+	bes1:7 |
+	s2 ees2:7 |
+	} \alternative {
+	{
+	aes1 | \myEndLine
+	ees1 | \myEndLineVoltaNotLast
+	}
+	{
+	aes1 | \myEndLine
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key as \major
+
+	\partial 4 es'4 |
+	\repeat volta 2 {
+	f'2 es'4 c'4 |
+	bes'2 as'4 es'4 |
+	des''1 |
+	c''1 |
+	f'2 g'4 as'4 |
+	bes'2 c''2 |
+	as'1 ~ |
+	as'2 r4 es'4 |
+	f'2 es'4 c'4 |
+	bes'2 as'4 es'4 |
+	des''1 |
+	c''1 |
+	f'2 g'4 as'4 |
+	bes'2 c''4 as'4 |
+	bes'1 ~ |
+	bes'2 as'4 bes'4 |
+	c''2 bes'4 c''4 |
+	bes'2. as'4 |
+	c''2 bes'4 c''4 |
+	bes'1 |
+	r4 bes'4 c''4 bes'4 |
+	f'2 g'4 as'4 |
+	c''2 bes'4 a'4 |
+	bes'2. es'4 |
+	f'2 es'4 c'4 |
+	bes'2 as'4 es'4 |
+	des''1 |
+	c''1 |
+	f'2 g'4 as'4 |
+	bes'2 c''4 es'4 |
+	as'2 c''2 |
+	c''1 |
+	f'2 g'4 as'4 |
+	bes'2 c''2 |
+	} \alternative {
+	{
+	as'1 |
+	r2 r4 es'4 |
+	}
+	{
+	as'1 ~ |
+	as'2 r2 |
+	}
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I love you, I love you, I love you, Sweet -- heart of all my dreams. __ I love you, I
+	can't live with -- out you, My life is em -- pty it seems. __ You may do what you may,
+	What -- ev -- er you say, You know that I'll al -- ways love you this way. I love you, I
+	love you, I love you, You are my sweet -- heart in dreams, it seems, Sweet -- heart of all
+	my dreams. I dreams. __
+}
+{% endif %}

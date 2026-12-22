@@ -1,0 +1,139 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Cross Your Heart"
+style = "Jazz"
+composer = "Lewis H. Gensler"
+poet = "B.G. DeSylva"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c2ef9117-f8f1-57f9-b81d-aa9fae2af93f"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Lewis H. Gensler, B. G. DaSylva - Cross Your Heart.mxl.
+	- source revision: http://wikifonia.org/node/11821/revisions/15869/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US); typos and missing hyphens fixed by hand.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	c1:7 |
+	s2 f2:7 |
+	bes1 |
+	s1 | \myEndLine
+	bes1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	d1 |
+	g2 a2:7 |
+	d1 |
+	s1 | \myEndLine
+	c1:m7 |
+	f1:7 |
+	bes1 |
+	s1 | \myEndLine
+	f1:7 |
+	d1 |
+	g1:7 |
+	c2:7 f2:7 | \myEndLine
+	bes1 |
+	s1 |
+	s1 |
+	bes1 | \myEndLine
+	c1:7 |
+	c2:dim7 f2:7 |
+	bes1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	f'4. g'8 d'4. es'8 |
+	f'4. g'8 d'4. es'8 |
+	f'4. g'8 d'4. es'8 |
+	f'4. g'8 a'4. bes'8 |
+	c''4. d''8 g'4. bes'8 |
+	c''4. d''8 f'4. g'8 |
+	bes'1 ~ |
+	bes'2 r2 |
+	f'4. g'8 d'4. es'8 |
+	f'4. g'8 d'4. es'8 |
+	f'4. g'8 d'4. es'8 |
+	f'4. g'8 a'4. bes'8 |
+	d''4. e''8 a'4. b'8 |
+	d''4. e''8 a'4. b'8 |
+	d''1 ~ |
+	d''2. r4 |
+	es''4. d''8 c''4. bes'8 |
+	a'4. bes'8 c''4. cis''8 |
+	d''4. c''8 bes'4. a'8 |
+	g'1 |
+	c''4. bes'8 a'4. g'8 |
+	fis'4. g'8 a'4. bes'8 |
+	b'1 |
+	bes'2 a'2 |
+	f'4. g'8 d'4. es'8 |
+	f'4. g'8 d'4. es'8 |
+	f'4. g'8 d'4. es'8 |
+	f'4. g'8 a'4. bes'8 |
+	c''4. d''8 g'4. bes'8 |
+	c''4. d''8 f'4. g'8 |
+	bes'1 ~ |
+	bes'2 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Cross your heart and hope to die, that you'll be true and so will I, for ev -- er and for
+	-- ev -- er and a day. __ Cross your heart and hope to die, that I'm the ap -- ple of your
+	eye, and nev -- er will you ev -- er get a -- way. __ Morn -- ings we will kiss good --
+	"bye;" At eve -- ning kiss hel -- "lo;" Sun -- days we will nev -- er be a -- part, sweet
+	-- heart. Let it rain! the sun will shine, if I am yours and you are mine for -- ev -- er
+	and for -- ev -- er cross your heart. __
+}
+{% endif %}

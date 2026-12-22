@@ -1,0 +1,180 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "You're Laughing At Me"
+style = "Jazz"
+composer = "Irving Berlin"
+poet = "Irving Berlin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2f864d6f-c4b9-58f3-a19c-194c6628691d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Irving Berlin - You're Laughing At Me.mxl.
+	- source revision: http://wikifonia.org/node/20986/revisions/27741/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	f2:m7 bes2:7 |
+	s1 |
+	ees1:maj9 | \myEndLine
+	s2 ees2/bes |
+	f1:m7 |
+	s2 bes2:7 |
+	bes2:7/ees ees2/bes | \myEndLine
+	s2. ees4:7/g |
+	aes1 |
+	a1:dim7 |
+	ees1/g | \myEndLine
+	e2:dim7 c2:7.9- |
+	f2:m f2:m7 |
+	bes1*2/3:7 aes1*1/6/bes bes1*1/6:9 |
+	ees2 ees2:aug/bes | \myEndLine
+	ees2:aug ees2/bes |
+	\repeat volta 2 {
+	ees1:6 |
+	ees1:aug |
+	ees1 | \myEndLine
+	s2 c4:m7 b4:dim7 |
+	ees2/bes ees2:7 |
+	a2:dim7 aes4 aes4:m7 |
+	g2:m7 ees2/g | \myEndLine
+	ees1:maj7 |
+	ges1 |
+	ges1:maj7 |
+	s1 | \myEndLine
+	s1 |
+	bes1 |
+	ees1:dim/bes |
+	f1:m7/bes | \myEndLine
+	bes1:7 |
+	ees1:6 |
+	ees1:aug |
+	ees1 | \myEndLine
+	s2 c4:m7 b4:dim7 |
+	ees2/bes ees2:7 |
+	a2:dim7 aes4:7 b4:m6/gis |
+	g1 | \myEndLine
+	g2:7 g2:7sus4 |
+	c2:m bes4:m7 ees4:7 |
+	aes2:6 aes2:m6 |
+	ees1/g | \myEndLine
+	s2 fis2:dim7 |
+	bes2:9/f e2:dim7 |
+	bes2:9/f d2:7/bes |
+	} \alternative {
+	{
+	bes8:dim7/ees ees2..:6 | \myEndLine
+	fis2:dim7 f4:m7 bes4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	bes4:dim7/ees e2.:6 | \myEndLine
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	\partial 4 bes4 |
+	f'4 f'2. ~ |
+	f'4 f'8 f'8 \times 2/3 { f'4 es'4 f'4 } |
+	g'1 ~ |
+	g'8 r8 g'8 g'8 \times 2/3 { g'4 f'4 g'4 } |
+	as'4 as'2. ~ |
+	as'4 as'8 as'8 \times 2/3 { as'4 g'4 as'4 } |
+	bes'1 ~ |
+	bes'4 r4 r4 es'4 |
+	c''4 c''2. ~ |
+	c''4 c''8 c''8 \times 2/3 { c''4 d''4 c''4 } |
+	bes'1 ~ |
+	bes'8 r8 bes'8 bes'8 \times 2/3 { bes'4 c''4 bes'4 } |
+	as'4 as'2. ~ |
+	as'4 f'8 f'8 \times 2/3 { f'4 es'4 d'4 } |
+	es'1 ~ |
+	es'1 |
+	\repeat volta 2 {
+	c'1 |
+	ces'8 g'8 g'8 g'8 ~ g'2 |
+	r4 bes4 c'4 d'4 |
+	es'4 f'8 g'8 ~ g'8 as'8 bes'4 |
+	g'1 |
+	ges'8 c''8 c''8 c''8 ~ c''4 ces''4 |
+	bes'1 ~ |
+	bes'2 r2 |
+	\times 2/3 { bes'4 bes'4 bes'4 } bes'4 bes'4 |
+	bes'4 des'2. |
+	\times 2/3 { r4 des'4 ges'4 } \times 2/3 { bes'4 des''4 es''4 } |
+	des''1 |
+	\times 2/3 { d''4 d''4 d''4 } d''4 d''4 |
+	d''4 c''2 d''4 |
+	\times 2/3 { c''4 c''4 c''4 } \times 2/3 { c''4 as'4 f'4 } |
+	d'1 |
+	c'1 |
+	ces'8 g'8 g'8 g'8 ~ g'2 |
+	r4 bes4 c'4 d'4 |
+	es'4 f'8 g'8 ~ g'8 as'8 bes'4 |
+	g'1 |
+	ges'8 c''8 c''8 c''8 ~ c''4 b'4 |
+	d''1 ~ |
+	d''2 r2 |
+	r4 es''4 es''4 es''4 |
+	f''8 es''8 c''8 as'8 g'4 f'4 |
+	bes'1 ~ |
+	bes'8 r8 d''4 d''4 d''4 |
+	d''8 c''8 c''8 c''8 ~ c''2 ~ |
+	c''2 d'2 |
+	} \alternative {
+	{
+	f'8 es'8 es'8 es'8 ~ es'2 ~ |
+	es'2 r2 |
+	}
+	{
+	f'8 es'8 es'8 es'8 ~ es'2 ~ |
+	es'2 r2 |
+	}
+	}
+	\endBar
+}
+{% endif %}

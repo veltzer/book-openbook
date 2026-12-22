@@ -1,0 +1,130 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Second Chance"
+style = "Jazz"
+composer = "Andre Previn"
+poet = "Dory Langdon"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "8f8928f4-81df-58a2-9856-469c4be06afd"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Andre Previn, Dory Langdon - A Second Chance.mxl.
+	- source revision: http://wikifonia.org/node/8654/revisions/11951/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	g1:m6 |
+	a2:m7 a2:aug7 |
+	d1:m | \myEndLine
+	s1 |
+	g1:m6 |
+	a1:7 |
+	d1:maj9 | \myEndLine
+	s1 |
+	a2:m7 d2:9 |
+	aes2:m7 des2:9 |
+	ges1 | \myEndLine
+	s1 |
+	f2.:m7 bes4:9 |
+	f2.:m7 bes4:7 |
+	ees1:maj7 | \myEndLine
+	a2:7 d2:m |
+	g1:m6 |
+	a2:m7 a2:aug7 |
+	d1:m | \myEndLine
+	s1 |
+	g1:m6 |
+	a1:7 |
+	a1:m7 | \myEndLine
+	d4:9 d4:7 d2:9 |
+	g1 |
+	g1:m7 |
+	d1 | \myEndLine
+	s2 d2:m |
+	g1:m6 |
+	a1:7 |
+	d1:6 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r4 a8 b8 e'8 cis'8 d'8 f'8 |
+	a'1 ~ |
+	a'4 g'8 a'8 c''8 a'8 ~ \once \omit TupletBracket \times 2/3 { a'8 g'8 a'8 } |
+	e'1 ~ |
+	e'4 a8 b8 e'8 cis'8 d'8 f'8 |
+	a'1 ~ |
+	\times 2/3 { a'4 c''4 a'4 } \times 2/3 { c''4 a'4 c'4 } |
+	e'1 ~ |
+	e'4 d'4 e'8 fis'8 a'8 cis''8 |
+	e''4 ~ \once \omit TupletBracket \times 2/3 { e''8 d''8 b'8 } a'2 |
+	es''4 ~ \once \omit TupletBracket \times 2/3 { es''8 des''8 bes'8 } as'4. f'8 |
+	des'1 ~ |
+	des'4. es'8 f'8 ges'8 bes'8 des''8 |
+	bes'2. ~ bes'8 des''8 |
+	bes'2. des''8 bes'8 |
+	d''8 bes'8 g'2. ~ |
+	g'4 a8 b8 e'8 cis'8 d'8 f'8 |
+	a'1 ~ |
+	a'4 g'8 a'8 c''8 a'8 g'8 a'8 |
+	e'1 ~ |
+	e'4 a8 b8 e'8 cis'8 d'8 f'8 |
+	a'1 ~ |
+	\times 2/3 { a'4 cis''4 a'4 } \times 2/3 { cis''4 a'4 f'4 } |
+	e'1 ~ |
+	e'4 d'4 e'8 fis'8 a'8 b'8 |
+	d''4 ~ \once \omit TupletBracket \times 2/3 { d''8 b'8 a'8 } e'2 |
+	e''4 ~ \once \omit TupletBracket \times 2/3 { e''8 d''8 bes'8 } a'4. f'8 |
+	a1 ~ |
+	a4 a8 b8 e'8 cis'8 d'8 f'8 |
+	a'2 ~ \times 2/3 { a'4 c''4 a'4 } |
+	c''8 a'4. ~ \times 2/3 { a'4 f'4 a4 } |
+	d'1 ~ |
+	d'4 r4 r2 |
+	\endBar
+}
+{% endif %}

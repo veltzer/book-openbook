@@ -1,0 +1,171 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Dream Is A Wish Your Heart Makes"
+style = "Jazz"
+composer = "Al Hoffman, Jerry Livingston, Mack David"
+poet = "Al Hoffman, Jerry Livingston, Mack David"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "741be1c0-2264-5230-8ea0-d7fd98cc8a98"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Mack David, Al Hoffman, Jerry Livingston - A Dream Is A Wish Your Heart Makes.mxl.
+	- source revision: http://wikifonia.org/node/1296/revisions/1705/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 12, 27; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	s1 |
+	d1:7 |
+	g1 | \myEndLine
+	a2:m7 d2:7 |
+	g1 |
+	a2:m7 d2:7 |
+	g1:6 | \myEndLine
+	g1 |
+	s1 |
+	a1:7 |
+	a2:m7/d d2:7 | \myEndLine
+	\repeat volta 2 {
+	g1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	b1:7 |
+	c1 |
+	e1:7 | \myEndLine
+	a1:m |
+	s1 |
+	s2 d2:9 |
+	a1:m7 | \myEndLine
+	d1:7 |
+	s1 |
+	g2 e2:m7 |
+	a2:m7 d2:7.5+.9- | \myEndLine
+	g1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	d1:m7 |
+	g2:7 g2:aug7 |
+	c1 |
+	s2 b4 c4 | \myEndLine
+	s1 |
+	f1:9 |
+	g1 |
+	a1:9 | \myEndLine
+	a2:m7 d2:7 |
+	a2:m7 d4:9 d4:7.9- |
+	} \alternative {
+	{
+	g1:6 |
+	ees2:9 d2:13 | \myEndLineVoltaNotLast
+	}
+	{
+	aes1:maj7 |
+	g1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	R1 |
+	R1 |
+	R1 |
+	r2 r4 e'4 |
+	d'4 d'8 e'8 d'4 a'4 |
+	d'2. e'4 |
+	d'4 e'4 d'4 a'4 |
+	g'2. b'4 |
+	a'8 g'8 fis'8 e'8 d'4 g'4 |
+	d'2. g'4 |
+	e'4 fis'4 g'4 b'4 |
+	a'2. d'4 |
+	\repeat volta 2 {
+	d'2 cis'4 d'4 |
+	b'2. a'4 |
+	a'2 g'2 ~ |
+	g'1 |
+	d'2. g'4 |
+	dis'2. fis'4 |
+	e'1 ~ |
+	e'2. e'4 |
+	e'2 dis'4 e'4 |
+	c''2. gis'4 |
+	b'2 a'2 ~ |
+	a'2. gis'4 |
+	b'2 a'4 e'4 |
+	g'4 fis'2 d'4 |
+	b1 ~ |
+	b2 r4 d'4 |
+	d'2 cis'4 d'4 |
+	b'2. fis'4 |
+	a'2 g'2 ~ |
+	g'2. g'4 |
+	a'4 g'4 a'4 g'4 |
+	b'2 a'2 |
+	e'1 ~ |
+	e'4 e'4 dis'4 e'4 |
+	d''4 c''4 b'4 a'4 |
+	d''4 c''2 d''4 |
+	c''4 b'4 a'4 g'4 |
+	b'4 a'2 g'4 |
+	e'2 fis'4 g'4 |
+	c''2 a'4 b'4 |
+	} \alternative {
+	{
+	g'1 ~ |
+	g'2 r4 d'4 |
+	}
+	{
+	g'1 ~ |
+	g'1 \fermata |
+	}
+	}
+	\endBar
+}
+{% endif %}

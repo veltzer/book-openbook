@@ -1,0 +1,137 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I'll See You Again"
+style = "Jazz"
+composer = "Noël Coward"
+poet = "Noël Coward"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "187f0261-01f3-5395-a289-734f171de6e5"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Noel Coward - I'll See You Again.mxl.
+	- source revision: http://wikifonia.org/node/5875/revisions/8173/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2. |
+	a2.:7 |
+	d2.:m |
+	s2. | \myEndLine
+	d2.:m7 |
+	g2.:7 |
+	c2. |
+	s2. | \myEndLine
+	s2. |
+	b2.:7 |
+	g2.:7 |
+	s2. | \myEndLine
+	d2.:m |
+	s2. |
+	d2.:7 |
+	g2. | \myEndLine
+	c2. |
+	a2.:7 |
+	d2.:m |
+	s2. | \myEndLine
+	d2.:m7 |
+	g2.:7 |
+	c2. |
+	c2.:7 | \myEndLine
+	f2. |
+	e2.:7 |
+	a2.:m |
+	d2.:7 | \myEndLine
+	c2. |
+	g2.:7 |
+	c2. |
+	s2. | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	e'2. |
+	a'2. |
+	e'2 d'4 |
+	d'4. e'8 f'8 g'8 |
+	a'2. |
+	d''2. |
+	a'2 g'4 |
+	g'2. |
+	d''4 c''4 b'4 |
+	a'4 b'8 r4 c''8 |
+	g'2. ~ |
+	g'4. a'8 ais'8 b'8 |
+	f'2. ~ |
+	f'4. g'8 gis'8 a'8 |
+	e'2. |
+	dis'2. |
+	e'2. |
+	a'2. |
+	e'2 d'4 |
+	d'4. e'8 f'8 g'8 |
+	a'2. |
+	e''2. |
+	d''2 c''4 |
+	c''2. |
+	e''8 d''8 f''8 e''8 d''8 c''8 |
+	b'2. |
+	d''8 c''8 e''8 d''8 c''8 b'8 |
+	a'2. |
+	b'8 a'8 c''8 b'8 a'8 g'8 |
+	f'2 e''4 |
+	c''2. ~ |
+	c''4 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I'll see you a -- gain when -- ev -- er spring breaks through a -- gain Time may lie
+	heav -- y be -- tween, but what has been is past for -- get -- ting this sweet mem -- o --
+	ry a -- cross the years will come to me tho my world may go a -- wry in my heart will
+	ev -- er lie Just the ech -- o of a sigh good -- bye.
+}
+{% endif %}

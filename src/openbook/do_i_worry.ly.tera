@@ -1,0 +1,120 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Do I Worry?"
+style = "Jazz"
+composer = "Bobby Worth"
+poet = "Stanley Cowan"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "175e6e2a-a4b5-523a-a5a4-00e477447db1"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Bobby Worth, Stanley Cowan - Do I Worry? .mxl.
+	- source revision: http://wikifonia.org/node/5070/revisions/6884/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 3, 11; the archive places successive symbols at the same offset.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1 |
+	g1:m7 |
+	c4:9 a2:m e8 c8:7 |
+	a1:m7 | \myEndLine
+	d2.:9 aes4:dim |
+	g1:m7 |
+	g2:m7 c4:13 c4:7 |
+	f4:6 e4:7 f2:9 | \myEndLine
+	bes4 g2:aug c4:7 |
+	g1:m7 |
+	c4:9 a4:m e4 c4:7 |
+	a1:m7 | \myEndLine
+	d2.:9 aes4:dim |
+	g2:m7 g4:m7.5- c4:7 |
+	f2 a2:m7.5- |
+	d1:9 | \myEndLine
+	g1:m |
+	g2:m7 c4:9 ges4:7 |
+	} \alternative {
+	{
+	f1 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key f \major
+
+	\repeat volta 2 {
+	r2 r4 c'8 cis'8 |
+	d'4 d'2 d'8 dis'8 |
+	e'8 e'8 e'2 e'8 f'8 |
+	g'4 g'2 g'8 f'8 |
+	e'8 e'8 e'8 e'8 ~ e'4 cis'8 d'8 |
+	f'8 f'8 f'8 f'8 ~ f'4 cis'8 d'8 |
+	a'8 a'8 a'8 a'8 a'4 fis'8 g'8 |
+	d''8 d''8 d''8 d''8 d''8 c''8 d'8 f'8 |
+	g'8 g'8 g'2 c'8 cis'8 |
+	d'4 d'2 d'8 dis'8 |
+	e'8 e'8 e'2 e'8 f'8 |
+	g'4 g'2 g'8 f'8 |
+	e'8 e'8 e'8 e'8 ~ e'4 cis'8 d'8 |
+	f'8 f'8 f'8 f'8 f'4 gis'8 a'8 |
+	\times 2/3 { c''4 c''4 c''4 } c''4 c'8 d'8 |
+	e'2. cis'8 d'8 |
+	g'4 g'2 fis'8 g'8 |
+	d''4 d''4 d''4 e'4 |
+	} \alternative {
+	{
+	f'2. c'8 cis'8 |
+	}
+	{
+	f'2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

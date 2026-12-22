@@ -1,0 +1,135 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Jardin d'Hiver"
+style = "Jazz"
+composer = "Henri Salvador"
+poet = "Henri Salvador"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "60979cf4-5410-5c96-9367-80120dddb34f"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Henri Salvador - Jardin d'Hiver.mxl.
+	- source revision: http://wikifonia.org/node/9933/revisions/28332/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the archived rehearsal letters as boxed marks in the melody.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	b1:dim7 |
+	e1:7.9- |
+	a1:m | \myEndLine
+	a1:m/c |
+	b1:dim7 |
+	e1:7.9- |
+	a1:m | \myEndLine
+	a1:m7 |
+	b1:dim7 |
+	e1:7.9- |
+	a1:m | \myEndLine
+	a1:m/c |
+	b1:dim7 |
+	e1:7.9- |
+	a1:m7 | \myEndLine
+	a1:7 |
+	d1:m7 |
+	g1:7 |
+	c1:maj7 | \myEndLine
+	s1 |
+	b1:dim7 |
+	e1:7.9- |
+	a1:m7 | \myEndLine
+	a1:7 |
+	d2..:m7 g8:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	e1:7 |
+	e1:7.9- |
+	a1:m | \myEndLine
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 c''8 d''8 e''8 d''8 |
+	\repeat volta 2 {
+	\mark \markup { \box { A } } d''8 f''4 b'8 ~ b'2 |
+	r2 b'8 c''8 d''8 c''8 |
+	c''8 e''4 a'8 ~ a'2 |
+	r2 c''8 d''8 e''8 d''8 |
+	d''4 f''8 b'8 ~ b'2 |
+	r4 r8 b'8 d''8 c''8 b'4 ~ |
+	b'8 c''8 a'4 ~ a'2 |
+	r2 c''8 d''8 e''8 d''8 |
+	d''8 f''4 b'8 ~ b'2 |
+	r2 b'8 c''8 d''8 c''8 |
+	c''8 e''4 a'8 ~ a'2 |
+	r2 c''8 d''8 e''8 d''8 |
+	d''4 f''8 b'8 ~ b'2 |
+	r4 r8 b'8 d''8 c''8 b'4 ~ |
+	b'8 c''8 a'4 ~ a'2 |
+	r4 r2 a'4 ~ |
+	\mark \markup { \box { B } } a'4 a''2 a''4 |
+	a''2 r4 g''8 f''8 |
+	f''4 e''2 ~ e''8 dis''8 |
+	e''2 ~ e''4 r8 e''8 |
+	e''4 f''4 ~ f''8 e''8 e''4 ~ |
+	e''4 ~ e''8 e''8 f''8 e''8 e''8 c''8 |
+	d''8 e''4. ~ e''2 |
+	r4 r2 a'4 ~ |
+	a'4 a''4 ~ a''8 a''4 a''8 ~ |
+	a''2 r4 r8 g''8 |
+	f''8 f''4. e''4. dis''8 |
+	e''2. f''4 ~ |
+	f''4 e''8 b'8 ~ b'2 |
+	r2 f''4 ~ f''8 e''8 |
+	a'1 |
+	r2 c''8 d''8 e''8 d''8 |
+	}
+	\endBar
+}
+{% endif %}

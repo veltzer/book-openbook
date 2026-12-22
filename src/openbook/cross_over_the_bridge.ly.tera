@@ -1,0 +1,118 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Cross Over The Bridge"
+style = "Jazz"
+composer = "Bennie Benjamin, George David Weiss"
+poet = "Bennie Benjamin, George David Weiss"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "06d5a0c2-1703-58d1-8ccf-eb15fa248ef2"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Bennie Benjamin, George David Weiss - Cross Over The Bridge.mxl.
+	- source revision: http://wikifonia.org/node/5612/revisions/7623/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	c1 |
+	s1 |
+	s1 | \myEndLine
+	d2:7 g2:7 |
+	c2 c2:7 |
+	f1 |
+	c1 | \myEndLine
+	g2:7 c2 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	s1 |
+	d1*5/8:7 g4.:7 |
+	c2 c2:7 |
+	f2 aes2:7 | \myEndLine
+	c2 g2 |
+	} \alternative {
+	{
+	c1 | \myEndLineVoltaNotLast
+	}
+	{
+	c2. g4 | \myEndLineVoltaLast
+	}
+	}
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 8 g'8 |
+	\repeat volta 2 {
+	c''8 b'8 a'8 g'8 e'8 c'8 e'8 g'8 |
+	c''8 b'8 a'8 g'8 e'4 r8 g'8 |
+	c''8 b'8 a'8 g'8 e'8 c'8 e'8 g'8 |
+	a'8 gis'8 a'8 ais'8 b'4 r8 g'8 |
+	c''8 b'8 a'8 g'8 e'8 c'8 e'8 c'8 |
+	f'8 e'8 f'8 g'8 a'4 r8 b'8 |
+	c''8 g'8 e'8 f'8 g'8 a'8 g'8 e'8 |
+	g'8 f'8 d'8 e'8 c'2 |
+	r2 r8 c''8 \once \omit TupletBracket \times 2/3 { e''8 e''8 e''8 } |
+	c''2 r8 a'8 \once \omit TupletBracket \times 2/3 { c''8 c''8 c''8 } |
+	g'2. e'8 f'8 |
+	g'8 g'8 fis'8 g'8 a'8 g'4. |
+	r8 a'8 \once \omit TupletBracket \times 2/3 { a'8 b'8 c''8 } d''8 es''4 d''8 |
+	c''8 c''8 c''8 c''8 e''8 c''8 c''8 c''8 |
+	c''8 c''8 c''8 c''8 es''8 c''4. |
+	c''8 c''4. r8 e''8 \once \omit TupletBracket \times 2/3 { e''8 e''8 e''8 } |
+	} \alternative {
+	{
+	c''2 r4 r8 g'8 |
+	}
+	{
+	c''2 r8 e''8 \once \omit TupletBracket \times 2/3 { e''8 e''8 e''8 } |
+	}
+	}
+	c''2 ~ c''8 r8 r4 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,128 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Mother Machree"
+style = "Jazz"
+composer = "Chauncey Olcott, Ernest Ball"
+poet = "Rida Johnson Young"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "8a233a62-980e-5433-af07-1db0ca9cc97d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/C. Olcott & E.R.Ball, R.J.Young - Mother Machree.mxl.
+	- source revision: http://wikifonia.org/node/16060/revisions/21384/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 10.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US); typos and missing hyphens fixed by hand.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	d4. b4.:m |
+	g8 d1*5/8 |
+	s4. g8 d8 a8:7 | \myEndLine
+	d8 e8:7 e8:7.5- a4.:7 |
+	d4. b4.:m |
+	g8:m6 g4 aes4.:dim |
+	s8 g8:dim aes8:dim b8:m7 d4 | \myEndLine
+	e4:7 e8:7.5- a4.:7 |
+	d4 d4:dim d4 |
+	a4:7 a4:dim a4:7 |
+	d4 d4:dim a4:7 | \myEndLine
+	d2. |
+	g4 g4:dim g4 |
+	s4 d2 |
+	e2.:7 | \myEndLine
+	a2.:7 |
+	d4 d4:dim d4 |
+	a4:7 a4:dim a4:7 |
+	d4 g4 ges4:7 | \myEndLine
+	b4:m ges2:7 |
+	g2. |
+	d2. |
+	g2:m7+ g4:m | \myEndLine
+	d2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 80
+	\time 6/8
+	\key d \major
+
+	r4. r4 fis'16 g'16 |
+	a'8. b'16 cis''8 d''8 cis''8 d''8 |
+	b'8 a'8 fis'8 a'4 fis'16 g'16 |
+	a'8. gis'16 a'8 b'8 a'8 g'8 |
+	fis'8 e'8 d'8 e'4 fis'16 g'16 |
+	a'8. b'16 cis''8 d''8 cis''8 d''8 |
+	e''8 d''8 b'8 d''4 d''8 |
+	d''8 cis''8 d''8 b'8 a'8 \fermata fis'8 |
+	fis'8 e'8 d'8 a'8 \fermata a'8 \fermata g'8 |
+	\time 3/4 fis'4 f'4 fis'4 |
+	g'4 fis'4 g'4 |
+	a'4 b'4 cis''4 |
+	d''2 b'8 cis''8 |
+	d''4 cis''4 d''4 |
+	b'4 a'4 fis'4 |
+	fis'4 e'4 d'4 |
+	e'2 e'4 |
+	fis'4 f'4 fis'4 |
+	g'4 fis'4 g'4 |
+	a'4 b'4 cis''4 |
+	d''4 fis''4 \fermata e''4 |
+	e''4 d''4 b'4 |
+	a'4 fis'2 |
+	fis'4 d'4 d'4 |
+	d'4 d''4 \fermata r4 |
+	R2. |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	There's a spot in me heart which no col -- leen may own, There's a depth in me soul nev --
+	er sound -- ed or "known;" There's a place in my mem -- "'ry," my life that you fill No o
+	-- ther can take it, No one ev -- er will. Sure I love the dear sil -- ver that shines in
+	your hair, And the brow that's all fur -- rowed And wrin -- kled with care. I kiss the
+	dear fin -- gers so toil worn for me, Oh, God bless you and keep you, Mo -- ther Ma --
+	chree!
+}
+{% endif %}

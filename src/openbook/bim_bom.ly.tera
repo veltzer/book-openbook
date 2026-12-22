@@ -1,0 +1,131 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Bim Bom"
+style = "Jazz"
+composer = "João Gilberto"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c14ede63-776b-5a8b-977b-9f4b294dc4f3"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Joao Gilberto, Stan Getz, Astrud Gilberto, ... - Bim Bom.mxl.
+	- source revision: http://wikifonia.org/node/18174/revisions/24076/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check the first ending at source measure 21: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d4:m7 g4:7 |
+	d4:m7 g4:7 |
+	\repeat volta 2 {
+	d4:m7 g4:7 |
+	d4:m7 g4:7 | \myEndLine
+	d4:m7 g4:7 |
+	d4:m7 g4:7 |
+	c2:maj7 |
+	s2 | \myEndLine
+	d4:m7 g4:7 |
+	d4:m7 g4:7 |
+	d4:m7 g4:7 |
+	d4:m7 g4:7 | \myEndLine
+	b2:m7 |
+	e2:7.9- |
+	a2:m7 |
+	b4:m7 e4:7.9- | \myEndLine
+	a2:m7 |
+	b4:m7 e4:7.9- |
+	a2:m7 |
+	a2:7 | \myEndLine
+	} \alternative {
+	{
+	d2:m7 |
+	g2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	d2:m7 | \myEndLineVoltaLast
+	}
+	}
+	s2 |
+	c2:maj7 |
+	s2 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key c \major
+
+	R2 |
+	R2 |
+	\repeat volta 2 {
+	d''8. g'16 ~ g'8 d''8 ~ |
+	d''16 d''8. g'8 g'8 |
+	d''8. g'16 ~ g'8 d''8 ~ |
+	d''16 d''8. g'8. d''16 ~ |
+	d''16 c''8. c''4 |
+	R2 |
+	d''8. g'16 ~ g'8 d''8 ~ |
+	d''16 d''8. g'8 g'8 |
+	d''8. g'16 ~ g'8 d''8 ~ |
+	d''16 d''8. g'8. g''16 ~ |
+	g''16 e''8. e''4 ~ |
+	e''2 |
+	r16 a''8 b''16 c'''16 b''8 a''16 ~ |
+	a''16 fis''8 gis''16 ~ gis''4 |
+	r16 a''8 b''16 c'''16 b''8 a''16 ~ |
+	a''16 fis''8 gis''16 ~ gis''4 |
+	r16 a''8 b''16 c'''16 b''8 a''16 ~ |
+	a''8 e''16 g''16 ~ g''16 fis''8 f''16 ~ |
+	} \alternative {
+	{
+	f''2 |
+	g''2 |
+	}
+	{
+	f''4 d''8 e''8 |
+	}
+	}
+	f''8 g''8 as''8 bes''8 |
+	b''2 ~ |
+	b''2 |
+	\endBar
+}
+{% endif %}

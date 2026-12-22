@@ -1,0 +1,158 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I'm Nobody's Baby"
+style = "Jazz"
+composer = "Milton Ager, Lester Santly"
+poet = "Benny Davis"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e7e6efc9-64a6-5f25-beea-070f33b0d604"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Milton Ager, Lester Santly, Benny Davis - I'm Nobody's Baby.mxl.
+	- source revision: http://wikifonia.org/node/9950/revisions/13512/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US); typos and missing hyphens fixed by hand.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 6; the archive places successive symbols at the same offset.
+	- check the first ending at source measure 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s4 d4:7 a4:m7 c4:dim |
+	\repeat volta 2 {
+	g1 |
+	s2 g2:maj7 |
+	a1:7 | \myEndLine
+	s1 |
+	a2:m7 d2:7 |
+	s2 d2:aug7 |
+	g1 | \myEndLine
+	g2:maj7 c2 |
+	e1:7 |
+	b2:dim e2:7 |
+	d4:m6 a2.:m | \myEndLine
+	s1 |
+	e4:m7 a2:7 e4:m7 |
+	s1 |
+	a4:m7 d2.:7 | \myEndLine
+	s1 |
+	g1 |
+	s2 g2:maj7 |
+	a1:7 | \myEndLine
+	s1 |
+	a1:m7 |
+	d2:7 fis2:7.5- |
+	b1:7 | \myEndLine
+	s2 e4:dim b4:7 |
+	e2 d2:dim |
+	e2:aug e2:7 |
+	a4:m e4:7 a4:m e4:7 | \myEndLine
+	a4:m d4:dim a4:m e4:7 |
+	a2.:m a4:7 |
+	s2 d2:7 |
+	} \alternative {
+	{
+	g1 | \myEndLine
+	a4:m7 d4:7 a4:m7 fis4:dim | \myEndLineVoltaNotLast
+	}
+	{
+	g1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key g \major
+
+	r4 fis'4 e'4 es'4 |
+	\repeat volta 2 {
+	d'1 |
+	e'2 b'2 |
+	b'1 |
+	a'1 |
+	e'1 |
+	fis'2 e''2 |
+	d''1 ~ |
+	d''4 b'4 c''4 cis''4 |
+	d''2 e'2 |
+	gis'2 b'2 |
+	d''4 c''4 b'4 c''4 ~ |
+	c''1 |
+	b'4 a'4 e''4 b'4 ~ |
+	b'2. a'4 |
+	g'4 fis'4 a'4 e'4 ~ |
+	e'2. es'4 |
+	d'1 |
+	e'2 b'2 |
+	b'1 |
+	a'1 |
+	e'1 |
+	fis'2 e''2 |
+	dis''1 ~ |
+	dis''4 b'4 cis''4 dis''4 |
+	e''2 d''2 |
+	c''2 b'2 |
+	c''4 d''4 c''4 b'4 |
+	a'4 b'4 c''4 d''4 |
+	e''4 c''4 a'4 e'4 ~ |
+	e'2 fis'2 |
+	} \alternative {
+	{
+	g'1 ~ |
+	g'4 fis'4 e'4 es'4 |
+	}
+	{
+	g'1 ~ |
+	}
+	}
+	g'2 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	You see I'm No -- bod -- y's Ba -- by, I won -- der why, __ Each night and day I pray the
+	Lord up a -- bove, __ Please send me down __ some -- bod -- y to love. __ But no -- bod --
+	y wants me, I'm blue some -- how, __ Won't some -- one hear my plea and take a chance with
+	me, Be -- cause I'm No -- bod -- y's Ba -- by now. __ You see I'm now __
+}
+{% endif %}

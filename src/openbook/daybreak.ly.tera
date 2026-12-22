@@ -1,0 +1,128 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Daybreak"
+style = "Jazz"
+composer = "Ferde Grofe"
+poet = "Harold Adamson"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "46ad785d-af6b-521c-bd52-9eb44aa4f0dc"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Ferde Grofe, Harold Adamson - Daybreak.mxl.
+	- source revision: http://wikifonia.org/node/18898/revisions/25001/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees1 |
+	bes1:aug |
+	ees1 |
+	f1:7 | \myEndLine
+	f2:m7 bes2:7 |
+	ees1:7 |
+	aes1:6 |
+	b2:7 bes2:7 | \myEndLine
+	ees1 |
+	s2 ees2:m6 |
+	bes2 g2:m |
+	a1:7 | \myEndLine
+	f1:7 |
+	s1 |
+	bes1:7 |
+	s2 bes2:aug | \myEndLine
+	ees1 |
+	bes1:aug |
+	ees1 |
+	f1:7 | \myEndLine
+	f2:m7 bes2:7 |
+	ees1:7 |
+	aes1:6 |
+	b2:7 bes2:7 | \myEndLine
+	ees1 |
+	bes2:m7 ees2:7 |
+	aes1:6 |
+	s2 aes2:m6 | \myEndLine
+	ees2 c2:7 |
+	f2:m7 bes2:7 |
+	ees1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key es \major
+
+	bes'2 c''2 ~ |
+	c''4 d''4 \times 2/3 { d''4 bes'4 c''4 } |
+	g'1 ~ |
+	g'4 c''4 \times 2/3 { c''4 g'4 c''4 } |
+	g'2 g'2 ~ |
+	g'4 c''4 \times 2/3 { c''4 g'4 c''4 } |
+	f'1 |
+	fis'2 g'2 |
+	bes'2 c''2 ~ |
+	c''4 es''4 \times 2/3 { es''4 bes'4 c''4 } |
+	d''1 |
+	a'1 ~ |
+	a'4 g'4 \times 2/3 { g'4 f'4 g'4 } |
+	c''1 ~ |
+	c''4 g'4 \times 2/3 { g'4 f'4 g'4 } |
+	bes'1 |
+	bes'2 c''2 ~ |
+	c''4 d''4 \times 2/3 { d''4 bes'4 c''4 } |
+	g'1 ~ |
+	g'4 c''4 \times 2/3 { c''4 g'4 c''4 } |
+	g'2 g'2 ~ |
+	g'4 c''4 \times 2/3 { c''4 g'4 c''4 } |
+	f'1 |
+	fis'2 g'2 |
+	bes'2 c''2 ~ |
+	c''4 es''4 \times 2/3 { es''4 c''4 bes'4 } |
+	f'1 ~ |
+	f'2 es'2 |
+	bes'2 c''2 ~ |
+	c''4 es''4 \times 2/3 { es''4 c''4 f''4 } |
+	es''1 ~ |
+	es''1 |
+	\endBar
+}
+{% endif %}

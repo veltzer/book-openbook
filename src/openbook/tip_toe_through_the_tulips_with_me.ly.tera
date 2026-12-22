@@ -1,0 +1,134 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Tip Toe Through The Tulips With Me"
+style = "Jazz"
+composer = "Joe Burke"
+poet = "Al Dubin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "731ac7e9-36e2-5f0c-ba2a-c080bfef5643"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Joe Burke, Al Dubin - Tip toe thru' the tulips with me.mxl.
+	- source revision: http://wikifonia.org/node/3204/revisions/4063/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1 |
+	g1:7 |
+	c1 |
+	f2 f2:m | \myEndLine
+	c1 |
+	g1:7 |
+	c1 |
+	g1:7 | \myEndLine
+	}
+	c1 |
+	c1 |
+	f1 |
+	s1 | \myEndLine
+	c1 |
+	s1 |
+	a1:7 |
+	s1 | \myEndLine
+	d1:m |
+	g1:7 |
+	c1 |
+	g1:7 | \myEndLine
+	c1 |
+	f2 f2:m |
+	c1 |
+	g1:7 | \myEndLine
+	c1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	e'4 e'2 a'8 g'8 |
+	f'4 f'4. b'8 a'8 r8 |
+	g'4 g'2 c''8 b'8 |
+	a'4 c''4 c'4 f'4 |
+	e'4 e'2 a'8 g'8 |
+	f'4 d'2 e'4 |
+	c'2 e'2 |
+	f'4 g'4 e'4 d'4 |
+	}
+	c'2 r2 |
+	r2 r4 c''4 |
+	d'2 r2 |
+	r2 c''2 |
+	b'4 a'4 b'4 a'4 ~ |
+	a'2 b'2 |
+	b2 r2 |
+	r2 b'2 |
+	a'4 g'4 a'4 g'4 ~ |
+	g'4 a'4 e'4 d'4 |
+	e'4 e'2 a'8 g'8 |
+	f'4 f'2 b'8 a'8 |
+	g'4 g'2 c''8 b'8 |
+	a'4 c''4 c'4 f'4 |
+	e'4 e'2 a'8 g'8 |
+	f'8 d'2 e'4 r8 |
+	c'1 ~ |
+	c'4 r4 r2 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Tip -- toe to the win -- dow -- by the win -- dow that is where I'll be come tip -- toe
+	"thru'" -- the tu -- lips with me _ _ _ _ _ me knee deep in flow -- ers we'll stray we'll
+	keep the show -- ers -- a -- way and if I kiss you in the gar -- den in the moon -- light
+	will you par -- don me come tip -- toe "thru'" the tu -- lips with me
+}
+{% endif %}

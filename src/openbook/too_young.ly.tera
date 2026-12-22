@@ -1,0 +1,149 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Too Young"
+style = "Jazz"
+composer = "Sid Lippman"
+poet = "Sylvia Dee"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "0b12ed98-c46d-5c1c-bf50-a0282c2bd04d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Sid Lippman, Sylvia Dee - Too Young.mxl.
+	- source revision: http://wikifonia.org/node/4139/revisions/5489/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check the first ending at source measure 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	bes1 |
+	d1:m |
+	g1:m | \myEndLine
+	c2.:m7 f4:7 |
+	bes1 |
+	d1:m |
+	ees1 | \myEndLine
+	g1:7 |
+	c1:m |
+	f1:7 |
+	s2 c2:m7 | \myEndLine
+	f1:7 |
+	s2 c2:m7 |
+	f1:7 |
+	bes1 | \myEndLine
+	c1:m7 |
+	bes1 |
+	d4:m d2. |
+	g1:m | \myEndLine
+	s1 |
+	bes1 |
+	s1 |
+	ees1 | \myEndLine
+	s1 |
+	c1:m |
+	ees1 |
+	bes1 | \myEndLine
+	g1:7 |
+	c1:m7 |
+	d2.:m f4:7 |
+	} \alternative {
+	{
+	bes1 | \myEndLine
+	s2. f4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	bes1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	r2 r4 f'4 |
+	\repeat volta 2 {
+	bes'2. c''4 |
+	d''4 a'4 f'4 d'4 |
+	g'1 ~ |
+	g'2. f'4 |
+	bes'2. c''4 |
+	d''4 a'4 f'4 d'4 |
+	g'1 ~ |
+	g'2. g'4 |
+	c''4 d''4 es''4 bes'4 |
+	a'2. g'4 |
+	a'4 bes'4 c''4 g'4 |
+	f'2. g'4 |
+	a'4 bes'4 c''4 g'4 |
+	f'4 g'4 a'4 f'4 |
+	d'1 ~ |
+	d'2. f'4 |
+	bes'2. c''4 |
+	d''4 a'4 f'4 d'4 |
+	g'1 ~ |
+	g'2. f'4 |
+	bes'2. c''4 |
+	d''4 bes'4 c''4 d''4 |
+	c''1 ~ |
+	c''2. g'4 |
+	es''2. d''4 |
+	d''4 c''4 c''4 bes'4 |
+	f'1 ~ |
+	f'2 e'4 f'4 |
+	g'2. es'4 |
+	a'2. f'4 |
+	} \alternative {
+	{
+	bes'1 ~ |
+	bes'2. f'4 |
+	}
+	{
+	bes'1 ~ |
+	}
+	}
+	bes'1 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,138 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Dance, Little Lady"
+style = "Jazz"
+composer = "Noël Coward"
+poet = "Noël Coward"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "9fea19ea-6289-5625-b76f-db77ce055c05"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Noel Coward - Dance, little lady.mxl.
+	- source revision: http://wikifonia.org/node/7591/revisions/10422/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1 |
+	d1/cis |
+	b2.:m g4:m6/bes |
+	s1 | \myEndLine
+	d2./fis e4:m7 |
+	s2 a2:7 |
+	d1 |
+	s1 | \myEndLine
+	fis1:m |
+	fis1:m6 |
+	a2./cis fis4:m |
+	s2 c2:dim | \myEndLine
+	b2.:m b4:m7/e |
+	s2 e2:7 |
+	a1 |
+	s1 | \myEndLine
+	d1:7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	g1 |
+	s1 |
+	e1:m7 |
+	a1:7 | \myEndLine
+	d1 |
+	d1/cis |
+	b2:m6 bes2:dim |
+	d2:7/a c4:7 b4:7 | \myEndLine
+	e2.:m7 a4:7 |
+	s1 |
+	d1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	fis'2 fis'2 |
+	fis'4 g'8 a'8 g'4 fis'4 |
+	d''2 fis'4 fis'4 ~ |
+	fis'4 e'4 fis'4 g'4 |
+	a'2 d'4 d'4 ~ |
+	d'4 cis'4 d'4 e'4 |
+	fis'1 ~ |
+	fis'1 |
+	a'2 a'2 |
+	a'4 b'8 cis''8 b'4 a'4 |
+	e''2 a'4 b'4 ~ |
+	b'4 a'4 gis'4 fis'4 |
+	d''2 gis'4 a'4 ~ |
+	a'4 gis'4 fis'4 e'4 |
+	cis''1 ~ |
+	cis''1 |
+	a'4. b'8 d''4. b'8 |
+	a'4 a'2. |
+	a'4. b'8 a'4. e'8 |
+	a'1 |
+	e'4. fis'8 e'4. fis'8 |
+	e'4 e'2. |
+	e'4. fis'8 e'4. fis'8 |
+	e'1 |
+	fis'2 fis'2 |
+	fis'4 g'8 a'8 g'4 fis'4 |
+	fis'2 fis'2 |
+	fis'4 g'8 a'8 g'4 fis'4 |
+	d''2 ais'4 b'4 ~ |
+	b'4 fis'4 a'2 |
+	d'1 ~ |
+	d'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Dance dance dance lit -- tle la -- dy Youth is pleas -- ing to the rhy -- thm beat -- ing
+	in your mind Dance dance dance lit -- tle la -- dy So ob -- sessed -- with sec -- ond best
+	no rest -- you'll ev -- er find Time and tide and trou -- ble nev -- er nev -- er wait Let
+	the cauld -- ron bub -- ble Just -- i -- fy your fate Dance dance dance lit -- tle la --
+	dy Dance dance dance lit -- tle la -- dy Leave to -- mor -- row be -- hind
+}
+{% endif %}

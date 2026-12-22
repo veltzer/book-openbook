@@ -1,0 +1,105 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Last Night On The Back Porch"
+style = "Jazz"
+composer = "Carl Schraubstader"
+poet = "Lew Brown"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "cbbbcae1-b1ad-5fe6-9d45-244e488cfdb5"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Carl Schraubstader, Lew Brown - Last Night On The Back Porch.mxl.
+	- source revision: http://wikifonia.org/node/5762/revisions/8106/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	c1 |
+	s1 |
+	g1:7 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	c1 | \myEndLine
+	s2. c4:7 |
+	s1 |
+	s1 |
+	d1:7 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	d2:7 g2:7 | \myEndLine
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4 g'4 |
+	a'4 a'2 g'8 gis'8 |
+	a'4 a'2 g'8 gis'8 |
+	a'4 a'2 g'4 |
+	d'2. g'4 |
+	a'4 a'2 g'8 gis'8 |
+	a'4 a'2 g'8 gis'8 |
+	a'4 a'4 a'4 g'4 |
+	e'2. c''4 |
+	d''4 d''2 c''8 cis''8 |
+	d''4 d''2 c''8 d''8 |
+	e''4 e''4 d''4 c''4 |
+	d'2. g'4 |
+	a'4 a'2 g'8 gis'8 |
+	a'4 a'2 g'4 |
+	a'4 a'4 b'4 b'4 |
+	c''2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I love her in the morn -- ing and I love her at night I love her yes I love her when the
+	stars are shin -- ing bright I love her in the spring -- time and I love her in the fall
+	but last night on the back porch I loved her best of all.
+}
+{% endif %}

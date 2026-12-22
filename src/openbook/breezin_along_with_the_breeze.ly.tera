@@ -1,0 +1,136 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Breezin' Along With The Breeze"
+style = "Jazz"
+composer = "Haven Gillespie, Richard A. Whiting, Seymour Simons"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "8aa4d09d-428f-593f-86c2-0a3446a6daea"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Haven Gillespie, Richard A. Whiting, Seymour Simons - Breezin' Along With The Breeze.mxl.
+	- source revision: http://wikifonia.org/node/19950/revisions/26322/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1 |
+	s2 ees2:9 |
+	d2:7 ees2:9 |
+	d1:7 | \myEndLine
+	g1:7 |
+	c1:7 |
+	f1 |
+	g2:m7 c2:7 | \myEndLine
+	f1 |
+	s2 ees2:9 |
+	d2:7 ees2:9 |
+	d1:7 | \myEndLine
+	g1:7 |
+	c1:7 |
+	f1 |
+	f1:7 | \myEndLine
+	bes1 |
+	s1 |
+	s1 |
+	bes1:m | \myEndLine
+	f1 |
+	d1:m |
+	g1:9 |
+	c1:7 | \myEndLine
+	f1 |
+	s2 ees2:9 |
+	d2:7 ees2:9 |
+	d1:7 | \myEndLine
+	g1:7 |
+	c2:9 c2:7 |
+	f2 aes4:7 ges4:7 |
+	f1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key f \major
+
+	c'2. d'4 |
+	f'8 g'8 a'8 c''8 ~ c''8 a'8 c''4 |
+	a'1 ~ |
+	a'2 c''8. a'16 c''4 |
+	a'1 |
+	a'2 a'8. f'16 a'4 |
+	f'1 ~ |
+	f'4 r4 r2 |
+	c'2. d'4 |
+	f'8 g'8 a'8 c''8 ~ c''8 a'8 c''4 |
+	a'1 ~ |
+	a'2 c''8. a'16 c''4 |
+	a'1 ~ |
+	a'2 a'8. f'16 a'4 |
+	f'1 |
+	f'4 r4 r4 f'4 |
+	d''2 cis''4 d''4 |
+	f'4 g'4 bes'4 c''4 |
+	d''2 d''8. cis''16 d''4 |
+	bes'1 |
+	c''2 b'4 c''4 |
+	d'4 e'4 f'4 g'4 |
+	a'4 a'4 a'8. gis'16 a'4 |
+	g'1 |
+	c'2. d'4 |
+	f'8 g'8 a'8 c''8 ~ c''8 a'8 c''4 |
+	a'1 ~ |
+	a'2 c''8. a'16 c''4 |
+	d''1 ~ |
+	d''2 c''8 a'4. |
+	f'1 ~ |
+	f'2 ~ f'4 r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	I'm just breez -- in a -- long with the breeze, trail -- "in'" the rails, _ roam -- "in'"
+	the seas. Like the bird -- ies that sing in the trees, pleas -- "in'" to live, liv --
+	"in'" to please. _ The sky is the on -- ly roof I have o -- ver my head, and when I'm
+	wear -- y Moth -- er Na -- ture makes me a bed. I'm just go -- "in'" a -- long as I
+	please, Breez -- "in'" A -- long With The Breeze.
+}
+{% endif %}

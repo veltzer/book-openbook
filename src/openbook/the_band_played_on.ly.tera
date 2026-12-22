@@ -1,0 +1,156 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Band Played On"
+style = "Jazz"
+composer = "Charles B. Ward"
+poet = "John F. Palmer"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f44ef1db-1ce5-528d-9bc9-721017283d6c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Charles B. Ward, John F. Palmer - The Band Played On.mxl.
+	- source revision: http://wikifonia.org/node/9926/revisions/14832/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check the first ending at source measure 31: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	d2.:7 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	g2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	d2.:7 |
+	g2.:7 |
+	c2. | \myEndLine
+	a2.:m |
+	s1*5/8 e8:m |
+	a2.:m |
+	s2. | \myEndLine
+	s2. |
+	e2.:dim |
+	g2. |
+	e2.:m | \myEndLine
+	s2. |
+	g2. |
+	} \alternative {
+	{
+	g2 a4:7 |
+	d2.:7 | \myEndLineVoltaNotLast
+	}
+	{
+	g2. | \myEndLineVoltaLast
+	}
+	}
+	s2. | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \major
+
+	\repeat volta 2 {
+	g'4 b'4 g'4 |
+	fis'4 b'4 fis'4 |
+	e'4 g'4 r8 e'8 |
+	d'2 e'8 g'8 |
+	fis'2. |
+	c''2. |
+	c''2. ~ |
+	c''4 r4 d'4 |
+	fis'4 a'4 fis'4 |
+	e'4 d'4 e'4 |
+	fis'4 a'4 fis'4 |
+	e'4 d'4 e'4 |
+	d'2. |
+	b'2. |
+	b'2. ~ |
+	b'4 r4 e'8 fis'8 |
+	g'4 g'4 g'4 |
+	fis'4 fis'4 fis'4 |
+	f'4 f'4 f'4 |
+	e'4 e'4. e'8 |
+	e'4 e'4 e'4 |
+	e'4 a'4. b'8 |
+	c''2. ~ |
+	c''4 r4 e'4 |
+	e'4 dis'4 e'4 |
+	g'4 fis'4. e'8 |
+	d'4 e'4 fis'4 |
+	g'2 a'8 b'8 |
+	e'2. |
+	fis'2. |
+	} \alternative {
+	{
+	g'4 d'4 e'4 |
+	fis'4 e'4 d'4 |
+	}
+	{
+	g'2. ~ |
+	}
+	}
+	g'4 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Cas -- ey would waltz with a straw -- berr -- y blonde, and the band played on, __ He'd
+	glide "'cross" the floor with the girl he a -- dor'd and the band played on. __ But his
+	brain was so load -- ed it near -- ly ex -- plod -- ed, The poor girl would shake with
+	a -- larm. __ He'd ne'er leave the girl with the straw -- berr -- y curl, And the band
+	played on. _ _ _ _ _ on. __
+}
+{% endif %}

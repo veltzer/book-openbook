@@ -1,0 +1,155 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The White World Of Winter"
+style = "Jazz"
+composer = "Hoagy Carmichael"
+poet = "Mitchell Parish"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "bea2e629-a2d9-5c18-a595-8c246a863b90"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Hoagy Carmichael, Mitchell Parish - The White World Of Winter.mxl.
+	- source revision: http://wikifonia.org/node/4993/revisions/6764/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify editorial chord spacing in measures 16; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 d2:7 |
+	\repeat volta 2 {
+	g2:maj7 a2:m7 |
+	b2:m7 a4:m7 d4:7 |
+	g1:6 | \myEndLine
+	a2:m7 d2:7 |
+	g2:maj7 b2:m7 |
+	e2:m7 a2:7 |
+	a1:m7 | \myEndLine
+	d2:7 e2:aug7 |
+	a1:m |
+	a1:m7+ |
+	a1:m7 | \myEndLine
+	d1:7 |
+	a1:m7.5- |
+	d1:7 |
+	g2:maj7 gis2:dim7 | \myEndLine
+	a2:m7 d2:7 |
+	g2:maj7 a2:m7 |
+	b2:m7 a4:m7 d4:7 |
+	g1:6 | \myEndLine
+	s2 a4:m7 d4:7 |
+	g2:maj7 b2:m7/fis |
+	d2:m7/f e2:7.9- |
+	a1:m7 | \myEndLine
+	s1 |
+	s1 |
+	d1:7 |
+	g1:6 | \myEndLine
+	e1:7 |
+	a1:m7 |
+	d1:7 |
+	g1:maj7 | \myEndLine
+	a2:m7 d2:7 |
+	g1:maj7 |
+	a1:m7 |
+	b1:m7 | \myEndLine
+	e1:7.9- |
+	a1:m7 |
+	d2:7sus4 d2:7 |
+	g2:6 gis2:dim7 | \myEndLine
+	a2:m7 d2:7 |
+	}
+	g1:6 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r2 b4 c'4 |
+	\repeat volta 2 {
+	d'2 d'4 d'4 |
+	d'2 e'4 fis'4 |
+	e'4 b2. ~ |
+	b2 b4 c'4 |
+	d'2 d'4 d'4 |
+	b'2 a'4 g'4 |
+	a'1 ~ |
+	a'2 c'4 d'4 |
+	e'2 e'4 e'4 |
+	e'2 e'4 e'4 |
+	e'4 c'2. ~ |
+	c'4 d'4 fis'4 a'4 |
+	c''2 c''4 c''8 c''8 ~ |
+	c''8 c''4. b'4 a'4 |
+	b'1 ~ |
+	b'2 b4 c'4 |
+	d'2 d'4 d'4 |
+	d'2 e'4 fis'4 |
+	e'4 b2. ~ |
+	b4 d'4 g'4 b'4 |
+	d''4. d''8 ~ d''8 d''4. |
+	d''4 d''4 c''4 b'4 |
+	e'1 ~ |
+	e'4 r4 a'4 b'4 |
+	c''2 c''4 c''4 |
+	c''4 a'4 d''4 c''4 |
+	b'4 g'2 r4 |
+	r2 e'8 e'8 e'8 e'8 |
+	e'4 d'2 r4 |
+	r2 e'8 e'8 e'8 e'8 |
+	e'4 d'2 r4 |
+	r2 b4 c'4 |
+	d'2 d'4 d'4 |
+	d'2 g'4 b'4 |
+	d''4 b'2. ~ |
+	b'4 e'4 a'4 b'4 |
+	c''2 b'4 a'4 |
+	g'4 a'4 e'4 fis'4 |
+	g'2 r2 |
+	r2 b4 c'4 |
+	}
+	g'1 ~ |
+	g'2 r2 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,153 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Enjoy Yourself"
+style = "Jazz"
+composer = "Carl Sigman"
+poet = "Herb Magidson"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2bfd73b1-dcd4-5374-acb7-181553bb992e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Carl Sigman, Herb Magidson - Enjoy Yourself.mxl.
+	- source revision: http://wikifonia.org/node/18629/revisions/24651/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1 |
+	c1 |
+	s1 |
+	s1 | \myEndLine
+	d2:m7 g2:7 |
+	d2:m7 g2:9 |
+	d2:m7 g2:9 |
+	d2:m7 g2:9 | \myEndLine
+	c1 |
+	s1 |
+	s1 |
+	c1:7 | \myEndLine
+	f1 |
+	s2 g4:7 g4:9 |
+	c2 cis2:dim |
+	d2:m7 g2:7 | \myEndLine
+	c1 |
+	s1 |
+	s1 |
+	s2 cis2:dim | \myEndLine
+	d2:m7 g2:7 |
+	s2. c4 |
+	g1:7 |
+	s1 | \myEndLine
+	c1 |
+	s1 |
+	s1 |
+	c1:7 | \myEndLine
+	f1 |
+	s2. f4:m6 |
+	c2. cis4:dim |
+	} \alternative {
+	{
+	d2:m7 g2:7 | \myEndLine
+	c1 | \myEndLineVoltaNotLast
+	}
+	{
+	d2:m7 aes2:7 | \myEndLine
+	d2:m7 g2:7 |
+	c1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+	r2 r4 c'4 |
+	e'4 f'4 g'4 c'4 |
+	e'4 f'4 g'4 c'4 |
+	e'4 f'4 g'4 a'4 |
+	f'2. d'4 |
+	f'4 g'4 a'4 d'4 |
+	f'4 g'4 a'4 d'4 |
+	f'4 g'4 a'4 b'4 |
+	g'2. c'4 |
+	e'4 f'4 g'4 c'4 |
+	e'4 f'4 g'4 a'4 |
+	bes'4 g'4 f'4 e'4 |
+	a'2. gis'4 |
+	a'4 c''4 b'4 a'4 |
+	c''4 g'4 g'4 a'4 |
+	g'4 f'4 e'4 d'4 |
+	c'2. e'4 |
+	g'2. f'4 |
+	e'2. g'4 |
+	c''4 b'4 a'4 g'4 |
+	f'2. d'4 |
+	f'2. e'4 |
+	d'2. f'4 |
+	b'4 a'4 g'4 f'4 |
+	e'2. e'4 |
+	g'2. f'4 |
+	e'2. g'4 |
+	c''4 c''4 d''4 c''4 |
+	c''2. c''4 |
+	c''4 a'4 a'4 c''4 |
+	c''4 g'4 g'4 a'4 |
+	} \alternative {
+	{
+	g'4 f'4 e'4 d'4 |
+	c'2. c'4 |
+	}
+	{
+	g'2 as'2 |
+	a'2 b'2 |
+	c''1 ~ |
+	c''1 |
+	}
+	}
+	\endBar
+}
+{% endif %}

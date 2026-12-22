@@ -1,0 +1,134 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Fungii Mama"
+style = "Jazz"
+composer = "Blue Mitchell"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "9060ee3a-a574-5f83-86de-297f57355584"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Blue Mitchell - Fungii Mama.mxl.
+	- source revision: http://wikifonia.org/node/10645/revisions/14380/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the archived rehearsal letters as boxed marks in the melody.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check source measure 12: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f1 |
+	g2:m7 c2:7 |
+	f1 |
+	g2:m7 c2:7 | \myEndLine
+	f2 f2/a |
+	g2:m7 c2:7 |
+	f2 d2:m7 |
+	} \alternative {
+	{
+	g2:m7 c2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f2 e2:7 | \myEndLineVoltaLast
+	}
+	}
+	a1:7 |
+	s1 |
+	d1:7 |
+	s1 | \myEndLine
+	g1:7 |
+	s1 |
+	c1:7 |
+	s1 | \myEndLine
+	f2 d2:7 |
+	g2:m7 c2:7 |
+	f1 |
+	g2:m7 c2:7 | \myEndLine
+	f2 f2/a |
+	g2:m7 c2:7 |
+	f2 d2:m7 |
+	g2:m7 c2:7 | \myEndLine
+	f2 c4:7 f4 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	\textMark \markup { \musicglyph "scripts.segno" } \mark \markup { \box { A } } f''8 f''8 f''8 f''8 r2 |
+	r8 d''4 bes'8 g'4 e'4 |
+	r4 r8 f'8 r8 a'4 g'8 |
+	r8 g'4 g'8 e'4 c'4 |
+	r4 f'8 a'8 r8 c''4 bes'8 |
+	r8 d''4 bes'8 g'4 e'4 |
+	f'4. e'8 r8 g'8 f'4 |
+	} \alternative {
+	{
+	r2 r4 r8 c''8 |
+	}
+	{
+	r2 r2 |
+	}
+	}
+	\mark \markup { \box { B } } r8 a'4 b'4 e'4 fis'8 ~ |
+	fis'1 |
+	r8 d''4 e''4 a'4 b'8 |
+	bes'1 |
+	r8 g'4 a'4 d'4 e'8 ~ |
+	e'1 |
+	r8 c''4 d''4 g'4 a'8 ~ |
+	a'8 c'4 d'8 r8 r8 r8 c''8 |
+	\mark \markup { \box { C } } f''8 f''8 f''8 f''8 r2 |
+	r8 d''4 bes'8 g'4 e'4 |
+	r4 r8 f'8 r8 a'4 g'8 |
+	r8 g'4 g'8 e'4 c'4 |
+	r4 f'8 a'8 r8 c''4 bes'8 |
+	r8 d''4 bes'8 g'4 e'4 |
+	\textMark \markup { \musicglyph "scripts.coda" } f'4. e'8 r8 g'8 f'4 |
+	r2 _ "Solos AABC
+after solos D.S. al Coda" r2 |
+	\textMark \markup { \musicglyph "scripts.coda" } f'4. e'8 r8 g'8 e'4 |
+	\endBar
+}
+{% endif %}

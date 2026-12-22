@@ -1,0 +1,98 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Scatter-Brain"
+style = "Jazz"
+composer = "Johnny Burke, Kahn Keene, Carl Bean, Frankie Masters"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "91e21c01-b5a2-5d2f-8d90-3e3adee24822"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Johnny Burke, Keene-Bean & Frankie Masters - Scatter-Brain.mxl.
+	- source revision: http://wikifonia.org/node/19895/revisions/26250/view.
+	- no entry in the local real/fake-book indexes (real_books_archive.gi/index); chosen from the archive as a standard by composer and title.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition; it has no entry in the local book indexes.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	ees2 ees2/g |
+	aes2 f2:m |
+	ees2/bes bes2:7 | \myEndLine
+	ees2 bes2:7 |
+	ees2 ees2/g |
+	aes2 f2:m |
+	ees2/bes bes2:7 | \myEndLine
+	ees1 |
+	bes1:7 |
+	ees1 |
+	bes1:7 | \myEndLine
+	ees1 |
+	bes1:7 |
+	ees1 |
+	aes2 ees2 | \myEndLine
+	bes2:7 ees2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key es \major
+
+	r2 r4 bes'8. c''16 |
+	d''8. es''16 bes'8. g'16 es'8. bes16 es'8. g'16 |
+	b'8. c''16 as'8. f'16 c'2 |
+	a'8. bes'16 g'8. es'16 as'8. f'16 d'8. bes16 |
+	es'8. bes16 es'8. g'16 bes'8 r8 bes'8. c''16 |
+	d''8. es''16 bes'8. g'16 es'8. bes16 es'8. g'16 |
+	b'8. c''16 as'8. f'16 c'2 |
+	a'8. bes'16 g'8. es'16 as'8. f'16 d'8. bes16 |
+	es'2 r8. bes'16 a'8. bes'16 |
+	f''8. d''16 bes'8. a'16 as'8. f'16 d'8. bes16 |
+	es'8. bes16 es'8. g'16 bes'8. bes'16 a'8. bes'16 |
+	f''8. d''16 bes'8. a'16 as'8. f'16 d'8. bes16 |
+	g'2 r8. bes'16 a'8. bes'16 |
+	f''8. d''16 bes'8. a'16 as'8. f'16 d'8. bes16 |
+	es'8. bes16 es'8. g'16 bes'2 |
+	b'8. c''16 as'8. f'16 bes'8. g'16 es'8. c'16 |
+	as'8. f'16 d'8. bes16 es'4 r4 |
+	\endBar
+}
+{% endif %}
