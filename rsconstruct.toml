@@ -376,12 +376,12 @@ inputs = [
 output_files = ["out/tera/books/openbook.pdf", "out/tera/books/openbook.ps"]
 
 # forScore index.csv for the openbook PDF (issue #121): one bookmark per tune
-# when imported into the forScore iPad app. Page numbers are read from the
-# book's rendered table of contents by scripts.gen_index_csv.
+# when imported into the forScore iPad app. Titles come from the book's
+# source, page numbers from the links of its table of contents.
 [processor.explicit.generic.openbook_index_csv]
 command = "python"
 args = ["-m", "scripts.gen_index_csv"]
-inputs = ["out/tera/books/openbook.pdf"]
+inputs = ["out/tera/books/openbook.pdf", "out/tera/books/openbook.ly", "scripts/gen_index_csv.py"]
 output_files = ["out/tera/books/openbook.csv"]
 
 # Embedded PDF bookmarks for the openbook PDF (issue #121 follow-up): the
@@ -394,7 +394,7 @@ output_files = ["out/tera/books/openbook.csv"]
 [processor.explicit.generic.openbook_pdf_bookmarks]
 command = "python"
 args = ["-m", "scripts.embed_pdf_bookmarks"]
-inputs = ["out/tera/books/openbook.pdf"]
+inputs = ["out/tera/books/openbook.pdf", "out/tera/books/openbook.ly", "scripts/gen_index_csv.py", "scripts/embed_pdf_bookmarks.py"]
 output_files = ["docs/output/openbook.pdf"]
 
 [processor.explicit.generic.israeli]
@@ -465,43 +465,43 @@ output_files = ["out/tera/books/christmas.pdf", "out/tera/books/christmas.ps"]
 [processor.explicit.generic.rockbook_index_csv]
 command = "python"
 args = ["-m", "scripts.gen_index_csv"]
-inputs = ["out/tera/books/rockbook.pdf"]
+inputs = ["out/tera/books/rockbook.pdf", "out/tera/books/rockbook.ly", "scripts/gen_index_csv.py"]
 output_files = ["out/tera/books/rockbook.csv"]
 
 [processor.explicit.generic.israeli_index_csv]
 command = "python"
 args = ["-m", "scripts.gen_index_csv"]
-inputs = ["out/tera/books/israeli.pdf"]
+inputs = ["out/tera/books/israeli.pdf", "out/tera/books/israeli.ly", "scripts/gen_index_csv.py"]
 output_files = ["out/tera/books/israeli.csv"]
 
 [processor.explicit.generic.country_index_csv]
 command = "python"
 args = ["-m", "scripts.gen_index_csv"]
-inputs = ["out/tera/books/country.pdf"]
+inputs = ["out/tera/books/country.pdf", "out/tera/books/country.ly", "scripts/gen_index_csv.py"]
 output_files = ["out/tera/books/country.csv"]
 
 [processor.explicit.generic.pop_index_csv]
 command = "python"
 args = ["-m", "scripts.gen_index_csv"]
-inputs = ["out/tera/books/pop.pdf"]
+inputs = ["out/tera/books/pop.pdf", "out/tera/books/pop.ly", "scripts/gen_index_csv.py"]
 output_files = ["out/tera/books/pop.csv"]
 
 [processor.explicit.generic.folk_index_csv]
 command = "python"
 args = ["-m", "scripts.gen_index_csv"]
-inputs = ["out/tera/books/folk.pdf"]
+inputs = ["out/tera/books/folk.pdf", "out/tera/books/folk.ly", "scripts/gen_index_csv.py"]
 output_files = ["out/tera/books/folk.csv"]
 
 [processor.explicit.generic.gospel_index_csv]
 command = "python"
 args = ["-m", "scripts.gen_index_csv"]
-inputs = ["out/tera/books/gospel.pdf"]
+inputs = ["out/tera/books/gospel.pdf", "out/tera/books/gospel.ly", "scripts/gen_index_csv.py"]
 output_files = ["out/tera/books/gospel.csv"]
 
 [processor.explicit.generic.christmas_index_csv]
 command = "python"
 args = ["-m", "scripts.gen_index_csv"]
-inputs = ["out/tera/books/christmas.pdf"]
+inputs = ["out/tera/books/christmas.pdf", "out/tera/books/christmas.ly", "scripts/gen_index_csv.py"]
 output_files = ["out/tera/books/christmas.csv"]
 
 # ─── github pages ────────────────────────────────────────────────────────────
@@ -561,8 +561,8 @@ batch = false
 # rsconstruct.lock pins. The rest is installed by `rsconstruct tool install
 # machine`.
 [dependencies]
-# poppler-utils provides pdfinfo/pdftotext, used by scripts.gen_index_csv to
-# read tune page numbers out of the built PDF's table of contents.
+# poppler-utils provides pdfinfo, used by scripts.gen_index_csv to count a
+# book's pages, and pdftops, used by scripts.merge_chunks.
 system = ["tidy", "poppler-utils"]
 
 # ─── opt-in targets (disabled by default) ────────────────────────────────────

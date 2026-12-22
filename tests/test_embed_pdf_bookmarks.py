@@ -45,7 +45,7 @@ def test_embed_bookmarks_writes_one_outline_per_tune(tmp_path: Path, monkeypatch
     _blank_pdf(src, 6)
     out = tmp_path / "book-out.pdf"
 
-    count = embed_pdf_bookmarks.embed_bookmarks(src, out, "OpenBook")
+    count = embed_pdf_bookmarks.embed_bookmarks(src, tmp_path / "book.ly", out, "OpenBook")
     assert count == 3
 
     reader = PdfReader(str(out))

@@ -22,7 +22,7 @@ why the published PDF, built with LilyPond 2.24.4, contains zero outlines.
 If upstream ever fixes #6355 this script becomes redundant and can be
 dropped; until then post-processing is the only way to get bookmarks.
 
-The tune list is parsed from the book's own rendered table of contents with
+The tune list is read from the book's source and table of contents links by
 the same code that builds the CSV, so the two can never disagree. The book's
 printed page numbers match physical PDF pages 1:1, so a tune's start page
 maps directly to a 0-based page index.
@@ -32,7 +32,7 @@ it reads the engraved PDF and writes the bookmarked copy into docs/output,
 so the generator that copies the other books there skips this one.
 
 Usage:
-    python -m scripts.embed_pdf_bookmarks --inputs <book.pdf> --output-files <out.pdf>
+    python -m scripts.embed_pdf_bookmarks --inputs <book.pdf> <book.ly> --output-files <out.pdf>
 """
 
 import argparse
@@ -44,10 +44,10 @@ from pypdf import PdfReader, PdfWriter
 from scripts import gen_index_csv
 
 
-def embed_bookmarks(pdf: Path, out: Path, book_name: str) -> int:
+def embed_bookmarks(pdf: Path, source: Path, out: Path, book_name: str) -> int:
     """ Copy *pdf* to *out*, adding one outline entry per tune. Returns the
     tune count. """
-    entries = gen_index_csv.parse_toc(pdf)
+    entries = gen_index_csv.parse_toc(pdf, source)
     if not entries:
         raise ValueError(f"parsed no tunes from the TOC of {pdf}")
     reader = PdfReader(str(pdf))
@@ -78,7 +78,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(
         description="Embed the book TOC as PDF bookmarks (forScore-native navigation)"
     )
-    parser.add_argument("--inputs", nargs="+", required=True, help="the built book PDF")
+    parser.add_argument("--inputs", nargs="+", required=True, help="the built book PDF and its .ly source")
     parser.add_argument(
         "--output-files",
         nargs="+",
@@ -88,18 +88,14 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    pdfs = [Path(p) for p in args.inputs if p.endswith(".pdf")]
-    if len(pdfs) != 1:
-        print(f"expected exactly one .pdf input, got {args.inputs}", file=sys.stderr)
-        sys.exit(1)
-    pdf = pdfs[0]
+    pdf, source = gen_index_csv.book_inputs(args.inputs)
     out = Path(args.output_files[0])
 
     # Book Name is the PDF stem, capitalised the way OpenBook presents it.
     stem = pdf.stem
     book_name = "OpenBook" if stem == "openbook" else stem
 
-    count = embed_bookmarks(pdf, out, book_name)
+    count = embed_bookmarks(pdf, source, out, book_name)
     print(f"embedded {count} bookmarks in {out}")
 
 
