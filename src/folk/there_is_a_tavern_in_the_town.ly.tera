@@ -1,0 +1,116 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "There Is A Tavern In The Town"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d287273b-6840-59f4-bd20-6f33bbdeb600"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional - There Is A Tavern In The Town.mxl.
+	- source revision: http://wikifonia.org/node/3878/revisions/21382/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US); typos and missing hyphens fixed by hand.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	g1 |
+	s1 |
+	s1 | \myEndLine
+	d1 |
+	g1 |
+	c1 |
+	d1:7 | \myEndLine
+	g1 |
+	d1:7 |
+	g1 |
+	d1:7 | \myEndLine
+	f1 |
+	g1 |
+	s1 |
+	s1 | \myEndLine
+	d1 |
+	g1 |
+	c1 |
+	d1:7 | \myEndLine
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 d'4 |
+	d'4 d'8 d'8 e'8 d'8 cis'8 d'8 |
+	b4 d'8 d'8 d'4. d'8 |
+	d'4. d'8 e'8 d'8 cis'8 d'8 |
+	a4 d'8 d'8 d'8 c'8 b8 a8 |
+	g4 b4 d'4 g'4 |
+	a'8 g'8 fis'8 g'8 e'4. e'8 |
+	fis'4. fis'8 fis'8 d'8 e'8 fis'8 |
+	g'4 g'8 g'8 g'4 d'8 d'8 |
+	c'8 fis'8 fis'8 fis'8 fis'8 d'8 c'8 a8 |
+	g8 g'8 g'8 g'8 g'8 d'8 b8 b8 |
+	c'8 fis'8 fis'8 fis'8 fis'8 fis'8 fis'8 d'8 |
+	e'4 fis'4 g'8 e'8 d'8 d'8 |
+	d'8 d'4 d'8 e'4 c'8 d'8 |
+	b8 d'8 d'8 d'8 d'4. d'8 |
+	d'4. d'8 e'8 d'8 cis'8 d'8 |
+	a4 d'8 d'8 d'8 c'8 b8 a8 |
+	g4 b4 d'4 g'8 a'8 |
+	a'8 g'8 fis'8 g'8 e'4. g'8 |
+	fis'4. fis'8 fis'8 d'8 e'8 fis'8 |
+	g'2. ~ g'4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	There is a tav -- ern in the town, in the town, and there my true love sits him down sits
+	him down _ and _ _ drinks his wine mid laugh -- _ ter _ free and nev -- er nev -- er
+	thinks of me thinks of me, Fare thee well for I must lea -- ve thee do not let this part
+	-- ing grie -- ve me and re -- mem -- ber that the best of friends must part, must part A
+	-- dieu a -- dieu kind friends a -- dieu a -- dieu a -- dieu I can no long -- er stay with
+	you stay with you _ I'll _ hang my harp on a weep -- ing wil -- low tree and may the world
+	go well with thee.
+}
+{% endif %}

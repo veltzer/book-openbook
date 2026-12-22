@@ -1,0 +1,95 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "For the Beauty of the Earth"
+style = "Gospel"
+composer = "Conrad Kocher"
+poet = "Folliott S. Pierpoint"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "8c9becad-7560-5ae0-8071-75b526b2b1fb"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Conrad Kocher, Folliott S. Pierpoint - For the Beauty of the Earth.mxl.
+	- source revision: http://wikifonia.org/node/20468/revisions/27050/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2 d4 g4 |
+	c2 g2 |
+	c1 |
+	d2 g2 | \myEndLine
+	s2 d4 g4 |
+	c2 g2 |
+	c1 |
+	d2 g2 | \myEndLine
+	g1 |
+	d4 d4:7 g2 |
+	c2 g4 c4 |
+	d4 d4:7 g2 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	g'4 fis'8 g'8 a'4 g'4 |
+	c''4 c''4 b'2 |
+	e'4 fis'4 g'4 e'4 |
+	d'4 d'4 d'2 |
+	g'4 fis'8 g'8 a'4 g'4 |
+	c''4 c''4 b'2 |
+	e'4 fis'4 g'4 e'4 |
+	d'4 d'4 d'2 |
+	b'4 a'4 g'4 b'4 |
+	d''4. c''8 b'2 |
+	e'4 fis'4 g'4 c''4 |
+	b'4 a'4 g'2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	"1. For" the _ beau -- ty of the earth, For the glo -- ry of the skies, For the _ love
+	which from our birth, O -- ver and a -- round us lies, Lord of all to Thee we raise this
+	our hymn of grate -- ful praise.
+}
+{% endif %}

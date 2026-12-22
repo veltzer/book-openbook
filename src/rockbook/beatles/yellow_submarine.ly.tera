@@ -1,0 +1,152 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Yellow Submarine"
+style = "Rock"
+composer = "John Lennon, Paul McCartney"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "04f7b6ec-217e-53bb-8354-2932cb6a4a53"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Lennon, Paul McCartney - Yellow Submarine.mxl.
+	- source revision: http://wikifonia.org/node/4074/revisions/13365/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 30: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 g4 |
+	d1*5/8 c4. |
+	g2. e4:m |
+	a2.:m c4 | \myEndLine
+	d2. g4 |
+	d2. c4 |
+	g2. e4:m |
+	a2.:m c4 | \myEndLine
+	d2. g4 |
+	d2. c4 |
+	g2. e4:m |
+	a2.:m c4 | \myEndLine
+	d2. g4 |
+	d2. c4 |
+	g2. e4:m |
+	a2.:m c4 | \myEndLine
+	d1:7 |
+	\repeat volta 2 {
+	g1 |
+	d1 |
+	s1 | \myEndLine
+	g1 |
+	s1 |
+	d1 |
+	s1 | \myEndLine
+	g1 |
+	d2. c4 |
+	g2. e4:m |
+	a2.:m c4 | \myEndLine
+	d2. g4 |
+	} \alternative {
+	{
+	s8 d1*5/8 c4 |
+	g2. e4:m |
+	a1:m | \myEndLine
+	d1:7 |
+	g1 | \myEndLineVoltaNotLast
+	}
+	{
+	g2. e4:m | \myEndLineVoltaLast
+	}
+	}
+	a2.:m c4 |
+	d1:7 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 b'8 c''8 |
+	d''8 ~ d''4. b'8 a'8. b'8. |
+	g'2. b'8 b'8 |
+	a'8 g'8 e'4 ~ e'8 e'8 b'8 b'8 |
+	a'2. b'8 c''8 |
+	d''2 ~ d''8 b'8 a'8 b'8 |
+	g'2. b'8 b'8 |
+	a'8 g'8 e'4 ~ e'8 e'8 b'8 b'8 |
+	a'2. b'8 c''8 |
+	d''2 ~ d''8 b'8 a'8 b'8 |
+	g'2. b'8 b'8 |
+	a'8 g'8 e'4 ~ e'8 e'8 b'8 b'8 |
+	a'2. b'8 c''8 |
+	d''4 ~ d''4. b'8 a'8 b'8 |
+	g'2. b'8 b'8 |
+	a'8 g'8 e'2 b'8 b'8 |
+	a'1 |
+	\repeat volta 2 {
+	d''4 d''4 d''4 d''8 e''8 |
+	a'8 a'8 a'8 a'8 a'2 |
+	a'8 a'8 a'8 a'8 a'2 |
+	g'8 g'8 g'8 g'8 g'2 |
+	d''4 d''4 d''4 d''8 e''8 |
+	a'8 a'8 a'8 a'8 a'2 |
+	a'8 a'8 a'8 a'8 a'2 |
+	g'8 g'8 g'8 g'8 g'4 b'8 c''8 |
+	d''2 ~ d''8 b'8 a'8 b'8 |
+	g'2. b'8 b'8 |
+	a'8 g'8 e'2 b'8 b'8 |
+	a'2. b'8 c''8 |
+	} \alternative {
+	{
+	r8 d''4. ~ d''8 b'8 a'8 b'8 |
+	g'2. r4 |
+	r2. r4 |
+	R1 |
+	R1 |
+	}
+	{
+	g'2. b'8 b'8 |
+	}
+	}
+	a'8 g'8 e'2 b'8 b'8 |
+	a'1 |
+	\endBar
+}
+{% endif %}

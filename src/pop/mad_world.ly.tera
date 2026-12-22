@@ -1,0 +1,140 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Mad World"
+style = "Pop"
+composer = "Roland Orzabal"
+poet = "Roland Orzabal"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6c663125-591f-510e-86d4-04023e2cc7d1"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Roland Orzabal - Mad World.mxl.
+	- source revision: http://wikifonia.org/node/1348/revisions/21770/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1:m |
+	bes1 |
+	f1:m |
+	bes1 | \myEndLine
+	\repeat volta 2 {
+	f1:m |
+	aes1 |
+	ees1 |
+	bes1 | \myEndLine
+	f1:m |
+	aes1 |
+	ees1 |
+	bes1 | \myEndLine
+	f1:m |
+	aes1 |
+	ees1 |
+	bes1 | \myEndLine
+	f1:m |
+	aes1 |
+	ees1 |
+	bes1 | \myEndLine
+	f1:m |
+	bes1 |
+	f1:m |
+	bes1 | \myEndLine
+	f1:m |
+	bes1 |
+	f1:m |
+	bes1 | \myEndLine
+	f1:m |
+	bes1 |
+	f1:m |
+	bes1 | \myEndLine
+	}
+	f1:m |
+	bes1 |
+	f1:m |
+	bes1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	\repeat volta 2 {
+	r4 f'8 f'8 as'8 as'8 f'8 f'8 |
+	c''8 c''4 c''8 ~ c''8 as'8 r4 |
+	bes'8 bes'4 bes'8 ~ bes'8 g'8 r4 |
+	bes'8 bes'4 bes'8 ~ bes'8 as'8 g'8 f'8 |
+	r4 f'8 f'8 as'8 as'8 f'8 f'8 |
+	c''8 c''4 c''8 ~ c''8 as'8 r4 |
+	bes'8 bes'4 bes'8 ~ bes'8 g'8 r4 |
+	bes'8 bes'4 bes'8 ~ bes'8 as'8 g'8 f'8 |
+	r4 r8 f'8 as'8 as'8 f'8 f'8 |
+	c''8 c''4 c''8 ~ c''8 as'8 r4 |
+	bes'8 bes'4 bes'8 ~ bes'8 g'8 r4 |
+	bes'8 bes'4 bes'8 ~ bes'8 as'8 g'8 f'8 |
+	r4 f'8 f'8 as'8 as'8 f'8 f'8 |
+	c''8 c''4 c''8 ~ c''8 as'8 r4 |
+	bes'8 bes'4 bes'8 ~ bes'8 g'8 r4 |
+	bes'8 bes'4 bes'8 ~ bes'8 as'8 g'8 f'8 |
+	r4 f'8 f'8 as'8 as'8 c''8 c''8 |
+	d''8 bes'8 r8 bes'8 d''8 d''8 bes'8 bes'8 |
+	f'8 r8 r8 f'8 as'8 as'8 c''8 c''8 |
+	d''8 bes'8 bes'8 bes'8 d''8 d''8 bes'8 bes'8 |
+	f'8 r8 r8 f'8 as'8 as'8 c''8 c''8 |
+	d''8 bes'8 r8 bes'8 d''8 d''8 bes'8 bes'8 |
+	f'8 r8 r8 f'8 as'8 as'8 c''8 c''8 |
+	d''8 bes'8 bes'8 bes'8 d''8 d''8 bes'8 bes'8 |
+	r2 as'4. f'8 ~ |
+	f'2 r2 |
+	r2 as'4. f'8 ~ |
+	f'2 r2 |
+	}
+	r4 r8 c'8 as'4 as'8 as'8 ~ |
+	as'8 f'4. r2 |
+	r2 as'4. f'8 ~ |
+	f'4 r4 r2 |
+	\endBar
+}
+{% endif %}

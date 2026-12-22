@@ -25,8 +25,16 @@ import sys
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
-# jazz tunes get extra conventions checks (was src/openbook in make)
-JAZZ_PREFIX = "src/openbook/"
+# the tunes of these books get extra conventions checks (was src/openbook
+# in make); the rockbook's older songs predate the conventions
+JAZZ_PREFIX = (
+    "src/openbook/",
+    "src/country/",
+    "src/pop/",
+    "src/folk/",
+    "src/gospel/",
+    "src/christmas/",
+)
 # stray legacy attrs, replaced by the [[youtube]] array on 2026-09-27
 LEGACY_YOUTUBE = re.compile(r"^\s*(idyoutube\d+|idyoutuberemark\d+)\s*=")
 # a \myMark must name a song section

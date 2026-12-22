@@ -1,0 +1,116 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Swing Low Sweet Chariot"
+style = "Gospel"
+composer = "Traditional"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "67c8cb35-ac7d-5a5d-9b4e-332196ed310c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional African American Spriritual - Swing Low Sweet Chariot.mxl.
+	- source revision: http://wikifonia.org/node/12561/revisions/16950/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	s1 |
+	s1 |
+	d1:7 | \myEndLine
+	g1 |
+	s1 |
+	e2:m a4:9 d4:7 |
+	g1 | \myEndLine
+	s1 |
+	g1 |
+	a2:7 d2:7 |
+	g1 | \myEndLine
+	d1:7 |
+	g1:6 |
+	c2 d2:7 |
+	g2 a4:9 d4:7 | \myEndLine
+	g1 |
+	g1 |
+	s1 |
+	s1 | \myEndLine
+	d1:7 |
+	g1 |
+	s1 |
+	e2:m a4:9 d4:7 | \myEndLine
+	g1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	b'4 g'2 b'4 |
+	g'4. g'8 e'8 d'4. |
+	g'16 g'8. g'8. g'16 b'8 d''8 d''4 |
+	d''1 |
+	e''16 d''8. b'2 d''4 |
+	g'4. g'8 e'8 d'4. |
+	g'16 g'8. g'8. g'16 b'16 b'8. a'4 |
+	g'1 ~ |
+	g'2 r4 b'4 |
+	d''8 g'4 e'8 g'4 g'8 g'8 |
+	g'8 g'8 g'4 e'8 d'4. |
+	g'16 g'8. g'8. g'16 b'16 d''8. d''4 |
+	d''2. d''4 |
+	e''16 d''8. b'4 b'4 g'4 |
+	g'8 g'8 g'8. g'16 e'4 d'4 |
+	g'16 g'8. g'8. g'16 b'16 b'8. a'4 |
+	g'1 |
+	b'4 g'2 b'4 |
+	g'4. g'8 e'8 d'4. |
+	g'16 g'8. g'8. g'16 b'8 d''8 d''4 |
+	d''1 |
+	e''16 d''8. b'2 d''4 |
+	g'4. g'8 e'8 d'4. |
+	g'16 g'8. g'8. g'16 b'16 b'8. a'4 |
+	g'1 ~ |
+	g'2 r2 |
+	\endBar
+}
+{% endif %}

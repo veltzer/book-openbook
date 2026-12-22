@@ -1,0 +1,114 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Moonlight Shadow"
+style = "Pop"
+composer = "Mike Oldfield"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "4b8c3ca6-209b-5700-a76f-62b13ff9950a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Mike Oldfield - Moonlight shadow.mxl.
+	- source revision: http://wikifonia.org/node/747/revisions/19163/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	a1:m |
+	f1 |
+	g1 | \myEndLine
+	c2 g2 |
+	a1:m |
+	f1 |
+	g1 | \myEndLine
+	c2 g2 |
+	c1 |
+	g1 |
+	a2:m f2 | \myEndLine
+	g1 |
+	c1 |
+	g1 |
+	a2:m f2 | \myEndLine
+	g1 |
+	g4 c4 g2 |
+	g4 c4 g2 |
+	c2 f2 | \myEndLine
+	g1 |
+	g4 c4 g2 |
+	g4 c4 g2 |
+	c2 f2 | \myEndLine
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4 a8 b8 |
+	c'4 c'4 c'8 d'8 c'8 b8 |
+	a2 a2 |
+	b8 b8 c'8 d'8 ~ d'4 c'8 d'8 |
+	e'4 e'4 d'8 g8 g8 g8 |
+	c'4 c'4 c'8 d'8 c'8 b8 |
+	a2 a2 |
+	b8 b8 c'8 d'8 ~ d'4 c'8 d'8 |
+	e'4 e'4 d'8 g4. |
+	e'8 e'8 e'8 g'8 f'8 e'8 e'8 c'8 |
+	d'8 d'8 e'8 d'8 ~ d'2 |
+	e'4. d'8 c'4 c'8 a8 |
+	d'8 d'8 e'8 d'8 ~ d'4 c'8 d'8 |
+	e'4 e'8 g'8 f'8 e'8 e'8 c'8 |
+	d'8 b8 a8 g8 ~ g4 a8 b8 |
+	c'8 c'8 b4 a8 b8 c'4 |
+	d'1 |
+	r4 e'4 d'2 |
+	r4 e'4 d'4 c'8 d'8 |
+	e'4. g'8 f'8 e'4. |
+	d'4 e'8 d'8 ~ d'4 r4 |
+	r4 e'4 d'2 |
+	r4 e'4 d'4 c'8 d'8 |
+	e'4. g'8 f'8 e'4. |
+	r4 e'4 d'2 |
+	\endBar
+}
+{% endif %}

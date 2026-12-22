@@ -1,0 +1,132 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Caroling, Caroling"
+style = "Christmas"
+composer = "Alfred Burt"
+poet = "Wihla Hutson"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "bbaa9fd1-1cac-5e9f-a350-17c294111a95"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Alfred Burt, Wihla Hutson - Caroling, Caroling.mxl.
+	- source revision: http://wikifonia.org/node/7681/revisions/10558/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g4. b4.:m |
+	g4. b4.:m |
+	a4:m b8:m a4:m7 d8:7 |
+	g4.:maj7 e4.:m7 | \myEndLine
+	b4.:m e4.:6 |
+	b4.:m7 e4.:6 |
+	a4.:7sus4 a4.:7 |
+	d2. | \myEndLine
+	a2.:m7 |
+	d2.:7 |
+	b2.:m7 |
+	e2.:m7 | \myEndLine
+	c4. g4. |
+	d4.:7 g4. |
+	c4:6 g8 a4:m7 d8 |
+	g4.:sus4 g4. | \myEndLine
+	}
+	g4. b4.:m |
+	g4. b4.:m |
+	a4:m b8:m a4:m7 d8:7 |
+	g4.:maj7 e4.:m | \myEndLine
+	b4.:m e4.:6 |
+	b4.:m7 e4.:6 |
+	a4.:7sus4 a4.:7 |
+	d2. | \myEndLine
+	a2.:m7 |
+	d2.:7 |
+	b2.:m7 |
+	e2.:m7 | \myEndLine
+	c4. g4. |
+	d4.:7 g4. |
+	c4:6 g8 a4:m7 d8 |
+	g4.:sus4 g4. | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 80
+	\time 6/8
+	\key g \major
+
+	\repeat volta 2 {
+	d'8 d'8 d'8 d'8 d'8 d'8 |
+	d'4 d'8 d'4. |
+	e'4 fis'8 g'4 a'8 |
+	d'4. e'4. |
+	fis'8 fis'8 fis'8 fis'8 fis'8 fis'8 |
+	fis'4 fis'8 fis'4. |
+	e'4 e'8 fis'4 e'8 |
+	d'4. d'4. |
+	c''4 b'8 a'4 g'8 |
+	fis'4 e'8 d'4. |
+	d''4 c''8 b'4 a'8 |
+	g'4 fis'8 e'4. |
+	e''4. d''4. |
+	c''4. b'4. |
+	a'4 b'8 c''4 fis'8 |
+	a'4. g'4. |
+	}
+	d'8 d'8 d'8 d'8 d'8 d'8 |
+	d'4 d'8 d'4. |
+	e'4 fis'8 g'4 a'8 |
+	d'4. e'4. |
+	fis'8 fis'8 fis'8 fis'8 fis'8 fis'8 |
+	fis'4 fis'8 fis'4. |
+	e'4 e'8 fis'4 e'8 |
+	d'4. d'4. |
+	c''4 b'8 a'4 g'8 |
+	fis'4 e'8 d'4. |
+	d''4 c''8 b'4 a'8 |
+	g'4 fis'8 e'4. |
+	e''4. d''4. |
+	c''4. b'4. |
+	a'4 b'8 c''4 fis'8 |
+	a'4. g'4. |
+	\endBar
+}
+{% endif %}

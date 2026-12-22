@@ -1,0 +1,158 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "At The Hop"
+style = "Rock"
+composer = "A.Singer, J.Medora, D.White"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1f53ad6d-c8d5-59fa-8e72-26b1f9853507"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/A.Singer, J.Medora, D.White - At The Hop.mxl.
+	- source revision: http://wikifonia.org/node/22732/revisions/29894/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 37: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:6 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	g1:6 |
+	s1 |
+	e1:m7 |
+	s1 | \myEndLine
+	a1:m7 |
+	s1 |
+	d1:7 |
+	s1 | \myEndLine
+	g1:6 |
+	s1 |
+	\repeat volta 2 {
+	g1:6 |
+	c1:9 | \myEndLine
+	s1 |
+	g1:7 |
+	c1:9 |
+	s1 | \myEndLine
+	g1:6 |
+	s1 |
+	d1:7 |
+	c1:9 | \myEndLine
+	g1:6 |
+	s1 |
+	g1:6 |
+	s1 | \myEndLine
+	s1 |
+	g1:7 |
+	c1:9 |
+	s1 | \myEndLine
+	g1:6 |
+	s1 |
+	d1:7 |
+	c1:9 | \myEndLine
+	} \alternative {
+	{
+	g1:6 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	g1:6 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key g \major
+
+	g'8 g'8 g'8 g'8 g'8 g'8 g'8 g'8 |
+	g'8 g'8 g'8 g'8 g'8 g'8 g'8 g'8 |
+	g'8 g'8 g'8 g'8 g'8 g'8 g'8 g'8 |
+	g'8 g'8 g'8 g'8 g'8 g'8 g'8 g'8 |
+	d'2 g'2 |
+	b'2 d''2 |
+	e'2 g'2 |
+	b'2 e''2 |
+	e'2 g'2 |
+	c''2 e''2 |
+	fis'2 a'2 |
+	d''2 fis''4 fis'8 fis'8 |
+	g'4 r4 r2 |
+	r2 r8 d'8 e'8 d'8 |
+	\repeat volta 2 {
+	g'8 g'8 g'8 g'8 g'8 d'8 e'8 d'8 |
+	g'8 g'8 g'8 g'8 g'8 d'8 e'8 d'8 |
+	g'4 g'4 g'4 r8 g'8 |
+	r2 r4 e'8 d'8 |
+	g'8 g'8 a'8 a'8 g'8 g'8 a'8 a'8 |
+	g'8 g'8 a'8 a'8 g'8 g'8 e'8 d'8 |
+	g'4 g'4 g'4 r8 g'8 |
+	r2 r4 g'8 g'8 |
+	a'4 a'8 a'8 a'8 a'8 a'8 a'8 |
+	g'8 g'8 g'8 g'8 ~ g'8 g'8 e'8 d'8 |
+	g'4 g'4 g'4 r8 g'8 |
+	R1 |
+	bes'4 a'4 g'4 e'8 g'8 |
+	r8 g4. a4 b4 |
+	bes'4 a'4 g'4 e'8 g'8 |
+	r8 g4. a4 b4 |
+	bes'4 a'4 g'4 e'8 g'8 |
+	r8 c'4. d'4 e'4 |
+	bes'4 a'4 g'4 e'8 g'8 |
+	r8 g4. a4 b4 |
+	a'1 |
+	g'1 |
+	} \alternative {
+	{
+	bes'4 a'4 g'4 e'8 g'8 |
+	r2 r8 d'8 e'8 d'8 |
+	}
+	{
+	bes'4 a'4 g'4 e'8 g'8 |
+	}
+	}
+	R1 |
+	\endBar
+}
+{% endif %}

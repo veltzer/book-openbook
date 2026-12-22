@@ -1,0 +1,172 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "In My Life"
+style = "Rock"
+composer = "John Lennon, Paul McCartney"
+poet = "John Lennon, Paul McCartney"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2478ae66-bb9c-5251-bd19-f3d036397df1"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Lennon, Paul McCartney - In My Life.mxl.
+	- source revision: http://wikifonia.org/node/6398/revisions/15344/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 43, 44.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 20: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a1 |
+	e1 |
+	a1 |
+	e1:7 | \myEndLine
+	\repeat volta 2 {
+	a2 e2 |
+	fis2:m a2/g |
+	d2 d2:m |
+	a1 | \myEndLine
+	s2 e2 |
+	fis2:m a2/g |
+	d2 d2:m |
+	a1 | \myEndLine
+	fis1:m |
+	d1 |
+	g1 |
+	a1 | \myEndLine
+	fis1:m |
+	b1:7 |
+	d1:m |
+	} \alternative {
+	{
+	a1 | \myEndLine
+	s1 |
+	e1 | \myEndLineVoltaNotLast
+	}
+	{
+	a1 | \myEndLineVoltaLast
+	}
+	}
+	a2 e2 |
+	fis2:m a2/g |
+	d2 d2:m |
+	a1 | \myEndLine
+	s2 e2 |
+	fis4.:1.5 a1*5/8:7 |
+	d2 d2:m |
+	a1 | \myEndLine
+	fis1:1.5 |
+	d1:1.5 |
+	g2:1.5 g2 |
+	a2.:1.5 a4 | \myEndLine
+	fis1:1.5 |
+	b1 |
+	d1:m |
+	a1 | \myEndLine
+	s2.. e8 |
+	s1 |
+	d1:m/f |
+	s2 | \myEndLine
+	a1 |
+	e4 e2.:7 |
+	a1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	cis'4 a'4 cis'8 d'8 e'8 gis'8 ~ |
+	gis'1 |
+	cis'4 a'4 cis'8 d'8 e'8 gis'8 ~ |
+	gis'2. e'8 fis'8 |
+	\repeat volta 2 {
+	b'4 a'4 b'4 cis''4 |
+	e''8 d''8 r4 r4 b'8 cis''8 |
+	b'4. cis''16 b'16 a'4. f'8 |
+	e'4 cis''8 cis''8 ~ cis''4 e'8 fis'8 |
+	b'4 a'4 b'4 cis''4 |
+	e''8 d''8 r4 r4 b'8 cis''8 |
+	b'4. cis''16 b'16 a'4. f'8 |
+	e'4 cis''8 cis''8 ~ cis''4 a'8 b'8 |
+	cis''8 b'8 b'8 a'8 a'8 fis'8 fis'8 a'8 |
+	cis''8 b'8 r4 r4 r8 cis''8 |
+	d''8 cis''8 b'8 a'8 ~ a'4. f'8 |
+	e'8 cis''8 cis''8 cis''8 ~ cis''4 a'8 b'8 |
+	cis''8 b'8 b'8 a'8 a'8 fis'8 fis'8 a'8 |
+	cis''8 b'8 r4 r4 r8 e'8 |
+	c''8 b'4 a'16 b'16 a'4. f'8 |
+	} \alternative {
+	{
+	e'4 cis''8 cis''8 ~ cis''4 r4 |
+	cis'4 a'4 cis'8 d'8 e'8 gis'8 ~ |
+	gis'2. e'8 fis'8 |
+	}
+	{
+	e'4 cis''8 cis''8 ~ cis''4 r4 |
+	}
+	}
+	a8 e'16 a'16 cis''8 a'8 e'8 \once \omit TupletBracket \times 2/3 { b16 e'16 gis'16 } b'8 e'8 |
+	fis'8 fis16 cis'16 fis'8 g'8 ~ g'8 a'8 g''8 d'8 |
+	d'8 \once \omit TupletBracket \times 2/3 { a16 d'16 a'16 } d''8 d''8 d'8 \once \omit TupletBracket \times 2/3 { a16 d'16 a'16 } f''8 f''8 |
+	a8 \once \omit TupletBracket \times 2/3 { a16 d'16 a'16 } e''8 a''8 ~ a''8 cis''8 a'8 a'8 |
+	a8 e'16 a'16 cis''8 a'8 e8 \once \omit TupletBracket \times 2/3 { b16 e'16 gis'16 } b'8 e'8 |
+	fis'8 fis16 cis'16 fis'8 g'8 ~ g'8 a'8 g''8 d'8 |
+	d'8 \once \omit TupletBracket \times 2/3 { d'16 a'16 d''16 } fis''8 a''8 d'8 d'16 a'16 f''8 a'8 |
+	a8 a16 e'16 cis''8 a'8 a8 a8 fis'8 a'8 |
+	cis''8 b'8 b'8 a'8 a'8 fis'8 fis'8 a'8 |
+	cis''8 cis''8 r4 r4 r8 cis''8 |
+	d''8 cis''8 b'8 a'8 ~ a'4. f'8 |
+	e'4 cis''8 cis''8 ~ cis''4 r8 b'8 |
+	cis''8 b'8 b'8 a'8 a'8 fis'8 fis'8 a'8 |
+	cis''8 b'8 r4 r4 r8 e'8 |
+	c''8 b'4 a'16 b'16 a'4. f'8 |
+	e'4 cis''8 cis''8 ~ cis''4 r4 |
+	cis'4 a'4 cis'8 d'8 e'8 gis'8 |
+	gis'4. r8 r4 r8 e''8 |
+	c'''8 b''4 a''16 b''16 a''4 \fermata r8 f'8 |
+	\time 2/4 e'4 cis''4 |
+	\time 4/4 cis''4 r4 cis'8 d'8 e'8 gis'8 |
+	gis'4 gis'8 fis'8 gis'2 |
+	a'1 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,131 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Puppy Love"
+style = "Pop"
+composer = "Paul Anka"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e25b8108-ca9a-5bab-8e5c-8ab193b5628d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Paul Anka - Puppy Love.mxl.
+	- source revision: http://wikifonia.org/node/3835/revisions/5046/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	d1:m7 |
+	g1:7 |
+	c1 | \myEndLine
+	s2 a2:m7 |
+	d1:m7 |
+	g1:7 |
+	c1 | \myEndLine
+	s2 a2:m7 |
+	d1:m7 |
+	g1:7 |
+	c1 | \myEndLine
+	s2 a2:m7 |
+	d1:m7 |
+	g1:7 |
+	c1 | \myEndLine
+	s1 |
+	f1 |
+	f1:m |
+	c2 g2:7 | \myEndLine
+	c1 |
+	f1 |
+	c2 a2:7 |
+	d1:7 | \myEndLine
+	g1:7 |
+	s1 |
+	d1:m7 |
+	g1:7 | \myEndLine
+	c1 |
+	s2 a2:m7 |
+	d1:m7 |
+	g1:7 | \myEndLine
+	c1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r4 e'8 f'8 g'8 e'8 e'8 c'8 |
+	e'4 f'8 e'8 d'2 |
+	r4 d'8 e'8 g'8 e'8 d'8 c'8 |
+	g1 |
+	r4 e'8 f'8 g'8 e'8 e'8 c'8 |
+	e'4 f'8 e'8 d'2 |
+	r4 b8 c'8 d'8 e'8 c'8 a8 |
+	d'4 c'2 r4 |
+	r4 e'8 f'8 g'8 e'8 d'8 c'8 |
+	e'4 f'8 e'8 d'2 |
+	r4 d'8 e'8 g'8 e'8 d'8 c'8 |
+	g1 |
+	r4 e'8 f'8 g'8 e'8 d'8 c'8 |
+	e'4 f'8 e'8 d'2 |
+	r8 b8 b8 c'8 d'8 e'8 c'8 a8 |
+	d'4 c'2 r4 |
+	r2 r4 c''4 |
+	c''4. a'8 c''4. a'8 |
+	c''8 as'8 as'4 c''4. as'8 |
+	g'4. g'8 a'8 g'8 f'4 |
+	e'4 g'2 c''4 |
+	c''4 a'8 b'8 c''4 d''8 c''8 |
+	b'4 g'8 a'8 b'4 g'8 g'8 |
+	a'4 a'8 a'8 a'4 g'8 fis'8 |
+	g'1 |
+	r4 e'8 f'8 g'8 e'8 d'8 c'8 |
+	e'4 f'8 e'8 d'2 |
+	r4 d'8 e'8 g'8 e'8 d'8 c'8 |
+	g1 |
+	r4 e'8 f'8 g'8 g'8 e'8 e'8 |
+	e'4 d'2. |
+	r4 b8 c'8 d'8 e'8 c'8 a8 |
+	d'4 c'2. ~ |
+	c'2. r4 |
+	\endBar
+}
+{% endif %}

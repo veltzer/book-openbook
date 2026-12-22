@@ -1,0 +1,107 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "All Creatures of Our God and King"
+style = "Gospel"
+composer = "Traditional"
+poet = "St. Francis of Assisi"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "28921d35-e670-57bc-b8ee-885dbf3397f2"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Geistliche Kirchengesang, St. Francis of Assisi - All Creatures of Our God and King.mxl.
+	- source revision: http://wikifonia.org/node/20466/revisions/27048/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	c2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	d4 g4 c4 |
+	d4 g4 c4 |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2 a4:m |
+	d4:m c4 a4:m | \myEndLine
+	d4:m c2 |
+	d4 g4 c4 |
+	d4 g4 e4:m |
+	d2:m g4 | \myEndLine
+	c2
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	\partial 4 c'4 |
+	c'8 d'8 e'8 c'8 e'8 f'8 |
+	g'2 c'4 |
+	c'8 d'8 e'8 c'8 e'8 f'8 |
+	g'2 c''8 b'8 |
+	a'4 g'4 c''8 b'8 |
+	a'4 g'4 \fermata c''4 |
+	c''8 g'8 g'8 f'8 e'8 f'8 |
+	g'2 c''4 |
+	c''8 g'8 g'8 f'8 e'8 f'8 |
+	g'2 f'8 e'8 |
+	d'4 c'4 f'8 e'8 |
+	d'4 c'4 c''8 b'8 |
+	a'4 g'4 c''8 b'8 |
+	a'4 g'4 f'8 e'8 |
+	d'2. |
+	c'2
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	"1. All" crea -- tures of our God and King, Lift up your voice and with us sing, Al --
+	le -- lu -- ia! Al -- le -- lu -- ia! Thou burn -- ing sun with gold -- en beam, thou
+	sil -- ver moon with soft -- er gleam, O _ praise Him, O _ praise Him Al -- le -- lu --
+	ia! Al -- le -- lu -- ia! Al -- le -- lu -- ia!
+}
+{% endif %}

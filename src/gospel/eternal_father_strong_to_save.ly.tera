@@ -1,0 +1,90 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Eternal Father, Strong to Save"
+style = "Gospel"
+composer = "John B. Dykes"
+poet = "William Whiting"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1da0835e-9caf-50f3-9326-f9943ca24585"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John B. Dykes, William Whiting - Eternal Father, Strong to Save.mxl.
+	- source revision: http://wikifonia.org/node/20082/revisions/26511/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	c1 |
+	f2 c4 g4 |
+	a4:m7 d4:sus4 g2 | \myEndLine
+	d4:sus4 d4 g2 |
+	g2:7 c2 |
+	a2:7 d4 b4 |
+	e4:m fis4:m7 e4:m a4:m | \myEndLine
+	e4:m b4 e2:m |
+	c2:7 f2 |
+	d2:7 g2:7 |
+	c4 d4:7 c2 | \myEndLine
+	g4.:7 c1*5/8 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 4 c'4 |
+	e'4. e'8 g'4 g'4 |
+	a'4 a'4 g'4 g'4 |
+	c''4 d''4 b'4 g'4 |
+	g'4 fis'4 g'4 d'4 |
+	f'4. f'8 e'4 e'4 |
+	g'4. g'8 fis'4 b'4 |
+	g'4 fis'4 e'4 a'4 |
+	g'4 fis'4 e'4 e'4 |
+	e'4. e'8 f'4 f'4 |
+	fis'4. fis'8 g'4 g'4 |
+	g'4 a'4 g'4 e'4 |
+	d'4. c'8 c'2 \fermata |
+	\endBar
+}
+{% endif %}

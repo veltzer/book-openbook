@@ -1,0 +1,96 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Yankee Doodle"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e0fa1360-d6b6-5358-89ea-8353410c37c3"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Tradition Folk Song - Yankee Doodle.mxl.
+	- source revision: http://wikifonia.org/node/10792/revisions/14568/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g4 d4:7 |
+	g4 d4:7 |
+	g4 d4:7 |
+	g4 d4:7 | \myEndLine
+	g2 |
+	c4 a4:m |
+	d4:7 a8 d8:7 |
+	g2 | \myEndLine
+	c2 |
+	s2 |
+	g2 |
+	s2 | \myEndLine
+	c2 |
+	s2 |
+	g4 d4 |
+	g2 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key g \major
+
+	d'16 g'16 g'8 a'8 b'8 |
+	g'8 b'8 a'8 fis'8 |
+	g'8 g'8 a'8 b'8 |
+	g'4 fis'8 d'8 |
+	g'8 g'8 a'8 b'8 |
+	c''8 b'8 a'8 g'8 |
+	fis'8 d'8 e'8 fis'8 |
+	g'4 g'8 r8 |
+	e'8. fis'16 e'8 d'8 |
+	e'8 fis'8 g'4 |
+	d'8. e'16 d'8 c'8 |
+	b8 c'8 d'4 |
+	e'8. fis'16 e'8 d'8 |
+	e'8 fis'8 g'8 e'8 |
+	d'8 g'8 fis'8 a'8 |
+	g'4 g'8 r8 |
+	\endBar
+}
+{% endif %}

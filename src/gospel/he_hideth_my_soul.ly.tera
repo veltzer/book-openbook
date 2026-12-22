@@ -1,0 +1,102 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "He Hideth My Soul"
+style = "Gospel"
+composer = "William J. Kirkpatrick"
+poet = "Fanny J. Crosby"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "4f4e32e0-8213-5cbe-9094-1fae98caa338"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/William J. Kirkpatrick, Fanny J. Crosby - He Hideth My Soul.mxl.
+	- source revision: http://wikifonia.org/node/20692/revisions/27361/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 c8 |
+	s2. |
+	f4. c4. |
+	s2. | \myEndLine
+	g2. |
+	c2. |
+	f2. |
+	c4. g4. | \myEndLine
+	c2. |
+	g2.:7 |
+	c2. |
+	g2.:7 | \myEndLine
+	c2. |
+	s2. |
+	f2. |
+	c4. g4. | \myEndLine
+	c1*5/8 f8 |
+	c4. g4.:7 |
+	c1*5/8
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 80
+	\time 6/8
+	\key c \major
+
+	\partial 8 g'8 |
+	g'8. f'16 e'8 e'8 d'8 c'8 |
+	a'8. a'16 a'8 g'4 g'8 |
+	g'8. f'16 e'8 e'8 f'8 e'8 |
+	d'4. ~ d'4 g'8 |
+	g'8. f'16 e'8 e'8 d'8 c'8 |
+	a'8. a'16 a'8 c''4 a'8 |
+	g'8. g'16 g'8 g'8 f'8 d'8 |
+	c'4. ~ c'4 g'8 |
+	b'8. b'16 b'8 b'4 a'16 b'16 |
+	c''8. b'16 a'8 g'4 g'8 |
+	f'8 e'8 f'8 d'8 a'8 g'8 |
+	e'4. ~ e'4 g'8 |
+	c''8. c''16 c''8 c''4 c''16 c''16 |
+	d''8. c''16 a'8 c''4 a'8 |
+	g'8. g'16 g'8 g'8 g'8 g'8 |
+	g'4. ~ g'4 a'8 |
+	g'8. e'16 c'8 f'8. b16 b8 |
+	c'4. ~ c'4
+	\endBar
+}
+{% endif %}

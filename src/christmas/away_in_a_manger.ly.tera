@@ -1,0 +1,104 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Away In A Manger"
+style = "Christmas"
+composer = "James R. Murray"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "348b5e8d-28a6-500f-b7a5-693c767c6f73"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/James R. Murray - Away In A Manger.mxl.
+	- source revision: http://wikifonia.org/node/13667/revisions/25383/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	f2. |
+	s2. |
+	bes2. | \myEndLine
+	f2. |
+	c2.:7 |
+	s2. |
+	bes4 f2 | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	bes2. | \myEndLine
+	f2. |
+	c2.:7 |
+	f2. |
+	g2:m c4:7 | \myEndLine
+	f2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key f \major
+
+	r2 c''4 |
+	c''4. bes'8 a'4 |
+	a'4. g'8 f'4 |
+	f'4 e'4 d'4 |
+	c'2 c'4 |
+	c'4. d'8 c'4 |
+	c'4 g'4 e'4 |
+	d'4 c'4 f'4 |
+	a'2 c''4 |
+	c''4. bes'8 a'4 |
+	a'4. g'8 f'4 |
+	f'4 e'4 d'4 |
+	c'2 c'4 |
+	bes'4. a'8 g'4 |
+	a'4 g'4 f'4 |
+	g'4 d'4 e'4 |
+	f'2 r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	A -- way in a man -- ger, No crib for a bed, The lit -- tle Lord Je -- sus Laid down His
+	sweet "head;" The stars in the sky _ looked down where He lay, The lit -- tle Lord Je --
+	sus a -- sleep on the hay.
+}
+{% endif %}

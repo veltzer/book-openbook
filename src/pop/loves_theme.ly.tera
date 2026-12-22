@@ -1,0 +1,182 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Love's Theme"
+style = "Pop"
+composer = "Barry White"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "24822ce5-5bf6-5dff-b96d-36a1e10c0eac"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Barry White - Love's Theme.mxl.
+	- source revision: http://wikifonia.org/node/21238/revisions/28044/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d1 |
+	s1 |
+	b1:m |
+	s1 | \myEndLine
+	d1 |
+	s1 |
+	b1:m |
+	s1 | \myEndLine
+	e1:m7 |
+	s1 |
+	e1:m7.5- |
+	s1 | \myEndLine
+	d1:maj7 |
+	b1:m9 |
+	e1:m7 |
+	} \alternative {
+	{
+	a2:11 a2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	a2:11 a2:7 | \myEndLineVoltaLast
+	}
+	}
+	d1 |
+	s1*5/6 ees1*1/6 |
+	e1:m |
+	s1*2/3 d1*1/6 ees1*1/6 | \myEndLine
+	e1:m |
+	s1*2/3 d1*1/6 ees1*1/6 |
+	e1:m |
+	s1 | \myEndLine
+	d1 |
+	b1:m |
+	e1:m7 |
+	a1:7 | \myEndLine
+	s1 |
+	d1 |
+	s1 |
+	b1:m | \myEndLine
+	s1 |
+	d1 |
+	s1 |
+	b1:m | \myEndLine
+	s1 |
+	e1:m7 |
+	s1 |
+	e1:m7.5- | \myEndLine
+	s1 |
+	d1:maj7 |
+	b1:m9 |
+	e1:m7 | \myEndLine
+	a4.:11 a2:7 e8:m7 |
+	\repeat volta 2 {
+	d1:maj7 |
+	b1:m9 |
+	e1:m7 | \myEndLine
+	a2:11 a4.:7 e8:m7 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key d \major
+
+	\repeat volta 2 {
+	a'1 ~ |
+	a'2 fis'4 cis''4 |
+	cis''4. b'8 b'2 ~ |
+	b'2. fis'8 b'8 |
+	a'1 ~ |
+	a'2 fis'4 e''4 |
+	e''4. d''8 d''2 ~ |
+	d''2 cis''4. b'8 |
+	d''4 b'8 g'8 ~ g'2 ~ |
+	g'4. b'8 d''4. e''8 |
+	d''4 bes'8 g'8 ~ g'2 ~ |
+	g'4. g'8 g'8 a'8 bes'8 d''8 |
+	cis''4 d''8 cis''8 ~ cis''8 d''8 cis''8 d''8 |
+	cis''4 d''8 cis''8 ~ cis''4. cis''8 |
+	d''4 e''8 d''8 ~ d''8 e''8 d''8 e''8 |
+	} \alternative {
+	{
+	fis''4. e''8 fis''4 e''4 |
+	}
+	{
+	fis''4. e''8 fis''4 g'4 |
+	}
+	}
+	a'1 ~ |
+	a'2 \times 2/3 { r4 d''4 es''4 } |
+	e''2 r2 |
+	r2 \times 2/3 { r4 d''4 es''4 } |
+	e''2 r2 |
+	r2 \times 2/3 { r4 d''4 es''4 } |
+	e''2 r2 |
+	R1 |
+	\times 2/3 { b'4 a'4 b'4 ~ } b'8 a'8 b'8 a'8 |
+	\times 2/3 { b'4 a'4 b'4 ~ } b'8 a'8 b'8 a'8 |
+	\times 2/3 { b'4 a'4 b'4 ~ } b'8 a'8 b'8 a'8 |
+	R1 |
+	r2 r8 fis'8 g'8 b'8 |
+	a'1 ~ |
+	a'2 fis'4 cis''4 |
+	cis''4. b'8 b'2 ~ |
+	b'2. fis'8 b'8 |
+	a'1 ~ |
+	a'2 fis'4 e''4 |
+	e''4. d''8 d''2 ~ |
+	d''2 cis''4. b'8 |
+	d''4 b'8 g'8 ~ g'2 ~ |
+	g'4. b'8 d''4. e''8 |
+	d''4 bes'8 g'8 ~ g'2 ~ |
+	g'4. g'8 g'8 a'8 bes'8 d''8 |
+	cis''4 d''8 cis''8 ~ cis''8 d''8 cis''8 d''8 |
+	cis''4 d''8 cis''8 ~ cis''4. cis''8 |
+	d''4 e''8 d''8 ~ d''8 e''8 d''8 e''8 |
+	fis''4 e''8 fis''8 ~ fis''4. d''8 |
+	\repeat volta 2 {
+	cis''4 d''8 cis''8 ~ cis''8 d''8 cis''8 d''8 |
+	cis''4 d''8 cis''8 ~ cis''4. cis''8 |
+	d''4 e''8 d''8 ~ d''8 e''8 d''8 e''8 |
+	fis''4 e''8 fis''8 ~ fis''4. d''8 |
+	}
+	\endBar
+}
+{% endif %}

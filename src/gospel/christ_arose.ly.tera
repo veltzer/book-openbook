@@ -1,0 +1,113 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Christ Arose"
+style = "Gospel"
+composer = "Robert Lowry"
+poet = "Robert Lowry"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "0ed28757-628b-551a-93ac-87a70a436730"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Robert Lowry - Christ Arose.mxl.
+	- source revision: http://wikifonia.org/node/21377/revisions/28212/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	f2 c2 |
+	g1 |
+	c1 | \myEndLine
+	f1 |
+	c1 |
+	a2:m g4 d4:7 |
+	g1 | \myEndLine
+	c1 |
+	s1 |
+	s2 f2 |
+	c1 | \myEndLine
+	g1 |
+	a4:m f4 c2 |
+	f2 d2:7 |
+	g4:7 a2:m g4:7 | \myEndLine
+	c1 |
+	f1 |
+	c2 g2 |
+	c1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	g'2 g'4 a'4 |
+	a'4 g'4 g'2 |
+	g'2 f'4 a'4 |
+	a'2 g'2 |
+	a'2 b'4 c''4 |
+	c''4 g'4 g'2 |
+	a'2 g'4 fis'4 |
+	g'1 |
+	c'4 c'8. c'16 e'4 g'8. g'16 |
+	c''2. c''8. d''16 |
+	e''4 c''4 d''8. c''16 b'8. a'16 |
+	g'2. b'8. c''16 |
+	d''4 d''4 d''8. c''16 d''8. e''16 |
+	c''4 a'4 g'4 g'8. g'16 |
+	a'4 a'4 a'8. d''16 d''8. c''16 |
+	b'4 c''4 d''4 \fermata g'8. g'16 |
+	e''2. d''8. c''16 |
+	f''2. e''8. d''16 |
+	c''4 g'4 e''4. d''8 |
+	c''1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	"1. Low" in the grave He lay, Je -- sus my Sav -- iour. Wait -- ing the com -- ing day,
+	Je -- sus, my Lord. Up from the grave He a -- rose, With a might -- y tri -- umph o'er His
+	foes. He a -- rose a Vic -- tor from the dark do -- main, And He lives for -- ev -- er
+	with His saints to reign. He a -- rose! He a -- rose! Hal -- le -- lu -- jah! Christ a --
+	rose.
+}
+{% endif %}

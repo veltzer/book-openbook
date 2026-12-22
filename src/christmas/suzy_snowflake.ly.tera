@@ -1,0 +1,150 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Suzy Snowflake"
+style = "Christmas"
+composer = "Roy Bennett"
+poet = "Sid Tepper"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6ad44a41-ff4e-58a9-a777-e94a8fc77ca2"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Roy Bennett, Sid Tepper - Suzy Snowflake.mxl.
+	- source revision: http://wikifonia.org/node/19437/revisions/25666/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1 |
+	s2 cis2:dim7 |
+	d1:m7 |
+	g2:7sus4 g2:7 | \myEndLine
+	s1 |
+	c2/e a2:7 |
+	d2:m7 g2:7 |
+	c4 d4:m7 g2:7 | \myEndLine
+	c1 |
+	s2 cis2:dim7 |
+	g1:7 |
+	g2:7sus4 g2:7 | \myEndLine
+	g1:7 |
+	c2/e a2:7 |
+	d2:m7 g2:7 |
+	c2 c2:7 | \myEndLine
+	f1 |
+	s1 |
+	c2 g2:7 |
+	c2 c2:7 | \myEndLine
+	f1 |
+	s1 |
+	d1:7 |
+	g2:sus4 g2:7 | \myEndLine
+	c1 |
+	s2 cis2:dim7 |
+	g1:7 |
+	g2:7sus4 g2:7 | \myEndLine
+	g1:7 |
+	c2/e a2:7 |
+	} \alternative {
+	{
+	d2:m7 g2:7 |
+	c2 g2:aug7 | \myEndLineVoltaNotLast
+	}
+	{
+	d1:m7 |
+	g1:7 | \myEndLine
+	c2 f2 |
+	c1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	g'2 e'2 |
+	g'4 c''4 g'4 e'4 |
+	f'4 f'8 g'8 f'4 e'4 |
+	d'1 |
+	d''4 d''4 d''8 c''8 b'8 a'8 |
+	g'4 c''4 e'4. g'8 |
+	f'4 a'4 b4 a'4 |
+	g'1 |
+	g'2 e'2 |
+	g'4 c''4 g'4 e'4 |
+	f'4 f'8 g'8 f'4 e'4 |
+	d'1 |
+	d''4 d''4 d''8 c''8 b'8 a'8 |
+	g'4 c''4 e'4. g'8 |
+	f'4 a'4 b4 d'4 |
+	c'1 |
+	f'8 f'8 f'8 f'8 f'4 a'4 |
+	c''2 a'2 |
+	g'4 g'8 g'8 g'4 f'4 |
+	e'4 f'4 g'2 |
+	f'8 f'8 f'8 f'8 f'4 a'4 |
+	c''2 a'2 |
+	r4 r8 c''8 b'4 d'4 |
+	g'1 |
+	g'2 e'2 |
+	g'4 c''4 g'4 e'4 |
+	f'4 f'8 g'8 f'4 e'4 |
+	d'1 |
+	d''4 d''4 d''8 c''8 b'8 a'8 |
+	g'4 c''4 e'2 |
+	} \alternative {
+	{
+	f'4 a'4 b4 d'4 |
+	c'2 r2 |
+	}
+	{
+	a'2 f'2 |
+	d'2 b2 |
+	c'1 ~ |
+	c'2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

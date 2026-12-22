@@ -1,0 +1,131 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "When You And I Were Young, Maggie"
+style = "Folk"
+composer = "James Butterfield"
+poet = "George Washington Johnson"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "13ff572a-3f19-516f-8fad-9fbf72fbff4e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/James Butterfield, George Washington Johnson 1864 - (When You And I Were Young,) Maggie.mxl.
+	- source revision: http://wikifonia.org/node/5265/revisions/16019/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	f1 |
+	f1:7 |
+	bes1 | \myEndLine
+	s1 |
+	f1 |
+	s1 |
+	c1:7 | \myEndLine
+	s1 |
+	f1 |
+	f1:7 |
+	bes1 | \myEndLine
+	s1 |
+	f1 |
+	c1:7 |
+	f1 | \myEndLine
+	s1 |
+	bes1 |
+	c1:7 |
+	f1 | \myEndLine
+	s1 |
+	c1 |
+	g1:7 |
+	c1 | \myEndLine
+	c1:7 |
+	f1 |
+	g1:7 |
+	bes1 | \myEndLine
+	s4 c2.:7 |
+	f1 |
+	c1:7 |
+	f1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r2 r4 c''4 |
+	c''4 r4 a'4. g'8 |
+	f'2 g'4. f'8 |
+	f'1 |
+	d'4 f'4 r4 d'4 |
+	c'2 f'2 |
+	a'2 c''2 |
+	g'1 |
+	r2 r4 c''4 |
+	c''2 a'4. g'8 |
+	f'2 g'4. f'8 |
+	f'1 |
+	d'4 f'4 r4 d'4 |
+	c'2 f'4. a'8 |
+	c''2 g'4. a'8 |
+	f'1 |
+	r2 r4 f'4 |
+	d''2 d''4. d''8 |
+	bes'2 d''4. e''8 |
+	c''1 |
+	a'4 c''4 r4 a'4 |
+	g'2 c''2 |
+	c''4 b'4 e''4 d''4 |
+	c''4 e'4 e'4 f'4 |
+	e'2 c''4. c''8 |
+	c''2 a'4. g'8 |
+	f'2 g'4. f'8 |
+	f'1 |
+	d'4 f'4 r4 d'4 |
+	c'4 r4 f'4. a'8 |
+	c''2 g'4. a'8 |
+	f'1 |
+	f''1 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,152 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Jingle, Jingle, Jingle"
+style = "Christmas"
+composer = "Johnny Marks"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2a7d6d39-331d-54e7-86f7-a53f173a74d3"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Johnny Marks - Jingle, Jingle, Jingle.mxl.
+	- source revision: http://wikifonia.org/node/7736/revisions/10624/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 8; the archive places successive symbols at the same offset.
+	- check the first ending at source measure 31: the archived bracket stops before its repeat sign and was extended to it.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1 |
+	s1 |
+	s1 |
+	g1:7 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c2 g2:7 | \myEndLine
+	c1 |
+	c1 |
+	s1 |
+	g1:7 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	f2.:6 g4:7 |
+	c1 |
+	g1:7 |
+	c2. e4:7 | \myEndLine
+	a2.:m d4:7 |
+	g1 |
+	d1:7 |
+	g1:7 | \myEndLine
+	c1 |
+	s1 |
+	c1 |
+	g1:7 | \myEndLine
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	g1:7 |
+	c1 | \myEndLineVoltaNotLast
+	}
+	{
+	d2:m a2:7 | \myEndLineVoltaLast
+	}
+	}
+	d2:m g2:7 | \myEndLine
+	c1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+	c'4 e'4 g'4 b'4 |
+	a'4 a'2 g'8 e'8 |
+	c'4 e'4 g'4 b'4 |
+	a'1 |
+	b4 d'4 f'4 b'4 |
+	a'4 a'2 d'8 e'8 |
+	f'4 g'4 a'4 b'4 |
+	g'1 |
+	c'4 e'4 g'4 b'4 |
+	a'4 a'2 g'8 e'8 |
+	c'4 e'4 g'4 b'4 |
+	a'1 |
+	b4 d'4 f'4 b'4 |
+	a'4 a'2 d'8 e'8 |
+	f'4 g'4 a'4 b'4 |
+	c''2. c''4 |
+	d''4 a'4 a'4 b'8 d''8 |
+	c''4 g'4 g'2 |
+	b'4 a'4 g'4 f'4 |
+	e'2. e'4 |
+	a'4 e'4 e'4 fis'8 a'8 |
+	g'4 d'4 d'2 |
+	fis'4 e'4 d'4 c'4 |
+	b1 |
+	c'4 e'4 g'4 b'4 |
+	a'4 a'2 g'8 e'8 |
+	c'4 e'4 g'4 b'4 |
+	a'1 |
+	b4 d'4 f'4 b'4 |
+	a'4 a'2 d'8 e'8 |
+	} \alternative {
+	{
+	f'4 g'4 a'4 b'4 |
+	c''2. r4 |
+	}
+	{
+	f'2 g'2 |
+	}
+	}
+	a'2 b'2 |
+	c''1 ~ |
+	c''4 g'4 c''4 r4 |
+	\endBar
+}
+{% endif %}

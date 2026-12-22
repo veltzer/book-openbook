@@ -1,0 +1,150 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "More Than A Woman"
+style = "Pop"
+composer = "Barry Gibb, Robin Gibb, Maurice Gibb"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "50c43dd7-61ac-5dde-bd62-434783955175"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Barry, Robin & Maurice Gibb - More Than A Woman.mxl.
+	- source revision: http://wikifonia.org/node/21445/revisions/28316/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	des1:maj7 |
+	s1 |
+	bes1/c |
+	s1 | \myEndLine
+	\repeat volta 2 {
+	f1:maj7 |
+	s1 |
+	bes1/c |
+	s1 | \myEndLine
+	f1:maj7 |
+	s1 |
+	bes1/c |
+	s1 | \myEndLine
+	aes2 bes2 |
+	ees2:maj7 c2:m |
+	aes2 bes2 |
+	g1:m | \myEndLine
+	aes2 bes2 |
+	ees2:maj7 c2:m |
+	des1:maj7 |
+	s1 | \myEndLine
+	s1 |
+	bes1/c |
+	s1 |
+	des1:maj7 | \myEndLine
+	s1 |
+	aes1 |
+	bes1:m |
+	des1:maj7 | \myEndLine
+	s1 |
+	aes1 |
+	bes1:m |
+	des1:maj7 | \myEndLine
+	s1 |
+	bes1/c |
+	s1 |
+	}
+	\repeat volta 2 {
+	des1:maj7 | \myEndLine
+	s1 |
+	aes1 |
+	bes1:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	c''8. f'16 r8 f'8 ~ f'4 f'16 as'8. |
+	\times 2/3 { c''4 bes'4 c''4 } \times 2/3 { es''4 c''4 bes'4 } |
+	c''8. bes'16 r8 bes'8 ~ bes'4 bes'4 |
+	c''4 r8. g'16 a'16 c''8. ~ c''4 |
+	\repeat volta 2 {
+	a'8 c''8 c''8 c''16 c''16 ~ c''16 c''16 d''8 r8 c'8 |
+	a'8 c''16 c''16 ~ c''16 c''8 d''16 ~ d''8 c''16 c''16 ~ c''16 c''8 c''16 ~ |
+	c''16 bes'8 bes'16 ~ bes'16 a'8 a'16 ~ a'8 g'16 g'16 ~ g'8 r8 |
+	c''16 c''8 bes'16 bes'8 a'8 a'8 g'16 g'16 ~ g'8 f'8 |
+	a'8 c''16 c''16 ~ c''16 c''8 c''16 ~ c''16 c''8 d''16 ~ d''8 r8 |
+	a'8 c''16 c''16 ~ c''16 c''8 d''16 ~ d''8 c''8 c''8 c''8 |
+	c''8 bes'16 bes'16 ~ bes'16 a'8 a'16 ~ a'8 g'8 g'8 r8 |
+	c''16 c''8 bes'16 bes'8 a'16 a'16 ~ a'16 g'8 g'16 ~ g'8 r8 |
+	r8 c''8 c''8 c''16 c''16 ~ c''16 c''8 d''16 ~ d''8 c''8 |
+	bes'8. bes'16 ~ bes'8 c''8 ~ c''16 bes'16 g'8 r4 |
+	r8 c''8 c''8 c''16 d''16 ~ d''8 c''8 c''8 bes'8 |
+	bes'4 r4 r2 |
+	r8 c''16 c''16 ~ c''16 c''8 c''16 ~ c''8 c''16 d''16 ~ d''8 c''8 |
+	bes'8 bes'8 bes'8 c''8 ~ c''16 bes'16 g'8 r16 c''8. |
+	c''8 c''16 c''16 ~ c''16 bes'8 es''16 ~ es''8 des''8 c''8 bes'8 |
+	c''8 c''8 c''16 bes'8 c''16 ~ c''8 r8 r4 |
+	c''8 c''8 c''8 bes'16 es''16 ~ es''8 des''8 c''8 bes'8 |
+	c''8 c''16 c''16 ~ c''16 c''8 c''16 r2 |
+	d''8. c''16 a'8 d''8 ~ d''8 c''4. |
+	r8 c''8 c''8 bes'16 es''16 ~ es''8 c''4 r8 |
+	f'8. f'16 r8 f'8 ~ f'2 |
+	r8 es'8 es'8 f'8 as'8 bes'8 c''8 bes'8 ~ |
+	bes'16 as'16 f'8 r4 r2 |
+	r8 c''8 c''8 bes'16 es''16 ~ es''8 c''4 r8 |
+	f'8. f'16 r8 f'8 ~ f'2 |
+	r8 es'8 es'8 f'8 as'8 bes'8 c''8 bes'8 ~ |
+	bes'16 as'16 f'8 r4 r2 |
+	c''8. f'16 r8 f'8 ~ f'4 f'16 as'8. |
+	\times 2/3 { c''4 bes'4 c''4 } \times 2/3 { es''4 c''4 bes'4 } |
+	c''8. bes'16 r8 bes'8 ~ bes'8 c''4. ~ |
+	c''8 d''8 ~ d''16 c''16 a'8 d''8 c''4. |
+	}
+	\repeat volta 2 {
+	r8 c''8 c''8 bes'16 es''16 ~ es''8 c''4 r8 |
+	f'8. f'16 r8 f'8 ~ f'2 |
+	r8 es'8 es'8 f'8 as'8 bes'8 c''8 bes'8 ~ |
+	bes'16 as'16 f'8 r4 r2 |
+	}
+	\endBar
+}
+{% endif %}

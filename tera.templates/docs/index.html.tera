@@ -278,7 +278,7 @@
 			<p class="sub">Hundreds of jazz standards, beautifully engraved with LilyPond, free forever.</p>
 			<div class="stats">
 				<span class="stat"><b id="tune-count">Hundreds of</b> tunes</span>
-				<span class="stat"><b>5</b> books</span>
+				<span class="stat"><b>10</b> books</span>
 				<span class="stat"><b>PDF</b>, PostScript and LilyPond</span>
 				<span class="stat"><b>{{ project.LICENSE_TYPE }}</b> licensed</span>
 			</div>
@@ -292,8 +292,8 @@
 		<main>
 			<section id="tunes">
 				<p class="eyebrow">Find a tune</p>
-				<h2>Every tune in the book</h2>
-				<p class="lead">Search by title or composer. Clicking a tune opens the PDF right at its page.</p>
+				<h2>Every tune in the books</h2>
+				<p class="lead">Search by title or composer. Clicking a tune opens its book right at its page.</p>
 				<div class="search">
 					<input id="tune-search" type="search" placeholder="Search, e.g. Monk, Autumn, Gershwin..." aria-label="Search tunes"/>
 					<span class="count" id="tune-shown"></span>
@@ -320,13 +320,43 @@
 						<span class="icon">🇮🇱</span>
 						<h3>Israeli songbook</h3>
 						<p>Israeli songs with melody and chords.</p>
-						<div class="formats"><a href="output/israeli.pdf">PDF</a><a href="output/israeli.ps">PostScript</a><a href="output/israeli.ly">LilyPond</a></div>
+						<div class="formats"><a href="output/israeli.pdf">PDF</a><a href="output/israeli.ps">PostScript</a><a href="output/israeli.ly">LilyPond</a><a href="output/israeli.csv">forScore index</a></div>
 					</div>
 					<div class="card book">
 						<span class="icon">🎸</span>
 						<h3>Rock book</h3>
-						<p>Rock and pop songs.</p>
-						<div class="formats"><a href="output/rockbook.pdf">PDF</a><a href="output/rockbook.ps">PostScript</a><a href="output/rockbook.ly">LilyPond</a></div>
+						<p>Rock songs with melody and chords.</p>
+						<div class="formats"><a href="output/rockbook.pdf">PDF</a><a href="output/rockbook.ps">PostScript</a><a href="output/rockbook.ly">LilyPond</a><a href="output/rockbook.csv">forScore index</a></div>
+					</div>
+					<div class="card book">
+						<span class="icon">🤠</span>
+						<h3>Country book</h3>
+						<p>Country songs with melody and chords.</p>
+						<div class="formats"><a href="output/country.pdf">PDF</a><a href="output/country.ps">PostScript</a><a href="output/country.ly">LilyPond</a><a href="output/country.csv">forScore index</a></div>
+					</div>
+					<div class="card book">
+						<span class="icon">🎤</span>
+						<h3>Pop book</h3>
+						<p>Pop songs and television themes with melody and chords.</p>
+						<div class="formats"><a href="output/pop.pdf">PDF</a><a href="output/pop.ps">PostScript</a><a href="output/pop.ly">LilyPond</a><a href="output/pop.csv">forScore index</a></div>
+					</div>
+					<div class="card book">
+						<span class="icon">🪕</span>
+						<h3>Folk book</h3>
+						<p>Folk and traditional songs with melody and chords.</p>
+						<div class="formats"><a href="output/folk.pdf">PDF</a><a href="output/folk.ps">PostScript</a><a href="output/folk.ly">LilyPond</a><a href="output/folk.csv">forScore index</a></div>
+					</div>
+					<div class="card book">
+						<span class="icon">🙏</span>
+						<h3>Gospel book</h3>
+						<p>Gospel songs, spirituals and hymns with melody and chords.</p>
+						<div class="formats"><a href="output/gospel.pdf">PDF</a><a href="output/gospel.ps">PostScript</a><a href="output/gospel.ly">LilyPond</a><a href="output/gospel.csv">forScore index</a></div>
+					</div>
+					<div class="card book">
+						<span class="icon">🎄</span>
+						<h3>Christmas book</h3>
+						<p>Christmas songs and carols with melody and chords.</p>
+						<div class="formats"><a href="output/christmas.pdf">PDF</a><a href="output/christmas.ps">PostScript</a><a href="output/christmas.ly">LilyPond</a><a href="output/christmas.csv">forScore index</a></div>
 					</div>
 					<div class="card book">
 						<span class="icon">🥁</span>
@@ -430,7 +460,7 @@
 				list.replaceChildren(...shown.map(t => {
 					const li = document.createElement("li");
 					const a = document.createElement("a");
-					a.href = "output/openbook.pdf#page=" + t.page;
+					a.href = "output/" + t.book + ".pdf#page=" + t.page;
 					const name = document.createElement("span");
 					name.className = "title";
 					name.textContent = t.title;
@@ -440,7 +470,7 @@
 					name.appendChild(composer);
 					const page = document.createElement("span");
 					page.className = "page";
-					page.textContent = "p. " + t.page;
+					page.textContent = (t.book === "openbook" ? "" : t.book + " ") + "p. " + t.page;
 					a.append(name, page);
 					li.appendChild(a);
 					return li;
@@ -453,16 +483,21 @@
 				}
 				document.getElementById("tune-shown").textContent = shown.length + " of " + tunes.length + " tunes";
 			}
-			fetch("output/openbook.csv")
-				.then(response => response.ok ? response.text() : Promise.reject(response.status))
-				.then(text => {
-					const tunes = parseCsv(text).slice(1).filter(r => r.length >= 5 && r[0]).map(r => ({ title: r[0], page: r[2], composer: r[4] }));
+			function loadBook(book) {
+				return fetch("output/" + book + ".csv")
+					.then(response => response.ok ? response.text() : Promise.reject(response.status))
+					.then(text => parseCsv(text).slice(1).filter(r => r.length >= 5 && r[0]).map(r => ({ book: book, title: r[0], page: r[2], composer: r[4] })))
+					.catch(() => []);
+			}
+			Promise.all(["openbook", "country", "pop", "rockbook", "folk", "gospel", "christmas", "israeli"].map(loadBook))
+				.then(books => {
+					const tunes = books.flat();
+					if (!tunes.length) { return; }
 					document.getElementById("tune-count").textContent = tunes.length;
 					const search = document.getElementById("tune-search");
 					search.addEventListener("input", () => render(tunes, search.value));
 					render(tunes, "");
-				})
-				.catch(() => {});
+				});
 		</script>
 	</body>
 </html>

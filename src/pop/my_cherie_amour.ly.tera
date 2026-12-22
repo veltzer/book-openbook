@@ -1,0 +1,154 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "My Cherie Amour"
+style = "Pop"
+composer = "Stevie Wonder, Sylvia Moy, Henry Cosby"
+poet = "Stevie Wonder, Sylvia Moy, Henry Cosby"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3518aa56-149c-55f1-bfff-9b9f67702dbf"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Stevie Wonder, Sylvia Moy, Henry Cosby - My Cherie Amour.mxl.
+	- source revision: http://www.wikifonia.org/node/2395/revisions/3010/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	\repeat volta 2 {
+	g1:maj7 |
+	c1:11 |
+	f1:maj7 | \myEndLine
+	d2:7sus4 d2:7 |
+	g1:maj7 |
+	c1:11 |
+	f1:maj7 | \myEndLine
+	d2:7sus4 d2:7 |
+	c1:maj7 |
+	d2:7sus4 d2:7 |
+	f1:9 | \myEndLine
+	e1:7 |
+	a1:7 |
+	d1:7 |
+	} \alternative {
+	{
+	g1:6 | \myEndLine
+	s2 d2:aug7 | \myEndLineVoltaNotLast
+	}
+	{
+	g1:maj7 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	\repeat volta 2 {
+	c4.:maj7 c4.:6 c4 |
+	f2:maj7 f4:6 f4:maj7 |
+	s1 | \myEndLine
+	} \alternative {
+	{
+	g1:maj7 | \myEndLineVoltaNotLast
+	}
+	{
+	g2:maj7 d2:7 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	c4.:maj7 c4.:6 c4 |
+	f2:maj7 f4:6 f4:maj7 |
+	s1 | \myEndLine
+	g1:maj7 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 2 d'4 e'8 d'8 |
+	\repeat volta 2 {
+	\textMark \markup { \musicglyph "scripts.segno" } fis'4 e'8 fis'8 ~ fis'4. r8 |
+	f'8 f'8 f'8 f'8 g'8 a'4 e'8 ~ |
+	e'1 |
+	r2 d'4 e'8 d'8 |
+	fis'4 e'8 fis'8 ~ fis'4 r4 |
+	f'8 f'8 f'8 f'8 g'8 a'4 e'8 ~ |
+	e'1 |
+	r2 g'4 a'8 g'8 |
+	b'4 a'8 b'8 ~ b'2 |
+	b'8 b'8 b'8 b'8 c''8 d''4 b'8 |
+	a'4 b'8 b'8 ~ b'2 |
+	b'8 b'8 b'8 b'8 c''4 d''8 b'8 ~ |
+	b'4 a'8 g'8 ~ g'2 |
+	b'8 b'8 b'8 b'8 c''8 d''4 b'8 |
+	} \alternative {
+	{
+	g'1 ~ |
+	g'2 d'4 e'4 |
+	}
+	{
+	g'1 ~ |
+	}
+	}
+	g'2 d'4 e'4 ^ "To Coda" |
+	\repeat volta 2 {
+	b'4. a'8 ~ a'4 g'4 |
+	e'2 d'4 e'4 |
+	b'4. a'8 ~ a'4 e'4 |
+	} \alternative {
+	{
+	b'2 d'4 e'4 |
+	}
+	{
+	b'2 d'4 e'4 ^ "D.S. al Coda" |
+	}
+	}
+	\repeat volta 2 {
+	\textMark \markup { \musicglyph "scripts.coda" } b'4. a'8 ~ a'4 g'4 |
+	e'2 d'4 e'4 |
+	b'4. a'8 ~ a'4 g'4 |
+	b'2 d'4 e'4 |
+	}
+	\endBar
+}
+{% endif %}

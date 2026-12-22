@@ -1,0 +1,117 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "La Bamba"
+style = "Rock"
+composer = "Ritchie Valens"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "fe9a1d9f-2d0d-5f1b-92f8-fb7cfc34551b"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Ritchie Valens - La Bamba.mxl.
+	- source revision: http://wikifonia.org/node/380/revisions/497/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	c2 f2 |
+	g1:7 |
+	c2 f2 | \myEndLine
+	g1:7 |
+	c2 f2 |
+	g1:7 |
+	c2 f2 | \myEndLine
+	g1:7 |
+	c2 f2 |
+	g1:7 |
+	c2 f2 | \myEndLine
+	g1:7 |
+	c2 f2 |
+	g1:7 |
+	c2 f2 | \myEndLine
+	g1:7 |
+	c2 f2 |
+	g1:7 |
+	c2 f2 | \myEndLine
+	g1:7 |
+	\repeat volta 2 {
+	c2 f2 |
+	g1:7 |
+	c2 f2 | \myEndLine
+	g1:7 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r8 f''8 f''8 f''8 f''4 f''4 |
+	e''8 c''4. r2 |
+	r8 f''8 f''8 f''8 f''4 f''4 |
+	e''8 c''4 c''8 c''4 c''4 |
+	d''8 b'4 d''8 f''8 e''4 d''8 |
+	e''8 c''4. r2 |
+	r4 f''8 f''8 f''8 f''4 f''8 |
+	e''8 c''4 c''8 c''4 c''4 |
+	d''8 b'4 d''8 f''8 e''4 d''8 |
+	e''8 c''4. r2 |
+	r4 r8 f''8 f''8 f''4 f''8 |
+	c''8 c''4 c''8 c''4 c''4 |
+	d''4 b'4 d''4 f''4 |
+	e''4 e''4 c''4 a'4 |
+	g'8 f''8 f''8 f''8 f''4 f''4 |
+	e''8 c''4. r2 |
+	r8 f''8 f''8 f''8 f''4 f''4 |
+	e''8 c''4 c''8 c''4 c''4 |
+	d''4 b'4 d''4 f''4 |
+	e''4 e''4 c''4 a'4 |
+	g'4 r4 r2 |
+	\repeat volta 2 {
+	c''2 a'2 |
+	b'8 g'4. r2 |
+	c''2 a'2 |
+	b'8 g'4. r2 |
+	}
+	\endBar
+}
+{% endif %}

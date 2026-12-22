@@ -1,0 +1,136 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "This Charming Man"
+style = "Rock"
+composer = "Johnny Marr"
+poet = "Morrissey"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "38e33a2e-a887-5446-91f4-38f1558a083f"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Marr, Morrissey - THIS CHARMING MAN.mxl.
+	- source revision: http://wikifonia.org/node/13121/revisions/20803/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c4/g g2. |
+	a1:maj7 |
+	c2:9 d2:7 |
+	g1 | \myEndLine
+	s2 d2 |
+	a1:m7 |
+	c2 d2:7 |
+	g1 | \myEndLine
+	s2 d2 |
+	s1 |
+	c2 d2 |
+	g1 | \myEndLine
+	s2 d2:9 |
+	a1:m7 |
+	\repeat volta 2 {
+	s1 |
+	g1 | \myEndLine
+	s2 d2:9 |
+	a1:m7 |
+	s1 |
+	g1 | \myEndLine
+	s2 d2 |
+	a1:m7 |
+	s1 |
+	c2 b2:m7 | \myEndLine
+	e2:m a2:7 |
+	c2:9 b2:m7 |
+	e1:m7 |
+	c2 d2 | \myEndLine
+	e1:m |
+	c2 d2:9 |
+	e1:m7 |
+	c2 d2 | \myEndLine
+	e1:m |
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	c''8 c''8 b'8 a'16 b'16 r4 b'8 b'8 |
+	b'8 d''16 b'16 ~ b'4 ~ b'4. b'16 c''16 |
+	b'4 g'4 g'8 c''8 ~ c''8 b'8 ~ |
+	b'2. r8 b'8 |
+	b'8 d''8 d''8 d''8 d''8. c''16 r8 b'8 ~ |
+	b'8 g'8 ~ g'2. ~ |
+	g'2 r8 g'8 g'8 a'8 |
+	b'8. c''16 ~ c''8 b'8 ~ b'2 ~ |
+	b'4 d''4 d''8. b'16 ~ b'8 d''8 |
+	d''8 b'8 ~ b'2. |
+	r2 r4 r8 b'8 |
+	b'8 d''16 b'16 r8 b'16 d''16 r16 d''8 b'16 r8 b'16 b'16 |
+	b'16 b'16 b'8 b'8 b'16 b'16 b'16 b'16 b'8 b'8. g'16 ~ |
+	g'2. ~ g'8. a'16 |
+	\repeat volta 2 {
+	b'2 ~ b'8 g'8 g'8 a'8 |
+	b'8 c''8 b'2 g'8 a'8 |
+	b'16 a'8. b'8 a'16 r16 b'4 d''4 |
+	d''16 b'8. ~ b'2. ~ |
+	b'2. ~ b'8 b'8 |
+	d''8 b'8 r8 b'16 r16 d''8 b'8 r8 b'8 |
+	d''8 b'8 r16 b'8. b'4 b'16 r16 b'8 |
+	b'8 g'8 ~ g'4 ~ g'4 ~ g'8. a'16 |
+	b'2 r2 |
+	r4 r8 r16 g'16 b'8 b'8 d''8 c''16 b'16 ~ |
+	b'4. b'8 b'16 b'8 d''16 r16 c''8. |
+	b'4. d''8 b'4 r8 a'8 |
+	b'4. d''8 b'4 r8 c''8 |
+	b'8. c''16 b'8 a'8 g'4 d''8 b'8 ~ |
+	b'2 r4 r8 c''8 |
+	b'8. c''16 b'8 a'8 g'4 d''4 ~ |
+	d''8 b'8 ~ b'4 r2 |
+	b'8. c''16 b'8 a'8 g'4 d''8 b'8 ~ |
+	b'2 r4 r4 |
+	e''4 e''4 e''8. d''16 e''4 |
+	}
+	\endBar
+}
+{% endif %}

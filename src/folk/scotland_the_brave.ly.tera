@@ -1,0 +1,109 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Scotland The Brave"
+style = "Folk"
+composer = "Traditional"
+poet = "Cliff Hanley"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "88e2b1d8-879e-58d4-b3c0-03852a704abc"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional Scots tune, Cliff Hanley ca. 1950 - Scotland The Brave.mxl.
+	- source revision: http://wikifonia.org/node/4293/revisions/15979/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	s1 |
+	f2 c2 |
+	g1:7 | \myEndLine
+	c1 |
+	s1 |
+	f2 c2 |
+	g2:7 c2 | \myEndLine
+	\repeat volta 2 {
+	g1 |
+	c1 |
+	f2 g2 |
+	f2 g2:7 | \myEndLine
+	c1 |
+	s1 |
+	f2 c2 |
+	g1:7 | \myEndLine
+	c1 |
+	s1 |
+	f2 c2 |
+	g2:7 c2 | \myEndLine
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	c'4 c'8 d'8 e'8 c'8 e'8 g'8 |
+	c''4 c''8 b'8 c''8 g'8 e'8 c'8 |
+	f'4 a'8 f'8 e'8 g'8 e'8 c'8 |
+	d'4 g'8 g'8 g'2 |
+	c'4 c'8 d'8 e'8 c'8 e'8 g'8 |
+	c''4 c''8 b'8 c''8 g'8 e'8 c'8 |
+	f'4 a'8 f'8 e'8 g'8 e'8 c'8 |
+	d'4 c'8 b8 c'2 |
+	\repeat volta 2 {
+	d''4 d''8 d''8 d''8 b'8 g'4 |
+	c''4 e''8 d''8 c''8 a'8 g'4 |
+	c''4 c''8 c''8 b'4 b'8 b'8 |
+	a'8 c''8 b'8 a'8 g'2 |
+	c'4 c'8 d'8 e'8 c'8 e'8 g'8 |
+	c''4 c''8 b'8 c''8 g'8 e'8 c'8 |
+	f'4 a'8 f'8 e'8 g'8 e'8 c'8 |
+	d'4 g'8 g'8 g'2 |
+	c'4 c'8 d'8 e'8 c'8 e'8 g'8 |
+	c''4 c''8 b'8 c''8 g'8 e'8 c'8 |
+	f'4 a'8 f'8 e'8 g'8 e'8 c'8 |
+	d'4 c'8 c'8 c'2 |
+	}
+	\endBar
+}
+{% endif %}

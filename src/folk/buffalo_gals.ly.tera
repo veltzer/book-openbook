@@ -1,0 +1,107 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Buffalo Gals"
+style = "Folk"
+composer = "John Hodges"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "4092fdea-60a3-5a6d-96f8-c20dbce4c07d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Hodges - Buffalo Gals.mxl.
+	- source revision: http://wikifonia.org/node/18734/revisions/24781/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	g1:7 |
+	s1 | \myEndLine
+	\repeat volta 2 {
+	c1 |
+	f8 c2.. |
+	g1:7 |
+	f8 c2.. | \myEndLine
+	s1 |
+	f8 c2.. |
+	g1:7 |
+	c1 | \myEndLine
+	s1 |
+	s1 |
+	g1:7 |
+	f4 c2. | \myEndLine
+	s1 |
+	s1 |
+	g1:7 |
+	c1 | \myEndLine
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key c \major
+
+	e''4 e''4 a'4 a'4 |
+	r2 a'2 |
+	g'8 g'4 g'8 a'4 ais'4 |
+	b'4 r4 r2 |
+	\repeat volta 2 {
+	c'8 c'8 c'4 e'4 g'8 g'8 |
+	a'8 g'4 g'8 e'4 e'8 e'8 |
+	g'8 f'4 f'8 d'4 d'8 d'8 |
+	a'8 g'4 g'8 e'2 |
+	c'8 c'8 c'4 e'4 g'8 g'8 |
+	a'8 g'4 g'8 e'4 e'4 |
+	g'4 f'8 f'8 e'4 d'8 d'8 |
+	c'2 r4 g'4 |
+	c''4 b'8 b'8 a'4 g'8 g'8 |
+	a'4 g'8 g'8 e'8 e'8 e'8 e'8 |
+	g'4 f'8 f'8 d'8 d'8 g'8 g'8 |
+	a'4 g'8 g'8 e'8 e'8 g'4 |
+	c''4 b'8 b'8 a'4 g'8 g'8 |
+	a'4 g'8 g'8 e'8 e'8 e'8 e'8 |
+	g'4 g'8 g'8 f'4 d'8 d'8 |
+	c'2 r2 |
+	}
+	\endBar
+}
+{% endif %}

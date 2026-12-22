@@ -1,0 +1,103 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "When I Survey The Wondrous Cross"
+style = "Gospel"
+composer = "Traditional"
+poet = "Isaac Watts"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "400d4915-4d10-56cc-a733-a4ac28fcb929"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional, Isaac Watts - When I Survey the Wondrous Cross.mxl.
+	- source revision: http://wikifonia.org/node/20732/revisions/27412/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f2. c4 |
+	f2 bes4 a4:m |
+	g2:m c2 |
+	f1 | \myEndLine
+	s1 |
+	bes2 f4 e4:m |
+	f2 c4:7 f4 |
+	c1 | \myEndLine
+	f2. c4 |
+	f2 g2:m |
+	s2 f4 c4 |
+	f1 | \myEndLine
+	f1 |
+	c2 d2:m |
+	g2:m7 c4 c4:7 |
+	f1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	f'2 f'4 g'4 |
+	a'2 g'4 a'4 |
+	bes'2 a'4 g'4 |
+	a'1 |
+	a'2 a'4 a'4 |
+	bes'2 a'4 g'4 |
+	f'2 e'4 f'4 |
+	g'1 |
+	f'2 f'4 g'4 |
+	a'2 g'4 a'4 |
+	bes'2 a'4 g'4 |
+	a'1 |
+	a'2 a'4 a'4 |
+	g'2 f'2 |
+	g'2 a'4 g'4 |
+	f'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	"1. When" I sur -- vey the _ won -- drous _ cross On which the Prince of _ Glo -- ry _
+	died, My rich -- est gain I _ count but _ loss, And pour con -- tempt on all my _ pride.
+}
+{% endif %}

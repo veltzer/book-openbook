@@ -123,7 +123,24 @@ GATTR_COMMON = {
     "copyrightvalstudy": "-- no copyright notice for study materials --",
 }
 GATTR_SINGLE = {**GATTR_COMMON, "book": False, "toc": False, "midi": True, "parts": False}
-GATTR_BOOK = {**GATTR_COMMON, "book": True, "toc": True, "midi": False, "parts": True}
+GATTR_BOOK = {
+    **GATTR_COMMON, "book": True, "toc": True, "midi": False, "parts": True,
+    "booktitle": "OpenBook",
+    "booktagline": "An open source Jazz real book",
+}
+
+# Title page name and tagline of the books that are not the jazz book; the
+# key is the book's directory under src/. A book not listed here gets the
+# jazz book's title page.
+BOOK_TITLES = {
+    "rockbook": ("Rock book", "An open source Rock songbook"),
+    "israeli": ("Israeli book", "An open source Israeli songbook"),
+    "country": ("Country book", "An open source Country songbook"),
+    "pop": ("Pop book", "An open source Pop songbook"),
+    "folk": ("Folk book", "An open source Folk songbook"),
+    "gospel": ("Gospel book", "An open source Gospel songbook"),
+    "christmas": ("Christmas book", "An open source Christmas songbook"),
+}
 
 # The attribute-presence conditionals that stay live in the driver.
 RUNTIME_HAS = {
@@ -279,6 +296,8 @@ class DriverEmitter:
             "${TONALITYTransposePitch}": TONALITY_PITCH,
             "${TONALITYName}": TONALITY_NAME,
             "${len(gattr['files'])}": str(len(self.songs)),
+            "${gattr['booktitle']}": str(self.gattr.get("booktitle", "")),
+            "${gattr['booktagline']}": str(self.gattr.get("booktagline", "")),
             "${scratch['tocname']}": "{{ meta.computed.tocname }}",
             "${scratch['copyright']}": "{{ meta.computed.copyright }}",
             "${scratch['fullpoet']}": "{{ meta.computed.fullpoet }}",
@@ -541,6 +560,14 @@ def cmd_songs(args: list[str]) -> int:
     return 0
 
 
+def book_gattr(book: str) -> dict[str, Any]:
+    """ the emitter globals of one book, with its own title page texts """
+    if book not in BOOK_TITLES:
+        return GATTR_BOOK
+    title, tagline = BOOK_TITLES[book]
+    return {**GATTR_BOOK, "booktitle": title, "booktagline": tagline}
+
+
 def cmd_book(args: list[str]) -> int:
     """ explicit contract: --inputs weave+script+tomls --output-files driver """
     parser = argparse.ArgumentParser()
@@ -556,7 +583,9 @@ def cmd_book(args: list[str]) -> int:
         key=lambda p: "src/" + str(toml_to_song(p).relative_to(SRC)),
     )
     metas = [song_meta_from_derived(p) for p in tomls_sorted]
-    write_driver(GATTR_BOOK, metas, BOOK_VARS, Path(parsed.output_files[0]))
+    driver = Path(parsed.output_files[0])
+    book = driver.name.removesuffix(".ly.tera")
+    write_driver(book_gattr(book), metas, BOOK_VARS, driver)
     return 0
 
 

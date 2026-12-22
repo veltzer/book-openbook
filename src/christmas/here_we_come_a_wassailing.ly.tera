@@ -1,0 +1,105 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Here We Come A-Wassailing"
+style = "Christmas"
+composer = "Traditional"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "88eada51-44cc-5f51-ad72-dc44bc797784"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional English - Here We Come a - Wassailing.mxl.
+	- source revision: http://wikifonia.org/node/13782/revisions/18476/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 9.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	d2. |
+	s2. |
+	s4. a4./e | \myEndLine
+	d2./fis |
+	g4. d4. |
+	b4.:7 e4.:m |
+	a2. | \myEndLine
+	a2:7 d2 |
+	s2 g2 |
+	d1 |
+	s2 g2 | \myEndLine
+	d1 |
+	s2 b2:7 |
+	e2:m d4/a a4 |
+	d1 | \myEndLine
+	g2 d2 |
+	s2 b2:7 |
+	e2:m d4/a a4 |
+	d1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 80
+	\time 6/8
+	\key d \major
+
+	\partial 4. r4 d'8 |
+	d'4 e'8 fis'4 e'8 |
+	d'4 e'8 fis'4 e'8 |
+	d'4 a'8 a'4 a'8 |
+	a'4. a'4 a'8 |
+	b'4 b'8 a'4 fis'8 |
+	a'4. g'4 fis'8 |
+	e'4 d'8 e'4 fis'8 |
+	\time 2/2 g'2 fis'4 g'4 |
+	a'2 d''4 b'4 |
+	a'2 fis'4 g'4 |
+	a'4 a'4 d''4 b'4 |
+	a'2 fis'4 g'4 |
+	a'2 b'4 fis'4 |
+	g'4 e'4 d'4 cis'4 |
+	d'4. e'8 fis'4 d'4 |
+	g'2 fis'4 g'4 |
+	a'2 b'4 fis'4 |
+	g'4 e'4 d'4 cis'4 |
+	d'1 \fermata |
+	\endBar
+}
+{% endif %}

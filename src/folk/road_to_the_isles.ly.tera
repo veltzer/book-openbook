@@ -1,0 +1,105 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Road To The Isles"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "4f845a95-ee33-5f69-adab-ffd409ce4667"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional - Road To The Isles.mxl.
+	- source revision: http://wikifonia.org/node/19994/revisions/26395/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	g1 |
+	e1:m |
+	c1 | \myEndLine
+	d1:7 |
+	g1 |
+	e2:m c2 |
+	g2 d2:7 | \myEndLine
+	g1 |
+	s1 |
+	e1:m |
+	c1 | \myEndLine
+	d1 |
+	g1 |
+	e2.:m c4 |
+	g2 d2:7 | \myEndLine
+	g1 |
+	s1 |
+	e2.:m c4 |
+	g2 d2:7 | \myEndLine
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r2 r4 d'8. g'16 |
+	b'2 d''8. b'16 a'8. b'16 |
+	g'8. a'16 g'8. fis'16 e'4 g'8. fis'16 |
+	e'8. c'16 e'8. fis'16 g'8. a'16 b'8. d''16 |
+	a'2. d'8. g'16 |
+	b'2 d''8. b'16 a'8. b'16 |
+	g'8. a'16 g'8. fis'16 e'4 c''4 |
+	b'8. d''16 b'8. g'16 d'8. fis'16 a'8. fis'16 |
+	g'2 b'4. c''8 |
+	d''16 d'8. d'8. d'16 b'16 d'8. d'8. d'16 |
+	g'8. a'16 g'8. fis'16 e'4 g'8. fis'16 |
+	e'8. c'16 e'8. fis'16 g'8. a'16 b'8. d''16 |
+	a'2. b'8. c''16 |
+	d''8. d'16 d'8. d'16 b'16 d'8. d'4 |
+	g'8. a'16 g'8. fis'16 e'8 r8 c''4 |
+	b'16 d''8. b'8. g'16 d'8. fis'16 a'8. fis'16 |
+	g'2. d'8. g'16 |
+	b'2 d''8. b'16 a'8. b'16 |
+	g'8. a'16 g'8. fis'16 e'4 c''4 |
+	b'16 d''8. b'8. g'16 d'8. fis'16 a'8. fis'16 |
+	g'2. r4 |
+	\endBar
+}
+{% endif %}

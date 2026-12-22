@@ -1,0 +1,146 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Place In The Sun"
+style = "Pop"
+composer = "Bryan Wells"
+poet = "Ronald Miller"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "9ed197de-85cd-5d41-a7db-842ad9f5f5b2"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Bryan Wells, Ronald Miller - A Place In The Sun.mxl.
+	- source revision: http://wikifonia.org/node/18335/revisions/24287/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	d1:m7 |
+	g1:7 |
+	c1 | \myEndLine
+	a1:m7 |
+	d1:m7 |
+	g1:7 |
+	c2 f2 | \myEndLine
+	c1 |
+	d1:m |
+	g1:7 |
+	c1 | \myEndLine
+	a1:m7 |
+	d1:m7 |
+	s1 |
+	c2 f2 | \myEndLine
+	c1 |
+	d1:m7 |
+	g1:7 |
+	c1 | \myEndLine
+	a1:m7 |
+	d1:m |
+	g1:7 |
+	c1 | \myEndLine
+	s1 |
+	d1:m7 |
+	g1:7 |
+	c1 | \myEndLine
+	a1:m7 |
+	d1:m7 |
+	g1:7 |
+	c2 f2 | \myEndLine
+	} \alternative {
+	{
+	c1 | \myEndLineVoltaNotLast
+	}
+	{
+	c1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 d'4 e'4 |
+	\repeat volta 2 {
+	f'2 d'4 c'4 |
+	b2 c'4 d'4 |
+	e'4 e'4 c'4 b4 |
+	a2 a4 e'4 |
+	d'1 ~ |
+	d'2 d'4 b4 |
+	c'1 ~ |
+	c'2 d'4 e'4 |
+	f'2 d'4 c'4 |
+	b2 c'4 d'4 |
+	e'4 e'4 c'4 b4 |
+	a2 a4 e'4 |
+	d'1 ~ |
+	d'2 d'4 b4 |
+	c'1 ~ |
+	c'4 c'4 d'4 e'4 |
+	f'2 g'4 a'4 |
+	b'2 c''4 d''4 |
+	e''4 e''4 e''4 d''4 |
+	c''2 c''4 e''4 |
+	d''2 d''4 c''4 |
+	b'2 c''4 d''4 |
+	e''1 ~ |
+	e''2 d'4 e'4 |
+	f'2 g'4 a'4 |
+	b'2 c''4 d''4 |
+	e''4 e''4 e''4 d''4 |
+	c''2 c''4 d''4 |
+	d''2 d''4 c''4 |
+	b'2 c''4 d''4 |
+	c''1 ~ |
+	} \alternative {
+	{
+	c''2 d'4 e'4 |
+	}
+	{
+	c''2 r2 |
+	}
+	}
+	\endBar
+}
+{% endif %}

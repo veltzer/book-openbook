@@ -1,0 +1,170 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Teenager in Love"
+style = "Pop"
+composer = "Doc Pomus, Mort Shuman"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "db4819ed-716d-5aea-b0c9-555689af06c9"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Doc Pomus & Mort Shuman - A Teenager in Love.mxl.
+	- source revision: http://wikifonia.org/node/16008/revisions/21318/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measure 7: the MusicXML ties into a note that carries its own lyric syllable; the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1 |
+	a1:m |
+	f1 |
+	g1:7 | \myEndLine
+	c1 |
+	a1:m |
+	f1 |
+	g1:7 | \myEndLine
+	s4 c2. |
+	a1:m |
+	f1 |
+	g1:7 | \myEndLine
+	c1 |
+	s1 |
+	s1 |
+	g1:7 | \myEndLine
+	}
+	\repeat volta 2 {
+	f1 |
+	g1:7 |
+	f1 |
+	g1:7 | \myEndLine
+	f1 |
+	g1:7 |
+	f1 |
+	g1:7 | \myEndLine
+	c1 |
+	a1:m |
+	f1 |
+	g1:7 | \myEndLine
+	c1 |
+	a1:m |
+	f1 |
+	g1:7 | \myEndLine
+	c1 |
+	a1:m |
+	f1 |
+	g1:7 | \myEndLine
+	c1 |
+	s1 |
+	s1 |
+	g1:7 | \myEndLine
+	} \alternative {
+	{
+	c2 f2:7 |
+	g1:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c2 f2:7 | \myEndLineVoltaLast
+	}
+	}
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	r4 g'4 g'4 g'4 |
+	a'4 a'4 a'4 a'4 |
+	r4 c''4 c''4 c''4 |
+	b'4 a'4 g'2 |
+	r4 g'4 g'4 g'4 |
+	a'4 a'4 a'2 |
+	r4 c''4 c''4 c''4 |
+	b'4 a'4 g'2 |
+	r4 c''4 c''4 a'4 |
+	c''2. a'4 |
+	c''2 c''4 a'4 |
+	b'1 |
+	r4 c''4 c''4 b'4 |
+	a'2 a'4 g'4 |
+	f'2 f'4 f'4 |
+	g'1 |
+	}
+	\repeat volta 2 {
+	r4 a'4 a'4 a'4 |
+	b'1 |
+	a'4 a'4 a'8 a'8 a'4 |
+	b'1 |
+	r4 a'4 a'4 a'4 |
+	b'4 b'4 b'4 b'4 |
+	a'4 a'4 a'4 a'4 |
+	b'1 |
+	g'4 g'4 g'4 g'4 |
+	a'4 a'4 a'2 |
+	c''4 c''4 c''4 c''4 |
+	b'4 a'4 g'2 |
+	g'4 g'4 g'4 g'4 |
+	a'4 a'4 a'2 |
+	c''4 c''4 c''4 c''4 |
+	b'4 a'4 g'2 |
+	r4 c''4 c''4 a'4 |
+	c''2. a'4 |
+	c''2 c''4 a'4 |
+	b'1 |
+	r4 c''4 c''4 b'4 |
+	a'2 a'4 g'4 |
+	f'2 f'4 f'4 |
+	g'2. e'4 |
+	} \alternative {
+	{
+	d'4 c'2. |
+	R1 |
+	}
+	{
+	d'4 c'2. ~ |
+	}
+	}
+	c'2. r4 |
+	\endBar
+}
+{% endif %}

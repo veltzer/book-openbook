@@ -1,0 +1,152 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Water Is Wide"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f302f382-a78f-594a-a8fc-813f996a01e0"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/trad. English or Scots ca. 17th C., trad. English or Scots - The Water Is Wide (O Waly, Waly).mxl.
+	- source revision: http://wikifonia.org/node/5257/revisions/16016/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 17.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US); typos and missing hyphens fixed by hand.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	bes1 |
+	ees1 |
+	s2 aes2 |
+	ees1 | \myEndLine
+	s2 ees2 |
+	c1:m |
+	s2 c2:m7 |
+	bes1 | \myEndLine
+	s1 |
+	g1:m |
+	s2 g2:m7 |
+	c1:m | \myEndLine
+	aes1 |
+	ees1 |
+	bes1 |
+	ees1 | \myEndLine
+	}
+	s4 f2. |
+	s1 |
+	s2 bes2 |
+	f1 | \myEndLine
+	s2. f4:maj7 |
+	d1:m |
+	s2 d2:m7 |
+	c1 | \myEndLine
+	c1:7 |
+	a1:m |
+	s2 a2:m7 |
+	d1:m | \myEndLine
+	bes1 |
+	f1 |
+	c2 c2:7 |
+	f1 | \myEndLine
+	bes1 |
+	f1 |
+	c2 c2:7 |
+	f1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	\repeat volta 2 {
+	r4 bes4 es'8 es'8 f'4 |
+	g'1 ~ |
+	g'4 f'4 es'4. c'8 |
+	bes1 ~ |
+	bes4 bes4 es'4 d'4 |
+	es'1 ~ |
+	es'4 f'4 g'4. as'8 |
+	f'1 ~ |
+	f'4 f'4 g'4. as'8 |
+	bes'1 ~ |
+	bes'4 as'8 g'8 f'4. es'8 |
+	g'1 ~ |
+	g'4 f'4 es'4. c'8 |
+	bes1 ~ |
+	bes4 bes4 c'8 es'4. |
+	es'1 |
+	}
+	\key f \major r4 c'4 f'8 f'8 g'4 |
+	a'1 ~ |
+	a'4 g'4 f'4. d'8 |
+	c'1 ~ |
+	c'4 c'4 f'4 e'4 |
+	f'1 ~ |
+	f'4 g'4 a'4. bes'8 |
+	g'1 ~ |
+	g'4 g'4 a'4. bes'8 |
+	c''1 ~ |
+	c''4 bes'8 a'8 g'4. f'8 |
+	a'1 ~ |
+	a'4 g'4 f'4. d'8 |
+	c'1 ~ |
+	c'4 c'4 d'8 f'4. |
+	f'1 ~ |
+	f'4 g'4 f'4. d'8 |
+	c'1 ~ |
+	c'4 c'4 d'8 f'4. |
+	f'1 ~ |
+	f'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	The wa -- ter is wide I cant cross o'er and neith -- er have I wings to fly build me a
+	boat that can car -- ry two and both shall row my love and I Oh love so gen -- tle love is
+	kind _ the sweet -- est flower when first its new but love grows old and _ wax -- es cold
+	and fades a way like morn ing dew and fades a -- way like morn -- ing dew
+}
+{% endif %}

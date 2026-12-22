@@ -1,0 +1,201 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Dance With My Father"
+style = "Pop"
+composer = "Luther Vandross"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f526e2a3-70bd-5d81-8675-ea3cfe3f8178"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Luther Vandross - Dance With My Father.mxl.
+	- source revision: http://wikifonia.org/node/19444/revisions/25674/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 27: the archived bracket stops before its repeat sign and was extended to it.
+	- check source measure 23: the MusicXML ties into a note that carries its own lyric syllable; the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	d1:7 |
+	e1:m |
+	c1 | \myEndLine
+	\repeat volta 2 {
+	g1 |
+	d1:7 |
+	c1 |
+	d1:7 | \myEndLine
+	g1 |
+	d1:7 |
+	c1 |
+	d1:7 | \myEndLine
+	g1 |
+	c2 d2:7 |
+	c2:m g2 |
+	s1 | \myEndLine
+	a1:m |
+	d1:7 |
+	g1 |
+	d2:7 b2:m | \myEndLine
+	e1:m |
+	c1 |
+	a1:m |
+	e1:m | \myEndLine
+	a2:m e2:m |
+	d1:7 |
+	} \alternative {
+	{
+	g1 |
+	d1:7 | \myEndLine
+	e1:m |
+	c1 | \myEndLineVoltaNotLast
+	}
+	{
+	g1 | \myEndLineVoltaLast
+	}
+	}
+	a1:m | \myEndLine
+	d1:7 |
+	g1 |
+	e2:m d4:7 e4:m |
+	a1:m | \myEndLine
+	d1:7 |
+	a1:m |
+	d1:7 |
+	s1 | \myEndLine
+	g1 |
+	d1:7 |
+	e1:m |
+	c1 | \myEndLine
+	d1 |
+	a1:7 |
+	b1:m |
+	g1 | \myEndLine
+	e1:m |
+	b1:m |
+	s2 e2:m |
+	a1:7 | \myEndLine
+	b1:m |
+	g1 |
+	a1:7 |
+	g1 | \myEndLine
+	d1 |
+	a1:7 |
+	b1:m |
+	g1 | \myEndLine
+	d1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	b''8 c'''8 d'''8 d'''8 ~ d'''8 c'''8 b''8 a''8 ~ |
+	a''2 r2 |
+	g''8 a''8 b''8 b''8 ~ b''8 g''4 e''8 ~ |
+	e''2 r2 |
+	\repeat volta 2 {
+	r4 d'8 d'8 d'8 b'8 g'8 a'8 |
+	a'2 r4. g'16 fis'16 |
+	g'4 r8 g'8 g'8 g'8 g'8 g'8 ~ |
+	g'8 g'8 g'8 fis'8 ~ fis'8 e'8 d'4 |
+	r4. d'8 d'8 b'8 g'8 a'8 ~ |
+	a'8 a'4 b'8 ~ b'8 a'4. |
+	r4. g'8 g'8 g'8 g'8 g'8 ~ |
+	g'8 g'8 g'8 fis'8 ~ fis'8 e'8 d'4 |
+	r8 b'8 b'8 b'8 d''8 d''8 d''8 g'8 |
+	g'4 g'8 a'8 ~ a'4 r4 |
+	r8 c''8 c''8 c''8 b'8 a'8 g'8 g'8 ~ |
+	g'8 a'8 b'4 r4 g'8 a'8 |
+	b'8 a'8 a'4 r8 g'8 g'8 a'8 ~ |
+	a'2 r4. d'8 |
+	b'8 b'4 d''8 ~ d''4 r8 g'8 |
+	a'8 a'4 b'8 ~ b'4 r8 fis'8 |
+	g'8 g'4 b'8 ~ b'4 r8 g'8 |
+	g'8 g'4 g'8 ~ g'8 fis'8 e'8 d'8 ~ |
+	d'8 c''8 c''8 c''8 c''8 b'8 a'8 g'8 |
+	g'4 g'16 a'16 b'8 ~ b'8 g'8 a'8 c''8 ~ |
+	c''8 b'4 g'8 ~ g'4 r8 d'8 |
+	c''8 c''4 c''8 b'8 a'4 g'8 |
+	} \alternative {
+	{
+	b''8 c'''8 d'''8 d'''8 ~ d'''8 c'''8 b''8 a''8 ~ |
+	a''2 r2 |
+	g''8 a''8 b''8 b''8 ~ b''8 g''4 e''8 ~ |
+	e''2 r2 |
+	}
+	{
+	g'1 |
+	}
+	}
+	r8 c''8 c''8 c''8 c''8 d''8 e''8 e''8 ~ |
+	e''8 d''4 a'8 ~ a'4 r8 g'16 a'16 |
+	b'8 b'8 b'8 b'8 d''8 d''8 d''8 g'8 ~ |
+	g'4 g'8 a'8 ~ a'4 b'4 |
+	r8 c''8 c''8 c''8 c''8 d''8 e''8 e''8 ~ |
+	e''8 d''8 d''4 ~ d''2 |
+	r8 c''8 c''8 c''8 c''8 d''8 e''8 e''8 ~ |
+	e''8 d''4 d''8 ~ d''2 |
+	R1 |
+	b''8 c'''8 d'''8 d'''8 ~ d'''8 c'''8 b''8 a''8 ~ |
+	a''2 r2 |
+	g''8 a''8 b''8 b''8 ~ b''8 g''4 e''8 ~ |
+	e''2 r4. d''8 |
+	fis''8 fis''4 a''8 a''4 r8 e''8 |
+	e''8 e''4 fis''8 ~ fis''4 r8 cis''8 |
+	d''8 d''4 fis''8 fis''4 r8 d''8 |
+	d''8 d''4 d''8 ~ d''8 cis''8 b'8 a'8 ~ |
+	a'8 g''8 g''8 g''8 g''8 fis''8 e''8 d''8 ~ |
+	d''4 d''16 e''16 fis''8 ~ fis''8 d''8 e''8 g''8 ~ |
+	g''8 fis''4 d''8 d''4 r8 a'8 |
+	g''8 g''4 g''8 fis''8 e''4 d''8 ~ |
+	d''8 d''4. ~ d''2 ~ |
+	d''1 |
+	e''8 e''8 e''8 fis''8 e''8 d''8 d''8 a'8 |
+	e''8 e''8 e''8 fis''8 e''8 d''8 d''4 |
+	fis''8 g''8 a''8 a''8 ~ a''8 g''8 fis''8 e''8 ~ |
+	e''2 r2 |
+	d''8 e''8 fis''8 fis''8 ~ fis''8 d''4 b'8 ~ |
+	b'2 r2 |
+	d''2 r2 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,225 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "With Or Without You"
+style = "Rock"
+composer = "U2"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "ff37f002-0501-5450-a793-f15245e29eb6"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/U2 - With or without you.mxl.
+	- source revision: http://wikifonia.org/node/231/revisions/12680/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measure 64: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1 |
+	d1/a |
+	d1/b |
+	d1/g | \myEndLine
+	d1 |
+	d1/a |
+	d1/b |
+	d1/g | \myEndLine
+	d1 |
+	d1/a |
+	d1/b |
+	d1/g | \myEndLine
+	\repeat volta 2 {
+	d1 |
+	d1/a |
+	d1/b |
+	d1/g | \myEndLine
+	d1 |
+	d1/a |
+	d1/b |
+	d1/g | \myEndLine
+	d1 |
+	} \alternative {
+	{
+	d1/a |
+	d1/b |
+	d1/g | \myEndLineVoltaNotLast
+	}
+	{
+	d1/a |
+	d1/b | \myEndLineVoltaLast
+	}
+	}
+	d1/g | \myEndLine
+	d1 |
+	d1/a |
+	d1/b |
+	d1/g | \myEndLine
+	\repeat volta 2 {
+	d1 |
+	d1/a |
+	d1/b |
+	d1/g | \myEndLine
+	d1 |
+	d1/a |
+	d1/b |
+	} \alternative {
+	{
+	d1/g | \myEndLine
+	d1 |
+	d1/a |
+	d1/b |
+	d1/g | \myEndLine
+	d1 |
+	d1/a |
+	d1/b |
+	d1/g | \myEndLineVoltaNotLast
+	}
+	{
+	d1/g | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	d1 |
+	d1/a |
+	d1/b |
+	d1/g | \myEndLine
+	d1 |
+	d1/a |
+	d1/b |
+	d1/g | \myEndLine
+	d1 |
+	d1/a |
+	d1/b |
+	d1/g | \myEndLine
+	d1 |
+	d1/a |
+	d1/b |
+	d1/g | \myEndLine
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	r2 r8 d'8 e'8 fis'8 ~ |
+	fis'4 e'4 d'8 e'4 fis'8 ~ |
+	fis'2 r8 fis'8 g'8 fis'8 ~ |
+	fis'4 e'4 d'8 e'4 d'8 ~ |
+	d'2 r8 d'4 a'8 ~ |
+	a'2. a8 b8 ~ |
+	b4 fis'2 r4 |
+	R1 |
+	\repeat volta 2 {
+	r2 r8 fis'8 fis'8 fis'8 ~ |
+	fis'4 e'4 d'8 e'4 fis'8 ~ |
+	fis'4. a16 a16 fis'8 g'4 fis'8 ~ |
+	fis'4 e'4 d'8 e'4 d'8 ~ |
+	d'2 r8 d'8 d'8 a'8 ~ |
+	a'2. a8 b8 ~ |
+	b8 fis'4. ~ fis'2 |
+	r2 d'8 d'8 d'8 e'8 ~ |
+	e'8 fis'4. ~ fis'2 |
+	} \alternative {
+	{
+	r2 e'8 e'4 fis'8 |
+	e'4. d'8 d'2 |
+	R1 |
+	}
+	{
+	r2 e'8 e'4 a'8 ~ |
+	a'8 g'4 fis'4 e'8 d'4 ~ |
+	}
+	}
+	d'4 r4 d'8 e'4 fis'8 ~ |
+	fis'1 ~ |
+	fis'2 e'8 e'4 fis'8 |
+	e'4. d'8 d'2 ~ |
+	d'2 r8 d'8 d'4 |
+	\repeat volta 2 {
+	e'4. d'8 d'4 b8 b8 ~ |
+	b8 a8 r4 r8 d'8 d'8 e'8 ~ |
+	e'4. d'8 d'4 b8 b8 ~ |
+	b8 a8 r4 r8 d'8 d'8 e'8 ~ |
+	e'2 r8 d'8 d'8 e'8 ~ |
+	e'2 r8 d'8 d'4 |
+	e'4. d'8 d'4 b8 b8 ~ |
+	} \alternative {
+	{
+	b8 a4. ~ a2 |
+	r4 r8 d'8 fis'8 fis'4 e'8 ~ |
+	e'2 r2 |
+	r4 r8 a8 fis'8 fis'4 e'8 ~ |
+	e'4 fis'8 e'8 ~ e'8 d'4 d'8 ~ |
+	d'4 r4 a'8 a'8 a'8 b'8 |
+	a'4. a'8 ~ a'2 |
+	b'8 d''4 d''8 ~ d''4 d''8 e''8 |
+	d''2 r8 d''8 d''4 |
+	}
+	{
+	b'8 a'4. d''8 d''8 d''8 e''8 ~ |
+	}
+	}
+	\repeat volta 2 {
+	e''8 fis''4. ~ fis''2 ~ |
+	fis''2 e''8 e''4 a''8 ~ |
+	a''8 g''4 fis''4 e''4 d''8 ~ |
+	d''2 d''8 e''4 fis''8 ~ |
+	fis''1 ~ |
+	fis''2 e''8 e''4 fis''8 |
+	e''4. d''8 d''2 |
+	R1 |
+	a''4. g''8 ~ g''4 fis''4 |
+	e''1 |
+	a''4. g''8 ~ g''4 fis''4 |
+	fis''4 d''2. |
+	a''4. g''8 ~ g''4 fis''4 |
+	e''1 |
+	e''2 d''2 ~ |
+	d''2 d''8 d''8 d''8 e''8 |
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,148 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Slow Poke"
+style = "Country"
+composer = "Pee Wee King"
+poet = "Chilton Price, Redd Stewart"
+piece = "Country"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2e46677c-f0cd-5502-b3be-ba88afb88848"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Pee Wee King, Chilton Price, Redd Stewart - Slow Poke.mxl.
+	- source revision: http://wikifonia.org/node/9140/revisions/12673/view.
+	- taken from the archive for the country book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 4, 8, 14, 16, 20; the archive places successive symbols at the same offset.
+	- check the first ending at source measure 31: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g1 |
+	s2. gis4:dim |
+	a2:m7 d2:7 |
+	a2:m7 d2:7 | \myEndLine
+	s2 a4:m7 d4:7 |
+	s2 a4:m d4:7 |
+	g1 |
+	a2:m7 d2:7 | \myEndLine
+	g2.:7 d4:m7 |
+	g2:7 d4:m7 g4:7 |
+	c2.:maj7 c4 |
+	s1 | \myEndLine
+	a1:9 |
+	e2:m7 a2:7 |
+	d2:7 a2:m7 |
+	d2:7 a4:m7 d4:7 | \myEndLine
+	g1 |
+	s2. gis4:dim |
+	a2:m7 d2:7 |
+	a2:m7 d2:7 | \myEndLine
+	s2 a4:m7 d4:7 |
+	s2 a4:m d4:7 |
+	g1 |
+	g1:9 | \myEndLine
+	c1 |
+	c2.:m c4:m7 |
+	b1:m7 |
+	e2.:9 e4:7 | \myEndLine
+	a2.:m e4:7 |
+	a2:m d2:7 |
+	} \alternative {
+	{
+	g1 |
+	a2.:7 d4:7.9- | \myEndLineVoltaNotLast
+	}
+	{
+	g1 | \myEndLineVoltaLast
+	}
+	}
+	a2.:m7 g4:6 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	b4 d'8 d'8 e'8 e'8 g'8 g'8 |
+	b'8 b'8 fis'8 fis'8 e'8 e'8 b8 b8 |
+	c'2 d'2 |
+	R1 |
+	c'4 d'8 d'8 e'8 e'8 fis'8 fis'8 |
+	c''8 c''8 fis'8 fis'8 e'8 e'8 c'8 c'8 |
+	b2 d'2 |
+	R1 |
+	g'2. a'4 |
+	\times 2/3 { b'4 a'4 b'4 } a'4 g'4 |
+	b'2. e'4 |
+	g'1 |
+	b'2. e'4 |
+	g'1 |
+	fis'8 fis'8 a'4 e'8 e'8 g'4 |
+	d'8 d'8 fis'4 c'2 |
+	b4 d'8 d'8 e'8 e'8 g'8 g'8 |
+	b'8 b'8 fis'8 fis'8 e'8 e'8 b8 b8 |
+	c'2 d'2 |
+	R1 |
+	c'4 d'8 d'8 e'8 e'8 fis'8 fis'8 |
+	c''8 c''8 fis'8 fis'8 e'8 e'8 c'8 c'8 |
+	b2 d'2 |
+	a'2. r4 |
+	r4 b'8 a'8 b'4 a'4 |
+	d''8 d''4 c''8 b'4 bes'4 |
+	a'4 a'8 g'8 a'4 g'8 fis'8 ~ |
+	fis'2. e'4 |
+	c'8 c'8 e'8 e'8 a'8 a'8 b'8 b'8 |
+	c''2 fis'2 |
+	} \alternative {
+	{
+	g'1 ~ |
+	g'2. r4 |
+	}
+	{
+	g'1 ~ |
+	}
+	}
+	g'2. r4 |
+	\endBar
+}
+{% endif %}

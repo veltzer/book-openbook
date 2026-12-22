@@ -1,0 +1,148 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Let's Have An Old Fashioned Christmas"
+style = "Christmas"
+composer = "Joe Solomon"
+poet = "Larry Conley"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "584a22a7-d8bb-503d-be94-db5c725c5cb4"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Joe Solomon, Larry Conley - Let's Have An Old Fashioned Christmas.mxl.
+	- source revision: http://wikifonia.org/node/5006/revisions/6789/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 23, 31; the archive places successive symbols at the same offset.
+	- check the first ending at source measure 31: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	ees2 e2:dim7 |
+	f2:m7 bes2:7 |
+	ees2:maj7 ees2:6 |
+	f2:m7 bes2:7 | \myEndLine
+	ees1 |
+	g2:m7 ges2:dim7 |
+	f1:m7 |
+	bes1:7 | \myEndLine
+	d1:m7.5- |
+	g1:7 |
+	c1:m7 |
+	c1:m7 | \myEndLine
+	f1:7 |
+	s2 f2:aug7 |
+	bes1:7 |
+	s1 | \myEndLine
+	ees2 e2:dim7 |
+	f2:m7 bes2:7 |
+	ees2:maj7 ees2:6 |
+	f2:m7 bes2:7 | \myEndLine
+	ees1:7 |
+	bes2:m7 ees2:7 |
+	aes2:maj7 c2:7/g |
+	f1:m7 | \myEndLine
+	f1:m/aes |
+	a1:dim7 |
+	ees2/bes des2:9 |
+	c1:7 | \myEndLine
+	f1:m7 |
+	bes1:7 |
+	} \alternative {
+	{
+	ees2 ges2:dim7 |
+	f2:m7 bes2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	ees1 | \myEndLineVoltaLast
+	}
+	}
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	\repeat volta 2 {
+	es''2 bes'4 g'4 |
+	c''2 as'4 d'4 |
+	f'2 es'2 ~ |
+	es'2 r2 |
+	es'2 f'4 g'4 |
+	bes'2 c''4 d''4 |
+	bes'1 ~ |
+	bes'1 |
+	as'2 g'4 f'4 |
+	as'4 g'2 d'4 |
+	f'2 es'4 g'4 ~ |
+	g'2. g'4 |
+	a'2 g'4 f'4 |
+	c''2 cis''2 |
+	d''1 ~ |
+	d''1 |
+	es''2 bes'4 g'4 |
+	c''2 as'4 d'4 |
+	f'2 es'2 ~ |
+	es'2 r2 |
+	es'2 f'4 g'4 |
+	bes'2 as'4 g'4 |
+	c''1 ~ |
+	c''2 b'4 c''4 |
+	d''2 b'4 c''4 |
+	d''4 b'2 c''4 |
+	es''2 bes'2 ~ |
+	bes'4 bes'4 as'4 g'4 |
+	d''2 c''4 bes'4 |
+	as'4 g'2 f'4 |
+	} \alternative {
+	{
+	es'1 ~ |
+	es'2 r2 |
+	}
+	{
+	es'1 ~ |
+	}
+	}
+	es'2 r2 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,98 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Prisoner's Song"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "7399d663-018f-51ea-b8ee-ed3e3d1d1ebb"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional adapted by Vernon Dalhart - The Prisoner's Song.mxl.
+	- source revision: http://wikifonia.org/node/10240/revisions/13884/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 d2 |
+	s1 |
+	d1:7 |
+	g1 | \myEndLine
+	s2 g2:7 |
+	a1:7 |
+	s2.. a8:aug7 |
+	d1 | \myEndLine
+	s1 |
+	d1 |
+	d1:7 |
+	g1 | \myEndLine
+	s2 g2:7 |
+	a1:7 |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	r2 a'4 a'4 |
+	d''2 d'4. d'8 |
+	fis'2 e'4. d'8 |
+	g'4 g'2. ~ |
+	g'4 r4 b'4 b'4 |
+	a'2 cis''4. b'8 |
+	a'2 e'4. f'8 |
+	fis'1 ~ |
+	fis'2 a'4. a'8 |
+	d''2 d'4. d'8 |
+	fis'2 e'4. d'8 |
+	g'4 g'2. ~ |
+	g'4 r4 b'4 b'4 |
+	a'2 cis''4 b'4 |
+	a'2 g'4 e'4 |
+	d'1 ~ |
+	d'2 r2 |
+	\endBar
+}
+{% endif %}

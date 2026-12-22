@@ -1,0 +1,174 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Rainy Days And Mondays"
+style = "Pop"
+composer = "Roger Nichols"
+poet = "Paul Williams"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c304b30b-a4af-522f-88f2-661c43ad12bf"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Roger Nichols, Paul Williams - Rainy Days And Mondays.mxl.
+	- source revision: http://wikifonia.org/node/18625/revisions/24642/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the written key and meter changes at source measures 34, 35.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the first ending at source measure 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e2:m7 c2:maj7 |
+	a2:m7 g2/b |
+	a2:m7 c2/d |
+	g2/d d2:7sus4 | \myEndLine
+	g2/d d2:7sus4 |
+	\repeat volta 2 {
+	g2 b2:m/fis |
+	b2:m7.5-/f e2:7 |
+	a2:m11 b2:m7 | \myEndLine
+	a2:m11/c b2:m7 |
+	e2:m7 c2:maj7 |
+	a2:m7 g2/b |
+	a2:m7 c2/d | \myEndLine
+	g2/d d2:7sus4 |
+	} \alternative {
+	{
+	g2/d d2:7sus4 | \myEndLineVoltaNotLast
+	}
+	{
+	g2/d d4 b4:7/dis | \myEndLineVoltaLast
+	}
+	}
+	e2:m7 c2:maj7 |
+	a4:m7 d4:7 g2:maj7 | \myEndLine
+	b2:m7 c2:maj7 |
+	d2:7sus4/a d4:7 b4:7/dis |
+	e2:m7 c2:maj7 |
+	a4:m7 d4:7 b2:m7 | \myEndLine
+	s2 c2:maj7 |
+	d2:7sus4/a d2 |
+	d2:7sus4/a d2 |
+	e2:7sus4/b e4:7sus4 e4:7 | \myEndLine
+	a2 cis2:m/g |
+	cis2:m7.5- fis2:7 |
+	b2:m11 cis2:m7 |
+	b2:m11/d cis2:m7 | \myEndLine
+	\repeat volta 2 {
+	fis2:m7 d2:maj7 |
+	b2:m7 a2/cis |
+	} \alternative {
+	{
+	b2:m7 d2/e |
+	a2:maj7/e d4/e cis4:7/f | \myEndLineVoltaNotLast
+	}
+	{
+	d2 | \myEndLineVoltaLast
+	}
+	}
+	b4:m7 cis4:m d2/e | \myEndLine
+	a2/e b2:m7/e |
+	a2/e b2:m7/e |
+	a2/e b2:m7/e |
+	a2:7sus4 a2:maj7 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	g''8 g''4 a''8 b''2 |
+	e''8 g''8 g''8 a''8 b''2 |
+	e''8 g''8 g''8 e''8 c'''8 b''8 g''8 e''8 |
+	d''2 e'4 c'8 d'8 |
+	b8 d'8 g'4 g'4 g'4 |
+	\repeat volta 2 {
+	\textMark \markup { \musicglyph "scripts.segno" } b16 d'8. d'8 d'16 d'16 ~ d'8 d'8 c'8 d'8 |
+	b2 b2 |
+	b16 d'8 b16 d'8 e'16 e'16 ~ e'4 r4 |
+	b16 d'16 d'16 b16 d'8 e'16 d'16 ~ d'4 r4 |
+	g'8 g'4 a'16 b'16 ~ b'2 |
+	e'16 g'8 e'16 g'8 a'16 b'16 ~ b'4. r8 |
+	e'16 g'16 g'16 e'16 g'8 g'16 g'16 c''8 b'8 g'8 e'8 ~ |
+	e'8 d'8 ~ d'4 d'2 |
+	} \alternative {
+	{
+	d'2 d'2 |
+	}
+	{
+	d'2 a'4 a'4 |
+	}
+	}
+	a'16 g'8. d'8 b16 e'16 ~ e'8 g8 g8 b8 |
+	d'8 d'8 d'8 b16 d'16 ~ d'8 a'8 g'8 e'8 |
+	d'8 r8 d'8 g'8 g'8 e'8 e'8 d'16 e'16 |
+	e'8 d'8 d'4 d'4 dis'4 |
+	a'16 g'8. d'8 b16 e'16 ~ e'8 g8 g8 b8 |
+	d'8 d'8 d'8 e'16 d'16 ~ d'8 a'8 g'8 e'8 |
+	d'8 r8 d'16 g'8 g'16 ~ g'8 e'8 e'8 d'16 e'16 |
+	e'8 d'8 d'4 fis'8 g'8 b'8 d''8 ^ "To Coda" |
+	\textMark \markup { \musicglyph "scripts.coda" } e''4 d''4 c''4 g8 a8 ^ "D.S. al Coda" |
+	\textMark \markup { \musicglyph "scripts.coda" } e''4 ^ "coda" e''4 fis''4 e'4 |
+	cis'16 e'8. e'8 e'8 e'8 e'8 d'8 e'8 ~ |
+	e'8 cis'4. ~ cis'4. r8 |
+	cis'16 e'8 cis'16 e'8 fis'16 e'16 ~ e'2 |
+	cis'16 e'16 e'16 cis'16 e'8 fis'16 e'16 ~ e'4. r8 |
+	\repeat volta 2 {
+	a'8 a'4 b'16 cis''16 ~ cis''2 |
+	fis'16 a'8 fis'16 a'8 b'16 cis''16 ~ cis''4. r8 |
+	} \alternative {
+	{
+	fis'16 a'16 a'16 fis'16 a'8 a'8 d''8 cis''8 a'8 fis'8 |
+	e'4 e'4 fis'4 gis'4 |
+	}
+	{
+	\time 2/4 fis'16 a'16 a'16 fis'16 a'8 a'8 |
+	}
+	}
+	\time 4/4 d''4 cis''8 a'8 a'4 fis'8 e'8 ~ |
+	e'8 e'4. e'4 e'4 |
+	e'4 e'4 e'4 b'8 a'8 |
+	e'4 e'4 e'4 e'4 |
+	e''2 e''2 |
+	\endBar
+}
+{% endif %}

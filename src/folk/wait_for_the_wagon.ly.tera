@@ -1,0 +1,130 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Wait for the Wagon"
+style = "Folk"
+composer = "George P. Knauff"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d9f23c4b-749e-56ef-b97a-ae5ab86c1984"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/George P. Knauff - Wait for the Wagon.mxl.
+	- source revision: http://wikifonia.org/node/8711/revisions/12155/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US); typos and missing hyphens fixed by hand.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	c1 |
+	s1 |
+	g1:7 | \myEndLine
+	c1 |
+	s1 |
+	s1 |
+	f2 g2:7 | \myEndLine
+	c1 |
+	s1 |
+	s1 |
+	g1:7 | \myEndLine
+	c1 |
+	s1 |
+	s1 |
+	f2 g2:7 | \myEndLine
+	c1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	f1 |
+	c1 |
+	s1 |
+	f2 g2:7 | \myEndLine
+	c1 |
+	s1 |
+	s1 |
+	f2 g2:7 | \myEndLine
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 g'4 g'4 |
+	c''4 c''4 c'4 c'4 |
+	e'4 g'4 g'4 g'4 |
+	g'4 a'4 f'4 g'4 |
+	e'2 g'4 g'4 |
+	c''4 c''4 c'4 c'4 |
+	e'4 g'2 g'4 |
+	a'4 c''4 b'4 d''4 |
+	c''2. g'4 |
+	c''4 c''4 c'4 c'4 |
+	e'4 g'4 r4 g'4 |
+	g'4 a'4 f'4 g'4 |
+	e'2. g'4 |
+	c''4 c''4 c'4 c'4 |
+	e'4 g'4 r4 g'4 |
+	a'4 c''4 b'4 d''4 |
+	c''4. r8 r4 r4 |
+	c''2 c'4. c'8 |
+	e'4 g'2. |
+	e''2 e''4. d''8 |
+	c''4 a'2. |
+	c''2 c'4. c'8 |
+	e'4 g'4 g'4 g'4 |
+	a'4 c''4 b'4 d''4 |
+	c''1 |
+	c''2 c'4. c'8 |
+	e'4 g'4 g'4 g'4 |
+	a'4 c''4 b'4 g''4 |
+	c''2 r2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Will you come with me my Phyl -- lis dear to my blue moun -- tain free where the blos --
+	soms smell the sweet -- est come rove a -- long with me its ev -- 'ry Sun -- day morn --
+	ing when I am at you side we'll all jump in the wa -- gon and all _ take a ride wait for
+	the wa -- gon wait for the wa -- gon wait for the wa -- gon and we'll all _ take a ride
+	wait for the wa -- gon and we'll all _ take a ride.
+}
+{% endif %}

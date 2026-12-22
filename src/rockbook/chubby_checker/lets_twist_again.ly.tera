@@ -1,0 +1,128 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Let's Twist Again"
+style = "Rock"
+composer = "Kal Mann"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "4e1c21f3-705c-5ea4-a724-37c5accd4644"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Kal Mann - Let's Twist Again.mxl.
+	- source revision: http://wikifonia.org/node/15731/revisions/20933/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measure 7: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	g1:6 |
+	s1 |
+	e1:m7 | \myEndLine
+	s1 |
+	a1:m7 |
+	s1 |
+	d1:7 | \myEndLine
+	s1 |
+	g1:6 |
+	s1 |
+	e1:m7 | \myEndLine
+	s1 |
+	a1:m7 |
+	d1:7 |
+	g2:6 c2:6 | \myEndLine
+	g2:6 g2:7 |
+	c1:6 |
+	s1 |
+	g1:6 | \myEndLine
+	s2 g2:7 |
+	c1:6 |
+	s1 |
+	d1:7 | \myEndLine
+	s1 |
+	g1:6 |
+	s1 |
+	e1:m7 | \myEndLine
+	s1 |
+	a1:m7 |
+	d1:7 |
+	g1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	s2. g'4 |
+	b'4 b'8 b'8 ~ b'2 |
+	r4 b'8 a'8 b'4 a'4 |
+	g'2 e'2 |
+	r4 b'2 g'4 |
+	a'4 a'8 a'8 ~ a'2 |
+	r4 g'8 a'8 b'8 d''4 b'8 |
+	a'1 |
+	r4 d'4 e'4 g'4 |
+	b'4 b'8 b'8 ~ b'2 |
+	r4 b'8 a'8 b'4 a'4 |
+	g'2 e'2 |
+	r4 b'2 g'4 |
+	a'4 a'8 a'8 ~ a'2 |
+	r4 b'8 d''8 bes'16 a'16 g'8 g'8 e'8 |
+	g'1 |
+	r4 g'4 a'4 b'4 |
+	c''4 c''8. a'16 c''4 c''8. a'16 |
+	c''4 c''8. a'16 c''8 d''8 r4 |
+	b'2 ~ b'8. ais'16 b'8. a'16 |
+	g'4 g'4 a'4 b'4 |
+	c''4 c''8. a'16 c''4 c''8. a'16 |
+	c''4 c''8. a'16 c''8 cis''4. |
+	d''2 ~ d''8. c''16 d''8. c''16 |
+	a'4 d'4 e'4 g'4 |
+	b'4 b'8 b'8 ~ b'2 |
+	r4 b'8 a'8 b'4 a'4 |
+	g'2 e'2 |
+	r4 b'2 g'4 |
+	a'4 a'8 a'8 ~ a'2 |
+	r4 b'8 d''8 b'4 g'8 e'8 |
+	g'1 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,160 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Danke Schoen"
+style = "Pop"
+composer = "Bert Kaempfert, Kurt Schwabach"
+poet = "Milt Gabler"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a8c23141-62eb-50f9-8aef-5bbba3fad42d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Bert Kaempfert & Kurt Schwabach, Milt Gabler (English) - Danke Schoen.mxl.
+	- source revision: http://wikifonia.org/node/17103/revisions/22697/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 31: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c2:aug c2 |
+	s1 |
+	d2:dim g2:7 |
+	s1 | \myEndLine
+	d2:dim g2:7 |
+	s1 |
+	c2:aug c2 |
+	s1 | \myEndLine
+	c2:7.9- c2:7 |
+	s1 |
+	f2:aug f2 |
+	s1 | \myEndLine
+	c1 |
+	g1:7 |
+	c2:aug c2 |
+	d2:dim g2:7 | \myEndLine
+	}
+	\repeat volta 2 {
+	des2:aug des2 |
+	s1 |
+	ees2:dim aes2:7 |
+	s1 | \myEndLine
+	ees2:dim aes2:7 |
+	s1 |
+	des2:aug des2 |
+	s1 | \myEndLine
+	des2:7.9- des2:7 |
+	s1 |
+	ges2:aug ges2 |
+	s1 | \myEndLine
+	des1 |
+	aes1:7 |
+	} \alternative {
+	{
+	des2:aug des2 |
+	ees2:dim aes2 | \myEndLineVoltaNotLast
+	}
+	{
+	des2:aug des2 | \myEndLineVoltaLast
+	}
+	}
+	ees2:dim aes2 | \myEndLine
+	des2:aug des2 |
+	ees2:dim aes2:7 |
+	des1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+	gis'4. a'8 a'2 ~ |
+	a'2 b'4 a'4 |
+	gis'4. a'8 a'2 ~ |
+	a'1 |
+	gis'4. a'8 a'2 ~ |
+	a'2 c''4 b'4 |
+	gis'4. a'8 a'2 ~ |
+	a'1 |
+	c''4. d''8 d''2 ~ |
+	d''2 e''4 d''4 |
+	cis''4. d''8 d''2 ~ |
+	d''2 e''4 d''4 |
+	b'4. c''8 c''2 |
+	ais'4. b'8 b'2 |
+	gis'4. a'8 a'2 |
+	gis'4. a'8 a'2 |
+	}
+	\repeat volta 2 {
+	a'4. bes'8 bes'2 ~ |
+	bes'2 c''4 bes'4 |
+	a'4. bes'8 bes'2 ~ |
+	bes'1 |
+	a'4. bes'8 bes'2 ~ |
+	bes'2 des''4 c''4 |
+	a'4. bes'8 bes'2 ~ |
+	bes'1 |
+	d''4. es''8 es''2 ~ |
+	es''2 f''4 es''4 |
+	d''4. es''8 es''2 ~ |
+	es''2 f''4 es''4 |
+	c''4. des''8 des''2 |
+	b'4. c''8 c''2 |
+	} \alternative {
+	{
+	a'4. bes'8 bes'2 |
+	a'4. bes'8 bes'2 |
+	}
+	{
+	a'4. bes'8 bes'2 |
+	}
+	}
+	a'4. bes'8 bes'2 |
+	a'4. bes'8 bes'2 |
+	a'4. bes'8 bes'2 ~ |
+	bes'1 ~ |
+	bes'4 r4 r2 |
+	\endBar
+}
+{% endif %}

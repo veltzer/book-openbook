@@ -1,0 +1,104 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Cruel War"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e9e401ab-d3a7-5d70-81b7-7b9037fe5d4e"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional - The Cruel War.mxl.
+	- source revision: http://wikifonia.org/node/20557/revisions/27173/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	g1 |
+	e1:m |
+	a1:m | \myEndLine
+	b1 |
+	c1 |
+	a1:m |
+	g2 c2 | \myEndLine
+	g1 |
+	s1 |
+	e1:m |
+	a1:m | \myEndLine
+	b1 |
+	c1 |
+	a1:m |
+	g2 c2 | \myEndLine
+	g2.
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 d'4 |
+	d'2 d'4 e'4 |
+	g'4 g'2 g'4 |
+	a'4. b'8 a'4 a'4 |
+	b'2 b'4 a'4 |
+	g'2 g'4 fis'4 |
+	e'4 e'2 e'4 |
+	d'2 e'4 g'4 |
+	g'2. d'4 |
+	d'2 d'4 e'4 |
+	g'4 g'2 g'4 |
+	a'4. b'8 a'4 a'4 |
+	b'2 b'4 a'4 |
+	g'2 g'4 fis'4 |
+	e'4 e'2. |
+	d'2 e'4 g'4 |
+	g'2.
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	The cruel war is rag -- ing, _ John -- ny has to fight. _ I want to be with him from
+	morn -- ing til night. I want to be with him, it grieves _ my heart so. Won't you let me
+	go with you? No, my love, no.
+}
+{% endif %}

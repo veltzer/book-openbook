@@ -1,0 +1,138 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Snowbird"
+style = "Country"
+composer = "Gene MacLellan"
+poet = "Gene MacLellan"
+piece = "Country"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "834eec9d-2571-5ef4-8977-46fce099d107"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Gene MacLellan 1969, Gene MacLellan - Snowbird.mxl.
+	- source revision: http://wikifonia.org/node/5991/revisions/16082/view.
+	- taken from the archive for the country book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 18: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	f1 |
+	a1:m |
+	g1:m | \myEndLine
+	s1 |
+	c1:7 |
+	s1 |
+	s1 | \myEndLine
+	f1 |
+	s1 |
+	s1 |
+	a1:m | \myEndLine
+	g1:m |
+	s1 |
+	c1:7 |
+	s1 | \myEndLine
+	s1 |
+	} \alternative {
+	{
+	f1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	c1:7 | \myEndLine
+	s1 |
+	bes1 |
+	s1 |
+	s4 g2.:m7 | \myEndLine
+	f1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r2 r4 f''4 |
+	\repeat volta 2 {
+	f''4 e''4 e''4 d''4 |
+	d''4 c''4 c''4 f'4 |
+	g'1 ~ |
+	g'2. c''8 c''8 |
+	c''4 bes'4 bes'4 a'4 |
+	a'4 g'4 g'4 a'4 |
+	bes'4 c''4 a'4 g'4 |
+	c'1 ~ |
+	c'2. f''4 |
+	f''4 e''4 e''4 d''4 |
+	d''4 c''4 c''4 f'4 |
+	g'1 ~ |
+	g'2. c''8 c''8 |
+	c''4 bes'4 bes'4 a'4 |
+	a'4 g'4 g'4 a'4 |
+	bes'4 bes'4 a'4 g'4 |
+	} \alternative {
+	{
+	f'1 ~ |
+	f'2. f''4 |
+	}
+	{
+	f'1 ~ |
+	}
+	}
+	f'2 e''8 d''8 c''4 |
+	e''8 e''4. e''4 d''4 |
+	c''4 c''4 bes'4 c''4 |
+	d''1 ~ |
+	d''1 |
+	r4 f''4 f''4 f''4 |
+	f''1 ~ |
+	f''1 ~ |
+	f''2. r4 |
+	\endBar
+}
+{% endif %}

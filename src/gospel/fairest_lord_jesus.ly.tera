@@ -1,0 +1,94 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Fairest Lord Jesus"
+style = "Gospel"
+composer = "Traditional"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c1f56378-5f2b-5da5-a4b8-b1164b1f50e3"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/from Schlesische Volkslieder, 17th Century, from the German - Fairest Lord Jesus.mxl.
+	- source revision: http://wikifonia.org/node/20716/revisions/27389/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1 |
+	bes4 c4 f2 |
+	f2 d2:m |
+	bes4 c4 f2 | \myEndLine
+	s2 bes4 d4:m |
+	f2 c4:7 f4 |
+	c2:7 f2 |
+	c1 | \myEndLine
+	f2 bes4 f4 |
+	d2:7 g2 |
+	g2 bes4 f4 |
+	c2:7 f2 | \myEndLine
+	s4 d2:m bes4 |
+	f2 c4 c4:7 |
+	f1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	f'2 f'4 f'4 |
+	g'4 e'4 f'2 |
+	a'4. a'8 a'4 a'4 |
+	bes'4 g'4 a'2 |
+	c''2 f''4 d''4 |
+	c''2 bes'4 a'4 |
+	bes'2 a'2 |
+	g'1 |
+	c''2 d''4 c''4 |
+	c''4 a'4 bes'2 |
+	bes'2 c''4 bes'4 |
+	bes'4 g'4 a'4 a'4 |
+	a'4 a'4 c''4 bes'4 |
+	a'2 g'2 |
+	f'1 |
+	\endBar
+}
+{% endif %}

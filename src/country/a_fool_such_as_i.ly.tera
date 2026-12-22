@@ -1,0 +1,149 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Fool Such As I"
+style = "Country"
+composer = "Bill Trader"
+piece = "Country"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f6f82d77-fea1-5194-ac45-2c97f2f0d922"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Bill Trader, Bill Trader 1952 - (Now And Then There's) A  fool such as I .mxl.
+	- source revision: http://wikifonia.org/node/4536/revisions/15997/view.
+	- taken from the archive for the country book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	c1 |
+	e1:7 |
+	f1 | \myEndLine
+	c1 |
+	s1 |
+	g2:m a2:7 |
+	d1:m | \myEndLine
+	s4 g2.:7 |
+	c1 |
+	e1:7 |
+	f1 | \myEndLine
+	c2 f2 |
+	c2 a2:m |
+	d2:m g2:7 |
+	c1 | \myEndLine
+	s2 g2:m |
+	f1 |
+	s1 |
+	c2 f2 | \myEndLine
+	c1 |
+	g1 |
+	d2:7 b2:7 |
+	e2:m a2:7 | \myEndLine
+	d2:m g2:7 |
+	c1 |
+	e1:7 |
+	f1 | \myEndLine
+	c2 f2 |
+	c2 a2:m |
+	d2:m g2:7 |
+	} \alternative {
+	{
+	c1 | \myEndLine
+	s2 g2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 e'4 g'4 |
+	\repeat volta 2 {
+	c''2 d''4 e''4 |
+	b'4 gis'4 d''4 c''4 |
+	a'4 c'4 f'4 a'4 |
+	g'2 c'4 d'4 |
+	e'2 dis'4 f'4 |
+	g'2 f'4 e'4 |
+	d'1 ~ |
+	d'4 r4 e'4 g'4 |
+	c''2 d''4 e''4 |
+	b'4 gis'4 d''4 c''4 |
+	a'4 c'4 f'4 a'4 |
+	g'2 c'4 d'4 |
+	e'2 d'4 c'4 |
+	f'2 e'4 d'4 |
+	c'1 ~ |
+	c'4 r4 f'4 g'4 |
+	a'2 b'4 c''4 |
+	d''2 c''4 a'4 |
+	g'4 c''4 c'4 d'4 |
+	e'2. e'4 |
+	d'4 b'4 g'4. d'8 |
+	c'4 a'4 fis'4. a'8 |
+	g'4 a'4 f'4 e'4 |
+	d'4 r4 e'4 g'4 |
+	c''2 d''4 e''4 |
+	b'4 gis'4 d''4 c''4 |
+	a'4 c'4 f'4 a'4 |
+	g'2 c'4 d'4 |
+	e'2 d'4 c'4 |
+	f'2 e'4 d'4 |
+	} \alternative {
+	{
+	c'1 ~ |
+	c'4 r4 e'4 g'4 |
+	}
+	{
+	c'1 ~ |
+	}
+	}
+	c'2. r4 |
+	\endBar
+}
+{% endif %}

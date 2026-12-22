@@ -1,0 +1,98 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Loch Lomond"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "9f1bc488-bfe2-537d-ad28-74d7cefb1456"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional Scots tune gleaned by Lady Scott - Loch Lomond.mxl.
+	- source revision: http://wikifonia.org/node/5700/revisions/16047/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	c1 |
+	f1 |
+	c1 | \myEndLine
+	f2 c2 |
+	a1:m |
+	d2:m g2:7 |
+	c1 | \myEndLine
+	g2:7 c2 |
+	s1 |
+	f2 g2:7 |
+	c1 | \myEndLine
+	f2 c2 |
+	a1:m |
+	d2:m c2:7 |
+	c1 | \myEndLine
+	g2:7 c2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4 g'8 a'8 |
+	c''4 c''8 d''8 e''4 d''8 c''8 |
+	d''4 d''8 c''8 a'4 g'8 a'8 |
+	c''4 c''4 c''4 e''8 g''8 |
+	a''2 g''4 g''4 |
+	a''4 a''8 g''8 e''4 e''8 g''8 |
+	f''8 e''8 d''8 c''8 a'4 g'8 a'8 |
+	c''8 c''8 e''8 g''8 a''4 g''8 e''8 |
+	d''2 c''4 g'4 |
+	c''4 c''8 d''8 e''4 e''8 d''8 |
+	c''4 c''8 a'8 g'4 g'8 a'8 |
+	c''4 c''8 c''8 c''4 e''8 g''8 |
+	a''2 g''4 g''4 |
+	a''4 a''8 g''8 e''4 e''8 g''8 |
+	f''8 e''8 d''8 c''8 a'4 g'8 a'8 |
+	c''8 c''8 e''8 g''8 a''4 g''8 e''8 |
+	d''2 c''2 |
+	\endBar
+}
+{% endif %}

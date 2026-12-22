@@ -132,6 +132,41 @@ inputs = ["src/include/common.ly.weave", "scripts/drivers.py"]
 input_globs = ["out/derived/guitar_album/**/*.ly.toml"]
 output_files = ["out/drivers/out/tera/books/guitar_album.ly.tera"]
 
+[processor.explicit.generic.country_driver]
+command = "python"
+args = ["-m", "scripts.drivers", "book"]
+inputs = ["src/include/common.ly.weave", "scripts/drivers.py"]
+input_globs = ["out/derived/country/**/*.ly.toml"]
+output_files = ["out/drivers/out/tera/books/country.ly.tera"]
+
+[processor.explicit.generic.pop_driver]
+command = "python"
+args = ["-m", "scripts.drivers", "book"]
+inputs = ["src/include/common.ly.weave", "scripts/drivers.py"]
+input_globs = ["out/derived/pop/**/*.ly.toml"]
+output_files = ["out/drivers/out/tera/books/pop.ly.tera"]
+
+[processor.explicit.generic.folk_driver]
+command = "python"
+args = ["-m", "scripts.drivers", "book"]
+inputs = ["src/include/common.ly.weave", "scripts/drivers.py"]
+input_globs = ["out/derived/folk/**/*.ly.toml"]
+output_files = ["out/drivers/out/tera/books/folk.ly.tera"]
+
+[processor.explicit.generic.gospel_driver]
+command = "python"
+args = ["-m", "scripts.drivers", "book"]
+inputs = ["src/include/common.ly.weave", "scripts/drivers.py"]
+input_globs = ["out/derived/gospel/**/*.ly.toml"]
+output_files = ["out/drivers/out/tera/books/gospel.ly.tera"]
+
+[processor.explicit.generic.christmas_driver]
+command = "python"
+args = ["-m", "scripts.drivers", "book"]
+inputs = ["src/include/common.ly.weave", "scripts/drivers.py"]
+input_globs = ["out/derived/christmas/**/*.ly.toml"]
+output_files = ["out/drivers/out/tera/books/christmas.ly.tera"]
+
 # ─── books ───────────────────────────────────────────────────────────────────
 
 # Compile the tera-rendered book sources with lilypond. Each book (but the
@@ -389,6 +424,85 @@ args = ["-m", "scripts.wrapper_lilypond_explicit"]
 inputs = ["out/tera/books/guitar_album.ly", "images/logo.eps", "scripts/wrapper_lilypond_explicit.py"]
 required_tools = ["lilypond"]
 output_files = ["out/tera/books/guitar_album.pdf", "out/tera/books/guitar_album.ps"]
+
+[processor.explicit.generic.country]
+command = "python"
+args = ["-m", "scripts.wrapper_lilypond_explicit"]
+inputs = ["out/tera/books/country.ly", "images/logo.eps", "scripts/wrapper_lilypond_explicit.py"]
+required_tools = ["lilypond"]
+output_files = ["out/tera/books/country.pdf", "out/tera/books/country.ps"]
+
+[processor.explicit.generic.pop]
+command = "python"
+args = ["-m", "scripts.wrapper_lilypond_explicit"]
+inputs = ["out/tera/books/pop.ly", "images/logo.eps", "scripts/wrapper_lilypond_explicit.py"]
+required_tools = ["lilypond"]
+output_files = ["out/tera/books/pop.pdf", "out/tera/books/pop.ps"]
+
+[processor.explicit.generic.folk]
+command = "python"
+args = ["-m", "scripts.wrapper_lilypond_explicit"]
+inputs = ["out/tera/books/folk.ly", "images/logo.eps", "scripts/wrapper_lilypond_explicit.py"]
+required_tools = ["lilypond"]
+output_files = ["out/tera/books/folk.pdf", "out/tera/books/folk.ps"]
+
+[processor.explicit.generic.gospel]
+command = "python"
+args = ["-m", "scripts.wrapper_lilypond_explicit"]
+inputs = ["out/tera/books/gospel.ly", "images/logo.eps", "scripts/wrapper_lilypond_explicit.py"]
+required_tools = ["lilypond"]
+output_files = ["out/tera/books/gospel.pdf", "out/tera/books/gospel.ps"]
+
+[processor.explicit.generic.christmas]
+command = "python"
+args = ["-m", "scripts.wrapper_lilypond_explicit"]
+inputs = ["out/tera/books/christmas.ly", "images/logo.eps", "scripts/wrapper_lilypond_explicit.py"]
+required_tools = ["lilypond"]
+output_files = ["out/tera/books/christmas.pdf", "out/tera/books/christmas.ps"]
+
+# Tune indexes of the genre books: the website's tune search loads them
+# next to openbook.csv.
+[processor.explicit.generic.rockbook_index_csv]
+command = "python"
+args = ["-m", "scripts.gen_index_csv"]
+inputs = ["out/tera/books/rockbook.pdf"]
+output_files = ["out/tera/books/rockbook.csv"]
+
+[processor.explicit.generic.israeli_index_csv]
+command = "python"
+args = ["-m", "scripts.gen_index_csv"]
+inputs = ["out/tera/books/israeli.pdf"]
+output_files = ["out/tera/books/israeli.csv"]
+
+[processor.explicit.generic.country_index_csv]
+command = "python"
+args = ["-m", "scripts.gen_index_csv"]
+inputs = ["out/tera/books/country.pdf"]
+output_files = ["out/tera/books/country.csv"]
+
+[processor.explicit.generic.pop_index_csv]
+command = "python"
+args = ["-m", "scripts.gen_index_csv"]
+inputs = ["out/tera/books/pop.pdf"]
+output_files = ["out/tera/books/pop.csv"]
+
+[processor.explicit.generic.folk_index_csv]
+command = "python"
+args = ["-m", "scripts.gen_index_csv"]
+inputs = ["out/tera/books/folk.pdf"]
+output_files = ["out/tera/books/folk.csv"]
+
+[processor.explicit.generic.gospel_index_csv]
+command = "python"
+args = ["-m", "scripts.gen_index_csv"]
+inputs = ["out/tera/books/gospel.pdf"]
+output_files = ["out/tera/books/gospel.csv"]
+
+[processor.explicit.generic.christmas_index_csv]
+command = "python"
+args = ["-m", "scripts.gen_index_csv"]
+inputs = ["out/tera/books/christmas.pdf"]
+output_files = ["out/tera/books/christmas.csv"]
 
 # ─── github pages ────────────────────────────────────────────────────────────
 

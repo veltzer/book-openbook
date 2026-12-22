@@ -1,0 +1,148 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Merry Christmas Polka"
+style = "Christmas"
+composer = "Sonny Burke"
+poet = "Paul Francis Webster"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a61c54a9-540c-5496-9a6e-98f27562e03e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Sonny Burke, Paul Francis Webster - The Merry Christmas Polka.mxl.
+	- source revision: http://wikifonia.org/node/19261/revisions/25447/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	ees1:maj7 |
+	f2:m7 bes2:7.9- |
+	ees2:maj7 g2:m7 | \myEndLine
+	bes2:7 ees2:7 |
+	aes1:maj7 |
+	a1:dim7 |
+	g1:m7 | \myEndLine
+	c1:7.9- |
+	f1:m7 |
+	bes1:7 |
+	g1:m7 | \myEndLine
+	c1:m7 |
+	f1:m7 |
+	c1:aug7 |
+	f1:m7 | \myEndLine
+	bes1:7 |
+	ees1:m7 |
+	f2:m7 bes2:7.9- |
+	ees2:maj7 g2:m7 | \myEndLine
+	bes2:7 ees2:7/bes |
+	a1:m7 |
+	d1:9 |
+	g1:maj7 | \myEndLine
+	c1:7.9- |
+	f1:m7 |
+	bes1:7 |
+	g1:7.9+ | \myEndLine
+	c1:m7 |
+	f1:m7 |
+	bes1:7 |
+	} \alternative {
+	{
+	ees1:6 | \myEndLine
+	f2:m7 bes2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	des2:maj7 d2:7.9- | \myEndLine
+	ees1:6 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	r4 r8 bes8 es'4 f'4 |
+	\repeat volta 2 {
+	g'2. r8 g'8 |
+	fis'4 g'4 as'4. g'8 |
+	g'8 es'4. r2 |
+	r4 r8 f'8 g'4 bes'4 |
+	c''2. c''4 |
+	es''4 d''2 c''4 |
+	bes'1 ~ |
+	bes'4 r8 g'8 as'4 bes'4 |
+	c''2 c''4. c''8 |
+	f'4 g'2 as'4 |
+	bes'4 r8 bes'8 bes'4 bes'4 |
+	es'4 f'2 g'4 |
+	as'4 as'2 as'4 |
+	c''4 bes'4 as'4 g'4 |
+	f'1 ~ |
+	f'4 r8 bes8 es'4 f'4 |
+	g'2. r8 g'8 |
+	fis'4 g'4 as'4. g'8 |
+	g'8 es'4. r2 |
+	r4 r8 f'8 g'4 bes'4 |
+	c''2 c''2 |
+	b'4 c''4 d''4 c''4 |
+	b'1 |
+	r4 r8 g'8 fis'4 g'4 |
+	c''2 c''4 ~ c''4 |
+	f'4 g'2 as'4 |
+	bes'4 bes'2 bes'4 |
+	es'4 f'2 g'4 |
+	d''4 c''4 bes'4 as'4 |
+	g'2 f'2 |
+	} \alternative {
+	{
+	es'1 ~ |
+	es'4 r8 bes8 es'4 f'4 |
+	}
+	{
+	es'1 ~ |
+	es'4 r4 r2 |
+	}
+	}
+	\endBar
+}
+{% endif %}

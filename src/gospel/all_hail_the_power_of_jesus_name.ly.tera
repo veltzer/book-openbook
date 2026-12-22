@@ -1,0 +1,94 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "All Hail the Power of Jesus' Name"
+style = "Gospel"
+composer = "Oliver Holden"
+poet = "Edward Perronet"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "7ef9b372-eb2c-5d9b-8beb-82b9b754a8b5"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Oliver Holden, Edward Perronet - All Hail the Power of Jesus' Name.mxl.
+	- source revision: http://wikifonia.org/node/20424/revisions/26983/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 d4:7 |
+	g1 |
+	d1:7 |
+	s1 | \myEndLine
+	g1 |
+	s1 |
+	s1 |
+	s2 d2 | \myEndLine
+	a1:7 |
+	d1 |
+	g1 |
+	d1 | \myEndLine
+	g2 c2 |
+	g2 d2 |
+	g2.
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 d'4 |
+	g'4 g'4 b'4 b'4 |
+	a'4 g'4 a'4 b'4 |
+	a'4 g'4 b'4 a'4 |
+	g'2. a'4 |
+	b'4 a'4 g'4 b'4 |
+	d''8 c''8 b'8 a'8 b'4 d''4 |
+	d''2 d''2 |
+	e''2 d''4 cis''4 |
+	d''2. b'4 |
+	d''4 b'4 fis'4 b'4 |
+	a'8 g'8 a'8 b'8 a'4 g'4 |
+	d''2 c''2 |
+	b'4. c''8 a'4 a'4 |
+	g'2.
+	\endBar
+}
+{% endif %}

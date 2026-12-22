@@ -1,0 +1,98 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Lo, How A Rose E'er Blooming"
+style = "Christmas"
+composer = "Michael Praetorius"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f46aba2f-9ff0-53ea-9e8c-3966bc29e4ff"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Michael Praetorius - Lo, How A Rose E'er Blooming.mxl.
+	- source revision: http://wikifonia.org/node/13685/revisions/18399/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 3, 8, 9, 14, 16; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2 d4:7 g4 |
+	c4 g4 d2 |
+	e2:m c4 fis4:m7.5- |
+	g4 d2 a4:m | \myEndLine
+	d2:7 g2 |
+	s2 d4:7 g4 |
+	c4 g4 d2 |
+	e2:m c4 fis4:m7.5- | \myEndLine
+	g4 a4:m d4:7 e4:m |
+	c4:m d4:7 g2 |
+	e4:m b4:m a4:m d4:7 |
+	e4:m a4 d2 | \myEndLine
+	g2 d4:7 g4 |
+	c4 d4:7 g4 d4:m |
+	e2 c2:m |
+	g4 a4:m d4:7 e4:m | \myEndLine
+	c4:m d4:7 g2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	d''2 d''4 d''4 |
+	e''4 d''4 d''2 |
+	b'2 c''2 |
+	b'4 a'2 g'4 ~ |
+	g'4 fis'4 g'2 \fermata |
+	d''2 d''4 d''4 |
+	e''4 d''4 d''2 |
+	b'2 c''2 |
+	b'4 a'2 g'4 ~ |
+	g'4 fis'4 g'2 \fermata |
+	r4 b'4 a'4 fis'4 |
+	g'4 e'4 d'8 e'8 fis'4 |
+	r4 d''4 d''4 d''4 |
+	e''4 d''4 d''2 |
+	b'2 c''2 |
+	b'4 a'2 g'4 ~ |
+	g'4 fis'4 g'2 \fermata |
+	\endBar
+}
+{% endif %}

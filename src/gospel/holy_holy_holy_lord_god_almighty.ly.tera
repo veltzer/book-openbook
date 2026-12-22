@@ -1,0 +1,96 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Holy, Holy, Holy, Lord God Almighty"
+style = "Gospel"
+composer = "John B. Dykes"
+poet = "Reginald Heber"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1a67e022-afc8-5e92-b9b6-9b41be349e4e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John B. Dykes, Reginald Heber - Holy, Holy, Holy, Lord God Almighty.mxl.
+	- source revision: http://wikifonia.org/node/20414/revisions/26969/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e2 cis2:m |
+	bes2 e2 |
+	a1 |
+	e1 | \myEndLine
+	bes2 e4 bes4 |
+	cis4:m d2.:dim |
+	fis2 fis2:7 |
+	bes1:7 | \myEndLine
+	e2 cis2:m |
+	bes2 e2 |
+	a1 |
+	e1 | \myEndLine
+	cis2:m bes2 |
+	a2 e2 |
+	a2 bes2:7 |
+	e1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key e \major
+
+	e'4 e'4 gis'4 gis'4 |
+	b'2 b'2 |
+	cis''4 cis''4 cis''4 cis''4 |
+	b'2 gis'2 |
+	b'4. b'8 b'4 b'4 |
+	e''4 e''4 dis''4 b'4 |
+	fis'4 b'4 cis''4. b'8 |
+	b'1 |
+	e'4 e'4 gis'4 gis'4 |
+	b'4 b'4 b'2 |
+	cis''4. cis''8 cis''4 cis''4 |
+	b'2 b'2 |
+	e''2 b'4 b'4 |
+	cis''2 gis'2 |
+	a'4 fis'4 fis'4. e'8 |
+	e'1 |
+	\endBar
+}
+{% endif %}

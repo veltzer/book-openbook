@@ -1,0 +1,102 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Jolly Old Saint Nicholas"
+style = "Christmas"
+composer = "Traditional"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "07c8a01d-5e14-5733-ac29-e7ed57d4b02b"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional - Jolly Old Saint Nicholas.mxl.
+	- source revision: http://wikifonia.org/node/17802/revisions/23603/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US); typos and missing hyphens fixed by hand.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes2 |
+	f2/a |
+	g2:m |
+	d2:m/f | \myEndLine
+	ees2 |
+	bes2/d |
+	c2:m |
+	f2:7 | \myEndLine
+	bes2 |
+	f2/a |
+	g2:m |
+	d2:m/f | \myEndLine
+	ees2 |
+	bes2/d |
+	f2:7 |
+	bes2 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key bes \major
+
+	d''8 d''8 d''8 d''8 |
+	c''8 c''8 c''4 |
+	bes'8 bes'8 bes'8 bes'8 |
+	d''2 |
+	g'8 g'8 g'8 g'8 |
+	f'8 f'8 d''4 |
+	a'8 bes'8 c''8 d''8 |
+	c''2 |
+	d''8 d''8 d''8 d''8 |
+	c''8 c''8 c''4 |
+	bes'8 bes'8 bes'8 bes'8 |
+	d''2 |
+	g'8 g'8 g'8 g'8 |
+	f'8 f'8 d''4 |
+	c''8 bes'8 c''8 d''8 |
+	bes'2 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Jol -- ly old Saint Nich -- o -- las lean your ear this way Don't you tell a sin -- gle
+	soul, What I'm going to say. Christ -- mas eve is com -- ing soon, Now, you dear old man,
+	Whis -- per what you'll bring to "me;" Tell me if you can.
+}
+{% endif %}

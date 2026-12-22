@@ -1,21 +1,31 @@
 # PLAN
 
-Progress notes for adding tunes to the openbook (`src/openbook/`) from the
-scanned books in `real_books_archive.gi/`. Last updated 2026-12-22.
+Progress notes for adding tunes to the openbook (`src/openbook/`) and the
+genre books from the scanned books in `real_books_archive.gi/`. Last updated 2026-12-22.
 
 ## Status
 
-- `src/openbook/` holds 3692 tunes.
-- 1274 of them were transcribed by eye from the scans (`typesetter =
+- `src/openbook/` holds 3536 tunes, jazz and standards only. A song of
+  another genre goes to that genre's book, a directory of its own:
+  `src/country/` (102), `src/pop/` (225, TV themes too), `src/rockbook/`
+  (99, one directory per artist), `src/folk/` (98), `src/gospel/` (58,
+  hymns too), `src/christmas/` (87), `src/israeli/` (12). Show tunes stay in
+  the openbook.
+- A new book needs a directory, its driver, book and index stanzas in
+  `rsconstruct.toml`, a title in `BOOK_TITLES` (`scripts/drivers.py`), its
+  prefix in `scripts/check_all.py`, and a card and an entry in the search
+  list in `tera.templates/docs/index.html.tera`.
+- 1274 tunes, in all the books, were transcribed by eye from the scans (`typesetter =
   "OpenBook contributors (transcribed from scan)"`, `completion = "2"`), by
   book (location prefix): Firehouse_Jazz_Band 235, rbk2 217,
   Latin_Real_Book 146, rbk3 100, Hal_Leonard_Real_Jazz_Book 97,
   New_Real_1 93, New_Real_3 89, Colorado_Cookbook 77, New_Real_2 71,
   rbk1 59, Jazz_Bible_50s 25, StandardsBook 18, TV_Fakebook 15,
   TheBook 12, 557_Standards 12, Worlds_Greatest_Fake_Book 7, Jazz_LTD 1.
-- 234 more Wikifonia imports (batch 8 with 34 tunes, batch 9 with 200) are
-  recorded in `doc/IMPORT_PROOFREADING.md`. The archive still holds over
-  2000 convertible tunes, mostly pop, country, gospel and folk; the converter
+- 738 more Wikifonia imports (batch 8 with 34 tunes, batch 9 with 200,
+  batch 10 with 504 for the genre books) are recorded in
+  `doc/IMPORT_PROOFREADING.md`. The archive still holds about 2000
+  convertible tunes, mostly pop, country, gospel and folk; the converter
   is not in the repository.
 - None of the scan transcriptions is proofread; each file's Doc TODO lists
   the bars whose reading was uncertain.

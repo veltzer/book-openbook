@@ -1,0 +1,113 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "La Golondrina"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "4682a9c8-304b-5cba-9d12-6efd9feb5dea"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional - La Golondrina.mxl.
+	- source revision: http://wikifonia.org/node/15365/revisions/26348/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	c1 |
+	g1:7 |
+	c1 | \myEndLine
+	g1:7 |
+	c2. c4:aug |
+	f1 |
+	c2. g4:7 | \myEndLine
+	g1 |
+	c1 |
+	g1:7 |
+	c1 | \myEndLine
+	g1:7 |
+	c2. c4:aug |
+	f1 |
+	c2. g4:7 | \myEndLine
+	c1 |
+	g1:7 |
+	c1 |
+	g1:7 | \myEndLine
+	c1 |
+	s1 |
+	f1 |
+	c2. g4:7 | \myEndLine
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r8. g16 c'8. d'16 |
+	e'4. d'8 e'8. f'16 g'8. a'16 |
+	a'4 ~ a'16 g'16 f'16 e'16 d'8. g16 c'8. d'16 |
+	e'4. g'8 fis'8 g'8 a'8 g'8 |
+	d'4. f'16 e'16 d'8. g16 c'8. d'16 |
+	e'4. d'8 c'8 c''8 c''8 b'8 |
+	c''2 a'8 a'8 f'8 d'8 |
+	e'4. g'8 fis'8 g'8 f'8. d'16 |
+	c'2 ~ c'8. g16 c'8. d'16 |
+	e'4. d'8 e'8. f'16 g'8. a'16 |
+	a'4 ~ a'16 g'16 f'16 e'16 d'8. g16 c'8. d'16 |
+	e'4. g'8 fis'8 g'8 a'8 g'8 |
+	d'4. f'16 e'16 d'8. g16 c'8. d'16 |
+	e'4. d'8 c'8 c''8 c''8 b'8 |
+	c''2 a'8 a'8 f'8 d'8 |
+	e'4. g'8 fis'8 g'8 f'8. d'16 |
+	c'2 ~ c'8 r16 g'16 a'8. g'16 |
+	g'4 ~ \once \omit TupletBracket \times 2/3 { g'8 f'8 d'8 } \once \omit TupletBracket \times 2/3 { b8 g'8 a'8 } \once \omit TupletBracket \times 2/3 { b'8 c''8 d''8 } |
+	e''2 c''8. e''16 d''8. c''16 |
+	c''4 b'4 ~ \once \omit TupletBracket \times 2/3 { b'8 a'8 b'8 } \once \omit TupletBracket \times 2/3 { c''8 b'8 a'8 } |
+	g'2 e'8 r16 g'16 g'8. fis'16 |
+	g'2 \once \omit TupletBracket \times 2/3 { e'8 e'8 f'8 } \once \omit TupletBracket \times 2/3 { g'8 a'8 b'8 } |
+	c''2 a'8. a'16 f'8. d'16 |
+	e'4. g'8 fis'8. g'16 f'8. d'16 |
+	c'2 r2 |
+	\endBar
+}
+{% endif %}

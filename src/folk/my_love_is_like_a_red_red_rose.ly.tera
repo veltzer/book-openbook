@@ -1,0 +1,110 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "My Love Is Like A Red, Red Rose"
+style = "Folk"
+composer = "Traditional"
+poet = "Robert Burns"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "dbdd4e41-e5b9-5888-9fbd-445ef44c64e0"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Trad. Low Dawn In The Broom, Robert Burns - My Love Is Like A Red, Red Rose (common time).mxl.
+	- source revision: http://wikifonia.org/node/16469/revisions/21902/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1 |
+	d4 a4 b4:m g4 |
+	e4:m g4 e4:m a4:7 |
+	d4 a4 b4:m g4 | \myEndLine
+	e4:m a4:7 d2 |
+	d4 fis4:7 g4 d4 |
+	d4 g4 e16:7/gis a4..:7 |
+	d4 fis4:7 g4 d4 | \myEndLine
+	d4 e8:m a8:7 d2 |
+	d4 a4 b4:m g4 |
+	e4:m g4 e4:m a4:7 |
+	d4 a4 b4:m g4 | \myEndLine
+	} \alternative {
+	{
+	e4:m a4:7 d2 | \myEndLineVoltaNotLast
+	}
+	{
+	e2:m d2 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+	s2 s4 s8 a'16 fis'16 |
+	d'8. d'16 e'8 fis'8 d''8. cis''16 b'8 a'16 ~ a'16 |
+	b'8. a'16 b'8 d''8 e''4 d''8 e''16 fis''16 |
+	d'8. d'16 e'8 fis'8 d''8. cis''16 b'8 a'16 ~ a'16 |
+	b'8. a'16 b'8 cis''8 d''4 r8 a'8 |
+	d''8 fis''8 e''8 d''8 b'16 d''8. a'8 fis'8 |
+	a'8. a'16 g''8. fis''16 fis''16 e''8. r8 a''16. g''32 |
+	fis''8 a''8 fis''8 d''8 b'8. d''16 a'8 fis'8 |
+	a'8. a'16 b'8 cis''8 d''4 r8 a'16 fis'16 |
+	d'8. d'16 e'8 fis'8 d''8. cis''16 b'8 a'8 |
+	b'8. a'16 b'8 d''8 e''4 d''8 e''16 fis''16 |
+	d'8. d'16 e'8 fis'8 d''8. cis''16 b'8 a'8 |
+	} \alternative {
+	{
+	b'8. a'16 b'8 cis''8 d''4 r4 |
+	}
+	{
+	b'8. d''16 cis''16 fis''8 \fermata e''16 d''4 ~ d''8 r8 |
+	}
+	}
+	R1 |
+	\endBar
+}
+{% endif %}

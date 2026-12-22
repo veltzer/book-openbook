@@ -1,0 +1,104 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Abide With Me"
+style = "Gospel"
+composer = "William Henry Monk"
+poet = "Henry Francis Lyte"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2821af90-ee32-55c6-ae13-1590b73bbbb6"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/William Henry Monk (Eventide)  1861, Henry Francis Lyte  1847 - Abide With Me.mxl.
+	- source revision: http://wikifonia.org/node/2028/revisions/25992/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2 g2 |
+	a2:m e2:m |
+	f4 c4 g2:7 |
+	c1 | \myEndLine
+	a2:m g4:7 c4 |
+	f2 c2 |
+	g2 c4 d4:7 |
+	g1 | \myEndLine
+	c2 g2 |
+	a2:m c2:7 |
+	f2 a4:aug a4:7 |
+	d1:m | \myEndLine
+	g1:7 |
+	c4 e4:7 a4:m d4:m |
+	c2 g2:7 |
+	c1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	e'2 e'4 d'4 |
+	c'2 g'2 |
+	a'4 g'4 g'4 f'4 |
+	e'1 |
+	e'2 f'4 g'4 |
+	a'2 g'2 |
+	f'4 d'4 e'4 fis'4 |
+	g'1 |
+	e'2 e'4 d'4 |
+	c'2 g'2 |
+	g'4 f'4 f'4 e'4 |
+	d'1 |
+	d'2 e'4 f'4 |
+	e'4 d'4 c'4 f'4 |
+	e'2 d'2 |
+	c'1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	A -- bide With Me, fast falls the e -- ven -- tide, The dark -- ness deep -- ens, Lord,
+	with me a -- bide. When oth -- er help -- ers fail and com -- forts flee, Help of the
+	help -- less, O A -- bide with Me.
+}
+{% endif %}

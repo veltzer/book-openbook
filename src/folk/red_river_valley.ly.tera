@@ -1,0 +1,110 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Red River Valley"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "ce62a8d5-055b-5338-ae2f-dddf9900e636"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Cowboy  song - Red River Valley.mxl.
+	- source revision: http://www.wikifonia.org/node/2728/revisions/3424/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US); typos and missing hyphens fixed by hand.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	c4. g1*5/8:7 |
+	c1 |
+	s1 | \myEndLine
+	g1:7 |
+	c4. c1*5/8:7 |
+	f1 |
+	c1*5/8 g4.:7 | \myEndLine
+	c1 |
+	c2 g2:7 |
+	c1 |
+	c1 | \myEndLine
+	g1:7 |
+	c2 c2:7 |
+	f1 |
+	c2 g2:7 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r4 r8 g'4 c''4 r8 |
+	e''8 e''8 e''8 e''4 d''8 e''8 r8 |
+	d''4 c''4 r4 g'8 c''8 |
+	e''4 c''8 e''8 g''8 f''8 e''8 r8 |
+	d''4 r4 g''4 f''4 |
+	e''4 e''8 d''8 c''4 d''8 e''8 |
+	g''4 f''4 a'8 a'8 r4 |
+	g'4 b'4 c''8 d''8 e''8 d''8 |
+	c''8 r8 r4 g'8 r8 c''8 r8 |
+	e''4 e''8 e''8 e''4 d''8 e''8 |
+	d''4 c''4 g'4 c''4 |
+	e''4 c''8 e''8 g''4 f''8 e''8 |
+	d''4 r4 g''4 f''4 |
+	e''4 e''8 d''8 c''4 d''8 e''8 |
+	g''8 f''4 r8 a'4 a'4 |
+	g'4 b'8 c''8 d''8 e''8 d''8 r8 |
+	c''1 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	From this val -- ley they say you are go -- ing, We will miss your bright eyes and sweet
+	smile for they say you are tak -- ing the sun shine That has bright -- ened our path ways
+	a while Come and sit by my side if you love me Do not hast -- en to bid me A -- dieu Just
+	re -- mem -- ber the Red Ri -- ver Val -- ley And the cow -- boy who loved you so true.
+}
+{% endif %}

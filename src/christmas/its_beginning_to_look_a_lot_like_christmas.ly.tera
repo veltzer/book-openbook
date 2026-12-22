@@ -1,0 +1,128 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "It's Beginning to Look a Lot Like Christmas"
+style = "Christmas"
+composer = "Meredith Willson"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "7b94332b-edb6-53e3-94ca-c2671f49751a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Meredith Wilson - It's Beginning to Look a Lot Like Christmas.mxl.
+	- source revision: http://wikifonia.org/node/3550/revisions/25980/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s1 |
+	s1 |
+	\repeat volta 2 {
+	g2 c2 | \myEndLine
+	g1 |
+	s2 b2:7 |
+	c2. e4:7/b |
+	a2:m7 d2:7 | \myEndLine
+	s2 g4.:6 g8:m6 |
+	d4/a ees4:dim a2:7 |
+	a1*5/8:m7 d4.:7 |
+	g2 c2 | \myEndLine
+	g1 |
+	s2 b2:7 |
+	c2 e2:7/b |
+	a2:m7 bes2:dim | \myEndLine
+	g2/b e2:7 |
+	a2:m7 d2:7 |
+	g1 |
+	b1:7 | \myEndLine
+	e4:m b4:7 e2:m |
+	a1:7 |
+	d4 a4:7 d2 |
+	d1:7 | \myEndLine
+	s1 |
+	}
+	a1:m7 |
+	d1:7 |
+	g1:6 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 r8 d'8 |
+	d''8 cis''8 c''8 b'8 a'8 g'8 fis'8 e'8 |
+	d'8 cis'8 d'8 e'8 d'8 r8 b8 c'8 |
+	\repeat volta 2 {
+	\once \omit TupletBracket \times 2/3 { d'8 e'8 d'8 } cis'8 d'8 e'4 g'4 |
+	b'4 d'2. |
+	b'4. b'8 a'4. g'8 |
+	e'2 ~ e'4 e'8 fis'8 |
+	\once \omit TupletBracket \times 2/3 { g'8 a'8 g'8 } e'8 f'8 fis'2 |
+	\once \omit TupletBracket \times 2/3 { fis'8 g'8 fis'8 } d'8 dis'8 e'4. f'8 |
+	fis'8 g'8 a'8 b'8 a'8 g'8 fis'8 e'8 |
+	a'2 ~ a'8 r8 b8 c'8 |
+	\once \omit TupletBracket \times 2/3 { d'8 e'8 d'8 } cis'8 d'8 e'4 g'4 |
+	b'4 d'2. |
+	b'4. b'8 a'4. g'8 |
+	e'2 ~ e'4 e'8 fis'8 |
+	\once \omit TupletBracket \times 2/3 { g'8 a'8 g'8 } fis'8 g'8 fis'4 e'8 es'8 |
+	d'8 e'8 g'8 b'8 d''4 dis'8 e'8 |
+	\textMark \markup { \musicglyph "scripts.coda" } c''2 fis'2 |
+	g'2 r8 fis'8 g'8 a'8 |
+	\once \omit TupletBracket \times 2/3 { b'8 c''8 b'8 } \once \omit TupletBracket \times 2/3 { a'8 b'8 a'8 } \once \omit TupletBracket \times 2/3 { g'8 a'8 g'8 } \once \omit TupletBracket \times 2/3 { fis'8 g'8 a'8 } |
+	b'8 b'8 \once \omit TupletBracket \times 2/3 { a'8 g'8 fis'8 } e'4 r4 |
+	\once \omit TupletBracket \times 2/3 { a'8 b'8 a'8 } \once \omit TupletBracket \times 2/3 { g'8 a'8 g'8 } \once \omit TupletBracket \times 2/3 { fis'8 g'8 fis'8 } \once \omit TupletBracket \times 2/3 { e'8 fis'8 g'8 } |
+	a'8 a'8 \once \omit TupletBracket \times 2/3 { g'8 fis'8 e'8 } d'4 r8 d'8 |
+	d''8 cis''8 c''8 b'8 a'8 g'8 fis'8 e'8 |
+	d'8 cis'8 d'8 e'8 d'8 r8 b8 c'8 |
+	}
+	\textMark \markup { \musicglyph "scripts.coda" } c''1 |
+	fis'1 |
+	g'1 ~ |
+	g'1 |
+	\endBar
+}
+{% endif %}

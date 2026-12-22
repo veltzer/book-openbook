@@ -1,0 +1,111 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Volga Boat Song"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "9155c58b-84f3-535d-8761-ae57d4aacc0a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional - The Volga Boat Song.mxl.
+	- source revision: http://wikifonia.org/node/21392/revisions/28232/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a4:m d4:m a2:m |
+	s4 d4:m a2:m |
+	s4 d4:m a4:m d4:m |
+	a4:m d4:m a2:m | \myEndLine
+	\repeat volta 2 {
+	a4:m d4:m a2:m |
+	s4 d4:m a2:m |
+	f4 d4:m c4 d4:m |
+	a4:m d4:m a2:m | \myEndLine
+	c2 g2:m |
+	f4 c4 f2 |
+	a2:m g2:m |
+	d4:m c4:7 f2 | \myEndLine
+	d2:m a2:m |
+	d2:m a2:m |
+	d2:m a4:m d4:m |
+	a4:m d4 a2:m | \myEndLine
+	}
+	a4:m d4:m a2:m |
+	s4 d4:m a2:m |
+	s4 d4:m a4:m d4:m |
+	a4:m d4:m a2:m | \myEndLine
+	s4 d4:m a4:m d4:m |
+	a4:m d4:m a2:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	c'8 a8 d'4 a4 r4 |
+	c'8 a8 d'4 a4 r4 |
+	c'4 f'4 e'8. f'32 e'32 d'4 |
+	c'8 a8 d'4 a4 r4 |
+	\repeat volta 2 {
+	c''8 a'8 d''4 a'4 r4 |
+	c''8 a'8 d''4 a'4 r4 |
+	c''4 f''4 e''8. f''32 e''32 d''4 |
+	c''8 a'8 d''4 a'4 r4 |
+	c''4. c''8 c''8 bes'8 a'8 g'8 |
+	f'4 c''4 a'4. r8 |
+	c''4. c''8 c''8 bes'8 a'8 g'8 |
+	f'4 c''4 a'4. r8 |
+	d''4 d''8 d''8 a'4 a'4 |
+	f''4 e''8 d''8 c''4 a'4 |
+	d''4 f''4 e''8. f''32 e''32 d''4 |
+	c''8 a'8 d''4 a'4. r8 |
+	}
+	c''8 a'8 d''4 a'4 r4 |
+	c''8 a'8 d''4 a'4 r4 |
+	c''4 f''4 e''8. f''32 e''32 d''4 |
+	c''8 a'8 d''4 a'4 r4 |
+	c'4 f'4 e'8. f'32 e'32 d'4 |
+	c'8 a8 d'4 a2 |
+	\endBar
+}
+{% endif %}

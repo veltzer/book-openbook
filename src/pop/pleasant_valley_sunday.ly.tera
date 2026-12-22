@@ -1,0 +1,114 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Pleasant Valley Sunday"
+style = "Pop"
+composer = "Carole King"
+poet = "Gerry Goffin"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "bb4677f9-6eb2-518a-9653-54aa5222301b"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Carole King, Gerry Goffin - PLEASANT VALLEY SUNDAY.mxl.
+	- source revision: http://wikifonia.org/node/18683/revisions/24719/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a1 |
+	s1 |
+	g1/a |
+	a1 | \myEndLine
+	s1 |
+	g1/a |
+	c2 f2 |
+	c2 f2 | \myEndLine
+	c2 f2 |
+	c1 |
+	e2 a2 |
+	d4 a4 e2 | \myEndLine
+	b4:m7 fis4:m7 d2:6 |
+	e1 |
+	}
+	e2.:7 a4/e |
+	e2..:7 a8/e | \myEndLine
+	e2.:7 a4/e |
+	e1:7 |
+	s2. a4/e |
+	e2.:7 a4/e | \myEndLine
+	e2.:7 a4/e |
+	e1 |
+	b1:m/e |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\repeat volta 2 {
+	r8 e'8 e'8 b'8 b'8 a'8 a'8 d''8 |
+	d''8 cis''8 cis''8 a'8 fis''8 e''8 e''8 a'8 |
+	b'1 |
+	r8 e'8 e'8 b'8 b'8 a'8 a'8 d''8 |
+	d''8 cis''8 cis''8 a'8 fis''8 e''8 e''8 a'8 |
+	b'1 |
+	r8 e''8 e''8 e''8 f''8 e''8 c''8 d''8 |
+	e''4 g'4 a'8 c''8 ~ c''8 a'8 |
+	g'4 e''8 e''8 f''8 e''8 c''8 a'8 |
+	g'2. r4 |
+	r8 gis''8 gis''8 gis''8 a''8 gis''8 e''8 cis''8 |
+	d''4 cis''4 b'4 r8 cis''8 |
+	d''4 cis''4 b'4. a'8 |
+	b'1 |
+	}
+	r8 b'8 ~ b'8 b'8 a'8 gis'8 e'4 |
+	r8 b'8 b'8 cis''8 e''4 d''8 b'8 |
+	r8 b'8 b'8 a'8 gis'8 e'8 e'8 d'8 |
+	e'2. ~ e'8 d''8 ~ |
+	d''8 e''8 e''8 e''8 d''8 b'8 a'4 |
+	r8 e''8 e''8 gis''8 a''8 gis''8 e''4 |
+	r8 e''8 e''8 e''8 d''8 cis''8 b'8 a'8 |
+	gis''2. ~ gis''8 gis''8 |
+	fis''2. r4 |
+	\endBar
+}
+{% endif %}

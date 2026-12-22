@@ -1,0 +1,107 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "O Little Town Of Bethlehem"
+style = "Christmas"
+composer = "Lewis H. Redner"
+poet = "Phillips Brooks"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "14b8260e-a273-53db-9fb1-3d3eda940c9e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Lewis H. Redner, Phillip Brooks - O Little Town Of Bethlehem.mxl.
+	- source revision: http://wikifonia.org/node/13681/revisions/18342/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. f4 |
+	s2 f4:dim f4 |
+	g1:m |
+	f2 c2:7 | \myEndLine
+	f1 |
+	s2 d2:7 |
+	g1:m |
+	f2 c2:7 | \myEndLine
+	f1 |
+	s4 fis4:dim g4:m gis4:dim |
+	a2:sus4 a2:7 |
+	d4:m a4 f4 g4:m | \myEndLine
+	a2.:sus4 a4:7 |
+	f2 fis4:dim f4 |
+	g1:m |
+	f4 bes4 f4. c8:7 | \myEndLine
+	f1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r2 r4 a'4 |
+	a'4 a'4 gis'4 a'4 |
+	c''4 bes'4 d'4 g'4 |
+	f'4 e'8 f'8 g'4 c'4 |
+	a'2. a'4 |
+	a'4 a'4 d''4 c''4 |
+	c''4 bes'4 d'4 g'4 |
+	f'4 e'8 f'8 a'4 g'4 |
+	f'2. a'4 |
+	a'4 a'4 g'4 f'4 |
+	e'2 e'4 e'4 |
+	d'4 e'4 f'4 g'4 |
+	a'2. a'4 |
+	a'4 a'4 gis'4 a'4 |
+	c''4 bes'4 d'4 d''4 |
+	c''4 f'4 a'4. g'8 |
+	f'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	O lit -- tle town of Beth -- le -- hem, How still we _ see thee "lie;" a -- bove the deep
+	and dream -- less sleep the si -- lent _ stars go "by:" Yet in thy dark streets shin --
+	eth The ev -- er -- last -- ing "Light;" The hopes and fears of all the years Are met in
+	Thee to -- night.
+}
+{% endif %}

@@ -1,0 +1,172 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Vincent"
+style = "Pop"
+composer = "Don McLean"
+poet = "Don McLean"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "4c2b810d-3e92-55e2-b4f4-6bd041ab6452"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Don McLean - Vincent.mxl.
+	- source revision: http://wikifonia.org/node/3146/revisions/3969/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	\repeat volta 2 {
+	g1 |
+	s1 |
+	a1:m | \myEndLine
+	s1 |
+	c1 |
+	d1:7 |
+	g1 | \myEndLine
+	s1 |
+	s1 |
+	a1:m |
+	s1 | \myEndLine
+	c1 |
+	d1:7 |
+	g1 |
+	c4 g2. | \myEndLine
+	a1:m |
+	d1:7 |
+	g1 |
+	e1:m | \myEndLine
+	a1:m |
+	d1:7 |
+	e1:m |
+	} \alternative {
+	{
+	a1:7 | \myEndLine
+	a2:m d2:7 |
+	g1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	g1 | \myEndLineVoltaLast
+	}
+	}
+	a1:m |
+	d1:7 |
+	g1 |
+	e1:m | \myEndLine
+	a1:m |
+	c1:m |
+	g2 f2:7 |
+	e1:7 | \myEndLine
+	a1:m |
+	c1 |
+	d1:7 |
+	g1 | \myEndLine
+	s1 |
+	a1:7 |
+	a2:m d2:7 |
+	g1 | \myEndLine
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 2 d'8 e'8 g'8 a'8 |
+	\repeat volta 2 {
+	\textMark \markup { \musicglyph "scripts.segno" } b'1 |
+	r2 b'8 a'8 g'8 e'8 |
+	a'8 b'8 e'2. |
+	r2 b'8 a'8 g'8 e'8 |
+	a'8 b'8 e'2 fis'4 |
+	g'8 fis'8 e'8 d'8 e'8 fis'8 g'8 a'8 |
+	b'2 d'8 e'8 g'8 a'8 |
+	b'1 |
+	r2 b'8 a'8 \once \omit TupletBracket \times 2/3 { g'8 e'8 e'8 } |
+	a'8 b'8 e'2. |
+	r2 b'8 a'8 \once \omit TupletBracket \times 2/3 { g'8 e'8 e'8 } |
+	a'8 b'8 e'2 fis'4 |
+	g'8 fis'8 e'8 d'8 e'8 fis'8 g'8 a'8 |
+	g'1 |
+	r4 d'4 g'8 a'8 b'8 g'8 |
+	a'1 |
+	r2 a'8 b'8 c''8 d''8 |
+	b'4. e''8 d''2 |
+	r4 b'8 c''8 b'8 a'8 g'8 e'8 |
+	b'8 a'8 a'2. |
+	r4 a'8 a'8 a'8 b'8 c''8 a'8 |
+	b'8 b'8 b'8 c''8 b'8 a'8 g'8 e'8 ^ "To Coda" |
+	} \alternative {
+	{
+	a'4 b'4 e'2 |
+	r4 d'4 fis'8 g'8 a'8 fis'8 |
+	g'1 |
+	r2 d'8 e'8 g'8 a'8 |
+	}
+	{
+	g'4 g'8 g'8 a'4 b'4 |
+	}
+	}
+	b'4 a'2. |
+	d'4 a'8 a'8 b'4 c''4 |
+	d''1 |
+	r4 b'4 c''4 d''4 |
+	e''8 d''8 d''8 c''8 b'8 b'8 c''4 |
+	es''8 d''8 d''8 c''8 d''4. es''8 |
+	d''8 c''8 c''8 b'8 b'8 g'8 a'8 b'8 |
+	b'2 r4 b'8 b'8 |
+	c''8 b'8 b'8 a'8 r8 \once \omit TupletBracket \times 2/3 { a'8 b'8 c''8 } r8 |
+	c''8 b'8 b'8 a'8 a'8 g'8 fis'8 g'8 |
+	r4 b'8 a'8 g'4 fis'4 |
+	g'1 |
+	r2 d'8 e'8 g'8 a'8 ^ "D.S. al Coda" |
+	\textMark \markup { \musicglyph "scripts.coda" } g'4 e'4 b'2 |
+	r4 r8 e'8 fis'8 g'8 a'8 b'8 |
+	d''1 ~ |
+	d''4 r4 r2 |
+	R1 |
+	\endBar
+}
+{% endif %}

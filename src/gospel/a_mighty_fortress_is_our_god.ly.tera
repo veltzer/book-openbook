@@ -1,0 +1,106 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Mighty Fortress Is Our God"
+style = "Gospel"
+composer = "Martin Luther"
+poet = "Martin Luther"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2ab00b4e-8d8d-50d4-b925-006e58cbf744"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Martin Luther - A Mighty Fortress Is Our God.mxl.
+	- source revision: http://wikifonia.org/node/20409/revisions/26966/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 c4 |
+	\repeat volta 2 {
+	s2 g4 e4:m |
+	a4:m d4 g4 a4:m |
+	e4:m f4 c4 a4:m | \myEndLine
+	d4:m g4 c2 |
+	s2 g4 e4:m |
+	a4:m d4 g2 |
+	e4:m f4 c4 a4:m | \myEndLine
+	d4:m g4 c2 |
+	c4 a4:m g4 d4 |
+	g1 |
+	g4 c4 f4 d4:m | \myEndLine
+	a2.:m e4 |
+	a4:m e4 a4:m d4 |
+	g2. f4 |
+	a4:m c4 a4 d4:m | \myEndLine
+	e2. a4:m |
+	e4:m f4 c4 a4:m |
+	d4:m g4 c4 c4 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 4 c''4 |
+	\repeat volta 2 {
+	c''4 c''4 g'8 a'8 b'4 |
+	c''8 b'8 a'4 g'4 \fermata c''4 |
+	b'4 a'4 g'4 a'4 |
+	f'8 e'8 d'4 c'4 \fermata c''4 |
+	c''4 c''4 g'8 a'8 b'4 |
+	c''8 b'8 a'4 g'4 \fermata c''4 |
+	b'4 a'4 g'4 a'4 |
+	f'8 e'8 d'4 c'4 \fermata c'4 |
+	g'4 a'4 g'4 fis'4 |
+	g'2. c'4 |
+	g'4 g'4 a'4 b'4 |
+	c''2. b'4 |
+	c''4 b'4 a'4 a'4 |
+	g'2. a'4 |
+	a'4 g'4 a'4 f'4 |
+	e'2. c''4 |
+	b'4 a'4 g'4 a'4 |
+	f'8 e'8 d'4 c'4 \fermata c''4 |
+	}
+	\endBar
+}
+{% endif %}

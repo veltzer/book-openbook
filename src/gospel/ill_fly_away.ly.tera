@@ -1,0 +1,127 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I'll Fly Away"
+style = "Gospel"
+composer = "Albert E. Brumley"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "5134d745-ad02-535d-9fa2-09001248c53c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Albert E. Brumley  - I'll Fly Away.mxl.
+	- source revision: http://wikifonia.org/node/1647/revisions/2101/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1 |
+	s1 |
+	d1:7/fis |
+	s2 fis2:7 | \myEndLine
+	g1 |
+	s1 |
+	d1 |
+	e2:m7 a2 | \myEndLine
+	d1 |
+	s1 |
+	d1:7/fis |
+	fis1:7 | \myEndLine
+	b1:m |
+	a1 |
+	d1 |
+	e2:m7 a2 | \myEndLine
+	d1 |
+	s1 |
+	d1:7/fis |
+	s1 | \myEndLine
+	g1 |
+	s1 |
+	d1 |
+	e2:m7 a2 | \myEndLine
+	d1 |
+	s1 |
+	d1:7/fis |
+	fis1:7 | \myEndLine
+	b1:m |
+	a1 |
+	d1 |
+	e2:m7 a2 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key d \major
+
+	fis''2 d''2 |
+	a'2 d''2 |
+	fis''4 f''4 fis''4 g''4 |
+	fis''2 e''2 |
+	d''1 ~ |
+	d''2 b'4 d''4 |
+	a'1 ~ |
+	a'2 r2 |
+	a'2 b'2 |
+	d''2 e''2 |
+	fis''4 f''4 fis''4 g''4 |
+	fis''1 |
+	fis''1 ~ |
+	fis''2 e''4 e''4 |
+	d''1 ~ |
+	d''2 r2 |
+	a''1 ~ |
+	a''2 fis''4 fis''4 |
+	a''2 fis''2 |
+	e''2 d''2 |
+	d''1 ~ |
+	d''2 b'4 d''4 |
+	a'1 ~ |
+	a'2 r2 |
+	a'2 b'2 |
+	d''2 d''4 e''4 |
+	fis''4 e''4 fis''4 g''4 |
+	fis''1 |
+	fis''1 ~ |
+	fis''2 e''4 e''4 |
+	d''1 ~ |
+	d''2 r2 |
+	\endBar
+}
+{% endif %}

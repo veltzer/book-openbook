@@ -1,0 +1,108 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "This Love"
+style = "Pop"
+composer = "Adam Levine, Jesse Carmichael"
+poet = "Adam Levine, Jesse Carmichael"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "ae65f849-11ff-5201-9f21-c6a4888ee42e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Adam Levine, Jesse Carmichael - This Love.mxl.
+	- source revision: http://www.wikifonia.org/node/2665/revisions/3352/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	g1:7/b |
+	c1:m |
+	f1:m7 | \myEndLine
+	d1:dim7 |
+	}
+	\repeat volta 2 {
+	c4:m f4:m bes2 |
+	ees1 |
+	c4:m f2.:m7 | \myEndLine
+	bes4. ees1*5/8 |
+	s4 c4:m f4:m bes4 |
+	ees1 |
+	c1:m | \myEndLine
+	bes2. aes4 |
+	g1 |
+	s2.. c8:m |
+	f1:m | \myEndLine
+	g1:7 |
+	c1:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	R1 |
+	\repeat volta 2 {
+	b'8 b'8 ~ b'8 b'8 b'4 es'16 f'16 es'16 c'16 |
+	c''8 c''8 ~ c''8 c''8 c''4 r4 |
+	es'4 es'4 es'8 f'8 es'8 c'8 |
+	bes'4 r4 r2 |
+	}
+	\repeat volta 2 {
+	g'4 g'4 g'4 g'8 es'8 |
+	g'8 es'4 g'8 es'4. g'8 |
+	es'4 g'8 c'2 g'8 |
+	f'8 es'8 es'8 f'8 es'8 f'8 es'8 d'8 |
+	c'8 r8 g'4 g'4 g'4 |
+	g'8 es'8 f'8 g'4 f'8 es'4 |
+	r8 g'8 es'4 g'8 c'4 r8 |
+	g'4 f'8 es'8 es'8 f'8 es'8 d'8 |
+	c'8 b2 r8 b8. d'16 ~ |
+	d'8 c'2. g'8 |
+	ges'8 f'2. r8 |
+	f'8. es'16 r8 d'8 c'8 d'8 es'8 c'8 ~ |
+	c'2 r2 |
+	}
+	\endBar
+}
+{% endif %}

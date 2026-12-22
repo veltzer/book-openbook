@@ -1,0 +1,174 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Yesterday Once More"
+style = "Pop"
+composer = "Richard Carpenter, John Bettis"
+poet = "Richard Carpenter, John Bettis"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "5206e554-2b05-5671-b105-bc698eb92f52"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Richard Carpenter and John Bettis - Yesterday Once More.mxl.
+	- source revision: http://wikifonia.org/node/18557/revisions/24563/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 33: the archived bracket stops before its repeat sign and was extended to it.
+	- check source measure 34: the MusicXML ties into a note that carries its own lyric syllable; the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1 |
+	\repeat volta 2 {
+	f1 |
+	a1:m/e |
+	d1:m | \myEndLine
+	d1:m/c |
+	bes1:maj7 |
+	a1:m7 |
+	g1:m7 | \myEndLine
+	c4/e bes4:9/d bes2/c |
+	f1 |
+	a1:m/e |
+	d2:m d2:m/c | \myEndLine
+	bes2:maj7 e4:m7.5- a4:7 |
+	d1:m |
+	d1:m/c |
+	bes2:maj7 g2:m7 | \myEndLine
+	bes2./c c4 |
+	f1 |
+	d1:m |
+	f1 | \myEndLine
+	d1:m |
+	f1 |
+	d1:m |
+	g1:m7 | \myEndLine
+	c2 bes4/c c4 |
+	d1:m |
+	des1:aug |
+	f1/c | \myEndLine
+	b1:m7.5- |
+	f1/c |
+	bes1/c |
+	f1:maj7 | \myEndLine
+	} \alternative {
+	{
+	g1:m/f |
+	f1:maj7 |
+	g1:m/f | \myEndLineVoltaNotLast
+	}
+	{
+	g2:m/f bes4/c c4 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	f1 |
+	d1:m |
+	f1 | \myEndLine
+	d1:m |
+	f1 |
+	d1:m |
+	g1:m7 | \myEndLine
+	c2 bes4/c c4 |
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r2 r8 f'8 f'8 g'8 |
+	\repeat volta 2 {
+	a'4 c''4 c''8 a'8 c''8 a'8 |
+	d''8 c''4 a'8 ~ a'4 a'8 c''8 |
+	d''4 e''4 a'8 c''4 c''8 |
+	d''2 r4 a'8 c''8 |
+	d''4 a''4 g''8 f''4 e''8 ~ |
+	e''4. c''8 a'8 c''4 a'8 |
+	g'1 |
+	r2 r8 f'8 f'8 g'8 |
+	a'8 c''4 c''8 ~ c''8 a'8 c''8 a'8 |
+	d''8 c''4 a'8 ~ a'4 a'8 c''8 |
+	d''4 e''4 a'8 c''4 d''8 ~ |
+	d''2 e''4 g''4 |
+	f''8 e''8 d''8 d''8 ~ d''8 e''8 f''8 e''8 |
+	f''8 e''4 d''8 ~ d''4 d''8 e''8 |
+	f''4 f''4 d''8 f''4 g''8 ~ |
+	g''4 r4 f''4 g''4 |
+	a''8 a''8 a''8 a''8 ~ a''4 g''8 f''8 |
+	e''8 f''8 e''8 d''8 ~ d''4 a'8 c''8 ~ |
+	c''1 |
+	r2 r4 f''8 g''8 |
+	a''8 a''8 a''8 a''8 a''4 g''8 f''8 |
+	e''8 f''8 e''8 d''8 ~ d''4 a'8 c''8 ~ |
+	c''1 |
+	r2 r4 d''8 e''8 |
+	f''8 e''8 f''8 g''8 ~ g''4 f''8 e''8 |
+	f''8 e''8 f''8 g''8 ~ g''4 f''8 g''8 |
+	a''4 a''4 g''8 f''4 d''8 ~ |
+	d''4 a'4 a'8 d''8 a'8 a'8 |
+	c''1 |
+	r4 r8 a'8 a'8 g'16 f'16 ~ f'8 g'8 |
+	a'2 ~ a'8 bes'4 g'8 ~ |
+	} \alternative {
+	{
+	g'2. r4 |
+	r4 a'8 a'8 a'8 bes'4 g'8 |
+	g'2. f'8 g'8 |
+	}
+	{
+	g'4 r4 f''4 g''4 |
+	}
+	}
+	\repeat volta 2 {
+	a''8 a''8 a''8 a''8 ~ a''4 g''8 f''8 |
+	e''8 f''8 e''8 d''8 ~ d''4 a'8 c''8 ~ |
+	c''1 |
+	r2 r4 f''8 g''8 |
+	a''8 a''8 a''8 a''8 a''4 g''8 f''8 |
+	e''8 f''8 e''8 d''8 ~ d''4 a'8 c''8 ~ |
+	c''1 |
+	r2 f''4 g''4 |
+	R1 |
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,120 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Something"
+style = "Rock"
+composer = "George Harrison"
+poet = "George Harrison"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e61868a6-b4fb-55b5-996b-65ec5653d587"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/George Harrison - Something.mxl.
+	- source revision: http://wikifonia.org/node/5983/revisions/8243/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes1 |
+	s1 |
+	bes1:7 |
+	ees1 | \myEndLine
+	c2 c2/e |
+	f1 |
+	g2:m g2:m7+/fis |
+	g2:m/f g2:m6/e | \myEndLine
+	ees2 des4 f4/c |
+	g1 |
+	s2 g2:maj7/fis |
+	e1:m | \myEndLine
+	c2 f2 |
+	g1 |
+	s2 g2:maj7/fis |
+	e1:m | \myEndLine
+	c2 f2 |
+	bes1 |
+	s1 |
+	s1 | \myEndLine
+	bes1:7 |
+	ees1 |
+	c2 c2/e |
+	f1 | \myEndLine
+	g2:m g2:m7+/fis |
+	g2:m7/f g2:m6/e |
+	ees2 des4 f4/c |
+	bes1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	bes'8 bes'8 bes'8 bes'8 bes'4 bes'8 a'8 ~ |
+	a'1 |
+	r8 as'8 as'8 as'8 as'8 bes'8 c''8 bes'8 |
+	bes'8 g'8 ~ g'2 r4 |
+	c''8 c''8 c''8 c''8 bes'4 c''8 a'8 ~ |
+	a'8 f'8 ~ f'2 r8 f'8 |
+	g'16 bes'16 g'16 c''16 ~ c''16 g'16 bes'8 ~ bes'4. g'8 |
+	d''16 c''16 bes'16 c''16 ~ c''8 d''8 bes'8 g'4. |
+	r8 g'8 bes'8 g'8 as'4 a'4 |
+	b'1 |
+	r8 b'8 b'8 b'8 b'8 b'8 d''8 e''8 |
+	b'2. d''8 e''8 |
+	e''4 c''4 f''4 e''4 |
+	d''1 |
+	r8 b'8 b'8 b'8 b'8 b'8 d''8 e''8 |
+	b'2. d''8 e''8 |
+	e''4 c''4 f''4 e''4 |
+	d''2. r4 |
+	bes'8 bes'8 bes'8 bes'8 bes'4 bes'8 a'8 ~ |
+	a'1 |
+	r8 as'8 as'8 as'8 as'8 bes'8 c''8 bes'8 |
+	bes'8 g'8 g'2 r4 |
+	c''8 c''8 c''8 c''8 bes'4 c''8 a'8 ~ |
+	a'8 f'8 ~ f'2 r8 f'8 |
+	g'16 bes'16 g'16 c''16 ~ c''16 g'16 bes'8 ~ bes'4. g'8 |
+	d''16 c''16 bes'16 c''16 ~ c''8 d''8 bes'8 g'4. |
+	r8 g'8 bes'8 g'8 as'4 a'4 |
+	bes'2. r4 |
+	\endBar
+}
+{% endif %}

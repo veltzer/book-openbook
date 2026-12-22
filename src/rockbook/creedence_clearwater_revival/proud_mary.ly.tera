@@ -1,0 +1,111 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Proud Mary"
+style = "Rock"
+composer = "John Fogerty"
+poet = "John Fogerty"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "36bfe14d-14d6-5402-9360-3dd7eb70c5ea"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Fogerty - Proud Mary.mxl.
+	- source revision: http://wikifonia.org/node/1459/revisions/12258/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the archived rehearsal letters as boxed marks in the melody.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c4. a1*5/8 |
+	c4. a1*5/8 |
+	c4. a4 g4. |
+	s8 f4 f2/e f8 | \myEndLine
+	s8 g2.. |
+	d1 |
+	d1 |
+	d1 | \myEndLine
+	s1 |
+	d1 |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	d1 |
+	s1 |
+	a1 | \myEndLine
+	s1 |
+	b1:m |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\mark \markup { \box { A } } e''8 e''4 e''8 ~ e''2 |
+	e''8 e''4 e''8 ~ e''2 |
+	e''8 e''4 e''8 ~ e''8 e''4 e''8 ~ |
+	e''8 e''4 e''8 e''4 e''8 e''8 ~ |
+	e''8 e''2 r4 e''8 |
+	e''8 e''8 r8 e''8 e''8 e''8 r8 e''8 |
+	e''8 e''8 r8 e''8 e''8 e''8 r8 e''8 |
+	\mark \markup { \box { B } } b'8 d''8 d''8 d''8 ~ d''8 e''8 d''8 fis''8 |
+	fis''4 r4 r2 |
+	fis''8 fis''8 f''8 fis''8 e''4 d''8 d''8 |
+	e''8 fis''4 fis''8 ~ fis''4 r4 |
+	f''8 fis''8 f''8 fis''8 e''8 d''8 d''8 fis''8 ~ |
+	fis''8 fis''8 fis''8 d''8 ~ d''8 d''8 r4 |
+	f''8 fis''8 f''8 fis''8 e''8 d''8 d''8 d''8 |
+	e''8 fis''4 fis''8 ~ fis''4 r4 |
+	\mark \markup { \box { C } } e''8 e''4. e''8 e''4. |
+	e''8 fis''4. r2 |
+	fis''4 e''8 d''8 e''8 d''4 d''8 ~ |
+	d''8 b'4. r4. fis''8 ~ |
+	fis''8 fis''4. r4. fis''8 ~ |
+	fis''8 fis''4. r4. fis''8 ~ |
+	fis''8 fis''8 e''8 d''8 e''4 d''4 ~ |
+	d''2 r2 |
+	\endBar
+}
+{% endif %}

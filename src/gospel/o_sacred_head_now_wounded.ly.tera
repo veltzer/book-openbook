@@ -1,0 +1,98 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "O Sacred Head Now Wounded"
+style = "Gospel"
+composer = "Hans Leo Hassler"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2d05ecbe-dc13-5801-8873-558c7e6a0f00"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Hans Leo Hassler, From the Latin - O Sacred Head Now Wounded.mxl.
+	- source revision: http://wikifonia.org/node/21763/revisions/28765/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 c4 |
+	f4 c4 f4 c4 |
+	f2:6 c4 b4:dim |
+	a2.:m e4 | \myEndLine
+	a1:m |
+	f4 c4/e d4:m c4 |
+	f2:6 c4 b4:dim |
+	a2.:m e4 | \myEndLine
+	a1:m |
+	d4:m e4:m f4 d4:m |
+	f2/c c2 |
+	f4:7 a4:7/cis d4:m f4 | \myEndLine
+	a2. d4:7 |
+	g4 d4 c4/e g4/d |
+	c2:6 g4 c4 |
+	f4/a c4/g f4:6 g4 | \myEndLine
+	c2.
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 4 e'4 |
+	a'4 g'4 f'4 e'4 |
+	d'2 e'4 \fermata b'4 |
+	c''4 c''4 b'8 a'8 b'4 |
+	a'2. e'4 |
+	a'4 g'4 f'4 e'4 |
+	d'2 e'4 \fermata b'4 |
+	c''4 c''4 b'8 a'8 b'4 |
+	a'2. c''4 |
+	b'8 a'8 g'4 a'4 b'4 |
+	c''2 c''4 \fermata g'4 |
+	a'4 g'4 f'4 f'4 |
+	e'2. c''4 |
+	b'8 c''8 d''4 c''4 b'4 |
+	a'2 b'4 \fermata e'4 |
+	f'4 e'4 d'4 g'4 |
+	e'2.
+	\endBar
+}
+{% endif %}

@@ -18,9 +18,12 @@ from pathlib import Path
 from typing import TYPE_CHECKING
 
 from scripts.drivers import (
+    BOOK_TITLES,
+    GATTR_BOOK,
     GATTR_SINGLE,
     SINGLE_VARS,
     DriverEmitter,
+    book_gattr,
     derived_content,
     driver_header,
     parse_song_meta,
@@ -81,3 +84,11 @@ def test_song_meta_from_derived_roundtrip(tmp_path: Path, monkeypatch: pytest.Mo
     # that always survive that filter (title, uuid) rather than full equality
     assert recovered.attrs["title"] == original.attrs["title"]
     assert recovered.attrs["uuid"] == original.attrs["uuid"]
+
+
+def test_book_gattr_titles() -> None:
+    """ a genre book has a title page of its own, the others the jazz one """
+    assert book_gattr("country")["booktitle"] == "Country book"
+    assert book_gattr("openbook") is GATTR_BOOK
+    for book in BOOK_TITLES:
+        assert Path("src", book).is_dir()

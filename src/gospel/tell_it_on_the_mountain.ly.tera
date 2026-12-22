@@ -1,0 +1,145 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Tell It On The Mountain"
+style = "Gospel"
+composer = "Traditional"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "07aa36cb-336a-5d91-92e7-8155e2b474b4"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Mary Travers, Milton Okun, Paul Stookey, Peter Yarrow adapted from trad. Appalachian song, Peter Yarrow - Tell It On The Mountai.mxl.
+	- source revision: http://wikifonia.org/node/5960/revisions/16075/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f1 |
+	s1 |
+	c1:7 |
+	f2 c2:7 | \myEndLine
+	f1 |
+	s1 |
+	s2 c2:7 |
+	f1 | \myEndLine
+	s1 |
+	s1 |
+	s2 c2:7 |
+	f1 | \myEndLine
+	s1 |
+	s1 |
+	g1:m |
+	c1:7 | \myEndLine
+	f1 |
+	f1:7 |
+	bes1 |
+	s1 | \myEndLine
+	f1 |
+	bes1 |
+	f2 c2:7 |
+	} \alternative {
+	{
+	f1 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLine
+	s1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	s1 | \myEndLine
+	c1:7 |
+	bes2 c2:7 |
+	f1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	a'2 a'8 g'8 f'8 d'8 |
+	c'2 f'2 |
+	g'4 g'8 g'8 g'4. f'8 |
+	a'4 c''4 d''4 c''4 |
+	a'2 a'8 g'8 f'8 d'8 |
+	f'2 f'4. g'8 |
+	a'4 a'4 g'4 g'4 |
+	f'1 |
+	f'4 f'4 f'4 f'4 |
+	a'4 f'4 f'2 |
+	f'4 f'4 g'4 g'4 |
+	a'1 |
+	f'4 f'8 f'8 f'8 f'8 f'4 |
+	a'4 f'4 f'4 r4 |
+	g'4 g'4 g'4 g'4 |
+	c'2 r2 |
+	f'4 f'4 f'4 g'4 |
+	as'8 g'8 f'4 a'2 |
+	f'4 f'8 f'8 f'8 f'8 g'8 r8 |
+	a'8 g'8 f'4 f'4 g'4 |
+	a'2 a'8 g'8 f'8 d'8 |
+	f'2 f'4. g'8 |
+	a'4 a'4 g'4 g'4 |
+	} \alternative {
+	{
+	f'1 |
+	}
+	{
+	f'1 ^ "D.C.al.coda" |
+	R1 |
+	R1 |
+	}
+	}
+	f'1 |
+	a'2 ^ "Coda" a'2 |
+	g'2 g'2 |
+	f'2 g'2 |
+	a'1 |
+	\endBar
+}
+{% endif %}

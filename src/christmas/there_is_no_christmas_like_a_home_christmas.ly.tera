@@ -1,0 +1,128 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "There Is No Christmas Like A Home Christmas"
+style = "Christmas"
+composer = "Mickey J. Addy"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b5c7dd34-cc4d-58b4-befd-ea01867fa2e6"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Mickey J. Addy - There Is No Christmas Like A Home Christmas.mxl.
+	- source revision: http://wikifonia.org/node/7729/revisions/10612/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 8; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	c1 |
+	g4:m7 c2.:7 |
+	f1 | \myEndLine
+	f1 |
+	c2 g4:7 f4:maj7 |
+	e4:m7 d4:m7 c4:maj7 d4:7 |
+	d2:m f2:m6 | \myEndLine
+	g1:7 |
+	c1 |
+	g4:m7 c2.:7 |
+	f1 | \myEndLine
+	s1 |
+	c2 g4:7 f4:maj7 |
+	e4:m7 d4:m7 c4:maj7 g4:7 |
+	c1 | \myEndLine
+	f2 c2:7 |
+	f4 f4:aug f2:6 |
+	f4 f4:aug f2:6 |
+	f2 g4:6 g4:7 | \myEndLine
+	c1 |
+	a2:m e2:aug |
+	a2:m7 d2:9 |
+	d4:m7 cis4:dim d4:m cis4:dim | \myEndLine
+	d2.:m7 g4:7 |
+	c1 |
+	g4:m7 c2.:7 |
+	f1 | \myEndLine
+	f2. aes4:7 |
+	c2 g4:7 f4:maj7 |
+	e4:m7 d4:m7 g2:9 |
+	c1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4 e'8 f'8 |
+	g'1 |
+	f'4 e'2 d'8 c'8 |
+	c''1 |
+	b'4 a'2 e'8 f'8 |
+	g'4 c''4 b'4 a'4 |
+	g'4 f'4 e'4 c'4 |
+	d'1 ~ |
+	d'2. e'8 f'8 |
+	g'1 |
+	f'4 e'2 d'8 c'8 |
+	c''1 |
+	b'4 a'2 e'8 f'8 |
+	g'4 c''4 b'4 a'4 |
+	g'4 f'4 e'4 d'4 |
+	c'2 r2 |
+	r2 r2 |
+	a'4 a'4 a'2 |
+	a'4 a'4 a'2 |
+	a'4 c''4 b'4 a'4 |
+	g'1 |
+	e'4 e'4 e'2 |
+	e'4 e'4 e'4. e'8 |
+	a'4 g'4 f'4 e'4 |
+	d'2. e'8 f'8 |
+	g'1 |
+	f'4 e'2 d'8 c'8 |
+	c''1 |
+	b'4 a'2 as'4 |
+	g'4 c''4 b'4 a'4 |
+	g'4 f'4 e'4 d'4 |
+	c'2 r2 |
+	\endBar
+}
+{% endif %}

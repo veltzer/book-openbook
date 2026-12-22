@@ -1,0 +1,107 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "This Train (Is Bound For Glory)"
+style = "Gospel"
+composer = "Traditional"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a9ef48d2-b371-51e4-9204-7b3991af9197"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/American Gospel Song 1925 - This Train (is bound for glory).mxl.
+	- source revision: http://wikifonia.org/node/22168/revisions/29245/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f1 |
+	c1:7 |
+	f1 |
+	s1 | \myEndLine
+	s1 |
+	bes1 |
+	c1:7 |
+	s1 | \myEndLine
+	f1 |
+	s1 |
+	bes1 |
+	f1 | \myEndLine
+	s1 |
+	c1:7 |
+	f1 |
+	s1 | \myEndLine
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	f'4 f'2 a'4 |
+	g'4. f'8 d'4 c'4 |
+	f'4 f'2. ~ |
+	f'1 |
+	c''4 c''2 f''4 |
+	d''4. c''8 a'4 g'4 |
+	c''4 c''2. ~ |
+	c''1 |
+	c''4 c''2 f''4 |
+	d''4. c''8 a'4 g'4 |
+	g'4 f'8 f'8 f'8 f'8 f'8 f'8 |
+	a'8 a'8 f'8 f'8 d'4 c'4 |
+	f'4 f'2 a'4 |
+	g'4. f'8 d'4 c'4 |
+	f'4 f'2. ~ |
+	f'1 |
+	}
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	This train is bound for flo -- ry, this train, __ This train is bound for glo -- ry this
+	train, __ This train is bound for flo -- ry, don't car -- ry noth -- "in'" but the
+	right -- eous and the ho -- ly, This train is bound for glo -- ry, this train.
+}
+{% endif %}

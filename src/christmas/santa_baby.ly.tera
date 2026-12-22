@@ -1,0 +1,155 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Santa Baby"
+style = "Christmas"
+composer = "Phil Springer, Tony Springer"
+poet = "Joan Javits"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3de4aa3a-6b21-5f0c-aaa9-ba9ba535d368"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Phil Springer, Tony Springer, Joan Javits - Santa Baby.mxl.
+	- source revision: http://wikifonia.org/node/6773/revisions/25737/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 11, 19, 35, 37, 38; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g4:6 e4:m a4:m d4:7 |
+	g4 gis4:dim a4.:m7 d8:7 |
+	g4:6 e4:m a4:m d4:7 |
+	g8 e4.:m a8:m d4.:7 | \myEndLine
+	\repeat volta 2 {
+	g2 e2:m |
+	a2:7 d2:7 |
+	g2 e2:m |
+	a2:7 d2:7 | \myEndLine
+	g2 e2:m |
+	a2:m d2:7 |
+	g2 e2:m |
+	a2:m7 d2:7 | \myEndLine
+	g2 e2:m |
+	a2:7 d2:7 |
+	g2 e2:m |
+	a2:7 d2:7 | \myEndLine
+	g2 e2:m |
+	a2:m d2:7 |
+	g2 e2:m |
+	a2:m7 d2:7 | \myEndLine
+	b2:7 fis2:m7 |
+	b1:7 |
+	e2:7 b2:m7 |
+	e1:7 | \myEndLine
+	a2:7 e2:m7 |
+	a1:7 |
+	d2:7 a2:m7 |
+	s4 e4:dim d2:7 | \myEndLine
+	g2 e2:m |
+	a2:7 d2:7 |
+	g2 e2:m |
+	a2:7 d2:7 | \myEndLine
+	g2 e2:m |
+	a2:m d2:7 |
+	} \alternative {
+	{
+	g2 e2:m |
+	a2:m7 d2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	g2 e2:m |
+	a2:m7 d4:7 g4 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	g'8 g'8 g'8 b'8 a'8 b'8 c''8 a'8 |
+	b'8 d''8 ~ d''4 ~ d''4. d''8 |
+	g'8 g'8 g'8 b'8 a'8 b'8 c''8 a'8 |
+	b'8 g'4. b'8 a'4. |
+	\repeat volta 2 {
+	r4 d'8. g'16 e'8 g'4 a'8 |
+	ais'8. b'16 ais'8. b'16 a'8. g'16 e'8 d'8 ~ |
+	d'4 g'8 e'8 ~ e'2 |
+	r8 ais'4 b'8 a'8. g'16 e'8 d'8 ~ |
+	d'4 d'8. g'16 e'8 g'4 b'8 |
+	d''8. d''16 c''8. c''16 b'8. d'16 e'8 g'8 ~ |
+	g'1 ~ |
+	g'2 r2 |
+	r4 d'8. g'16 e'8 g'4 a'8 |
+	ais'8. b'16 ais'8. b'16 a'8. g'16 e'8 d'8 ~ |
+	d'4 g'8 e'8 ~ e'2 |
+	r8 ais'4 b'8 a'8. g'16 e'8 d'8 ~ |
+	d'4 d'8. g'16 e'8 g'4 b'8 |
+	d''8. d''16 c''8. c''16 b'8. d'16 e'8 g'8 ~ |
+	g'1 ~ |
+	g'2 r2 |
+	r8 b'4 fis'8 b'4. fis'8 |
+	b'4 c''8 cis''8 ~ cis''2 |
+	b'8. b'16 e'8. e'16 b'8. b'16 e'8. e'16 |
+	b'4 gis'8 fis'8 ~ fis'2 |
+	r8 a'8. a'16 e'8 a'4. e'8 |
+	a'4 ais'8 b'8 ~ b'4. a'8 |
+	d''4 cis''4 c''4 e'4 |
+	b'4 bes'4 a'2 |
+	r4 d'8. g'16 e'8 g'4 a'8 |
+	ais'8. b'16 ais'8. b'16 a'8. g'16 e'8 d'8 ~ |
+	d'4 g'8 e'8 ~ e'2 |
+	r8 ais'4 b'8 a'8. g'16 e'8 d'8 ~ |
+	d'4 d'8. g'16 e'8 g'4 b'8 |
+	d''8. d''16 c''8. c''16 b'8. d'16 e'8 g'8 ~ |
+	} \alternative {
+	{
+	g'1 ~ |
+	g'2 r2 |
+	}
+	{
+	g'1 ~ |
+	g'2 r2 |
+	}
+	}
+	\endBar
+}
+{% endif %}

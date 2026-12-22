@@ -1,0 +1,164 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Hello, Walls"
+style = "Country"
+composer = "Willie Nelson"
+poet = "Willie Nelson"
+piece = "Country"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a0a76f37-1be3-5c93-8302-fa2edb911e1a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Willie Nelson - Hello, Walls.mxl.
+	- source revision: http://wikifonia.org/node/3503/revisions/15909/view.
+	- taken from the archive for the country book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	\repeat volta 2 {
+	c1 |
+	s2 c2:7 |
+	f1 | \myEndLine
+	c1 |
+	s1 |
+	s1 |
+	d1:7 | \myEndLine
+	g2.:7 d4:m7 |
+	f1 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	f1 |
+	c2 g2:7 |
+	} \alternative {
+	{
+	c1 | \myEndLine
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	c1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	d1:7 |
+	s1 |
+	g1:7 | \myEndLine
+	s1 |
+	c1 |
+	s2 c2:7 |
+	f1 | \myEndLine
+	c1 |
+	s1 |
+	s1 |
+	d1:7 | \myEndLine
+	g2.:7 d4:m7 |
+	f1 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	f1 |
+	c2 g2:7 |
+	c1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key c \major
+
+	\partial 2 g'8 c'4. |
+	\repeat volta 2 {
+	e'1 ~ |
+	e'2 e'4 g'4 |
+	g'4. f'8 c'4. a8 |
+	g2 g'4 c'4 |
+	e'4 e'2. ~ |
+	e'2 e'4 e'4 |
+	d'4 fis'4 a'4 fis'4 |
+	g'2 a'4 c''4 |
+	c''4 c''4 a'4 c''4 |
+	d''4 c''4 b'4 a'4 |
+	a'4 g'4 e'4 c'4 |
+	e'2. g'4 |
+	a'4 c''4 f'4 a'4 |
+	g'4 e'4 f'4 d'4 |
+	} \alternative {
+	{
+	c'1 ~ |
+	c'4 r4 g'8 c'4. |
+	}
+	{
+	c'1 ~ |
+	}
+	}
+	c'2 c'8 e'8 f'8 e'8 |
+	d'4. cis'8 d'4 e'4 |
+	f'4 a'4 g'2 |
+	r4 g4 c'4 d'4 |
+	e'2. e'8 e'8 |
+	d'4 e'4 fis'4. g'8 |
+	a'4 fis'4 e'4. d'8 |
+	a'4 g'4 f'4 b4 |
+	d'2 g'8 c'4. |
+	d'8 e'4. ~ e'2 ~ |
+	e'4 r8 e'8 e'4 g'4 |
+	g'4. f'8 c'4. a8 |
+	g4 r8 g'8 g'4 c'4 |
+	e'4 e'2. ~ |
+	e'4 r8 e'8 e'4 e'4 |
+	d'4 fis'4 a'4 fis'4 |
+	g'2 a'4 c''4 |
+	c''2 a'4 c''4 |
+	d''4 c''4 b'4 a'4 |
+	a'4 g'4 e'4 c'4 |
+	e'2 e'8 e'8 g'8 g'8 |
+	a'4 c''4 f'4 a'4 |
+	g'4 e'4 f'4 d'4 |
+	c'1 ~ |
+	c'1 |
+	\endBar
+}
+{% endif %}

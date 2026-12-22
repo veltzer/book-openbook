@@ -1,0 +1,153 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Travelin' Man"
+style = "Pop"
+composer = "Jerry Fuller"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "140b93fc-55a2-5081-bc5d-fb7da4593913"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jerry Fuller - Travelin' Man.mxl.
+	- source revision: http://wikifonia.org/node/4353/revisions/5841/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	f1 |
+	d1:m |
+	f1 | \myEndLine
+	d1:m |
+	f1 |
+	bes1 |
+	f2 c2:7 | \myEndLine
+	f4 c2.:7 |
+	f1 |
+	d1:m |
+	f1 | \myEndLine
+	d1:m |
+	f1 |
+	bes1 |
+	f2 c2 | \myEndLine
+	f1 |
+	bes1 |
+	a1:m |
+	bes1 | \myEndLine
+	f1 |
+	bes1 |
+	a1:m |
+	g1:7 | \myEndLine
+	c1:7 |
+	f1 |
+	d1:m |
+	s4 f2. | \myEndLine
+	d1:m |
+	f1 |
+	bes1 |
+	f2 c2:7 | \myEndLine
+	} \alternative {
+	{
+	f1 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	d1:m |
+	f1 | \myEndLine
+	d2:m f2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 4 a'8 c''8 |
+	\repeat volta 2 {
+	d''8 c''8 c''4 c''4 f'8 f'8 |
+	a'8 c''8 d''8 e''8 d''2 ~ |
+	d''4 f'4 a'8 c''8 d''4 |
+	c''2 r4 a'8 c''8 |
+	d''8 e''8 d''4 d''8 c''8 a'8 g'8 |
+	g'4 f'4 f'8 d'8 f'4 |
+	a'4 a'4 g'4 g'4 |
+	f'4 r4 r4 a'8 c''8 |
+	d''8 c''8 c''8 a'8 c''4 d''4 |
+	c''8 d''8 e''4 d''2 |
+	r4 f'8 f'8 a'8 c''8 d''4 |
+	c''2 f'4 a'8 c''8 |
+	d''8 e''8 d''8 c''8 d''4 c''4 |
+	a'4 g'4 g'8 f'8 f'4 |
+	a'4 a'8 f'8 g'4 g'4 |
+	f'4 r4 r4 d''8 e''8 |
+	f''4 e''4 d''4 e''8 f''8 |
+	e''4 d''4 c''2 |
+	r4 bes'8 a'8 g'4 a'8 bes'8 |
+	a'4 c''2 d''8 e''8 |
+	f''4 e''4 d''4 e''8 e''8 |
+	e''4 d''4 c''2 |
+	d''4 d''4 c''4 b'4 |
+	c''2 r4 a'8 c''8 |
+	d''8 c''8 c''8 a'8 c''8 d''8 r4 |
+	c''8 d''8 e''4 d''2 |
+	r4 f'8 f'8 a'8 c''8 d''4 |
+	c''2 r4 a'8 c''8 |
+	d''4 e''8 d''8 d''4 c''4 |
+	a'4 g'4 f'8 g'8 f'4 |
+	a'4 a'4 g'4 g'4 |
+	} \alternative {
+	{
+	f'4 r4 r4 a'8 c''8 |
+	}
+	{
+	f'4 r4 r2 |
+	}
+	}
+	r4 f''4 d''4 c''4 |
+	e''8 d''8 c''4 c''4 r4 |
+	r4 f''4 e''4 d''4 |
+	e''8 d''8 c''4 c''4 f''4 |
+	\endBar
+}
+{% endif %}

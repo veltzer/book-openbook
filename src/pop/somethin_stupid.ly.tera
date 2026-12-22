@@ -1,0 +1,120 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Somethin' Stupid"
+style = "Pop"
+composer = "C.Carson Parks"
+poet = "C.Carson Parks"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a1759361-6c8c-504e-a676-65a071696d59"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/C.Carson Parks - Somethin' Stupid.mxl.
+	- source revision: http://wikifonia.org/node/4635/revisions/12522/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. c4 |
+	s1 |
+	s1 |
+	g1:7 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	s2 g2:m |
+	c1 |
+	f1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	s2 g2:m |
+	c1 |
+	f1 | \myEndLine
+	s1 |
+	d2:7 a2:m7 |
+	d1 |
+	s1 | \myEndLine
+	s1 |
+	c1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4 e'4 |
+	g'8 g'8 g'8 g'8 a'8 a'8 a'8 a'8 |
+	b'8 b'8 b'8 b'8 c''8 c''8 b'8 g'8 |
+	a'8 a'8 c''4 b'2 ~ |
+	b'2. g'4 |
+	g'8 g'8 g'8 g'8 a'8 a'8 a'8 a'8 |
+	b'8 b'8 b'8 b'8 c''8 c''8 b'8 g'8 |
+	a'8 a'8 b'4 a'2 ~ |
+	a'2. g'4 |
+	c''8 c''8 c''8 c''8 d''8 d''8 d''8 d''8 |
+	e''8 e''8 e''8 e''8 g''8 f''8 e''8 f''8 |
+	e''8 d''8 d''2. ~ |
+	d''2. a'4 |
+	c''8 c''8 c''8 a'8 b'8 b'8 b'8 a'8 |
+	c''8 c''8 c''8 c''8 b'8 b'8 b'8 e''8 ^ "To Coda" |
+	d''2 c''2 ~ |
+	c''2 r4 g'8 g'8 |
+	c''8 c''8 c''8 c''8 d''8 d''8 d''8 d''8 |
+	e''8 e''8 e''8 e''8 g''8 f''8 e''8 f''8 |
+	e''8 d''8 d''2. ~ |
+	d''2. d''4 |
+	d''8 d''8 d''8 d''8 e''8 e''8 e''8 e''8 |
+	fis''8 fis''8 fis''8 fis''8 a''8 a''8 a''8 b''8 |
+	a''8 g''8 g''2. ~ |
+	g''2. g'4 ^ "D.C. al Coda" |
+	\textMark \markup { \musicglyph "scripts.coda" } d''2 c''2 ~ |
+	c''2. r4 |
+	\endBar
+}
+{% endif %}

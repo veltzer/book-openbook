@@ -1,0 +1,97 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Coventry Carol"
+style = "Christmas"
+composer = "Traditional"
+poet = "Robert Croo"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "fdda7c3e-6d4b-5f91-ad4b-34f7be076b66"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional English, Robert Croo (16 century) - The Coventry Carol.mxl.
+	- source revision: http://wikifonia.org/node/13683/revisions/18344/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2:m d4 |
+	g2.:m |
+	f2 g4:m |
+	d2. | \myEndLine
+	g4:m f4 g4:m |
+	c2:m d4:7 |
+	g2.:m |
+	s2 bes4 | \myEndLine
+	f2 g4:m |
+	d2 g4:m |
+	c2.:m6 |
+	d2. | \myEndLine
+	g4:m d4:7 g4:m |
+	c2:m d4 |
+	g2. |
+	s2. | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key bes \major
+
+	g'4 g'4 fis'4 |
+	g'2 bes'4 |
+	a'2 g'4 |
+	fis'2. |
+	g'4 a'4 bes'4 |
+	c''2 a'4 |
+	g'2. ~ |
+	g'2 d''4 |
+	c''2 bes'4 |
+	a'2 bes'4 |
+	a'2 g'4 |
+	fis'2. |
+	g'4 fis'4 g'4 |
+	c''2 a'4 |
+	b'2. ~ |
+	b'2. |
+	\endBar
+}
+{% endif %}

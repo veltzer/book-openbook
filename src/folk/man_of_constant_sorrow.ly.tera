@@ -1,0 +1,104 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Man Of Constant Sorrow"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6ead4a1c-b537-5f8a-973e-c8b3494f0457"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/traditional American folk tune, traditional American - Man Of Constant Sorrow.mxl.
+	- source revision: http://wikifonia.org/node/5859/revisions/16066/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	bes1 |
+	s1 |
+	c1 |
+	s2 bes2 | \myEndLine
+	f1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	bes1 |
+	s1 | \myEndLine
+	c1 |
+	s2 bes2 |
+	f1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	c''1 ~ |
+	c''2 bes'4 a'4 |
+	f'1 |
+	bes'8 bes'4. g'4 f'4 |
+	bes'8 bes'4. ~ bes'2 ~ |
+	bes'2 c''4 e''4 |
+	c''1 ~ |
+	c''4 bes'4 a'4 f'4 |
+	f'1 ~ |
+	f'1 |
+	c''1 ~ |
+	c''2 bes'4 a'4 |
+	f'1 |
+	bes'8 bes'4. g'4 f'4 |
+	bes'8 bes'4. ~ bes'2 ~ |
+	bes'4. c''8 c''4 e''4 |
+	c''1 ~ |
+	c''4 bes'4 a'4 f'4 |
+	f'1 ~ |
+	f'1 |
+	\endBar
+}
+{% endif %}

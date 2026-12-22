@@ -1,0 +1,98 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "O for a Thousand Tongues"
+style = "Gospel"
+composer = "Carl G. Glazer"
+poet = "Charles Wesley"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a12e82cf-2555-5688-9d0a-4c81d952b859"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Carl G. Glazer, Charles Wesley - O for a Thousand Tongues.mxl.
+	- source revision: http://wikifonia.org/node/20425/revisions/26986/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	a2. |
+	s2. |
+	d2. | \myEndLine
+	e2. |
+	a2. |
+	s2. |
+	e2. | \myEndLine
+	a2. |
+	e2. |
+	e2.:7 |
+	s2. | \myEndLine
+	s2. |
+	a2. |
+	fis2.:m |
+	e2. | \myEndLine
+	a2
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key a \major
+
+	\partial 4 e'4 |
+	a'4 a'4 b'4 |
+	cis''2 a'4 |
+	d''4 d''4 cis''4 |
+	b'2 e'4 |
+	a'4 a'4 b'4 |
+	cis''2 d''4 |
+	e''8. d''16 cis''4 b'4 |
+	a'2 e'4 |
+	e'4 e'4 fis'4 |
+	gis'4 gis'4 a'4 |
+	b'4 b'4 cis''4 |
+	d''2 e'4 |
+	a'4 a'4 b'4 |
+	cis''4 cis''4 d''4 |
+	e''8. d''16 cis''4 b'4 |
+	a'2
+	\endBar
+}
+{% endif %}

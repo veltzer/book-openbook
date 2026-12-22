@@ -1,0 +1,136 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Long Long Ago"
+style = "Folk"
+composer = "Thomas Haynes Bayly"
+poet = "Thomas Haynes Bayly"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "befc0385-751e-5d2e-98f0-0e745ad0f3a9"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Thomas Haynes Bayly - Long Long Ago.mxl.
+	- source revision: http://wikifonia.org/node/6296/revisions/8731/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US).
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	g1:7 |
+	s1 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	g1:7 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	g1:7 |
+	s1 |
+	s1 |
+	c1 | \myEndLine
+	g1:7 |
+	s1 |
+	s1 |
+	c1 | \myEndLine
+	g1:7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	g1:7 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	c'2 c'4 d'4 |
+	e'2 e'4 f'4 |
+	g'2 a'4 g'4 |
+	e'1 |
+	g'2 f'4 e'4 |
+	d'1 |
+	f'2 e'4 d'4 |
+	c'1 |
+	c'2 c'4 d'4 |
+	e'2 e'4 f'4 |
+	g'2 a'4 g'4 |
+	e'1 |
+	g'2 f'4 e'4 |
+	d'2 e'4 d'4 |
+	c'1 ~ |
+	c'2. r4 |
+	g'2 f'4 e'4 |
+	d'2 g'4 g'4 |
+	f'2 e'4 d'4 |
+	c'1 |
+	g'2 f'4 e'4 |
+	d'2 g'4 g'4 |
+	f'2 f'4 e'4 |
+	c'1 |
+	c'2 c'4 d'4 |
+	e'2 e'4 f'4 |
+	g'2 a'4 g'4 |
+	e'1 |
+	g'2 f'4 e'4 |
+	d'2 e'4 d'4 |
+	c'1 ~ |
+	c'2. r4 |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Tell me the tales that to me were so dear long long a go long long a go sing me the songs
+	I de light ed to hear long long a go long a -- go now you are here all my grief is re --
+	moved let me for -- get that so long you have roved let me be -- lieve that you love as
+	you loved long long a -- go long a -- go
+}
+{% endif %}

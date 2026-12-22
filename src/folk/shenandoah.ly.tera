@@ -1,0 +1,93 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Shenandoah"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c4a46108-b42d-5627-a211-fd135c82eca7"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = true
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional Folk  - Shenandoah.mxl.
+	- source revision: http://wikifonia.org/node/8671/revisions/11984/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- put in the first lyric line from the same Wikifonia source (published by 1930, public domain in the US); typos and missing hyphens fixed by hand.
+	- title and credits tidied by hand where the archive garbled or abbreviated them; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	d1 |
+	s1 |
+	g1 | \myEndLine
+	d1 |
+	b1:m |
+	d1 |
+	s1 | \myEndLine
+	s1 |
+	b1:m |
+	a1:7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	r2 r4 a8 ~ a8 |
+	d'8 d'8 d'4 ~ d'8 e'8 fis'8 g'8 |
+	b'4 a'2 d''8 cis''8 |
+	b'2 ~ b'8 a'8 b'8 a'8 |
+	fis'8 a'8 ~ a'2 a'4 |
+	b'8 b'8 b'4 ~ b'8 fis'8 a'8 fis'8 |
+	e'4 d'2 d'8 e'8 |
+	fis'2 ~ fis'8 d'8 fis'8 b'8 |
+	a'2. d'8 e'8 |
+	fis'2. d'4 |
+	e'4 d'2. |
+	\endBar
+}
+{% endif %}
+{% if part == "LyricsWikifonia" %}\lyricmode {
+	Oh, Shen -- an -- doah __ I long to hear you, A -- _ way __ you rol -- ling ri -- ver. __
+	Oh Shen -- an -- doah __ I long to hear you, A -- _ way __ we're bound a -- way, "'cross"
+	the wide Mis -- sou -- ri
+}
+{% endif %}

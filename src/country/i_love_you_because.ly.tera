@@ -1,0 +1,149 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Love You Because"
+style = "Country"
+composer = "Leon Payne"
+poet = "Leon Payne"
+piece = "Country"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "0d31158a-1db2-5fd9-a78e-68fc9bec7fb5"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Leon Payne - I Love You Because.mxl.
+	- source revision: http://wikifonia.org/node/5318/revisions/7230/view.
+	- taken from the archive for the country book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	c1 |
+	s2 c2:7 |
+	f1 | \myEndLine
+	s1 |
+	c1 |
+	s1 |
+	g1:7 | \myEndLine
+	s1 |
+	s1 |
+	s2 c2:7 |
+	f1 | \myEndLine
+	s1 |
+	c1 |
+	g1:7 |
+	c1 | \myEndLine
+	f2. c4:7 |
+	f1 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	d1:7 |
+	s1 |
+	g1:7 | \myEndLine
+	s1 |
+	c1 |
+	s2 c2:7 |
+	f1 | \myEndLine
+	s1 |
+	c1 |
+	g1:7 |
+	} \alternative {
+	{
+	c1 | \myEndLine
+	c1 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r4 r4 r4 g4 |
+	\repeat volta 2 {
+	c'2 e'4 g'4 |
+	c''4 e''4 d''4 c''4 |
+	a'2 c''2 ~ |
+	c''1 |
+	g'4 g'4 fis'4 g'4 |
+	c''4 a'4 g'4 e'4 |
+	d'1 ~ |
+	d'2. b4 |
+	c'4 c'4 e'4 g'4 |
+	c''4 e''4 d''4 c''4 |
+	a'2 c''2 ~ |
+	c''2. a'4 |
+	g'4 g'4 c''4 a'4 |
+	b'4 c''4 d''4 d''4 |
+	c''1 ~ |
+	c''2. c''4 |
+	c''4 a'4 a'4 b'4 |
+	c''4 b'4 d''4. c''8 |
+	a'2 g'2 ~ |
+	g'2. g'4 |
+	fis'4 f'4 fis'4 g'4 |
+	a'4 a'4 d''4 c''4 |
+	b'1 ~ |
+	b'2. b4 |
+	c'4 c'4 e'4 g'4 |
+	c''4 e''4 d''4 c''4 |
+	a'2 c''2 ~ |
+	c''2. a'4 |
+	g'4 g'4 c''4 a'4 |
+	b'4 c''4 d''4 d''4 |
+	} \alternative {
+	{
+	c''1 ~ |
+	c''4 r4 r4 g4 |
+	}
+	{
+	c''1 ~ |
+	}
+	}
+	c''2 r2 |
+	\endBar
+}
+{% endif %}

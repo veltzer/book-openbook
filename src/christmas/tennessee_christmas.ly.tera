@@ -1,0 +1,175 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Tennessee Christmas"
+style = "Christmas"
+composer = "Gary Chapman"
+poet = "Amy Grant"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2268980a-a8c2-5584-aede-7256c7ed06a5"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Gary Chapman, Amy Grant - Tennessee Christmas.mxl.
+	- source revision: http://wikifonia.org/node/19362/revisions/25573/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1 |
+	a1:m7 |
+	bes1 |
+	g2:sus4 g2 | \myEndLine
+	c1 |
+	a1:m7 |
+	bes1 |
+	g2:sus4 g2 | \myEndLine
+	f1 |
+	c1 |
+	g1 |
+	c1 | \myEndLine
+	f1 |
+	c1 |
+	g1 |
+	s1 | \myEndLine
+	c1 |
+	f1/c |
+	g1/c |
+	c1 | \myEndLine
+	s1 |
+	a1:m7 |
+	d1:m7 |
+	g2:sus4 g2 | \myEndLine
+	c1 |
+	e1:m7 |
+	g2:m7 c2:7 |
+	f1 | \myEndLine
+	f2/a g2/b |
+	c2 a2:m7 |
+	d2:m7 g2:7 |
+	} \alternative {
+	{
+	c1 | \myEndLine
+	bes1/c |
+	f1/bes |
+	f2/g g2 | \myEndLineVoltaNotLast
+	}
+	{
+	c2 f2/g | \myEndLineVoltaLast
+	}
+	}
+	a4:m7 d1*11/16:m7 c16/e |
+	f2 g2/b |
+	c2 a2:m7 |
+	d1:m7 | \myEndLine
+	g1:7 |
+	c1 |
+	bes1/c |
+	f1/bes | \myEndLine
+	d1:m7 |
+	g2:sus4 g2 |
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	g8 c'4 d'8 ~ d'8 e'4 g8 ~ |
+	g4 c'8 d'8 ~ d'8 e'4 f'8 ~ |
+	f'8 e'4 d'8 ~ d'8 c'4 d'8 ~ |
+	d'1 |
+	g8 c'4 d'8 ~ d'8 e'4 g8 ~ |
+	g4 c'8 d'8 ~ d'8 e'4 f'8 ~ |
+	f'8 e'4 d'8 ~ d'4 d'8 d'8 ~ |
+	d'1 |
+	f'8 f'8 f'8 e'8 ~ e'8 d'4. |
+	g8 c'8 e'8 d'8 ~ d'8 c'4. |
+	f8 f8 d'8 c'8 ~ c'8 b4 c'8 ~ |
+	c'8 d'8 e'8 e'8 ~ e'4 ~ e'8 r16 e'16 |
+	f'8 f'8 f'8 e'8 ~ e'8 d'4. |
+	g8 c'8 e'8 d'8 ~ d'8 c'4. |
+	b8 b8 b8 b8 ~ b8 b8 c'8 d'8 ~ |
+	d'2 r8 g8 c'8 d'8 |
+	e'4 e'8 e'8 d'8 c'4 c'8 ~ |
+	c'8 a4. r4 r8. c'16 |
+	d'4 d'8 d'8 ~ d'8 e'4 f'8 |
+	e'2. e'8 f'8 |
+	g'4. g'8 ~ g'8 f'8 e'8 d'8 ~ |
+	d'8 e'4. r8 d'8 e'8 f'8 ~ |
+	f'4 e'8 d'8 ~ d'8 c'4 d'8 ~ |
+	d'2 r8 e'8 f'8 g'8 ~ |
+	\textMark \markup { \musicglyph "scripts.segno" } g'8 g'8 g'8 g'8 ~ g'8 e'8 f'8 g'8 ~ |
+	g'8 g'8 a'8 g'8 r8 e'8 f'8 g'8 ~ |
+	g'4 g'8 f'8 ~ f'8 e'4 f'8 ~ |
+	f'2. r8 c'16 c'16 |
+	a'4 a'8 a'8 g'8 g'4 g'8 ~ |
+	g'8 e'4. r4 r8 e'16 e'16 |
+	f'4 f'8 f'8 ~ f'8 e'4 d'8 ^ "To Coda" |
+	} \alternative {
+	{
+	c'1 |
+	c'8 bes'8 d''8 f''8 ~ f''8 g''4 a''8 ~ |
+	a''4 a''8 a''8 ~ a''8 g''4 f''8 ~ |
+	f''8 a'8 c''8 g''8 g''2 |
+	}
+	{
+	c'2 r8 e'8 f'8 g'8 ^ "D.S. al Coda" |
+	}
+	}
+	\textMark \markup { \musicglyph "scripts.coda" } e'2. r8. c'16 |
+	a'4 a'8 a'8 g'8 g'4 g'8 ~ |
+	g'8 e'4. r4 r8 e'16 e'16 |
+	f'2. g'4 |
+	f'4 e'2 r8 d'8 |
+	c'1 |
+	c'8 bes'8 d''8 f''8 ~ f''8 g''4 a''8 ~ |
+	a''4 a''8 a''8 ~ a''8 g''4 f''8 ~ |
+	f''4 f''8 f''8 ~ f''8 e''4 c''8 ~ |
+	c''8 a'8 c''8 g''8 ~ g''2 ~ |
+	g''1 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,186 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Most Wonderful Day Of The Year"
+style = "Christmas"
+composer = "Johnny Marks"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "76c0f0a2-fef7-55f7-b4ca-15c5eb40543b"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Johnny Marks - The Most Wonderful Day Of The Year.mxl.
+	- source revision: http://wikifonia.org/node/7540/revisions/18375/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 16: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	\repeat volta 2 {
+	c2. |
+	a2.:7 |
+	d2.:m | \myEndLine
+	g2.:7 |
+	c2. |
+	a2:aug7 a4:7 |
+	d2.:7 | \myEndLine
+	g2.:7 |
+	c2. |
+	dis2.:dim |
+	c2. | \myEndLine
+	cis2.:dim |
+	g2.:7 |
+	s2. |
+	} \alternative {
+	{
+	c2. | \myEndLine
+	g2:7sus4 g4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c2. | \myEndLineVoltaLast
+	}
+	}
+	s2. |
+	g2.:7 |
+	g2.:9 |
+	s2. | \myEndLine
+	s2. |
+	c2. |
+	c2.:6 |
+	s2. | \myEndLine
+	s4 c2 |
+	d2.:7 |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	g2.:9 |
+	cis2.:dim |
+	d2.:m7 | \myEndLine
+	g2.:7 |
+	c2. |
+	a2.:7 |
+	d2.:m | \myEndLine
+	g2.:7 |
+	c2. |
+	a2:aug7 a4:7 |
+	d2.:7 | \myEndLine
+	g2.:7 |
+	c2. |
+	dis2.:dim |
+	c2. | \myEndLine
+	cis2.:dim |
+	d2.:m7 |
+	g2.:7 |
+	c2.:6 | \myEndLine
+	a2.:7 |
+	d2.:7 |
+	g2.:7 |
+	c2. | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	r2 g'4 |
+	\repeat volta 2 {
+	g'4 fis'4 g'4 |
+	a'4 g'4 e'4 |
+	f'4 e'4 f'4 |
+	g'2 d'4 |
+	e'4 dis'4 e'4 |
+	f'4 f'4 e'4 |
+	d'4 cis'4 d'4 |
+	e'2 d'4 |
+	c'2 c'4 |
+	b'2 a'4 |
+	g'2. ~ |
+	g'4 fis'4 g'4 |
+	b'4 a'4 g'4 |
+	f'4 e'4 d'4 |
+	} \alternative {
+	{
+	g'2. ~ |
+	g'4 r4 g'4 |
+	}
+	{
+	c'2. ~ |
+	}
+	}
+	c'2. |
+	b2. |
+	a'2. |
+	a'2. ~ |
+	a'4 f'4 d'4 |
+	c'2. |
+	a'2. |
+	a'2. ~ |
+	a'4 g'4 e'4 |
+	d'2. |
+	c''2. |
+	c''2. ~ |
+	c''4 b'4 f'4 |
+	a'2 g'4 |
+	f'2 e'4 |
+	g'2 f'4 |
+	e'2 d'4 |
+	g'4 fis'4 g'4 |
+	a'4 g'4 e'4 |
+	f'4 e'4 f'4 |
+	g'2 d'4 |
+	e'4 dis'4 e'4 |
+	f'4 f'4 e'4 |
+	d'4 cis'4 d'4 |
+	e'2 d'4 |
+	c'2 c'4 |
+	b'2 a'4 |
+	g'2. ~ |
+	g'4 fis'4 g'4 |
+	b'4 a'4 g'4 |
+	f'4 e'4 d'4 |
+	c''4 b'4 a'4 |
+	g'4 f'4 e'4 |
+	d''4 c''4 b'4 |
+	a'4 b'4. g'8 |
+	c''2. |
+	\endBar
+}
+{% endif %}
