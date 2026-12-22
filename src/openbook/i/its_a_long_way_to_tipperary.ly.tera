@@ -1,0 +1,99 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "It's A Long Way To Tipperary"
+style = "Jazz"
+composer = "Jack Judge, Harry Williams"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "0cca07be-cb0a-5513-841f-fc7de84a652e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jack Judge - It's a Long Way to Tipperary.mxl.
+	- source revision: http://wikifonia.org/node/7347/revisions/10149/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	g1*5/8 d4.:7 |
+	g2. g4:7 |
+	c1 | \myEndLine
+	g1 |
+	s1*5/8 d4.:7 |
+	g1 |
+	a1:7 | \myEndLine
+	d1 |
+	g4 d2.:7 |
+	g4 g2.:7 |
+	c1 | \myEndLine
+	b1 |
+	g1 |
+	c2 g2 |
+	s2. d4:7 | \myEndLine
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r2 r4 b8 c'8 |
+	d'4 d'4. d'8 e'8 fis'8 |
+	g'4 b'2 b'8 a'8 |
+	g'4 e'2 g'4 |
+	d'2. b8 c'8 |
+	d'4 d'4. d'8 e'8 fis'8 |
+	g'4 b'2 g'8 gis'8 |
+	a'4 e'4 fis'4 g'4 |
+	a'2. r4 |
+	d'4 d'2 e'8 fis'8 |
+	g'4 b'2. |
+	c''4 e'4 g'4 a'4 |
+	b'2. g'8 a'8 |
+	b'4 b'4 b'8 g'8 a'8 g'8 |
+	e'2 d'4 g'4 |
+	b'4 g'2 a'4 |
+	g'2. r4 |
+	\endBar
+}
+{% endif %}

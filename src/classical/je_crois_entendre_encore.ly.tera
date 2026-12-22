@@ -1,0 +1,168 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Je Crois Entendre Encore"
+style = "Classical"
+composer = "Georges Bizet"
+poet = "Michel Carre, Eugene Cormon"
+piece = "Classical"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f48d5f33-b73a-59c3-b742-d10753382592"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Georges Bizet, Michel Carre; Eugene Common - Je Crois Entendre Encore.mxl.
+	- source revision: http://wikifonia.org/node/20990/revisions/27746/view.
+	- taken from the archive for the classical book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a1:m |
+	s1 |
+	\repeat volta 2 {
+	a1:m |
+	d1:m | \myEndLine
+	a1:m |
+	s1 |
+	d1:m |
+	s1 | \myEndLine
+	a1:m |
+	s1 |
+	e1:7 |
+	f1 | \myEndLine
+	e1:7 |
+	f1 |
+	b1 |
+	b1:7 | \myEndLine
+	e2:7 e2:7/d |
+	e2:7/c e2:7/b |
+	a1:m |
+	d1:m | \myEndLine
+	a1:m |
+	s2 a2:7 |
+	d1:m |
+	s1 | \myEndLine
+	g1 |
+	s1 |
+	e1:m |
+	d2:m e2:7 | \myEndLine
+	a1:m |
+	d1:m6 |
+	a1:m |
+	e1:7 | \myEndLine
+	} \alternative {
+	{
+	a1:m |
+	d2:m e2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	a1:m | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	a1:m |
+	s2 g2:7 | \myEndLine
+	c2 e2:7/b |
+	a2:m a2:m7/g |
+	a2:m6/fis f2 |
+	e1:7 | \myEndLine
+	a1:m |
+	s2 a2:m6 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	R1 |
+	r2 r4 e'4 |
+	\repeat volta 2 {
+	e''1 ~ |
+	e''4 d''4 c''4 d''4 |
+	e''1 ~ |
+	e''4 f''4 g''4 a''4 |
+	f''1 ~ |
+	f''4 e''4 d''4 f''4 |
+	e''1 ~ |
+	e''4 r4 r4 e''4 |
+	d''1 ~ |
+	d''4 c''4 a'4 c''4 |
+	d''1 ~ |
+	d''4 c''4 a'4 c''4 |
+	b'1 ~ |
+	b'4 a'4 g'4 fis'4 |
+	e'1 ~ |
+	e'4 r4 r4 e'4 |
+	e''1 ~ |
+	e''4 d''4 c''4 d''4 |
+	e''1 ~ |
+	e''4 f''4 g''4 a''4 |
+	f''1 ~ |
+	f''4 e''4 \times 2/3 { d''4 f''4 e''4 } |
+	d''1 ~ |
+	d''4 d''4 e''4 f''4 |
+	g''1 ~ |
+	g''4 f''4 e''4 d''4 |
+	c''2 d''4 e''4 |
+	g''4 f''4 b''4 a''4 |
+	c''1 ~ |
+	c''4 b'8 c''8 \times 2/3 { b'4 a'4 gis'4 } |
+	} \alternative {
+	{
+	a'1 |
+	r2 r4 e'4 |
+	}
+	{
+	a'1 |
+	}
+	}
+	r2 r4 e'4 |
+	a'1 ~ |
+	a'2 \times 2/3 { g'4 d'4 f'4 } |
+	e'1 ~ |
+	e'2 r4 e'4 |
+	c''1 ~ |
+	c''4 b'4 fis'4 gis'4 |
+	a'1 ~ |
+	a'4 r4 r2 |
+	\endBar
+}
+{% endif %}

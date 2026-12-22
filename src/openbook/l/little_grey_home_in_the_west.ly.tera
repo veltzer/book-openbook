@@ -1,0 +1,153 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Little Grey Home In The West"
+style = "Jazz"
+composer = "Hermann Lohr"
+poet = "D. Eardley-Wilmot"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a52efb9c-3fcb-5d3a-ab3c-fa9626f1866a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Hermann Lohr, D. Eardley-Wilmot - Little Grey Home In The West.mxl.
+	- source revision: http://wikifonia.org/node/16720/revisions/29973/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 31: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s4 c2 |
+	\repeat volta 2 {
+	c2. |
+	g2.:7 |
+	c2. | \myEndLine
+	s2. |
+	a2.:m |
+	d2.:7 |
+	g2. | \myEndLine
+	s2. |
+	d2.:m7 |
+	e2.:m |
+	d2.:m | \myEndLine
+	c2. |
+	d2.:7 |
+	s2. |
+	g2. | \myEndLine
+	s2. |
+	g2.:7 |
+	c2. |
+	s2. | \myEndLine
+	c2.:7 |
+	a2.:7 |
+	s2. |
+	d2.:m | \myEndLine
+	e2:m g4:7 |
+	c2. |
+	ees2.:dim |
+	d2.:m7 | \myEndLine
+	g2.:7 |
+	c2 cis4:dim |
+	} \alternative {
+	{
+	g2.:7 |
+	c2. | \myEndLine
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	g2.:7 | \myEndLineVoltaLast
+	}
+	}
+	c2. | \myEndLine
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	r4 c'4 e'4 |
+	\repeat volta 2 {
+	g'4 e'4 g'4 |
+	f'4 e'4 d'4 |
+	c'2. ~ |
+	c'4 e'4 g'4 |
+	c''4 a'4 c''4 |
+	b'4 a'4 b'4 |
+	g'2. ~ |
+	g'4 g'4 g'4 |
+	a'4 c''4 a'4 |
+	b'4 g'4 e'4 |
+	f'4 a'4 f'4 |
+	g'4 c'4 c'4 |
+	e'4 b4 c'4 |
+	d'4 b4 c'4 |
+	g'2. ~ |
+	g'4 g'4 g'4 |
+	e'4 d'4 e'4 |
+	d'4 b4 c'4 |
+	g'2. |
+	g'4 g'4 g'4 |
+	f'4 e'4 f'4 |
+	e'4 e'4 cis'4 |
+	a'2. |
+	e''2 d''4 |
+	d''4 c''4 b'4 |
+	d''4 c''4 a'4 |
+	c''4 a'4 f'4 |
+	e'4 d'4 e'4 |
+	g'4 e'4 g'4 |
+	} \alternative {
+	{
+	f'4 e'4 d'4 |
+	c'2. ~ |
+	c'4 c'4 e'4 |
+	}
+	{
+	g'4 a'4 e''4 |
+	}
+	}
+	c''2. ~ |
+	c''2 r4 |
+	\endBar
+}
+{% endif %}

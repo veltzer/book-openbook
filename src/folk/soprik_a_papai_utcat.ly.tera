@@ -1,0 +1,95 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Soprik A Papai Utcat"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "8ce01474-85a6-5091-b37f-98956bcedc1f"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Hungarian folk song - S?prik a p?pai utc?t.mxl.
+	- source revision: http://wikifonia.org/node/2818/revisions/3550/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e4:m b4:7 |
+	e2:m |
+	a4:m b4:7 |
+	e2:m | \myEndLine
+	b4:m fis4:7 |
+	b2:m |
+	e4:m fis4:7 |
+	b4:m b4:7 | \myEndLine
+	des4 d4:7 |
+	s4 g4 |
+	d2:7 |
+	g4 b4:7 | \myEndLine
+	s2 |
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key c \major
+
+	d'4 e'4 |
+	f'4 a'4 |
+	g'8 f'8 e'4 |
+	d'4 r4 ^ "Fine" |
+	a'4 b'4 |
+	c''4 e''4 |
+	d''8 c''8 b'4 |
+	a'4 r4 |
+	d''8 cis''8 d''8 e''8 |
+	d''4 a'4 |
+	ais'8 a'8 g'4 |
+	a'4 r4 |
+	d''8 a'8 f'4 |
+	e'4 r4 ^ "D.C. al Fine" |
+	\endBar
+}
+{% endif %}

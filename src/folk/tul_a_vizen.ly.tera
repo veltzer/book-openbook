@@ -1,0 +1,102 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Tul A Vizen"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "fccfc5bd-9700-5769-8440-777e35304d32"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Hungarian folk song - T?l a vizen.mxl.
+	- source revision: http://wikifonia.org/node/678/revisions/1097/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a2:m |
+	s2 |
+	d2:m |
+	e4 a4:m | \myEndLine
+	}
+	\repeat volta 2 {
+	d2:m |
+	g2 |
+	s2 |
+	} \alternative {
+	{
+	a2:m | \myEndLineVoltaNotLast
+	}
+	{
+	a2:m | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key c \major
+
+	\repeat volta 2 {
+	a'8 c''16 d''16 e''8 e''8 |
+	a'8 c''16 d''16 e''4 |
+	d''8 d''8 d''8 c''16 d''16 |
+	e''8 e''8 a'4 |
+	}
+	\repeat volta 2 {
+	d''8 d''8 d''8 c''8 |
+	b'8 a'8 g'4 |
+	b'8 c''8 d''8 c''8 |
+	} \alternative {
+	{
+	b'8 a'8 e''4 |
+	}
+	{
+	b'8 a'8 a'4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

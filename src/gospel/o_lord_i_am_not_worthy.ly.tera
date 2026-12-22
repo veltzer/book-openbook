@@ -1,0 +1,83 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "O Lord, I Am Not Worthy"
+style = "Gospel"
+composer = "Traditional"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c75c7ef2-f27b-51c6-8fc9-7a1f07d3b86a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/'Non Dignus' Traditional before 1871, From Landshuter Gesangbuch 1777 - Oh, Lord I Am Not Worthy.mxl.
+	- source revision: http://wikifonia.org/node/20736/revisions/27416/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 bes4 |
+	s4 ees4/bes bes2 |
+	f4:7sus4 f2.:7 |
+	s1 | \myEndLine
+	bes1 |
+	bes1 |
+	ees2. e4:dim7 |
+	bes2/f f2:7 | \myEndLine
+	bes1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\partial 4 d'8 es'8 |
+	f'4 g'4 f'4 bes'4 |
+	bes'4 a'2 a'8 bes'8 |
+	c''4 es'4 g'4 f'4 |
+	d'2. d'8 es'8 |
+	f'4 f'4 bes'4 a'4 |
+	a'4 g'2 g'4 |
+	f'4 bes'4 a'4 c''4 |
+	bes'2. r4 |
+	\endBar
+}
+{% endif %}

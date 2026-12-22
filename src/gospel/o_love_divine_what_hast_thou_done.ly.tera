@@ -1,0 +1,114 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "O Love Divine, What Hast Thou Done"
+style = "Gospel"
+composer = "Isaac Woodbury"
+poet = "Charles Wesley"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e82a88be-b1f3-5393-b488-b039b26dfaa0"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Isaac Woodbury, Charles Wesley - O Love Divine, What Hast Thou Done.mxl.
+	- source revision: http://wikifonia.org/node/21411/revisions/28256/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2. |
+	c2. |
+	g4 d4 a4 |
+	d2. | \myEndLine
+	s2. |
+	d2.:7 |
+	g2 d4 |
+	g2. | \myEndLine
+	g2. |
+	c2. |
+	g4 d4 a4 |
+	d2. | \myEndLine
+	s2. |
+	d2.:7 |
+	g2 d4 |
+	g2. | \myEndLine
+	s2. |
+	c2. |
+	g4 d4:7 e4:m |
+	c2. | \myEndLine
+	s2. |
+	g4 d2 |
+	s4 d2:7 |
+	g2. | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \major
+
+	d'4 d'4 d'4 |
+	e'2. |
+	d'4 d'4 cis'4 |
+	d'2. |
+	fis'4 fis'4 g'4 |
+	a'2. |
+	g'4 g'4 fis'4 |
+	g'2. |
+	d'4 d'4 d'4 |
+	e'2. |
+	d'4 d'4 cis'4 |
+	d'2. |
+	fis'4 fis'4 g'4 |
+	a'2. |
+	g'4 g'4 fis'4 |
+	g'2. |
+	b'4 b'4 b'4 |
+	c''2. |
+	b'4 a'4 g'4 |
+	e'2. |
+	e'4 e'4 e'4 |
+	d'4 d'4 d'4 ~ |
+	d'4 d'2 |
+	d'2. |
+	\endBar
+}
+{% endif %}

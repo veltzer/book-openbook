@@ -1,0 +1,88 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Csitari Hegyek Alatt"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "9dc8287d-27d2-51a6-a318-700c65602940"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Hungarian folk song - A csit?ri hegyek alatt.mxl.
+	- source revision: http://wikifonia.org/node/1824/revisions/2319/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check source measure 6: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a1:m |
+	d1:m |
+	g1 |
+	a1:m | \myEndLine
+	}
+	e1 |
+	a2:m d2:m |
+	g1 |
+	a1:m | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	e'8 a'4. c''4 e''4 |
+	d''8 c''4. b'8 a'4. |
+	g'4. c''8 b'8 a'4. |
+	a'8 e'4. e'4 r4 ^ "Fine" |
+	}
+	e''8 e''4. f''8 e''4. |
+	a'8 a'4. d''4 g''4 |
+	g''8 f''4. e''8 c''4. |
+	b'4 a'4 e'4 r4 ^ "D.C. al Fine" |
+	\endBar
+}
+{% endif %}

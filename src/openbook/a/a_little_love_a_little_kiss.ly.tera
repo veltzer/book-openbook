@@ -1,0 +1,134 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Little Love, A Little Kiss"
+style = "Jazz"
+composer = "Lao Silesu"
+poet = "Adrian Ross"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "48703035-09e0-5fbc-b543-edb7cb482a28"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Lao Silesu, Adrian Ross - A Little Love, A Little Kiss.mxl.
+	- source revision: http://wikifonia.org/node/19036/revisions/25181/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d2 |
+	s2 |
+	a2:7sus4 |
+	a2:7 | \myEndLine
+	b2:m |
+	e2:7 |
+	a2:7sus4 |
+	a2:7 | \myEndLine
+	d2 |
+	b2:7 |
+	e2:m7 |
+	s2 | \myEndLine
+	a2:7 |
+	s2 |
+	d2 |
+	s2 | \myEndLine
+	\repeat volta 2 {
+	d2 |
+	s4 d4:aug |
+	g2 |
+	s2 | \myEndLine
+	a2:7 |
+	s4 d4:dim |
+	d2 |
+	d2:9 | \myEndLine
+	b2:7 |
+	s2 |
+	e2:m |
+	e2:m6 | \myEndLine
+	a2:7 |
+	s2 |
+	d2 |
+	s2 | \myEndLine
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key d \major
+
+	a'8 d''8 b'8 cis''8 |
+	a'8 fis'8 e'8 d'8 |
+	a'4. e'8 |
+	a'2 |
+	fis'8 e'8 d'8 fis'8 |
+	b'8 b'8 gis'8 e'8 |
+	a'2 ~ |
+	a'2 |
+	a'8 d''8 b'8 cis''8 |
+	a'8 b'8 g'8 a'8 |
+	\once \omit TupletBracket \times 2/3 { fis'16 g'16 fis'16 } e'4. |
+	b'4. r8 |
+	e'8 fis'8 g'8 a'8 |
+	g'8 fis'8 a'8 fis'8 |
+	\once \omit TupletBracket \times 2/3 { e'16 fis'16 e'16 } d'4. ~ |
+	d'4. r8 |
+	\repeat volta 2 {
+	d''8 d''8 d''8 cis''8 |
+	e''8 cis''8 e''8 d''8 |
+	b'2 ~ |
+	b'2 |
+	cis''8 cis''8 cis''8 b'8 |
+	d''8 b'8 d''8 cis''8 |
+	a'2 ~ |
+	a'2 |
+	b'8 b'8 b'8 a'8 |
+	c''8 a'8 g'8 fis'8 |
+	e'2 |
+	b'4. r8 |
+	e'8 fis'8 g'8 a'8 |
+	g'8. fis'16 a'8. fis'16 |
+	\once \omit TupletBracket \times 2/3 { e'16 fis'16 e'16 } d'4. ~ |
+	d'4. r8 |
+	}
+	\endBar
+}
+{% endif %}

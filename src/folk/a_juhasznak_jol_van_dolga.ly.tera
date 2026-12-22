@@ -1,0 +1,92 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Juhasznak Jol Van Dolga"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "59443f2d-36e4-57c5-b077-6244e6b50594"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Hungarian folk song - A juh?sznak j?l van dolga.mxl.
+	- source revision: http://wikifonia.org/node/2470/revisions/3514/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c2 |
+	s2 |
+	g2 |
+	c2 | \myEndLine
+	}
+	f2 |
+	s2 |
+	c2 |
+	s2 | \myEndLine
+	d2:m |
+	g2 |
+	c2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key c \major
+
+	\repeat volta 2 {
+	c'4 g4 |
+	e'4. g'8 |
+	f'8 e'8 d'4 |
+	c'2 |
+	}
+	a'8 a'8 a'8 a'8 |
+	a'4 f'4 |
+	g'8 g'8 g'8 g'8 |
+	g'4 e'4 |
+	f'8 e'8 d'8 g'8 |
+	f'8 e'8 d'4 |
+	c'2 |
+	\endBar
+}
+{% endif %}

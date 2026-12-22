@@ -1,0 +1,119 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Traumerei"
+style = "Classical"
+composer = "Robert Schumann"
+piece = "Classical"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e750eaa2-1890-54a7-9344-af572128577b"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Robert Schumann - Traumerai.mxl.
+	- source revision: http://wikifonia.org/node/20368/revisions/26904/view.
+	- taken from the archive for the classical book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	f1 |
+	s4 bes2. |
+	f4/c c2:7 f8/a c8 | \myEndLine
+	f4 c2 c4/g |
+	f1 |
+	s4 a2.:7/cis |
+	d4.:m f8:m c4./g fis8:dim7 | \myEndLine
+	s2 c2:7 |
+	}
+	f1 |
+	s8 c8:m7 d2. |
+	g4.:m fis8:dim g4.:m/d a8:dim/ees | \myEndLine
+	g4.:m/d d8:7 g4.:m f8/a |
+	bes1 |
+	s8 g8:m a2. |
+	d4.:m cis8:dim7 d4.:m/a e8:dim | \myEndLine
+	d4.:m/a a8:7 d4:m c4:7 |
+	f1 |
+	s4 bes2. |
+	f4 c2. | \myEndLine
+	f4 c2 c4/g |
+	f1 |
+	s4 g2.:7 |
+	f4/c c2:7 g8:m d8 | \myEndLine
+	g4:m c4:7 f2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	s2 s4 c'4 |
+	\repeat volta 2 {
+	f'2 ~ f'8 e'8 f'8 a'8 |
+	c''8 f''8 f''2 e''8 d''8 |
+	c''8 f''8 g'8 a'8 bes'8 d''8 f'8 g'8 |
+	a'8 c''8 g'2 c'4 |
+	f'2 ~ f'8 e'8 f'8 a'8 |
+	c''8 a''8 a''4 ~ a''8 g''8 f''8 e''8 |
+	f''8 a''8 d''8 f''8 e''4. es''8 |
+	d''4 e''4 c''4. c'8 |
+	}
+	f'2 ~ f'8 e'8 f'8 a'8 |
+	c''8 es''8 es''2 d''8 c''8 |
+	bes'8 d''8 g'8 a'8 bes'4. a'8 |
+	g'4. d'8 ~ d'4 r8 f'8 |
+	bes'2 ~ bes'8 a'8 bes'8 d''8 |
+	f''8 bes''8 bes''2 a''8 g''8 |
+	f''8 a''8 d''8 e''8 f''4. e''8 |
+	d''4. a'8 ~ a'4 g'4 |
+	f'2 ~ f'8 e'8 f'8 a'8 |
+	c''8 f''8 f''2 e''8 d''8 |
+	c''8 f''8 g'8 a'8 bes'8 d''8 f'8 g'8 |
+	a'8 c''8 g'2 c'4 |
+	f'2 ~ f'8 e'8 f'8 a'8 |
+	c''8 a''8 a''4 ~ a''8 \fermata g''8 f''8 d''8 |
+	c''8 f''8 g'8 a'8 bes'8 d''8 g'8 a'8 |
+	bes'8 d''8 d'8 e'8 f'2 \fermata |
+	\endBar
+}
+{% endif %}

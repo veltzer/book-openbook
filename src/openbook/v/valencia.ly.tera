@@ -1,0 +1,246 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Valencia"
+style = "Jazz"
+composer = "Jose Padilla"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e11dd623-f465-5638-8403-7ea5b4e2c56a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jose Padilla, Lucien Boyer, Jacques Charles, Eric Valentine - Valencia.mxl.
+	- source revision: http://wikifonia.org/node/22364/revisions/29464/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measures 11, 57: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	f2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	c2.:7 | \myEndLine
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	c2.:7 |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	f2. |
+	s2. |
+	s2. | \myEndLine
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	c2.:7 | \myEndLineVoltaLast
+	}
+	}
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	g2.:m7 |
+	c2.:7 | \myEndLine
+	g4.:m7 c4.:7 |
+	f2. |
+	s2. |
+	d2.:m | \myEndLine
+	d4.:m7+ d4.:m7 |
+	bes4./d a4.:7 |
+	d4.:m a4.:aug |
+	d4.:m g4.:7 | \myEndLine
+	c2. |
+	d4.:m7 g4.:7 |
+	c2. |
+	g2.:7 | \myEndLine
+	c2. |
+	g2.:7 |
+	c2. |
+	g2.:7 | \myEndLine
+	c2. |
+	f4. g4.:7 |
+	c2. |
+	c2.:7 | \myEndLine
+	\repeat volta 2 {
+	f2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	c2.:7 |
+	s2. | \myEndLine
+	s2. |
+	} \alternative {
+	{
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	c2.:7 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	f2. |
+	s2. |
+	s2. |
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	c2.:7 | \myEndLineVoltaLast
+	}
+	}
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	g2.:m7 |
+	c2.:7 |
+	g4.:m7 c4.:7 | \myEndLine
+	f2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 80
+	\time 6/8
+	\key f \major
+
+	\partial 8 c''8 |
+	\repeat volta 2 {
+	d''4 d''8 ~ d''4. ~ |
+	d''2. ~ |
+	d''4. c''4 d''8 |
+	c''4 bes'8 a'4 bes'8 |
+	a'4 g'8 f'4 g'8 |
+	f'4 e'8 d'4 c'8 |
+	e'2. ~ |
+	e'2. ~ |
+	e'2. |
+	} \alternative {
+	{
+	e'4. r4 d''8 |
+	e''4 e''8 ~ e''4. ~ |
+	e''2. ~ |
+	e''4. d''4 e''8 |
+	d''4 c''8 bes'4 c''8 |
+	bes'4 a'8 g'4 a'8 |
+	g'4 f'8 e'4 d'8 |
+	f'2. ~ |
+	f'2. ~ |
+	f'2. |
+	f'4. r4 c''8 |
+	}
+	{
+	e'4. bes'4. |
+	}
+	}
+	a'4. g'4. ~ |
+	g'2. ~ |
+	g'4. bes'4 c''8 |
+	d''4 c''8 bes'4 c''8 |
+	bes'4 a'8 g'4 a'8 |
+	g'4 f'8 e'4 d'8 |
+	f'2. ~ |
+	f'4. ~ f'8 f'8 g'8 |
+	a'4 a'8 d''4 d''8 |
+	cis''4. a'4. |
+	r4 bes'8 a'8 g'8 bes'8 |
+	a'4. r8 f'8 g'8 |
+	a'4. d''4. |
+	c''4 c''8 g'4 g'8 |
+	a'4. b'4 b'8 |
+	c''4. ~ c''8 r8 b'8 |
+	d''8 c''8 b'8 b'8 a'8 g'8 |
+	\once \omit TupletBracket \times 2/3 { a'16 b'16 a'16 } g'4 ~ g'4 g'8 |
+	b'4. b'4 a'8 |
+	a'8 g'4 ~ g'4 b'8 |
+	d''8 c''8 b'8 b'8 a'8 g'8 |
+	\once \omit TupletBracket \times 2/3 { a'16 b'16 a'16 } g'4 ~ g'4. |
+	a'4 a'8 b'4 b'8 |
+	c''2. ~ |
+	c''4. ~ c''4 c''8 |
+	\repeat volta 2 {
+	d''4 d''8 ~ d''4. ~ |
+	d''2. ~ |
+	d''4. c''4 d''8 |
+	c''4 bes'8 a'4 bes'8 |
+	a'4 g'8 f'4 g'8 |
+	f'4 e'8 d'4 c'8 |
+	e'2. ~ |
+	e'2. ~ |
+	e'2. ~ |
+	} \alternative {
+	{
+	e'4. r4 d''8 |
+	e''4 e''8 ~ e''4. ~ |
+	e''2. ~ |
+	e''4. d''4 e''8 |
+	d''4 c''8 bes'4 c''8 |
+	bes'4 a'8 g'4 a'8 |
+	g'4 f'8 e'4 d'8 |
+	f'2. ~ |
+	f'2. ~ |
+	f'2. ~ |
+	f'4. r4 c''8 |
+	}
+	{
+	e'4. bes'4. |
+	}
+	}
+	a'4. g'4. ~ |
+	g'2. ~ |
+	g'4. bes'4 c''8 |
+	d''4 c''8 bes'4 c''8 |
+	bes'4 a'8 g'4 a'8 |
+	g'4 f'8 e'4 d'8 |
+	f'2. ~ |
+	f'4. ~ f'8 r4 |
+	\endBar
+}
+{% endif %}

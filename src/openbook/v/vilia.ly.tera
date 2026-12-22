@@ -1,0 +1,138 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Vilia"
+style = "Jazz"
+composer = "Franz Lehar"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "0d584511-b0f1-5ded-9fc5-5ddfd739e1f7"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Franz  Lehar - Vilia.mxl.
+	- source revision: http://www.wikifonia.org/node/2927/revisions/3700/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measure 31: the MusicXML ties into a note that carries its own lyric syllable; the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	c1:7 |
+	s1 |
+	f1 |
+	c1:7 | \myEndLine
+	f1 |
+	d1:m |
+	a1:m |
+	f1 | \myEndLine
+	c1 |
+	g1:7 |
+	c1 |
+	c1:7 | \myEndLine
+	f1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	c1:7 |
+	s1 |
+	f1 |
+	c1:7 | \myEndLine
+	f1 |
+	d1:m |
+	a1:m |
+	f1 | \myEndLine
+	g1:m |
+	c1:7 |
+	f1 |
+	bes1 | \myEndLine
+	f1 |
+	bes1 |
+	f1 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	c'2 f'4 g'4 |
+	a'2 c''4 d''4 |
+	e''2 d''4 c''4 |
+	a'1 |
+	g'2 c''4 a'4 |
+	g'2 c''4 a'4 |
+	d'2 e'4 c'4 |
+	d'1 |
+	c'2 f'4 g'4 |
+	a'4 f''4 f''4 r4 |
+	e''2 c''4 a'4 |
+	c''2 r2 |
+	e'2 f'4 g'4 |
+	a'2 d''4 g'4 |
+	c''1 ~ |
+	c''1 |
+	c'2 f'4 g'4 |
+	a'2 c''4 d''4 |
+	e''2 d''4 c''4 |
+	a'1 |
+	g'2 c''4 a'4 |
+	g'2 c''4 a'4 |
+	d'2 e'4 c'4 |
+	d'1 |
+	c'2 f'4 g'4 |
+	a'2 f''4 f''4 |
+	e''2 c''4 a'4 |
+	c''1 |
+	g'2 c''4 a'4 |
+	g'2 a'4 e'4 |
+	f'2 f'2 |
+	r4 g'4 a'4 bes'4 |
+	c''1 |
+	d''2 f''2 |
+	f''1 ~ |
+	f''2 r2 |
+	\endBar
+}
+{% endif %}

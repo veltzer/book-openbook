@@ -1,0 +1,95 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Piros Alma, Ha Leesik A Sarba"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f962fea8-4339-5b84-9dd8-bb965c8e2660"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Hungarian folk song - Piros alma, ha leeseik a s?rba.mxl.
+	- source revision: http://www.wikifonia.org/node/1983/revisions/2556/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a2:m |
+	s2 |
+	d2:m |
+	e2 | \myEndLine
+	s2 |
+	\repeat volta 2 {
+	a2:m |
+	s2 |
+	d2:m | \myEndLine
+	a2:m |
+	s2 |
+	e2 |
+	a2:m | \myEndLine
+	s2 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key c \major
+
+	a'4. b'8 |
+	c''4 c''4 |
+	d''8 c''8 b'8 a'8 |
+	b'8 b'4. |
+	b'2 |
+	\repeat volta 2 {
+	e''4 e''4 |
+	f''4 e''4 |
+	d''8 d''8 e''8 d''8 |
+	c''8 b'8 a'4 |
+	a'8 e'8 a'8 b'8 |
+	c''8 c''8 d''8 c''8 |
+	b'8 a'4. |
+	a'2 |
+	}
+	\endBar
+}
+{% endif %}

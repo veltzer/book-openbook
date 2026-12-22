@@ -1,0 +1,216 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Whistling Rufus"
+style = "Jazz"
+composer = "Kerry Mills"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "191ba90c-005f-53b4-a1eb-718fe95dae7d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Kerry Mills - Whistling Rufus.mxl.
+	- source revision: http://wikifonia.org/node/10885/revisions/14713/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 23; the archive places successive symbols at the same offset.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f1 |
+	s1 |
+	s1 |
+	c1:7 | \myEndLine
+	f1 |
+	s1 |
+	g1:7 |
+	c1:7 | \myEndLine
+	f1 |
+	s1 |
+	s1 |
+	f2. f4:7 | \myEndLine
+	bes2:6 f2 |
+	d2:m g2:7 |
+	f2 g4:7 c4 |
+	} \alternative {
+	{
+	f1 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	f1 |
+	s1 |
+	c1:7 |
+	s1 | \myEndLine
+	g1:m7 |
+	c2 c2:7 |
+	f1 |
+	s1 | \myEndLine
+	s1 |
+	f1:7 |
+	bes1 |
+	s1 | \myEndLine
+	f1 |
+	g2:7 c2:7 |
+	} \alternative {
+	{
+	f1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	s2 f2:7 | \myEndLine
+	\repeat volta 2 {
+	bes1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	c1:7 |
+	s1 |
+	f1 |
+	f1:7 | \myEndLine
+	bes1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	c1:7 |
+	f1:7 |
+	} \alternative {
+	{
+	bes1 |
+	s2. f4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	bes1 |
+	s2 c2:7 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	f'4 f'8 a'8 c''4 c''8 d''8 |
+	f''4 f''4 d''8 c''4. |
+	f'4 f'8 g'8 bes'8 a'8 g'4 |
+	c''1 |
+	f'4 f'8 a'8 c''4 c''8 d''8 |
+	f''4 f''4 d''8 c''4. |
+	g''4 g''4 g''8 f''8 d''4 |
+	g''1 |
+	f'4 f'8 a'8 c''4 c''8 d''8 |
+	f''4 f''4 d''8 c''4. |
+	f'4 f'8 g'8 bes'8 a'8 g'4 |
+	c''2. f''4 |
+	d''8 f''4 d''8 c''4 d''8 c''8 |
+	a'4 f'4 g'8 f'8 d'8 c'8 |
+	f'8 a'4 f'8 g'8 f'8 g'4 |
+	} \alternative {
+	{
+	f'4 r4 f''4 r4 ^ "Fine" |
+	}
+	{
+	f'4 a'4 e'4 f'4 |
+	}
+	}
+	\repeat volta 2 {
+	c''2 c''2 ~ |
+	c''4 d''4 c''4 f'4 |
+	e'2 e'2 ~ |
+	e'4 bes'4 fis'4 g'4 |
+	d''2 d''2 ~ |
+	d''4 e''4 d''4 bes'4 |
+	a'2 a'2 |
+	a'4 a'4 e'4 f'4 |
+	c''2 c''2 ~ |
+	c''4 d''4 c''4 f'4 |
+	bes'2 bes'2 ~ |
+	bes'4 c''4 bes'4 f'4 |
+	a'2 bes'4 a'4 |
+	d'2 e'2 |
+	} \alternative {
+	{
+	f'1 ~ |
+	f'4 a'4 e'4 f'4 |
+	}
+	{
+	f'1 ~ |
+	}
+	}
+	f'2 f''2 |
+	\repeat volta 2 {
+	bes'2. c''4 |
+	d''2. f''4 |
+	g''4. a''8 g''4. a''8 |
+	g''4 f''4 d''4 bes'4 |
+	c''4. d''8 c''4. d''8 |
+	c''4 g'4 a'4 bes'4 |
+	c''4. d''8 c''4. d''8 |
+	c''4 a'4 g'4 f'4 |
+	bes'2. c''4 |
+	d''2. f''4 |
+	g''4. a''8 g''4. a''8 |
+	g''4 f''4 d''4 bes'4 |
+	c''4. d''8 c''4. d''8 |
+	c''4 f'4 g'4 a'4 |
+	} \alternative {
+	{
+	bes'1 ~ |
+	bes'2 r4 f'4 |
+	}
+	{
+	bes'1 ~ |
+	bes'4 r4 c''2 ^ "D.C. al Fine" |
+	}
+	}
+	\endBar
+}
+{% endif %}

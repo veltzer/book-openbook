@@ -1,0 +1,101 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Mademoiselle From Armentieres"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "ffe6a259-3dc4-5091-ba87-4c31dfb43c6f"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Norman F. Nicholson, various - Mademoiselle from Armentieres.mxl.
+	- source revision: http://wikifonia.org/node/18299/revisions/24234/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g2. |
+	s2. |
+	s2. |
+	d2.:7 | \myEndLine
+	d2.:7 |
+	s2. |
+	g2. |
+	s2. | \myEndLine
+	g2. |
+	d2.:7 |
+	g4. a4.:7 |
+	d2. | \myEndLine
+	g4. e4.:7 |
+	a4.:7 d4.:7 |
+	g2. |
+	s2. | \myEndLine
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 80
+	\time 6/8
+	\key g \major
+
+	\repeat volta 2 {
+	g'8 g'8 g'8 g'4 g'8 |
+	g'4 g'8 g'4. |
+	d'4. d'4 g'8 |
+	a'4. a'4 r8 |
+	a'8 a'8 a'8 a'4 a'8 |
+	a'4 a'8 a'4. |
+	g'4. g'4 a'8 |
+	b'4. b'4 r8 |
+	d''8 d''8 d''8 d''4 b'8 |
+	c''4 c''8 c''4 a'8 |
+	b'8 b'8 b'8 b'4 g'8 |
+	a'4 fis'8 d'8 r8 b'16 c''16 |
+	d''4 b'8 d''4 b'8 |
+	e'4. fis'4. |
+	g'2. |
+	g'8 r8 r2 |
+	}
+	\endBar
+}
+{% endif %}

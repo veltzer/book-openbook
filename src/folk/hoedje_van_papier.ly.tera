@@ -1,0 +1,81 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Hoedje Van Papier"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3a15821c-e3cd-561b-a42b-00d15854e28c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional - Hoedje van papier.mxl.
+	- source revision: http://wikifonia.org/node/787/revisions/1038/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	f4 g4 c2 |
+	c1 |
+	f4 g4 c2 | \myEndLine
+	g1 |
+	c1 |
+	c1 |
+	f4 g4 c2 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	c'4 e'4 g'4 e'4 |
+	f'8 f'8 d'4 e'8 e'8 c'4 |
+	c'4 e'4 g'4 e'4 |
+	f'8 f'8 d'8 d'8 c'2 |
+	d'8 d'8 d'8 d'8 d'8 e'8 f'4 |
+	e'8 e'8 e'8 e'8 e'8 f'8 g'4 |
+	c'4 e'4 g'4 e'4 |
+	f'8 f'8 d'8 d'8 c'2 |
+	\endBar
+}
+{% endif %}

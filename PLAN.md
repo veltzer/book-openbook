@@ -5,14 +5,14 @@ genre books from the scanned books in `real_books_archive.gi/`. Last updated 202
 
 ## Status
 
-- `src/openbook/` holds 3510 tunes, jazz and standards only, in one
+- `src/openbook/` holds 3627 tunes, jazz and standards only, in one
   directory per first character of the file name
   (`src/openbook/b/blue_bossa.ly.tera`, `src/openbook/7/728.ly.tera`). A song of
   another genre goes to that genre's book, a directory of its own:
   `src/country/` (147), `src/pop/` (297, TV themes too), `src/rockbook/`
-  (114, one directory per artist), `src/folk/` (126), `src/gospel/` (78,
-  hymns too), `src/christmas/` (98), `src/israeli/` (12). Show tunes stay in
-  the openbook.
+  (114, one directory per artist), `src/folk/` (227), `src/gospel/` (95,
+  hymns too), `src/christmas/` (112), `src/israeli/` (12),
+  `src/classical/` (56). Show tunes stay in the openbook.
 - A new book needs a directory, its driver, book and index stanzas in
   `rsconstruct.toml`, a title in `BOOK_TITLES` (`scripts/drivers.py`), its
   prefix in `scripts/check_all.py`, and a card and an entry in the search
@@ -24,11 +24,14 @@ genre books from the scanned books in `real_books_archive.gi/`. Last updated 202
   New_Real_1 93, New_Real_3 89, New_Real_2 71, Colorado_Cookbook 64,
   rbk1 58, Jazz_Bible_50s 24, StandardsBook 16, TV_Fakebook 15,
   TheBook 12, 557_Standards 12, Worlds_Greatest_Fake_Book 7, Jazz_LTD 1.
-- 938 more Wikifonia imports (batch 8 with 34 tunes, batch 9 with 200,
-  batch 10 with 504 and batch 11 with 200, mostly for the genre books) are recorded in
-  `doc/IMPORT_PROOFREADING.md`. The archive still holds about 1100
-  convertible tunes that are not duplicates, many of them Hungarian and
-  Dutch songs or little known; the converter
+- 1238 more Wikifonia imports (batch 8 with 34 tunes, batch 9 with 200,
+  batch 10 with 504 and batch 11 with 200, mostly for the genre books, and
+  batch 12 with 300 public-domain tunes) are recorded in
+  `doc/IMPORT_PROOFREADING.md`. The archive still holds about 800
+  convertible tunes that are not duplicates, but few public-domain ones:
+  batch 12 took nearly every traditional, classical and pre-1931 tune that
+  converts cleanly, and what is left of those is some 60 short Hungarian
+  folk songs without chord symbols; the converter
   is not in the repository.
 - None of the scan transcriptions is proofread; each file's Doc TODO lists
   the bars whose reading was uncertain.

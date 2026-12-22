@@ -1,0 +1,98 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Watchman, Tell Us Of The Night"
+style = "Gospel"
+composer = "Joseph Parry"
+poet = "John Bowring"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e79e03b1-2459-541c-a84e-f4c6ca50f18d"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Joseph Parry, John Bowring - Watchman, Tell Us of the Night.mxl.
+	- source revision: http://wikifonia.org/node/1041/revisions/1387/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1:m |
+	d4:m/a a4:7 d2:m |
+	s4 a4/e d4:m/f a4:7/g |
+	d4:m/f d4:m a2 | \myEndLine
+	d1:m |
+	d4:m/a a4:7 d2:m |
+	a4 d4:m f4 c4:7/g |
+	d4:m/a a4:7 d2:m | \myEndLine
+	bes4 f4 bes4 c4:7/g |
+	f4 c4:7 f2 |
+	d4:m a4 d4:m c4 |
+	f4 a8:m/e e8:7 a2:m | \myEndLine
+	bes2 f2 |
+	d4:m g4:m/bes a2 |
+	d2:m/f d2:m |
+	d4:m/a a4:7 d2:m | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	d'4 d'8 e'8 f'8 g'8 a'4 |
+	f'4 e'4 d'2 |
+	f'4 e'4 d'4 cis'4 |
+	d'8 e'8 f'4 e'2 |
+	d'4 d'8 e'8 f'8 g'8 a'4 |
+	f'4 e'4 d'2 |
+	e'4 f'8 g'8 a'4 g'4 |
+	f'4 e'4 d'2 |
+	d'4 c'4 d'4 e'4 |
+	f'4 a'8 g'8 f'2 |
+	f'4 e'4 f'4 g'4 |
+	a'4 c''8 b'8 a'2 |
+	d''4 d''4 c''4 a'4 |
+	f'4 g'4 a'2 |
+	d'4 d'8 e'8 f'8 g'8 a'4 |
+	f'4 e'4 d'2 |
+	\endBar
+}
+{% endif %}

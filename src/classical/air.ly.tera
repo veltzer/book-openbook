@@ -1,0 +1,163 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Air"
+style = "Classical"
+composer = "Henry Purcell"
+piece = "Classical"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "70ac5888-860b-5605-8b47-20af194071c6"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported the melody from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Henry Purcell, Andante - Air.mxl.
+	- source revision: http://wikifonia.org/node/4831/revisions/6572/view.
+	- taken from the archive for the classical book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	}
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key f \major
+
+	R2. |
+	R2. |
+	R2. |
+	R2. |
+	\repeat volta 2 {
+	d''4 cis''8 d''8 a'4 |
+	a''4 g''8 a''8 e''4 |
+	f''4 e''8 f''8 d''4 |
+	e''2 a'4 |
+	d''4 cis''8 d''8 a'4 |
+	a''4 g''8 a''8 e''4 |
+	f''4 e''8 f''8 cis''4 |
+	d''2. |
+	a'4 g'8 a'8 f'4 |
+	c''4 bes'8 c''8 a'4 |
+	f''4 e''8 f''8 d''4 |
+	g''2 a''4 |
+	bes''4 a''8 bes''8 e''4 |
+	a''4 g''8 a''8 d''4 |
+	e''4 d''8 e''8 cis''4 |
+	d''2. |
+	}
+	R2. |
+	R2. |
+	d'4 e'4 f'4 |
+	e'4 a'2 |
+	r4 a'4 d''4 |
+	cis''4 a''2 ~ |
+	a''4. r8 r4 |
+	a''4 g''8 a''8 e''4 |
+	f''4 e''8 f''8 cis''4 |
+	d''2. |
+	a''4 g''8 a''8 f''4 |
+	c'''2 c''4 |
+	f''4 e''8 f''8 d''4 |
+	g''2 a''4 |
+	bes''4 g''8 a''8 d''4 |
+	a''4 g''8 a''8 d''4 |
+	e''4 d''8 e''8 cis''4 |
+	d''2 r4 |
+	a'4 g'8 a'8 f'4 |
+	c''4 bes'8 c''8 a'4 |
+	f''4 e''8 f''8 d''4 |
+	g''2 a''4 |
+	bes''4 a''8 bes''8 e''4 |
+	a''4 g''8 a''8 d''4 |
+	e''4 d''8 e''8 cis''4 |
+	d''2. |
+	\endBar
+}
+{% endif %}

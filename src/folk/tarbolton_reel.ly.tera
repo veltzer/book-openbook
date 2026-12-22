@@ -1,0 +1,108 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Tarbolton Reel"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "cc503c77-cd96-530f-9384-254a9c38eeb6"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional - Tarbolton Reel.mxl.
+	- source revision: http://wikifonia.org/node/19508/revisions/25827/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 2.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	e1:m |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	e1:m |
+	d1 |
+	g2 d2 | \myEndLine
+	g4 b4:7 e2:m |
+	}
+	\repeat volta 2 {
+	e1:m |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	g2 d2/fis |
+	e1:m |
+	g1 | \myEndLine
+	b2:7 e2:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 8 d'8 |
+	\repeat volta 2 {
+	e'8 e''8 e''8 d''8 e''4 b'8 a'8 |
+	g'8 b'8 a'8 fis'8 g'8 fis'8 e'8 fis'8 |
+	d'8 d''8 d''8 cis''8 d''4 a'8 fis'8 |
+	g'8 b'8 a'8 fis'8 g'8 fis'8 e'8 fis'8 |
+	e'8 e''8 e''8 d''8 e''8 fis''8 g''8 e''8 |
+	fis''8 e''8 d''8 fis''8 e''8 d''8 b'8 a'8 |
+	g'8 a'8 b'8 g'8 fis'8 g'8 a'8 c''8 |
+	b'8 g'8 a'8 fis'8 g'8 e'8 e'4 |
+	}
+	\repeat volta 2 {
+	g''8 fis''8 e''8 fis''8 \once \omit TupletBracket \times 2/3 { g''8 fis''8 e''8 } b''8 e''8 |
+	g''8 e''8 b''8 e''8 g''8 fis''8 e''8 fis''8 |
+	d''4 fis''8 d''8 a''8 d''8 fis''8 d''8 |
+	a'8 b'8 a'8 g'8 fis'8 e'8 d'8 fis'8 |
+	g'4 b'8 g'8 fis'4 a'8 fis'8 |
+	e'8 e''8 e''8 fis''8 g''8 fis''8 e''8 d''8 |
+	b'8 c''8 b'8 a'8 g'8 fis'8 g'8 a'8 |
+	b'8 g'8 a'8 fis'8 g'8 e'8 e'4 |
+	}
+	\endBar
+}
+{% endif %}

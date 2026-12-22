@@ -1,0 +1,177 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "On The Road To Mandalay"
+style = "Jazz"
+composer = "Oley Speaks"
+poet = "Rudyard Kipling"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "083f3213-40d1-54d4-b38a-345bf5f0d59a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Oley Speaks, Rudyard Kipling - On The Road To Mandalay.mxl.
+	- source revision: http://wikifonia.org/node/17987/revisions/23819/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 6.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 40: the archived bracket stops before its repeat sign and was extended to it.
+	- check source measure 10: the MusicXML ties into a note that carries its own lyric syllable; the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. g4:7 |
+	c2 e2:m |
+	d2.:m d4:dim |
+	c2 d4:7sus4 g4:7 | \myEndLine
+	c1 |
+	\repeat volta 2 {
+	c1:m |
+	s1 |
+	s2 g2:7 | \myEndLine
+	c2.:m f4:7sus4 |
+	c2.:m g4:7 |
+	c2:m g4:7/d c4:m |
+	s2 g2:7 | \myEndLine
+	c2.:m f4:m |
+	c2.:m g4:7 |
+	c1:m |
+	bes1:7 | \myEndLine
+	ges1:dim |
+	s1 |
+	bes1:7 |
+	ees1:7 | \myEndLine
+	s4 aes2. |
+	s1 |
+	g1 |
+	g2:7 e2:m | \myEndLine
+	g2.:7 c4 |
+	s2 c4:maj7 c4:6 |
+	c1 |
+	s1 | \myEndLine
+	g4:7 f4 g4:7 c8. g16:7 |
+	c4 g4:7 c4 g4:7 |
+	c4 c4:dim b4 a4:dim |
+	d1:7 | \myEndLine
+	d2:m7 g2:7 |
+	c2 e2:m |
+	d2.:m aes4:dim |
+	d4:m7 g4:7 d4:m7 g4:7 | \myEndLine
+	c4/e ees4:dim g2:7/d |
+	c4. g8:7 c4 g4:7 |
+	c4 c4:dim b4 d4:m7 |
+	} \alternative {
+	{
+	s2 d4:7sus4 g4:7 | \myEndLine
+	c2 e2:m |
+	d2:m d2:dim |
+	c2 g2:sus4 |
+	c1 | \myEndLineVoltaNotLast
+	}
+	{
+	f2/d g4:9 g4:7 | \myEndLineVoltaLast
+	}
+	}
+	c2 f2 |
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4 e''8. \fermata d''16 |
+	c''4 \once \omit TupletBracket \times 2/3 { c''8 c''8 c''8 } b'4 b'4 |
+	d''4 a'2 as'4 |
+	g'8 a'8 b'8 c''8 d''4 ~ d''8. \fermata c''16 |
+	c''1 \fermata |
+	\repeat volta 2 {
+	\key es \major g'4 \once \omit TupletBracket \times 2/3 { g'8 g'8 g'8 } g'4 g'4 |
+	g'4 \once \omit TupletBracket \times 2/3 { g'8 g'8 g'8 } g'4 es'8. f'16 |
+	g'4. g'8 g'4 g'4 |
+	g'4 c''2 bes'8. as'16 |
+	g'4 es'8 f'8 g'4 g'8 g'8 |
+	g'4 \once \omit TupletBracket \times 2/3 { g'8 g'8 g'8 } g'4 es'8. f'16 |
+	g'4. g'8 g'4 g'4 |
+	g'4 c''2 bes'8 as'8 |
+	g'4 es'4 es'4 d'4 |
+	c'2. c'8. c'16 |
+	bes4. bes8 d'4 f'4 |
+	ges'4 es'2 es'8 f'8 |
+	ges'4. ges'8 f'4 es'4 |
+	bes'2. bes'8 bes'8 |
+	bes'4. es'8 es'4 es'4 |
+	es'4 as'2 as'8 as'8 |
+	as'4. as'8 as'4 as'4 |
+	g'4 \once \omit TupletBracket \times 2/3 { g'8 g'8 g'8 } g'4 g'8 g'8 |
+	g'4 g'4 g'4 g'4 |
+	g'2. \fermata c''8 \fermata b'8 \fermata |
+	a'4. e'8 e'4 e'4 |
+	e'4 \once \omit TupletBracket \times 2/3 { e'8 e'8 e'8 } e'4 c''8. b'16 |
+	a'4 e'4 e'4 e'4 |
+	f'4 \once \omit TupletBracket \times 2/3 { f'8 f'8 f'8 } f'4 e'8. d'16 |
+	c'4. d'8 e'4 f'4 |
+	g'4 a'4 b'4 c''4 |
+	c''4 e''4 d''4 c''4 |
+	d''4 \fermata \once \omit TupletBracket \times 2/3 { d''8 d''8 d''8 } d''4 e''8. \fermata d''16 |
+	c''4 c''4 b'4 b'4 |
+	d''4 a'2 gis'8. a'16 |
+	c''4 b'4 a'4 b'4 |
+	g'4 a'4 b'4 e'8. d'16 |
+	c'4. d'8 e'4 f'4 |
+	g'4 a'4 b'4 c''4 |
+	} \alternative {
+	{
+	c''4 a'4 d''4. \fermata c''8 |
+	c''4 \once \omit TupletBracket \times 2/3 { c''8 c''8 c''8 } b'4 \once \omit TupletBracket \times 2/3 { b'8 b'8 b'8 } |
+	d''4 a'2 as'4 |
+	g'8 a'8 b'8 c''8 d''4 ~ d''8. \fermata c''16 |
+	c''4 \once \omit TupletBracket \times 2/3 { g'8 g'8 g'8 } c'2 |
+	}
+	{
+	f''4 e''4 d''4. c''8 |
+	}
+	}
+	c''4 \once \omit TupletBracket \times 2/3 { c''8 c''8 c''8 } c''16 c''16 d''16 e''16 f''16 g''16 a''16 b''16 |
+	c'''1 _\fermata |
+	\endBar
+}
+{% endif %}

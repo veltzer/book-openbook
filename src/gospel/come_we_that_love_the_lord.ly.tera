@@ -1,0 +1,84 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Come, We That Love The Lord"
+style = "Gospel"
+composer = "Aaron Williams"
+poet = "Isaac Watts"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e7c1eead-ac5e-58a9-9298-0818101fc8da"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Aaron Williams, Isaac Watts - Come, We That Love the Lord.mxl.
+	- source revision: http://wikifonia.org/node/20533/revisions/27140/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 g4 |
+	s1 |
+	d1 |
+	g2 a4:m g4 | \myEndLine
+	d1 |
+	g2 d2 |
+	g1 |
+	c2 d2 | \myEndLine
+	g2.
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 d'4 |
+	g'4 g'4 b'4 a'8 g'8 |
+	a'2. b'8 c''8 |
+	d''4 c''8 b'8 c''4 b'4 |
+	a'2. d''4 |
+	b'4 g'4 a'4 d'4 |
+	g'8 a'8 b'8 c''8 d''4 d''4 |
+	e''4 d''8 c''8 b'4 a'4 |
+	g'2.
+	\endBar
+}
+{% endif %}

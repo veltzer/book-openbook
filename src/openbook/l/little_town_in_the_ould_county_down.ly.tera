@@ -1,0 +1,179 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Little Town In The Ould County Down"
+style = "Jazz"
+composer = "Monte Carlo, Alma M. Sanders"
+poet = "Richard W. Pascoe"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "34edf544-8d44-5e00-b6fc-b8490796c8ba"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/M.carlo & A.M.Sanders, R.W.Pascoe - Little Town in the ould County Down.mxl.
+	- source revision: http://wikifonia.org/node/16047/revisions/21367/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 14.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 45: the archived bracket stops before its repeat sign and was extended to it.
+	- check source measure 47: the MusicXML ties into a note that carries its own lyric syllable; the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	f4. a4.:m |
+	d4.:m f4.:7 |
+	bes4. c4.:9 | \myEndLine
+	f1*5/8 c8:7 |
+	f4. a4.:m |
+	d2.:m |
+	a4.:m g4.:9 | \myEndLine
+	c4.:sus4 c4.:7 |
+	s2. |
+	f2. |
+	g2.:m7 | \myEndLine
+	g4.:9 c4.:7 |
+	s2. |
+	\repeat volta 2 {
+	f2.:maj7 |
+	f2.:7 | \myEndLine
+	bes2. |
+	f2. |
+	f2.:maj7 |
+	g2.:9 | \myEndLine
+	g2.:m7 |
+	c2.:7 |
+	g2:m7 g4:m7.5- |
+	c2.:7 | \myEndLine
+	f4 g4:m7 aes4:dim |
+	f2. |
+	c2. |
+	d4:7 aes4:7 g4:7 | \myEndLine
+	c2.:7 |
+	s2. |
+	f2. |
+	f2.:7 | \myEndLine
+	bes2. |
+	bes2.:m |
+	f2. |
+	f4:7 bes4:sus4 f4:7 | \myEndLine
+	bes2. |
+	d2.:7 |
+	bes2.:m |
+	g2.:9 | \myEndLine
+	f4 c4:aug f4 |
+	d2.:7 |
+	g2.:9 |
+	c2.:7 | \myEndLine
+	} \alternative {
+	{
+	f2. |
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	f2. | \myEndLineVoltaLast
+	}
+	}
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 80
+	\time 6/8
+	\key f \major
+
+	r4. r4 a'16 g'16 |
+	f'8. g'16 a'8 c''8. a'16 c''8 |
+	d''8 a'4 ~ a'8 a'8 g'8 |
+	f'8 d'8 d'8 d'8 c'8 d'8 |
+	f'4. ~ f'4 a'16 g'16 |
+	f'8. g'16 a'8 c''8 a'8 c''8 |
+	d''8 a'4 ~ a'4 a'16 b'16 |
+	c''8. a'16 a'8 a'8 g'8 a'8 |
+	g'4. ~ g'8 bes'8 c''8 |
+	d''8. cis''16 d''8 g'4 bes'8 |
+	c''8. b'16 c''8 f'4 g'16 a'16 |
+	bes'8. a'16 bes'8 d'8 e'8 f'8 |
+	a'8. f'16 a'8 c''4. |
+	\time 3/4 r2 c''8 d''8 |
+	\repeat volta 2 {
+	e''2 d''8 c''8 |
+	a'2 g'8 f'8 |
+	g'4 f'4 d'4 |
+	f'2 c''8 d''8 |
+	e''2 d''8 c''8 |
+	a'2 g'8 a'8 |
+	g'2. ~ |
+	g'2 bes'8 c''8 |
+	d''4 g'4 g'4 |
+	g'2 a'8 bes'8 |
+	c''4 f'4 f'4 |
+	f'2 a'8 as'8 |
+	g'4 c''4 e''4 |
+	d''4 c''4 d''4 |
+	c''2. ~ |
+	c''2 c''8 d''8 |
+	e''2 d''8 c''8 |
+	a'2 g'8 f'8 |
+	g'4 f'4 d'4 |
+	f'2 f'8 g'8 |
+	a'4 g'4 f'4 |
+	a'4 bes'4 c''4 |
+	d''2. ~ |
+	d''2 d''8 e''8 |
+	f''4 e''4 d''4 |
+	f''2 e''8 d''8 |
+	c''4 e'4 f'4 |
+	bes'2 a'8 d''8 |
+	a'2 g'8 a'8 |
+	c''4 a'4 g'4 |
+	} \alternative {
+	{
+	f'2. ~ |
+	f'4 r4 c''8 d''8 |
+	}
+	{
+	f'2. |
+	}
+	}
+	f'2 r4 |
+	\endBar
+}
+{% endif %}

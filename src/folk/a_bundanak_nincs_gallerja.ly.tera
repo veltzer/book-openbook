@@ -1,0 +1,97 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Bundanak Nincs Gallerja"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "cc04e47b-3775-5813-b4b2-099281fecb4a"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Hungarian folk song - A bund?nak nincs gall?rja.mxl.
+	- source revision: http://wikifonia.org/node/2464/revisions/3512/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	s1 |
+	f1 |
+	c1 | \myEndLine
+	\repeat volta 2 {
+	f1 |
+	c1 |
+	g1 |
+	} \alternative {
+	{
+	c1 | \myEndLineVoltaNotLast
+	}
+	{
+	c1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	c'4 e'4 g'4 g'4 |
+	g'4 a'4 g'4 e'4 |
+	c''4 c''4 b'4 a'4 |
+	a'4 g'4 g'4 r4 |
+	\repeat volta 2 {
+	a'4 f'4 f'4 f'4 |
+	g'4 e'4 e'4 e'4 |
+	f'4 d'4 d'4 d'4 |
+	} \alternative {
+	{
+	c'4 e'4 g'4 r4 |
+	}
+	{
+	c'4 c'4 c'4 r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

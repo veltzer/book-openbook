@@ -1,0 +1,133 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "In A Shady Nook By A Babbling Brook"
+style = "Jazz"
+composer = "Ed G. Nelson"
+poet = "Harry Pease"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e9a6cc0b-f9f5-5407-8a46-cdee29bf1a62"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Ed. G. Nelson, Harry Pease - In A Shady Nook.mxl.
+	- source revision: http://wikifonia.org/node/5763/revisions/8107/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measure 14: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 g2:7 |
+	c1 |
+	s1 |
+	f1 | \myEndLine
+	s1 |
+	c2 a2:7 |
+	d2 g2:7 |
+	g1 | \myEndLine
+	d2:7 g2:7 |
+	c1 |
+	s1 |
+	f1 | \myEndLine
+	s2 a2:7 |
+	d1:7 |
+	s1 |
+	g1:7 | \myEndLine
+	s2 d2 |
+	c1 |
+	s1 |
+	d1:7 | \myEndLine
+	a1:7 |
+	d1 |
+	s2 f2 |
+	s1 | \myEndLine
+	g1:7 |
+	c1 |
+	s1 |
+	f1 | \myEndLine
+	s2 e4:7 a4 |
+	d1:7 |
+	f2 g2:7 |
+	c1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 e'4 d'4 |
+	d'4 c'4 c'2 ~ |
+	c'4 r4 c''4 b'4 |
+	b'4 a'4 a'2 ~ |
+	a'4 r4 c''4 b'4 |
+	g'2 b'4 a'4 |
+	f'2 a'4 g'4 |
+	e'1 ~ |
+	e'4 r4 e'4 d'4 |
+	d'4 c'4 c'2 ~ |
+	c'4 r4 c''4 b'4 |
+	b'4 a'4 a'2 ~ |
+	a'4 r4 a'4 g'4 |
+	g'4 fis'4 fis'2 |
+	f'4 cis'4 d'4 c''4 |
+	b'1 ~ |
+	b'4 r4 a'4 b'4 |
+	c''4 g'4 e'2 ~ |
+	e'4 r4 g'4 c''4 |
+	b'4 gis'4 e'2 ~ |
+	e'4 r4 f'4 g'4 |
+	a'4 f'4 c'2 |
+	r4 b4 c'4 a'4 |
+	as'1 |
+	g'4 r4 e'4 d'4 |
+	d'4 c'4 c'2 ~ |
+	c'4 r4 c''4 b'4 |
+	b'4 a'4 a'2 ~ |
+	a'4 r4 b'4 c''4 |
+	d''2 gis'4 a'4 |
+	c''2 d''2 |
+	c''1 ~ |
+	c''2 r2 |
+	\endBar
+}
+{% endif %}

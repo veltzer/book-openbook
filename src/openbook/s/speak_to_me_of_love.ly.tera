@@ -1,0 +1,113 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Speak To Me Of Love"
+style = "Jazz"
+composer = "Jean Lenoir"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "34c092b8-7bd0-500b-8409-1e60da6b54b7"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jean Lenoir, Bruce Sievier(Eng.) - Speak To Me Of Love.mxl.
+	- source revision: http://wikifonia.org/node/20677/revisions/27344/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2. |
+	d2.:7 |
+	g2. |
+	d4 g4 d4 | \myEndLine
+	g4 d4 e4:m |
+	a2.:m |
+	e2.:7 |
+	a2.:m | \myEndLine
+	e2.:7 |
+	a2.:m |
+	e4 a4:m e4 |
+	a4:m e4 a4:m | \myEndLine
+	s2. |
+	d2.:7 |
+	g2. |
+	d2.:7 | \myEndLine
+	g2. |
+	d4 g4 d4 |
+	g4 d4 e4:m |
+	a2.:m | \myEndLine
+	d2:7 g4 |
+	d2.:7 |
+	g2. |
+	s2. | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \major
+
+	b'2 b'4 |
+	a'2 a'4 |
+	g'2 g'4 |
+	a'4 g'4 a'4 |
+	b'4 a'4 g'4 |
+	e'2. ~ |
+	e'2 r4 |
+	c''2 c''4 |
+	b'2 b'4 |
+	a'2 a'4 |
+	b'4 a'4 b'4 |
+	c''4 b'4 a'4 |
+	e'2. |
+	fis'2. |
+	b'2 b'4 |
+	a'2 a'4 |
+	g'2 g'4 |
+	a'4 g'4 a'4 |
+	b'4 a'4 g'4 |
+	e'2. ~ |
+	e'4 fis'4 g'4 |
+	a'2. |
+	g'2. ~ |
+	g'2 r4 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,116 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "When I Dream Of Old Erin"
+style = "Jazz"
+composer = "Leo Friedman"
+poet = "Marvin Lee"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2b100fae-2e98-5474-b1d8-a8561cc1dc06"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Leo Friedman, Marvin Lee - When I Dream Of Old Erin.mxl.
+	- source revision: http://wikifonia.org/node/10806/revisions/14597/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	c4. c4.:aug |
+	d4.:m c4. |
+	s2. | \myEndLine
+	d4.:7 g4.:7 |
+	c4. c4.:aug |
+	d4.:m c4. |
+	s2. | \myEndLine
+	d4:7 g8:7 c4. |
+	f2. |
+	c2. |
+	a4.:m d4.:7 | \myEndLine
+	g8 a8:7 d8:7 g4.:7 |
+	c2. |
+	d4.:m c4. |
+	s2. | \myEndLine
+	d4:7 g8:7 c4. |
+	g4 d8:7 g4.:7 |
+	c4 c8:dim c4. |
+	g4 d8:7 g4.:7 | \myEndLine
+	c4 c8:dim c4. |
+	a4.:m e8 e4:7 |
+	f4. c4. |
+	s8 c8:dim g8:7 c8 e8. a16:m | \myEndLine
+	d4:7 g8:7 c4. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 80
+	\time 6/8
+	\key c \major
+
+	r2 r8 g'16 f'16 |
+	e'8 g'8 c''8 e''8 d''8 c''8 |
+	c''8 a'8 c''8 g'4 e'16 f'16 |
+	g'8 a'8 e'8 g'8 c''8 c''8 |
+	c''8 a'8 d''8 d''4 g'16 f'16 |
+	e'8 g'8 c''8 e''8 d''8 c''8 |
+	c''8 a'8 c''8 g'4 e'16 f'16 |
+	g'8 a'8 e'8 g'8 c''8 e''8 |
+	d''8 a'8 b'8 c''4 \fermata c''16 c''16 |
+	c''8 f'8 a'8 c''8 b'8 a'8 |
+	g'8 e'8 f'8 g'4 a'16 b'16 |
+	c''8 a'8 a'8 a'8 d''8 c''8 |
+	b'8 g'8 a'8 g'4 g'16 f'16 |
+	e'8 g'8 c''8 e''8 d''8 c''8 |
+	c''8 a'8 c''8 g'4 e'16 f'16 |
+	g'8 a'8 e'8 g'8 c''8 e''8 |
+	d''8 a'8 b'8 c''4 \fermata b'16 c''16 |
+	d''8 g'8 fis'8 f'8 e''8 \fermata d''8 |
+	c''8 e'8 a'8 g'4 b'16 c''16 |
+	d''8 g'8 fis'8 f'8 e''8 \fermata d''8 |
+	c''8 e'8 a'8 g'4 a'16 b'16 |
+	c''8 a'8 c''8 b'8 gis'8. gis'16 |
+	a'8 f'8 c''8 g'4 e'16 f'16 |
+	g'8 a'8 b'8 c''8 e''8. c''16 |
+	d''8 a'8 b'8 c''4. \fermata |
+	\endBar
+}
+{% endif %}

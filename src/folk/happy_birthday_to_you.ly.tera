@@ -1,0 +1,99 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Happy Birthday To You"
+style = "Folk"
+composer = "Mildred J. Hill, Patty Hill"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "0b3637e7-488f-5306-9ced-709034689465"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Mildred J. Hill, Patty Hill, Alexander Klaser - Happy Birthday.mxl.
+	- source revision: http://wikifonia.org/node/7210/revisions/9937/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	g2:maj7 a2:m7 |
+	b2:m7 bes2:13 |
+	a1:m7 | \myEndLine
+	d1:7 |
+	a1:m7 |
+	d1:7 |
+	g2:maj7 cis2:dim | \myEndLine
+	g1:maj7 |
+	d1:m7 |
+	g1:7 |
+	d1:maj7 | \myEndLine
+	f1:7 |
+	e2:m7 a2:7 |
+	a2:m7 d2:7 |
+	g2:maj7 ais2:maj7 | \myEndLine
+	dis2:maj7 gis2:maj7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 2 d'4 d'4 |
+	e'2 d'2 ~ |
+	d'2 g'2 |
+	fis'1 |
+	r2 d'4 d'4 |
+	e'2 d'2 ~ |
+	d'2 a'2 |
+	g'2 g'2 |
+	r2 d'4 d'4 |
+	d''2 b'2 |
+	b'2 d''4 d''4 |
+	d''2 c''2 |
+	r2 c''4 c''4 |
+	b'2 g'2 |
+	g'2 a'2 |
+	g'2 g'2 |
+	r2 r2 |
+	\endBar
+}
+{% endif %}

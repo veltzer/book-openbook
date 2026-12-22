@@ -1,0 +1,136 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Rose Of No Man's Land"
+style = "Jazz"
+composer = "James A. Brennan"
+poet = "Jack Caddigan"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "631062ac-0607-53f6-bcf0-65eae27315df"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/James A. Brennan, Jack Caddigan - The Rose Of No Man's Land (1916).mxl.
+	- source revision: http://wikifonia.org/node/19282/revisions/25475/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	e4:m b4:7 e4:m des4:7 |
+	d4 ges4 b2 |
+	e2:7 e8:m7.5- a4.:7 | \myEndLine
+	d1 |
+	\repeat volta 2 {
+	d2 b2 |
+	e1:7 |
+	a1:7 | \myEndLine
+	d4 ees4:dim a2:7 |
+	d2. ees4:dim |
+	a1:7 |
+	d4 b4:m e2:7 | \myEndLine
+	a4 a4:dim a4 b4:7 |
+	g4 b4:m e2:7 |
+	bes2:7 a2:7 |
+	e4:7 ges4:7 e2:7 | \myEndLine
+	a4 ges4:dim a2 |
+	d1 |
+	a1:7 |
+	e2:m a2:7 | \myEndLine
+	d4 ees4:dim e4:m d4 |
+	s1 |
+	a2 ges2:7 |
+	b2:m7 e2:7 | \myEndLine
+	a2. d4 |
+	s1 |
+	a1:7 |
+	s2. ges4:7 | \myEndLine
+	b2.:m b4:7 |
+	e4:m b4:7 e4:m des4:7 |
+	d4 ges4 b2 |
+	e2:7 e8:m7.5- a4.:7 | \myEndLine
+	d1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	r2 r4 g'8 fis'8 |
+	e'4 fis'4 g'4 cis''8 b'8 |
+	a'4 ais'4 b'4 cis''8 d''8 |
+	e''4 b'4 d''8 cis''4. |
+	d''2 d'''4 r4 |
+	\repeat volta 2 {
+	r8 a'8 b'8 cis''8 b'8 a'8 fis'4 |
+	b'2 e'2 |
+	g'4 a'8 b'8 fis'4 e'4 |
+	a'2 ~ a'8 r8 r4 |
+	r8 a'8 b'8 cis''8 b'8 a'8 fis'4 |
+	a'2 e'2 |
+	fis'4 b'8 d''8 cis''4 b'4 |
+	a'2 ~ a'8 r8 r4 |
+	e'4 fis'8 g'8 b'4 d''4 |
+	d''2 cis''2 |
+	b'4 cis''8 d''8 cis''4 e'4 |
+	a'2 ~ a'8 r8 fis'8 g'8 |
+	a'8 gis'8 a'2 b'4 |
+	a'8 gis'8 g'2 e'8 fis'8 |
+	g'8 a'8 b'2 cis''4 |
+	b'2 ~ b'4 fis'8 g'8 |
+	a'8 gis'8 a'2 a'8 b'8 |
+	cis''8 c''8 cis''2 c''8 cis''8 |
+	d''4 cis''8 d''8 cis''4 e'4 |
+	a'2 ~ a'8 r8 fis'8 g'8 |
+	a'8 gis'8 a'2 b'4 |
+	a'8 gis'8 g'2 e'8 fis'8 |
+	g'4 a'8 a'8 b'4 cis''4 |
+	d''2 ~ d''8 r8 g'8 fis'8 |
+	e'4 fis'4 g'4 cis''8 b'8 |
+	a'4 ais'4 b'4 \fermata cis''8 d''8 |
+	e''4 b'4 d''8 cis''4. |
+	d''2 ~ d''4 r4 |
+	}
+	\endBar
+}
+{% endif %}

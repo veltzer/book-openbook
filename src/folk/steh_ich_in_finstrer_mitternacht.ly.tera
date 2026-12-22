@@ -1,0 +1,92 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Steh Ich In Finstrer Mitternacht"
+style = "Folk"
+composer = "Traditional"
+poet = "Wilhelm Hauff"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "fec3b9f7-70cd-5696-81b7-977e95d40498"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/German University Song (Traditional), Wilhelm Hauff - Steh Ich In Finstrer Mitternacht.mxl.
+	- source revision: http://wikifonia.org/node/11147/revisions/15057/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	d2 a4:7 |
+	d2. |
+	fis2:m5+ a4:7 | \myEndLine
+	d2. |
+	g2. |
+	d2. |
+	e2:m7 a4:7 | \myEndLine
+	d2. |
+	g2. |
+	d2. |
+	e2:m7 a4:7 | \myEndLine
+	d2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key d \major
+
+	r4. a8 d'8 e'8 |
+	fis'4. g'8 e'8 fis'8 |
+	d'4. e'8 fis'8 g'8 |
+	a'4. b'8 g'8 a'8 |
+	fis'4. d'8 d'8 d'8 |
+	b'4. b'8 d''8 b'8 |
+	a'4 fis'8 a'8 a'8 a'8 |
+	g'4. e'8 a'8 g'8 |
+	fis'4. d'8 d'8 d'8 |
+	b'4. b'8 d''8 b'8 |
+	a'4 fis'8 a'8 a'8 a'8 |
+	g'4. e'8 a'8 g'8 |
+	fis'4. r8 r4 |
+	\endBar
+}
+{% endif %}

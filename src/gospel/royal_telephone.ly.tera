@@ -1,0 +1,150 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Royal Telephone"
+style = "Gospel"
+composer = "Frederick M. Lehman"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "90a3e142-0af7-561c-85da-556cdfafbb39"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Frederick M. Lehman - Royal Telephone.mxl.
+	- source revision: http://wikifonia.org/node/17109/revisions/22704/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 31: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	bes1 |
+	bes1:7 |
+	ees1 |
+	bes1 | \myEndLine
+	f1:7 |
+	s1 |
+	s1 |
+	bes1 | \myEndLine
+	s1 |
+	s1 |
+	bes1:7 |
+	ees1 | \myEndLine
+	s1 |
+	bes2. ees4:m6 |
+	bes2 f2:7 |
+	bes1 | \myEndLine
+	bes1 |
+	s1 |
+	bes2..:6 bes8:dim |
+	f1:7 | \myEndLine
+	s1 |
+	s1 |
+	s2. a4:7 |
+	bes1 | \myEndLine
+	s1 |
+	s1 |
+	s2 bes4:9 bes4:7 |
+	ees1 | \myEndLine
+	s2 f2:7 |
+	bes2. f4:7 |
+	} \alternative {
+	{
+	bes2 f2:7 |
+	bes1 | \myEndLineVoltaNotLast
+	}
+	{
+	bes2 f2:7 | \myEndLineVoltaLast
+	}
+	}
+	bes2 f2:7 | \myEndLine
+	bes1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+	f'4 f'4 d'4 f'4 |
+	bes'4 bes'4 r2 |
+	g'4 g'4 es'4 g'4 |
+	f'2. r4 |
+	es'4 es'4 c'4 es'4 |
+	a'4 a'4 r2 |
+	g'4 f'4 c'4 f'4 |
+	d'2 r2 |
+	f'4 f'4 d'4 f'4 |
+	bes'4 bes'4 r2 |
+	c''4 bes'4 a'4 bes'4 |
+	g'2 r2 |
+	bes'4 bes'4 a'4 g'4 |
+	f'4 d'4 bes4 c'4 |
+	d'4 f'4 d'4 c'4 |
+	bes2. r4 |
+	f'2. f'4 |
+	g'4 f'4 d'4 f'4 |
+	bes'4 bes'4 a'4. g'8 |
+	a'2. r4 |
+	c'2. d'4 |
+	es'4 c'4 a'4 g'4 |
+	g'4 f'4 f'4 e'4 |
+	f'1 |
+	f'2. f'4 |
+	g'4 f'4 d'4 f'4 |
+	bes'4 bes'4 c''4 bes'4 |
+	g'1 |
+	bes'4 bes'4 a'4 g'4 |
+	f'4 d'4 bes4 c'4 |
+	} \alternative {
+	{
+	d'4 es'4 d'4 c'4 |
+	bes1 |
+	}
+	{
+	d'2 es'2 |
+	}
+	}
+	d'2 c'2 |
+	bes1 |
+	\endBar
+}
+{% endif %}

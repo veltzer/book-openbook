@@ -1,0 +1,89 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Al Die Willen Te Kap'ren Varen"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d536da41-b0f0-55c5-9673-b77d0de947e6"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional - Al die willen te kap'ren varen.mxl.
+	- source revision: http://wikifonia.org/node/1651/revisions/2105/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e4.:m b4.:m |
+	e2.:m |
+	e4.:m b4.:m |
+	e2.:m | \myEndLine
+	g2. |
+	s2. |
+	e4.:m b4.:m |
+	s4. e4.:m | \myEndLine
+	g2. |
+	s2. |
+	e4.:m b4.:m |
+	e2.:m | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 80
+	\time 6/8
+	\key e \minor
+
+	e'4 g'8 fis'8 g'8 a'8 |
+	g'4 fis'8 e'4 b8 |
+	e'4 g'8 fis'8 g'8 a'8 |
+	g'4 fis'8 e'4 r8 |
+	g'4 a'8 b'4 a'8 |
+	g'4 a'8 b'4 r8 |
+	e'8 fis'8 g'8 fis'4 fis'8 |
+	fis'8 g'8 a'8 g'4 e'8 |
+	g'4 a'8 b'4 a'8 |
+	g'4 a'8 b'4 r8 |
+	e'8 fis'8 g'8 fis'8 g'8 a'8 |
+	g'4 fis'8 e'4. |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,178 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Melody In F"
+style = "Classical"
+composer = "Anton Rubinstein"
+piece = "Classical"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "ca2a53f9-b4e3-55d4-8083-ac9396f6fc94"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Anton Rubinstein - Melody In F.mxl.
+	- source revision: http://wikifonia.org/node/14554/revisions/22940/view.
+	- taken from the archive for the classical book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 15: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f2 |
+	c2:7 |
+	f2 |
+	d2:7 | \myEndLine
+	g4:m g4:m7.5- |
+	c2:7 |
+	f2 |
+	c2:7 | \myEndLine
+	f2 |
+	c2:7 |
+	f2 |
+	d2:7 | \myEndLine
+	g2:m |
+	c2:7 |
+	} \alternative {
+	{
+	f2 |
+	g4:7 c4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f2 | \myEndLineVoltaLast
+	}
+	}
+	s2 | \myEndLine
+	c4 c4:m |
+	g2:7 |
+	s2 |
+	c2 | \myEndLine
+	s4 c4:m |
+	g2:7 |
+	s2 |
+	c2 | \myEndLine
+	f2:m |
+	c2:7 |
+	f2:m |
+	c2:7 | \myEndLine
+	f2:m |
+	c4:7 f4:m |
+	c2:7 |
+	f2 | \myEndLine
+	c2:7 |
+	f2 |
+	d2:7 |
+	g2:m | \myEndLine
+	c2:7 |
+	f2 |
+	c2:7 |
+	f2 | \myEndLine
+	c2:7 |
+	f2 |
+	d2:7 |
+	g2:m | \myEndLine
+	c2:7 |
+	f4 bes4:m |
+	f2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key f \major
+
+	\repeat volta 2 {
+	c'4 ces'8 c'8 |
+	c'4 ces'8 c'8 |
+	f'4 e'8 f'8 |
+	c''2 |
+	bes'4 a'8 g'8 |
+	a'4 g'4 |
+	f'4 e'8 d'8 |
+	e'4 d'4 |
+	c'4 ces'8 c'8 |
+	c'4 ces'8 c'8 |
+	f'4 e'8 f'8 |
+	d''4 c''4 |
+	bes'4 fis'8 g'8 |
+	a'4. g'8 |
+	} \alternative {
+	{
+	f'2 |
+	d''4 g'4 |
+	}
+	{
+	f'2 ~ |
+	}
+	}
+	f'4 r4 |
+	e'4 b'8 a'8 |
+	g'4 d'8 e'8 |
+	f'8 g'8 a'8 b'8 |
+	c''4 c'4 |
+	e'8 g'8 b'8 a'8 |
+	g'4 d'8 e'8 |
+	f'8 g'8 a'8 b'8 |
+	c''4 c'4 |
+	c''4 es''8 des''8 |
+	c''4 c''8 c''8 |
+	c''4 es''8 des''8 |
+	c''4. c'8 |
+	c'4 es'8 des'8 |
+	c'4 es'8 des'8 |
+	c'2 _\fermata |
+	c'4 b8 c'8 |
+	c'4 b8 c'8 |
+	f'4 e'8 f'8 |
+	c''2 |
+	bes'4 a'8 g'8 |
+	a'4 g'4 |
+	f'4 e'8 d'8 |
+	e'4 d'4 |
+	c'4 b8 c'8 |
+	c'4 b8 c'8 |
+	f'4 e'8 f'8 |
+	d''4 c''4 |
+	bes'4 fis'8 g'8 |
+	a'4. g'8 |
+	f'2 ~ |
+	f'4 r4 |
+	\endBar
+}
+{% endif %}

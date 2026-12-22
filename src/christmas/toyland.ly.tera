@@ -1,0 +1,125 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Toyland"
+style = "Christmas"
+composer = "Victor Herbert"
+poet = "Glen MacDonough"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "362dcbfa-b5de-5021-906f-5a71651a9e5d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Victor Herbert, Glen MacDonough - Toyland.mxl.
+	- source revision: http://wikifonia.org/node/13848/revisions/18565/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 11: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f2.:6 |
+	f2.:maj7 |
+	a2.:m7 |
+	d2.:7 | \myEndLine
+	g2.:m7 |
+	c2.:7 |
+	f2.:dim7 |
+	f2.:maj7 | \myEndLine
+	bes2.:maj7 |
+	bes2.:m6 |
+	} \alternative {
+	{
+	a2.:m7 |
+	d2.:7 | \myEndLine
+	g2.:7sus4 |
+	g2.:7 |
+	g2.:m7 |
+	c2.:7 | \myEndLineVoltaNotLast
+	}
+	{
+	a2.:m7 | \myEndLineVoltaLast
+	}
+	}
+	d2.:7 | \myEndLine
+	g2.:m7 |
+	des2:9.11+ c4:7.9- |
+	f2.:6 |
+	s2. | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key f \major
+
+	\repeat volta 2 {
+	d''2. |
+	a'2. |
+	c''2. |
+	a'2. |
+	bes'4 c''4 bes'4 |
+	a'2 g'4 |
+	d'2. |
+	c'2. |
+	f'2 e'4 |
+	f'2 g'4 |
+	} \alternative {
+	{
+	a'4 c''2 ~ |
+	c''4 b'4 c''4 |
+	d''2 e''4 |
+	d''2 g'4 |
+	g'2. ~ |
+	g'2. |
+	}
+	{
+	a'4 c''2 |
+	}
+	}
+	d''2 d'4 |
+	d'4 c''4 bes'4 |
+	g'2 a'4 |
+	f'2. ~ |
+	f'4 r2 |
+	\endBar
+}
+{% endif %}

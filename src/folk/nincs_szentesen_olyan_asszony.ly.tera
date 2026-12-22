@@ -1,0 +1,91 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Nincs Szentesen Olyan Asszony"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a194128d-4b2e-5ab7-8d5c-76a9916a3e32"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported the melody from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Hungarian folk song - Nincs Szentesen olyan asszony.mxl.
+	- source revision: http://wikifonia.org/node/2813/revisions/3545/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key c \major
+
+	a'8 d''8 d''8 d''8 |
+	d''8 e''8 f''8 d''8 |
+	e''8 c''8 c''8 c''8 |
+	c''8 d''8 e''8 d''8 |
+	c''8 b'8 a'4 |
+	a'8 d''8 a'4 |
+	d''8 g'8 g'8 g'8 |
+	g'8 a'8 b'8 g'8 |
+	a'8 f'8 f'8 f'8 |
+	f'8 g'8 a'8 g'8 |
+	f'8 e'8 d'4 |
+	d'8 e'8 d'4 |
+	\endBar
+}
+{% endif %}

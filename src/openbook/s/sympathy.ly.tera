@@ -1,0 +1,165 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Sympathy"
+style = "Jazz"
+composer = "Rudolf Friml"
+poet = "Otto Harbach"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e7102208-d5da-5590-ae14-219e486933d2"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Rudolf  Friml, Otto Harbach, Gus Kahn - Sympathy Waltz.mxl.
+	- source revision: http://wikifonia.org/node/22349/revisions/29447/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 39: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes2.:7 |
+	e2.:7 |
+	aes4 des4 aes4 |
+	f2:aug7 f4:7 | \myEndLine
+	bes2.:7 |
+	ees2.:7 |
+	aes2 f4:m |
+	f4:m9 f4:m e4:7 | \myEndLine
+	\repeat volta 2 {
+	aes2. |
+	f2.:m7/ees |
+	bes2.:m7 |
+	ees2.:7 | \myEndLine
+	bes2.:m7 |
+	ees2.:7 |
+	aes2. |
+	s2. | \myEndLine
+	s2. |
+	e2.:7/b |
+	bes2.:m |
+	s2. | \myEndLine
+	ees4:7 bes4:m7 ges4:dim |
+	ees2.:7 |
+	bes4:m7 ees2:7 |
+	aes2 d4:dim | \myEndLine
+	aes2. |
+	f2.:m7/ees |
+	bes2.:m7 |
+	ees2.:7 | \myEndLine
+	bes2.:m7 |
+	ees2.:7 |
+	e2.:dim |
+	f2.:m | \myEndLine
+	bes2.:7/f |
+	e2.:7 |
+	aes4 des4 aes4 |
+	f2:aug7 f4:7 | \myEndLine
+	bes2.:7 |
+	ees2.:7 |
+	} \alternative {
+	{
+	aes2 f4:m |
+	f4:m9 f4:m e4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	aes2. | \myEndLineVoltaLast
+	}
+	}
+	s2. | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key as \major
+
+	bes'2. |
+	b'2. |
+	c''4 f''4 es''4 |
+	des''2 c''4 |
+	f'2. |
+	g'2. |
+	as'4 es'4 f'4 |
+	g'4 f'4 e'4 |
+	\repeat volta 2 {
+	es'2. |
+	f'2. |
+	f'4 as'4 r8. f'16 |
+	g'2. |
+	f'4 as'4 r8. f'16 |
+	g'2 c''4 |
+	bes'2 as'4 |
+	es'2. |
+	es''2. |
+	d''2. |
+	des''4 c''4. bes'8 |
+	f'2. |
+	es''4 des''4. a'8 |
+	c''2 bes'4 |
+	des''4 c''4 g'4 |
+	bes'4 as'4 f'4 |
+	es'2. |
+	f'2. |
+	f'4 as'4 r8. f'16 |
+	g'2. |
+	f'4 as'4 r8. f'16 |
+	g'2 c''4 |
+	bes'2. |
+	as'2. |
+	bes'2. |
+	b'2. |
+	c''4 f''4 es''4 |
+	des''2 c''4 |
+	f'2. |
+	g'2. |
+	} \alternative {
+	{
+	as'4 es'4 f'4 |
+	g'4 f'4 e'4 |
+	}
+	{
+	as'4 c''4 es''4 |
+	}
+	}
+	as''4 r4 r4 |
+	\endBar
+}
+{% endif %}

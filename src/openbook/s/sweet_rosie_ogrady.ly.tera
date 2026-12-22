@@ -1,0 +1,167 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Sweet Rosie O'Grady"
+style = "Jazz"
+composer = "Maude Nugent"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "55f349f8-e3f8-5b73-8710-f0a94d5f4cf4"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Maud Nugent - Sweet Rosie O'Grady.mxl.
+	- source revision: http://wikifonia.org/node/10646/revisions/14381/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 10.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 40: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2:7 f2:7 |
+	bes2 f2:7 |
+	bes4 bes4:dim7 bes4 b4:dim7 |
+	f2 fis2:dim7 | \myEndLine
+	c2:7 f2:7 |
+	s2 f2:7 |
+	bes4 bes4:dim7 bes4 b4:dim7 |
+	f2 c2:7 | \myEndLine
+	c2:7 f2:7 |
+	\repeat volta 2 {
+	bes2. |
+	f2.:7 |
+	bes2. | \myEndLine
+	f2.:7 |
+	bes2. |
+	f2.:7 |
+	bes2. | \myEndLine
+	s2. |
+	g2.:m |
+	s4 d4:7 g4:m |
+	c2.:7 | \myEndLine
+	s2. |
+	s2. |
+	c4 bes4 c4:7 |
+	f2.:7 | \myEndLine
+	s2. |
+	bes2. |
+	f2.:7 |
+	bes2. | \myEndLine
+	f2.:7 |
+	bes2. |
+	e2./b |
+	d2.:7 | \myEndLine
+	s2. |
+	ees2. |
+	c2:7 g4:dim |
+	bes2. | \myEndLine
+	s2. |
+	c4:7 b4:7 c4:7 |
+	c4:m f2:7 |
+	} \alternative {
+	{
+	bes2. | \myEndLine
+	f2.:7 | \myEndLineVoltaNotLast
+	}
+	{
+	bes2. | \myEndLineVoltaLast
+	}
+	}
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	r2 r4. d''8 |
+	d''8 f'8 bes'8 d''8 c''8 f'8 a'8 c''8 |
+	bes'8 bes'8 a'8 g'8 f'4 r8 d''8 |
+	d''8 c''8 c''8 d''8 d''8 c''8 c''8 d''8 |
+	d''8 c''8 c''8 g'8 a'4. d''8 |
+	d''8 f'8 bes'8 d''8 c''8 f'8 a'8 c''8 |
+	bes'8 bes'8 a'8 g'8 f'4 r8 d''8 |
+	d''8 c''8 c''8 d''8 d''8 c''8 g'8. bes'16 |
+	d''8 c''8 b'8 c''8 es''2 |
+	\repeat volta 2 {
+	\time 3/4 d''2. |
+	c''4 d''4 c''4 |
+	bes'2. |
+	f'2. |
+	bes'2. |
+	c''4 bes'4 a'4 |
+	bes'2. ~ |
+	bes'4 r4 r4 |
+	bes'2. |
+	bes'4 c''4 d''4 |
+	d''2. |
+	g'2. |
+	d''2. |
+	c''4 bes'4 g'4 |
+	c''2. ~ |
+	c''4 r4 r4 |
+	d''2. |
+	c''4 d''4 c''4 |
+	bes'2. |
+	f'2. |
+	bes'2. |
+	c''4 bes'4 c''4 |
+	d''2. ~ |
+	d''4 r4 r4 |
+	bes'4 a'4 bes'4 |
+	c''4 bes'4 g'4 |
+	f'2. |
+	d''2 bes'4 |
+	c''4 b'4 c''4 |
+	g'4 a'4 f'4 |
+	} \alternative {
+	{
+	bes'2 r4 |
+	R2. |
+	}
+	{
+	bes'2. ~ |
+	}
+	}
+	bes'4 r2 |
+	\endBar
+}
+{% endif %}

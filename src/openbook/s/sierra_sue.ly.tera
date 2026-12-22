@@ -1,0 +1,172 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Sierra Sue"
+style = "Jazz"
+composer = "Joseph B. Carey"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d5ae2f84-7558-5f05-8157-a8054f2e9089"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Joseph B Carey - Sierra Sue.mxl.
+	- source revision: http://wikifonia.org/node/6445/revisions/8931/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 16; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	s1 |
+	a1:m7 |
+	d1:7 | \myEndLine
+	s1 |
+	s1 |
+	g1 |
+	s1 | \myEndLine
+	e1:7 |
+	s1 |
+	a1:7 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	d1:7 |
+	a2:m7 d2:7 | \myEndLine
+	s1 |
+	\repeat volta 2 {
+	g1:7 |
+	s2 g2 |
+	g1:7 | \myEndLine
+	s2. g4 |
+	s1 |
+	s2 b2:7 |
+	c1 | \myEndLine
+	a2.:m e4:7 |
+	a1:m |
+	s2 e2:7 |
+	a1:m | \myEndLine
+	s4 a2.:7 |
+	s1 |
+	s1 |
+	d1:7 | \myEndLine
+	d1:7 |
+	g1 |
+	s2 g2 |
+	s1 | \myEndLine
+	s1 |
+	g1:7 |
+	s2 e2:7 |
+	a1:m | \myEndLine
+	s1 |
+	a1:7 |
+	s1 |
+	g1 | \myEndLine
+	e1:7 |
+	a1:7 |
+	s2 d2:7 |
+	g1 | \myEndLine
+	d1:7 |
+	}
+	g1 |
+	c2. g4 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	g'2 fis'4 e'4 |
+	g'2 fis'4 e'4 |
+	g'1 |
+	fis'1 |
+	fis'2 e'4 d'4 |
+	fis'2 e'4 d'4 |
+	b'1 ~ |
+	b'2. r4 |
+	b'2 ais'4 b'4 |
+	c''2 b'2 |
+	b'1 |
+	a'1 |
+	cis''2 b'4 a'4 |
+	g'2 dis'4 e'4 |
+	a'1 ~ |
+	a'4 r4 r2 |
+	r4 b'4 b'4 ais'4 |
+	\repeat volta 2 {
+	b'1 ~ |
+	b'4 g'4 fis'4 e'4 |
+	g'2 d'2 ~ |
+	d'4 b'4 b'4 ais'4 |
+	b'1 ~ |
+	b'4 g'4 fis'4 dis'4 |
+	e'1 ~ |
+	e'4 c''4 c''4 b'4 |
+	c''1 ~ |
+	c''4 c''4 b'4 gis'4 |
+	b'2 a'2 ~ |
+	a'4 e'4 fis'4 g'4 |
+	a'1 ~ |
+	a'4 g'4 g'4 e'4 |
+	a'1 ~ |
+	a'4 b'4 b'4 ais'4 |
+	b'1 ~ |
+	b'4 g'4 fis'4 e'4 |
+	g'2 d'2 ~ |
+	d'4 b'4 ais'4 b'4 |
+	d''1 ~ |
+	d''4 d''4 c''4 b'4 |
+	e'1 ~ |
+	e'4 e'4 fis'4 g'4 |
+	a'1 ~ |
+	a'4 g'4 fis'4 g'4 |
+	d''2 b'2 ~ |
+	b'4 b'4 c''4 b'4 |
+	e''1 ~ |
+	e''4 a'4 a'4 b'4 |
+	g'2. r4 |
+	r4 b'4 b'4 ais'4 |
+	}
+	g'1 ~ |
+	g'2. r4 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,124 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Love Sends A Little Gift Of Roses"
+style = "Jazz"
+composer = "John Openshaw"
+poet = "Leslie Cooke"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "8f16dd74-d1b2-57dd-91a2-a3b3a4743757"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Openshaw, Leslie Cooke - Love Sends A Little Gift Of Roses.mxl.
+	- source revision: http://wikifonia.org/node/22621/revisions/29774/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees1 |
+	f1:m7.5- |
+	\repeat volta 2 {
+	ees1 |
+	ges2:dim bes2:7 | \myEndLine
+	ees2 c2:m |
+	f2:7 bes2:7 |
+	ees1 |
+	ges2:dim bes2:7 | \myEndLine
+	e2:dim bes2 |
+	c4:m7 f4:7 bes4.:7 bes8:aug7 |
+	ees1 |
+	b2:7 bes2:7 | \myEndLine
+	f2:m7 aes2:6 |
+	bes1:7 |
+	ees2 g2:7 |
+	aes2 aes2:m | \myEndLine
+	bes1:7 |
+	ees1 |
+	ees1 |
+	b2:7 bes2:7 | \myEndLine
+	f2:m7 aes2:6 |
+	bes1:7 |
+	ees2 g2:7 |
+	f1:7 | \myEndLine
+	bes1:7 |
+	s1 |
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key es \major
+
+	g'4 f'8 es'8 d'8 es'8 g'8 bes'8 |
+	es''4 f''8 es''8 g''4. r8 |
+	\repeat volta 2 {
+	g'4 g'8 g'8 bes'4. bes'8 |
+	a'8 es''8 d''8 c''8 bes'4 bes'4 |
+	g'4 g'8. g'16 g'4. g'8 |
+	g'8 g'8 f'8 es'8 f'2 |
+	g'4 g'8 g'8 bes'4. bes'8 |
+	a'8 es''8 d''8 c''8 c''4 bes'4 |
+	bes'4 a'8 g'8 f'8 g'8 a'8 bes'8 |
+	es''4 d''4 bes'8 as'8 f'8 fis'8 |
+	g'4 f'8 es'8 d'8 es'8 g'8 bes'8 |
+	b'2 c''2 |
+	as'4 g'8 f'8 e'8 f'8 as'8 c''8 |
+	des''2 d''2 |
+	f''4 es''8 d''8 d''8 es''8 f''8 es''8 |
+	es''2 b'2 |
+	c''4. d'8 d'2 |
+	c''4. g'8 g'2 |
+	g'4 f'8 es'8 d'8 es'8 g'8 bes'8 |
+	b'2 c''2 |
+	as'4 g'8 f'8 e'8 f'8 as'8 c''8 |
+	des''2 d''2 |
+	f''4 es''8 d''8 d''8 es''8 f''8 es''8 |
+	es''2 a'2 |
+	c''4. d'8 d'2 |
+	c''4. bes'8 bes'2 ~ |
+	bes'2. r4 |
+	}
+	\endBar
+}
+{% endif %}

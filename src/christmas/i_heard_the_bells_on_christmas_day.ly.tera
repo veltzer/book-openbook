@@ -1,0 +1,84 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Heard The Bells On Christmas Day"
+style = "Christmas"
+composer = "John Baptiste Calkin"
+poet = "Henry Wadsworth Longfellow"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "785e2b15-5056-55d6-b037-f6f5d16be259"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Baptiste Calkin, Henry Wadsworth Longfellow - I Heard The Bells On Christmas Day.mxl.
+	- source revision: http://wikifonia.org/node/13690/revisions/18355/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	c1 |
+	g2.:7 b4:7 |
+	e1:m | \myEndLine
+	g1:7 |
+	c2. f4 |
+	c2:aug a4:m g4:7 |
+	c4 g4:7 c4 f4 | \myEndLine
+	g2:7 c2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4 c'4 |
+	e'4. dis'8 e'4 e'4 |
+	f'4. e'8 f'4 fis'4 |
+	g'4 c''4 b'4 a'4 |
+	a'4. g'8 g'4 g'4 |
+	g'4. f'8 e'4 f'4 |
+	e'4. d'8 c'4 d'4 |
+	e'4 f'4 g'4 a'4 |
+	b4. d'8 c'2 |
+	\endBar
+}
+{% endif %}

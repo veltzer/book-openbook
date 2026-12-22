@@ -1,0 +1,98 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Abie My Boy"
+style = "Jazz"
+composer = "L. Silberman, A. Grock"
+poet = "Herbert Rule, Tom McGhee"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "17aa967a-8c85-5bdb-ba0f-9d915c10b967"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/L. Silberman, A. Grock., Herbert Rule, Tom McGhee - Abie My Boy.mxl.
+	- source revision: http://wikifonia.org/node/7179/revisions/9903/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	d1 |
+	g2. c4 |
+	s1 | \myEndLine
+	s4 f2. |
+	c1 |
+	s4 d2. |
+	s2 g2 | \myEndLine
+	c1 |
+	s1 |
+	s1 |
+	g1 | \myEndLine
+	c1 |
+	d1 |
+	g2. c4 |
+	s1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	e''4 g'4 e''4 g'4 |
+	fis'4 a'4 e''4 d''4 |
+	e''8 d''8 e''4 f''8 e''8 d''4 |
+	c''1 |
+	c''4 f''8 f''8 e''8 f''8 e''8 d''8 |
+	e''4 e''4 es''4 e''4 |
+	c''4 d''8 d''8 des''4 d''4 |
+	c''4 a'4 b'8 c''8 cis''8 d''8 |
+	e''4 es''4 e''4 d''8 c''8 |
+	e''4 es''4 e''4 d''8 c''8 |
+	e''4 g'4 e''4 g'4 |
+	e''8 d''8 e''8 f''8 e''4 d''4 |
+	e''4 g'4 e''4 g'4 |
+	fis'4 a'4 e''4 d''4 |
+	e''8 d''8 e''4 f''8 e''8 d''4 |
+	c''1 |
+	\endBar
+}
+{% endif %}

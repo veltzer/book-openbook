@@ -1,0 +1,96 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Highway To Limerick"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "5bfd73b9-8ff4-5919-9e76-e2f04b4010bc"
+location = "Wikifonia"
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Anonymous - The Highway To Limerick.mxl.
+	- source revision: http://wikifonia.org/node/568/revisions/748/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- the archive file carries no rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; the archive file carries no notice.
+	- locate the tune in a printed edition.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a1:m |
+	g1 |
+	a1:m |
+	e2:m a2:m | \myEndLine
+	}
+	\repeat volta 2 {
+	a1:m |
+	g2 e2:m |
+	a1:m |
+	e2 a2:m | \myEndLine
+	a1:m |
+	g1 |
+	a2:m g2 |
+	e2:m a2:m | \myEndLine
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 2 = 80
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+	e'8 a'8 a'8 b'8 c''8 b'8 a'8 c''8 |
+	b'8 a'8 g'8 b'8 d''8 b'8 g'8 a'8 |
+	e'8 a'8 a'8 b'8 c''8 b'8 c''8 d''8 |
+	\once \omit TupletBracket \times 2/3 { e''8 fis''8 g''8 } d''8 b'8 b'8 a'8 a'4 |
+	}
+	\repeat volta 2 {
+	e''8 a''8 a''8 g''8 a''8 fis''8 g''8 e''8 |
+	d''8 b'8 g'8 b'8 a'8 g'8 e'4 |
+	e''8 a''8 a''8 g''8 e''8 fis''8 gis''8 a''8 |
+	b''8 a''8 gis''8 b''8 a''4 a''8 b''8 |
+	\once \omit TupletBracket \times 2/3 { c'''8 b''8 a''8 } b''8 g''8 e''8 fis''8 g''8 e''8 |
+	d''8 b'8 g''8 d''8 b'8 g'8 g'4 |
+	e'8 a'8 a'8 b'8 c''8 b'8 c''8 d''8 |
+	\once \omit TupletBracket \times 2/3 { e''8 fis''8 g''8 } d''8 b'8 b'8 a'8 a'4 |
+	}
+	\endBar
+}
+{% endif %}

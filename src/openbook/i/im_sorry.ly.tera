@@ -1,0 +1,130 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I'm Sorry"
+style = "Jazz"
+composer = "Albert Von Tilzer"
+poet = "Jack Norworth"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "4212096f-9837-5b08-9e38-cf91bd509789"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Albert Von Tilzer, Jack Norworth - I'm Sorry.mxl.
+	- source revision: http://wikifonia.org/node/18538/revisions/24538/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2 e2 |
+	a1:7 |
+	d1:7 |
+	g1 | \myEndLine
+	b2:m5+ bes2:m5+ |
+	d1:7 |
+	s4 d2.:aug7 |
+	g1 | \myEndLine
+	g2 e2 |
+	a1:7 |
+	d1:7 |
+	b1 | \myEndLine
+	f2:dim e2:7 |
+	a2 a2:7 |
+	e2:m a2:7 |
+	d1:7 | \myEndLine
+	e2:m/g g2:dim |
+	d1:7 |
+	g2 g2:7 |
+	c2 e2:7 | \myEndLine
+	a1:m |
+	a1:7 |
+	a1:7 |
+	d1:7 | \myEndLine
+	e2:m/g g2:dim |
+	d1:7 |
+	g2 g2:7 |
+	f2:m6 a2:m | \myEndLine
+	c2/e c4:6 cis4:dim |
+	g2/d e2:7 |
+	a2:7 d2:7 |
+	g1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	b'8. ais'16 b'8. ais'16 b'8. ais'16 b'16 c''8. |
+	a'8. gis'16 a'8. gis'16 a'8. gis'16 a'16 b'8. |
+	a'8. gis'16 a'8. gis'16 a'8. gis'16 a'16 b'8. |
+	d'2 ~ d'4 e'8. fis'16 |
+	a'4 g'4 fis'4 g'4 |
+	fis'4 g'4 a'4 d'4 |
+	a'2 ais'2 |
+	b'2 ~ b'4 r4 |
+	b'8. ais'16 b'8. ais'16 b'8. ais'16 b'16 c''8. |
+	a'8. gis'16 a'8. gis'16 a'8. gis'16 a'16 b'8. |
+	a'8. gis'16 a'8. gis'16 a'8. gis'16 a'8. ais'16 |
+	b'2 ~ b'4 ais'8. b'16 |
+	d''4 b'4 d''4 b'4 |
+	a'8. gis'16 a'8. b'16 a'8. g'16 e'8. fis'16 |
+	g'4 e'4 a'4 b'4 |
+	a'2. d'4 |
+	e'2 g'2 |
+	a'2 d''2 |
+	e''8. d''16 e''8. d''16 b'8. g'16 a'8. b'16 |
+	e'2. r4 |
+	a'4. g'8 e'4 r4 |
+	a'4. g'8 e'4 fis'8. g'16 |
+	b'4 e'4 b'4 bes'4 |
+	a'1 |
+	e'2 g'2 |
+	a'2 d''2 |
+	e''8. d''16 e''8. d''16 b'8. g'16 a'8. b'16 |
+	d''2 c''2 |
+	g'2 a'4 ais'4 |
+	b'8. a'16 b'8. c''16 d''4 \fermata b'8. a'16 |
+	g'8. e'16 g'8. e'16 g'8. fis'16 e'8. fis'16 |
+	g'2 ~ g'4 r4 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,103 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Ode To Joy"
+style = "Classical"
+composer = "Ludwig van Beethoven"
+piece = "Classical"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d0ade39b-b991-509b-8ec1-a21a0f54e256"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported the melody from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/L. van Beethoven - Himno a la Alegria.mxl.
+	- source revision: http://wikifonia.org/node/22779/revisions/29948/view.
+	- taken from the archive for the classical book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	fis'4 fis'4 g'4 a'4 |
+	a'4 g'4 fis'4 e'4 |
+	d'4 d'4 e'4 fis'4 |
+	fis'4. e'8 e'2 |
+	fis'4 fis'4 g'4 a'4 |
+	a'4 g'4 fis'4 e'4 |
+	d'4 d'4 e'4 fis'4 |
+	e'4. d'8 d'2 |
+	\repeat volta 2 {
+	e'4 e'4 fis'4 d'4 |
+	e'4 fis'8 g'8 fis'4 d'4 |
+	e'4 fis'8 g'8 fis'4 e'4 |
+	d'4 e'4 a4 fis'4 ~ |
+	fis'4 fis'4 g'4 a'4 |
+	a'4 g'4 fis'4 g'8 e'8 |
+	d'4 d'4 e'4 fis'4 |
+	e'4. d'8 d'2 |
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,106 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "My Old Dutch"
+style = "Jazz"
+composer = "Charles Ingle"
+poet = "Albert Chevalier"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3e90d9e1-b971-55f5-a85d-75ad8c597896"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Charles Ingle, Albert Chevalier - My Old Dutch.mxl.
+	- source revision: http://wikifonia.org/node/21583/revisions/28526/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d4 fis4:m d2 |
+	d4 a4:7 d2 |
+	s4 a4:7 d2 |
+	b4:m e4:7 a2:7 | \myEndLine
+	d2 a2:7 |
+	d4 e4.:m e8:7 a4 |
+	fis2:7 b2:m |
+	a4 e4:7 a2:7 | \myEndLine
+	d1 |
+	e4:m7 a4:7 d2 |
+	b2:m7 e2:7 |
+	a1 | \myEndLine
+	b2:m cis2:m |
+	fis4:m fis4 b4:m b4 |
+	e2:m a2:7 |
+	d4 a2.:7 | \myEndLine
+	b2:m cis2:m |
+	fis4:m fis4 b4:m b4 |
+	e2:m a2:7 |
+	d1 | \myEndLine
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	a'4 fis'8 e'8 d'4. fis'8 |
+	a'8 a'8 fis'8 e'8 e'8 d'8 fis'8 g'8 |
+	a'4 a'8 a'8 a'4 r8 b'16 cis''16 |
+	d''8 gis'8 cis''8 b'8 cis''8 a'4 a'8 |
+	d'8 e'8 fis'8 g'8 fis'8 e'8 a'8. a'16 |
+	a'8 fis'8 e'8 d'8 e'8 fis'8 e'8 r16 e'16 |
+	fis'8 g'8 fis'8 r16 e'16 d'8 cis'8 d'8 r16 e'16 |
+	cis'4 b4 e'4. \fermata a'8 |
+	d'4. e'8 fis'8 g'8 a'8 fis'8 |
+	e'4 fis'4 d'4 fis'8 g'8 |
+	a'4 b'8 cis''8 d''4 b'4 |
+	cis''2. a'4 |
+	d''4. d''8 cis''8 gis'8 a'8 b'8 |
+	a'4 bes'4 b'4 fis'8 fis'8 |
+	g'4 a'8 b'8 fis'4 e'4 |
+	a'2. a'4 |
+	d''4. d''8 cis''8 gis'8 a'8 b'8 |
+	a'4 bes'4 b'4 fis'8 fis'8 |
+	g'4 a'8 b'8 fis'4 e'4 |
+	d'1 |
+	\endBar
+}
+{% endif %}

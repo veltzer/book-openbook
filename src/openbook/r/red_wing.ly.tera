@@ -1,0 +1,100 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Red Wing"
+style = "Jazz"
+composer = "Kerry Mills"
+poet = "Thurland Chattaway"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "166e979a-da0c-502f-b058-6d89a9b4c19a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Kerry Mills, Thurland Chattaway - Red Wing.mxl.
+	- source revision: http://wikifonia.org/node/19371/revisions/25584/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	g1 |
+	c2 g2 |
+	a4:m d4:7 g4 e4:m | \myEndLine
+	a2:7 d2:7 |
+	g1 |
+	c2 g2 |
+	a4:m d4:7 g4 e4:m | \myEndLine
+	a4:7 d4:7 g2 |
+	c1 |
+	g1 |
+	d1:7 | \myEndLine
+	g1 |
+	c1 |
+	g1 |
+	d1:7 | \myEndLine
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r2. r8 d'8 |
+	g'8 d'16 g'16 g'8 b'8 d''4 ~ d''8 g'8 |
+	c''8 e''16 g''16 fis''8 e''8 d''4. b'8 |
+	c''8 c''16 b'16 a'8 c''8 b'8 b'16 a'16 g'8 b'8 |
+	a'8 e'8 fis'8 g'8 a'16 b'16 a'16 fis'16 e'8 d'8 |
+	g'8 g'16 fis'16 g'8 b'8 d''4 ~ d''8 g'8 |
+	c''8 c''16 e''16 fis''8 e''8 d''4. b'8 |
+	c''8 c''16 b'16 a'8 c''8 b'8 b'16 a'16 g'8 b'8 |
+	a'8 e'8 fis'16 e'16 d'8 g'4 g''8 fis''8 |
+	e''4 e''8. e''16 e''8 g''8 fis''8 e''8 |
+	d''4 b'4 ~ b'8 d''8 e''8 d''8 |
+	d''4 a'4 ~ a'8 d''8 e''8 d''8 |
+	d''4 b'4 ~ b'4 g''8 fis''8 |
+	e''4 e''8. e''16 e''8 g''8 fis''8 e''8 |
+	d''4 b'4 ~ b'8 d''8 e''8 d''8 |
+	d''4 a'4 ~ a'8 c''8 b'8 a'8 |
+	g'2 ~ g'4. r8 |
+	\endBar
+}
+{% endif %}

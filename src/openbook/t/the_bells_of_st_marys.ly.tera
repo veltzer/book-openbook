@@ -1,0 +1,132 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Bells Of St. Mary's"
+style = "Jazz"
+composer = "A. Emmett Adams"
+poet = "Douglas Furber"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "8d25863e-9076-5344-8ef5-32b21ce4779f"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Emmett Adams, Douglas Furber - The Bells Of St Mary's.mxl.
+	- source revision: http://wikifonia.org/node/3751/revisions/4899/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- chosen as a public-domain tune (traditional, or published by 1930); verify that too.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	f1 |
+	s1 |
+	bes1 | \myEndLine
+	s1 |
+	f1 |
+	c1:7 |
+	g1:7 | \myEndLine
+	c1 |
+	f1 |
+	s1 |
+	bes1 | \myEndLine
+	s1 |
+	f1 |
+	s1 |
+	g2:m c2:7 | \myEndLine
+	f2 c2:7 |
+	f1 |
+	s1 |
+	bes1 | \myEndLine
+	s1 |
+	f1 |
+	c1:7 |
+	g1:7 | \myEndLine
+	c1:7 |
+	f1 |
+	s1 |
+	bes1 | \myEndLine
+	s1 |
+	f1 |
+	s1 |
+	g2:m c2:7 | \myEndLine
+	f1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4 c'4 |
+	f'4 f'2 g'4 |
+	a'4 a'2 c''4 |
+	d''4 d''2 e''4 |
+	f''4 f''2 d''4 |
+	c''4 c''2 a'4 |
+	bes'4 bes'2 c''4 |
+	a'4 a'2 f'4 |
+	g'2. c'4 |
+	f'4 f'2 g'4 |
+	a'4 a'2 c''4 |
+	d''4 d''2 e''4 |
+	f''4 f''2 c''4 |
+	f''4 e''4 d''4 c''4 |
+	f''4 e''4 d''4 c''4 |
+	f''2 e''2 |
+	f''2 r4 c'4 |
+	f'4 f'2 g'4 |
+	a'4 a'2 c''4 |
+	d''4 d''2 e''4 |
+	f''4 f''2 d''4 |
+	c''4 c''2 a'4 |
+	bes'4 bes'2 c''4 |
+	a'4 a'2 f'4 |
+	g'2. c'4 |
+	f'4 f'2 g'4 |
+	a'4 a'2 c''4 |
+	d''4 d''2 e''4 |
+	f''4 f''2 c''4 |
+	f''4 e''4 d''4 c''4 |
+	f''4 e''4 d''4 c''4 |
+	f''2 g''2 |
+	f''2 r2 |
+	\endBar
+}
+{% endif %}
