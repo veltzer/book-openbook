@@ -1,0 +1,142 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Think Of You"
+style = "Jazz"
+composer = "Don Marcotte"
+poet = "Jack Elliott"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2c31a3be-a869-5ea8-9d8b-864918115d43"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Don Marcotte, Jack Elliott - I Think Of You.mxl.
+	- source revision: http://wikifonia.org/node/5090/revisions/6908/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 5, 10, 15, 19, 33; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	e4:7 e2:7.9- e4:7 |
+	c2. fis4:dim |
+	c4:6 ges4:dim f4:m7.5- bes4:7 | \myEndLine
+	c2 f2:maj9 |
+	c2 cis2:dim |
+	d1:m7 |
+	s8 g2..:7 | \myEndLine
+	c1 |
+	d2:m7 g4:7 g4:aug |
+	c1 |
+	e4:7 e2:7.9- e4:7 | \myEndLine
+	c2. fis4:dim |
+	c4:6 ges4:dim f4:m7.5- bes4:7 |
+	c2 f2:maj7 |
+	c2 cis2:dim | \myEndLine
+	d1:m7 |
+	g1:7 |
+	c2 b2:6 |
+	c1 | \myEndLine
+	f2:m7 bes2:m |
+	f2:m7 g4:7 g4:7.9- |
+	f2:m bes2:m |
+	f1:m | \myEndLine
+	c1 |
+	aes1:7 |
+	d1:m7 |
+	g2:7 g2:aug | \myEndLine
+	c1 |
+	e4:7 e2:7.9- e4:7 |
+	c2. fis4:dim |
+	c4:6 ges4:dim f4:m7.5- bes4:7 | \myEndLine
+	c2 f2:maj7 |
+	c2 cis2:dim |
+	d1:m7 |
+	g1:7 | \myEndLine
+	aes1 |
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key c \major
+
+	e'4 g'4 b'4 d''4 |
+	e''4 f''2 e''4 |
+	d''4 c''4 b'4 c''4 |
+	a'4 b'4 as'4 bes'4 |
+	g'1 ~ |
+	g'8 r8 e'4 f'4 e'4 |
+	g'1 ~ |
+	g'8 r8 d'4 f'4 e'4 |
+	g'1 ~ |
+	g'4 r4 r2 |
+	e'4 g'4 b'4 d''4 |
+	e''4 f''2 e''4 |
+	d''4 c''4 b'4 c''4 |
+	a'4 b'4 as'4 bes'4 |
+	g'1 ~ |
+	g'8 r8 e'4 f'4 e'4 |
+	g'1 ~ |
+	g'8 r8 d'4 f'4 e'4 |
+	c'1 ~ |
+	c'4 r4 r4 c'4 |
+	g'4 f'4 as'4 g'4 |
+	bes'4 as'4 g'4 as'4 |
+	f'2 f'2 ~ |
+	f'2 r4 f'4 |
+	g'4 e'4 f'4 g'4 |
+	bes'4 as'4 es'4 f'4 |
+	g'2 g'2 ~ |
+	g'2 r2 |
+	e'4 g'4 b'4 d''4 |
+	e''4 f''2 e''4 |
+	d''4 c''4 b'4 c''4 |
+	a'4 b'4 as'4 bes'4 |
+	g'1 ~ |
+	g'8 r8 e'4 f'4 e'4 |
+	g'1 ~ |
+	g'4 a'4 b'4 g'4 |
+	c''1 ~ |
+	c''1 |
+	\endBar
+}
+{% endif %}

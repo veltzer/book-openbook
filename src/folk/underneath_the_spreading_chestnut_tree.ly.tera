@@ -1,0 +1,112 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Underneath The Spreading Chestnut Tree"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "37e1470e-6a23-593d-82b1-71a0be683881"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Unknown - Underneath the Spreading Chestnut Tree.mxl.
+	- source revision: http://wikifonia.org/node/6962/revisions/9676/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	f2 c2 |
+	s1 |
+	g2 c2 | \myEndLine
+	f2 e2:m |
+	f2 c2 |
+	f2 c4 f4 |
+	g2:7 c2 | \myEndLine
+	f1 |
+	c1 |
+	g1:7 |
+	c1 | \myEndLine
+	f1 |
+	c1 |
+	g2 d2:7 |
+	g1 | \myEndLine
+	c1 |
+	f2 c2 |
+	s1 |
+	g2 c2 | \myEndLine
+	f2 e2:m |
+	f2 c2 |
+	f2 c4 f4 |
+	g2:7 c2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	c'8 b8 c'8 d'8 e'4 e'4 |
+	f'4 f'4 e'2 |
+	c'4 c'4 e'4 e'4 |
+	d'4 d'4 c'2 |
+	c''8 b'8 a'8 c''8 b'4 g'4 |
+	a'4 a'4 g'2 |
+	c''4. a'8 g'4 f'4 |
+	e'4 d'4 c'2 |
+	a'2 a'4 b'4 |
+	c''4 g'2 g'8 fis'8 |
+	f'4 a'4 b4 a'4 |
+	g'1 |
+	a'2 a'4. b'8 |
+	c''4 g'2 e'8 dis'8 |
+	d'4 b'4 d'4 a'4 |
+	g'2 g'2 |
+	c'8 b8 c'8 d'8 e'4 e'4 |
+	f'4 f'4 e'2 |
+	c'4 c'4 e'4 e'4 |
+	d'4 d'4 c'2 |
+	c''8 b'8 a'8 c''8 b'4 g'4 |
+	a'4 a'4 g'2 |
+	c''4. a'8 g'4 f'4 |
+	e'4 d'4 c'2 |
+	\endBar
+}
+{% endif %}

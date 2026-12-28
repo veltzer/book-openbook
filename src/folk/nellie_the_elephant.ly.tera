@@ -1,0 +1,141 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Nellie The Elephant"
+style = "Folk"
+composer = "Peter Hart"
+poet = "Ralph Butler"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "ff33db89-60b0-524d-8402-5c2292179da9"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Peter Hart, Ralph Butler - Nellie the elephant.mxl.
+	- source revision: http://wikifonia.org/node/6759/revisions/9340/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the written key and meter changes at source measure 11.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g4.:m d4.:7 |
+	g2.:m |
+	bes2. |
+	d2.:7 | \myEndLine
+	a2.:7 |
+	d2. |
+	a2.:7 |
+	d2.:7 | \myEndLine
+	}
+	d2.:7 |
+	s2. |
+	g2. |
+	s2. | \myEndLine
+	c2. |
+	g2. |
+	a4.:m d4.:7 |
+	g4. e4.:m | \myEndLine
+	d4. a4.:7 |
+	d4. d4.:7 |
+	g2. |
+	s2. | \myEndLine
+	c2. |
+	g2. |
+	a4.:m d4.:7 |
+	g4. e4.:m | \myEndLine
+	a4.:7 d4.:7 |
+	g2. |
+	c2. |
+	g2. | \myEndLine
+	a4.:m d4.:7 |
+	g2. |
+	a2.:7 |
+	d2. | \myEndLine
+	a2.:7 |
+	d2.:7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 120
+	\time 6/8
+	\key bes \major
+
+	\repeat volta 2 {
+	bes'8 r8 r8 a'8 r4 |
+	g'4. r4 a'8 |
+	bes'8 c''8 d''8 c''4 bes'8 |
+	a'4. r4 a'8 |
+	a'8 a'8 a'8 a'8 a'8 a'8 |
+	d''4 a'8 a'8 r8 a'8 |
+	e''4 a'8 a'8 r8 a'8 |
+	fis''4. r8 r4 |
+	}
+	d''4. r8 r4 |
+	R2. |
+	\key g \major b'8 c''8 d''8 b'8 a'8 g'8 |
+	b'8 r8 b'8 d''8 r8 d''8 |
+	e''8 r8 e''8 g''8 fis''8 e''8 |
+	d''4. b'8 r8 r8 |
+	c''8 r8 c''8 a'8 a'8 a'8 |
+	d''8 d''8 d''8 b'8 r4 |
+	fis''8 r8 r8 e''8 r4 |
+	d''4. r8 c''8 r8 |
+	b'8 c''8 d''8 b'8 a'8 g'8 |
+	b'8 r8 b'8 d''8 r8 d''8 |
+	r8 r8 e''8 g''8 fis''8 e''8 |
+	d''4. b'8 r4 |
+	c''8 r8 c''8 a'8 a'8 a'8 |
+	d''8 d''8 d''8 b'8 r4 ^ "ToCoda" |
+	e''8 r4 a'8 r4 |
+	g'4. r4 g'8 |
+	g'8 c''8 e''8 g''4 e''8 |
+	g''4. d''4 r8 |
+	e''4. d''4 c''8 |
+	b'4. r4 b'8 |
+	a'4 b'8 cis''8 b'8 a'8 |
+	d''8 r8 e''8 fis''8 fis''8 g''8 |
+	a''4 g''8 fis''4 e''8 |
+	d''4. r8 r4 ^ "alCoda" ^ "D.S." |
+	\endBar
+}
+{% endif %}

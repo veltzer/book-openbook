@@ -1,0 +1,136 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I'm Happy About The Whole Thing"
+style = "Jazz"
+composer = "Harry Warren"
+poet = "Johnny Mercer"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6d775eb1-39b4-589b-bf6c-34d28905d4b9"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jerome Kern - I'm Happy About the Whole Thing.mxl.
+	- source revision: http://wikifonia.org/node/10165/revisions/13795/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the archived rehearsal letters as boxed marks in the melody.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s8 ees2..:maj7 |
+	ees1:6 |
+	ees4.:maj7 e1*5/8:dim | \myEndLine
+	f2:m7 bes2:7 |
+	f1:m7 |
+	bes1:7 |
+	ees1:maj7 | \myEndLine
+	ees1:6 |
+	ees4.:maj7 e1*5/8:dim |
+	f4.:m7 bes1*5/8:7 |
+	g4.:maj7 e1*5/8:m | \myEndLine
+	g1:m7 |
+	c1:7sus4 |
+	c1:7 |
+	f1:m7 | \myEndLine
+	bes1:7 |
+	bes1:m7 |
+	ees1:7 |
+	bes1:m7 | \myEndLine
+	ees1:7 |
+	aes1:maj7 |
+	s1 |
+	g2:m7 c2:7 | \myEndLine
+	f2:m7 bes2:7 |
+	ees1:maj7 |
+	ees1:6 |
+	ees4.:maj7 e1*5/8:dim | \myEndLine
+	f4.:m7 bes1*5/8:7 |
+	f4.:m7 bes1*5/8:7 |
+	bes4.:m7 ees1*5/8:7 |
+	aes1:maj7 | \myEndLine
+	aes1:m7+ |
+	f4.:m7 bes1*5/8:7 |
+	ees1:maj7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	\partial 4 g'4 |
+	\mark \markup { \box "A" } f'8 es'8 bes8 g4 bes8 d'4 |
+	c'2. bes4 |
+	c'8 c'8 c'8 c'2 bes8 |
+	c'8 c'8 c'8 c'2 bes8 |
+	c'8 c'8 c'8 c'2 bes8 |
+	c'8 bes8 g'8 f'4. g'4 |
+	f'8 es'8 bes8 g4 bes8 d'4 |
+	c'2. bes4 |
+	c'8 c'8 c'8 c'2 bes8 |
+	c'8 c'8 c'8 c'2 b8 |
+	d'8 d'8 d'8 d'4. d'4 |
+	d'8 d'8 d'8 d'4. es'4 |
+	f'1 ~ |
+	f'4 f'4 es'4 d'4 |
+	f'1 ~ |
+	f'4 g'4 as'4 g'4 |
+	\mark \markup { \box "B" } bes'2 f'2 ~ |
+	f'2. g'4 |
+	bes'4 bes'4 as'4 g'4 |
+	bes'8 bes'8 bes'8 bes'8 as'4 g'4 |
+	as'2 es'2 ~ |
+	es'2. f'4 |
+	g'4 g'4 d'4. es'8 |
+	f'8 f'8 f'8 f'8 c'4 g'4 |
+	\mark \markup { \box "C" } f'8 es'8 bes8 g4 bes8 d'4 |
+	c'2. bes4 |
+	c'8 c'8 c'8 c'2 bes8 |
+	c'8 c'8 c'8 c'2 bes8 |
+	c'8 c'8 c'8 c'2 bes8 |
+	g'8 g'8 g'8 g'2 g'8 |
+	as'4 as'4 g'8 f'8 as'8 g'8 ~ |
+	g'2. f'4 |
+	bes'8 g'8 es'8 bes4 d'8 f'4 |
+	es'1 |
+	\endBar
+}
+{% endif %}

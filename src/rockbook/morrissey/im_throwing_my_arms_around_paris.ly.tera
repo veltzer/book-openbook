@@ -1,0 +1,124 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I'm Throwing My Arms Around Paris"
+style = "Rock"
+composer = "Boz Boorer"
+poet = "Morrissey"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b7a14e99-204d-5bb6-839a-fe7c02dd1306"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Boorer, Morrissey - I'M THROWING MY ARMS AROUND PARIS.mxl.
+	- source revision: http://wikifonia.org/node/13177/revisions/17676/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 14, 19: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a4. b1*5/8:m |
+	g4. b1*5/8:m |
+	}
+	\repeat volta 2 {
+	a2 b2:m |
+	g2:9 b2:m | \myEndLine
+	a2 b2:m |
+	g2 b2:m |
+	a2 b2:m |
+	g2:9 b2:m | \myEndLine
+	a2 b2:m |
+	g2 b2:m |
+	a1:7 |
+	g4. d4./f e4:m7 | \myEndLine
+	d1 |
+	b1:m7 |
+	e1/gis |
+	g2 a2 | \myEndLine
+	b1:m |
+	d2.. fis8 |
+	s1 |
+	g1 | \myEndLine
+	}
+	fis1:m |
+	g1 |
+	a1 |
+	g1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+	a'4. b'8 ~ b'2 |
+	g'4. b'8 ~ b'2 |
+	}
+	\repeat volta 2 {
+	r2 r4 fis'8 fis'8 |
+	fis'4 d'4 ~ d'8 a'8 r8 a'8 |
+	a'2 r4 r4 |
+	r4 r4 r4 r4 |
+	r2 r8 fis'8 fis'8 fis'8 |
+	fis'4 d'8 d'8 ~ d'8 a'8 a'8 a'8 ~ |
+	a'2 r4 r4 |
+	r4 r4 r4 r4 |
+	r4 a'4 a'4 a'4 |
+	b'4. d''8 ~ d''4 cis''8 d''8 ~ |
+	d''1 |
+	d''8. cis''16 ~ cis''16 b'8. a'4 fis'8 fis'8 |
+	e'1 |
+	d''4 d''4 cis''8 b'8 a'8 fis'8 ~ |
+	fis'1 |
+	fis'4 fis'8 a'8 r8 a'8 ~ a'8 ais'8 ~ |
+	ais'4 fis'8 fis'8 e'8 fis'8 d'4 ~ |
+	d'2 r2 |
+	}
+	cis''4 cis''8 cis''8 ~ cis''8 b'8 cis''4 |
+	d''1 |
+	cis''8. e''16 ~ e''8 cis''8 r8 a'8 fis'4 |
+	a'8 g'8 r8 d''8 ~ d''8 b'8 ~ b'4 ~ |
+	b'4 \fermata r4 r2 |
+	\endBar
+}
+{% endif %}

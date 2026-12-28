@@ -1,0 +1,130 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Come Back To Sorrento"
+subtitle = "Torna A Surriento"
+style = "Folk"
+composer = "Ernesto De Curtis"
+poet = "Giambattista De Curtis"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "0fa0fd97-d11e-5d8a-8cf3-3a10db99787c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Ernesto de Curtis, Giambattista de Curtis - Torna a Surriento.mxl.
+	- source revision: http://wikifonia.org/node/1140/revisions/27328/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a2.:m |
+	s2. |
+	d2.:m |
+	a2.:m | \myEndLine
+	f2 d4:m |
+	a2.:m |
+	d2:m e4 |
+	a2. | \myEndLine
+	s2. |
+	b2.:m |
+	e2. |
+	a2. | \myEndLine
+	s2 fis4:m |
+	b2.:m |
+	e2. |
+	a2. | \myEndLine
+	s2. |
+	b2.:m |
+	s2 cis4 |
+	fis2.:m | \myEndLine
+	f2 d4:m |
+	a2. |
+	d2:m e4 |
+	a2. | \myEndLine
+	s2. |
+	b2.:m |
+	e2. |
+	a2. | \myEndLine
+	d2.:m |
+	a2.:m |
+	e2. |
+	a2.:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	a8 b8 c'8 d'8 e'8 c'8 |
+	e'4 e'2 |
+	d'8 e'8 f'8 d'8 f'8 d'8 |
+	a'2. |
+	a'8 b'8 c''8 b'8 a'8 b'8 |
+	e'4 e'2 |
+	d'8 e'8 d'8 c'8 b8 c'8 |
+	a2. |
+	a'8 gis'8 e'8 fis'8 gis'8 e'8 |
+	fis'4 fis'2 |
+	gis'8 fis'8 e'8 fis'8 gis'8 e'8 |
+	fis'2. |
+	cis'8 d'8 e'8 cis'8 b8 a8 |
+	d'4 d'2 |
+	e'8 fis'8 gis'8 fis'8 e'8 gis'8 |
+	cis'2. |
+	a'8 gis'8 e'8 fis'8 gis'8 e'8 |
+	fis'4 fis'2 |
+	b'8 a'8 gis'8 a'8 b'8 gis'8 |
+	a'2. |
+	a'8 b'8 c''8 b'8 a'8 b'8 |
+	e'4 e'2 |
+	d'8 e'8 d'8 c'8 b8 c'8 |
+	a2. |
+	a'8 b'8 gis'4. fis'8 |
+	a'2. |
+	r8 gis'8 a'8 b'8 gis'8 fis'8 |
+	e'2. |
+	d'4 f'4 a'4 |
+	c''4. b'8 a'4 |
+	r8 b'8 gis'4. a'8 |
+	a'2. |
+	\endBar
+}
+{% endif %}

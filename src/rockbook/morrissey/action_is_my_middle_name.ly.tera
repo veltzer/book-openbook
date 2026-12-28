@@ -1,0 +1,123 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Action Is My Middle Name"
+style = "Rock"
+composer = "Boz Boorer"
+poet = "Morrissey"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "45ee4a45-8c54-52eb-975d-df8323086007"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Boorer, Morrissey - ACTION IS MY MIDDLE NAME.mxl.
+	- source revision: http://wikifonia.org/node/14948/revisions/19952/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a1 |
+	b1:m |
+	g1 |
+	d1 | \myEndLine
+	a1 |
+	b1:m |
+	g1 |
+	e1 | \myEndLine
+	\repeat volta 2 {
+	a1 |
+	b1:m |
+	g1:9 |
+	d1 | \myEndLine
+	a1 |
+	b1:m |
+	g1 |
+	e1 | \myEndLine
+	g1:maj9 |
+	e1 |
+	g2 a4:6 a4:7 |
+	d1 | \myEndLine
+	b1:m |
+	e1 |
+	a1 |
+	b1:m | \myEndLine
+	g1 |
+	e2.. a8 |
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	a8 cis'8 e'8 cis'8 a'4 e'4 |
+	b8 d'8 fis'8 b8 b'4 fis'4 |
+	g8 d'8 g'8 b8 b'4 g'4 |
+	a8 d'8 fis'8 d'8 a'4 fis'4 |
+	a8 cis'8 e'8 cis'8 a'4 e'4 |
+	b8 d'8 fis'8 b8 b'4 fis'4 |
+	g8 d'8 g'8 b8 b'4 g'4 |
+	gis8 b8 e'8 b8 gis'4 e'4 |
+	\repeat volta 2 {
+	r2 a'8 a'8 a'8 fis'8 |
+	b'8 fis'8 ~ fis'2 fis'4 |
+	a'4 g'4 fis'4 ~ fis'8 a'8 ~ |
+	a'4 r4 r2 |
+	a'4 ~ a'8 b'8 a'4 ~ a'8 fis'8 |
+	b'8 fis'8 ~ fis'2 b'8 b'8 |
+	b'4 g'2 a'4 |
+	r4 b8 b8 b8. cis'16 r8 d'8 |
+	fis'4. fis'8 fis'2 |
+	r4 b8. b16 ~ b16 b8 cis'16 ~ cis'8 d'8 |
+	fis'4 fis'4 fis'4 e'4 |
+	r4 r4 d''8 d''8 d''8 d''8 |
+	cis''8 b'8 ~ b'8 r8 b'4 cis''4 |
+	d''4 b'4 r8 a'8 fis'8 a'8 ~ |
+	a'2 cis''8 b'8 a'8 g'8 |
+	fis'8 ~ fis'16 b'8. cis''2 d''16 d''16 |
+	g'8 ~ g'8 b'8 cis''4 d''4 b'8 |
+	d''4 b'4 d''8 d''8 ~ d''8 cis''8 ~ |
+	cis''2 r2 |
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,130 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Die Young"
+style = "Pop"
+composer = "Kesha Sebert, Lukasz Gottwald, Benjamin Levin, Henry Walter, Nate Ruess"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1bfa14cc-7ec4-5ef5-8c6e-58b3751bd094"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Kesha, Fun - Die Young.mxl.
+	- source revision: http://wikifonia.org/node/18932/revisions/29086/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	cis2:m b2 |
+	e4. a1*5/8 |
+	cis2:m b2 | \myEndLine
+	e2 a2 |
+	cis1*5/8:m b4. |
+	e2 a2 |
+	cis2:m b2 | \myEndLine
+	e2 a2 |
+	cis2.:m b4 |
+	e2 a2 |
+	cis2.:m b4 | \myEndLine
+	e2 a2 |
+	cis2.:m b4 |
+	e2 a2 |
+	cis2:m b2 | \myEndLine
+	e2 a2 |
+	cis1:m |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key e \major
+
+	\partial 2 gis'8 fis'8 e'8 r8 |
+	e'8 b8 fis'4 gis'4 e'8 fis'8 |
+	gis'8 a'8 gis'8 fis'8 ~ fis'2 |
+	r8 b'8 gis'8 cis''8 b'8 gis'8 gis'8 a'8 |
+	b'8 gis'8 gis'8 fis'8 fis'4 gis'8 e'8 |
+	e'4. fis'4 e'8 e'8 fis'8 |
+	gis'8 a'8 b'8 fis'8 ~ fis'4 e'8 cis'8 |
+	r8 b'8 gis'8 cis''8 b'4 gis'8 a'8 |
+	b'4 b'8 b'8 b'8 a'8 gis'8 e'8 |
+	e'2 r2 |
+	r4. b'8 b'8 a'8 gis'8 e'8 |
+	e'2 r2 |
+	r4. b'8 b'8 a'8 gis'8 e'8 |
+	e'2 r2 |
+	R1 |
+	r8 b'8 gis'8 cis''8 b'4 gis'8 a'8 |
+	b'4 b'8 b'8 b'8 a'8 gis'8 e'8 |
+	e'2 r2 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}

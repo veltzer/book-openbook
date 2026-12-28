@@ -1,0 +1,126 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Remember When"
+style = "Pop"
+composer = "Rupert Holmes"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "53987102-d430-594c-99f4-4788dbe49cbd"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Rupert Holmes - Remember When.mxl.
+	- source revision: http://wikifonia.org/node/15480/revisions/20607/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:6 |
+	d1:m7 |
+	c1:6 |
+	s1 | \myEndLine
+	e1:m7/g |
+	c2:6 b2:7 |
+	c4:6 bes2.:6 |
+	a1:9 | \myEndLine
+	s4 a4:9 g4/b a4/cis |
+	d2:9 a2:m7 |
+	d2:9 ees2:dim7 |
+	d1:m9 | \myEndLine
+	e1:m7/g |
+	c4:9 cis2.:dim7 |
+	c2:9 a2:7/cis |
+	d2:m f2:aug/cis | \myEndLine
+	d2:m7/c d2:m9 |
+	g4:7 f2.:maj7/c |
+	cis2:dim7 ees2:9 |
+	d1:m7 | \myEndLine
+	e1:m7/g |
+	c4:6 b2.:7 |
+	c2:6 bes2:6 |
+	a1:9 | \myEndLine
+	s4 a4:9 g4:7/b a4:7/cis |
+	d1:m9 |
+	f1:dim7/g |
+	c2:aug c2 | \myEndLine
+	bes2./c des4 |
+	c1:5.2 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	a2 d'2 |
+	g'2 e'2 |
+	a2 d'2 |
+	a2 d'2 |
+	r4 g4 e'4. b8 |
+	a1 |
+	a4 g4 g'4. d'8 |
+	cis'1 ~ |
+	cis'4 cis'4 d'4 e'4 |
+	e'4 c'4 a4 a'4 |
+	e'4 c'4 a4. a'8 |
+	e'1 ~ |
+	e'4 e'4 g'4 a'4 |
+	ais'4 a'4 g'4 c'4 |
+	ais'4 a'4 g'4. a8 |
+	f'2 f'2 ~ |
+	f'4 a4 e'4 f'4 |
+	g'4 f'4 e'4 g4 |
+	g'4 a'4 ais'4 a'4 |
+	g'2 g'2 |
+	r4 g4 e'4. b8 |
+	a1 ~ |
+	a4 g4 g'4. d'8 |
+	cis'1 ~ |
+	cis'4 e'4 f'4 g'4 |
+	g'4 f'4 a4 c'4 |
+	e'2 b2 |
+	c'1 ~ |
+	c'4 c'4 bes4 as'4 |
+	g'1 |
+	g'2. r4 |
+	\endBar
+}
+{% endif %}

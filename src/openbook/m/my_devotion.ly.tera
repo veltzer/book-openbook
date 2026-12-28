@@ -1,0 +1,135 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "My Devotion"
+style = "Jazz"
+composer = "Roc Hillman, Johnny Napton"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "39f26b55-bbc8-5a71-8091-0da50ebbb522"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Johnny Napton, Roc Hillman - My Devotion.mxl.
+	- source revision: http://wikifonia.org/node/7855/revisions/10800/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 7: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1 |
+	d2.:m7 g4:7 |
+	c2 e2:m |
+	g1:m | \myEndLine
+	d2:m7 g2:7 |
+	c2. c4 |
+	} \alternative {
+	{
+	d2 d2:7 |
+	g1:7 | \myEndLineVoltaNotLast
+	}
+	{
+	d2:7 g2:7 | \myEndLineVoltaLast
+	}
+	}
+	c1 |
+	d1:m7 |
+	g1 |
+	c1:maj7 | \myEndLine
+	c1 |
+	f1 |
+	b2:7 e2:7 |
+	a2:m7 d2:7 | \myEndLine
+	d2.:m7 g4:7 |
+	c2. a4:7 |
+	d2.:m7 g4:7 |
+	c2 e2:m | \myEndLine
+	g1:m |
+	d2:m7 g2:7 |
+	c1 |
+	d1:m7 | \myEndLine
+	b1:7 |
+	d2:m7 g2:7 |
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	c''2. cis''4 |
+	d''4 a'2 b'4 |
+	c''4 g'8 e'8 b'4 g'8 e'8 |
+	bes'4 e'2. |
+	a'4 f'8 d'8 as'4 f'8 d'8 |
+	g'4 a'4 b'4 c''4 |
+	} \alternative {
+	{
+	d''4. c''8 b'4 c''8 d''8 |
+	g'1 |
+	}
+	{
+	d''4. c''8 b'4 c''8 d''8 |
+	}
+	}
+	c''2. r4 |
+	d'4 e'4 g'4 f'4 |
+	a'4 a'2. |
+	g'4 a'4 b'4 a'4 |
+	e'1 |
+	fis'4 g'4 b'4 a'4 |
+	c''4 c''4 c''2 |
+	d''4 d''8 d''8 d''4 d'4 |
+	a'2. g'4 |
+	c''2. cis''4 |
+	d''4 a'2 b'4 |
+	c''4 g'8 e'8 b'4 g'8 e'8 |
+	bes'4 e'2. |
+	a'4 f'8 d'8 as'4 f'8 d'8 |
+	g'4 a'4 b'4 c''4 |
+	a'4 b'4 c''4 d''4 |
+	e''1 |
+	d''4. c''8 b'4 c''8 d''8 |
+	c''1 |
+	\endBar
+}
+{% endif %}

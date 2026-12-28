@@ -1,0 +1,147 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Miss You So"
+style = "Jazz"
+composer = "Jimmy Henderson, Bertha Scott, Sid Robin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "9e7f610e-d57d-56d4-ad65-b5797320b347"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jimmy Henderson, Bertha Scott, Sid Robbin  - I Miss You So .mxl.
+	- source revision: http://wikifonia.org/node/19872/revisions/26223/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 31: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s8 g2.. |
+	b1:7 |
+	c1 |
+	c2:m a2:m7.5- | \myEndLine
+	d1:7 |
+	s1 |
+	g1 |
+	a2:m d2:7 | \myEndLine
+	g1 |
+	b1:7 |
+	c1 |
+	c2:m a2:m7.5- | \myEndLine
+	d1:7 |
+	s1 |
+	g2 a2:m |
+	g2 fis2:7 | \myEndLine
+	b2:m d4:aug d4 |
+	g2:9 fis2:7 |
+	b1:m |
+	e1:9 | \myEndLine
+	a2:m c4:aug c4 |
+	f2:9 e2:9 |
+	c1:6 |
+	d1:9 | \myEndLine
+	g1 |
+	b1:7 |
+	c1 |
+	c2:m a2:m7.5- | \myEndLine
+	d1:7 |
+	s1 |
+	} \alternative {
+	{
+	g2 gis2:dim |
+	a2:m d2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	g4 g4:7 c4 c4:m | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	r8 g'8 a'8 b'8 a'8 g'4. |
+	r8 b'8 b'8 g'8 a'2 |
+	r8 b'8 b'8 b'8 a'4 g'4 |
+	es'2 a'4. a'8 |
+	fis'1 |
+	r4 c''4 c''4 b'4 |
+	b'1 ~ |
+	b'4 r4 r2 |
+	r8 g'8 a'8 b'8 a'8 g'4. |
+	r8 b'8 b'8 g'8 a'2 |
+	r8 b'8 b'8 b'8 a'4 g'4 |
+	es'2 a'4. a'8 |
+	fis'1 ~ |
+	fis'4 c''4 c''4 b'4 |
+	g'1 ~ |
+	g'2 r2 |
+	fis'4 b'4 bes'4 fis'4 |
+	a'2 \tuplet 3/2 { as'4 g'4 fis'4 } |
+	fis'2. b'4 |
+	fis'1 |
+	e'4 a'4 as'4 e'4 |
+	g'2 \tuplet 3/2 { fis'4 f'4 e'4 } |
+	a'2. b'4 |
+	a'1 |
+	r8 g'8 a'8 b'8 a'8 g'4. |
+	r8 b'8 b'8 g'8 a'2 |
+	r8 b'8 b'8 b'8 a'4 g'4 |
+	es'2 a'4. a'8 |
+	fis'1 |
+	r4 c''4 c''4 b'4 |
+	} \alternative {
+	{
+	g'1 |
+	R1 |
+	}
+	{
+	g'1 ~ |
+	}
+	}
+	g'2. r4 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,114 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Boxers"
+style = "Rock"
+composer = "Alain Whyte"
+poet = "Morrissey"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a7b6c879-05c2-5edd-a074-bdfbb2877f59"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Whyte , Morrissey  - BOXERS.mxl.
+	- source revision: http://wikifonia.org/node/14523/revisions/19462/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 9, 13: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a2 d2 |
+	a2 d2 |
+	b1:m |
+	e1:sus4 | \myEndLine
+	a2 d2 |
+	a2 d2 |
+	b1:m7 |
+	e1:sus4 | \myEndLine
+	a4 d2. |
+	a2 d2 |
+	b1:m |
+	e1 | \myEndLine
+	cis1 |
+	fis1:m |
+	s1 |
+	d2/e e2 | \myEndLine
+	a2 cis2 |
+	d2 f2 |
+	a2 cis2:m |
+	d2 f2 | \myEndLine
+	fis2:m a2/e |
+	d2 d2:m |
+	a2 g2 |
+	d2 e2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	r4 r4 r4 r4 |
+	r4 r4 r4 r4 |
+	r4 r4 r4 r4 |
+	r8 a'8 a'4 a'8 gis'8 fis'8 e'8 |
+	d'4 cis'4 ~ cis'4 r4 |
+	r4 cis'8 cis'8 ~ cis'8 d'8 ~ d'8 e'8 |
+	a'2 r4 a'4 |
+	a'8 gis'8 fis'8 fis'8 e'4 fis'4 |
+	e'8 d'8 cis'2. |
+	r4 r4 r4 fis'4 ~ |
+	fis'8 fis'8 r8 fis'8 ~ fis'4 e'8 fis'8 |
+	e'1 |
+	fis'8 gis'8 ~ gis'4 ~ gis'8 gis'8 ~ gis'4 |
+	a'2 a'8 a'8 fis'4 |
+	d'4 d'4 d'4 d'4 |
+	a'2 d'4 r8 e'8 |
+	e'8 e'8 e'8 e'8 gis'16 gis'16 gis'8 a'4 ~ |
+	a'4 r4 r4 r8 e'8 |
+	e'8 e'8 e'8 gis'8 ~ gis'4 b'4 |
+	a'4 a'8 gis'8 a'8 gis'8 fis'8 e'8 |
+	cis'8 a'8 r8 cis'8 a'4 gis'8 e'8 ~ |
+	e'2 r4 r4 |
+	r4 r4 r4 r4 |
+	r4 r4 r4 r4 |
+	\endBar
+}
+{% endif %}
