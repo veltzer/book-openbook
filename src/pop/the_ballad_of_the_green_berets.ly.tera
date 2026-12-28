@@ -1,0 +1,146 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Ballad Of The Green Berets"
+style = "Pop"
+composer = "Barry Sadler"
+poet = "Barry Sadler"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e66e953f-c049-5cd2-b4be-903ef594057e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/S.Sgt Barry Sadler - The Ballad of the Green Berets.mxl.
+	- source revision: http://wikifonia.org/node/14926/revisions/19922/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept multi-pass repeat endings using LilyPond volta syntax.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 c2 |
+	\repeat volta 6 {
+	s2 g2:7 |
+	s1 |
+	s2 g2:7 | \myEndLine
+	s1 |
+	c1 |
+	s1 |
+	f1 | \myEndLine
+	s1 |
+	c1 |
+	s1 |
+	g1:7 | \myEndLine
+	s1 |
+	} \alternative {
+	\volta 1,2,3,4,5 {
+	c1 |
+	s1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	\volta 6 {
+	c1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	s2 g2:7 |
+	s1 |
+	s1 | \myEndLine
+	s2 g2:7 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	f1 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	g1:7 |
+	s1 |
+	c1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	e'4 e'4 e'2 ~ |
+	\repeat volta 6 {
+	e'4 c'4 d'4 d'4 |
+	c'1 |
+	g'4 g'4 g'2 ~ |
+	g'4 g'4 a'8 g'8 g'4 |
+	g'1 ~ |
+	g'2 c''4 c''4 |
+	c''1 ~ |
+	c''4 f'4 a'4 g'4 |
+	g'1 ~ |
+	g'2 e'4 e'4 |
+	d'1 ~ |
+	d'4 g8 g8 a4 b4 |
+	} \alternative {
+	\volta 1,2,3,4,5 {
+	c'1 ~ |
+	c'2 e'4 e'4 |
+	e'1 |
+	}
+	\volta 6 {
+	c'1 ~ |
+	}
+	}
+	c'4 e'4 e'4 e'4 ~ |
+	e'4 c'4 d'4 d'4 |
+	e'4 c'2. ~ |
+	c'1 |
+	g'4 g'4 g'2 |
+	g'4 g'4 a'8 g'8 g'4 |
+	g'1 ~ |
+	g'2 c''4 c''4 |
+	c''1 ~ |
+	c''4 f'4 a'4 g'4 |
+	g'1 ~ |
+	g'2 e'4 e'4 |
+	d'1 ~ |
+	d'4 g4 a4 b4 |
+	c'1 ~ |
+	c'1 |
+	\endBar
+}
+{% endif %}

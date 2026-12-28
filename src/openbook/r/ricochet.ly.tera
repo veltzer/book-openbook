@@ -1,0 +1,179 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Ricochet"
+style = "Jazz"
+composer = "Joe Darion, Larry Coleman, Norman Gimbel"
+poet = "Joe Darion, Larry Coleman, Norman Gimbel"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "bfe3eac6-1272-5df9-9253-0b5f57973d24"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Joe Darion, Larry Coleman, Norman Gimbel - Ricochet.mxl.
+	- source revision: http://wikifonia.org/node/6166/revisions/8554/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 bes2:7 |
+	\repeat volta 2 {
+	ees1 |
+	s1 |
+	ees1:7 | \myEndLine
+	s1 |
+	aes1 |
+	s1 |
+	ees1 | \myEndLine
+	s1 |
+	bes1:7 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	ees1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	ees1:7 | \myEndLine
+	s1 |
+	aes1 |
+	s1 |
+	ees1 | \myEndLine
+	s1 |
+	bes1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	ees1 | \myEndLine
+	s1 |
+	ees1 |
+	s1 |
+	s1 | \myEndLine
+	s2. bes4 |
+	bes1:7 |
+	s1 |
+	s1 | \myEndLine
+	s2 ees2 |
+	s1 |
+	s1 |
+	ees1:7 | \myEndLine
+	aes1 |
+	s2 a2 |
+	ees2 c2:m7 |
+	f1*5/8:m7 bes4.:7 |
+	} \alternative {
+	{
+	ees1 | \myEndLineVoltaNotLast
+	}
+	{
+	ees1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	r2 bes2 |
+	\repeat volta 2 {
+	g'2 fis'2 |
+	g'2 bes'2 |
+	g'2 es'2 ~ |
+	es'2 es'2 |
+	as2 as2 |
+	c'2 es'2 |
+	bes1 ~ |
+	bes2 bes2 |
+	d'2 d'2 |
+	d'2 d'2 |
+	d'2 d'2 ~ |
+	d'2 d'4 c'4 |
+	bes2 bes2 |
+	as'2 bes'2 |
+	g'1 ~ |
+	g'2 bes2 |
+	g'2 fis'2 |
+	g'2 bes'2 |
+	g'4 f'4 es'2 ~ |
+	es'2 es'2 |
+	as2 as2 |
+	c'2 es'2 |
+	bes1 |
+	bes2 bes2 |
+	d'2 d'2 |
+	d'2 d'2 |
+	d'2 d'2 |
+	d'2 c'2 |
+	bes2 as'2 |
+	g'2 f'2 |
+	es'2 bes2 |
+	c'2 es'2 |
+	g'4 g'4 g'4 es'4 |
+	g'8 g'8 bes'4 g'4 es'4 |
+	g'4 g'4 g'4 es'4 |
+	g'8 g'8 es'2 d'4 |
+	f'4 f'4 f'4 d'4 |
+	f'4 f'4 f'4 d'4 |
+	f'4 f'4 f'4 bes4 |
+	g'4 f'4 es'2 |
+	g'4 g'4 g'4 es'4 |
+	g'8 g'8 bes'4 g'4 es'4 |
+	r4 g'4 as'4 bes'4 |
+	c''1 |
+	d''4 c''4 d''4 c''4 |
+	bes'8 bes'8 es''4 bes'4 g'4 |
+	bes'4. bes'8 as'8 g'4 f'8 |
+	} \alternative {
+	{
+	es'2 bes2 |
+	}
+	{
+	es'2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

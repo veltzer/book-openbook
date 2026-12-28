@@ -1,0 +1,163 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Don't Ask"
+style = "Pop"
+composer = "Les Kettley"
+poet = "Les Kettley"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "bbd68963-7622-56ad-98f4-afeb95fbbf93"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Les Kettley - Don't Ask.mxl.
+	- source revision: http://wikifonia.org/node/4397/revisions/5925/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 22.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f1 |
+	s4 g2.:7 |
+	s4 c2. |
+	s4 g2.:7 | \myEndLine
+	s1 |
+	s4 c2. |
+	s4 a2.:m |
+	s4 f2. | \myEndLine
+	s4 g2.:7 |
+	s4 d2.:m |
+	s4 g2.:7 |
+	s4 c2. | \myEndLine
+	c1:7 |
+	s4 f2. |
+	s4 e2.:7 |
+	s4 a2.:m | \myEndLine
+	s4 d2.:7 |
+	s4 c2. |
+	s4 g2.:7 |
+	s4 c2. | \myEndLine
+	s4 d2.:7 |
+	s1 |
+	c1 |
+	d1:7 | \myEndLine
+	g1 |
+	e1:m |
+	a1:m |
+	d1:7 | \myEndLine
+	g1 |
+	s1 |
+	c1 |
+	b1:7 | \myEndLine
+	e1:m |
+	a1:7 |
+	a1:m7 |
+	} \alternative {
+	{
+	d1:7 | \myEndLine
+	g1 |
+	s2 g2:7.9- | \myEndLineVoltaNotLast
+	}
+	{
+	d1:7 |
+	g1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	\key c \major a'4 a'2 f'4 |
+	a'4 e''4 d''4 c''4 |
+	b'4 c''2. |
+	a'4 b'2. ~ |
+	b'1 |
+	g'4 a'4 g'2 |
+	f'8 e'8 d'4 c'2 ~ |
+	c'4 d'4 e'4 f'4 |
+	e'4 d'2. |
+	d'8 c'8 b4 c'4 d'4 |
+	e'4 f'4 a'4 g'4 |
+	f'4 e'2. ~ |
+	e'1 |
+	g'4 a'2. |
+	c''4 e''4 d''2 |
+	b'4 c''4 d''4 e''4 |
+	g''4 a''2. |
+	r4 g''2. |
+	r4 b'2. |
+	r4 c''2. |
+	cis''4 d''2. |
+	\key g \major dis''1 |
+	e''4 e''2 c''8 e''8 |
+	b'4 a'2. |
+	d''4 d''2 b'8 d''8 |
+	g'1 |
+	c''4 c''2 a'8 c''8 |
+	g'4 fis'4 g'4 a'4 |
+	b'1 ~ |
+	b'1 |
+	e''4 e''2 c''8 e''8 |
+	b''4 a''4 g''4 fis''4 |
+	e''4 b'4 a'4 g'4 |
+	a'1 |
+	b'4 b'2 g'8 a'8 |
+	} \alternative {
+	{
+	b'4 a'4 g'4 a'4 |
+	g'1 ~ |
+	g'2 gis'2 |
+	}
+	{
+	b'4 a'4 g'4 a'4 |
+	g'1 ~ |
+	g'2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

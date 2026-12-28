@@ -1,0 +1,114 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Godly Men"
+style = "Gospel"
+composer = "Traditional"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6025c100-224c-542d-8ab9-8a16235de1aa"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Unknown - Godly Men.mxl.
+	- source revision: http://www.wikifonia.org/node/2701/revisions/3407/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	c''2 g'4 a'4 |
+	bes'4 a'4 g'2 |
+	f'4 g'4 a'4 g'4 |
+	f'2 a'4 g'4 |
+	f'4 f'2. |
+	f'4 a'4 bes'4 c''4 |
+	c''4 c''4 c''4 c''4 |
+	f'4 f'4 a'4 bes'4 |
+	a'4 g'4 f'4 g'4 ~ |
+	g'4 g'4 a'4 bes'4 |
+	c''4 c''4 c''4 c''4 |
+	c''4 f'4 f'4 f'4 |
+	bes'4 a'4 g'4 f'4 |
+	g'2. f'4 ~ |
+	f'2 r2 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}

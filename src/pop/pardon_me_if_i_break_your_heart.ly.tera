@@ -1,0 +1,135 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Pardon Me If I Break Your Heart"
+style = "Pop"
+composer = "Celestine Akins"
+poet = "Celestine Akins"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "824220fe-7b5b-59f1-983c-76348370c855"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Celestine Akins - Pardon Me If I Break Your Heart.mxl.
+	- source revision: http://wikifonia.org/node/15858/revisions/21328/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c2 c2 |
+	s4 c2 g4 |
+	s2 c2 |
+	f1 | \myEndLine
+	g2. g4 |
+	s1 |
+	s2 g2 |
+	s1 | \myEndLine
+	g2. a4:m |
+	s4 a2.:m |
+	s4 f2. |
+	s4 g2. | \myEndLine
+	s4. c1*5/8 |
+	s2 e2 |
+	s1*5/8 f4. |
+	g1 | \myEndLine
+	s2. c4 |
+	s1 |
+	g2. c4 |
+	s4 f2. | \myEndLine
+	s4 f4:dim f2 |
+	g1 |
+	g2. f4 |
+	f1 | \myEndLine
+	s4 f4:dim f4 g4 |
+	s1*5/8 g4. |
+	s4. g1*5/8 |
+	s4 g2.:m | \myEndLine
+	s4 g2. |
+	s4 g2. |
+	s2 g2 |
+	s2 c2 | \myEndLine
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	e'4 g'4 e''2 ~ |
+	e''4 d''4 e''4 d''4 ~ |
+	d''2 c''2 |
+	a'2. r4 |
+	g'4 e'4 g'4 b'4 ~ |
+	b'2 ~ b'8 r8 a'4 |
+	b'4 a'4 b'2 ~ |
+	b'4 r4 fis'4 g'4 |
+	d''2. c''4 |
+	d''4 c''2 ~ c''4 |
+	a'4 c''2 d''4 |
+	c''4 b'2. |
+	r8 a'4 e''2 ~ e''8 |
+	d''4 c''4 gis'2 ~ |
+	gis'8 r8 a'4. c''4. |
+	b'2. r8 r8 |
+	r4 e'4 g'4 e''4 ~ |
+	e''2 d''4 e''4 |
+	d''2. c''4 ~ |
+	c''4 a'2. |
+	r4 as'4 a'2 |
+	d''2. e''4 |
+	f''2. e''4 |
+	a'1 |
+	r4 as'4 a'4 d''4 ~ |
+	d''2 r8 b'4 c''8 ~ |
+	c''8 d''4 b'2 r8 |
+	c''4 g''2. ~ |
+	g''4 e''2. |
+	r4 d''2 e''4 |
+	d''4 a'4 b'2 ~ |
+	b'4 g'4 c''2 ~ |
+	c''2 r2 |
+	}
+	\endBar
+}
+{% endif %}

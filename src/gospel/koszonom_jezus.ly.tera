@@ -1,0 +1,133 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Köszönöm, Jézus"
+style = "Gospel"
+composer = "Traditional"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "bb516939-3c9f-5ad9-a74f-32dc8547de85"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Unknown - K?sz?n?m, J?zus.mxl.
+	- source revision: http://wikifonia.org/node/1680/revisions/2140/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 2, 4, 10, 12, 19, 21, 27, 33: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	d1 |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	g1 |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	fis1:m |
+	s1 |
+	b1:m | \myEndLine
+	g1 |
+	d1 |
+	a1 |
+	d2 g2 | \myEndLine
+	d1 |
+	s1 |
+	d1 |
+	s1 | \myEndLine
+	d1 |
+	s1 |
+	g1 |
+	s1 | \myEndLine
+	d1 |
+	s1 |
+	fis1:m |
+	s1 | \myEndLine
+	b1:m |
+	g1 |
+	d1 |
+	a1 | \myEndLine
+	d2 g2 |
+	d1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	r4 fis'4 fis'4 e'4 |
+	d'4. e'8 fis'2 |
+	r4 fis'4 fis'4 e'4 |
+	d'4. e'8 fis'2 |
+	r4 fis'8 fis'8 fis'4. e'8 |
+	d'1 |
+	r4 d'8. e'16 d'4 b4 |
+	a1 |
+	r4 fis'4 fis'4 a'4 |
+	a'4. fis'8 fis'2 |
+	r4 fis'4 fis'4 a'4 |
+	b'2 fis'2 |
+	g'4 d'8 d'8 d'4. e'8 |
+	fis'1 |
+	r4 e'8. fis'16 e'4 e'4 |
+	d'2 ~ d'2 |
+	d'4 r4 r2 |
+	r4 fis'4 fis'4 e'4 |
+	d'4. e'8 fis'2 |
+	r4 a'4 a'4 g'4 |
+	fis'4. g'8 a'2 |
+	r4 a'8 a'8 a'4. a'8 |
+	b'1 |
+	r4 b'8. b'16 b'4 b'4 |
+	a'1 |
+	r4 fis'4 fis'4 a'4 |
+	a'4. fis'8 fis'2 |
+	r4 fis'4 fis'4 a'4 |
+	b'1 |
+	b'4 b'8 b'8 b'4. b'8 |
+	a'1 |
+	r4 g'8. a'16 g'4 g'4 |
+	fis'2 g'2 |
+	d'4 r4 r2 |
+	\endBar
+}
+{% endif %}

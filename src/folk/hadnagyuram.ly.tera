@@ -1,0 +1,106 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Hadnagyuram"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3d55b725-8841-517f-8ddf-13df8c2ab1c1"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Hungarian song - Hadnagyuram.mxl.
+	- source revision: http://wikifonia.org/node/4249/revisions/5670/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2:m |
+	s2 |
+	g2 |
+	s2 | \myEndLine
+	c2:m |
+	s2 |
+	ees2 |
+	s2 | \myEndLine
+	b2 |
+	s2 |
+	ees2 |
+	s2 | \myEndLine
+	ees2 |
+	s2 |
+	c2:m |
+	s2 | \myEndLine
+	g2 |
+	s2 |
+	c2:m |
+	g2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key es \major
+
+	c'4 c'4 |
+	b8 c'4. |
+	f'4 es'4 |
+	d'4. es'8 |
+	d'8 c'4. |
+	c'4 r4 ^ "Fine" |
+	g'8 g'4. |
+	as'4 g'4 |
+	f'4 f'4 |
+	d'4 bes4 |
+	es'8 es'4. |
+	es'4 r4 |
+	g'8 g'4. |
+	as'4 g'4 |
+	c'4 c'4 |
+	d'4 es'4 |
+	f'8 f'4. |
+	g'4 r8 es'8 |
+	d'4 c'4 |
+	g4 r4 ^ "D.C. al Fine" |
+	\endBar
+}
+{% endif %}

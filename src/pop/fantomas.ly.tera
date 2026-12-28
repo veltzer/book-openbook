@@ -1,0 +1,115 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Fantômas"
+style = "Pop"
+composer = "Michel Magne"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "aace585c-275b-5c9f-a49e-34983901abc6"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Michel magne - Fantomas.mxl.
+	- source revision: http://wikifonia.org/node/11706/revisions/15713/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- converted archived MusicXML forward elements to spacer rests.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 4 e'4 |
+	a'1 |
+	e''4 dis''4 c''2 ~ |
+	c''2 r8 e'4 a'8 ~ |
+	a'2.. r8 |
+	e''4 c''4 gis'2 ~ |
+	gis'2 r8 e'4 a'8 ~ |
+	a'2.. r8 |
+	e''4 dis''4 g''2 ~ |
+	g''2 fis''4 g''4 ~ |
+	g''8 c'''4 ais''8 g''4. s8 |
+	s1*5/8 r8 g'4 |
+	c''1 |
+	g''4 fis''4 dis''2 ~ |
+	dis''2 r8 g'4 c''8 ~ |
+	c''2.. r8 |
+	g''4 dis''4 b'2 ~ |
+	b'2 r8 g'4 c''8 ~ |
+	c''2.. r8 |
+	g''4 fis''4 ais''2 ~ |
+	ais''2 a''4 ais''4 ~ |
+	ais''8 dis'''4 cis'''8 ais''4. s8 |
+	s1 |
+	s2 r2 |
+	\endBar
+}
+{% endif %}

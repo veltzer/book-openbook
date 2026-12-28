@@ -1,0 +1,90 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Funky Bag"
+style = "Jazz"
+composer = "Sean Barrett Jr."
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "9cacd0f8-0c76-5c1a-b35c-bff9c2f04105"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Sean Barrett Jr - Funky Bag.mxl.
+	- source revision: http://wikifonia.org/node/12139/revisions/16410/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 110
+	\time 4/4
+	\key fis \major
+
+	gis'8 r8 fis'8 fis'8 r4 fis'8 gis'8 |
+	r4 r4 r8 r16 d''16 cis''8 b'8 |
+	gis'8 r8 fis'8 fis'8 r8 r8 fis'8 gis'8 |
+	r8 r8 r8 r8 b'8 cis''16 d''16 gis''16 b''16 gis''16 b''16 ~ |
+	b''4 r4 r2 |
+	b8 d'8 ~ d'8 eis'8 f'8 ges'8 r4 |
+	b'8 r8 gis'8 fis'16 gis'16 r2 |
+	eis'4 r4 b'8 ais'16 b'16 r4 |
+	b'8 r8 b'8 ais'16 gis'16 r2 |
+	b8 r8 gis'8 fis'16 gis'16 r8 r8 r8 dis'8 |
+	eis'8 r8 r4 ais'8 gis'16 fis'16 r4 |
+	b1 |
+	\endBar
+}
+{% endif %}

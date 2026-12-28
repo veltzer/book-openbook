@@ -1,0 +1,80 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Daar Is De Lente, Daar Is De Zon"
+style = "Folk"
+composer = "Jan De Wilde"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c382a3d5-46e5-5dff-b408-9bf2d03c4d22"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jan De Wilde - Daar is de lente, daar is de zon.mxl.
+	- source revision: http://wikifonia.org/node/1653/revisions/2107/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g4. d1*5/8 |
+	g4. d1*5/8 |
+	g4. c1*5/8 |
+	f4. g1*5/8 | \myEndLine
+	g4. d1*5/8 |
+	g4. d1*5/8 |
+	g4. c1*5/8 |
+	d2 g2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	b'8 c''8 b'8 a'8 ~ a'8 d'4. |
+	b'8 c''8 b'8 a'8 ~ a'8 ~ a'4 b'8 |
+	b'8 g'8 b'8 c''8 ~ c''8 c''4 c''8 |
+	a'8 a'8 a'8 b'8 ~ b'8 g'4 d'8 |
+	b'8 c''8 b'8 a'8 ~ a'8 d'8 d'4 |
+	b'8 c''8 b'8 a'8 ~ a'4 b'8 b'8 |
+	b'4 g'8 c''8 ~ c''4 b'4 |
+	a'2 g'4 r4 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,113 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Trolletjes"
+style = "Pop"
+composer = "Ruben Faelens"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "37c894d8-752c-5c36-9356-dc0984eaff0e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Ruben Faelens - Trolletjes.mxl.
+	- source revision: http://wikifonia.org/node/1358/revisions/1772/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept multi-pass repeat endings using LilyPond volta syntax.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 5 {
+	d1. |
+	g1. |
+	e2.:m a2. |
+	} \alternative {
+	\volta 1 {
+	d4. a4. d2. | \myEndLineVoltaNotLast
+	}
+	\volta 2,4 {
+	d4. a4. d4. g4. | \myEndLineVoltaNotLast
+	}
+	\volta 3,5 {
+	d4. a4. d2. | \myEndLineVoltaLast
+	}
+	}
+	b1.:m |
+	a2. d2. |
+	b1.:m |
+	a2. d2. | \myEndLine
+	b1.:m |
+	a2. d2. |
+	b1.:m |
+	a2. d2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 120
+	\time 12/8
+	\key d \major
+
+	\repeat volta 5 {
+	a'8 d''8 d''8 d''4 e''8 fis''4. d''8 e''8 fis''8 |
+	g''4. fis''8 e''8 d''8 b'4. b'4 a'8 |
+	b'8 e''8 e''8 e''4 fis''8 e''8 d''8 cis''8 a''4 g''8 |
+	} \alternative {
+	\volta 1 {
+	fis''8 e''8 d''8 cis''8 b'8 cis''8 d''4. d''4. |
+	}
+	\volta 2,4 {
+	fis''8 e''8 d''8 cis''8 b'8 cis''8 d''4. d''8 b'8 g'8 |
+	}
+	\volta 3,5 {
+	fis''8 e''8 d''8 cis''8 b'8 cis''8 d''4. d''4 e''8 |
+	}
+	}
+	fis''8 a''8 a''8 a''4 fis''8 d''4. d''8 e''8 fis''8 |
+	e''4 a'8 d''4 e''8 fis''4 e''8 d''4 e''8 |
+	fis''8 a''8 a''8 a''4 fis''8 d''4. d''8 e''8 fis''8 |
+	e''4 d''8 fis''4 e''8 d''4. d''4. |
+	fis''8 a''8 a''8 a''4 b''8 d''4. d''8 e''8 fis''8 |
+	e''4 a'8 d''4 e''8 fis''4 e''8 d''4 e''8 |
+	fis''8 a''8 a''8 a''4 fis''8 d''4. d''8 e''8 fis''8 |
+	e''4 d''8 fis''4 e''8 d''4. d''4. ^ "D.C." |
+	\endBar
+}
+{% endif %}

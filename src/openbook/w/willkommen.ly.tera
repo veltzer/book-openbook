@@ -1,0 +1,119 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Willkommen"
+style = "Jazz"
+composer = "John Kander"
+poet = "Fred Ebb"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "31288afc-8856-5a3c-84fd-2b30fd8bfa68"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Kander, Fred Ebb - WillKommen.mxl.
+	- source revision: http://wikifonia.org/node/20358/revisions/26889/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	b'4 fis'2 g'4 |
+	b'4 fis'4 g'2 |
+	dis'4 e'2. ~ |
+	e'1 |
+	b'4 fis'2 r4 |
+	b'4 fis'4 g'2 |
+	dis'4 e'2. ~ |
+	e'1 |
+	c''4 gis'2 a'4 |
+	f'4 fis'2 a'4 |
+	b'4 fis'4 g'4 e'4 ~ |
+	e'1 |
+	a'4 dis'2 e'4 |
+	b'2 a'2 |
+	g'4 fis'4 a'4 fis'4 |
+	e'1 |
+	b'4 fis'2 g'4 |
+	b'4 fis'4 g'2 |
+	dis'4 e'2. |
+	r4 e'4 dis'8 e'4. |
+	c''1 ~ |
+	c''4 e'4 dis'4 e'4 |
+	b'2 b'2 |
+	b'2 b'2 |
+	g'1 ~ |
+	g'4 r4 r2 |
+	\endBar
+}
+{% endif %}

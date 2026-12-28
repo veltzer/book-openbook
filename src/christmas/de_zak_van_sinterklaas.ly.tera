@@ -1,0 +1,115 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "De Zak Van Sinterklaas"
+style = "Christmas"
+composer = "Traditional"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1f3cbe2f-3cd8-54f0-8ab1-967de5d1d67c"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional - De zak van Sinterklaas.mxl.
+	- source revision: http://wikifonia.org/node/193/revisions/1227/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- converted archived MusicXML forward elements to spacer rests.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	g1 |
+	c1 |
+	f2 g2 | \myEndLine
+	c1 |
+	g1 |
+	c1 |
+	g1:9 | \myEndLine
+	c1 |
+	g1:7 |
+	c1 |
+	d2:m g2/b | \myEndLine
+	c1 |
+	g1:7 |
+	c1 |
+	d2:6 d2 | \myEndLine
+	g1 |
+	g1 |
+	c1 |
+	f2 g2 | \myEndLine
+	c1 |
+	g1 |
+	c1 |
+	g1:9 | \myEndLine
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 2 g'2 |
+	g'4 g'4 a'4 b'4 |
+	c''2 e'4 e'4 |
+	a'2 g'4 f'4 |
+	e'2. g'4 |
+	g'4 g'4 a'4 b'4 |
+	c''4 e'4 e'4 e'4 |
+	a'4 g'4 f'4 d'4 |
+	c'2. e'4 |
+	d'4 d'2 f'4 |
+	e'4 e'2 g'4 |
+	f'4 f'4 g'4 d'4 |
+	e'2. e'4 |
+	d'4 d'2 f'4 |
+	e'4 e'2 c''4 |
+	b'4 b'4 a'4 a'4 |
+	g'2 g'2 |
+	g'4 g'4 a'4 b'4 |
+	c''2 e'4 e'4 |
+	a'2 g'4 f'4 |
+	e'2. g'4 |
+	g'4 g'4 a'4 b'4 |
+	c''4 e'4 e'4 e'4 |
+	a'4 g'4 f'4 d'4 |
+	c'2 s2 |
+	\endBar
+}
+{% endif %}

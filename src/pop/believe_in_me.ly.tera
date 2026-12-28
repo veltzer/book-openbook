@@ -1,0 +1,131 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Believe In Me"
+style = "Pop"
+composer = "Celestine Akins"
+poet = "Celestine Akins"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "efdbc00c-dccd-5d5e-87d2-2adfc3cdb627"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Celestine Akins - Believe in Me.mxl.
+	- source revision: http://wikifonia.org/node/15855/revisions/23269/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e4:m a2:aug d4 |
+	s2. a4:dim |
+	e2:m a2:7 |
+	e1:m | \myEndLine
+	a4:dim e2:m a4 |
+	s1 |
+	e2.:m a4:aug7 |
+	d1 | \myEndLine
+	e4:m a2:aug d4 |
+	s2. a4:dim |
+	e2:m a2:7 |
+	e2.:m a4:dim | \myEndLine
+	e2:m a2 |
+	s2 e4:m a4 |
+	s4 d2. |
+	\repeat volta 2 {
+	s1 | \myEndLine
+	g2.. b8:m |
+	s1 |
+	fis1:m |
+	b1:7 | \myEndLine
+	e2:m a2:7 |
+	e4:m a2.:7 |
+	e1 |
+	a1 | \myEndLine
+	e4:m a2:aug d4 |
+	s2. a4:dim |
+	e2:m a2:7 |
+	e2.:m a4:dim | \myEndLine
+	e2:m a2 |
+	s2 e4:m a4 |
+	s4 d2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	d''4 cis''4 b'4 fis'4 ~ |
+	fis'2 r4 fis'4 |
+	g'8 fis'8 g'4 a'2 |
+	e'2. r4 |
+	dis'4 e'4 fis'4 g'4 ~ |
+	g'2 r4 e'8 fis'8 |
+	g'4 d''2 cis''4 |
+	fis'2. r4 |
+	d''4 cis''4 b'4 fis'4 ~ |
+	fis'2 r4 fis'4 |
+	g'8 fis'8 g'4 a'2 |
+	e'2 r4 dis'4 |
+	e'4 fis'4 g'2 ~ |
+	g'4 r4 d''4 cis''8 d''8 |
+	e''4 d''2. |
+	\repeat volta 2 {
+	r4 d'4 g'4 a'4 |
+	b'4 g'8 a'8 b'8 g'8 a'8 b'8 ~ |
+	b'8 d''2 r8 b'4 |
+	a'4 fis'8 g'8 a'8 fis'8 g'4 |
+	a'2 r4 b'4 |
+	g'4 e'8 fis'8 g'8 e'8 fis'4 |
+	g'4 cis''2 r8 r8 |
+	fis'4 fis'8 e'8 d'4 fis'4 |
+	e'2. r4 |
+	d''4 cis''4 b'4 fis'4 ~ |
+	fis'2 r4 fis'4 |
+	g'8 fis'8 g'4 a'2 |
+	e'2 r4 dis'4 |
+	e'4 fis'4 g'2 ~ |
+	g'4 r4 d''4 cis''8 d''8 |
+	e''4 d''2. |
+	}
+	\endBar
+}
+{% endif %}

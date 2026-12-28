@@ -1,0 +1,88 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Árad A Duna Vize"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f1de551c-98fc-5d8e-a089-5da5b23054ed"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Hungarian song - Arad a Duna vize.mxl.
+	- source revision: http://wikifonia.org/node/6662/revisions/9206/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:m |
+	g1 |
+	s2 c2:m |
+	g1 | \myEndLine
+	d1 |
+	s2 g2 |
+	c2:m f2:m |
+	c1:m | \myEndLine
+	s2 g2 |
+	c1:m |
+	g1 |
+	s2 c2:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	c'4 b8 c'8 d'8 es'8 d'8 c'8 |
+	f'4 e'8 f'8 g'8 as'8 g'8 f'8 |
+	es'4 d'4 c'4 r4 |
+	g'4 fis'8 g'8 a'8 bes'8 a'8 g'8 |
+	c''4 b'8 c''8 d''8 es''8 d''8 c''8 |
+	bes'4 a'4 g'4 r4 |
+	c''4 b'8 c''8 f'4 g'8 as'8 |
+	g'4 fis'8 g'8 c''8 g'8 es'8 c'8 |
+	f'4 es'4 d'4 r4 |
+	c'4 b8 c'8 d'8 es'8 d'8 c'8 |
+	f'4 e'8 f'8 g'8 as'8 g'8 f'8 |
+	es'4 d'4 c'4 r4 |
+	\endBar
+}
+{% endif %}

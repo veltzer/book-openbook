@@ -1,0 +1,133 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I'm Too Far From Where I Started"
+style = "Gospel"
+composer = "Traditional"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2603d88c-aa03-540a-b733-093a1273e43d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/(Unknown) Arrangement Larry Johnson 2011 - I'm Too Far From Where I Started.mxl.
+	- source revision: http://wikifonia.org/node/10857/revisions/14661/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 12, 13: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	\repeat volta 2 {
+	s2 g2 |
+	c1 |
+	s1 | \myEndLine
+	f1 |
+	s4 c2. |
+	s2 f2 |
+	c1 | \myEndLine
+	d1:m |
+	g2. g4:7 |
+	c1 |
+	s1 | \myEndLine
+	f1 |
+	s1 |
+	s1 |
+	c2. g4 |
+	} \alternative {
+	{
+	c2 f2/c | \myEndLine
+	c1 | \myEndLineVoltaNotLast
+	}
+	{
+	c2 f2/c | \myEndLineVoltaLast
+	}
+	}
+	c1 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 85
+	\time 4/4
+	\key c \major
+
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	\repeat volta 2 {
+	r2 g'4 g'4 |
+	c''4. c''8 c''4. c''8 |
+	c''4 g'2 g'8 g'8 |
+	a'4. c''8 c''4 a'4 |
+	a'4 g'2 ~ g'8 g'8 |
+	c''4. c''8 c''4. a'8 |
+	g'4 e'2 e'8 g'8 |
+	d'2 f'4 a'4 |
+	g'2 g'4 g'4 |
+	c''4. c''8 c''4. c''8 |
+	c''4 g'2 g'8 g'8 |
+	a'4. gis'8 a'4. b'8 |
+	c''2 a'4 b'4 |
+	c''4. c''8 b'4. a'8 |
+	g'4 c''4. c''8 b'8 b'8 |
+	} \alternative {
+	{
+	c''2 ~ c''2 ~ |
+	c''1 |
+	}
+	{
+	c''2 ~ c''2 ~ |
+	}
+	}
+	c''1 |
+	R1 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}

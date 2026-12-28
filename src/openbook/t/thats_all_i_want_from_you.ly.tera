@@ -1,0 +1,111 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "That's All I Want From You"
+style = "Jazz"
+composer = "M. Rotha"
+poet = "Fritz Rotter"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "9340f3f4-933e-558a-84fe-43b6c9b19c1e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/M Rotha (Fritz Rotter) - That's All I Want From You.mxl.
+	- source revision: http://wikifonia.org/node/14283/revisions/19150/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- converted archived MusicXML forward elements to spacer rests.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 1, 2, 3, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, 18; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d8 a4..:7 a4..:7 |
+	d2 g4 g4 |
+	d2 g4 g4 |
+	a1:7 | \myEndLine
+	d2 a4:7 a4:7 |
+	d2 g4 g4 |
+	d2 g4 g4 |
+	a1:7 | \myEndLine
+	d2 d4:7 d4:7 |
+	g2 e4:m7 e4:m7 |
+	d2 b4:m7 b4:m7 |
+	g2 a4:7 a4:7 | \myEndLine
+	d2 d4:7 d4:7 |
+	g2 a4:7 a4:7 |
+	d2 b4:m7 b4:m7 |
+	b2:7 e4:7 e4:7 | \myEndLine
+	a1:7 |
+	d2 g4 g4 |
+	d1 |
+	a1:7 | \myEndLine
+	d1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	r8 r2 a8 d'8 e'8 |
+	fis'4 ~ fis'8 a'8 g'8 fis'8 e'8 d'8 |
+	fis'4 ~ fis'8 a'8 g'8 fis'8 e'8 d'8 |
+	e'4 ~ e'8 fis'8 e'8 d'8 cis'8 e'8 |
+	d'2 ~ d'8 a'8 fis'8 e'8 |
+	fis'4 ~ fis'8 a'8 g'8 fis'8 e'8 d'8 |
+	fis'4 ~ fis'8 a'8 g'8 fis'8 e'8 d'8 |
+	e'4 ~ e'8 fis'8 e'8 d'8 cis'8 e'8 |
+	d'2 ~ d'8 b'8 b'8 a'8 |
+	b'4 ~ b'8 g'8 fis'8 e'8 fis'8 g'8 |
+	a'4 ~ a'8 fis'8 e'8 d'8 e'8 fis'8 |
+	g'4 ~ g'8 e'8 d'8 cis'8 d'8 e'8 |
+	fis'2 ~ fis'8 b'8 b'8 a'8 |
+	b'4 ~ b'8 g'8 fis'8 e'8 fis'8 g'8 |
+	a'4 ~ a'8 fis'8 e'8 d'8 b8 d'8 |
+	fis'4 ~ fis'8 e'8 d'8 b8 cis'8 d'8 |
+	e'2 ~ e'8 a8 d'8 e'8 |
+	fis'4 ~ fis'8 a'8 g'8 fis'8 e'8 d'8 |
+	fis'4 ~ fis'8 a'8 g'8 fis'8 e'8 d'8 |
+	e'8 ~ e'4 fis'8 e'8 d'8 cis'8 e'8 |
+	d'1 |
+	s1 |
+	\endBar
+}
+{% endif %}

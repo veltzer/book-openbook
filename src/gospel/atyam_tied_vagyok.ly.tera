@@ -1,0 +1,129 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Atyám, Tied Vagyok"
+style = "Gospel"
+composer = "Traditional"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "7216ee35-b01b-52a7-a7e7-1787559b98c6"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Unknown - Aty?m, Tied vagyok.mxl.
+	- source revision: http://wikifonia.org/node/1761/revisions/2244/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 13, 23, 31: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	c1 |
+	d1 |
+	g1 | \myEndLine
+	g1 |
+	c1 |
+	d1 |
+	d1:7 | \myEndLine
+	g1 |
+	c1 |
+	b1 |
+	e1:m | \myEndLine
+	c1 |
+	d1 |
+	c1 |
+	g1 | \myEndLine
+	g1 |
+	c1 |
+	d1 |
+	g1 | \myEndLine
+	g1 |
+	c1 |
+	d1 |
+	d1:7 | \myEndLine
+	g1 |
+	c1 |
+	b1 |
+	e1:m | \myEndLine
+	c1 |
+	d1 |
+	c1 |
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	b'4 b'4 b'4 d''4 |
+	c''2 c''4 b'4 |
+	a'4 a'4 g'4 a'4 |
+	b'2 b'2 |
+	d''8 d''4. d''2 |
+	e''2 d''8 c''4. |
+	d''1 ~ |
+	d''1 |
+	d''8 d''4. d''4. d''8 |
+	e''2 e''2 |
+	fis''8 fis''4. e''4. fis''8 |
+	g''2 g''2 |
+	g''8 g''4. fis''4 g''4 |
+	a''2 g''8 fis''4. |
+	g''2 c'''8 b''8 a''8 g''8 ~ |
+	g''1 |
+	g'4 g'4 g'4 b'4 |
+	c''2 g'4 g'4 |
+	fis'4 fis'4 e'4 fis'4 |
+	g'2 g'2 |
+	b'8 b'4. b'2 |
+	c''2 c''8 g'4. |
+	a'1 |
+	g'1 |
+	b'8 b'4. b'4. b'8 |
+	c''2 c''2 |
+	b'8 b'4. b'4. dis''8 |
+	e''2 e''2 |
+	c''8 c''4. c''2 |
+	fis''2 e''8 d''4. |
+	c''1 |
+	b'1 |
+	\endBar
+}
+{% endif %}

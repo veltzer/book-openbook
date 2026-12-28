@@ -1,0 +1,150 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "My Little Lady"
+style = "Pop"
+composer = "Daniele Pace, Lorenzo Pilat, Mario Panzeri"
+poet = "Alan Blakley, Len Hawkes"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e93f01b4-ee84-5623-851a-57f61debdfd8"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/D.Pace, L. Pilat, M. Panzri, A. Blakly, L. Hawkes - MY LITTLE LADY.mxl.
+	- source revision: http://wikifonia.org/node/12934/revisions/17359/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept multi-pass repeat endings using LilyPond volta syntax.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	d1 |
+	s1 |
+	\repeat volta 3 {
+	d1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	g1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	a1:7 | \myEndLine
+	s1 |
+	d1 |
+	s1 |
+	a1:7 | \myEndLine
+	d1 |
+	a1:7 |
+	d1 |
+	a1:7 | \myEndLine
+	d1 |
+	a1:7 |
+	} \alternative {
+	\volta 1,2 {
+	s1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	\volta 3 {
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	a1:7 |
+	d1 |
+	a1:7 |
+	d1 | \myEndLine
+	a1:7 |
+	d1 |
+	a1:7 |
+	d1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 8 a'8 |
+	d''8 d''8 d''8 d''8 d''8 d''8 d''8 d''8 |
+	d''8 d''8 d''8 d''8 d''8 d''8 d''8 a'8 |
+	\repeat volta 3 {
+	a'8 a'8 a'8 a'8 g'8 fis'4 a'8 |
+	a'8 a'8 a'8 a'8 g'8 fis'4 a'8 |
+	a'8 a'8 a'8 a'8 b'8 a'8 g'8 fis'8 |
+	a'2. r8 a'8 |
+	b'8 b'8 b'8 b'8 a'8 g'4 a'8 |
+	b'8 b'8 b'8 b'8 a'8 g'4 a'8 |
+	b'8 b'8 b'8 b'8 c''8 b'8 a'8 g'8 |
+	b'2 r4 b'4 |
+	cis''1 ~ |
+	cis''2 b'4 cis''8 b'8 |
+	\tuplet 3/2 { b'8 cis''8 b'8 } a'2. |
+	r4 d''8 d''8 d''8 d''8 cis''8 d''8 |
+	e''4. cis''8 cis''4 b'4 |
+	d''4 a'8 a'8 a'8 a'8 b'8 a'8 |
+	cis''4 b'8 a'8 g'4 fis'8 g'8 |
+	a'4 d''8 d''8 d''8 d''8 cis''8 d''8 |
+	e''4. d''8 cis''4 b'4 |
+	d''4 a'8 a'8 a'8 a'8 b'8 a'8 |
+	cis''4 b'8 a'8 g'4 fis'8 e'8 |
+	} \alternative {
+	\volta 1,2 {
+	d'4 d''8 d''8 d''8 d''8 d''8 d''8 |
+	d''8 d''8 d''8 d''8 d''8 d''8 d''8 a'8 |
+	}
+	\volta 3 {
+	d'8 r8 d''8 d''8 d''8 d''8 cis''8 d''8 |
+	}
+	}
+	\repeat volta 2 {
+	e''4. cis''8 cis''4 b'4 |
+	d''4 a'8 a'8 a'8 a'8 b'8 a'8 |
+	cis''4 b'8 a'8 g'4 fis'8 g'8 |
+	a'8 r8 d''8 d''8 d''8 d''8 cis''8 d''8 |
+	e''4. cis''8 cis''4 b'4 |
+	d''4 a'8 a'8 a'8 a'8 b'8 a'8 |
+	cis''4 b'8 a'8 g'4 fis'8 e'8 |
+	d'8 r8 d''8 d''8 d''8 d''8 cis''8 d''8 |
+	}
+	\endBar
+}
+{% endif %}

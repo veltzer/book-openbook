@@ -1,0 +1,80 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Az Bajom Van Véled"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "268697ab-84a5-5b3d-98c1-ebe32b20b7d5"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Hungarian folk song - Az bajom van v?led.mxl.
+	- source revision: http://wikifonia.org/node/2005/revisions/2579/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 a2:m |
+	s1 |
+	s2 e2 |
+	s1 | \myEndLine
+	s2 a2:m |
+	s1 |
+	s2 e2 |
+	s2 a2:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	a'4 b'4 c''2 |
+	d''4 c''4 a'2 |
+	c''4 b'8 a'8 b'2 |
+	b'4. b'8 b'2 |
+	a'4 b'4 c''2 |
+	d''4 c''4 a'2 |
+	c''4 b'4 a'2 |
+	c''8 b'4. a'2 |
+	\endBar
+}
+{% endif %}

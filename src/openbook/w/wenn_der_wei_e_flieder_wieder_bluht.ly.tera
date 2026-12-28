@@ -1,0 +1,135 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Wenn Der Weiße Flieder Wieder Blüht"
+style = "Jazz"
+composer = "Franz Doelle"
+poet = "Fritz Rotter"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "633e3d3b-086b-5b98-b247-61d55353cfe0"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Franz Doelle - Wenn der weie Flieder wieder bluht.mxl.
+	- source revision: http://wikifonia.org/node/8009/revisions/11256/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	r2 a'8 g'8 f'8 a'8 |
+	c''2 d''2 ~ |
+	d''2 e''4 c''4 |
+	a'1 ~ |
+	a'2 a'8 g'8 f'8 a'8 |
+	c''2 d''2 ~ |
+	d''2 e''4 c''4 |
+	bes'1 ~ |
+	bes'2 d''8 bes'8 a'8 bes'8 |
+	a'2 g'2 ~ |
+	g'2 e''8 d''8 c''8 e''8 |
+	d''2 c''2 ~ |
+	c''2 f''8 f''8 e''8 f''8 |
+	e''2 d''2 |
+	g''2 e''2 |
+	d''2 c''2 |
+	r2 a'8 g'8 f'8 a'8 |
+	c''2 d''2 ~ |
+	d''2 e''4 c''4 |
+	a'1 ~ |
+	a'2 a'8 g'8 f'8 a'8 |
+	c''2 f''2 ~ |
+	f''2 g''4 es''4 |
+	d''1 ~ |
+	d''2 g''8 f''8 e''8 f''8 |
+	g''2 f''2 ~ |
+	f''2 e''8 d''8 cis''8 d''8 |
+	e''2 d''2 ~ |
+	d''2 a'8 g'8 f'8 a'8 |
+	c''2 d''2 |
+	c''2 d''2 |
+	f''1 |
+	}
+	\endBar
+}
+{% endif %}

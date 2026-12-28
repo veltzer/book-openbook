@@ -1,0 +1,124 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Nem Látlak Téged Soha"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "79d8e1a7-c312-5379-b2b5-f640ceef2a61"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Hungarian soldier's song - Nem l?tlak t?ged soha.mxl.
+	- source revision: http://wikifonia.org/node/1517/revisions/1943/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2.:m |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	g2. |
+	c2. |
+	s2. | \myEndLine
+	s2. |
+	g2. |
+	s2. |
+	s2. | \myEndLine
+	c2.:m |
+	s2. |
+	f2.:m |
+	s2. | \myEndLine
+	s2. |
+	c2.:m |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	f2.:m |
+	s2. |
+	c2.:m | \myEndLine
+	g2. |
+	s2. |
+	c4:m f2:m |
+	c2.:m | \myEndLine
+	g2. |
+	c2.:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \minor
+
+	c''4 c''4 d''4 |
+	es''2 c''4 |
+	g''2 f''4 |
+	es''2 c''4 |
+	b'2 c''4 |
+	d''2. |
+	c''4 c''4 d''4 |
+	es''2 c''4 |
+	g''2 f''4 |
+	es''2 d''4 |
+	es''2 f''4 |
+	g''2. |
+	g''4 g''4 g''4 |
+	bes''4 as''4 g''4 |
+	f''2 as''4 |
+	f''4 f''4 f''4 |
+	as''4 g''4 f''4 |
+	es''2 g''4 |
+	c''2 g'4 |
+	c''2 es''4 |
+	g''2 g''4 |
+	f''4 g''4 as''4 |
+	g''4 f''4 d''4 |
+	es''2 c''4 |
+	d''4 d''4 d''4 |
+	f''4 es''4 d''4 |
+	c''4 as''2 |
+	g''2 f''4 |
+	es''2 d''4 |
+	c''2. |
+	\endBar
+}
+{% endif %}

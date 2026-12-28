@@ -1,0 +1,84 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Fölém Hajló Jóságodra"
+style = "Gospel"
+composer = "Traditional"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1849dcbf-7138-5315-b178-a9385da43be3"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Unknown - F?l?m hajl? j?s?godra.mxl.
+	- source revision: http://wikifonia.org/node/1686/revisions/2149/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a2:m d2:m |
+	c4 e4 a2:m |
+	a2:m d2:m |
+	c4 e4 a2:m | \myEndLine
+	\repeat volta 2 {
+	c2 g2 |
+	a2:m e2 |
+	a2:m d2 |
+	f4 e4 a2:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	a16 a8. a8 a8 d'8 d'8 d'8 d'8 |
+	c'8 c'8 b8. b16 a4 r4 |
+	a16 a8. a8 a8 d'8 d'8 d'8 d'8 |
+	c'8 c'8 b8. b16 a4 r4 |
+	\repeat volta 2 {
+	e'16 e'16 e'8 e'8 g'8 g'8. d'16 d'8 e'8 |
+	c'16 c'16 c'8 c'8 e'8 e'8. b16 b8 c'8 |
+	a8. a16 c'8 e'8 d'8. a16 a4 |
+	c'8 c'8 b16 b16 c'16 b16 a8. a16 a4 |
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,128 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Retirés"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "687ed503-8c5c-5db0-b728-b9d0a7c08706"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Unknown - Retires.mxl.
+	- source revision: http://wikifonia.org/node/7929/revisions/10939/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1:m |
+	s1 |
+	g1:m |
+	s1 | \myEndLine
+	c1:7 |
+	s1 |
+	f1 |
+	s1 | \myEndLine
+	g1:m |
+	s1 |
+	d1:m |
+	s1 | \myEndLine
+	g2:m g2:m/f |
+	g2:m/e g2:m/d |
+	a1:7 |
+	s1 | \myEndLine
+	d1:m |
+	s1 |
+	g1:m |
+	s1 | \myEndLine
+	c1:7 |
+	s1 |
+	f1 |
+	s1 | \myEndLine
+	g1:m |
+	s1 |
+	d1:m |
+	s1 | \myEndLine
+	g2:m g2:m/f |
+	g2:m/e g2:m/d |
+	a1:7 |
+	d1:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	d'2 f'2 |
+	a'2 d''2 |
+	f''4 f''2 e''4 |
+	d''2 bes'2 |
+	g''4 g''2 f''4 |
+	e''4 d''4 c''4 bes'4 |
+	a'4 a'2 bes'4 |
+	a'1 |
+	bes'4 bes'2 c''4 |
+	d''2 bes'2 |
+	a'4 a'2 g'4 |
+	f'1 |
+	bes'2 a'2 |
+	g'2 f'2 |
+	e'2. a'4 |
+	a1 |
+	d'2 f'2 |
+	a'2 d''2 |
+	f''4 f''2 e''4 |
+	d''2 bes'2 |
+	g''4 g''2 f''4 |
+	e''4 d''4 c''4 bes'4 |
+	a'4 a'2 bes'4 |
+	a'1 |
+	bes'4 bes'2 c''4 |
+	d''2 bes'2 |
+	a'4 a'2 g'4 |
+	f'1 |
+	bes'2 a'2 |
+	g'2 f'2 |
+	e'2. a'4 |
+	d'2. r4 |
+	\endBar
+}
+{% endif %}

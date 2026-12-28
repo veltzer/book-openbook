@@ -1,0 +1,165 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Szállj, Dalom"
+style = "Gospel"
+composer = "Sillye Jenő"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "76f5d75d-d228-594e-b5df-e22731d3f2cc"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Sillye Jeno - Szallj, dalom.mxl.
+	- source revision: http://wikifonia.org/node/6307/revisions/8747/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 2, 3, 7, 8, 20, 21, 27, 28, 32, 33, 36, 38, 41, 42.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a1:m |
+	d2:m |
+	g1 |
+	c2 b2:7 | \myEndLine
+	e1 |
+	a2:m d2:m |
+	g2 |
+	c1 | \myEndLine
+	e1 |
+	a2:m f2 |
+	g2 c2 |
+	d2:m g4. c8 | \myEndLine
+	s2 d4..:m e16 |
+	s1 |
+	\repeat volta 2 {
+	a2:m d2:m |
+	g4.. c1*9/16 | \myEndLine
+	a2:m d2:m |
+	g2 c2 |
+	d2:m g2 |
+	c1*11/16 a16:m |
+	} \alternative {
+	{
+	s2 e2 | \myEndLineVoltaNotLast
+	}
+	{
+	a1:m |
+	f2 g2 |
+	s2 f4 c4 |
+	e1 | \myEndLineVoltaLast
+	}
+	}
+	a1:m |
+	d2:m |
+	g1 |
+	c2 b2:7 | \myEndLine
+	e1 |
+	a2:m d2:m |
+	g4.. c16 |
+	s1 | \myEndLine
+	e1 |
+	a1:m |
+	d4..:m g16 |
+	s2 | \myEndLine
+	c2 b2:7 |
+	e1*15/16 a16:m |
+	s4. d1*5/8:m |
+	g4.. c16 | \myEndLine
+	s1 |
+	e1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r8 a'8 a'8 e'16 e'16 ~ e'4 r4 |
+	\time 2/4 r8 r16 f'16 f'8 g'8 |
+	\time 4/4 f'8 e'16 d'16 ~ d'4 r4 g'16 d'8 f'16 |
+	f'8 e'4. r4 b'8 fis'8 |
+	gis'8. a'16 gis'4 r4 gis'8 a'16 b'16 |
+	c''4. a'8 a'4 r4 |
+	\time 2/4 g'8 a'8 g'8 d'16 e'16 ~ |
+	\time 4/4 e'4 r4 r2 |
+	r2 r4 r8 e'8 |
+	e'8 e'16 e'16 ~ e'8 e'8 f'16 f'8. f'8 r8 |
+	g'16 a'8. g'8 d'16 e'16 ~ e'4 r8 e'8 |
+	f'8 g'8 f'8 e'8 d'8 e'16 f'16 ~ f'16 d'16 e'8 ~ |
+	e'4 r8 e'8 f'8. e'16 d'8 c'16 b16 ~ |
+	b4 r4 r2 |
+	\repeat volta 2 {
+	c'4 b16 a8. a'4 r4 |
+	g'8 a'8 g'8 f'16 e'16 ~ e'4 r4 |
+	c'16 b8. a16 a8. a'4 r8 r16 a'16 |
+	b'8 a'16 g'16 ~ g'8 d'8 e'4 r4 |
+	f'8 g'16 f'16 ~ f'8 e'8 d'8 c'16 b16 ~ b4 |
+	\time 3/4 e'8 f'8 e'8 e'8 g'8 e'16 c''16 ~ |
+	} \alternative {
+	{
+	\time 4/4 c''2 r2 |
+	}
+	{
+	\time 4/4 c''2. r4 |
+	f'8 g'8 r8 f'16 e'16 d'8 e'8 d'8 b8 |
+	c'2 ~ c'4 r4 |
+	R1 |
+	}
+	}
+	r8 a'8 a'8 e'16 e'16 ~ e'4 r4 |
+	\time 2/4 r8 r16 f'16 f'8 g'8 |
+	\time 4/4 f'8 e'16 d'16 ~ d'4 r4 g'16 d'8 f'16 |
+	f'8 e'4. r4 b'8 fis'8 |
+	gis'8. a'16 gis'4 r4 gis'8 a'16 b'16 |
+	c''4. a'8 a'4 r4 |
+	\time 2/4 g'8 a'8 g'8 d'16 e'16 ~ |
+	\time 4/4 e'4 r4 r2 |
+	R1 |
+	r8 a'8 a'8 e'8 e'8 e'4 r8 |
+	\time 2/4 f'8 g'8 f'8 e'16 d'16 ~ |
+	d'4 g'8 d'8 |
+	\time 4/4 f'16 e'8. r4 r4 b'16 fis'8 a'16 |
+	gis'2 r8 gis'8 a'8 b'16 c''16 ~ |
+	c''8 b'8 a'16 g'16 f'8 ~ f'4 r8 a'8 |
+	\time 2/4 g'8 a'8 g'8 d'16 e'16 ~ |
+	\time 4/4 e'2 r2 |
+	R1 |
+	\endBar
+}
+{% endif %}

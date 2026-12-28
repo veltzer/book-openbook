@@ -1,0 +1,207 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Paradiso"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "7eb4a3c2-5928-5e39-a454-24a4386a49aa"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Unknown - PARADISO.mxl.
+	- source revision: http://wikifonia.org/node/8768/revisions/12104/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept multi-pass repeat endings using LilyPond volta syntax.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	d1 |
+	s1 |
+	a1:7 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	\repeat volta 3 {
+	d1 |
+	s1 |
+	a1:7 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	a1:7 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	a1:7 |
+	s1 |
+	d1 | \myEndLine
+	s2 d2:dim |
+	a1:7 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	d1 |
+	s1 |
+	s1 | \myEndLine
+	s2 d2:dim |
+	a1:7 |
+	s1 |
+	b1:m | \myEndLine
+	e1:7 |
+	a1:7 |
+	e1:m |
+	fis1:m | \myEndLine
+	g1 |
+	} \alternative {
+	\volta 1,2 {
+	a1:7 | \myEndLineVoltaNotLast
+	}
+	\volta 3 {
+	d1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	d1 |
+	s1 |
+	a1:7 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	a1:7 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key d \major
+
+	\partial 2 d'4 e'4 |
+	fis'2 fis'2 ~ |
+	fis'2 e'4 d'4 |
+	cis'4 b4 a2 ~ |
+	a2 a'4 a'4 |
+	a'2. g'4 |
+	fis'2 \tuplet 3/2 { e'4 d'4 e'4 } |
+	d'1 ~ |
+	d'4 r4 d'4 e'4 |
+	\repeat volta 3 {
+	fis'2 fis'2 ~ |
+	fis'2 e'4 d'4 |
+	cis'4 b4 a2 ~ |
+	a2 a'4 a'4 |
+	a'2. b'4 |
+	a'2 g'2 |
+	fis'1 ~ |
+	fis'2 d'4 e'4 |
+	fis'2 fis'2 ~ |
+	fis'2 e'4 d'4 |
+	cis'4 b4 a2 ~ |
+	a2 a'4 a'4 |
+	a'2. g'4 |
+	fis'2 \tuplet 3/2 { e'4 d'4 e'4 } |
+	d'1 ~ |
+	d'4 a'4 a'4 a'4 |
+	g'4 fis'4 e'4 d'4 |
+	cis'4 b4 a4 g4 |
+	a4 d'4 d'4 d'4 |
+	d'4 d'4 cis'4 b4 |
+	cis'4 e'2. ~ |
+	e'1 |
+	a'4 a'4 a'4 a'4 |
+	a'4 b'4 a'4 g'4 |
+	fis'1 ~ |
+	fis'1 |
+	a4 d'4 d'4 d'4 |
+	d'4 d'4 cis'4 b4 |
+	cis'4 e'2. ~ |
+	e'1 |
+	fis'4 fis'4 fis'4 fis'4 |
+	gis'4 e'4 fis'4 gis'4 |
+	a'2. a'4 |
+	g'2. g'4 |
+	fis'2. fis'4 |
+	e'1 ~ |
+	} \alternative {
+	\volta 1,2 {
+	e'4 r4 d'4 e'4 |
+	}
+	\volta 3 {
+	d'1 ~ |
+	}
+	}
+	d'4 r4 d'4 e'4 |
+	fis'2 fis'2 ~ |
+	fis'2 e'4 d'4 |
+	cis'4 b4 a2 ~ |
+	a2 a'4 a'4 |
+	a'2. b'4 |
+	a'2 g'2 |
+	fis'1 ~ |
+	fis'2 d'4 e'4 |
+	fis'2 fis'2 ~ |
+	fis'2 e'4 d'4 |
+	cis'4 b4 a2 ~ |
+	a2 a'4 a'4 |
+	a'2. g'4 |
+	fis'2 \tuplet 3/2 { e'4 d'4 e'4 } |
+	d'1 ~ |
+	d'4 r4 r2 |
+	\endBar
+}
+{% endif %}

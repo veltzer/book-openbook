@@ -1,0 +1,80 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Betlehem, Betlehem"
+style = "Christmas"
+composer = "Traditional"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3c833599-326e-5cff-857e-4c118fc91fc8"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional - Betlehem, Betlehem.mxl.
+	- source revision: http://wikifonia.org/node/3889/revisions/5136/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a2:m |
+	e2 |
+	a2:m |
+	e2 | \myEndLine
+	e4 a4:m |
+	s4 e4 |
+	a4:m e4 |
+	a2:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key c \major
+
+	a'8 b'8 c''4 |
+	d''8 c''8 b'4 |
+	e''8 e''8 d''8 c''8 |
+	b'4 b'4 |
+	b'8 b'8 e''4 |
+	e''8 d''8 c''4 |
+	a'8 b'8 c''8 b'8 |
+	a'4 a'4 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,98 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Csak Benned"
+style = "Gospel"
+composer = "Géczy Katalin"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "dc4571dc-439d-59d8-a3a1-2ee2a6c8d2e6"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Geczy Katalin - Csak Benned.mxl.
+	- source revision: http://wikifonia.org/node/3443/revisions/4413/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	d1:m |
+	c1 |
+	g1 | \myEndLine
+	d1:m |
+	d1:m |
+	c1 |
+	g2 b2 | \myEndLine
+	a1 |
+	f1 |
+	c1 |
+	g1 | \myEndLine
+	d1:m |
+	g1 |
+	c1 |
+	d1:m | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r2 r4 a4 |
+	d'4. d'8 ~ d'4 a'8 g'8 |
+	g'4. g'8 ~ g'2 |
+	r4 g'4 g'4 e'4 |
+	f'4 e'8 d'8 ~ d'4 a4 |
+	d'4. d'8 ~ d'4 a'8 g'8 |
+	g'4. g'8 ~ g'2 |
+	r4 f'4 g'4 d'4 |
+	a'2. d''4 |
+	c''4. c''8 ~ c''4 a'8 g'8 |
+	g'4. g'8 ~ g'2 |
+	r4 g'4 g'4 e'4 |
+	f'4 e'8 d'8 ~ d'4 a4 |
+	d'2 d'4 a'8 g'8 |
+	g'4 r4 e'8 d'8 c'4 |
+	d'1 ~ |
+	d'2. r4 |
+	\endBar
+}
+{% endif %}

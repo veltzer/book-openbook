@@ -1,0 +1,177 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Will Follow Him"
+style = "Pop"
+composer = "J. W. Stole, Del Roma"
+poet = "Arthur Altman, Norman Gimbel"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "020ecac0-8a07-5e2d-bfb1-446fdec62458"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Del Roma, J.W.Stole, Arthur Altman, Norman Gimbel(Eng.) - I Will Follow Him.mxl.
+	- source revision: http://wikifonia.org/node/15578/revisions/29934/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept archived grace notes as LilyPond grace notes.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 39: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	ees1 |
+	s1 |
+	g1:m | \myEndLine
+	s1 |
+	c1:m |
+	g1:m |
+	aes1 | \myEndLine
+	bes1:7 |
+	ees1 |
+	c1:m |
+	ees1 | \myEndLine
+	s1 |
+	g1:m |
+	s1 |
+	c1:m | \myEndLine
+	g1:m |
+	aes1 |
+	bes1:7 |
+	ees1 | \myEndLine
+	s1 |
+	\repeat volta 2 {
+	ees1 |
+	s1 |
+	c1:m | \myEndLine
+	s2 f4:m7 bes4:7 |
+	ees1 |
+	s1 |
+	c1:m | \myEndLine
+	s1 |
+	ees1 |
+	s1 |
+	g1:m | \myEndLine
+	s1 |
+	c1:m |
+	g1:m |
+	aes1 | \myEndLine
+	f2:m7 bes2:7 |
+	ees1 |
+	} \alternative {
+	{
+	s2 bes2:7 |
+	ees1 | \myEndLine
+	s2. bes4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f2:m7 bes2:7 | \myEndLineVoltaLast
+	}
+	}
+	ees1 |
+	s1 |
+	c1:m |
+	s1 | \myEndLine
+	ees1 |
+	\grace { s8 } s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	r2 bes8 c'8 es'8 f'8 |
+	es'1 ~ |
+	es'4 bes8 c'8 es'8 c'8 es'8 g'8 |
+	bes'4. g'8 bes'2 ~ |
+	bes'2. r8 bes'8 |
+	\tuplet 3/2 { c''4 c''4 c''4 } \tuplet 3/2 { c''4 g'4 c''4 } |
+	bes'2. r8 bes'8 |
+	\tuplet 3/2 { c''4 c''4 c''4 } \tuplet 3/2 { c''4 bes'4 as'4 } |
+	bes'2 g'4 f'4 |
+	g'1 ~ |
+	g'4 r4 bes8 c'8 es'8 f'8 |
+	es'1 |
+	es'4 bes8 c'8 es'8 c'8 es'8 g'8 |
+	bes'4. g'8 bes'2 ~ |
+	bes'2. r8 bes'8 |
+	\tuplet 3/2 { c''4 c''4 c''4 } \tuplet 3/2 { c''4 g'4 c''4 } |
+	bes'2. r8 bes'8 |
+	\tuplet 3/2 { c''4 c''4 c''4 } \tuplet 3/2 { c''4 bes'4 as'4 } |
+	bes'2. g'8 f'8 |
+	\tuplet 3/2 { g'4 g'4 f'4 } es'2 ~ |
+	es'2. bes'4 |
+	\repeat volta 2 {
+	es''8 es''8 r8 bes'8 es''8 es''8 r8 bes'8 |
+	es''8 es''8 r8 bes'8 es''8 d''8 c''8 bes'8 |
+	c''8 c''8 r8 g'8 c''8 c''8 r8 g'8 |
+	c''8 c''8 r8 bes'8 c''8 bes'8 c''8 d''8 |
+	es''8 es''8 r8 bes'8 es''8 es''8 r8 bes'8 |
+	es''8 es''8 r8 bes'8 es''8 d''8 c''8 bes'8 |
+	c''8 c''8 r8 g'8 c''8 c''8 r8 g'8 |
+	c''8 c''8 r4 bes8 c'8 es'8 f'8 |
+	es'1 ~ |
+	es'4 bes8 c'8 es'8 c'8 es'8 g'8 |
+	bes'4. g'8 bes'2 ~ |
+	bes'2. r8 bes'8 |
+	\tuplet 3/2 { c''4 c''4 c''4 } \tuplet 3/2 { c''4 g'4 c''4 } |
+	bes'2. r8 bes'8 |
+	\tuplet 3/2 { c''4 c''4 c''4 } \tuplet 3/2 { c''4 as'4 c''4 } |
+	es''2 \tuplet 3/2 { f''4 d''4 bes'4 } |
+	es''1 ~ |
+	} \alternative {
+	{
+	es''4 es''4 \tuplet 3/2 { f''4 d''4 bes'4 } |
+	es''1 ~ |
+	es''2 r4 r8 bes'8 |
+	}
+	{
+	f''4 f''4 \tuplet 3/2 { f''4 es''4 d''4 } |
+	}
+	}
+	es''1 ~ |
+	es''2 \tuplet 3/2 { d''4 es''4 d''4 } |
+	\tuplet 3/2 { d''8 es''8 d''8 } c''2. ~ |
+	c''4 r8 g'8 as'8 bes'8 c''8 d''8 |
+	es''4 r4 \grace { a'8 } bes'4 r4 |
+	\grace { d'8 } es'4 r4 r2 |
+	\endBar
+}
+{% endif %}

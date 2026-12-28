@@ -1,0 +1,135 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Man With The Banjo"
+style = "Jazz"
+composer = "Fritz Schulz-Reichel"
+poet = "Robert Mellin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b0059546-d321-5a6a-8834-4051c6d0fbf5"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Fritz Schultz Reichel, Robert Mellin - The man with the banjo.mxl.
+	- source revision: http://wikifonia.org/node/4893/revisions/6654/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f2 g2:m7 |
+	f2 g2:m7 |
+	f1 |
+	s4 c2.:7 | \myEndLine
+	f1*5/8 f4.:7 |
+	bes1 |
+	f2 d4:m7 g4 |
+	c1 | \myEndLine
+	c4:7 f4 g2:m7 |
+	f2 g2:m7 |
+	f1 |
+	g1:m7 | \myEndLine
+	f1*5/8 f4.:7 |
+	bes2 bes2 |
+	f2 g2:m7 |
+	f1 | \myEndLine
+	bes2 g2:m |
+	a4:m f2. |
+	bes2 c2:7 |
+	f1 | \myEndLine
+	bes2 g2:m |
+	a1:m7 |
+	g2 g2:7 |
+	c1:7 | \myEndLine
+	f2 g2:m7 |
+	f2 g2:m7 |
+	f1 |
+	g1:m7 | \myEndLine
+	f2 c2:m7 |
+	bes1 |
+	f2 g4:m7 c4:7 |
+	f1 | \myEndLine
+	}
+	f1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	c'4 f'4 g'8 a'4. |
+	c'4 f'4 g'8 a'4. |
+	c'4 f'4 a'8 bes'8 c''4 |
+	a'4 g'2. |
+	c'4 f'4 g'8 a'4. |
+	d'4 g'4 a'8 bes'4. |
+	a'4 f'4 a'8 f'8 a'4 |
+	g'1 |
+	c'4 f'4 g'8 a'4. |
+	c'4 f'4 g'8 a'4. |
+	c'4 f'4 a'8 bes'8 c''4 |
+	a'4 g'2. |
+	c'4 f'4 g'8 a'4. |
+	d'4 g'4 a'8 bes'4. |
+	a'4 f'4 a'8 f'8 g'4 |
+	f'1 |
+	d''4 d''4 d''8 d''8 d''8 d''8 |
+	c''4 c''2. |
+	d''8 d''8 d''8 d''8 c''4 bes'4 |
+	c''1 |
+	d''8 d''8 d''8 d''8 d''4 d''4 |
+	c''4 a'2 f'8 f'8 |
+	a'4 r4 g'4 r4 |
+	c'1 |
+	c'4 f'4 g'8 a'4. |
+	c'4 f'4 g'8 a'4. |
+	c'4 f'8 g'8 a'8 bes'8 c''4 |
+	a'4 g'2. |
+	c'4 f'4 g'8 a'4. |
+	d'4 g'4 a'8 bes'4. |
+	a'4 f'4 a'8 f'8 g'4 |
+	f'1 |
+	}
+	f'1 |
+	\endBar
+}
+{% endif %}

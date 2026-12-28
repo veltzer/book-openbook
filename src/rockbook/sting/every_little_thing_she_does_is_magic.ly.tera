@@ -1,0 +1,124 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Every Little Thing She Does Is Magic"
+style = "Rock"
+composer = "Sting"
+poet = "Sting"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f95b76d4-d7ef-5154-a0ef-223d1a5716fd"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Sting - Every Little Thing She Does Is Magic.mxl.
+	- source revision: http://wikifonia.org/node/146/revisions/150/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the written key and meter changes at source measures 13, 14.
+	- converted archived MusicXML forward elements to spacer rests.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 24; the archive places successive symbols at the same offset.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	g2 g2/a |
+	g1*5/8/b a4./cis |
+	g2 g2/a | \myEndLine
+	g2/b a2/cis |
+	g1*9/16 g4../a |
+	s16 g2/b a4../cis |
+	s1 | \myEndLine
+	s2 d2 |
+	s8. d1*185/1024/cis a1*135/1024/cis d2 |
+	s16 a8 d4/cis a16/cis d2 |
+	s16 a8 d4/cis a16/cis d2 | \myEndLine
+	a8. d4/cis a16/cis |
+	bes2 c2/f |
+	s16 g4.. g2/a |
+	s8 g4./b a2/cis | \myEndLine
+	s16 bes1*125/256 c1*115/256/f |
+	bes2 c2/f |
+	bes1*9/16 a4..:m7 |
+	g2:m7 a2:m7 | \myEndLine
+	g2:m7 a2:m7 |
+	bes2 a2:m7 |
+	bes2 c2 |
+	bes2 a4 c4 | \myEndLine
+	bes2 c2 |
+	bes2 c2 |
+	d1*205/1024 g1*819/1024 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\textMark \markup { \musicglyph "scripts.segno" } s2. a'16 b'8. |
+	d''8 cis''16 d''16 ~ d''16 cis''8 d''16 ~ d''16 fis''8. r16 b'16 cis''16 d''16 ~ |
+	\tuplet 3/2 { d''8 cis''8 d''8 } cis''8 d''8 fis''8. b'16 ~ b'16 cis''8. ~ |
+	cis''16 a'8. ~ a'2 r4 |
+	r2 r4 r16 a'16 b'16 d''16 ~ |
+	d''8 cis''16 d''16 ~ d''16 cis''8 d''16 ~ d''16 fis''8 b'16 ~ b'16 cis''8 d''16 ~ |
+	d''16 cis''8 d''16 ~ d''16 cis''8 d''16 ~ d''16 fis''8. r16 b'16 d''16 fis''16 ~ |
+	fis''2. r4 |
+	r2 r4 a''16 a''16 a''16 a''16 |
+	e''8 d''16 e''16 ~ e''16 d''8 fis''16 ~ fis''16 a'8. a''16 a''16 a''16 a''16 |
+	e''16 d''8 e''16 ~ e''16 d''8 fis''16 ~ fis''8 r8 a''16 a''16 a''16 a''16 |
+	e''16 d''8 e''16 ~ e''16 d''8 fis''16 ~ fis''16 a'8. a''16 a''16 a''16 a''16 |
+	\time 2/4 e''16 d''8 e''16 ~ e''16 d''8 d''16 ~ |
+	\time 4/4 \textMark \markup { \musicglyph "scripts.coda" } d''1 ~ |
+	d''2 r2 |
+	r2 r4 r8 a'16 b'16 |
+	\textMark \markup { \musicglyph "scripts.coda" } d''1 |
+	\textMark \markup { \musicglyph "scripts.segno" } e''2 r2 ^ "D.S. al Coda" |
+	\tuplet 3/2 { r8 g''8 f''8 } d''8 f''16 e''16 ~ e''16 g''16 c''8 r4 |
+	r16 bes'16 g''16 f''16 ~ f''16 f''8 d''16 e''4 r4 |
+	r16 g'16 g''16 f''16 f''8 d''8 e''16 g''16 c''8 r4 |
+	r16 g'16 g''16 f''16 ~ f''16 f''16 g''8 e''8 r8 \tuplet 3/2 { r8 f''8 e''8 } |
+	d''8 d''8 d''8 d''16 d''16 ~ d''16 d''8. r16 d''16 d''16 d''16 ~ |
+	d''16 d''8 d''16 ~ d''16 d''16 d''8 ~ d''4 r16 d''16 d''16 d''16 ~ |
+	d''16 d''8 d''16 ~ d''16 d''8 d''16 ~ d''16 d''8. \tuplet 3/2 { r8 d''8 d''8 } |
+	d''4 d''4 d''4 d''4 |
+	d''2 r4 a''16 a''16 a''16 a''16 |
+	\endBar
+}
+{% endif %}

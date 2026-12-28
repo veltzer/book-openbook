@@ -1,0 +1,133 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Angels Started Singing"
+style = "Pop"
+composer = "Celestine Akins"
+poet = "Celestine Akins"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d69c9e25-51b6-58a0-95d7-acf96e845200"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Celestine Akins - The Angels Started Singing.mxl.
+	- source revision: http://wikifonia.org/node/15834/revisions/21244/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1 |
+	bes1 |
+	bes1 |
+	bes4 f2. | \myEndLine
+	f1 |
+	bes1 |
+	bes1 |
+	bes4 f2. | \myEndLine
+	f1 |
+	bes1 |
+	bes1 |
+	f1 | \myEndLine
+	f1*5/8 bes4. |
+	bes1 |
+	s8 bes2.. |
+	f1 | \myEndLine
+	\repeat volta 2 {
+	f1 |
+	bes1 |
+	bes1 |
+	bes4 f2. | \myEndLine
+	f1 |
+	bes1 |
+	bes1 |
+	s8 f2.. | \myEndLine
+	f1 |
+	bes1 |
+	bes1 |
+	bes4 f2. | \myEndLine
+	f1 |
+	bes1 |
+	bes2. f4 |
+	f1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	a8 c'8 f'4 a'8 g'4 f'8 |
+	d'2. r4 |
+	d'8 e'8 g'4 f'4 e'8 d'8 |
+	f'4 c'2 r4 |
+	a8 c'8 f'4 e'8 d'4 c'8 |
+	bes2. r4 |
+	g8 a8 bes4 d'8 f'4 e'8 |
+	d'4 c'2 r4 |
+	a4 c'8 a'4 g'8 f'8 e'8 |
+	d'2 r4 bes4 |
+	d'8 f'8 g'4 f'8 e'8 d'4 |
+	c'2. r4 |
+	a8 c'8 f'4 e'8 d'8 c'4 |
+	bes2. r4 |
+	g8 a8 bes4 c'8 d'4 e'8 |
+	f'2. r4 |
+	\repeat volta 2 {
+	a8 c'8 f'4 a'8 g'4 f'8 |
+	d'2. r4 |
+	d'8 e'8 g'8 f'4 e'4 d'8 |
+	f'4 c'2 r4 |
+	a8 c'8 f'4 e'8 d'8 c'4 |
+	bes2. r4 |
+	a8 bes4 c'4 d'8 e'8 d'8 ~ |
+	d'8 c'2 r8 r4 |
+	a4 c'8 a'4 g'8 f'8 e'8 |
+	d'2. r4 |
+	bes4 d'8 f'8 g'4 f'8 e'8 |
+	d'4 c'2 r4 |
+	a8 c'8 f'4 e'8 d'8 c'4 |
+	bes2 r4 g8 a8 |
+	bes4 c'8 d'4 e'8 f'4 ~ |
+	f'2. r4 |
+	}
+	\endBar
+}
+{% endif %}

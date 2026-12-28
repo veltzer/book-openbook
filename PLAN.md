@@ -5,14 +5,14 @@ genre books from the scanned books in `real_books_archive.gi/`. Last updated 202
 
 ## Status
 
-- `src/openbook/` holds 3908 tunes, jazz and standards only, in one
+- `src/openbook/` holds 3958 tunes, jazz and standards only, in one
   directory per first character of the file name
   (`src/openbook/b/blue_bossa.ly.tera`, `src/openbook/7/728.ly.tera`). A song of
   another genre goes to that genre's book, a directory of its own:
-  `src/country/` (227), `src/pop/` (667, TV themes too), `src/rockbook/`
-  (224, one directory per artist), `src/folk/` (350), `src/gospel/` (191,
-  hymns too), `src/christmas/` (130), `src/israeli/` (12),
-  `src/classical/` (78). Show tunes stay in the openbook.
+  `src/country/` (241), `src/pop/` (767, TV themes too), `src/rockbook/`
+  (263, one directory per artist), `src/folk/` (465), `src/gospel/` (258,
+  hymns too), `src/christmas/` (139), `src/israeli/` (12),
+  `src/classical/` (84). Show tunes stay in the openbook.
 - A new book needs a directory, its driver, book and index stanzas in
   `rsconstruct.toml`, a title in `BOOK_TITLES` (`scripts/drivers.py`), its
   prefix in `scripts/check_all.py`, and a card and an entry in the search
@@ -24,17 +24,17 @@ genre books from the scanned books in `real_books_archive.gi/`. Last updated 202
   New_Real_1 93, New_Real_3 89, New_Real_2 71, Colorado_Cookbook 64,
   rbk1 58, Jazz_Bible_50s 24, StandardsBook 16, TV_Fakebook 15,
   TheBook 12, 557_Standards 12, Worlds_Greatest_Fake_Book 7, Jazz_LTD 1.
-- 2338 more Wikifonia imports (batch 8 with 34 tunes, batch 9 with 200,
+- 2738 more Wikifonia imports (batch 8 with 34 tunes, batch 9 with 200,
   batch 10 with 504, batch 11 with 200, mostly for the genre books,
   batch 12 with 300 public-domain tunes, batch 13 with 100 tunes added
   serially in batches of 10, batches 14, 15 and 16 with 200 tunes each
-  added serially in twenty batches of 10, and batch 17 with 400 tunes added
-  serially in forty batches of 10) are recorded in
-  `doc/IMPORT_PROOFREADING.md`. The archive still holds a couple hundred
-  convertible tunes that are not duplicates, mostly lesser-known regional,
-  gospel and Hungarian songs (batch 12 took nearly every traditional,
-  classical and pre-1931 tune that converts cleanly); the converter
-  is not in the repository.
+  added serially in twenty batches of 10, and batches 17 and 18 with 400
+  tunes each added serially in forty batches of 10) are recorded in
+  `doc/IMPORT_PROOFREADING.md`. Almost every single-voice convertible tune
+  in the Wikifonia archive has now been imported; what remains are mostly
+  multi-voice/chord-note scores, transposing parts, irregular-bar files,
+  and a small tail of short Hungarian folk tunes; the converter is not in
+  the repository.
 - None of the scan transcriptions is proofread; each file's Doc TODO lists
   the bars whose reading was uncertain.
 - Duplicate uuids fail the build (`scripts/check_all.py`, tested in

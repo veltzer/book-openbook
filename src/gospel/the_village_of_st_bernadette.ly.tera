@@ -1,0 +1,112 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Village Of St. Bernadette"
+style = "Gospel"
+composer = "Eula Parker"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3f2ca065-5ccb-5a3f-aceb-c0076458eb24"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Eula Parker - The Village Of St. Bernadette.mxl.
+	- source revision: http://wikifonia.org/node/20465/revisions/27045/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f2. |
+	f2.:maj7 |
+	bes2.:maj7/f |
+	f2. | \myEndLine
+	d2.:m |
+	s2. |
+	g2.:7 |
+	c2:7sus4 c4:7 | \myEndLine
+	bes2.:maj7 |
+	a2.:m7 |
+	g2.:m7 |
+	f2.:maj7 | \myEndLine
+	d2.:m |
+	bes4:6 a4:dim g4:m7 |
+	f2/c g4:m7/c |
+	f4:6 f2 | \myEndLine
+	bes2. |
+	f2. |
+	c2.:7 |
+	a2:m7 d4:7 | \myEndLine
+	g2:m7 c4:7 |
+	f2 fis4:dim |
+	g2:m7 c4:7 |
+	f2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key f \major
+
+	a'2 f'8 d'8 |
+	c'2 c'4 |
+	a'4 f'4 d'4 |
+	c'2. |
+	f'2 f'8 f'8 |
+	f'4 g'4 a'4 |
+	g'4 e'4 d'4 |
+	c'2. |
+	a'2 f'8 d'8 |
+	c'2 c'4 |
+	a'4 f'4 d'4 |
+	c'2 c'4 |
+	f'4 f'4 f'4 |
+	g'4 a'4 bes'4 |
+	a'4 f'4 f'4 |
+	f'2 c'4 |
+	bes'2 bes'4 |
+	a'2 a'4 |
+	g'4 g'4 g'4 |
+	c''2 a'4 |
+	bes'2 bes'4 |
+	a'2 a'4 |
+	g'4 g'4 a'8 g'8 |
+	f'2 r4 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,125 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Key To Love"
+style = "Jazz"
+composer = "Charles Williams"
+poet = "John Moran"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "09c25893-f111-568c-91e2-9f5964eb4540"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Charles Williams, John Moran - The Key To Love.mxl.
+	- source revision: http://wikifonia.org/node/16494/revisions/21932/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	ees1 |
+	ees1:6 |
+	f1:m |
+	bes1:7 | \myEndLine
+	ees2 ges2:dim |
+	f1:m7 |
+	aes1:m6 |
+	g2.:aug7 g4:7 | \myEndLine
+	ees1:7 |
+	aes1:6 |
+	des1:7 |
+	ges2.:6 ges4:7 | \myEndLine
+	bes1 |
+	ees1:dim |
+	ees2 f2:7 |
+	bes1:7 | \myEndLine
+	ees1 |
+	ees1:6 |
+	f1:m |
+	bes1:7 | \myEndLine
+	ees2 ges2:dim |
+	f1:m7 |
+	s1 |
+	s1 | \myEndLine
+	}
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	\repeat volta 2 {
+	g'4 bes'2 bes4 |
+	c'1 |
+	as'4 c''2 c'4 |
+	d'1 |
+	bes'2 es''4 d''8 c''8 |
+	es''4 as'2. |
+	ces''4 es'2 f'4 |
+	g'2. r4 |
+	g'4 bes'2 g'8 es'8 |
+	f'1 |
+	f'4 as'2 f'8 des'8 |
+	es'4 bes'2 bes'4 |
+	bes'4 f'4 d'4 es'8 f'8 |
+	ges'4 d''2 c''4 |
+	bes'4 g'4 es'4 d'8 es'8 |
+	e'4 f'2 fis'4 |
+	g'4 bes'2 bes4 |
+	c'1 |
+	as'4 c''2 c'4 |
+	d'1 |
+	bes'2 es''4 d''8 c''8 |
+	es''4 as'2 bes'4 |
+	ces''2 d'2 |
+	es'2 r2 |
+	}
+	ces''2. des''4 |
+	es''2 es''2 |
+	es''1 ~ |
+	es''2. r4 |
+	\endBar
+}
+{% endif %}

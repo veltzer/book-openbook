@@ -1,0 +1,123 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Don't Dream In Black And White"
+style = "Pop"
+composer = "Kevin Cavanaugh, Chris Caruso"
+poet = "Kevin Cavanaugh"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "588fbc99-994e-59da-880c-cf03baeea8c4"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Kevin Cavanaugh - Chris Caruso, Kevin Cavanaugh - I DON'T DREAM IN BLACK AND WHITE.mxl.
+	- source revision: http://wikifonia.org/node/13101/revisions/18593/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 5, 15.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 20, 25: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a1:maj7 |
+	s1 |
+	f2..:maj7 g8:9 |
+	s1 | \myEndLine
+	\repeat volta 2 {
+	ees1/f |
+	f1/g |
+	e4.:m b8:m7/d g2 |
+	c2:9 b2:m7 | \myEndLine
+	a2..:m9 d8:sus4 |
+	d1 |
+	g1:9 |
+	c1:9 | \myEndLine
+	g1:9 |
+	s1 |
+	}
+	d8 g4 g1*5/8 |
+	ees1 | \myEndLine
+	f1/ees |
+	d1:m7 |
+	f4./g g1*5/8 |
+	ees1 | \myEndLine
+	f1/ees |
+	d4:m7 g2. |
+	d2:m7 g2 |
+	d1*5/16:m9 g1*11/16 | \myEndLine
+	d2:m7 g2 |
+	a1:9 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	cis''2 ~ cis''8 d''8 cis''8 e''8 ~ |
+	e''8 d''8 ~ d''8 cis''8 ~ cis''8 a'8 ~ a'8 e'8 |
+	a'8 g'8 g'4 ~ g'8 e'8 g'8 fis'8 ~ |
+	fis'8 e'8 ~ e'8 d'8 ~ d'2 |
+	\repeat volta 2 {
+	\key g \major r4 r4 g4 c'4 |
+	a2. r8 b8 |
+	b8 e'8 e'8 fis'8 fis'8 g'8 ~ g'8 b8 |
+	b8 g'8 g'8 a'8 g'8. fis'16 ~ fis'8 g'8 |
+	g'4 c'4 ~ c'8 c'8 d'8 d'8 ~ |
+	d'2 r4 fis'8 g'8 |
+	fis'8 d'8 d'8 b8 b2 |
+	r2 r4 e'8 e'8 |
+	e'8 d'8 d'8 b8 b2 ~ |
+	b2 r4 r4 |
+	}
+	\key es \major r8 r4 r4 g'8 g'8 g'8 ~ |
+	g'2 r4 f'4 |
+	a'8 bes'16 a'16 ~ a'8 bes'8 a'8 g'8 f'8 g'8 ~ |
+	g'8 d'8 ~ d'4 ~ d'4. d'8 |
+	f'8 g'8 g'8 f'16 g'16 ~ g'8 a'8 ~ a'8 bes'8 ~ |
+	bes'8 bes'8 ~ bes'8 g'8 g'4. f'8 ~ |
+	f'2 r4 c'8 c'8 |
+	c'8 c'16 c'16 ~ c'16 c'16 d'8 ~ d'8 d'8 ~ d'4 |
+	r4 r4 r4 d'8 d'8 |
+	e'8 e'16 e'16 ~ e'16 f'16 e'8 ~ e'8 d'8 ~ d'4 ~ |
+	d'2 ~ d'2 |
+	cis'1 |
+	\endBar
+}
+{% endif %}

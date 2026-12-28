@@ -1,0 +1,169 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Dankie"
+style = "Gospel"
+composer = "Martin Gotthard Schneider"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "84e25491-afd3-5894-a779-f84cd88ed876"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/M.G. Schneider - Dankie.mxl.
+	- source revision: http://wikifonia.org/node/15188/revisions/20259/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 10, 19.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	ees2 c2:m |
+	f2:m g4:m bes4:7 |
+	ees2 c2:m |
+	f2:m bes2:7 | \myEndLine
+	ees2 c2:m |
+	f4:m c4:7 f4:m c4:m |
+	ees2 f4:m7 bes4:7 |
+	} \alternative {
+	{
+	ees2 bes2:aug | \myEndLineVoltaNotLast
+	}
+	{
+	ees2. b4:7 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	e2 cis2:m |
+	fis2:m gis4:m b4:7 |
+	e2 cis2:m |
+	fis2:m7 b2:7 | \myEndLine
+	e4 cis2.:m |
+	f4:m cis4:7 f4:m cis4:m |
+	e2 fis4:m7 b4:7 |
+	} \alternative {
+	{
+	e2 b2:aug | \myEndLineVoltaNotLast
+	}
+	{
+	e2 c2:7 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	f2 d2:m |
+	g2:m a4:m c4:7 |
+	f4 d2.:m |
+	g2:m7 c2:7 | \myEndLine
+	f4 d2.:m |
+	g4:m d4:7 g4:m d4:m |
+	e2. c4:7 |
+	} \alternative {
+	{
+	f2 c2:aug | \myEndLineVoltaNotLast
+	}
+	{
+	e2. c4:aug | \myEndLineVoltaLast
+	}
+	}
+	f2 d2:m |
+	g2:m g4:m d4:m |
+	f2 g2:m |
+	bes2. f4 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key es \major
+
+	\repeat volta 2 {
+	es'4 es'4 ~ es'8 es'8 es'8 es'8 |
+	f'4 f'4 g'4 g'4 |
+	es'4 es'4 ~ es'8 es'8 es'8 es'8 |
+	c'4 c'4 bes2 |
+	es'4 es'4 ~ es'8 es'8 f'8 g'8 |
+	as'4 g'4 f'4 es'4 |
+	bes4 es'4 es'4 d'4 |
+	} \alternative {
+	{
+	es'2 r2 |
+	}
+	{
+	es'2. r4 |
+	}
+	}
+	\repeat volta 2 {
+	\key e \major e'4 e'4 ~ e'8 e'8 e'8 e'8 |
+	fis'4 fis'4 gis'4 gis'4 |
+	e'4 e'4 ~ e'8 e'8 e'8 e'8 |
+	cis'4 cis'4 b2 |
+	e'4 e'4. e'8 fis'8 gis'8 |
+	a'4 gis'4 fis'4 e'4 |
+	b4 e'4 e'4 dis'4 |
+	} \alternative {
+	{
+	e'2 r2 |
+	}
+	{
+	e'2 r4 r4 |
+	}
+	}
+	\repeat volta 2 {
+	\key f \major f'4 f'4 ~ f'8 f'8 f'8 f'8 |
+	g'4 g'4 a'4 a'4 |
+	f'4 f'4 ~ f'8 f'8 g'8 a'8 |
+	d'4 d'4 c'2 |
+	f'4 f'4 ~ f'8 f'8 g'8 a'8 |
+	bes'4 a'4 g'4 f'4 |
+	c'4 f'4 f'4 e'4 |
+	} \alternative {
+	{
+	f'2 r2 |
+	}
+	{
+	f'2. r4 |
+	}
+	}
+	f'4 f'4 ~ f'8 f'8 g'8 a'8 |
+	bes'4 a'4 g'4 f'4 |
+	c'4 f'4 f'4 e'4 |
+	f'2. r4 |
+	\endBar
+}
+{% endif %}

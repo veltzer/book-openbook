@@ -1,0 +1,129 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Sally"
+style = "Jazz"
+composer = "Will E. Haines, Harry Leon, Leo Towers"
+poet = "Will E. Haines, Harry Leon, Leo Towers"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f4374d4f-6295-5760-a86e-e3c3e49af816"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Will E. Haines, Harry Leon and Leo Towers - Sally.mxl.
+	- source revision: http://wikifonia.org/node/9517/revisions/13007/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2. |
+	e2.:7 |
+	f2. |
+	s2. | \myEndLine
+	c2./g |
+	g2.:aug7 |
+	c2. |
+	g2.:7 | \myEndLine
+	c2. |
+	e2.:7 |
+	f2. |
+	s2. | \myEndLine
+	c2./g |
+	g2.:aug7 |
+	c2. |
+	c2.:7 | \myEndLine
+	f2.:m |
+	s2. |
+	c2. |
+	c2.:7 | \myEndLine
+	f2.:m |
+	s2. |
+	c2. |
+	d4:m7 g2:7 | \myEndLine
+	c2. |
+	e2.:7 |
+	f2. |
+	s2. | \myEndLine
+	c2./g |
+	d2:m7 g4:7 |
+	c2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	e'4 g'2 |
+	gis'4 e''2 |
+	d''4 c''4 a'4 |
+	f'4 c'4. d'8 |
+	e'4 g'4. e'8 |
+	dis'4 b'4. b'8 |
+	g'2. ~ |
+	g'2. |
+	e'4 g'2 |
+	gis'4 e''2 |
+	d''4 c''4 a'4 |
+	f'4 c'4. d'8 |
+	e'4 g'4. e'8 |
+	dis'4 g'4 a'4 |
+	c''2. ~ |
+	c''2. |
+	c''4 bes'4 as'4 |
+	as'4 bes'4 c''4 |
+	c''4 g'2 ~ |
+	g'2. |
+	c''4 bes'4 as'4 |
+	as'4 bes'4 c''4 |
+	c''4 g'2 |
+	e'4 d'2 |
+	e'4 g'2 |
+	gis'4 e''2 |
+	d''4 c''4 a'4 |
+	f'4 c'4. d'8 |
+	e'4 g'4. gis'8 |
+	a'4 c''4 d''4 |
+	c''2. ~ |
+	c''2. |
+	\endBar
+}
+{% endif %}

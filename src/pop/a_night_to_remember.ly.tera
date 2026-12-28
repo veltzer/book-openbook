@@ -1,0 +1,143 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Night To Remember"
+style = "Pop"
+composer = "Celestine Akins"
+poet = "Celestine Akins"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "8c0ae868-056b-58d3-9d0b-fa1dd7923785"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Celestine Akins - A Night to Remember.mxl.
+	- source revision: http://wikifonia.org/node/15857/revisions/21261/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2 c2 |
+	c2 c2 |
+	f1 |
+	d2.:m c4 | \myEndLine
+	c2. c4 |
+	d1:m |
+	d4:m f2. |
+	d2:m c2 | \myEndLine
+	c2 c2 |
+	c2. c4 |
+	s4 f2. |
+	c1 | \myEndLine
+	c1 |
+	c4 d2.:m |
+	d2:m f2 |
+	f2. c4 | \myEndLine
+	c1 |
+	c4 c2 d4:m |
+	d1*5/8:m d4:m d8:m |
+	d8:m d2..:m | \myEndLine
+	d1:m |
+	c1 |
+	s4 c2. |
+	d1:m | \myEndLine
+	d2:m c2 |
+	c4 c2. |
+	c1 |
+	c2. d4:m | \myEndLine
+	d1:m |
+	f2. d4:m |
+	s4 c2. |
+	c2. c4 | \myEndLine
+	c4 c2 c4 |
+	f2. d4:m |
+	d2.:m d4:m |
+	d2:m f2 | \myEndLine
+	c1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	c'4 a'4 g'2 ~ |
+	g'2 g4 g'4 |
+	f'2. e'4 |
+	d'4 e'4 f'4 g'4 ~ |
+	g'2 r4 g4 |
+	d'2. e'4 |
+	d'4 c'2. |
+	d'2 e'2 ~ |
+	e'4 r4 c'4 a'4 |
+	g'2. g4 |
+	g'4 f'2. |
+	e'4 d'4 e'4 f'4 |
+	g'2. r4 |
+	g4 d'2. |
+	e'4 d'4 c'2 ~ |
+	c'4 d'2 c'4 ~ |
+	c'2. r4 |
+	c'4 d'4 c'4 a'4 ~ |
+	a'2 ~ a'8 a'4 c''8 ~ |
+	c''8 b'2. r8 |
+	a'4 eis'4 e'4 eis'4 |
+	g'2. ~ g'8 r8 |
+	r4 g4 a4 g4 |
+	f'2. r4 |
+	f'4 a'4 g'2 ~ |
+	g'4 f'4 e'4 d'4 |
+	e'2. r4 |
+	c'4 d'4 c'4 a'4 ~ |
+	a'2 a'4 c''4 |
+	b'2. a'4 |
+	f'4 e'4 eis'4 g'4 ~ |
+	g'2 r4 g'4 |
+	e'4 c'4 d'4 e'4 |
+	f'2 r4 d'4 |
+	c'4 b4 c'4 d'4 ~ |
+	d'2 e'2 |
+	c'1 |
+	}
+	\endBar
+}
+{% endif %}

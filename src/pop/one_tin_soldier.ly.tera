@@ -1,0 +1,139 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "One Tin Soldier"
+style = "Pop"
+composer = "Dennis Lambert, Brian Potter"
+poet = "Dennis Lambert, Brian Potter"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1833dd03-1f90-5fab-aff0-fe7ef3822dd8"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Brian Potter, Dennis Lambert - One Tin Soldier.mxl.
+	- source revision: http://wikifonia.org/node/9397/revisions/12862/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 8, 9, 18, 19, 21, 22, 24, 25.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 9, 19, 20, 22, 23, 25, 26; the archive places successive symbols at the same offset.
+	- check the first ending at source measure 18: the archived bracket stops before its repeat sign and was extended to it.
+	- check the first ending at source measure 21: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 3 {
+	f2 c2 |
+	d1:m |
+	bes2 f2 |
+	g1:m7 | \myEndLine
+	f2 c2 |
+	d1:m |
+	bes2 f2 |
+	g2.:m7 | \myEndLine
+	f1*1/3 bes1*1/3 f1*1/3 |
+	s2 a2:m |
+	bes4.. f1*9/16 |
+	s2 a2:m | \myEndLine
+	bes2 f2 |
+	bes2 a2:m |
+	bes2 f2 |
+	s2 bes2 | \myEndLine
+	s1 |
+	} \alternative {
+	{
+	bes2 |
+	f2 bes2 |
+	f2 bes4 f4 | \myEndLineVoltaNotLast
+	}
+	{
+	bes2 |
+	f2 bes2 |
+	f4 bes4 f2 | \myEndLineVoltaNotLast
+	}
+	{
+	bes2 | \myEndLineVoltaLast
+	}
+	}
+	f2 bes2 |
+	f1*1/3 bes1*1/3 f1*1/3 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 3 {
+	a'16 c''8. c''8 a'8 g'8 c''8 c''16 g'8. |
+	f'8 a'8 a'16 f'8. f'8 a'16 a'16 ~ a'4 |
+	d'8 f'16 f'16 ~ f'8 d'16 c'16 c'8 f'16 f'16 ~ f'8 c'8 |
+	d'8 f'16 f'16 ~ f'16 a'8. g'8 g'16 f'16 g'4 |
+	a'8 c''16 c''16 ~ c''8 a'8 g'8 c''16 c''16 ~ c''16 g'8. |
+	f'8 a'8 a'8 f'16 f'16 ~ f'8 a'16 a'16 ~ a'4 |
+	d'8 f'16 f'16 ~ f'8 d'8 c'16 f'8 f'16 ~ f'8. c'16 |
+	\time 3/4 d'16 f'8 f'16 ~ f'8 a'8 g'8 f'8 |
+	\time 4/4 f'1 |
+	f''16 f''16 f''16 g''16 f''8 f''8 e''16 d''16 c''8 c''4 |
+	d''16 c''16 d''16 c''16 d''16 c''16 c''16 c''16 ~ c''2 |
+	f''16 f''16 f''16 f''16 f''16 g''8. e''16 d''16 c''16 c''16 ~ c''4 |
+	d''16 c''16 d''16 c''16 d''8 c''16 c''16 ~ c''4 r8. c''16 |
+	f''16 f''16 f''16 f''16 f''16 g''8. e''16 d''16 c''8 ~ c''4 |
+	d''8 d''16 c''16 ~ c''8 bes'8 c''4 r8 f'16 f'16 |
+	a'16 c''8. c''8 c''8 d''8 f''4. ~ |
+	f''2 r4 f'8 f'8 |
+	} \alternative {
+	{
+	\time 2/4 a'16 g'16 f'8 f'8 f'16 f'16 ~ |
+	\time 4/4 f'1 |
+	r2 r2 |
+	}
+	{
+	\time 2/4 a'16 g'16 f'8 f'8 f'16 f'16 ~ |
+	\time 4/4 f'1 |
+	r2 r2 |
+	}
+	{
+	\time 2/4 a'16 g'16 f'8 f'8 f'16 f'16 ~ |
+	}
+	}
+	\time 4/4 f'1 ~ |
+	f'1 \fermata |
+	\endBar
+}
+{% endif %}
