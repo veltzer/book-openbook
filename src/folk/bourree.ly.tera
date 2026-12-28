@@ -1,0 +1,170 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Bourree"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "ef447507-63ca-50a3-8b9d-385f9ae36c82"
+location = "TheSession:5233"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/5233#setting17488, barndance).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d1:m |
+	c1 |
+	bes1 |
+	} \alternative {
+	{
+	a1 | \myEndLineVoltaNotLast
+	}
+	{
+	a1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	f1 |
+	s1 |
+	s1 |
+	c1 | \myEndLine
+	s2 a2 |
+	d1:m |
+	g2:m a2 |
+	} \alternative {
+	{
+	d1:m | \myEndLineVoltaNotLast
+	}
+	{
+	d1:m | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	d1:m |
+	c1 |
+	bes1 |
+	} \alternative {
+	{
+	a1 | \myEndLineVoltaNotLast
+	}
+	{
+	a1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	f1 |
+	s1 |
+	s1 |
+	c1 | \myEndLine
+	s2 a2 |
+	d1:m |
+	g2:m a2 |
+	} \alternative {
+	{
+	d1:m | \myEndLineVoltaNotLast
+	}
+	{
+	d1:m | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \minor
+
+	\repeat volta 2 {
+	d''2 d''4 e''8 f''8 |
+	g''4 c''4 c''4 c''4 |
+	d''4 f''4 e''4 d''4 |
+	} \alternative {
+	{
+	cis''4 a'4 a'2 |
+	}
+	{
+	c''4 a'4 a'4 a''8 g''8 |
+	}
+	}
+	\repeat volta 2 {
+	f''4 f''4 f''4 a''8 g''8 |
+	f''4 f''4 f''4 a''8 g''8 |
+	f''4 a''4 f''4 a''4 |
+	g''4 e''4 c''4 g''4 |
+	e''8 f''8 g''4 e''8 f''8 g''4 |
+	f''4 d''4 d''8 e''8 f''8 g''8 |
+	a''4 g''8 f''8 e''4. d''8 |
+	} \alternative {
+	{
+	d''2. a''8 g''8 |
+	}
+	{
+	d''1 |
+	}
+	}
+	\repeat volta 2 {
+	f'2 a'4 g'8 a'8 |
+	c''4 g'4 e'4 g'4 |
+	bes'4 d''4 c''4 bes'4 |
+	} \alternative {
+	{
+	a'4 e'4 g'2 |
+	}
+	{
+	a'4 e'4 e'4 r4 |
+	}
+	}
+	\repeat volta 2 {
+	a'4 c''4 a'4 r4 |
+	a'4 c''4 a'4 r4 |
+	a'4 c''4 a'4 c''4 |
+	e''4 c''4 g''4 c''4 |
+	c''2 cis''2 |
+	d''4 a'4 f'8 g'8 a'8 bes'8 |
+	c''4 bes'4 a'4 g'4 |
+	} \alternative {
+	{
+	f'2. r4 |
+	}
+	{
+	f'4 a'4 f'2 |
+	}
+	}
+	\endBar
+}
+{% endif %}

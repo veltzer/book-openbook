@@ -1,0 +1,126 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Ur-Chnoc Chein Mhic Cainte"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "c067f382-a36b-54c2-bb1a-eb5d96e4ea8e"
+location = "TheSession:5487"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/5487#setting5487, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \minor
+
+	\partial 4 f'4 |
+	bes'4. c''8 bes'4 |
+	a'2 f'8 d'8 |
+	es'8 c'4. d'4 |
+	bes2 bes8 c'8 |
+	d'4. es'8 f'4 |
+	a'4. bes'8 c''4 |
+	bes'2 a'4 |
+	f'2 f'4 |
+	bes'4. c''8 bes'4 |
+	a'2 f'8 d'8 |
+	es'8 c'4. d'4 |
+	bes2 bes8 c'8 |
+	d'4. es'8 f'8 d'8 |
+	es'8 c'4. a4 |
+	bes2. |
+	bes2 f'8 es'8 |
+	d'4 f'4 bes'4 |
+	bes'4. bes'8 bes'8 c''8 |
+	d''4. c''8 bes'4 |
+	bes'8 a'4. f'4 |
+	bes'4. c''8 d''4 |
+	c''8 a'4. c''4 |
+	bes'2 a'4 |
+	bes'2 f'4 |
+	bes'4 a'4 f'4 |
+	es'2 g'4 |
+	g'4 f'4 es'4 |
+	d'2 bes8 c'8 |
+	d'4. es'8 f'8 d'8 |
+	es'8 c'4. a4 |
+	bes2. |
+	bes2
+	\endBar
+}
+{% endif %}

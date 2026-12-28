@@ -1,0 +1,80 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Inverness Gathering"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "70227ded-6c7c-5bc7-aa29-4803738c1dc2"
+location = "TheSession:5016"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/5016#setting24043, march).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode A mixolydian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measure 4.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s1 |
+	s1 |
+	s1*9/8 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s2.
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 4 e''8. cis''16 |
+	d''8. cis''16 b'8. cis''16 a'8. b'16 cis''8. a'16 |
+	a''8. g''16 a''8. fis''16 e''8. a''16 a'8 a''8 |
+	\set Timing.measureLength = #(ly:make-moment 9/8) g''4 b'8 a'8 g'4 b'8 a'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) g''4 d''4 d''4 e''8. cis''16 |
+	d''8. cis''16 b'8. cis''16 a'8. b'16 cis''8. a'16 |
+	a''8. a'16 a''8. fis''16 e''8. a''16 a'8 a''8 |
+	g''8. e''16 d''8. b'16 g'8. b'16 d''8. b'16 |
+	e''4 a'4 a'4
+	\endBar
+}
+{% endif %}

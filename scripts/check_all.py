@@ -4,10 +4,16 @@
 Source checks for the song sources, migrated from the old `make check_all`
 target and the retired scripts/check.py to the tera song tree under src/.
 
-Invoked per the rsconstruct explicit-processor contract:
+Invoked either with an explicit file list or via the rsconstruct
+mass_generator contract (which avoids passing 9,000+ paths on bwrap's
+command line):
 
     python -m scripts.check_all \
         --inputs src/... \
+        --output-files out/checks/check_all.stamp
+
+    python -m scripts.check_all \
+        --src-dir src \
         --output-files out/checks/check_all.stamp
 
 On success the stamp file is written; on any finding every error is printed
@@ -252,22 +258,42 @@ class Checker:
 def main() -> int:
     """ main entry point """
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--inputs", nargs="+", required=True)
+    parser.add_argument("--inputs", nargs="+", required=False, default=[])
+    parser.add_argument(
+        "--src-dir", required=False, default=None,
+        help="scan this directory for *.ly.tera files instead of passing --inputs",
+    )
     parser.add_argument(
         "--output-files", nargs="+", required=False, default=[], dest="output_files",
+    )
+    parser.add_argument(
+        "--predict", action="store_true",
+        help="print the JSON manifest of output files for rsconstruct mass_generator",
     )
     parser.add_argument(
         "--json", action="store_true",
         help="emit findings as one JSON object per line on stdout",
     )
     args = parser.parse_args()
+    if not args.inputs and args.src_dir is None:
+        parser.error("one of --inputs or --src-dir is required")
+    paths: list[Path] = [Path(name) for name in args.inputs]
+    if args.src_dir is not None:
+        paths.extend(sorted(Path(args.src_dir).rglob("*.ly.tera")))
+    song_paths = [
+        path for path in paths
+        if str(path).endswith(".ly.tera") and "src/include/" not in str(path)
+    ]
+    if args.predict:
+        sources = [str(path) for path in song_paths]
+        outputs = [{"path": name, "sources": sources} for name in args.output_files]
+        sys.stdout.write(json.dumps({"version": 1, "outputs": outputs}) + "\n")
+        return 0
     checker = Checker()
-    for name in args.inputs:
+    for path in song_paths:
         # inputs may carry this script itself (declared for dependency
         # tracking); the shared include is a template fragment, not a song
-        if not name.endswith(".ly.tera") or "src/include/" in name:
-            continue
-        checker.check_file(Path(name))
+        checker.check_file(path)
     if args.json:
         for finding in checker.findings:
             sys.stdout.write(json.dumps(asdict(finding), ensure_ascii=False) + "\n")

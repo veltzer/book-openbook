@@ -674,13 +674,20 @@ system = ["tidy", "poppler-utils"]
 # produced those files: run a plain `rsconstruct build` first.
 
 # source-convention checks on the song sources; part of the default
-# build since 2026-09-01, when its findings were all fixed
-[processor.explicit.generic.check_all]
+# build since 2026-09-01, when its findings were all fixed. Uses
+# mass_generator so rsconstruct tracks every src/**/*.ly.tera for cache
+# invalidation without passing 9,000+ file paths on bwrap's command line
+# (bwrap refuses more than 9000 arguments).
+[processor.mass_generator.generic.check_all]
 command = "python"
-args = ["-m", "scripts.check_all"]
-inputs = ["scripts/check_all.py"]
-input_globs = ["src/**/*.ly.tera"]
-output_files = ["out/checks/check_all.stamp"]
+args = ["-m", "scripts.check_all", "--src-dir", "src", "--output-files", "out/checks/check_all.stamp"]
+predict_command = "python"
+predict_args = ["-m", "scripts.check_all", "--predict", "--src-dir", "src", "--output-files", "out/checks/check_all.stamp"]
+output_dirs = ["out/checks"]
+src_dirs = ["src"]
+src_extensions = [".tera"]
+src_exclude_dirs = ["src/include"]
+dep_inputs = ["scripts/check_all.py"]
 
 # End-to-end smoke test: engrave the single demo song
 # (src/test/demo.ly.tera → its generated driver → its rendered .ly → pdf+ps).

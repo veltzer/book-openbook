@@ -1,0 +1,106 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Clergy's Lamentation"
+style = "Folk"
+composer = "Turlough O'Carolan"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "3099488c-71f7-54c5-85b2-af4112cacbb0"
+location = "TheSession:5562"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/5562#setting54263, march).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	e1:m |
+	g1 |
+	e2:m g2 |
+	d1 | \myEndLine
+	e1:m |
+	g1 |
+	e2:m g2 |
+	d1 | \myEndLine
+	e1:m |
+	}
+	\repeat volta 2 {
+	e1:m |
+	s2 g2 |
+	s2 d2 | \myEndLine
+	e1:m |
+	s2 g2 |
+	e1:m |
+	g2 e2:m | \myEndLine
+	g1 |
+	e2:m g2 |
+	d1 |
+	e1:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key e \minor
+
+	\repeat volta 2 {
+	b8 a8 b8 d'8 e'4 e'8 fis'8 |
+	g'4 g'8 a'8 b'4 e''8 d''8 |
+	e''8 fis''8 e''8 d''8 b'4 a'8 g'8 |
+	fis'8 g'8 a'8 fis'8 e'8 fis'8 e'8 d'8 |
+	b8 a8 b8 d'8 e'4 e'8 fis'8 |
+	g'4 g'8 a'8 b'4 e''8 d''8 |
+	e''8 fis''8 e''8 d''8 b'4 a'8 g'8 |
+	fis'8 g'8 a'8 b'8 b4 e'4 |
+	e'1 |
+	}
+	\repeat volta 2 {
+	e''4 e''8 d''8 b'8 a'8 b'8 d''8 |
+	e''4 e''8 fis''8 g''4 g''8 a''8 |
+	g''4 b'4 fis''8 e''8 fis''8 g''8 |
+	fis''4 e''4 e''4 e''8 fis''8 |
+	e''4 d''8 b'8 g''4 fis''8 e''8 |
+	e''8 fis''8 e''8 d''8 b'4 a'8 b'8 |
+	g'4 g'8 fis'8 e'4 e'8 fis'8 |
+	g'8 fis'8 g'8 a'8 b'4 b'8 d''8 |
+	e''8 fis''8 e''8 d''8 b'4 a'8 g'8 |
+	fis'8 g'8 a'8 b'8 b4 e'4 |
+	e'1 |
+	}
+	\endBar
+}
+{% endif %}
