@@ -1,0 +1,139 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "My Happiness"
+style = "Pop"
+composer = "Borney Bergantine"
+poet = "Betty Peterson"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1371f7a2-f710-58ee-9320-637675cee75d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Borney Bergantine, Betty Peterson  - My  happiness.mxl.
+	- source revision: http://wikifonia.org/node/6205/revisions/8594/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c2 f2 |
+	s1 |
+	s2 c2 |
+	s1 | \myEndLine
+	s2 g2:7 |
+	s1 |
+	s1 |
+	c1 | \myEndLine
+	s2 f2 |
+	s1 |
+	s2 c2 |
+	s1 | \myEndLine
+	s2 g2:7 |
+	s1 |
+	s1 |
+	c2. c4:7 | \myEndLine
+	f1 |
+	s1 |
+	c1 |
+	s2. g4 | \myEndLine
+	g1 |
+	s1 |
+	d1:7 |
+	g1:7 | \myEndLine
+	c2 f2 |
+	s1 |
+	s2 c2 |
+	s1 | \myEndLine
+	c2 g2:7 |
+	s1 |
+	g1:7 |
+	c1 | \myEndLine
+	}
+	c1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	es'8 f'8 fis'8 g'8 a'4. f'8 |
+	a'1 |
+	c''8 b'8 a'8 as'8 g'4. c'8 |
+	e'1 |
+	b'8 a'8 g'8 ges'8 f'4. cis'8 |
+	d'1 |
+	f'2 e'4 dis'4 |
+	e'1 |
+	e'8 f'8 fis'8 g'8 a'4. f'8 |
+	a'1 |
+	c''8 b'8 a'8 as'8 g'4. c'8 |
+	e'1 |
+	b'8 a'8 g'8 ges'8 f'4. cis'8 |
+	d'1 |
+	f'2 e'4 d'4 |
+	c'2. c'4 |
+	a'4 a'2 gis'8 a'8 |
+	c''2. b'8 a'8 |
+	a'4 g'4 r4 \tuplet 3/2 { g'8 fis'8 a'8 } |
+	g'2. e'8 es'8 |
+	d'4 d'2 g'4 |
+	b'2. ais'8 b'8 |
+	c''4 c''4 r4 \tuplet 3/2 { c''8 b'8 a'8 } |
+	g'1 |
+	e'8 f'8 fis'8 g'8 a'4. f'8 |
+	a'1 |
+	c''8 b'8 a'8 as'8 g'4. c'8 |
+	e'1 |
+	b'8 a'8 g'8 ges'8 f'4. cis'8 |
+	d'1 |
+	f'2 e'4 d'4 |
+	c'1 |
+	}
+	c'1 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}

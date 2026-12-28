@@ -1,0 +1,150 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Three O'Clock In The Morning"
+style = "Jazz"
+composer = "Julian Robledo"
+poet = "Dorothy Terriss"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "08caf63b-b822-55bd-b6d0-7d430e9606e3"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Julian Robledo, Dorothy Terriss - Three O'Clock In The Morning.mxl.
+	- source revision: http://wikifonia.org/node/10106/revisions/19389/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 g4:7 |
+	\repeat volta 2 {
+	c2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2 g4:dim |
+	g2.:7 | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	c2. |
+	c2.:dim |
+	c2. | \myEndLine
+	g2.:7 |
+	c2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	c2.:aug |
+	f2. | \myEndLine
+	a2.:7 |
+	d2.:m |
+	c2.:dim |
+	c2. | \myEndLine
+	s4 g4:7 c4 |
+	d2.:7 |
+	g2.:7 |
+	} \alternative {
+	{
+	c2. | \myEndLine
+	s4 g2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	r2 g'4 |
+	\repeat volta 2 {
+	c'2 b4 |
+	c'4 e'4 g'4 |
+	d''2. |
+	c''2. |
+	b'4 c''4 a'4 |
+	g'2 ais4 |
+	b2. ~ |
+	b4 r4 g'4 |
+	d'2 cis'4 |
+	d'4 fis'4 a'4 |
+	e''2. |
+	d''2. |
+	c''4 b'4 d''4 |
+	c''4 r4 a'4 |
+	g'2. ~ |
+	g'4 r4 g'4 |
+	c'2 b4 |
+	c'4 e'4 g'4 |
+	d''2. |
+	c''2. |
+	c''4 b'4 c''4 |
+	d''4 c''4 gis'4 |
+	a'2. ~ |
+	a'2 r4 |
+	a'4 gis'4 a'4 |
+	c''4 b'4 a'4 |
+	c''2 g'4 |
+	e'4 fis'4 g'4 |
+	e'2. |
+	d'2. |
+	} \alternative {
+	{
+	c'2. |
+	c'4 r4 g'4 |
+	}
+	{
+	c'2. ~ |
+	}
+	}
+	c'2 r4 |
+	\endBar
+}
+{% endif %}

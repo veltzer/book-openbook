@@ -1,0 +1,136 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Couleur Cafe"
+style = "Jazz"
+composer = "Serge Gainsbourg"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3ec10a60-a478-5f14-8fa5-a1016e817166"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Serge Gainsbourg - Couleur Cafe.mxl.
+	- source revision: http://wikifonia.org/node/22761/revisions/29925/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	c2 g2/d |
+	c2 g2/d |
+	\repeat volta 2 {
+	c2 g2/d |
+	c2 g2/d | \myEndLine
+	c2 g2/d |
+	c2 g2/d |
+	c2 g2/d |
+	c2 g2/d | \myEndLine
+	c2 g2/d |
+	c2 g2/d |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	}
+	\repeat volta 2 {
+	c2 g2/d |
+	c2 g2/d | \myEndLine
+	c2 g2/d |
+	c2 g2/d |
+	c2 g2/d |
+	c2 g2/d | \myEndLine
+	c2 g2/d |
+	c2 g2/d |
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	r2 r4 r8 c'16 d'16 |
+	\repeat volta 2 {
+	e'8 c'16 f'16 r16 e'8 d'16 ~ d'8 r8 r4 |
+	c'8 g16 g16 r16 g8 g16 r2 |
+	e'8 c'16 f'16 r16 e'8 d'16 r4 r4 |
+	c'8 g16 g16 r16 g8 g16 r16 g16 a8 a16 g16 c'16 d'16 |
+	e'8 c'16 f'16 r16 e'8 d'16 ~ d'8 r8 r4 |
+	c'8 g16 g16 r16 g8 g16 r2 |
+	e'8 c'16 f'16 r16 e'8 d'16 r2 |
+	c'8 g16 g16 r16 g8 g16 r16 g16 a8 ~ a16 g8. |
+	c'8 e'4. ~ e'4 r4 |
+	d'8 f'4. ~ f'4 r4 |
+	\tuplet 3/2 { e'8 f'8 e'8 } \tuplet 3/2 { f'8 e'8 g'8 ~ } g'4 r16 e'16 c'8 |
+	R1 |
+	}
+	\repeat volta 2 {
+	e'8 c'16 f'16 r16 e'8 d'16 ~ d'8 r8 r4 |
+	c'8 g16 g16 r16 g8 g16 r2 |
+	e'8 c'16 f'16 r16 e'8 d'16 r2 |
+	c'8 g16 g16 r16 g8 g16 r16 g16 a8 ~ a16 g16 c'16 d'16 |
+	e'8 c'16 f'16 r16 e'8 d'16 ~ d'8 r8 r4 |
+	c'8 g16 g16 r16 g8 g16 r2 |
+	e'8 c'16 f'16 r16 e'8 d'16 r4 r4 |
+	c'8 g16 g16 r16 g8 g16 r16 g16 a8 ~ a16 g8. |
+	}
+	\repeat volta 2 {
+	c'8 e'4. ~ e'4 r4 |
+	d'8 f'4. ~ f'4 r4 |
+	\tuplet 3/2 { e'8 f'8 e'8 } \tuplet 3/2 { f'8 e'8 g'8 ~ } g'4 r16 e'16 c'8 |
+	R1 |
+	}
+	\endBar
+}
+{% endif %}

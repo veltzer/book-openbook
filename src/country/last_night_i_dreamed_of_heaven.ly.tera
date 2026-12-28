@@ -1,0 +1,132 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Last Night I Dreamed Of Heaven"
+style = "Country"
+composer = "Hank Williams"
+piece = "Country"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "036bf864-d976-51d7-9056-b725c0cfb3f6"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Hank Williams - Last Night I Dreamed Of Heaven.mxl.
+	- source revision: http://wikifonia.org/node/6163/revisions/8559/view.
+	- taken from the archive for the country book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	d1 |
+	s1 |
+	g1 | \myEndLine
+	d1 |
+	s1 |
+	s1 |
+	e1:7 | \myEndLine
+	a2.:7 d4 |
+	s1 |
+	s1 |
+	g1 | \myEndLine
+	d1 |
+	g1 |
+	d1 |
+	a1:7 | \myEndLine
+	d1 |
+	s1 |
+	d1 |
+	s1 | \myEndLine
+	g1 |
+	d1 |
+	s1 |
+	s1 | \myEndLine
+	e1:7 |
+	a1:7 |
+	d1 |
+	s1 | \myEndLine
+	g1 |
+	d1 |
+	g1 |
+	d1 | \myEndLine
+	a1:7 |
+	d2 d2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 4 d''4 |
+	d''4 d''4 d''4 b'4 |
+	a'4 fis'4 d'4 d'8 fis'8 |
+	e'4 d'4 d'4 b4 |
+	d'1 |
+	d''4 d''4 d''4 b'4 |
+	a'4 fis'4 d'2 |
+	e'4. g'8 gis'4 gis'4 |
+	a'2. d''4 |
+	d''4 d''4 d''4 b'4 |
+	a'4 fis'4 d'2 |
+	e'4 d'4 e'4 b4 |
+	d'2. d''4 |
+	d''4 d''4 d''4 b'4 |
+	a'4 fis'4 d'8 r8 d'8 r8 |
+	fis'4 e'4 cis'4 e'4 |
+	d'2. r4 |
+	d''4 r4 r4 r4 |
+	d''4 d''4 d''4 b'4 |
+	a'4 fis'4 d'2 |
+	e'4 d'4 d'4 b4 |
+	d'2. d''4 |
+	d''4 d''4 d''4 b'4 |
+	a'4 fis'2 d'4 |
+	e'4 e'4 gis'4 g'4 |
+	a'1 |
+	d''2 d''4 b'4 |
+	a'4 fis'4 d'2 |
+	d'4 d'4 e'4 b4 |
+	d'2. d''4 |
+	d''4 d''4 d''4 b'4 |
+	a'4 fis'4 d'4 d'8 d'8 |
+	fis'4 e'4 cis'4 e'4 |
+	d'2 d'2 |
+	\endBar
+}
+{% endif %}

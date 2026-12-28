@@ -1,0 +1,135 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Domino"
+style = "Jazz"
+composer = "Louis Ferrari"
+poet = "Don Raye, Jacques Plante"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "17ff00cf-2078-59db-b0dd-a6df8ddd6033"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Louis Ferrari, Don Raye - Domino.mxl.
+	- source revision: http://wikifonia.org/node/4514/revisions/14514/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	a2.:m |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	d2.:m | \myEndLine
+	s2. |
+	d2.:7 |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	a2.:m | \myEndLine
+	s2. |
+	a2.:7 |
+	s2. |
+	d2.:m | \myEndLine
+	s2. |
+	g2.:7 |
+	s2. |
+	c2. | \myEndLine
+	e2.:7 |
+	g2.:m |
+	a2.:7 |
+	d2.:m | \myEndLine
+	s2. |
+	\repeat volta 2 {
+	a2.:m |
+	e2.:7 |
+	a2.:m | \myEndLine
+	s2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	r4 e''4 f''4 |
+	e''2. ~ |
+	e''4 e''4 f''4 |
+	e''2. ~ |
+	e''4 e''4 f''4 |
+	e''4 c''4 a'4 |
+	e'4 a'4 c''4 |
+	e''4 d''2 ~ |
+	d''4 d''4 e''4 |
+	d''2. ~ |
+	d''4 d''4 e''4 |
+	d''2. ~ |
+	d''4 d''4 e''4 |
+	d''4 b'4 gis'4 |
+	e'4 gis'4 b'4 |
+	d''4 c''2 ~ |
+	c''4 c''4 b'4 |
+	a'2. |
+	g''2. |
+	f''2. ~ |
+	f''4 b'4 a'4 |
+	g'2. |
+	f''2. |
+	e''2. ~ |
+	e''4 e''4 f''4 |
+	e''2. ~ |
+	e''4 f''4 g''4 |
+	f''2. ~ |
+	f''4 e''4 d''4 |
+	\repeat volta 2 {
+	c''4 d''4 c''4 |
+	b'4 c''4 b'4 |
+	a'2. ~ |
+	a'4 e''4 d''4 |
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,128 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Emmanuel"
+style = "Gospel"
+composer = "Bob McGee"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3f661bd6-f7d2-525a-804b-a1a6bad929f3"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/1976, Bob McGee - Emmanuel.mxl.
+	- source revision: http://wikifonia.org/node/19595/revisions/26599/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s4 c1*5/8 e8:m7 |
+	f2 f2/e |
+	d2:m7 g4. g8:9 |
+	c2 g2:m9/bes | \myEndLine
+	a4:7 a1*5/8 a8:7/cis |
+	d2:m d2:m/c |
+	g2:7/b g4. g8:7/b |
+	c1 | \myEndLine
+	s2 c4./e e8:m7 |
+	f2 a2:7/e |
+	d2:m g4. g8:9 |
+	c2 g2:m6/bes | \myEndLine
+	a2..:7 a8:7/cis |
+	d2:m d2:m/c |
+	g4:7/b g4 f4./g g8:7 |
+	c1 | \myEndLine
+	s4 c1*5/8 e8:m7 |
+	f2 f2/e |
+	d2:m7 g4. g8:9 |
+	c2 g2:m9/bes | \myEndLine
+	a4:7 a1*5/8 a8:7/cis |
+	d2:m d2:m/c |
+	g2:7/b g4. g8:7/b |
+	c1 | \myEndLine
+	s2 c4./e e8:m7 |
+	f2 a2:7/e |
+	d2:m g4. g8:9 |
+	c2 g2:m6/bes | \myEndLine
+	a2..:7 a8:7/cis |
+	d2:m d2:m/c |
+	g4:7/b g4 f4./g g8:7 |
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r4 g'4 c''4. b'8 |
+	a'2 ~ a'2 ~ |
+	a'4 f'4 b'4. a'8 |
+	g'2 ~ g'2 ~ |
+	g'4 e'4 a'4. g'8 |
+	f'2 ~ f'2 ~ |
+	f'4 d'4 g'4. f'8 |
+	e'1 ~ |
+	e'2 c''4. b'8 |
+	a'2 ~ a'2 ~ |
+	a'4 f'4 b'4. a'8 |
+	g'2 ~ g'2 ~ |
+	g'4 e'4 a'4. g'8 |
+	f'2 ~ f'2 ~ |
+	f'4 d'4 c'4. b8 |
+	c'1 |
+	r4 g'4 c''4. b'8 |
+	a'2 ~ a'2 ~ |
+	a'4 f'4 b'4. a'8 |
+	g'2 ~ g'2 ~ |
+	g'4 e'4 a'4. g'8 |
+	f'2 ~ f'2 ~ |
+	f'4 d'4 g'4. f'8 |
+	e'1 ~ |
+	e'2 c''4. b'8 |
+	a'2 ~ a'2 ~ |
+	a'4 f'4 b'4. a'8 |
+	g'2 ~ g'2 ~ |
+	g'4 e'4 a'4. g'8 |
+	f'2 ~ f'2 ~ |
+	f'4 d'4 c'4. b8 |
+	c'1 |
+	\endBar
+}
+{% endif %}

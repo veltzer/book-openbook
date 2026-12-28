@@ -1,0 +1,119 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Scottish Soldier"
+style = "Folk"
+composer = "Traditional"
+poet = "Andy Stewart"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "fa2a8ab1-ef4a-5794-89f8-8a02b025ffa0"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Alpine folk tune (adapted by Rossini), Andy Stewart - A Scottish Soldier.mxl.
+	- source revision: http://wikifonia.org/node/16698/revisions/22171/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2. |
+	ees2. |
+	s2. |
+	bes2.:7 | \myEndLine
+	ees2. |
+	s2. |
+	s2. |
+	bes2.:7 | \myEndLine
+	ees2. |
+	s2. |
+	s2. |
+	bes2.:7 | \myEndLine
+	ees2. |
+	s2. |
+	s2. |
+	bes2.:7 | \myEndLine
+	ees2 ees4:7 |
+	aes2. |
+	ees2. |
+	f2:m bes4:7 | \myEndLine
+	ees2 ees4:7 |
+	aes2. |
+	ees2 c4:7 |
+	s2 bes4:7 | \myEndLine
+	ees2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key es \major
+
+	\repeat volta 2 {
+	r4 r8 bes8 es'8 f'8 |
+	g'4 g'8 es'8 g'8 as'8 |
+	bes'4 bes'8 c''8 g'8 c''8 |
+	bes'8. as'16 f'8 d'8 f'8 c''8 |
+	bes'8. as'16 g'8 bes8 es'8 f'8 |
+	g'4 g'8 f'8 g'8 as'8 |
+	bes'4 bes'8 c''8 g'8 d''8 |
+	bes'16 bes'16 as'8 f'8 bes8 d'8 f'8 |
+	es'4 ~ es'8 bes8 es'8 f'8 |
+	g'4 g'8 es'8 g'8 as'8 |
+	bes'4 bes'8 c''8 g'8 c''8 |
+	bes'8. as'16 f'8 d'8 f'8 c''8 |
+	bes'8. as'16 g'8 bes8 es'8 f'8 |
+	g'4 g'8 es'8 g'8 as'8 |
+	bes'4 bes'8 c''8 g'8 c''8 |
+	bes'4 as'4 d'8 f'8 |
+	es'4 ~ es'8 es'8 g'8 bes'8 |
+	es''4 es''4 d''8 c''8 |
+	c''8 bes'8 bes'4 c''8. bes'16 |
+	bes'8 as'8 as'4 bes'8. as'16 |
+	as'8 g'8 g'8 es'8 g'8 bes'8 |
+	es''4 es''4 d''8 c''8 |
+	c''8 bes'8 bes'4 c''8. bes'16 |
+	bes'8 as'8 as'4 d'4 |
+	es'4 ~ es'8 r8 r4 |
+	}
+	\endBar
+}
+{% endif %}

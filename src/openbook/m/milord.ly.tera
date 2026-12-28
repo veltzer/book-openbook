@@ -1,0 +1,153 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Milord"
+style = "Jazz"
+composer = "Marguerite Monnot"
+poet = "Georges Moustaki, Bunny Lewis"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f878df9a-ec36-5ca1-8dd7-a9897aedb16c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Marguerite Monnot, Bunny Lewis (English), Georges Moustaki (French) - Milord.mxl.
+	- source revision: http://wikifonia.org/node/8344/revisions/22281/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s4 f4 f4:dim f4 |
+	\repeat volta 2 {
+	f2:dim f2 |
+	s2 f2:dim |
+	bes1 | \myEndLine
+	s1 |
+	f1 |
+	d1:m7 |
+	g1:7 | \myEndLine
+	c1:7 |
+	f1:7 |
+	s1 |
+	bes1 | \myEndLine
+	ees1:7 |
+	f1 |
+	d1:m7 |
+	g1:7 | \myEndLine
+	c1:7 |
+	f2:dim f2 |
+	s2 f2:dim |
+	bes1 | \myEndLine
+	s1 |
+	f1 |
+	d1:m7 |
+	g2:7 c2:7 | \myEndLine
+	f1 |
+	f1:m |
+	c1:aug/f |
+	f1:m | \myEndLine
+	c1:aug/f |
+	f1:m |
+	s1 |
+	ees1 | \myEndLine
+	s1 |
+	f1:m |
+	c1:aug/f |
+	f1:m | \myEndLine
+	ees1 |
+	des1 |
+	c1:7 |
+	des1 | \myEndLine
+	c1:7.9- |
+	s4 f4 f4:dim f4 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r4 a'4 gis'4 a'4 |
+	\repeat volta 2 {
+	gis'2 a'4 f'4 ~ |
+	f'4 a'4 gis'4 a'4 |
+	g'2 f'4 d'4 ~ |
+	d'4 f'4 g'4 gis'4 |
+	a'2 c'2 |
+	f'2 a'2 |
+	a'4 g'4 g'4 fis'4 |
+	g'4 a'4 bes'4 b'4 |
+	c''2 f'4 f'4 ~ |
+	f'4 a'4 bes'4 b'4 |
+	c''2 f'4 f'4 ~ |
+	f'4 a'4 bes'4 b'4 |
+	c''2 f'4 f'4 ~ |
+	f'2 a'2 |
+	a'4 g'4 g'4 fis'4 |
+	g'4 a'4 gis'4 a'4 |
+	gis'2 a'4 f'4 ~ |
+	f'4 a'4 gis'4 a'4 |
+	g'2 f'4 d'4 ~ |
+	d'4 f'4 g'4 gis'4 |
+	a'2 c'2 |
+	f'2 a'2 |
+	f'4 e'4 d'4 e'4 |
+	f'2 r4 f'4 |
+	f'4 c'4 c'4 e'4 |
+	e'2. f'4 |
+	f'4 c'4 c'4 e'4 |
+	e'2. f'4 |
+	g'4 f'4 g'4 f'4 |
+	g'2. es'4 |
+	f'4 es'4 f'4 es'4 |
+	f'2. f'4 |
+	f'4 c'4 c'4 e'4 |
+	e'2. f'4 |
+	f'4 c'4 c'4 es'4 |
+	es'2. des'4 |
+	des'4 as4 as4 c'4 |
+	c'2. des'4 |
+	des'4 des'4 des'4 e'4 |
+	d'1 |
+	r4 as'4 g'4 as'4 |
+	}
+	\endBar
+}
+{% endif %}

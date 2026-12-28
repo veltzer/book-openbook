@@ -1,0 +1,129 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Knew I Loved You"
+style = "Pop"
+composer = "Ennio Morricone"
+poet = "Alan Bergman, Marilyn Bergman"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "02dd9d4b-2631-53ab-8399-c7fe6ad32391"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Ennio Morricone, Marilyn and Alan Bergman - I Knew I Loved You.mxl.
+	- source revision: http://wikifonia.org/node/17961/revisions/23797/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1/a |
+	g1/a |
+	g1/d |
+	g4/d d2. | \myEndLine
+	g1:9 |
+	d4/a a4. d4.:6/a |
+	g1:9 |
+	d2/a b2:7.9- | \myEndLine
+	g2:maj7 e2/gis |
+	d2/a a2 |
+	a2:7 d2/a |
+	g4/a d2. | \myEndLine
+	g4/d d2. |
+	d2/a d2 |
+	g2/a d2/a |
+	e4:m7/g b4:7/fis g4 e4:m7/g | \myEndLine
+	gis2:dim d2/fis |
+	b2:m/fis g2:m/ais |
+	d2/a a4:7sus4 a4:7 |
+	d1/a | \myEndLine
+	g1/a |
+	g4/d d2. |
+	g4/d d2. |
+	g1:9 | \myEndLine
+	d4/a a4. d4.:6/a |
+	g1:9 |
+	d2/a b2:7.9- |
+	g2:maj7 e2/gis | \myEndLine
+	d2/a a2 |
+	a2:7 g2:9/a |
+	d1/a |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	R1 |
+	r2 r8 a8 d'8 cis'8 |
+	e'4 d'4 ~ d'8 \fermata a8 fis'8 e'8 |
+	g'4 fis'4 ~ fis'8 \fermata fis'8 e'8 d'8 |
+	a'2 ~ a'8 b'8 a'8 d'8 |
+	fis'4 e'4 ~ e'8 a8 d'8 b'8 |
+	a'2 ~ a'8 d'8 g'8 d''8 |
+	a'2 ~ a'8 a'8 g'8 fis'8 |
+	b'4 b4 ~ b8 b8 e'8 d'8 |
+	d'2 cis'2 ~ |
+	cis'2 ~ cis'8 a8 d'8 cis'8 |
+	e'4 d'4 ~ d'8 a8 fis'8 e'8 |
+	g'4 fis'4 ~ fis'8 fis'8 e'8 d'8 |
+	cis''8 b'8 d''8 a'8 a'4. e'16 d'16 |
+	cis''8 b'8 b'8 d'8 a'4. g'16 fis'16 |
+	g'8 fis'8 e'8 dis'8 fis'8 e'8 fis'8 g'8 |
+	b'8 a'8 a'8 gis'8 a'4 b'8 cis''8 |
+	d''2 d'4. d'8 |
+	fis'4 e'4 d'4 cis'4 ~ |
+	cis'1 ~ |
+	cis'2 r8 a8 d'8 cis'8 |
+	e'4 d'4 ~ d'8 a8 fis'8 e'8 |
+	g'4 fis'4 ~ fis'8 fis'8 e'8 d'8 |
+	a'2 ~ a'8 b'8 a'8 d'8 |
+	fis'4 e'4 ~ e'8 a8 d'8 b'8 |
+	a'2 ~ a'8 d'8 g'8 d''8 |
+	a'2 ~ a'8 a'8 g'8 fis'8 |
+	b'4 b4 ~ b8 b8 e'8 d'8 |
+	d'2 cis'2 |
+	cis'2 d'2 |
+	d'1 ~ |
+	d'1 |
+	\endBar
+}
+{% endif %}

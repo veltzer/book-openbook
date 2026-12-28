@@ -1,0 +1,143 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Shoes With Wings On"
+style = "Jazz"
+composer = "Harry Warren"
+poet = "Ira Gershwin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f5db719f-a1aa-5b06-807e-b3e168f14396"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Ira Gershwin & Harry Warren - Shoes With Wings On.mxl.
+	- source revision: http://wikifonia.org/node/23207/revisions/30428/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	g1 |
+	c2 d2:9 |
+	g1 | \myEndLine
+	c2 d2:9 |
+	g1 |
+	c2 d2:9 |
+	g1 |
+	} \alternative {
+	{
+	a2:9 d2:9.5+ | \myEndLineVoltaNotLast
+	}
+	{
+	d2:7 g2 | \myEndLineVoltaLast
+	}
+	}
+	b4.:7 e1*5/8:7 |
+	a4.:7 d1*5/8:7 |
+	g4.:7 a4.:m7 d4:7 |
+	g4. fis1*5/8:7 | \myEndLine
+	b4.:m a1*5/8:7 |
+	d2 dis2:dim |
+	a1:7 |
+	d2 ees2:m6 | \myEndLine
+	g1 |
+	c2 d2:9 |
+	g1 |
+	c2 d2:9 | \myEndLine
+	g1 |
+	c2 d2:9 |
+	g1 |
+	e1:m7 | \myEndLine
+	a2:9 d2:9 |
+	g1 |
+	s2 g2:7 |
+	c2 c2:m | \myEndLine
+	c2:7 d2:7 |
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key g \major
+
+	\partial 4 r8 d'8 |
+	\repeat volta 2 {
+	e'4 g'4 a'4 g'8 a'8 ~ |
+	a'8 b'4. ~ b'4. d'8 |
+	e'4 g'4 a'4 g'8 a'8 ~ |
+	a'8 e'4. ~ e'4. d'8 |
+	e'4 g'4 a'4 g'8 a'8 ~ |
+	a'8 b'4. ~ b'4. d'8 |
+	e'8 g'8 \tuplet 3/2 { a'8 a'8 a'8 } a'8 g'8 e'8 g'8 |
+	} \alternative {
+	{
+	b'8 e'4 e'8 ~ e'4. d'8 |
+	}
+	{
+	b'8 d'4 g'8 ~ g'8. g'16 a'8. ais'16 |
+	}
+	}
+	b'8. fis'16 a'8 gis'8 ~ gis'2 |
+	a'8. e'16 g'8 fis'8 ~ fis'2 |
+	g'8. d'16 fis'8 e'8 ~ e'8. es'16 d'8. c'16 |
+	b8 d'4 fis'8 ~ fis'8. f'16 e'8. dis'16 |
+	d'8 fis'4 a'8 ~ a'8. gis'16 g'8. e'16 |
+	fis'8 a'4. ~ a'8. fis'16 g'8. gis'16 |
+	a'4 g'4 fis'4 e'4 |
+	d'4 r4 es''4 r8 d'8 |
+	e'4 g'4 a'4 g'8 a'8 ~ |
+	a'8 b'4. ~ b'4. d'8 |
+	e'4 g'4 a'4 g'8 a'8 ~ |
+	a'8 e'4. ~ e'4. d'8 |
+	e'4 g'4 a'4 g'8 a'8 ~ |
+	a'8 b'4. ~ b'4. d'8 |
+	e'8 g'8 a'8 b'8 a'8 g'8 e'8 d'8 |
+	e'8 g'8 a'8 b'8 a'8 g'8 e'8 g'8 |
+	b'2 b'4. g'8 ~ |
+	g'2 r8 d''4 cis''8 |
+	d''4 g'8 d''8 ~ d''2 |
+	d''8 c''8 d''8 c''8 d''8 c''4. |
+	bes'8 a'8 g'8 e'8 d'8 e'4 g'8 ~ |
+	g'2. r4 |
+	\endBar
+}
+{% endif %}

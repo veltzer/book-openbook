@@ -1,0 +1,148 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "She Wears My Ring"
+style = "Country"
+composer = "Felice Bryant, Boudleaux Bryant"
+piece = "Country"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "13e1866b-e7f6-5250-b22f-c845689d8b09"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Felice Bryant, Boudleaux Bryant - She Wears My Ring.mxl.
+	- source revision: http://wikifonia.org/node/6026/revisions/8331/view.
+	- taken from the archive for the country book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	d1 |
+	s1 |
+	a1:7 | \myEndLine
+	s1 |
+	d1 |
+	s1 |
+	a1:7 | \myEndLine
+	s1 |
+	d1 |
+	d1:7 |
+	g1 | \myEndLine
+	s1 |
+	d1 |
+	a2:m7 a2:7 |
+	d1 | \myEndLine
+	f4 d2. |
+	a1:7 |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	a1:7 |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	s1 |
+	d1:7 |
+	g1 | \myEndLine
+	s1 |
+	d1 |
+	a2:m7 a2:7 |
+	} \alternative {
+	{
+	d1 | \myEndLine
+	g4 d2. | \myEndLineVoltaNotLast
+	}
+	{
+	d1 |
+	g2. d4 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	r4 a4 fis'8 a8 e'8 a8 |
+	\repeat volta 2 {
+	fis'2 ~ fis'4. e'8 |
+	fis'4. g'8 a'4. b'8 |
+	b'2 ~ b'8 a'8 g'8 fis'8 |
+	e'2 a4 d'8 e'8 |
+	fis'2 ~ fis'4. a'8 |
+	gis'4. a'8 b'4. a'8 |
+	e'2 ~ e'8 fis'8 g'8 fis'8 |
+	e'4. a4 d'4 e'8 |
+	fis'2. e'4 |
+	d'4. fis'8 a'4. d''8 |
+	d''1 |
+	b'2 r4 \tuplet 3/2 { b'8 g'8 e'8 } |
+	fis'2. a'4 |
+	gis'4. a'8 g'4. cis'8 |
+	d'1 ~ |
+	d'4 a'4 b'4. a'8 |
+	a'2. g'8 e'8 |
+	\tuplet 3/2 { cis'8 a'8 b'8 } r2 \tuplet 3/2 { cis''8 d''8 e''8 } |
+	fis''1 |
+	d''4. fis''8 e''4 d''4 |
+	cis''4. cis''8 d''2 |
+	cis''4 b'8 cis''8 d''4 cis''8 b'8 |
+	a'1 |
+	fis'2 a'8 a'4 b'8 |
+	a'2 fis'2 ~ |
+	fis'4 fis'4 g'4 \tuplet 3/2 { a'8 b'8 c''8 } |
+	d''1 |
+	b'2 b'8 g'4 e'8 |
+	fis'2. a'4 |
+	gis'4. a'8 g'4. cis'8 |
+	} \alternative {
+	{
+	d'1 ~ |
+	d'4 a4 d'8 a8 e'8 a8 |
+	}
+	{
+	d'1 ~ |
+	d'2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,175 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Lullabye (Goodnight, My Angel)"
+style = "Rock"
+composer = "Billy Joel"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b50c06d0-bc27-5654-8c64-3c5c53d9e0fc"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Billy Joel - Lullabye (Goodnight, My Angel).mxl.
+	- source revision: http://wikifonia.org/node/302/revisions/24676/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 38, 46: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s8 g4 c4:m6/g g4. |
+	s1 |
+	s8 g4 c4:m6/g g4. |
+	s1 | \myEndLine
+	\repeat volta 2 {
+	g4. c2:m6/g c8:m/g |
+	s4. g1*5/8 |
+	d4.:7sus4 d8:7 d8:7/e e4:m d8/c |
+	s4. c1*5/8 | \myEndLine
+	g4. c4:m6/g g4 c8:m/g |
+	s4. g1*5/8 |
+	d4.:7sus4 d8:7 d8:7/e e4:m d8/e |
+	d4./a a1*5/8 | \myEndLine
+	a4.:m7 g4/b c4:6 c8:maj7 |
+	g4./d d1*317/1024:sus4/c d1*323/1024/c |
+	g4. g1*5/8/f |
+	c2:5.2/e c4./e g8/d | \myEndLine
+	s4. g2:7/d c8 |
+	s8 g1*47/256/c a1*49/256:m7/c g4./b a8:sus4 |
+	} \alternative {
+	{
+	s2 a4 a4:7 |
+	c2/d d4:6 c4/d | \myEndLineVoltaNotLast
+	}
+	{
+	c4./d d1*5/8 | \myEndLineVoltaLast
+	}
+	}
+	s8 g4:m f4 bes4 f8 |
+	s8 g4:m c4:m6/ees d4. |
+	s8 g4:m f4 bes4 c8:m6 |
+	s8 g4:m/d c4:m6/ees d4. | \myEndLine
+	s8 g4:7 g8:aug g4.:7.9- g8:aug |
+	g1*903/1024:7 c1*121/1024:m |
+	s8 a4:7 a4.:6 a4:6 |
+	a2:m7/d d4 d4:9 | \myEndLine
+	s8 g4 c4:m6/g g4 c8:m/g |
+	s4. g1*5/8 |
+	d4.:7sus4 d8:7 d8:7/e e4:m b8:m |
+	d4./c c1*5/8 | \myEndLine
+	s8 g4 c4:m6/g g4 g8:7/f |
+	s8 c4/e g4:7/d a4./cis |
+	s8 c8:m6 g8/b c8:m/a g2/b |
+	a2:7 d4:7sus4 d4:7 | \myEndLine
+	g4. c4:m6/g g4. |
+	s1 |
+	s8 g4 c4:m6/g g4. |
+	s1 | \myEndLine
+	s8 g4 c4:m6/g g4 g8:7/f |
+	s8 c4/e g4:7/d a4./cis |
+	s8 c8:m6 g8/b c8:m/a g2/b |
+	a2:7 d1*147/512:7sus4 d1*109/512:7 | \myEndLine
+	s8 g4 c4:m6/g g4 g8:7 |
+	s8 c4:m/g f4:m/g a4:dim/g d8:7sus4 |
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r8 b'8 b'8 a'8 a'8 b'8 b'8 g'8 |
+	g'2 e'2 |
+	r8 b'8 b'8 a'8 a'8 b'8 b'8 g'8 |
+	g'2 e'2 |
+	\repeat volta 2 {
+	r8 b'8 b'8 a'8 a'8 b'8 b'8 c''8 |
+	c''4. b'8 b'2 |
+	r8 a'8 a'8 a'8 a'8 g'8 g'8 fis'8 |
+	fis'4. e'8 e'2 |
+	r8 b'8 b'8 a'8 a'8 b'8 b'8 c''8 |
+	c''4. b'8 b'2 |
+	r8 a'8 a'8 a'8 a'8 g'8 g'8 fis'8 |
+	fis'4. e'8 e'2 |
+	r8 c''8 c''8 b'8 b'8 a'8 a'8 b'8 |
+	b'4. a'8 a'2 |
+	r8 b'8 b'8 b'8 b'8 d''4 g'8 ~ |
+	g'2 ~ g'4. r8 |
+	r8 b'8 b'8 b'8 b'8 d''4 g'8 ~ |
+	g'8 g'8 g'8 g'8 g'4 b'8 e'8 ~ |
+	} \alternative {
+	{
+	e'8 e'8 e'8 d'8 e'4 g'4 |
+	e'4. d'8 d'2 |
+	}
+	{
+	e'4. d'8 d'2 |
+	}
+	}
+	r8 g'8 g'8 a'8 a'8 bes'8 bes'8 a'8 |
+	a'8 g'8 g'8 g'8 g'8 fis'8 fis'4 |
+	r8 g'8 g'8 a'8 a'8 bes'8 bes'8 a'8 |
+	a'8 g'8 g'8 g'8 g'8 fis'8 fis'4 |
+	r8 f'8 f'8 g'8 as'4. g'8 |
+	f'2 es'2 |
+	r8 g'8 g'8 a'8 bes'4 a'4 |
+	g'2 fis'4 e'4 |
+	r8 b'8 b'8 a'8 a'8 b'8 b'8 c''8 |
+	c''4. b'8 b'2 |
+	r8 a'8 a'8 a'8 a'8 g'8 g'8 fis'8 |
+	fis'4. e'8 e'2 |
+	r8 b'8 b'8 a'8 a'8 b'8 b'8 d''8 |
+	d''8 c''8 c''8 b'8 b'8 a'8 a'4 |
+	r8 a'8 b'8 c''8 d''4 b'8 g'8 |
+	g'4 a'8 a'16 b'16 a'4. g'8 |
+	g'8 b'8 b'8 a'8 a'8 b'8 b'8 g'8 |
+	g'2 e'2 |
+	r8 b'8 b'8 a'8 a'8 b'8 b'8 g'8 |
+	g'2 e'2 |
+	r8 b'8 b'8 a'8 a'8 b'8 b'8 d''8 |
+	d''8 c''8 c''8 b'8 b'8 a'8 a'4 |
+	r8 a'8 b'8 c''8 d''4 b'8 g'8 |
+	g'4. a'16 b'16 a'4. g'8 |
+	g'8 b'8 b'8 a'8 a'8 b'8 b'8 d''8 |
+	d''8 c''8 c''8 fis''8 fis''8 es''8 es''8 d''8 |
+	d''1 \fermata |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,159 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Never Gonna Fall In Love Again"
+style = "Pop"
+composer = "Eric Carmen"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "cf91bc38-f5ef-57a5-8be2-bf6e6f8929b1"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Eric Carmen - Never Gonna Fall In Love Again.mxl.
+	- source revision: http://wikifonia.org/node/22264/revisions/29355/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the first ending at source measure 34: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	s1 |
+	a2.:m e4:7/aes |
+	\repeat volta 2 {
+	a1:m | \myEndLine
+	s1 |
+	d1:m6 |
+	s1 |
+	e1:sus4 | \myEndLine
+	e1 |
+	a1:m |
+	b2:m7.5- e2:7 |
+	a1:m | \myEndLine
+	s1 |
+	d1:m |
+	s1 |
+	e1:sus4 | \myEndLine
+	e1 |
+	a1:m |
+	c1:7 |
+	f1 | \myEndLine
+	g1 |
+	e1:m |
+	a1:m |
+	d1:m | \myEndLine
+	g2:11 g2:7 |
+	c1 |
+	s2 c2:7 |
+	f1 | \myEndLine
+	g1 |
+	e1:m |
+	a1:m |
+	d1:m | \myEndLine
+	g2:11 g2:7 |
+	} \alternative {
+	{
+	c1 |
+	s2 a2:m |
+	f1 | \myEndLine
+	d2:m e2:7/aes | \myEndLineVoltaNotLast
+	}
+	{
+	c1 | \myEndLineVoltaLast
+	}
+	}
+	s2 c2:7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	d'4 d'4 e'4 e'4 |
+	d'4 d'4 g'8 a'4 c'8 ~ |
+	c'4 a4 a4 b4 |
+	\repeat volta 2 {
+	r4 e'4 f'4 e'8 b'8 ~ |
+	b'4 a'4 e'4 c'4 |
+	d'2 r4 a4 |
+	d'4. c'8 b4 r4 |
+	r4 d'4 e'4 d'8 b'8 ~ |
+	b'4 gis'4 e'4 d'8 d'8 |
+	d'8 e'8 c'2 r4 |
+	r4 a4 b4 gis4 |
+	r4 e'4 f'4 e'8 b'8 ~ |
+	b'4 a'4 e'4 c'4 |
+	d'2 r4 a4 |
+	d'4. c'8 b4 r4 |
+	r4 d'4 e'4 d'8 b'8 ~ |
+	b'4 gis'4 e'4 d'8 d'8 ~ |
+	d'8 c'8 a4 r2 |
+	r4 c'8. c'16 e'8. e'16 g'8. g'16 |
+	\textMark \markup { \musicglyph "scripts.segno" } b'4 c''8. a'16 ~ a'2 |
+	r4 b8. b16 d'8. d'16 f'8. f'16 |
+	a'8 b'4 g'8 g'4 r4 |
+	r4 a8. a16 c'8. c'16 e'8. e'16 |
+	g'4 a'8. f'16 ~ f'2 |
+	r4 e'4 d'2 |
+	d'4 e'8. e'16 ~ e'8 d'8 c'4 |
+	r4 c'8. c'16 e'8. e'16 g'8. g'16 |
+	b'4 c''8. a'16 ~ a'2 |
+	r4 b8. b16 d'8. d'16 f'8. f'16 |
+	a'4 b'8. g'16 ~ g'4 r4 |
+	r4 a8. a16 c'8. c'16 e'8. e'16 |
+	g'4 a'8. f'16 ~ f'2 |
+	r4 e'4 d'2 |
+	} \alternative {
+	{
+	d'4 e'8 c'8 ~ c'2 |
+	d'4 d'4 e'8. c'16 ~ c'4 |
+	r4 c'4 d'4 e'4 |
+	e'4 f'4 d'4 e'4 |
+	}
+	{
+	d'4 e'8. c'16 ~ c'2 |
+	}
+	}
+	r4 c'8. c'16 e'8. e'16 g'8. g'16 |
+	\endBar
+}
+{% endif %}

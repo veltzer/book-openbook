@@ -1,0 +1,165 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Love You More And More Every Day"
+style = "Country"
+composer = "Don Robertson"
+piece = "Country"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "5c66c626-b41c-560f-8bd1-716352df28ba"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Don Robertson - I Love You More And More Every Day.mxl.
+	- source revision: http://wikifonia.org/node/17161/revisions/22765/view.
+	- taken from the archive for the country book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 36: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s4 g4 d4:7sus4 g4 |
+	c1 |
+	d2:6 d2:7 |
+	g2 c8 g8 c4:6 | \myEndLine
+	g1 |
+	\repeat volta 2 {
+	g1 |
+	c1 |
+	s4 g2. | \myEndLine
+	s1 |
+	d2. a4:m7 |
+	d1:7 |
+	g1 | \myEndLine
+	s4 d4:7 d4:7sus4 d4:7 |
+	g1 |
+	c1 |
+	c4 g2. | \myEndLine
+	s4 g4 a4:m7 g4/b |
+	c1 |
+	d2:6 d2:7 |
+	g1 | \myEndLine
+	s4 g4 a4:m7 g4/b |
+	c1 |
+	s1 |
+	c4 g2. | \myEndLine
+	s4 g4/d e4:dim g4/d |
+	a2.:7 d4:7 |
+	a2.:7 a4:9 |
+	d1 | \myEndLine
+	d4:7 a4:m7 d4:7 d4:9 |
+	g1 |
+	c1 |
+	s4 g2. | \myEndLine
+	s4 g4 d4:7sus4 g4 |
+	c1 |
+	d2:6 d2:7 |
+	} \alternative {
+	{
+	g2 c2 | \myEndLine
+	g2. d4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	g1 | \myEndLineVoltaLast
+	}
+	}
+	s4 g4 d4:7sus4 g4 |
+	c1 |
+	d2:6 d2:7 |
+	g2 c2 | \myEndLine
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key g \major
+
+	r4 b'4 c''4 d''4 |
+	e''2. e''4 |
+	d''2 c''4 c''4 |
+	b'2 g'8 g'8 g'4 |
+	g'2. d'4 |
+	\repeat volta 2 {
+	d'2. d'4 |
+	e'4 g'4 c'4 e'4 |
+	e'4 d'2. ~ |
+	d'2. a'4 |
+	a'2. g'4 |
+	fis'4 d'4 fis'4. e'8 |
+	d'1 ~ |
+	d'4 r4 r4 d'4 |
+	d'2. d'4 |
+	e'4 g'4 c'4 e'4 |
+	e'4 d'2. ~ |
+	d'4 g'4 a'4 b'4 |
+	c''2. c''4 |
+	b'2 a'4 a'4 |
+	g'1 ~ |
+	g'4 b4 c'4 d'4 |
+	e'2. g'4 |
+	a'4 g'4 c'4. e'8 |
+	e'4 d'2. ~ |
+	d'4 d'4 cis'4 d'4 |
+	e'2. fis'4 |
+	g'4. g'8 a'4 b'4 |
+	a'1 ~ |
+	a'4 g'4 fis'4 e'4 |
+	d'2. d'4 |
+	e'4 g'4 c'4 e'4 |
+	e'4 d'2. ~ |
+	d'4 g'4 a'4 b'4 |
+	c''2. c''4 |
+	b'2 a'4 a'4 |
+	} \alternative {
+	{
+	g'1 ~ |
+	g'4 r4 r4 d'4 |
+	}
+	{
+	g'1 ~ |
+	}
+	}
+	g'4 g'4 a'4 b'4 |
+	c''2. c''4 |
+	b'2 a'4 a'4 |
+	g'1 ~ |
+	g'2 r2 |
+	\endBar
+}
+{% endif %}

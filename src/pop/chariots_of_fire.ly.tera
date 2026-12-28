@@ -1,0 +1,167 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Chariots Of Fire"
+style = "Pop"
+composer = "Vangelis"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d299b06e-3570-5897-8bda-a77a6d9f9816"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Vangelis - Chariots Of Fire.mxl.
+	- source revision: http://wikifonia.org/node/21137/revisions/27914/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 27: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	c1 |
+	s2 f2/c |
+	c1 |
+	s2 f2/c | \myEndLine
+	\repeat volta 2 {
+	c2 f2/c |
+	c2 f2/c |
+	c2 f2/c |
+	c2 f2/c | \myEndLine
+	c2 f2/c |
+	c2 f2/c |
+	c2 f2/g |
+	c1 | \myEndLine
+	e4:m f4 c2 |
+	e4:m g4:7 c2 |
+	e4:m f4 c4 f4/g |
+	c1 | \myEndLine
+	e4:m f4 c2 |
+	e4:m g4:7 c2 |
+	} \alternative {
+	{
+	e4:m f4 c4 f4/g |
+	c2 f2/c | \myEndLineVoltaNotLast
+	}
+	{
+	e4:m f4 c4 g4:7 | \myEndLineVoltaLast
+	}
+	}
+	c2 f2/c |
+	c2 f2/c |
+	c2 f2/c |
+	c2 f2/c | \myEndLine
+	c2 f2/c |
+	c2 f2/c |
+	c2 f2/c |
+	c2 f2/c | \myEndLine
+	c2 f2/c |
+	c2 f2/c |
+	c2 f2/c |
+	c2 f2/c | \myEndLine
+	c1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	c16 c16 c16 c16 c16 c16 c16 c16 c16 c16 c16 c16 c16 c16 c16 c16 |
+	r2 r4 c'4 |
+	g'1 ~ |
+	g'2 r4 c'4 |
+	g'1 ~ |
+	g'2 r4 c'4 |
+	g'1 ~ |
+	g'2. r4 |
+	e'1 ~ |
+	e'2 f'4 r16 c'8. |
+	g'1 ~ |
+	g'2 r8 c'8 \tuplet 3/2 { f'8 g'8 a'8 } |
+	\repeat volta 2 {
+	g'4 e'4 r8 c'8 \tuplet 3/2 { f'8 g'8 a'8 } |
+	g'2 r8 c'8 \tuplet 3/2 { f'8 g'8 a'8 } |
+	g'4 e'4 r8 e'8 \tuplet 3/2 { f'8 e'8 c'8 } |
+	c'2 r8 c'8 \tuplet 3/2 { f'8 g'8 a'8 } |
+	g'4 e'4 r8 c'8 \tuplet 3/2 { f'8 g'8 a'8 } |
+	g'2 r8 c'8 \tuplet 3/2 { f'8 g'8 a'8 } |
+	g'4 e'4 r8 e'8 \tuplet 3/2 { f'8 e'8 c'8 } |
+	c'2 r8 c''8 \tuplet 3/2 { b'8 a'8 g'8 } |
+	b'8. g'16 a'8. f'16 g'8. c''16 \tuplet 3/2 { b'8 a'8 g'8 } |
+	b'4 f'4 e'8 c''8 \tuplet 3/2 { b'8 a'8 g'8 } |
+	b'8. g'16 a'8. f'16 g'8. e'16 \tuplet 3/2 { f'8 e'8 c'8 } |
+	c'2 r8 c''8 \tuplet 3/2 { b'8 a'8 g'8 } |
+	b'8. g'16 a'8. f'16 g'8 c''8 \tuplet 3/2 { b'8 a'8 g'8 } |
+	b'4 f'4 e'8 c''8 \tuplet 3/2 { b'8 a'8 g'8 } |
+	} \alternative {
+	{
+	b'4 a'8. c''16 g'8. e'16 \tuplet 3/2 { f'8 e'8 c'8 } |
+	c'2 r8 c'8 \tuplet 3/2 { f'8 g'8 a'8 } |
+	}
+	{
+	b'8. g'16 a'8. f'16 g'8. e'16 \tuplet 3/2 { f'8 e'8 c'8 } |
+	}
+	}
+	c'2 r8 c'8 \tuplet 3/2 { f'8 g'8 a'8 } |
+	g'4 e'4 r8 c'8 \tuplet 3/2 { f'8 g'8 a'8 } |
+	g'2 r8 c'8 \tuplet 3/2 { f'8 g'8 a'8 } |
+	g'4 e'4 r8 e'8 \tuplet 3/2 { f'8 e'8 c'8 } |
+	c'2 r8 c'8 \tuplet 3/2 { f'8 g'8 a'8 } |
+	g'4 e'4 r8 c'8 \tuplet 3/2 { c''8 b'8 a'8 } |
+	g'4 r4 r8 c'8 \tuplet 3/2 { c''8 b'8 a'8 } |
+	g'4 e'4 r8 e'8 f'8 g'8 |
+	c''2 r8 c'8 \tuplet 3/2 { f'8 e'8 c'8 } |
+	e'2 r8 c'8 \tuplet 3/2 { f'8 e'8 c'8 } |
+	c'2 r8 c'8 \tuplet 3/2 { f'8 e'8 c'8 } |
+	c'2 r8 c'8 \tuplet 3/2 { f'8 e'8 c'8 } |
+	c'1 ~ |
+	c'1 |
+	c'1 |
+	\endBar
+}
+{% endif %}

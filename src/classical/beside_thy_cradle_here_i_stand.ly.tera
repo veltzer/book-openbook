@@ -1,0 +1,95 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Beside Thy Cradle Here I Stand"
+style = "Classical"
+composer = "Johann Sebastian Bach"
+poet = "Paul Gerhardt"
+piece = "Classical"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2f13a040-5ac1-5870-afa8-d73ad27bae21"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/J. S. Bach, Paul Gerhardt - Beside Thy Cradle Here I Stand.mxl.
+	- source revision: http://wikifonia.org/node/13788/revisions/18484/view.
+	- taken from the archive for the classical book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	e2:m c4:6 g4 |
+	c4:6 d4 g2 |
+	s4 c4 b4:m g4 | \myEndLine
+	d2:7 g2 |
+	e2:m c4:6 g4 |
+	c4:6 d4 g2 |
+	s4 c4 b4:m g4 | \myEndLine
+	d2:7 g2 |
+	s4 d4:7 g4:maj7 b4 |
+	e4:m g4 d2:7 |
+	g4 b4:m g2 | \myEndLine
+	e4:m a4:m b4 e4:m |
+	s4 c4 b4:m g4 |
+	s4 d4:7 g2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r2 r4 g'4 |
+	g'8 a'8 b'4 a'4 g'4 |
+	a'4 a'4 b'4 g'8 a'8 |
+	b'4 c''4 d''4 c''8 b'8 |
+	a'8 g'8 a'4 g'4 \fermata g'4 |
+	g'8 a'8 b'4 a'4 g'4 |
+	a'4 a'4 b'4 g'8 a'8 |
+	b'4 c''4 d''4 c''8 b'8 |
+	a'8 g'8 a'4 g'4 \fermata b'4 |
+	b'4 a'4 g'4 fis'4 |
+	g'8 a'8 b'4 a'4 a'4 |
+	g'4 fis'4 g'4 d'4 |
+	g'4 a'4 b'4 \fermata g'8 a'8 |
+	b'4 c''4 d''4 c''8 b'8 |
+	a'8 g'8 a'4 g'4 r4 |
+	\endBar
+}
+{% endif %}

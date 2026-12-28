@@ -1,0 +1,153 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Sweet Dreams (Are Made Of This)"
+style = "Rock"
+composer = "Annie Lennox, Dave Stewart"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "fe11e172-b40a-502a-9256-9c59e914cd0c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Annie Lennox, David A. Stewart - Sweet Dreams.mxl.
+	- source revision: http://wikifonia.org/node/2448/revisions/8739/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	cis1:m |
+	a2 gis2:sus4 |
+	cis1:m |
+	a2 gis2:sus4 | \myEndLine
+	cis1:m |
+	a2 gis2:sus4 |
+	cis1:m |
+	a2 gis2:sus4 |
+	} \alternative {
+	{
+	cis1:m | \myEndLine
+	a2 gis2:sus4 |
+	cis1:m |
+	a2 gis2:sus4 |
+	cis1:m | \myEndLine
+	a2 gis2:sus4 |
+	cis1:m |
+	a2 gis2:sus4 |
+	a1 | \myEndLine
+	s2 gis2 |
+	cis1:m |
+	fis1:m |
+	a1 | \myEndLine
+	gis1 | \myEndLineVoltaNotLast
+	}
+	{
+	a1 | \myEndLineVoltaLast
+	}
+	}
+	s2 gis2 |
+	cis1 |
+	fis1:m |
+	a1 | \myEndLine
+	gis1 |
+	cis1:m |
+	fis1 |
+	cis1:m | \myEndLine
+	fis1 |
+	cis1:m |
+	fis1 |
+	cis1:m7 | \myEndLine
+	fis1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 60
+	\time 4/4
+	\key e \major
+
+	\repeat volta 2 {
+	r4 e''4 e''4 cis''8 e''8 ~ |
+	e''8 e''4 e''8 dis''2 |
+	e''8 e''8 cis''8 e''8 ~ e''4 cis''4 |
+	e''8 fis''4. e''8 dis''8 r8 cis''8 |
+	e''8 e''8 cis''8 e''8 ~ e''4 e''8 cis''8 |
+	e''8 fis''4 e''8 dis''4 r4 |
+	e''4 cis''8 e''8 ~ e''8 cis''4. |
+	e''8 e''8 fis''8 dis''8 ~ dis''8 dis''4. |
+	} \alternative {
+	{
+	e''8 e''8 cis''4 e''4 cis''8 e''8 ~ |
+	e''8 cis''8 r4 r2 |
+	e''8 e''8 cis''4 e''8 e''8 cis''8 e''8 ~ |
+	e''8 fis''4. e''8 dis''8 r4 |
+	e''8 e''8 cis''4 e''8 e''8 cis''8 e''8 ~ |
+	e''8 cis''4. r2 |
+	e''8 e''8 cis''4 e''4 cis''8 e''8 ~ |
+	e''8 fis''4. e''8 dis''4. |
+	a'1 ~ |
+	a'2 gis'2 |
+	gis'2. b'4 |
+	a'1 |
+	a'1 |
+	gis'1 |
+	}
+	{
+	a'1 ~ |
+	}
+	}
+	a'2 gis'2 |
+	gis'2. b'4 |
+	a'1 |
+	a'1 |
+	gis'1 |
+	gis'8 cis''8 cis''16 cis''16 r8 r2 |
+	e''8 cis''8 cis''16 cis''16 r8 dis'8 dis'16 e'16 ~ e'4 |
+	e''8 cis''8 cis''16 cis''16 r8 gis'8 gis'16 e'16 ~ e'4 |
+	gis''8 cis''8 cis''16 cis''16 r8 dis'8 dis'16 e'16 ~ e'4 |
+	e''8 cis''8 cis''16 cis''16 r8 gis'8 gis'16 e'16 ~ e'4 |
+	gis''8 cis''8 cis''16 cis''16 r8 dis'8 dis'16 e'16 ~ e'4 |
+	e''8 cis''8 cis''16 cis''16 r8 gis'8 gis'16 e'16 ~ e'4 |
+	gis''8 cis''8 cis''16 cis''16 r8 r2 ^ "D.C." |
+	\endBar
+}
+{% endif %}
