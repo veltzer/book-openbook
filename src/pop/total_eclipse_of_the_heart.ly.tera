@@ -1,0 +1,176 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Total Eclipse Of The Heart"
+style = "Pop"
+composer = "Jim Steinman"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "08594c1c-66ef-5d43-89c1-8698351c22f7"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jim Steinman - Total Eclipse Of The Heart.mxl.
+	- source revision: http://wikifonia.org/node/17798/revisions/23599/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the written key and meter changes at source measures 9, 10, 11, 12, 16, 24, 25, 27, 28, 31, 32, 44, 45, 46, 47.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	bes1:m |
+	aes1 |
+	bes1:m |
+	aes1 | \myEndLine
+	des1 |
+	b1 |
+	des1 |
+	b1 | \myEndLine
+	e1 |
+	s2 |
+	} \alternative {
+	{
+	e1 |
+	s2 | \myEndLineVoltaNotLast
+	}
+	{
+	e2 |
+	a2:9 |
+	s2 | \myEndLineVoltaLast
+	}
+	}
+	aes2 f2:m |
+	des2 ees2:7 |
+	aes2 f2:m |
+	des2 ees2:7 | \myEndLine
+	aes2 f2:m |
+	des2 ees2:7 |
+	des2/f ees2/g |
+	f2:m bes2 | \myEndLine
+	s2 |
+	aes2 ees2/g |
+	f2:m bes2 |
+	s2 | \myEndLine
+	aes2/c ees4/bes aes4/c |
+	des2 ees2:7 |
+	aes2/ees f2:m |
+	c2 | \myEndLine
+	des1*15/16 a16/c |
+	bes2:m7 ees2 |
+	aes2 f2:m |
+	des2 ees4:7 ees4/g | \myEndLine
+	aes2 f2:m |
+	c2 des4 aes4/c |
+	bes2:m ees2:7 |
+	aes2 f2:m | \myEndLine
+	des2 ees1*5/16:7 ees8./g |
+	aes1 |
+	des2 ees4:7 ees4/g |
+	aes1 | \myEndLine
+	e1 |
+	s4. e8/b |
+	e1 |
+	e2/b |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key as \major
+
+	\repeat volta 2 {
+	\key as \major \time 4/4 \textMark \markup { \musicglyph "scripts.segno" } bes8 c'16 des'16 ~ des'4 des'16 c'16 des'16 c'16 des'16 c'16 des'16 c'16 |
+	es'16 c'16 c'16 bes32 c'32 ~ c'16 bes16 b16 bes16 c'16 bes16 c'32 bes16. c'32 bes32 as8. |
+	bes8 c'16 des'16 ~ des'4 des'16 c'16 des'16 c'16 des'16 c'16 des'16 des'16 |
+	es'16 c'16 c'16 bes16 c'16 bes16 as16 bes16 c'16 bes16 c'16 bes16 c'16 bes16 as16 des'16 |
+	des'8 es'16 es'16 f'4 f'16 es'16 f'16 es'16 f'16 es'16 f'16 f'16 |
+	f'16 fis'16 fis'16 f'16 ~ f'16 f'16 f'16 f'16 dis'16. cis'32 dis'16 cis'16 dis'16. cis'32 b16 cis'16 |
+	des'8 es'16 es'16 f'4 f'16 es'16 f'16 es'16 f'16 es'16 f'16 f'16 |
+	f'16 fis'16 fis'16 f'16 ~ f'16 f'16 f'16 f'16 es'16. cis'32 es'16 cis'16 es'16. cis'32 b16 e'16 |
+	\key e \major e'8 fis'16 fis'16 gis'4 gis'8 e'8 e'4 |
+	\time 2/4 gis'16 fis'16 gis'16 fis'16 gis'16 fis'16 e'16 fis'16 |
+	} \alternative {
+	{
+	\time 4/4 e'8 fis'16 fis'16 gis'4 gis'8 e'8 e'4 |
+	\time 2/4 gis'16 fis'16 gis'16 fis'16 gis'16 fis'16 e'16 fis'16 |
+	}
+	{
+	e'8 fis'16 fis'16 gis'4 |
+	gis'16 b'8. gis'16 fis'16 e'8 |
+	gis'16 fis'16 gis'16 fis'16 gis'16 fis'16 e'16 fis'16 |
+	}
+	}
+	\key as \major \time 4/4 as'4 r8 as'16 as'16 g'8 as'16 bes'16 ~ bes'8 g'16 as'16 |
+	r4 r8 as'16 as'16 g'8 as'16 bes'16 ~ bes'8 g'16 g'16 ~ |
+	g'16 as'16 r8 r16 as'16 as'16 as'16 g'8 as'16 bes'16 ~ bes'8 g'16 as'16 |
+	r4 r8 as'16 as'16 g'8 as'16 bes'16 ~ bes'8 g'16 g'16 |
+	g'16 as'16 r8 r16 c''16 c''16 c''16 ~ c''16 c''16 bes'16 as'16 ~ as'16 as'16 g'8 |
+	as'16 g'16 f'8 r8 as'16 as'16 g'16 g'16 as'16 bes'16 ~ bes'8 g'16 g'16 |
+	as'16 as'16 as'16 as'16 as'16 as'16 as'16 as'16 bes'16. bes'32 bes'16 bes'16 r8. es'16 |
+	c''16 c''16 c''16 c''16 c''16 c''16 bes'16 as'16 bes'16 bes'16 c''16 bes'16 ~ bes'32 as'32 f'8. |
+	\time 2/4 r4 r8. c'16 |
+	\time 4/4 as'16 as'16 as'16 as'16 as'16 es'16 es'16 c''16 ~ c''16 bes'16 bes'16 as'16 as'16 c''16 r16 es'16 |
+	c''16 c''16 c''16 c''16 c''16 bes'16 bes'16 g'16 bes'32 bes'32 c''8 r16 bes'16 as'16 f'8 |
+	\time 2/4 r16 c''16 c''16 c''16 c''16 bes'16 as'16 c''16 |
+	\time 4/4 r4 r8 c''16 c''16 ~ c''16 c''16 bes'16 bes'16 as'8 g'16 as'16 ~ |
+	as'32 g'32 f'8 r16 r8 c''16 c''16 ~ c''16 c''16 bes'16 bes'16 as'16 g'16 g'16 as'16 |
+	c'16 es'16 es'16 c'16 es'8 es'16 c'16 es'16 es'16 c'16 f'16 r8. bes16 |
+	\time 2/4 c'16 c'16 c'16 des'16 c'16 c'16 bes16 as16 |
+	\time 4/4 r2 r4 r8. as16 |
+	f16 as16 as16 f16 as16 r8 f16 g16 g16 as16 bes16 ~ bes16 as16 g16 as16 ~ |
+	as8 r8 as'8 es'8 g'8 as'16 bes'16 ~ bes'16 g'8. |
+	as'4 ~ as'16 f'8. g'8 as'16 bes'16 ~ bes'16 as'16 g'8 |
+	c'16 es'16 es'16 c'16 es'8 es'16 c'16 es'16 es'16 c'16 f'16 r8. bes16 |
+	c'16 c'16 c'16 des'16 c'16 c'16 bes16 as16 r2 |
+	f16 as16 as16 f16 as16 r8 f16 g16 g16 as16 bes16 ~ bes16 as16 g16 as16 ~ |
+	as8 r4 as'8 g'8 as'16 bes'16 ~ bes'16 g'8. ^ "To Coda" |
+	as'4 ~ as'8. es'16 g'8 as'16 bes'16 bes'16 as'16 g'8 |
+	es''8 des''8 c''8 as'8 es'8 c'8 bes8 as8 ^ "D.S. al Coda" |
+	\textMark \markup { \musicglyph "scripts.coda" } as'4 ~ as'8. es'16 g'8 as'16 bes'16 ~ bes'16 as'16 g'8 |
+	es''8 des''8 c''8 as'8 es'8 c'8 bes8 as8 |
+	\key e \major e'8 fis'16 gis'16 ~ gis'4 gis'8 e'8 e'4 ~ |
+	\time 2/4 e'4. r8 |
+	\time 4/4 e'8 fis'16 gis'16 ~ gis'4 gis'8 e'8 e'4 ~ |
+	\time 2/4 e'4. r8 |
+	\endBar
+}
+{% endif %}

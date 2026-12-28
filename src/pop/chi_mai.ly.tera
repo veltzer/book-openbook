@@ -1,0 +1,140 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Chi Mai"
+style = "Pop"
+composer = "Ennio Morricone"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "43c5bfb8-10ca-5d0f-8275-d602ca3dde27"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Ennio Morricone - Chi Mai.mxl.
+	- source revision: http://wikifonia.org/node/18890/revisions/24991/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	fis1:m |
+	e1 |
+	fis1:m | \myEndLine
+	b2:m7 e2 |
+	a1:maj7 |
+	d2:maj7 gis2:m7.5- |
+	cis1:sus4 | \myEndLine
+	cis1 |
+	fis1:m |
+	e1 |
+	d1:maj7 | \myEndLine
+	b1*7/12:m7 e1*5/12 |
+	a1:maj7 |
+	d1:maj7 |
+	gis1:m7.5- | \myEndLine
+	cis1 |
+	fis1:m |
+	s1 |
+	fis2:m cis2:7 | \myEndLine
+	fis1:m |
+	d1*5/12 fis1*7/12:7 |
+	b1:m |
+	fis2:m gis2:7 | \myEndLine
+	cis1:7 |
+	fis2:m b2 |
+	cis1 |
+	fis1:m | \myEndLine
+	e1 |
+	d1:maj7 |
+	b1*7/12:m7 e1*5/12 |
+	a1:maj7 | \myEndLine
+	d1:maj7 |
+	gis1:m7.5- |
+	cis1 |
+	fis1:m | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	a''4 a''4 a''4 a''4 |
+	cis'''4 r4 cis'''4 cis'''4 |
+	r4 b''8 a''8 b''4 r4 |
+	a''4 fis''4 r4 \tuplet 3/2 { gis''4 a''8 } |
+	a''4 d''4 r4 \tuplet 3/2 { gis''4 fis''8 } |
+	gis''4 cis''4 r2 |
+	r4 \tuplet 3/2 { fis''4 e''8 } fis''4 b'4 |
+	r4 cis'''4 b''4 r8 cis'''8 ~ |
+	cis'''1 |
+	\textMark \markup { \musicglyph "scripts.segno" } cis'''4 r4 cis'''4 cis'''4 |
+	r4 b''8 a''8 b''4 r4 |
+	a''4 fis'''4 r4 \tuplet 3/2 { gis''4 a''8 } |
+	d''4 r4 \tuplet 3/2 { gis''16 fis''16 gis''8 gis''16 fis''16 } \tuplet 3/2 { gis''8 gis''16 } \tuplet 3/2 { fis''16 gis''8 } |
+	gis''4 cis''4 r2 |
+	fis''4 r4 \tuplet 3/2 { fis''16 e''16 fis''8 fis''16 e''16 } \tuplet 3/2 { fis''8 fis''16 } \tuplet 3/2 { e''16 fis''8 } |
+	b'4 b'4 r2 |
+	eis''4 r4 \tuplet 3/2 { eis''16 dis''16 eis''8 eis''16 dis''16 } \tuplet 3/2 { eis''8 eis''16 } \tuplet 3/2 { dis''16 eis''8 } |
+	r4 fis''4 fis'''2 |
+	\tuplet 3/2 { fis8 cis'8 fis'8 } \tuplet 3/2 { a'8 cis''8 fis''8 } \tuplet 3/2 { a''8 fis''8 cis''8 } \tuplet 3/2 { a'8 fis'8 cis'8 } |
+	cis''4 ~ \tuplet 3/2 { cis''8 b'16 } \tuplet 3/2 { cis''16 d''16 cis''16 } \tuplet 3/2 { b'16 a'16 b'4 } \tuplet 3/2 { b'4 a'16 gis'16 } |
+	a'2. ~ a'32 fis'32 gis'32 a'32 b'32 cis''32 d''32 e''32 |
+	fis''4 ~ \tuplet 3/2 { fis''8 e''16 } \tuplet 3/2 { fis''16 g''16 fis''16 } e''4 \tuplet 3/2 { e''4 d''16 cis''16 } |
+	d''2. ~ \tuplet 3/2 { d''8 cis''8 b'8 } |
+	cis''4 fis''4 gis''4. dis''8 |
+	eis''2. ~ \tuplet 3/2 { eis''8 fis''8 gis''8 } |
+	a''4 cis'''4 b''4. fis''8 |
+	gis''2 r2 ^ "D.S. al Fine" |
+	cis'''4 r4 cis'''4 cis'''4 |
+	r4 \tuplet 3/2 { r8 b''8 a''8 } b''4 r4 |
+	a''4 fis'''4 r4 \tuplet 3/2 { gis''4 a''8 } |
+	d''4 r4 \tuplet 3/2 { gis''16 fis''16 gis''8 gis''16 fis''16 } \tuplet 3/2 { gis''8 gis''16 } \tuplet 3/2 { fis''16 gis''8 } |
+	gis''4 cis''4 r2 |
+	fis''4 r4 \tuplet 3/2 { fis''16 e''16 fis''8 fis''16 e''16 } \tuplet 3/2 { fis''8 fis''16 } \tuplet 3/2 { e''16 fis''8 } |
+	b'4 b'4 r2 |
+	eis''4 r4 \tuplet 3/2 { eis''16 dis''16 eis''8 eis''16 dis''16 } \tuplet 3/2 { eis''8 eis''16 } \tuplet 3/2 { dis''16 eis''8 } |
+	r4 fis''4 fis'''2 ~ ^ "Fine" |
+	fis'''1 |
+	\endBar
+}
+{% endif %}

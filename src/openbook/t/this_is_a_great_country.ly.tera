@@ -1,0 +1,152 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "This Is A Great Country"
+style = "Jazz"
+composer = "Irving Berlin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2acf61c2-128a-51a2-8398-1bb0008047c7"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Irving  Berlin - This Is A Great Country.mxl.
+	- source revision: http://wikifonia.org/node/20667/revisions/27330/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	c1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	d1:m7 | \myEndLine
+	g1:7 |
+	e2.:m b4:7 |
+	s1 |
+	e1:m | \myEndLine
+	a1:m7.5- |
+	g2/d a2:m7 |
+	g2/d d2:7 |
+	g1:7 | \myEndLine
+	c1:7 |
+	f1 |
+	s2 g2:7 |
+	c2/e a2:m | \myEndLine
+	s1 |
+	d2:m c2/e |
+	f2:maj7 d2/f |
+	d1:m7/g | \myEndLine
+	g1:7 |
+	c2. c4:7 |
+	s1 |
+	f1 | \myEndLine
+	s1 |
+	d1:7/fis |
+	s1 |
+	d1:m7/g | \myEndLine
+	s2 g2:7 |
+	} \alternative {
+	{
+	c2 d2:m7 |
+	c1 | \myEndLineVoltaNotLast
+	}
+	{
+	c1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key c \major
+
+	r4 c'4 c'4 c'4 |
+	\repeat volta 2 {
+	e'2. d'4 ~ |
+	d'4 c'2 e'4 |
+	g'2. f'4 ~ |
+	f'4 e'2 g'4 |
+	c''2 g'4 f'4 |
+	e'2 g'2 |
+	d'1 ~ |
+	d'1 |
+	e'2 e'4 fis'4 ~ |
+	fis'2 e'4 fis'4 |
+	g'2 g'4 a'4 ~ |
+	a'2 g'4 a'4 |
+	b'2 c''4 a'4 |
+	g'2 fis'2 |
+	g'1 ~ |
+	g'1 |
+	a'2 d'2 ~ |
+	d'2 e'4 f'4 |
+	g'4 e'4 c'2 ~ |
+	c'2. c'4 |
+	f'2 e'4 g'4 |
+	e'2 d'4 c'4 |
+	d'1 ~ |
+	d'4 e'4 f'4 fis'4 |
+	g'2. e'4 ~ |
+	e'4 c'2. |
+	c''2. b'4 ~ |
+	b'4 a'4 b'4 c''4 |
+	d''2 d''2 ~ |
+	d''2 a'2 |
+	c''4 b'4 a'2 ~ |
+	a'2 b'2 |
+	} \alternative {
+	{
+	c''1 ~ |
+	c''4 c'4 c'4 c'4 |
+	}
+	{
+	c''1 ~ |
+	c''2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

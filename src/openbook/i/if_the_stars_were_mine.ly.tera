@@ -1,0 +1,190 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "If The Stars Were Mine"
+style = "Jazz"
+composer = "Melody Gardot"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e68028dd-c165-59ad-abfa-64784118f001"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Melody Gardot - If the stars were mine.mxl.
+	- source revision: http://wikifonia.org/node/22969/revisions/30173/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+	- check the first ending at source measure 24: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g1:maj13 |
+	s1 |
+	s1 |
+	e1:m13 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	d1:9 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	g1:maj13 |
+	s1 |
+	d1:9 |
+	s1 | \myEndLine
+	g1:maj13 |
+	s1 |
+	s1 |
+	e1:m13 | \myEndLine
+	cis2:dim c2:dim |
+	g4./b bes1*5/8:dim |
+	d1:13 |
+	} \alternative {
+	{
+	g1:maj13 | \myEndLine
+	s1 |
+	s1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	g1:maj13 |
+	cis2:dim c2:dim |
+	g2/b bes2:dim |
+	d1:13 | \myEndLine
+	g1:maj13 |
+	s1 |
+	s1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	g1:maj13 |
+	cis2:dim c2:dim |
+	g2/b bes2:dim |
+	d1:13 | \myEndLine
+	g1:maj13 |
+	cis2:dim c2:dim |
+	g2/b bes2:dim |
+	d1:9 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	aes1:maj13 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	g1:maj13 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	r4 g8 a8 b4 fis'4 |
+	fis'2. e'4 |
+	d'4 b4 a4 g4 |
+	b2 r4 b4 |
+	b4 e4 g4 a4 |
+	b4 e4 g4 a4 |
+	b4 b8 e'8 ~ e'8 e'8 b4 |
+	r2 r8 b4 a8 |
+	e'8 e'4 b8 ~ b8 a4 d'8 ~ |
+	d'4. c'8 b4 a4 |
+	d'4 c'8 b8 ~ b8 a4 d'8 ~ |
+	d'2 r8 d'4 b8 |
+	a8 g4 a8 ~ a8 g4 a8 ~ |
+	a8 b4. ~ b4 b8 b8 |
+	d'4 d'4 d'8 d'4 d'8 ~ |
+	d'2. r4 |
+	r4 g8 a8 b4 fis'4 |
+	fis'2. e'4 |
+	d'4 d'4 d'8 d'4 d'8 ~ |
+	d'2 r4 e'4 |
+	g'4 e'4 d'4. b8 |
+	fis'8 e'4 d'8 ~ d'4 b4 |
+	a8 g4 b8 ~ b4. a8 ^ "To Coda" |
+	} \alternative {
+	{
+	g1 |
+	R1 |
+	R1 |
+	R1 |
+	}
+	{
+	g2 r4 fis'4 |
+	fis'4 e'8 d'8 ~ d'4 b4 |
+	fis'4 e'4 d'4 b4 |
+	a4 g4 b4. a8 |
+	g1 ~ |
+	g1 ~ |
+	g1 |
+	R1 ^ "D.C. al Coda" |
+	}
+	}
+	\textMark \markup { \musicglyph "scripts.coda" } g2 r4 fis'4 |
+	fis'4 e'8 d'8 ~ d'4 b4 |
+	fis'4 e'4 d'4 b4 |
+	a4 g4 b4. a8 |
+	g2 r4 g4 |
+	g4 g4 d'4 c'4 |
+	b4 d'4 a'4 g'4 |
+	fis'2. e'4 |
+	d'2 c'8 b4 a8 ~ |
+	a1 ~ |
+	a2. a4 |
+	d'2 c'2 |
+	f'2 es'2 |
+	d'2 c'2 |
+	as2 d'2 |
+	b1 ~ |
+	b1 |
+	a1 |
+	R1 |
+	\endBar
+}
+{% endif %}

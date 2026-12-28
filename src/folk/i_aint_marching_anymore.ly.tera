@@ -1,0 +1,195 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Ain't Marching Anymore"
+style = "Folk"
+composer = "Phil Ochs"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "03f58ba7-5f02-57ee-90d7-a5606edd2587"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Phil Ochs - I Ain't Marching Anymore.mxl.
+	- source revision: http://wikifonia.org/node/21844/revisions/28859/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 3, 11, 13, 31: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	g1 |
+	c1 |
+	d1 | \myEndLine
+	s1 |
+	g1 |
+	c1 |
+	s4 d2. | \myEndLine
+	s1 |
+	g1 |
+	c1 |
+	f1 | \myEndLine
+	e1:m |
+	a1:m |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	g1 | \myEndLine
+	c1 |
+	d1 |
+	s1 |
+	g1 | \myEndLine
+	c1 |
+	d1 |
+	s1 |
+	s4 g2. | \myEndLine
+	c1 |
+	f1 |
+	e1:m |
+	a1:m | \myEndLine
+	s2. g4 |
+	s1 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	g1 |
+	s1 |
+	c1 | \myEndLine
+	e1:m |
+	a1 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	g1 |
+	e1:m |
+	a1:m | \myEndLine
+	s1 |
+	d1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	s4 d2. |
+	s1 |
+	a1:m |
+	s1 | \myEndLine
+	d1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r4 r4 d'4 d'4 |
+	\repeat volta 2 {
+	d'4 d'4 d'4. d'8 |
+	c'4 b4 a4 g4 |
+	a4 d4 d2 |
+	d2 d4 d4 |
+	d'2 d'4. d'8 |
+	c'4 b4 a4 g4 |
+	a1 |
+	r2 d4 d4 |
+	d'4 d'2 d'8 d'8 |
+	c'4 b4 a4 b4 |
+	c'4 c'2 c'8 c'8 |
+	b4 a4 g4 g4 |
+	e'2 e'4. e'8 |
+	e'4 d'4 c'4 b4 |
+	a1 ~ |
+	a1 |
+	R1 |
+	r2 d'4 d'4 |
+	d'4. d'8 d'4 d'4 |
+	c'4 b4 a4 g4 |
+	a4 d4 d4 d4 |
+	d2 d4 d4 |
+	d'4 d'4 d'4. d'8 |
+	c'4 b4 g4 g4 |
+	a1 |
+	r2 e'4 d'4 |
+	d'4 d'4 d'4 d'4 |
+	c'4 b4 a4 b4 |
+	c'4 c'4 c'4 c'4 |
+	b4 a4 g4 g4 |
+	e'2 e'4. e'8 |
+	e'4 d'4 c'4 b4 |
+	a1 |
+	r2 r4 b4 |
+	c'4 c'2 c'4 |
+	c'2. d'4 |
+	b4 a2 b8 a8 |
+	g1 |
+	c'4 c'2 c'4 |
+	b2 g2 |
+	a1 |
+	r2 r4 b4 |
+	c'4. c'8 c'4 c'4 |
+	c'2 c'4 a4 |
+	b4. a8 b4 a4 |
+	g2 r2 |
+	e'4 e'4 e'4 e'4 |
+	c'2 b2 |
+	a1 |
+	} \alternative {
+	{
+	r2 d'4 d'4 |
+	}
+	{
+	r2 d'4 d'4 |
+	}
+	}
+	a1 ^ "Coda" |
+	r2 r4 e4 |
+	e'2 e'4. e'8 |
+	e'4 d'4 c'4 b4 |
+	a1 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,121 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Butterfly's Entrance"
+style = "Classical"
+composer = "Giacomo Puccini"
+piece = "Classical"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "62eedf3c-ac77-5c0e-8101-05e3e7a3c66c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/G.Puccini - Butterfly's Entrance (arr.).mxl.
+	- source revision: http://wikifonia.org/node/17834/revisions/23647/view.
+	- taken from the archive for the classical book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 4, 11, 21, 22, 24.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f2 f4.:maj7 f8 |
+	d1:aug |
+	g2 g2:maj7 |
+	e1:7 | \myEndLine
+	a2 a2:maj7 |
+	d1:aug |
+	b2. b8:maj7 b8 |
+	d1:7.5- | \myEndLine
+	des2 des4.:maj7 des8 |
+	d1:aug |
+	ees1. |
+	bes1.:7 | \myEndLine
+	ees1. |
+	bes1. |
+	c1:m7 f2:7 |
+	bes2:7 f8:m g8:m aes8 bes8 c8:m ees8 d8:m f8:m | \myEndLine
+	ees1. |
+	bes1.:7 |
+	bes2:m6 ees4:7 c2:m7 ees4 |
+	aes2.:maj7 a2.:m7.5- | \myEndLine
+	c2.:m6 |
+	ees2. ees2.:6 |
+	f1:m7 bes2:7 |
+	ees2 c4:m ees4 | \myEndLine
+	ees2:maj7 f2:m7 |
+	ees2:maj7 c4:m g4:m |
+	c4:m ees4 c4:m g4:m |
+	c1:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	f'2 e'4. c'8 |
+	d'4 d4 d'4 d''4 |
+	g'2 fis'4 d'4 |
+	\key a \major e'4 e4 e'4 e''4 |
+	a'2 gis'4. e'8 |
+	fis'4 fis4 fis'4 fis''4 |
+	b'2 ~ b'8 ais'8 cis''16 b'16 fis'16. gis'32 |
+	gis'4 gis4 gis'4 gis''4 |
+	cis''2 c''4. gis'8 |
+	ais'4 ais4 ais'4 ais''4 |
+	\key es \major \time 6/4 es''2. ~ es''8 d''8 f''8 es''8 c''8 d''8 |
+	bes'2 ~ bes'8 c''8 d''4 es''4 f''4 |
+	g''2. c''4 d''4 es''4 |
+	f''2. ~ f''8 bes'8 c''8 bes'8 a'8 g'8 |
+	es''2 d''4 ~ d''8 f''8 d''4 c''8 d''8 |
+	c''4. bes'8 f'16 f'16 g'16 g'16 as'16 as'16 bes'16 bes'16 c''16 c''16 es''16 es''16 d''16 d''16 f''16 f''16 |
+	es''2. ~ es''8 d''8 f''8 es''8 c''8 d''8 |
+	bes'2 ~ bes'8 c''8 d''4 es''4 f''4 |
+	f''2 es''8 c'''8 bes''4 as''4 g''4 ~ |
+	g''4 es''4 f''4 g''4 es''8 d''8 c''8 bes'8 |
+	\time 3/4 g''8 f''8 es''8 d''8 es''8 g'8 |
+	\time 6/4 bes'4 ~ bes'8 c''8 d''8 es''8 es''4 ~ es''8 d''8 c''8 g'8 |
+	as'4 ~ as'8 bes'8 c''8 es''8 g''8 bes''8 g''4 f''8. g''16 |
+	\time 4/4 f''4 es''8 g'8 c''8 g'8 bes'4 |
+	g'8 bes'8 g'8 es'8 f'8 as'16 g'16 f'4 |
+	g'8 bes'8 g'8 f'8 es'8 g'8 d'4 |
+	es'8 f'8 es'8 bes8 c'4 d'8 d'8 |
+	c'2 ~ c'8 r8 r4 |
+	\endBar
+}
+{% endif %}

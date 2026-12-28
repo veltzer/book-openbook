@@ -1,0 +1,150 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Auf Wiedersehen, Sweetheart"
+style = "Pop"
+composer = "Eberhard Storch"
+poet = "John Turner, Geoffrey Parsons"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "fee680e0-0fda-5b5b-90aa-438fbdeaa543"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Eberhard Storch, John Sexton, John Turner - Auf Wiedersehen, Sweetheart.mxl.
+	- source revision: http://www.wikifonia.org/node/2974/revisions/3762/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 35; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 c2 |
+	\repeat volta 2 {
+	d2:m g2:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	d1:m |
+	g1:7 |
+	c1 | \myEndLine
+	s2 c2:7 |
+	f1 |
+	s2 g2:7 |
+	c1 | \myEndLine
+	s2 a2:m |
+	d1:7 |
+	s1 |
+	g1:7 | \myEndLine
+	s1 |
+	d4:m g2.:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	d1:m |
+	g1:7 |
+	c1 | \myEndLine
+	s2 c2:7 |
+	f1 |
+	s2 g2:7 |
+	c1 | \myEndLine
+	s1 |
+	d2:m f2:m |
+	g1:7 |
+	} \alternative {
+	{
+	c1 | \myEndLine
+	aes2:7 g2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c1 |
+	aes2:7 c2 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 e'2 |
+	\repeat volta 2 {
+	e'4 d'4 d'2 ~ |
+	d'2 f'2 |
+	f'4 e'4 e'2 ~ |
+	e'2 g'2 |
+	g'4 f'4 f'2 ~ |
+	f'2 a'2 |
+	g'1 ~ |
+	g'2 c''2 |
+	c''4 a'4 f'2 ~ |
+	f'2 a'2 |
+	g'4 e'4 c'2 ~ |
+	c'2 e'2 |
+	e'4 d'4 d'2 ~ |
+	d'2 e'2 |
+	d'1 ~ |
+	d'2 e'2 |
+	e'4 d'4 d'2 ~ |
+	d'4 r4 f'2 |
+	f'4 e'4 e'2 ~ |
+	e'2 g'2 |
+	g'4 f'4 f'2 ~ |
+	f'2 a'2 |
+	g'1 ~ |
+	g'2 c''2 |
+	c''4 a'4 f'2 ~ |
+	f'2 a'2 |
+	g'4 e'4 c'2 ~ |
+	c'2 e'2 |
+	f'4 a'4 c''2 ~ |
+	c''2 d''2 |
+	} \alternative {
+	{
+	c''1 |
+	r2 e'2 |
+	}
+	{
+	c''1 ~ |
+	c''1 |
+	}
+	}
+	\endBar
+}
+{% endif %}

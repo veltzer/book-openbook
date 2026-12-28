@@ -1,0 +1,198 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "L'Important C'Est La Rose"
+style = "Jazz"
+composer = "Gilbert Becaud"
+poet = "Louis Amade"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e7d447a8-e858-5a90-b059-38b734097348"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Gilbert Becaud, Louis Amade - L'important C'est la Rose.mxl.
+	- source revision: http://wikifonia.org/node/7737/revisions/10834/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the written key and meter changes at source measure 31.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	f2 g2:7 |
+	c1 |
+	f2 g2:7 | \myEndLine
+	c1 |
+	c1:7 |
+	f1 |
+	c1 | \myEndLine
+	f1 |
+	c1 |
+	bes1 |
+	g1:7 | \myEndLine
+	c1 |
+	c1:7 |
+	f1 |
+	c1 | \myEndLine
+	f1 |
+	c1 |
+	bes1 |
+	g1:7 | \myEndLine
+	d1:m |
+	g1:7 |
+	e1:m |
+	a1:7 | \myEndLine
+	d1:m |
+	g1:7 |
+	c1 |
+	g1:7 | \myEndLine
+	c1 |
+	s2 aes2:7 |
+	des1 |
+	des1:7 | \myEndLine
+	ges1 |
+	des1 |
+	ges1 |
+	des1 | \myEndLine
+	ces1 |
+	aes1:7 |
+	des1 |
+	des1:7 | \myEndLine
+	ges1 |
+	des1 |
+	ges1 |
+	des1 | \myEndLine
+	ces1 |
+	aes1:7 |
+	\repeat volta 2 {
+	ees1:m |
+	aes1:7 | \myEndLine
+	f1:m |
+	bes1:m |
+	ees1:m |
+	} \alternative {
+	{
+	aes1:7 | \myEndLine
+	f1:m |
+	bes1:m | \myEndLineVoltaNotLast
+	}
+	{
+	aes1:7 |
+	des1 |
+	s1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	e'2. e'4 |
+	f'2 d'2 |
+	e'2. e'4 |
+	f'2 g'4 f'4 |
+	\textMark \markup { \musicglyph "scripts.segno" } e'4 d'4 e'4 f'4 |
+	g'2. a'8 g'8 |
+	f'4 g'4 a'4 b'4 |
+	c''4 c'2 a'8 g'8 |
+	f'4 g'4 a'4 b'4 |
+	c''4 g'2 e'8 c'8 |
+	d'1 ~ |
+	d'2 g'4 f'4 |
+	e'4 d'4 e'4 f'4 |
+	g'2. a'8 g'8 |
+	f'4 g'4 a'4 b'4 |
+	c''4 c'2 a'8 g'8 |
+	f'4 g'4 a'4 b'4 |
+	c''4 g'2 g'8 c''8 |
+	d''1 ~ |
+	d''2 g'4 g'4 |
+	a'2 a'4 a'4 |
+	b'4 a'4 g'4 f'4 |
+	g'2 g'4 g'4 |
+	a'4 g'4 f'4 e'4 |
+	f'2. f'8 f'8 |
+	g'8 f'8 e'2 d'4 |
+	c'1 |
+	r2 g'4 f'4 ^ "D.S. al Coda" |
+	\textMark \markup { \musicglyph "scripts.coda" } c'1 |
+	r2 as'4 ges'4 |
+	\key des \major f'4 es'4 f'4 ges'4 |
+	as'2 bes'4 as'4 |
+	ges'4 as'4 bes'4 c''4 |
+	des''4 des'2 bes'8 as'8 |
+	ges'4 as'4 bes'4 c''4 |
+	des''4 as'2 f'8 des'8 |
+	es'1 ~ |
+	es'2 as'4 ges'4 |
+	f'4 es'4 f'4 ges'4 |
+	as'2. bes'8 as'8 |
+	ges'4 as'4 bes'4 c''4 |
+	des''4 des'2 bes'8 as'8 |
+	ges'4 as'4 bes'4 c''4 |
+	des''4 as'2 as'8 des''8 |
+	es''1 ~ |
+	es''2. as'8 as'8 |
+	\repeat volta 2 {
+	bes'2 bes'4 bes'4 |
+	c''4 bes'4 as'4 ges'4 |
+	as'2 as'4 as'4 |
+	bes'4 as'4 ges'4 f'4 |
+	ges'2 ges'4 ges'4 |
+	} \alternative {
+	{
+	as'8 bes'8 as'2 es'4 |
+	f'1 ~ |
+	f'2. as'8 as'8 |
+	}
+	{
+	as'8 ges'8 f'2 des'4 |
+	des'1 ~ |
+	des'1 ~ |
+	des'1 |
+	}
+	}
+	\endBar
+}
+{% endif %}

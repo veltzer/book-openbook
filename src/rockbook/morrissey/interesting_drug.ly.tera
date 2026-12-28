@@ -1,0 +1,170 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Interesting Drug"
+style = "Rock"
+composer = "Stephen Street"
+poet = "Morrissey"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "0253b104-0ca1-5b25-a69c-44cb4c0cfbca"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Street, Morrissey - INTERESTING DRUG.mxl.
+	- source revision: http://wikifonia.org/node/14947/revisions/19951/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 4, 8, 16, 29: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1 |
+	ees1 |
+	bes1 |
+	ees2.. f8 | \myEndLine
+	s1 |
+	ees1 |
+	bes1 |
+	ees1 | \myEndLine
+	f1 |
+	ees1 |
+	bes2.. ees8 |
+	s1 | \myEndLine
+	f2.. ees8 |
+	s1 |
+	bes1 |
+	ees2.. f8 | \myEndLine
+	s1 |
+	s1 |
+	bes1 |
+	ees1 | \myEndLine
+	f1 |
+	ees1 |
+	bes1 |
+	ees1 | \myEndLine
+	f1 |
+	ees1 |
+	\repeat volta 2 {
+	d1:m |
+	ees1 | \myEndLine
+	d1:m |
+	ees1 |
+	d1:m |
+	ees1 | \myEndLine
+	c1:7 |
+	ees2 f2 |
+	bes1 |
+	ees1 | \myEndLine
+	f1 |
+	ees1 |
+	bes1 |
+	ees1 | \myEndLine
+	f1 |
+	ees1 |
+	bes1 |
+	ees1 | \myEndLine
+	f1 |
+	ees1 |
+	bes1 |
+	ees1 | \myEndLine
+	f1 |
+	ees1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	r4 r4 r4 r4 |
+	r4 r8 f'8 f'4 f'4 |
+	bes'1 |
+	a'8. g'16 ~ g'8 f'8 ~ f'8 d'8 f'8 f'8 ~ |
+	f'2 r2 |
+	bes'4 a'4 f'4 bes'4 |
+	bes'1 |
+	a'8. g'16 ~ g'8 f'8 ~ f'8 d'8 f'8 f'8 ~ |
+	f'2 r2 |
+	r2 r4 f'4 |
+	bes'8. f'16 ~ f'4 g'8 a'8 r8 bes'8 ~ |
+	bes'4 a'2. |
+	g'8. a'16 ~ a'8 a'8 ~ a'8 bes'8 ~ bes'8 bes'8 ~ |
+	bes'8 f'8 ~ f'2. |
+	bes'2 bes'2 |
+	a'8. g'16 ~ g'8 f'8 ~ f'8 d'8 f'8 f'8 ~ |
+	f'2 r2 |
+	r4 r4 r4 r4 |
+	bes'4 f'8 f'8 g'8 a'8 r8 bes'8 ~ |
+	bes'8 g'8 ~ g'8. f'16 ~ f'8 d'8 ~ d'8 f'8 ~ |
+	f'8 f'8 ~ f'2. |
+	r4 r4 r4 r4 |
+	bes'4 f'8 f'8 g'8 a'8 r8 bes'8 ~ |
+	bes'8 g'8 ~ g'8. f'16 ~ f'8 d'8 ~ d'8 f'8 ~ |
+	f'8 f'8 ~ f'2. |
+	r4 r4 r4 bes'8 bes'8 |
+	\repeat volta 2 {
+	a'16 a'16 a'8 r8 a'8 ~ a'8 a'8 g'8 a'8 |
+	bes'8. g'16 ~ g'8 g'8 ~ g'2 |
+	g'4 a'8 a'8 bes'8 bes'8 ~ bes'4 ~ |
+	bes'2 r2 |
+	a'2 d''2 |
+	a'8 a'8 ~ a'8 d''8 ~ d''2 |
+	bes'4 a'4 g'8. a'16 ~ a'8. a'16 ~ |
+	a'16 bes'8. a'8 g'8 ~ g'8 a'8 bes'8 bes'8 ~ |
+	bes'4 r8 f'8 f'8 g'8 a'8 bes'8 |
+	r4 g'8 a'8 bes'4 g'4 ~ |
+	g'16 a'8. g'8. a'16 ~ a'8. a'16 ~ a'8 bes'8 |
+	bes'4 a'8 g'8 ~ g'8 a'8 bes'8 bes'8 ~ |
+	bes'4 r8 f'8 f'8 g'8 a'8 bes'8 |
+	r2 g'8 bes'8 ~ bes'4 |
+	bes'4 a'8. a'16 ~ a'8. bes'16 ~ bes'8. bes'16 ~ |
+	bes'8. f'16 ~ f'2 f'4 |
+	bes'8 bes'8 ~ bes'8 bes'8 ~ bes'8. g'16 ~ g'16 bes'8 c''16 ~ |
+	c''16 bes'8 g'16 g'4 ~ g'8. g'16 g'16 g'16 g'8 |
+	g'4 g'8 a'8 ~ a'8 bes'8 ~ bes'4 |
+	r4 r8 bes'8 bes'8 bes'8 c''8 bes'8 |
+	r2 c''4 d''8 d''8 ~ |
+	d''8 bes'8 ~ bes'4 f''4 es''8 d''8 ~ |
+	d''8 bes'8 ~ bes'2. |
+	r4 r4 r4 bes'8 bes'8 |
+	}
+	\endBar
+}
+{% endif %}

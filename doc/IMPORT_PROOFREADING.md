@@ -9,9 +9,9 @@ sixth batch on the same day. A 34-tune eighth batch was added on
 200-tune ninth batch, a 504-tune tenth and a 200-tune eleventh batch,
 most of them for the genre books, a 300-tune twelfth batch of
 public-domain tunes, and on 2026-12-28 a 100-tune thirteenth batch (in ten
-serial batches of ten) and a 200-tune fourteenth batch (in twenty serial
-batches of ten).
-Scope: the **2902 MusicXML imports** in `src/openbook` and the genre books
+serial batches of ten), a 200-tune fourteenth batch and a 200-tune fifteenth
+batch (each in twenty serial batches of ten).
+Scope: the **3102 MusicXML imports** in `src/openbook` and the genre books
 (`src/country`, `src/pop`, `src/folk`, `src/gospel`, `src/christmas`,
 `src/classical` and `src/rockbook`), not the rest of the books. On 2026-12-22, 13 imports were
 removed from `src/openbook` because the tune was already there under another
@@ -28,12 +28,12 @@ musical review is complete.
 
 | Code | Check performed | Limits |
 | --- | --- | --- |
-| M | Compared the LilyPond melody's written-order pitched-note sequence with that tune's archived MusicXML: note count, note names, octaves, alterations, and metered durations as exact fractions. All 2915 tunes matched, totaling 387,790 pitched-note events (36,961 initial, 26,006 in batch 1, 25,441 in batch 2, 12,617 in batch 3, 11,857 in batch 4, 12,541 in batch 5, 24,928 in batch 6, 21,571 in batch 7, 5,362 in batch 8, 23,765 in batch 9, 69,302 in batch 10, 31,159 in batch 11, 32,292 in batch 12, 19,077 in batch 13, and 34,911 in batch 14). | Grace-note pitches were included, but their unmetered performance durations were not compared. This did not compare rests, ties, articulation, note onset positions, or the unfolded performance order. Agreement with an import source does not prove that source is musically correct. |
+| M | Compared the LilyPond melody's written-order pitched-note sequence with that tune's archived MusicXML: note count, note names, octaves, alterations, and metered durations as exact fractions. All 3115 tunes matched, totaling 422,658 pitched-note events (36,961 initial, 26,006 in batch 1, 25,441 in batch 2, 12,617 in batch 3, 11,857 in batch 4, 12,541 in batch 5, 24,928 in batch 6, 21,571 in batch 7, 5,362 in batch 8, 23,765 in batch 9, 69,302 in batch 10, 31,159 in batch 11, 32,292 in batch 12, 19,077 in batch 13, 34,911 in batch 14, and 34,868 in batch 15). | Grace-note pitches were included, but their unmetered performance durations were not compared. This did not compare rests, ties, articulation, note onset positions, or the unfolded performance order. Agreement with an import source does not prove that source is musically correct. |
 | S | Ran `uv run python -m scripts.check_all --inputs src/openbook/*.ly.tera`. | Source conventions and UUID consistency, not musical correctness. |
 | B | Regenerated the integrated book PDF, its index, and embedded bookmarks. | Successful engraving, not a manual inspection of every page or a playback review. |
 | A | Checked the corrected altered-dominant chords against the archived `7alt` symbols, verified their actual LilyPond pitch-class sets, and confirmed altered-chord labels in rendered output. | Only the four corrected chords detailed below; other harmonies remain unreviewed. |
 | V | Restored the specified repeat endings from the archived MusicXML and checked the unfolded lengths of both melody and chord streams. | Only the corrected volta structures, not D.C./D.S./coda/Fine playback routing. |
-| E | Compiled the individual tune's PDF with `scripts.wrapper_lilypond_song`, directly or through rsconstruct. | The five initially corrected tunes and all 2587 subsequent imports; compilation is not full visual proofreading. |
+| E | Compiled the individual tune's PDF with `scripts.wrapper_lilypond_song`, directly or through rsconstruct. | The five initially corrected tunes and all 2787 subsequent imports; compilation is not full visual proofreading. |
 | P | Visually inspected the corrected ending brackets in the individual PDF; also inspected the integrated book page for September in the Rain. | Only the affected ending notation, not every symbol on the page. |
 | I | Matched Bouncin' with Bud's source-page reference and printed copyright notice to the scanned page. | Transcription of the notice, not permission to redistribute or a legal determination. |
 
@@ -73,7 +73,7 @@ measure positions, including any pickup**, not unfolded performance bar numbers.
       applicable reuse terms. I verifies one printed notice, not reuse rights.
 
 These pending checks apply to **every inventory row**, including the five
-initially corrected tunes and all fourteen additional batches. A, V, P, and I
+initially corrected tunes and all fifteen additional batches. A, V, P, and I
 record narrowly scoped work; they do not close a whole-tune review item.
 
 ## Additional archive batches
@@ -94,15 +94,16 @@ record narrowly scoped work; they do not close a whole-tune review item.
 | Batch 12 (300) | 300 | 32,292 | M, S, B, E |
 | Batch 13 (100) | 100 | 19,077 | M, S, B, E |
 | Batch 14 (200) | 200 | 34,911 | M, S, B, E |
+| Batch 15 (200) | 200 | 34,868 | M, S, B, E |
 
-All fourteen batches use notation from the local Wikifonia archive. Batches 1
+All fifteen batches use notation from the local Wikifonia archive. Batches 1
 to 5 and 7 take their references from the local real/fake-book PDF indexes;
-batches 6 and 8 to 14 have none, but for two batch 9 tunes (see below). Batch 2 additionally uses the
+batches 6 and 8 to 15 have none, but for two batch 9 tunes (see below). Batch 2 additionally uses the
 searchable contents of `Hal Leonard Real Jazz Book.pdf` and an OCR reading
 of the contents of `The Ultimate Broadway Fakebook.pdf`; its Jazz Fakebook
 index mapping was checked against a scanned tune page. These index checks
 identify repertoire, not a complete comparison of the music or its editions.
-Batches 1 to 11, 13 and 14 are not restricted to public-domain
+Batches 1 to 11 and 13 to 15 are not restricted to public-domain
 compositions; batch 12 is (see below). Source rights
 notices are retained, lyrics are omitted, and no redistribution permission
 is asserted. Book-index page numbers are not claimed to be verified PDF
@@ -312,6 +313,18 @@ MusicXML-to-LilyPond note audit (34,911 pitched-note events),
 `scripts.check_all`, and individual LilyPond engraving with no
 tune-specific warnings.
 
+Batch 15 adds 200 more tunes from the Wikifonia archive, processed serially
+in twenty batches of ten with the same converter and checks: 60 pop
+(including soul, Motown, modern pop and screen themes), 50 for the openbook
+(jazz, swing, Latin, Broadway and Tin Pan Alley standards), 30 rock,
+20 country, 20 folk, 10 gospel, 6 classical and 4 Christmas. All 200 carry
+chord symbols; titles, composers and lyricists were written by hand from
+general knowledge, and lyrics are omitted. Every candidate was checked
+against the corpus by title, alternate title and melody interval sequence;
+each batch of ten passed the MusicXML-to-LilyPond note audit (34,868
+pitched-note events), `scripts.check_all`, and individual LilyPond engraving
+with no tune-specific warnings.
+
 ## Tune inventory
 
 Every tune below has completed M, S, and B. Extra codes identify additional
@@ -322,11 +335,11 @@ Additional pending-review labels:
 
 - **Spacing**: successive source chord symbols share an offset, so their
   editorial spacing must be checked at the listed source measures.
-  There are 561 tunes with this flag.
+  There are 622 tunes with this flag.
 - **Notice**: compare the per-tune notice with the referenced scan. Initial
   imports lack a recovered readable notice; additional batches retain the
   MusicXML notice without a scan comparison.
-  There are 2717 tunes with this flag.
+  There are 2917 tunes with this flag.
 - **Page**: locate the tune in the exact local PDF edition; only its index
   reference is recorded. All 700 imports of batches 1 to 5 had this flag; The
   Burgundy Street Blues has since been located (699 remain). All 149
@@ -335,14 +348,14 @@ Additional pending-review labels:
   review. These are review prompts, not confirmed defects.
 - **Endings**: unusual/unlabeled source ending markers need comparison with
   a scan, including confirmation of normalization already made during import
-  (batches 8 to 14: a forward repeat assumed at the start of the piece).
+  (batches 8 to 15: a forward repeat assumed at the start of the piece).
 - **Ties**: the source MusicXML ties a note to a different pitch, or to
   nothing, or (batches 7 to 12) a tied-to note carries its own lyric syllable;
   the tie was dropped at the listed source measures and the
   intended notation (tie, slur, or neither) must be checked.
 - **Index**: the tune has no entry in the local book indexes; find it in
   a printed edition to compare against. All 200 batch 6 tunes, all 34 batch 8
-  tunes and 198 batch 9 tunes have this flag. The batch 10 to 14
+  tunes and 198 batch 9 tunes have this flag. The batch 10 to 15
   tunes have it too, though they were not looked up in the indexes.
 - **No chords**: the archive file has no chord symbols; the tune has a
   melody only and needs chords (batch 12).
@@ -364,9 +377,11 @@ Additional pending-review labels:
 | [(You've Got) Personality](../src/pop/youve_got_personality.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [10,000 Reasons (Bless The Lord)](../src/gospel/10_000_reasons_bless_the_lord.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Route: "Fine" at 9, "D.C. al Fine" at 20 |
 | [21 Guns](../src/rockbook/green_day/21_guns.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
+| [50 Ways To Leave Your Lover](../src/rockbook/paul_simon/50_ways_to_leave_your_lover.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 2, 10; Notice; Index; Route: "D.C al Coda (with repeats)" at 39, "Coda" at 40 |
 | [500 Miles](../src/folk/500_miles.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "Fine" at 8, "D.C. al Fine" at 16 |
 | [502 Blues](../src/openbook/5/502_blues.ly.tera) | Initial 328 | M, S, B | Notice |
 | [8, 9 And 10](../src/openbook/8/8_9_and_10.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
+| [A Baby Just Like You](../src/christmas/a_baby_just_like_you.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: "ToCoda" at 16, "D.C.alCoda" at 24 |
 | [A Bachelor Gay](../src/openbook/a/a_bachelor_gay.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [A Beautiful Lady In Blue](../src/openbook/a/a_beautiful_lady_in_blue.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [A Big Hunk O' Love](../src/rockbook/elvis_presley/a_big_hunk_o_love.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
@@ -402,6 +417,7 @@ Additional pending-review labels:
 | [A Kiss In The Dark](../src/openbook/a/a_kiss_in_the_dark.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [A Kiss To Build A Dream On](../src/openbook/a/a_kiss_to_build_a_dream_on.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 4, 8, 12, 24, 28; Notice; Index |
 | [A Little Bit Independent](../src/openbook/a/a_little_bit_independent.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
+| [A Little Bit More](../src/pop/a_little_bit_more.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Endings: 42 |
 | [A Little Bitty Tear](../src/country/a_little_bitty_tear.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [A Little Love, A Little Kiss](../src/openbook/a/a_little_love_a_little_kiss.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [A Little Night Music](../src/openbook/a/a_little_night_music.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
@@ -428,6 +444,7 @@ Additional pending-review labels:
 | [A Sleepin' Bee](../src/openbook/a/a_sleepin_bee.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 32; Notice; Page |
 | [A Song For You](../src/openbook/a/a_song_for_you.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [A Summer Place](../src/openbook/a/a_summer_place.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
+| [A Sweet Old Fashioned Girl](../src/pop/a_sweet_old_fashioned_girl.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [A Teenager in Love](../src/pop/a_teenager_in_love.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Ties: 7 |
 | [A Time For Love](../src/openbook/a/a_time_for_love.ly.tera) | Initial 328 | M, S, B | Spacing: 8, 16, 24 |
 | [A Time For Us](../src/pop/a_time_for_us.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
@@ -483,6 +500,7 @@ Additional pending-review labels:
 | [All By Myself](../src/openbook/a/all_by_myself.ly.tera) | Batch 5 (100) | M, S, B, E | Notice; Page |
 | [All Creatures of Our God and King](../src/gospel/all_creatures_of_our_god_and_king.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [All God's Children Got Shoes](../src/gospel/all_gods_children_got_shoes.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
+| [All Good Things (Come To An End)](../src/pop/all_good_things_come_to_an_end.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 17, "To Coda" at 31, "Dal Segno alla Coda" at 49, coda at 50; Endings: forward repeat assumed at 1 |
 | [All Hail the Power of Jesus' Name](../src/gospel/all_hail_the_power_of_jesus_name.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [All I Do Is Dream Of You](../src/openbook/a/all_i_do_is_dream_of_you.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [All I Ever Need Is You](../src/country/all_i_ever_need_is_you.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
@@ -492,6 +510,7 @@ Additional pending-review labels:
 | [All I Want For Christmas Is You](../src/christmas/all_i_want_for_christmas_is_you.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 9, "To Coda" at 23, "D.S. al Coda" at 46, coda at 47; Ties: 3 |
 | [All My Loving](../src/openbook/a/all_my_loving.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page; Route: to coda at 25, coda at 27 |
 | [All My Trials](../src/folk/all_my_trials.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
+| [All Of My Life](../src/openbook/a/all_of_my_life.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 12, 24, 28; Notice; Index |
 | [All Shook Up](../src/rockbook/elvis_presley/all_shook_up.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [All That I Ask Of You Is Love](../src/openbook/a/all_that_i_ask_of_you_is_love.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [All That Thrills My Soul Is Jesus](../src/gospel/all_that_thrills_my_soul_is_jesus.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
@@ -524,6 +543,7 @@ Additional pending-review labels:
 | [Amado Mio](../src/openbook/a/amado_mio.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 36; Notice; Index; Route: segno at 2, "To Coda" at 13, "D.S. al Coda" at 33, coda at 34 |
 | [America](../src/openbook/a/america.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [America The Beautiful](../src/folk/america_the_beautiful.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
+| [American Honey](../src/country/american_honey.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 6, 15, 33 |
 | [American Patrol](../src/openbook/a/american_patrol.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Amhran Na Bhfiann](../src/folk/amhran_na_bhfiann.ly.tera) | Batch 12 (300) | M, S, B, E | Spacing: 8; Notice; Index |
 | [Amigos Para Siempre](../src/openbook/a/amigos_para_siempre.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
@@ -547,6 +567,8 @@ Additional pending-review labels:
 | [Annie's Song](../src/country/annies_song.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Another Op'nin', Another Show](../src/openbook/a/another_opnin_another_show.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 71, 72, 73; Notice; Page |
 | [Another Somebody Done Somebody Wrong Song](../src/country/another_somebody_done_somebody_wrong_song.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 10, "Fine" at 23, "D.S. al Fine" at 39 |
+| [Another Time, Another Place](../src/openbook/a/another_time_another_place.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
+| [Another Town, Another Train](../src/pop/another_town_another_train.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: "D.S.alCoda" at 20, "ToCoda" at 20, "Coda" at 22; Endings: forward repeat assumed at 1, 6 |
 | [Anouman](../src/openbook/a/anouman.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 20, 21; Notice; Page |
 | [Answer Me](../src/openbook/a/answer_me.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Any Dream Will Do](../src/openbook/a/any_dream_will_do.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
@@ -572,17 +594,22 @@ Additional pending-review labels:
 | [As Long As I Have You](../src/openbook/a/as_long_as_i_have_you.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [As Long As There's Music](../src/openbook/a/as_long_as_theres_music.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 3, 6, 7, 11, 15, 18, 19, 27; Notice; Index |
 | [As Tears Go By](../src/rockbook/rolling_stones/as_tears_go_by.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 23, coda at 29, "To Coda" at 29, "D.S. al Coda" at 38, coda at 39, "Coda" at 39; Endings: forward repeat assumed at 1 |
+| [As The Deer](../src/gospel/as_the_deer.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 10, 19, 27, 35, 43, 52 |
 | [Ask Me Now](../src/openbook/a/ask_me_now.ly.tera) | Initial 328 | M, S, B | Notice |
+| [Asleep](../src/rockbook/smiths/asleep.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 61, 62, 65, 67, 69, 70, 94 |
 | [At A Georgia Camp Meeting](../src/openbook/a/at_a_georgia_camp_meeting.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page; Route: segno at 22, Fine at 38, D.S. at 55 |
 | [At Last](../src/openbook/a/at_last.ly.tera) | Initial 328 | M, S, B | Spacing: 8, 18, 20, 24, 26, 28, 32, 42, 44, 48; Route: segno at 18, Fine at 48, D.S. at 49 |
 | [At Long Last Love](../src/openbook/a/at_long_last_love.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 4, 16; Notice; Page |
 | [At Sundown](../src/openbook/a/at_sundown.ly.tera) | Initial 328 | M, S, B | Spacing: 9, 25 |
+| [At The Balalaika](../src/openbook/a/at_the_balalaika.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Endings: 44 |
 | [At The Cross](../src/gospel/at_the_cross.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [At The Hop](../src/rockbook/danny_and_the_juniors/at_the_hop.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: 37 |
 | [Auf Wiedersehen My Dear](../src/openbook/a/auf_wiedersehen_my_dear.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
+| [Auf Wiedersehen, Sweetheart](../src/pop/auf_wiedersehen_sweetheart.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 35; Notice; Index |
 | [Auld Lang Syne](../src/folk/auld_lang_syne.ly.tera) | Initial 328 | M, S, B | - |
 | [Autumn in Rome](../src/openbook/a/autumn_in_rome.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Autumn Nocturne](../src/openbook/a/autumn_nocturne.ly.tera) | Initial 328 | M, S, B | Notice |
+| [Autumn Of My Life](../src/country/autumn_of_my_life.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Avalon](../src/openbook/a/avalon.ly.tera) | Initial 328 | M, S, B | - |
 | [Ave Verum Corpus](../src/classical/ave_verum_corpus.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Avenue Q Theme](../src/openbook/a/avenue_q_theme.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Ties: 6, 8 |
@@ -656,6 +683,7 @@ Additional pending-review labels:
 | [Beyond the Sea](../src/openbook/b/beyond_the_sea.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Bibbidi-Bobbidi-Boo](../src/openbook/b/bibbidi_bobbidi_boo.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Bidin' My Time](../src/openbook/b/bidin_my_time.ly.tera) | Initial 328 | M, S, B | - |
+| [Big Spender](../src/openbook/b/big_spender.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: coda at 18, "Coda" at 18, "D.S.al Coda" at 32, coda at 33, "Coda" at 33 |
 | [Bill](../src/openbook/b/bill.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Bim Bom](../src/openbook/b/bim_bom.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index; Endings: 21 |
 | [Bimbo](../src/country/bimbo.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
@@ -666,10 +694,12 @@ Additional pending-review labels:
 | [Black and Blue](../src/openbook/b/black_and_blue.ly.tera) | Initial 328 | M, S, B | - |
 | [Black And Tan Fantasy](../src/openbook/b/black_and_tan_fantasy.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Black Coffee](../src/openbook/b/black_coffee.ly.tera) | Initial 328 | M, S, B | Spacing: 8, 9, 12, 20, 24, 40, 44; Notice |
+| [Black Denim Trousers And Motorcycle Boots](../src/pop/black_denim_trousers_and_motorcycle_boots.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 51; Notice; Index; Endings: 53 |
 | [Black Magic Woman](../src/rockbook/santana/black_magic_woman.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Blame It On My Youth](../src/openbook/b/blame_it_on_my_youth.ly.tera) | Initial 328 | M, S, B | Spacing: 4, 8, 12, 20, 24, 28, 32 |
 | [Blame It On The Bossa Nova](../src/pop/blame_it_on_the_bossa_nova.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 39; Notice; Index |
 | [Blanket On The Ground](../src/country/blanket_on_the_ground.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
+| [Bless 'Em All](../src/folk/bless_em_all.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Bless The Beasts And Children](../src/pop/bless_the_beasts_and_children.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Route: "Coda" at 26 |
 | [Bless This House](../src/gospel/bless_this_house.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Bless Your Beautiful Hide](../src/openbook/b/bless_your_beautiful_hide.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
@@ -679,6 +709,7 @@ Additional pending-review labels:
 | [Blue Bayou](../src/pop/blue_bayou.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Ties: 8 |
 | [Blue Christmas](../src/christmas/blue_christmas.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Blue Drag](../src/openbook/b/blue_drag.ly.tera) | Batch 5 (100) | M, S, B, E | Notice; Page |
+| [Blue Eyes](../src/rockbook/elton_john/blue_eyes.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 17, "To Coda" at 22, coda at 23, "D.S. al Coda" at 27, coda at 28, "coda" at 28; Endings: 23 |
 | [Blue Eyes Crying In The Rain](../src/country/blue_eyes_crying_in_the_rain.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Blue Gardenia](../src/openbook/b/blue_gardenia.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Blue Grass Waltz](../src/country/blue_grass_waltz.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
@@ -688,6 +719,7 @@ Additional pending-review labels:
 | [Blue Moon Of Kentucky](../src/country/blue_moon_of_kentucky.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 35; Notice; Index |
 | [Blue on blue](../src/pop/blue_on_blue.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Blue Prelude](../src/openbook/b/blue_prelude.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
+| [Blue Side Of Lonesome](../src/country/blue_side_of_lonesome.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 3, 5, 8, 16, 20, 24, 25, 26, 29, 31, 35, 38, 46, 50, 53, 61, 65, 68, 70, 74, 75, 76, 77, 78, 80, 83, 91, 94, 100, 101; Notice; Index |
 | [Blue Star (The "Medic" Theme)](../src/openbook/b/blue_star_the_medic_theme.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Blue Suede Shoes](../src/rockbook/carl_perkins/blue_suede_shoes.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Blue Tail Fly](../src/folk/blue_tail_fly.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
@@ -701,8 +733,10 @@ Additional pending-review labels:
 | [Bobby's Girl](../src/pop/bobbys_girl.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Bohemia After Dark](../src/openbook/b/bohemia_after_dark.ly.tera) | Initial 328 | M, S, B | Spacing: 17; Notice; Route: D.C. at 21, Fine at 22 |
 | [Bohemian Rhapsody](../src/rockbook/queen/bohemian_rhapsody.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
+| [Bolero](../src/classical/bolero.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 1, coda at 30, coda at 37 |
 | [Bonaparte's Retreat](../src/country/bonapartes_retreat.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: 32 |
 | [Bonnie Mary of Argyle](../src/folk/bonnie_mary_of_argyle.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Ties: 7 |
+| [Boo-Hoo](../src/openbook/b/boo_hoo.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 3, 15, 28, 32, 35; Notice; Index |
 | [Boogie Wonderland](../src/pop/boogie_wonderland.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Route: coda at 12, "D.C. al coda" at 24, coda at 25 |
 | [Boogie woogie bugle boy](../src/openbook/b/boogie_woogie_bugle_boy.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Boogie Woogie Santa Claus](../src/christmas/boogie_woogie_santa_claus.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Ties: 10 |
@@ -714,12 +748,14 @@ Additional pending-review labels:
 | [Bouquet of Roses](../src/country/bouquet_of_roses.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Bourbon Street Parade](../src/openbook/b/bourbon_street_parade.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Bourree In E Minor](../src/classical/bourree_in_e_minor.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; No chords |
+| [Boy On A Dolphin](../src/openbook/b/boy_on_a_dolphin.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Brazil](../src/openbook/b/brazil.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 2, 3, 6, 7, 10, 11, 14, 48, 50, 52, 54, 56, 57, 58, 60; Notice; Page |
 | [Breakfast at Tiffany's](../src/openbook/b/breakfast_at_tiffanys.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Breezin' Along With The Breeze](../src/openbook/b/breezin_along_with_the_breeze.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Bridge Over Troubled Water](../src/pop/bridge_over_troubled_water.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: 22 |
 | [Bright Eyes](../src/pop/bright_eyes.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: 10, forward repeat assumed at 1 |
 | [Brilliant Corners](../src/openbook/b/brilliant_corners.ly.tera) | Initial 328 | M, S, B | Notice |
+| [Bring Him Home](../src/openbook/b/bring_him_home.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 2, 4, 10, 12, 18, 34, 36, 54, 56, 58, 60, 61; Notice; Index |
 | [Bring Me Sunshine](../src/pop/bring_me_sunshine.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Ties: 16 |
 | [Broadway](../src/openbook/b/broadway.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Broadway Melody](../src/openbook/b/broadway_melody.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
@@ -731,6 +767,7 @@ Additional pending-review labels:
 | [Buona Sera](../src/openbook/b/buona_sera.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Buster Rides Again](../src/openbook/b/buster_rides_again.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Busy Doing Nothing](../src/openbook/b/busy_doing_nothing.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
+| [Butterfly's Entrance](../src/classical/butterflys_entrance.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Buttons And Bows](../src/openbook/b/buttons_and_bows.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 56; Notice; Page |
 | [By Love Possessed](../src/openbook/b/by_love_possessed.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 36; Notice; Index; Endings: 44 |
 | [By Myself](../src/openbook/b/by_myself.ly.tera) | Initial 328 | M, S, B | Notice |
@@ -744,16 +781,19 @@ Additional pending-review labels:
 | [C-Jam Blues](../src/openbook/c/c_jam_blues.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Cafetin De Buenos Aires](../src/openbook/c/cafetin_de_buenos_aires.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Calcutta](../src/pop/calcutta.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
+| [California Dreamin'](../src/rockbook/mamas_and_the_papas/california_dreamin.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 8, 24; Notice; Index; Route: segno at 2, "To Coda" at 14, "D.S. al Coda" at 33, coda at 34 |
 | [California Here I Come](../src/openbook/c/california_here_i_come.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 4, 20, 24, 32; Notice; Page |
 | [Call Me](../src/openbook/c/call_me.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Call Me Irresponsible](../src/openbook/c/call_me_irresponsible.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 12, 35; Notice; Page; Ties: 30 |
 | [Call Me Maybe](../src/pop/call_me_maybe.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Calypso](../src/country/calypso.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
+| [Calypso Carol](../src/christmas/calypso_carol.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Caminito](../src/openbook/c/caminito.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Camptown Races](../src/folk/camptown_races.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Can I Forget You, Or Will My Heart Remind Me?](../src/openbook/c/can_i_forget_you_or_will_my_heart_remind_me.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Can You Feel The Love Tonight](../src/pop/can_you_feel_the_love_tonight.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Can You Read My Mind](../src/pop/can_you_read_my_mind.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
+| [Can't Buy Me Love](../src/rockbook/beatles/cant_buy_me_love.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 2, 3, 4, 5, 6, 7, 8, 19, 24, 32, 33, 34, 35, 36, 37, 38, 39; Notice; Index; Route: segno at 9, "To Coda" at 31, "D.S." at 31, coda at 32 |
 | [Can't Get Out Of This Mood](../src/openbook/c/cant_get_out_of_this_mood.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 7, 8, 10, 14, 21, 26, 30, 40, 43, 47, 57, 58; Notice; Index |
 | [Can't Get Used To Losing You](../src/pop/cant_get_used_to_losing_you.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page; Endings: 17 |
 | [Can't Help Falling in Love](../src/pop/cant_help_falling_in_love.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
@@ -766,6 +806,7 @@ Additional pending-review labels:
 | [Candle In The Wind](../src/rockbook/elton_john/candle_in_the_wind.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 52; Notice; Index; Route: "Coda" at 33, "Coda" at 49, "D.S." at 50, "Coda" at 50, "Coda" at 52; Endings: forward repeat assumed at 1 |
 | [Candy Kisses](../src/country/candy_kisses.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Canon In D](../src/classical/canon_in_d.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Cara Mia](../src/pop/cara_mia.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Careless](../src/openbook/c/careless.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Careless Love](../src/openbook/c/careless_love.ly.tera) | Initial 328 | M, S, B | - |
 | [Careless Whisper](../src/pop/careless_whisper.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 9, "To Coda" at 16, "D.S. al Coda" at 28, coda at 29; Endings: forward repeat assumed at 1 |
@@ -797,10 +838,13 @@ Additional pending-review labels:
 | [Chariots Of Fire](../src/pop/chariots_of_fire.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: 27 |
 | [Charlie Brown](../src/rockbook/coasters/charlie_brown.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page; Route: "3 To Coda" at 11, "D.C. al Coda" at 21, coda at 22, "Fine" at 26 |
 | [Chasing Cars](../src/rockbook/snow_patrol/chasing_cars.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
+| [Chasing Pavements](../src/pop/chasing_pavements.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 7, 15, 18, 25, 26 |
 | [Chattanooga Choo-Choo](../src/openbook/c/chattanooga_choo_choo.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Chattanoogie Shoe Shine Boy](../src/country/chattanoogie_shoe_shine_boy.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 2 |
 | [Che Bandoneon](../src/openbook/c/che_bandoneon.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
+| [Che Sara](../src/pop/che_sara.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Cherry Pink And Apple Blossom White](../src/openbook/c/cherry_pink_and_apple_blossom_white.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page; Route: segno at 2, "To Coda" at 7, "D.S. al Coda" at 24, coda at 25 |
+| [Chi Mai](../src/pop/chi_mai.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 10, "D.S. al Fine" at 27, "Fine" at 36 |
 | [Chi-baba chi-baba](../src/openbook/c/chi_baba_chi_baba.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Chicago](../src/openbook/c/chicago.ly.tera) | Initial 328 | M, S, B | - |
 | [Children Of The Revolution](../src/rockbook/t_rex/children_of_the_revolution.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
@@ -811,6 +855,7 @@ Additional pending-review labels:
 | [Chiquitita](../src/pop/chiquitita.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 2, "To Coda" at 36, coda at 37, "D.S. al Coda" at 38, "Coda" at 39 |
 | [Chloe](../src/openbook/c/chloe.ly.tera) | Initial 328 | M, S, B | Spacing: 10 |
 | [Choucoune](../src/openbook/c/choucoune.ly.tera) | Initial 328 | M, S, B | - |
+| [Chovendo Na Roseira](../src/openbook/c/chovendo_na_roseira.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 5, "To Coda" at 14, "D.S. al Coda" at 56, coda at 57 |
 | [Christ Arose](../src/gospel/christ_arose.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Christ The Lord Is Risen Today](../src/gospel/christ_the_lord_is_risen_today.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Christians, Awake, Salute The Happy Morn](../src/christmas/christians_awake_salute_the_happy_morn.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
@@ -851,6 +896,7 @@ Additional pending-review labels:
 | [Come Fly With Me](../src/openbook/c/come_fly_with_me.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Come On Home](../src/openbook/c/come_on_home.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index; Route: "After solos D.S. al Coda ( no repeat )" at 33 |
 | [Come On-A My House](../src/pop/come_on_a_my_house.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
+| [Come Prima](../src/openbook/c/come_prima.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Endings: 16 |
 | [Come Saturday Morning](../src/openbook/c/come_saturday_morning.ly.tera) | Batch 5 (100) | M, S, B, E | Notice; Page |
 | [Come Softly To Me](../src/pop/come_softly_to_me.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Come To Me, Bend To Me](../src/openbook/c/come_to_me_bend_to_me.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
@@ -870,6 +916,7 @@ Additional pending-review labels:
 | [Coquette](../src/openbook/c/coquette.ly.tera) | Initial 328 | M, S, B | - |
 | [Core 'Ngrato](../src/folk/core_ngrato.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Corner Pocket](../src/openbook/c/corner_pocket.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
+| [Cornish Rhapsody](../src/classical/cornish_rhapsody.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Cotton Fields](../src/openbook/c/cotton_fields.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Could I Have This Dance](../src/country/could_i_have_this_dance.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Route: "To Coda" at 31, coda at 37 |
 | [Could It Be Magic](../src/pop/could_it_be_magic.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Route: segno at 17 |
@@ -878,11 +925,13 @@ Additional pending-review labels:
 | [Counting Stars](../src/pop/counting_stars.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Country Bumpkin](../src/country/country_bumpkin.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Cow-Cow Boogie](../src/openbook/c/cow_cow_boogie.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
+| [Crazy](../src/country/crazy.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 7, 8, 15, 16, 20, 23, 24; Notice; Index |
 | [Crazy He Calls Me](../src/openbook/c/crazy_he_calls_me.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Crazy Little Thing Called Love](../src/rockbook/queen/crazy_little_thing_called_love.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Crocodile Rock](../src/rockbook/elton_john/crocodile_rock.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 25, 26; Notice; Index; Ties: 17, 21 |
 | [Cross Over The Bridge](../src/openbook/c/cross_over_the_bridge.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Cross Your Heart](../src/openbook/c/cross_your_heart.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
+| [Cruella De Vil](../src/openbook/c/cruella_de_vil.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 3, 11, 27 |
 | [Cry](../src/openbook/c/cry.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Cryin' Time](../src/country/cryin_time.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "Fine" at 17, "D.S. al Fine" at 26 |
 | [Crying](../src/pop/crying.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -945,6 +994,7 @@ Additional pending-review labels:
 | [Diamonds Are A Girls Best Friend](../src/openbook/d/diamonds_are_a_girls_best_friend.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 26, 33, 52; Notice; Index; Endings: 50 |
 | [Diana](../src/pop/diana.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Diane](../src/openbook/d/diane.ly.tera) | Initial 328 | M, S, B | - |
+| [Diary](../src/pop/diary.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 1, "To Coda" at 15, "D.S. al Coda" at 24, "Coda" at 25 |
 | [Dicitencello Vuie](../src/openbook/d/dicitencello_vuie.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Ties: 21, 25 |
 | [Did I Remember?](../src/openbook/d/did_i_remember.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 7, 8, 24; Notice; Index |
 | [Did You Ever See A Dream Walking?](../src/openbook/d/did_you_ever_see_a_dream_walking.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 13; Notice; Page; Endings: 32 |
@@ -967,19 +1017,23 @@ Additional pending-review labels:
 | [Does The Spearmint Lose Its Flavor On The Bedpost Overnight](../src/openbook/d/does_the_spearmint_lose_its_flavor_on_the_bedpost_overnight.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Does Your Heart Beat For Me](../src/openbook/d/does_your_heart_beat_for_me.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Dolores](../src/openbook/d/dolores.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
+| [Dominique](../src/pop/dominique.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 2, "To Coda" at 15, "D.S. al Coda" at 26, coda at 27 |
 | [Domino](../src/openbook/d/domino.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Don'cha Go 'Way Mad](../src/openbook/d/doncha_go_way_mad.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Don't](../src/rockbook/elvis_presley/dont.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Don't Be Afraid Of Romance](../src/openbook/d/dont_be_afraid_of_romance.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Don't Be Cruel](../src/rockbook/elvis_presley/dont_be_cruel.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Don't Be That Way](../src/openbook/d/dont_be_that_way.ly.tera) | Initial 328 | M, S, B | Spacing: 2, 4, 6, 8, 10, 12, 14, 16, 26, 28, 30, 32 |
+| [Don't Break The Heart That Loves You](../src/pop/dont_break_the_heart_that_loves_you.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 4; Notice; Index |
 | [Don't Bring Lulu](../src/openbook/d/dont_bring_lulu.ly.tera) | Initial 328 | M, S, B | - |
 | [Don't Cry Out Loud](../src/pop/dont_cry_out_loud.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Don't Dilly Dally On The Way](../src/openbook/d/dont_dilly_dally_on_the_way.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Don't Fence Me In](../src/openbook/d/dont_fence_me_in.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 9, 24; Notice; Page |
 | [Don't Go To Strangers](../src/openbook/d/dont_go_to_strangers.ly.tera) | Initial 328 | M, S, B | Spacing: 7, 15, 31; Notice |
 | [Don't It Make My Brown Eyes Blue](../src/country/dont_it_make_my_brown_eyes_blue.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
+| [Don't Know Much](../src/pop/dont_know_much.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 30, 40, 45; Notice; Index |
 | [Don't Let The Stars Get In Your Eyes](../src/country/dont_let_the_stars_get_in_your_eyes.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "Fine" at 19, "D.S.alFine" at 35 |
+| [Don't Let The Sun Catch You Crying](../src/pop/dont_let_the_sun_catch_you_crying.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 2, 6, 17, 24, 35, 36, 44, 46, 50, 60; Notice; Index |
 | [Don't Rain On My Parade](../src/openbook/d/dont_rain_on_my_parade.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 7, 8, 15, 42, 49, 50, 51; Notice; Page |
 | [Don't Sit Under The Apple Tree](../src/openbook/d/dont_sit_under_the_apple_tree.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Don't Smoke in Bed](../src/openbook/d/dont_smoke_in_bed.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 16, 18, 20, 24, 32, 34, 36, 40; Notice; Page |
@@ -991,8 +1045,11 @@ Additional pending-review labels:
 | [Dona Nobis Pacem](../src/gospel/dona_nobis_pacem.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Donna](../src/rockbook/ritchie_valens/donna.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Doodle-Doo-Doo](../src/openbook/d/doodle_doo_doo.ly.tera) | Initial 328 | M, S, B | - |
+| [Dormi, Dormi, Dormi](../src/openbook/d/dormi_dormi_dormi.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: coda at 37, "To Coda" at 37, "D.C. al Coda" at 55, coda at 57, "Coda" at 57 |
+| [Douce Ambiance](../src/openbook/d/douce_ambiance.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: coda at 6, "LAST TIME TO CODA" at 6, coda at 41 |
 | [Down Among The Sheltering Palms](../src/openbook/d/down_among_the_sheltering_palms.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Down At The Old Bull And Bush](../src/openbook/d/down_at_the_old_bull_and_bush.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Down By The River](../src/openbook/d/down_by_the_river.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 6, 16, 22, 27, 28; Notice; Index |
 | [Down In The Depths](../src/openbook/d/down_in_the_depths.ly.tera) | Batch 8 (34) | M, S, B, E | Notice; Index; Endings: 54; Ties: 15, 23, 24 |
 | [Down On The Corner](../src/rockbook/creedence_clearwater_revival/down_on_the_corner.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 17, "D.S." at 25 |
 | [Down With Love](../src/openbook/d/down_with_love.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
@@ -1034,6 +1091,7 @@ Additional pending-review labels:
 | [Embraceable You](../src/openbook/e/embraceable_you.ly.tera) | Initial 328 | M, S, B | Spacing: 4, 12, 16, 20, 24, 31, 32 |
 | [Emily](../src/openbook/e/emily.ly.tera) | Initial 328 | M, S, B | - |
 | [Emmanuel](../src/gospel/emmanuel.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
+| [Emotions](../src/country/emotions.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Empty Arms](../src/pop/empty_arms.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [En Az Ejjel Nem Aludtam Egy Orat](../src/folk/en_az_ejjel_nem_aludtam_egy_orat.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Route: "Fine" at 4, "D.C. al Fine" at 12 |
 | [En Elmentem A Kocsmaba Magamat Mulatni](../src/folk/en_elmentem_a_kocsmaba_magamat_mulatni.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; No chords |
@@ -1041,6 +1099,7 @@ Additional pending-review labels:
 | [Endless Love](../src/openbook/e/endless_love.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page; Route: to coda at 22, D.S. at 38, coda at 39 |
 | [Endlessly](../src/openbook/e/endlessly.ly.tera) | Batch 5 (100) | M, S, B, E | Notice; Page |
 | [Enjoy Yourself](../src/openbook/e/enjoy_yourself.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
+| [Entre Le Boeuf Et L'Ane Gris](../src/christmas/entre_le_boeuf_et_lane_gris.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 9, 15, 19, 20; Notice; Index; Endings: 13 |
 | [Erdo, Erdo, Erdo, Marosszeki Kerek Erdo](../src/folk/erdo_erdo_erdo_marosszeki_kerek_erdo.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Route: "Fine" at 4, "D.C. al Fine" at 8; Endings: forward repeat assumed at 1 |
 | [Erdo, Erdo, Kerek Erdo](../src/folk/erdo_erdo_kerek_erdo.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Estate](../src/openbook/e/estate.ly.tera) | Initial 328 | M, S, B | Notice |
@@ -1058,6 +1117,7 @@ Additional pending-review labels:
 | [Everybody Loves Somebody Sometime](../src/openbook/e/everybody_loves_somebody_sometime.ly.tera) | Batch 7 (149) | M, S, B, E | Spacing: 8, 20, 24, 32; Notice; Page |
 | [Everybody's Somebody's Fool](../src/country/everybodys_somebodys_fool.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "D.S. al Fine" at 52 |
 | [Everybody's Talkin'](../src/pop/everybodys_talkin.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Route: "D.C.al.Coda" at 31, coda at 32 |
+| [Everything A Man Could Ever Need](../src/country/everything_a_man_could_ever_need.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 37; Notice; Index; Route: segno at 1, "To Coda" at 55, "D.S. al Coda" at 58, coda at 59 |
 | [Everything I Have Is Yours](../src/openbook/e/everything_i_have_is_yours.ly.tera) | Initial 328 | M, S, B | Spacing: 16 |
 | [Everything Is Beautiful](../src/pop/everything_is_beautiful.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Everywhere You Go](../src/openbook/e/everywhere_you_go.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
@@ -1065,6 +1125,7 @@ Additional pending-review labels:
 | [Exodus](../src/openbook/e/exodus.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Eye Level](../src/pop/eye_level.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Fairest Lord Jesus](../src/gospel/fairest_lord_jesus.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
+| [Fais Dodo](../src/folk/fais_dodo.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Faith Can Move Mountains](../src/openbook/f/faith_can_move_mountains.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Faithful Forever](../src/openbook/f/faithful_forever.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index; Endings: 31 |
 | [Falling In Love Again](../src/openbook/f/falling_in_love_again.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
@@ -1087,24 +1148,29 @@ Additional pending-review labels:
 | [Feudin' And Fightin'](../src/openbook/f/feudin_and_fightin.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Fields of Gold](../src/rockbook/sting/fields_of_gold.ly.tera) | Batch 7 (149) | M, S, B, E | Spacing: 40, 41, 55, 56, 57, 58; Notice; Page |
 | [Fine And Dandy](../src/openbook/f/fine_and_dandy.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 32, 33; Notice; Page |
+| [Fire Down Below](../src/openbook/f/fire_down_below.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 2, "To Coda" at 15, "D.S. al Coda" at 41, coda at 42, "CODA" at 42 |
 | [Fit As A Fiddle](../src/openbook/f/fit_as_a_fiddle.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 15, 24, 32, 33; Notice; Index; Endings: 31 |
 | [Five Foot Two, Eyes of Blue](../src/openbook/f/five_foot_two_eyes_of_blue.ly.tera) | Initial 328 | M, S, B | - |
 | [Five Long Years](../src/openbook/f/five_long_years.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Flashdance... What a Feeling](../src/pop/flashdance_what_a_feeling.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "D.S. al Coda" at 48, coda at 49; Ties: 68 |
 | [Flight Of The Bumblebee](../src/classical/flight_of_the_bumblebee.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Flow Gently Sweet Afton](../src/folk/flow_gently_sweet_afton.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
+| [Flower Duet](../src/classical/flower_duet.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21, 22, 23, 24 |
 | [Fly Away](../src/country/fly_away.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page; Route: "D.C.alCoda" at 37, "Coda" at 38 |
 | [Fly Home, Little Heart](../src/openbook/f/fly_home_little_heart.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
+| [Fold Your Wings](../src/openbook/f/fold_your_wings.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Folie A Amphion](../src/openbook/f/folie_a_amphion.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Ties: 15 |
 | [Follow me](../src/country/follow_me.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Fools rush in](../src/openbook/f/fools_rush_in.ly.tera) | Initial 328 | M, S, B | Notice |
 | [For Baby (For Bobbie)](../src/country/for_baby_for_bobbie.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [For He's A Jolly Good Fellow](../src/folk/for_hes_a_jolly_good_fellow.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [For Heaven's Sake](../src/openbook/f/for_heavens_sake.ly.tera) | Initial 328 | M, S, B | Spacing: 21; Notice |
+| [For Lena And Lennie](../src/openbook/f/for_lena_and_lennie.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 1, 2, 4, 6, 9, 10, 11, 13, 16, 17, 20, 21, 23, 25; Notice; Index |
 | [For Me and My Gal](../src/openbook/f/for_me_and_my_gal.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 4, 16, 20; Notice; Page |
 | [For Once In My Life](../src/pop/for_once_in_my_life.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 13, 40; Notice; Index; Endings: 30, forward repeat assumed at 1 |
 | [For the Beauty of the Earth](../src/gospel/for_the_beauty_of_the_earth.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [For The Good Times](../src/openbook/f/for_the_good_times.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 34; Notice; Page |
+| [For The Very First Time](../src/openbook/f/for_the_very_first_time.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [For Turiya](../src/openbook/f/for_turiya.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [For You](../src/openbook/f/for_you.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index; Ties: 3 |
 | [Forever](../src/openbook/f/forever.ly.tera) | Batch 5 (100) | M, S, B, E | Notice; Page |
@@ -1131,18 +1197,21 @@ Additional pending-review labels:
 | [Funiculi, Funicula](../src/folk/funiculi_funicula.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Funny Face](../src/country/funny_face.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Funny girl](../src/openbook/f/funny_girl.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
+| [Funny How Time Slips Away](../src/country/funny_how_time_slips_away.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 11, 15, 16, 32, 43, 47, 48; Notice; Index |
 | [Fur Elise](../src/classical/fur_elise.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [G. I. Jive](../src/openbook/g/g_i_jive.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Gabriel's Oboe](../src/pop/gabriels_oboe.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Galveston](../src/country/galveston.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Galway Bay](../src/folk/galway_bay.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Gangnam Style](../src/pop/gangnam_style.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
+| [Garden Song](../src/folk/garden_song.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: "ToCoda" at 15, "D.C." at 31, "alCoda" at 32, "Coda" at 34 |
 | [Gehe Nicht, O Gregor](../src/folk/gehe_nicht_o_gregor.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Gentle On My Mind](../src/country/gentle_on_my_mind.ly.tera) | Batch 7 (149) | M, S, B, E | Spacing: 4; Notice; Page; Endings: 34 |
 | [Gentle Shepherd](../src/gospel/gentle_shepherd.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Georgy Girl](../src/pop/georgy_girl.ly.tera) | Batch 7 (149) | M, S, B, E | Spacing: 36; Notice; Page; Ties: 26 |
 | [Gesu Bambino](../src/christmas/gesu_bambino.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Get Happy](../src/openbook/g/get_happy.ly.tera) | Initial 328 | M, S, B | Spacing: 33 |
+| [Get Me Away From Here, I'm Dying](../src/rockbook/belle_and_sebastian/get_me_away_from_here_im_dying.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1, 5 |
 | [Get Me to the Church on Time](../src/openbook/g/get_me_to_the_church_on_time.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Get Out And Get Under The Moon](../src/openbook/g/get_out_and_get_under_the_moon.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 4, 12, 16, 20, 28, 32, 44; Notice; Index |
 | [Get Out Those Old Records](../src/openbook/g/get_out_those_old_records.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
@@ -1157,16 +1226,20 @@ Additional pending-review labels:
 | [Git Along Little Dogies](../src/folk/git_along_little_dogies.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Give Me the Simple Life](../src/openbook/g/give_me_the_simple_life.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Give My Regards To Broadway](../src/openbook/g/give_my_regards_to_broadway.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
+| [Give Them All To Jesus](../src/gospel/give_them_all_to_jesus.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Glad To Be Unhappy](../src/openbook/g/glad_to_be_unhappy.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 23; Notice; Page |
 | [Go Away, Little Girl](../src/pop/go_away_little_girl.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 2 |
 | [Go West](../src/pop/go_west.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [God Bless America](../src/openbook/g/god_bless_america.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [God of Our Fathers](../src/gospel/god_of_our_fathers.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
+| [God On The Mountain](../src/gospel/god_on_the_mountain.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 30, 62, 70 |
+| [God Only Knows](../src/rockbook/beach_boys/god_only_knows.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: "To Coda" at 16, "Play through A then to Coda" at 35, coda at 36 |
 | [God Rest Ye Merry, Gentlemen](../src/christmas/god_rest_ye_merry_gentlemen.ly.tera) | Initial 328 | M, S, B | - |
 | [Going Home](../src/rockbook/mark_knopfler/going_home.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Going My Way](../src/openbook/g/going_my_way.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Gold And Silver Waltz](../src/classical/gold_and_silver_waltz.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Golden Earrings](../src/openbook/g/golden_earrings.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
+| [Golden Wedding](../src/openbook/g/golden_wedding.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Golliwog's Cakewalk](../src/openbook/g/golliwog_s_cakewalk.ly.tera) | Initial 328 | M, S, B | - |
 | [Gonna Build A Mountain](../src/openbook/g/gonna_build_a_mountain.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Gonna Fly Now](../src/pop/gonna_fly_now.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
@@ -1229,6 +1302,7 @@ Additional pending-review labels:
 | [Hasta Mañana](../src/pop/hasta_manana.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Haunted Ballroom](../src/openbook/h/haunted_ballroom.ly.tera) | Initial 328 | M, S, B | Notice; Route: Fine at 8, D.C. at 24 |
 | [Hava Nagilah](../src/openbook/h/hava_nagilah.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page; Route: "Fine" at 8, "D.C. al Fine" at 32; Ties: 3 |
+| [Have A Good Time](../src/country/have_a_good_time.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Endings: 35 |
 | [Have You Ever Been Lonely](../src/openbook/h/have_you_ever_been_lonely.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 8, 12, 16, 24, 32, 34; Notice; Page; Endings: 32 |
 | [Have You Ever Seen the Rain?](../src/rockbook/creedence_clearwater_revival/have_you_ever_seen_the_rain.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Have You Looked Into Your Heart](../src/pop/have_you_looked_into_your_heart.ly.tera) | Batch 5 (100) | M, S, B, E | Notice; Page |
@@ -1258,6 +1332,7 @@ Additional pending-review labels:
 | [Hello, Hello, Who's Your Lady Friend?](../src/openbook/h/hello_hello_whos_your_lady_friend.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Hello, Walls](../src/country/hello_walls.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Help Me Make It Through The Night](../src/country/help_me_make_it_through_the_night.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "To Coda" at 17, "D.S. al Coda" at 35, coda at 36 |
+| [Help Yourself](../src/pop/help_yourself.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 21, "D.S. al Fine" at 60, "Fine" at 61 |
 | [Here Comes Santa Claus](../src/christmas/here_comes_santa_claus.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Here In My Arms](../src/openbook/h/here_in_my_arms.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Here Lies Love](../src/openbook/h/here_lies_love.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
@@ -1265,11 +1340,13 @@ Additional pending-review labels:
 | [Here We Come A-Wassailing](../src/christmas/here_we_come_a_wassailing.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Here You Come Again](../src/pop/here_you_come_again.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "D.C. al Coda" at 27, coda at 28 |
 | [Hernando's Hideaway](../src/openbook/h/hernandos_hideaway.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
+| [Hero](../src/pop/hero.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 12, coda at 19, "To Coda" at 19, segno at 31, coda at 31, "D.s." at 31, "al Coda" at 31, coda at 32 |
 | [Hey Baby](../src/pop/hey_baby.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 9; Notice; Index; Endings: forward repeat assumed at 1; Ties: 26 |
 | [Hey Good Lookin'](../src/country/hey_good_lookin.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Hey Jude](../src/rockbook/beatles/hey_jude.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 2, "To Coda" at 7, "D.S. al Coda" at 29, coda at 30 |
 | [Hey there](../src/openbook/h/hey_there.ly.tera) | Initial 328 | M, S, B | Route: to coda at 5, coda at 17 |
 | [Hey There Delilah](../src/rockbook/plain_white_ts/hey_there_delilah.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Ties: 21, 25 |
+| [Hey, Jealous Lover](../src/openbook/h/hey_jealous_lover.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 8, 16, 36; Notice; Index |
 | [Hey, Look Me Over](../src/openbook/h/hey_look_me_over.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Hey, Soul Sister](../src/pop/hey_soul_sister.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Hi-Heel Sneakers](../src/pop/hi_heel_sneakers.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
@@ -1294,6 +1371,7 @@ Additional pending-review labels:
 | [Honey Pie](../src/rockbook/beatles/honey_pie.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 25, "To Coda" at 38, "D.S. al Coda" at 52, coda at 53; Endings: 19 |
 | [Honey, Honey](../src/pop/honey_honey.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Hosanna, Loud Hosanna](../src/gospel/hosanna_loud_hosanna.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Hot Diggity](../src/pop/hot_diggity.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: "After last refrain To Coda" at 12, coda at 33 |
 | [Hot N Cold](../src/pop/hot_n_cold.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Hound Dog](../src/rockbook/elvis_presley/hound_dog.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [House Of Blue Lights](../src/openbook/h/house_of_blue_lights.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
@@ -1326,15 +1404,19 @@ Additional pending-review labels:
 | [I Ain't Gonna Give Nobody None Of My Jelly Roll](../src/openbook/i/i_aint_gonna_give_nobody_none_of_my_jelly_roll.ly.tera) | Initial 328 | M, S, B | - |
 | [I Ain't Got Nobody](../src/openbook/i/i_aint_got_nobody.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 23, 24, 31, 47, 49; Notice; Page |
 | [I Ain't Got Nothin' But The Blues](../src/openbook/i/i_aint_got_nothin_but_the_blues.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 8, 16, 34; Notice; Page |
+| [I Ain't Marching Anymore](../src/folk/i_aint_marching_anymore.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 3, 11, 13, 31; Route: "Coda" at 53 |
 | [I Almost Lost My Mind](../src/pop/i_almost_lost_my_mind.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [I Always Get Lucky With You](../src/country/i_always_get_lucky_with_you.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [I Am A Rock](../src/pop/i_am_a_rock.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [I Am... I Said](../src/pop/i_am_i_said.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [I Apologise](../src/openbook/i/i_apologise.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
+| [I Apologize](../src/openbook/i/i_apologize.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 1, 9, 25; Notice; Index |
 | [I Believe](../src/openbook/i/i_believe.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
+| [I Believe In A Hill Called Mount Calvary](../src/gospel/i_believe_in_a_hill_called_mount_calvary.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [I Belong To Glasgow](../src/openbook/i/i_belong_to_glasgow.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [I Bowed On My Knees And Cried Holy](../src/gospel/i_bowed_on_my_knees_and_cried_holy.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Ties: 114 |
 | [I Can Dream, Can't I?](../src/openbook/i/i_can_dream_cant_i.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
+| [I Can Give You The Starlight](../src/openbook/i/i_can_give_you_the_starlight.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [I Can See Clearly Now](../src/pop/i_can_see_clearly_now.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 1, coda at 12, "D.S. al Coda" at 52, coda at 53 |
 | [I Can Sing a Rainbow](../src/pop/i_can_sing_a_rainbow.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [I Can't Begin To Tell You](../src/openbook/i/i_cant_begin_to_tell_you.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 8, 9, 16, 32, 34; Notice; Index; Endings: 32; Ties: 35 |
@@ -1352,6 +1434,7 @@ Additional pending-review labels:
 | [I Don't Wanna Play House](../src/country/i_dont_wanna_play_house.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: 52 |
 | [I Don't Want To Walk Without You](../src/openbook/i/i_dont_want_to_walk_without_you.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 28; Notice; Index |
 | [I Double Dare You](../src/openbook/i/i_double_dare_you.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
+| [I Dreamed A Dream](../src/openbook/i/i_dreamed_a_dream.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 5, 7, 9, 11, 13, 17, 23, 27, 29, 30, 32, 34, 36, 38, 41, 44, 46, 47, 48; Notice; Index |
 | [I Fall To Pieces](../src/country/i_fall_to_pieces.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [I Feel A Song Comin' On](../src/openbook/i/i_feel_a_song_comin_on.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 2, 15, 18, 30, 42; Notice; Index |
 | [I Feel Pretty](../src/openbook/i/i_feel_pretty.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
@@ -1360,6 +1443,7 @@ Additional pending-review labels:
 | [I Get A Kick Out Of You](../src/openbook/i/i_get_a_kick_out_of_you.ly.tera) | Initial 328 | M, S, B | Spacing: 4, 15, 20, 27, 52; Notice |
 | [I Get Along Without You Very Well](../src/openbook/i/i_get_along_without_you_very_well.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [I Get Ideas](../src/openbook/i/i_get_ideas.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
+| [I Go Crazy](../src/pop/i_go_crazy.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [I Got A Right To Sing the Blues](../src/openbook/i/i_got_a_right_to_sing_the_blues.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index; Endings: 32 |
 | [I Got It Bad And That Ain't Good](../src/openbook/i/i_got_it_bad_and_that_aint_good.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 5, 24, 32; Notice; Page |
 | [I Got the Sun in the Mornin'](../src/openbook/i/i_got_the_sun_in_the_mornin.ly.tera) | Batch 8 (34) | M, S, B, E | Notice; Index; Ties: 1, 9, 10, 15, 16, 23 |
@@ -1388,6 +1472,7 @@ Additional pending-review labels:
 | [I Like Pie, I Like Cake](../src/openbook/i/i_like_pie_i_like_cake.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [I Like The Likes Of You](../src/openbook/i/i_like_the_likes_of_you.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [I Love A Piano](../src/openbook/i/i_love_a_piano.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
+| [I Love A Rainy Night](../src/country/i_love_a_rainy_night.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 12; Route: "D.S.alCoda" at 26, "Coda" at 27 |
 | [I Love How You Love Me](../src/pop/i_love_how_you_love_me.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [I Love You And Don't You Forget It](../src/openbook/i/i_love_you_and_dont_you_forget_it.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index; Route: "To Coda" at 30, "D.C. al Coda" at 66, "Coda" at 67 |
 | [I Love You Because](../src/country/i_love_you_because.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: 32 |
@@ -1397,6 +1482,7 @@ Additional pending-review labels:
 | [I Love You, Lord](../src/gospel/i_love_you_lord.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [I Married An Angel](../src/openbook/i/i_married_an_angel.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [I may be wrong](../src/openbook/i/i_may_be_wrong.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
+| [I Melt With You](../src/rockbook/modern_english/i_melt_with_you.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 30, 40, 42 |
 | [I Never Has Seen Snow](../src/openbook/i/i_never_has_seen_snow.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 44, 45, 50, 51; Notice; Index; Ties: 9, 43 |
 | [I Only Have Eyes For You](../src/openbook/i/i_only_have_eyes_for_you.ly.tera) | Initial 328 | M, S, B | Spacing: 4, 8, 53; Notice |
 | [I Remember It Well](../src/openbook/i/i_remember_it_well.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page; Route: Fine at 32 |
@@ -1406,6 +1492,7 @@ Additional pending-review labels:
 | [I Say A Little Prayer](../src/openbook/i/i_say_a_little_prayer.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [I Started A Joke](../src/pop/i_started_a_joke.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "To Coda" at 10, "D.C. al Coda" at 34; Endings: forward repeat assumed at 1 |
 | [I Surrender, Dear](../src/openbook/i/i_surrender_dear.ly.tera) | Initial 328 | M, S, B | Spacing: 8, 20, 24, 32; Notice |
+| [I Swear](../src/pop/i_swear.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 16, "To Coda" at 26, "D.S. al Coda" at 32, coda at 33; Endings: 27 |
 | [I Talk To The Trees](../src/openbook/i/i_talk_to_the_trees.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [I Thought About You](../src/openbook/i/i_thought_about_you.ly.tera) | Initial 328 | M, S, B | Spacing: 8; Notice |
 | [I Told Ya I Love Ya Now Get Out](../src/openbook/i/i_told_ya_i_love_ya_now_get_out.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 57, 58; Notice; Page |
@@ -1420,8 +1507,10 @@ Additional pending-review labels:
 | [I Want A Girl](../src/openbook/i/i_want_a_girl.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 35; Notice; Page |
 | [I Want A Little Girl](../src/openbook/i/i_want_a_little_girl.ly.tera) | Initial 328 | M, S, B | Notice |
 | [I Want to Be Happy](../src/openbook/i/i_want_to_be_happy.ly.tera) | Initial 328 | M, S, B | Spacing: 23, 24, 31, 32 |
+| [I Want To Be Wanted](../src/pop/i_want_to_be_wanted.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 5, 6, 21, 22, 33, 37, 41, 49; Notice; Index |
 | [I Want To Hold Your Hand](../src/rockbook/beatles/i_want_to_hold_your_hand.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [I Want To Know What Love Is](../src/rockbook/foreigner/i_want_to_know_what_love_is.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
+| [I Want To Live](../src/country/i_want_to_live.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 2, "To Coda" at 11, "D.S. al Coda" at 23, coda at 24 |
 | [I Want To Stay Here](../src/pop/i_want_to_stay_here.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: 42 |
 | [I Want You, I Need You, I Love You](../src/rockbook/elvis_presley/i_want_you_i_need_you_i_love_you.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [I Was Doing All Right](../src/openbook/i/i_was_doing_all_right.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
@@ -1448,6 +1537,7 @@ Additional pending-review labels:
 | [I'd Climb The Highest Mountain](../src/openbook/i/id_climb_the_highest_mountain.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [I'd Like To Teach The World To Sing](../src/pop/id_like_to_teach_the_world_to_sing.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Route: segno at 2, "Fine" at 25, "D.S. al Fine" at 34 |
 | [I'd Rather Have Jesus](../src/gospel/id_rather_have_jesus.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
+| [I'll Always Love You](../src/openbook/i/ill_always_love_you.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 15, 24; Notice; Index |
 | [I'll Be Home For Christmas](../src/openbook/i/ill_be_home_for_christmas.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [I'll Be Your Sweetheart](../src/openbook/i/ill_be_your_sweetheart.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [I'll Build A Stairway To Paradise](../src/openbook/i/ill_build_a_stairway_to_paradise.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 8, 16, 17; Notice; Page |
@@ -1460,6 +1550,7 @@ Additional pending-review labels:
 | [I'll Never Say Never Again](../src/openbook/i/ill_never_say_never_again.ly.tera) | Batch 8 (34) | M, S, B, E | Spacing: 16; Notice; Index |
 | [I'll Never Slip Around Again](../src/country/ill_never_slip_around_again.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [I'll Never Stop Loving You](../src/openbook/i/ill_never_stop_loving_you.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 5, 6, 24; Notice; Page |
+| [I'll Paint You A Song](../src/country/ill_paint_you_a_song.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 24, 28; Notice; Index |
 | [I'll Remember You](../src/folk/ill_remember_you.ly.tera) | Batch 14 (200) | M, S, B, E | Spacing: 14, 44; Notice; Index |
 | [I'll See You Again](../src/openbook/i/ill_see_you_again.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [I'll See You In My Dreams](../src/openbook/i/ill_see_you_in_my_dreams.ly.tera) | Initial 328 | M, S, B | - |
@@ -1522,10 +1613,12 @@ Additional pending-review labels:
 | [If I Loved You](../src/openbook/i/if_i_loved_you.ly.tera) | Initial 328 | M, S, B | Notice |
 | [If I Ruled The World](../src/openbook/i/if_i_ruled_the_world.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [If I Should Lose You](../src/openbook/i/if_i_should_lose_you.ly.tera) | Initial 328 | M, S, B | Spacing: 16, 32; Notice |
+| [If I Were A Boy](../src/pop/if_i_were_a_boy.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 2, 10, 16, 18, 24, 26, 32; Notice; Index |
 | [If I Were A Rich Man (from Fiddler On The Roof)](../src/openbook/i/if_i_were_a_rich_man_from_fiddler_on_the_roof.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page; Route: segno at 1, coda at 7, D.S. at 37, coda at 38 |
 | [If It's You](../src/openbook/i/if_its_you.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [If My Friends Could See Me Now](../src/openbook/i/if_my_friends_could_see_me_now.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [If That Isn't Love](../src/gospel/if_that_isnt_love.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
+| [If The Stars Were Mine](../src/openbook/i/if_the_stars_were_mine.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: "To Coda" at 23, "D.C. al Coda" at 35, coda at 36; Endings: forward repeat assumed at 1, 24 |
 | [If This Isn't Love](../src/openbook/i/if_this_isnt_love.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [If We Can't Be The Same Old Sweethearts](../src/openbook/i/if_we_cant_be_the_same_old_sweethearts.ly.tera) | Batch 12 (300) | M, S, B, E | Spacing: 9; Notice; Index |
 | [If You Are But A Dream](../src/openbook/i/if_you_are_but_a_dream.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index; Ties: 23 |
@@ -1539,6 +1632,7 @@ Additional pending-review labels:
 | [If You Were A Sailboat](../src/pop/if_you_were_a_sailboat.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [If You Were The Only Girl In The World](../src/openbook/i/if_you_were_the_only_girl_in_the_world.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [If You're Irish Come Into The Parlour](../src/openbook/i/if_youre_irish_come_into_the_parlour.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Route: "D.C." at 63 |
+| [Il Mondo](../src/pop/il_mondo.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Il Pleut, Il Pleut, Bergere](../src/folk/il_pleut_il_pleut_bergere.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Imagine](../src/rockbook/john_lennon/imagine.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [In A Mellow Tone](../src/openbook/i/in_a_mellow_tone.ly.tera) | Initial 328 | M, S, B | - |
@@ -1546,6 +1640,7 @@ Additional pending-review labels:
 | [In A Persian Market](../src/classical/in_a_persian_market.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [In A Shady Nook By A Babbling Brook](../src/openbook/i/in_a_shady_nook_by_a_babbling_brook.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Ties: 14 |
 | [In Apple Blossom Time](../src/openbook/i/in_apple_blossom_time.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
+| [In Heaven There Is No Beer](../src/folk/in_heaven_there_is_no_beer.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 11, "D.S." at 27 |
 | [In His Time](../src/gospel/in_his_time.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [In Love in Vain](../src/openbook/i/in_love_in_vain.ly.tera) | Initial 328 | M, S, B | Notice |
 | [In My Life](../src/rockbook/beatles/in_my_life.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: 20 |
@@ -1561,6 +1656,7 @@ Additional pending-review labels:
 | [Indian Love Call](../src/openbook/i/indian_love_call.ly.tera) | Initial 328 | M, S, B | - |
 | [Indian Summer](../src/openbook/i/indian_summer.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Innamorata (Sweetheart)](../src/openbook/i/innamorata_sweetheart.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 16, 33; Notice; Index |
+| [Interesting Drug](../src/rockbook/morrissey/interesting_drug.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 4, 8, 16, 29 |
 | [Interlude](../src/openbook/i/interlude.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Intermezzo From Cavalleria Rusticana](../src/classical/intermezzo_from_cavalleria_rusticana.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Interplay](../src/openbook/i/interplay.ly.tera) | Initial 328 | M, S, B | Notice |
@@ -1603,6 +1699,7 @@ Additional pending-review labels:
 | [It's A Most Unusual Day](../src/openbook/i/its_a_most_unusual_day.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [It's A Pity To Say Goodnight](../src/openbook/i/its_a_pity_to_say_goodnight.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index; Endings: 7 |
 | [It's A Sin To Tell A Lie](../src/openbook/i/its_a_sin_to_tell_a_lie.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
+| [It's A Woman's World](../src/openbook/i/its_a_womans_world.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [It's A Wonderful World](../src/openbook/i/its_a_wonderful_world.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 12, 16; Notice; Index |
 | [It's All In The Game](../src/pop/its_all_in_the_game.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [It's Almost Tomorrow](../src/pop/its_almost_tomorrow.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page; Ties: 10 |
@@ -1610,6 +1707,7 @@ Additional pending-review labels:
 | [It's Been A Long Long Time](../src/openbook/i/its_been_a_long_long_time.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 12; Notice; Page |
 | [It's Been So Long](../src/openbook/i/its_been_so_long.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [It's Beginning to Look a Lot Like Christmas](../src/christmas/its_beginning_to_look_a_lot_like_christmas.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: coda at 18, coda at 26 |
+| [It's Christmas In New York](../src/christmas/its_christmas_in_new_york.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 8, 17, 24, 32, 48; Notice; Index |
 | [It's Christmas Time Again](../src/christmas/its_christmas_time_again.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [It's De-lovely](../src/openbook/i/its_de_lovely.ly.tera) | Initial 328 | M, S, B | - |
 | [It's Easy To Remember](../src/openbook/i/its_easy_to_remember.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 35; Notice; Page |
@@ -1624,7 +1722,9 @@ Additional pending-review labels:
 | [J'ai Deux Amours](../src/openbook/j/jai_deux_amours.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [J'attendrai](../src/openbook/j/jattendrai.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Ja-Da](../src/openbook/j/ja_da.ly.tera) | Initial 328 | M, S, B | Spacing: 4, 8, 16 |
+| [Jack The Ripper](../src/rockbook/morrissey/jack_the_ripper.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 7, 11 |
 | [Jackson](../src/country/jackson.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: 36; Ties: 20 |
+| [James Bond Theme](../src/pop/james_bond_theme.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 12, 16, 20, 28, 32, 36, 40, 56; Notice; Index |
 | [Jar Of Hearts](../src/pop/jar_of_hearts.ly.tera) | Batch 14 (200) | M, S, B, E | Spacing: 50; Notice; Index |
 | [Jardin d'Hiver](../src/openbook/j/jardin_dhiver.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Jaszkunsagi Gyerek Vagyok](../src/folk/jaszkunsagi_gyerek_vagyok.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
@@ -1653,6 +1753,8 @@ Additional pending-review labels:
 | [Joy Spring](../src/openbook/j/joy_spring.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Joy To The World](../src/openbook/j/joy_to_the_world.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Jubilee Stomp](../src/openbook/j/jubilee_stomp.ly.tera) | Batch 8 (34) | M, S, B, E | Notice; Index |
+| [Judy's Turn To Cry](../src/pop/judys_turn_to_cry.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 4, 5, 13 |
+| [Judy, Judy, Judy](../src/pop/judy_judy_judy.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 8, 17, 19, 39; Notice; Index |
 | [JuJu](../src/openbook/j/juju.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Jump Monk](../src/openbook/j/jump_monk.ly.tera) | Initial 328 | M, S, B | Notice |
 | [June in January](../src/openbook/j/june_in_january.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 21, 32, 34; Notice; Page |
@@ -1662,6 +1764,7 @@ Additional pending-review labels:
 | [Just a Little Lovin'](../src/country/just_a_little_lovin.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Just A-Wearyin' For You](../src/openbook/j/just_a_wearyin_for_you.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Just Before The Battle, Mother](../src/folk/just_before_the_battle_mother.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Just Dance](../src/pop/just_dance.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 59, 63, 80; Notice; Index |
 | [Just Like A Butterfly That's Caught In The Rain](../src/openbook/j/just_like_a_butterfly_thats_caught_in_the_rain.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Just Squeeze Me](../src/openbook/j/just_squeeze_me.ly.tera) | Initial 328 | M, S, B | - |
 | [Just The Two Of Us](../src/pop/just_the_two_of_us.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
@@ -1687,8 +1790,10 @@ Additional pending-review labels:
 | [Kisses Sweeter Than Wine](../src/folk/kisses_sweeter_than_wine.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page; Endings: 18 |
 | [Kissing A Fool](../src/pop/kissing_a_fool.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Route: segno at 2, "To Coda" at 6, coda at 57, "D.S. al Coda" at 59 |
 | [Klein, Klein Kleutertje](../src/folk/klein_klein_kleutertje.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Knees Up Mother Brown](../src/folk/knees_up_mother_brown.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Knock Three Times](../src/pop/knock_three_times.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "D.S.and fade" at 29; Endings: forward repeat assumed at 1 |
 | [Kossuth Lajos Azt Uzente](../src/folk/kossuth_lajos_azt_uzente.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [L'Important C'Est La Rose](../src/openbook/l/limportant_cest_la_rose.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 5, "D.S. al Coda" at 28, coda at 29 |
 | [L'Internationale](../src/folk/linternationale.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [L-O-V-E](../src/openbook/l/l_o_v_e.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [La Bamba](../src/rockbook/ritchie_valens/la_bamba.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -1708,15 +1813,18 @@ Additional pending-review labels:
 | [Lady Of Spain](../src/openbook/l/lady_of_spain.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Lady Sings The Blues](../src/openbook/l/lady_sings_the_blues.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 32; Notice; Page |
 | [Lady, Play Your Mandolin](../src/openbook/l/lady_play_your_mandolin.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index; Ties: 20 |
+| [Laid](../src/rockbook/james/laid.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 38, 41, 43 |
 | [Lambeth Walk](../src/openbook/l/lambeth_walk.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page; Ties: 19, 25, 43 |
 | [Land Der Berge](../src/folk/land_der_berge.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; No chords |
 | [Largo](../src/classical/largo.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Largo (Going Home)](../src/classical/largo_going_home.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Las Chiapanecas](../src/folk/las_chiapanecas.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Endings: 40, 56; Ties: 18, 30 |
 | [Last Night I Dreamed Of Heaven](../src/country/last_night_i_dreamed_of_heaven.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
+| [Last Night I Dreamt That Somebody Loved Me](../src/rockbook/smiths/last_night_i_dreamt_that_somebody_loved_me.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 2, 3, 10, 12, 13, 19, 20, 25, 27, 28 |
 | [Last Night On The Back Porch](../src/openbook/l/last_night_on_the_back_porch.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Last Night When We Were Young](../src/openbook/l/last_night_when_we_were_young.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Laudate Dominum](../src/classical/laudate_dominum.ly.tera) | Batch 12 (300) | M, S, B, E | Spacing: 26, 27, 28; Notice; Index |
+| [Laughing On The Outside](../src/openbook/l/laughing_on_the_outside.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 25; Notice; Index |
 | [Laughter In The Rain](../src/pop/laughter_in_the_rain.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Lavender Blue](../src/folk/lavender_blue.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Endings: 7 |
 | [Lay Down Beside Me](../src/country/lay_down_beside_me.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
@@ -1742,7 +1850,9 @@ Additional pending-review labels:
 | [Let Me Call You Sweetheart](../src/openbook/l/let_me_call_you_sweetheart.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Let Me Entertain You](../src/openbook/l/let_me_entertain_you.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 7, 38; Notice; Page |
 | [Let Me Go Lover](../src/openbook/l/let_me_go_lover.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
+| [Let Me Kiss You](../src/rockbook/morrissey/let_me_kiss_you.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 3, 6, 8, 12, 22, 29, 32 |
 | [Let Me Sing and I'm Happy](../src/openbook/l/let_me_sing_and_im_happy.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 18, 19, 22, 23, 24, 25, 26, 27, 28, 29, 30; Notice; Page |
+| [Let Me Try Again](../src/openbook/l/let_me_try_again.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1, 29 |
 | [Let The Rest Of The World Go By](../src/openbook/l/let_the_rest_of_the_world_go_by.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Let There Be Peace On Earth](../src/gospel/let_there_be_peace_on_earth.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Let Us Break Bread Together](../src/gospel/let_us_break_bread_together.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -1759,6 +1869,7 @@ Additional pending-review labels:
 | [Life's Railway to Heaven](../src/gospel/lifes_railway_to_heaven.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Like A Lover](../src/openbook/l/like_a_lover.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Like A Sad Song](../src/country/like_a_sad_song.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
+| [Lili Marleen](../src/folk/lili_marleen.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Lily Of Laguna](../src/openbook/l/lily_of_laguna.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Limehouse Blues](../src/openbook/l/limehouse_blues.ly.tera) | Initial 328 | M, S, B | - |
 | [Lipstick On Your Collar](../src/pop/lipstick_on_your_collar.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
@@ -1774,15 +1885,19 @@ Additional pending-review labels:
 | [Little Green Apples](../src/pop/little_green_apples.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Little Grey Home In The West](../src/openbook/l/little_grey_home_in_the_west.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Endings: 31 |
 | [Little is Much When God is In It](../src/gospel/little_is_much_when_god_is_in_it.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
+| [Little Ole Wine Drinker Me](../src/country/little_ole_wine_drinker_me.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 45, 49, 53, 57, 65 |
 | [Little Rootie Tootie](../src/openbook/l/little_rootie_tootie.ly.tera) | Initial 328 | M, S, B | Notice |
+| [Little Things Mean A Lot](../src/pop/little_things_mean_a_lot.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 4, 8, 16, 40, 41; Notice; Index |
 | [Little Town In The Ould County Down](../src/openbook/l/little_town_in_the_ould_county_down.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Endings: 45; Ties: 47 |
 | [Little White Lies](../src/openbook/l/little_white_lies.ly.tera) | Initial 328 | M, S, B | Spacing: 33 |
 | [Live For Life](../src/openbook/l/live_for_life.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: 15, 51 |
+| [Living Doll](../src/pop/living_doll.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 2, "Fine" at 15, "D.C. al Fine" at 25 |
 | [Living Next Door To Alice](../src/pop/living_next_door_to_alice.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "To Coda" at 29, "D.S. al Coda" at 46, coda at 47 |
 | [Liza (All the Clouds'll Roll Away)](../src/openbook/l/liza_all_the_cloudsll_roll_away.ly.tera) | Initial 328 | M, S, B | Spacing: 15, 16, 18, 22, 26, 30, 34, 35, 38, 39, 46, 50 |
 | [Lo, How A Rose E'er Blooming](../src/christmas/lo_how_a_rose_eer_blooming.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 3, 8, 9, 14, 16; Notice; Index |
 | [Loch Lomond](../src/folk/loch_lomond.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Lollipops And Roses](../src/openbook/l/lollipops_and_roses.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index; Route: "To Coda" at 15, coda at 16, "D.C. al Coda" at 32, coda at 33, "Coda" at 33 |
+| [Lonely Boy](../src/pop/lonely_boy.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 6, 10, 15, 24, 28, 42, 46; Notice; Index |
 | [Lonely Street](../src/country/lonely_street.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Long Long Ago](../src/folk/long_long_ago.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Long Train Runnin'](../src/rockbook/doobie_brothers/long_train_runnin.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -1816,11 +1931,13 @@ Additional pending-review labels:
 | [Love Of My Life](../src/openbook/l/love_of_my_life.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 24, 32; Notice; Index |
 | [Love Potion Number Nine](../src/pop/love_potion_number_nine.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: 11; Ties: 9 |
 | [Love Sends A Little Gift Of Roses](../src/openbook/l/love_sends_a_little_gift_of_roses.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Love Song](../src/pop/love_song.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 19, 43; Notice; Index; Ties: 92; Route: segno at 29, coda at 38, coda at 39, coda at 71, coda at 96; Endings: forward repeat assumed at 1 |
 | [Love Story](../src/openbook/l/love_story.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Love Will Find A Way](../src/openbook/l/love_will_find_a_way.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Love Will Keep Us Together](../src/pop/love_will_keep_us_together.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "To Coda" at 16, "D.C. al Coda" at 32, coda at 34; Endings: forward repeat assumed at 1 |
 | [Love With the Proper Stranger](../src/openbook/l/love_with_the_proper_stranger.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 18, 26; Notice; Index |
 | [Love You Madly](../src/openbook/l/love_you_madly.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
+| [Love's Been Good To Me](../src/country/loves_been_good_to_me.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 29; Notice; Index; Route: "Fine" at 16, "D.C. al Fine" at 34; Endings: forward repeat assumed at 1 |
 | [Love's Old Sweet Song](../src/folk/loves_old_sweet_song.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 13; Notice; Index |
 | [Love's Theme](../src/pop/loves_theme.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Love, Here Is My Heart](../src/openbook/l/love_here_is_my_heart.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
@@ -1830,6 +1947,7 @@ Additional pending-review labels:
 | [Lovely To Look At](../src/openbook/l/lovely_to_look_at.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 15; Notice; Page |
 | [Lover](../src/openbook/l/lover.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Lover, Come Back To Me](../src/openbook/l/lover_come_back_to_me.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
+| [Lovers In Japan](../src/rockbook/coldplay/lovers_in_japan.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 25, "To Coda" at 82, "D.S. al Coda" at 98, coda at 99; Endings: forward repeat assumed at 1 |
 | [Lovesick Blues](../src/country/lovesick_blues.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Ties: 12 |
 | [Luck Be A Lady](../src/openbook/l/luck_be_a_lady.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Luckenbach, Texas](../src/country/luckenbach_texas.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 14, "D.S." at 47 |
@@ -1845,6 +1963,7 @@ Additional pending-review labels:
 | [Macjo](../src/folk/macjo.ly.tera) | Batch 12 (300) | M, S, B, E | Spacing: 3, 7; Notice; Index |
 | [MacNamara's Band](../src/openbook/m/macnamaras_band.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Mad World](../src/pop/mad_world.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
+| [Mademoiselle De Paris](../src/openbook/m/mademoiselle_de_paris.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Mademoiselle From Armentieres](../src/folk/mademoiselle_from_armentieres.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Magic Is The Moonlight](../src/openbook/m/magic_is_the_moonlight.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 8, 12, 24, 32, 34; Notice; Page |
 | [Mai](../src/classical/mai.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Endings: 33 |
@@ -1863,6 +1982,7 @@ Additional pending-review labels:
 | [Mambo Inn](../src/openbook/m/mambo_inn.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Mambo Italiano](../src/pop/mambo_italiano.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Mame](../src/openbook/m/mame.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 7, 16, 35, 36; Notice; Page; Ties: 22 |
+| [Mamma](../src/openbook/m/mamma.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Mamma Mia](../src/pop/mamma_mia.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Man Of Constant Sorrow](../src/folk/man_of_constant_sorrow.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Man Of La Mancha](../src/openbook/m/man_of_la_mancha.ly.tera) | Batch 14 (200) | M, S, B, E | Spacing: 40; Notice; Index; Endings: 34 |
@@ -1893,6 +2013,7 @@ Additional pending-review labels:
 | [May You Always](../src/openbook/m/may_you_always.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [May You Never Be Alone](../src/country/may_you_never_be_alone.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Maybe](../src/openbook/m/maybe.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 7, 23, 31; Notice; Index |
+| [Maybe It's Because I'm A Londoner](../src/folk/maybe_its_because_im_a_londoner.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Maybe This Time](../src/openbook/m/maybe_this_time.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 32, 36, 49; Notice; Index |
 | [Maybe You'll Be There](../src/openbook/m/maybe_youll_be_there.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 9, 11, 13, 15, 17, 19, 21, 23, 35, 37, 39, 41, 42; Notice; Index |
 | [Me And My Shadow](../src/openbook/m/me_and_my_shadow.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
@@ -1941,6 +2062,7 @@ Additional pending-review labels:
 | [Mona Lisa](../src/openbook/m/mona_lisa.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 5; Notice; Page |
 | [Monk's Dream](../src/openbook/m/monks_dream.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Monk's Mood](../src/openbook/m/monks_mood.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page; Ties: 22 |
+| [Monsters' Holiday](../src/country/monsters_holiday.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 1, "Fine" at 17, "D.S. al Fine" at 34 |
 | [Moody River](../src/pop/moody_river.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Moon and Sand](../src/openbook/m/moon_and_sand.ly.tera) | Initial 328 | M, S, B | Spacing: 1, 5, 7, 8, 15, 19, 29, 31, 32, 39, 40 |
 | [Moon Over Miami](../src/openbook/m/moon_over_miami.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 20, 24; Notice; Page |
@@ -1953,6 +2075,7 @@ Additional pending-review labels:
 | [Moonlight Shadow](../src/pop/moonlight_shadow.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Moonraker](../src/openbook/m/moonraker.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [More Than A Woman](../src/pop/more_than_a_woman.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
+| [More Than This](../src/rockbook/roxy_music/more_than_this.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 7, 8, 9, 12, 13, 17, 18, 20, 21, 26, 29, 33 |
 | [Morning](../src/openbook/m/morning.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Morning Has Broken](../src/folk/morning_has_broken.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Morningtown Ride](../src/folk/morningtown_ride.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Endings: 31 |
@@ -1961,6 +2084,7 @@ Additional pending-review labels:
 | [Mr Tambourine Man](../src/rockbook/bob_dylan/mr_tambourine_man.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Mr Wonderful](../src/openbook/m/mr_wonderful.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Mr. Bojangles](../src/country/mr_bojangles.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
+| [Mr. Brightside](../src/rockbook/killers/mr_brightside.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 1, 26, 33, 38, 41, 48, 49 |
 | [Mr. Lucky](../src/openbook/m/mr_lucky.ly.tera) | Initial 328 | M, S, B | - |
 | [Mull of Kintyre](../src/rockbook/paul_mccartney/mull_of_kintyre.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "To Coda" at 12, "D.C. al Coda" at 29, coda at 30 |
 | [Music](../src/pop/music.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
@@ -2006,6 +2130,8 @@ Additional pending-review labels:
 | [My Love, Forgive Me](../src/openbook/m/my_love_forgive_me.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 8, 16, 24, 32, 40, 48, 50; Notice; Page |
 | [My Mammy](../src/openbook/m/my_mammy.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [My Man](../src/openbook/m/my_man.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index; Ties: 30 |
+| [My Melody Of Love](../src/pop/my_melody_of_love.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 38, 88, 120, 128; Notice; Index |
+| [My Mom](../src/openbook/m/my_mom.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 27, "To Coda" at 38, "D.S. al Coda" at 46, coda at 47 |
 | [My Mother's Eyes](../src/openbook/m/my_mothers_eyes.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 7, 15, 16, 20, 24; Notice; Index |
 | [My Old Dutch](../src/openbook/m/my_old_dutch.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [My Old Flame](../src/openbook/m/my_old_flame.ly.tera) | Initial 328 | M, S, B | Notice |
@@ -2017,12 +2143,16 @@ Additional pending-review labels:
 | [My Shoes Keep Walking Back To You](../src/country/my_shoes_keep_walking_back_to_you.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [My Silent Love](../src/openbook/m/my_silent_love.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 7, 8, 16, 20, 24, 31, 32, 33; Notice; Page |
 | [My Special Angel](../src/pop/my_special_angel.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "Fine" at 17, "D.C.alfine" at 32 |
+| [My Sweet Lady](../src/country/my_sweet_lady.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: "ToCoda" at 21, "D.C.alCoda" at 31, "Coda" at 35; Endings: forward repeat assumed at 1 |
+| [My Tribute](../src/gospel/my_tribute.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 19, 35, 44, 59 |
 | [My Way](../src/openbook/m/my_way.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [My Wild Irish Rose](../src/openbook/m/my_wild_irish_rose.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Ménilmontant](../src/openbook/m/menilmontant.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page; Ties: 4, 8, 32, 36 |
+| [Nada Sousou](../src/folk/nada_sousou.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 14, 15, 16, 17, 18, 19; Notice; Index |
 | [Nagasaki](../src/openbook/n/nagasaki.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Naive](../src/rockbook/kooks/naive.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Nancy](../src/openbook/n/nancy.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
+| [Narcissus](../src/classical/narcissus.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 2, "Fine" at 17, "D.S. al Fine" at 32 |
 | [Ne Me Quitte Pas](../src/openbook/n/ne_me_quitte_pas.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Neapolitan Love Song](../src/openbook/n/neapolitan_love_song.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Route: segno at 4, "To Coda" at 32, coda at 33, "D.S. al Coda" at 62, "Coda" at 63 |
 | [Near You](../src/openbook/n/near_you.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
@@ -2041,15 +2171,21 @@ Additional pending-review labels:
 | [Nightmare](../src/openbook/n/nightmare.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 36; Notice; Page |
 | [Nights In White Satin](../src/rockbook/moody_blues/nights_in_white_satin.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Ties: 27; Endings: forward repeat assumed at 1 |
 | [Nina Never Knew](../src/openbook/n/nina_never_knew.ly.tera) | Batch 8 (34) | M, S, B, E | Spacing: 12, 16; Notice; Index |
+| [Nina, Pretty Ballerina](../src/pop/nina_pretty_ballerina.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Nincs Szentesen Olyan Asszony](../src/folk/nincs_szentesen_olyan_asszony.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; No chords |
 | [Nincsen Kenyer, Nincsen So](../src/folk/nincsen_kenyer_nincsen_so.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Nincsen Rozsa, Mert Lehullott A Foldre](../src/folk/nincsen_rozsa_mert_lehullott_a_foldre.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [No Love No Nothin'](../src/openbook/n/no_love_no_nothin.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [No Matter What](../src/openbook/n/no_matter_what.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [No Moe](../src/openbook/n/no_moe.ly.tera) | Initial 328 | M, S, B | Notice |
+| [No One](../src/pop/no_one.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 13, coda at 24, segno at 40, coda at 41 |
 | [No One But You](../src/openbook/n/no_one_but_you.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index; Endings: 32; Ties: 25 |
+| [No One Ever Tells You](../src/openbook/n/no_one_ever_tells_you.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 18, 22, 34; Notice; Index |
 | [No Other Love](../src/openbook/n/no_other_love.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
+| [No Regrets](../src/openbook/n/no_regrets.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 16; Notice; Index |
+| [No Surprise](../src/rockbook/daughtry/no_surprise.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 19, "To Coda" at 24, "D.S. al Coda" at 40, coda at 41 |
 | [No Two People](../src/openbook/n/no_two_people.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
+| [No, Not Much!](../src/pop/no_not_much.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 4, 8, 20, 24; Notice; Index |
 | [No. 1 Green Street](../src/openbook/n/no_1_green_street.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 3, 5, 13; Notice; Index |
 | [Nobody But You](../src/openbook/n/nobody_but_you.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 5, 7, 10, 12, 13, 20, 25, 26, 27, 28; Notice; Index; Endings: 59 |
 | [Nobody Does It Better](../src/openbook/n/nobody_does_it_better.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page; Route: segno at 18, to coda at 23, D.S. at 27, coda at 28 |
@@ -2104,6 +2240,7 @@ Additional pending-review labels:
 | [Okie from Muskogee](../src/openbook/o/okie_from_muskogee.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Oklahoma](../src/openbook/o/oklahoma.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 39, 47, 51, 56; Notice; Page |
 | [Oktobernak, Oktobernak Elsejen](../src/folk/oktobernak_oktobernak_elsejen.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; No chords |
+| [Old Bush Mates Of Mine](../src/country/old_bush_mates_of_mine.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Old Cape Cod](../src/openbook/o/old_cape_cod.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Old Flames Can't Hold A Candle To You](../src/country/old_flames_cant_hold_a_candle_to_you.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Old Folks At Home](../src/folk/old_folks_at_home.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
@@ -2159,15 +2296,19 @@ Additional pending-review labels:
 | [Our Day Will Come](../src/openbook/o/our_day_will_come.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Our Delight](../src/openbook/o/our_delight.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Our House](../src/pop/our_house.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
+| [Our Lips Are Sealed](../src/rockbook/go_gos/our_lips_are_sealed.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 6, 8, 17, 22, 25, 26, 33, 40, 44, 45, 59; Route: "2nd Time to CODA" at 15, "CODA" at 54 |
 | [Our Love Affair](../src/openbook/o/our_love_affair.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index; Endings: 52 |
 | [Out Of My Dreams](../src/openbook/o/out_of_my_dreams.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page; Route: Fine at 44, D.C. at 78 |
 | [Out of This World](../src/openbook/o/out_of_this_world.ly.tera) | Initial 328 | M, S, B | - |
 | [Over The River And Through The Woods](../src/folk/over_the_river_and_through_the_woods.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Over There](../src/openbook/o/over_there.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Overjoyed](../src/pop/overjoyed.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 20, 35, 40, 69; Notice; Index |
 | [P. S. I Love You](../src/openbook/p/p_s_i_love_you.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 28; Notice; Page |
 | [Pack Up Your Troubles In Your Old Kit-Bag](../src/openbook/p/pack_up_your_troubles_in_your_old_kit_bag.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Pagan Love Song](../src/openbook/p/pagan_love_song.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Paint It Black](../src/rockbook/rolling_stones/paint_it_black.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
+| [Paloma Blanca](../src/pop/paloma_blanca.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 17, "Fine" at 46, "D.S. al Fine" at 52 |
+| [Pamela Brown](../src/country/pamela_brown.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 5, coda at 36, "To Coda" at 36, "D.S. al Coda" at 42, "Coda" at 43; Endings: 37 |
 | [Panis Angelicus](../src/classical/panis_angelicus.ly.tera) | Batch 12 (300) | M, S, B, E | Spacing: 20; Notice; Index |
 | [Pannonica](../src/openbook/p/pannonica.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Papa Loves Mambo](../src/openbook/p/papa_loves_mambo.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
@@ -2189,8 +2330,10 @@ Additional pending-review labels:
 | [Pennsylvania 6-5000](../src/openbook/p/pennsylvania_6_5000.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Pennsylvania Polka](../src/openbook/p/pennsylvania_polka.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Penny Arcade](../src/openbook/p/penny_arcade.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page; Ties: 8 |
+| [Penny Lane](../src/rockbook/beatles/penny_lane.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 2, "To Coda" at 23, "D.S. al Coda" at 24, coda at 25 |
 | [Pent-Up House](../src/openbook/p/pent_up_house.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Penthouse Serenade](../src/openbook/p/penthouse_serenade.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
+| [People Get Ready](../src/pop/people_get_ready.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12; Notice; Index |
 | [Perfidia](../src/openbook/p/perfidia.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Perhaps Love](../src/country/perhaps_love.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "To Coda" at 8, "D.S. al Coda" at 19, coda at 20 |
 | [Petite Fleur](../src/openbook/p/petite_fleur.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 17, 33, 35, 37, 39; Notice; Page |
@@ -2202,6 +2345,7 @@ Additional pending-review labels:
 | [Pie Jesu](../src/classical/pie_jesu.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Pigalle](../src/openbook/p/pigalle.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Piros Alma, Ha Leesik A Sarba](../src/folk/piros_alma_ha_leesik_a_sarba.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Pittsburgh, Pennsylvania](../src/pop/pittsburgh_pennsylvania.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 2, "Fine" at 17, "D.S. al Fine" at 34; Endings: 16 |
 | [Pizzicato Polka](../src/classical/pizzicato_polka.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Plaisir D'Amour](../src/folk/plaisir_damour.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Play A Simple Melody](../src/openbook/p/play_a_simple_melody.ly.tera) | Initial 328 | M, S, B | - |
@@ -2218,9 +2362,11 @@ Additional pending-review labels:
 | [Poems, Prayers And Promises](../src/country/poems_prayers_and_promises.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Poetry in Motion](../src/pop/poetry_in_motion.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Pokarekare](../src/folk/pokarekare.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Ties: 30 |
+| [Poker Face](../src/pop/poker_face.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 21, 22, 25, 26, 30, 34, 55, 59 |
 | [Polish Lullaby](../src/christmas/polish_lullaby.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Polly Wolly Doodle](../src/folk/polly_wolly_doodle.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Por Una Cabeza](../src/openbook/p/por_una_cabeza.ly.tera) | Batch 8 (34) | M, S, B, E | Spacing: 4, 14, 15, 16, 17, 25, 32; Notice; Index; Endings: 32 |
+| [Powder Your Face With Sunshine](../src/openbook/p/powder_your_face_with_sunshine.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Endings: 47 |
 | [Praise The Lord And Pass The Ammunition](../src/openbook/p/praise_the_lord_and_pass_the_ammunition.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Praise The Lord, Ye Heavens Adore Him](../src/gospel/praise_the_lord_ye_heavens_adore_him.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Praise Ye the Lord, the Almighty](../src/gospel/praise_ye_the_lord_the_almighty.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -2247,6 +2393,7 @@ Additional pending-review labels:
 | [Quando, Quando, Quando (Tell Me When)](../src/openbook/q/quando_quando_quando_tell_me_when.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Que Sera, Sera](../src/openbook/q/que_sera_sera.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Question Mark](../src/openbook/q/question_mark.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page; Route: segno at 2, Fine at 5, D.S. at 14 |
+| [Quizas, Quizas, Quizas](../src/openbook/q/quizas_quizas_quizas.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 1, 3, 6, 8, 9, 10, 11, 12, 14, 16, 17, 18, 19, 20, 21, 24, 25, 28, 30, 32, 33, 34, 35, 37; Notice; Index |
 | [Rags To Riches](../src/openbook/r/rags_to_riches.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 4, 8, 12, 16, 28; Notice; Index |
 | [Ragtime Cowboy Joe](../src/openbook/r/ragtime_cowboy_joe.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Rain Until September](../src/pop/rain_until_september.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -2259,19 +2406,23 @@ Additional pending-review labels:
 | [Rambling Rose](../src/openbook/r/rambling_rose.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Rawhide](../src/pop/rawhide.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Endings: 39 |
 | [Ready To Take A Chance Again](../src/pop/ready_to_take_a_chance_again.ly.tera) | Batch 7 (149) | M, S, B, E | Spacing: 9, 10, 48, 49; Notice; Page; Route: segno at 19, "To Coda" at 27, "D.S. al Coda" at 39, coda at 40 |
+| [Real Men](../src/rockbook/joe_jackson/real_men.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 4, 12, 16, 21, 23, 24, 25, 27, 28, 30, 31 |
 | [Recado Bossa](../src/openbook/r/recado_bossa.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Recorda-Me](../src/openbook/r/recorda_me.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Red Red Wine](../src/pop/red_red_wine.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 3, 23; Notice; Index |
 | [Red River Valley](../src/folk/red_river_valley.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Red Roses for a Blue Lady](../src/openbook/r/red_roses_for_a_blue_lady.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Red Wing](../src/openbook/r/red_wing.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Reel Around The Fountain](../src/rockbook/smiths/reel_around_the_fountain.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 15, 21, 37, 53 |
 | [Rejoice, the Lord Is King](../src/gospel/rejoice_the_lord_is_king.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Release Me](../src/openbook/r/release_me.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Remember](../src/openbook/r/remember.ly.tera) | Initial 328 | M, S, B | - |
 | [Remind Me](../src/openbook/r/remind_me.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page; Route: segno at 2, to coda at 23, D.S. at 41, coda at 42 |
 | [Repasz Band](../src/classical/repasz_band.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Route: "Fine" at 134 |
+| [Rest My Chemistry](../src/rockbook/interpol/rest_my_chemistry.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Return To Me](../src/openbook/r/return_to_me.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 16, 32, 34; Notice; Index; Endings: 32 |
 | [Return To Sender](../src/rockbook/elvis_presley/return_to_sender.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page; Endings: 16 |
+| [Revelation Song](../src/gospel/revelation_song.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 25, 26, 27, 29, 39, 42, 45, 46, 49, 61, 62, 63, 65, 74, 75, 76, 78 |
 | [Reverie](../src/openbook/r/reverie.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Rhinestone Cowboy](../src/openbook/r/rhinestone_cowboy.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Rhymes And Reasons](../src/country/rhymes_and_reasons.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Ties: 27 |
@@ -2297,6 +2448,7 @@ Additional pending-review labels:
 | [Ruby](../src/openbook/r/ruby.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Rudolph The Red-Nosed Reindeer](../src/christmas/rudolph_the_red_nosed_reindeer.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Rule, Britannia!](../src/folk/rule_britannia.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Run, Rabbit, Run](../src/folk/run_rabbit_run.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Runaway](../src/rockbook/del_shannon/runaway.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Runnin' Wild](../src/openbook/r/runnin_wild.ly.tera) | Initial 328 | M, S, B | - |
 | [Running Bear](../src/pop/running_bear.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
@@ -2311,6 +2463,7 @@ Additional pending-review labels:
 | [Samba De Janeiro (Celebration Suite)](../src/openbook/s/samba_de_janeiro_celebration_suite.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Samba triste](../src/openbook/s/samba_triste.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index; Endings: 13 |
 | [Sambinha](../src/openbook/s/sambinha.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
+| [Same Old Saturday Night](../src/openbook/s/same_old_saturday_night.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [San Antonio Rose](../src/openbook/s/san_antonio_rose.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [San Fernando Valley](../src/openbook/s/san_fernando_valley.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [San Francisco](../src/openbook/s/san_francisco.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 15, 20, 24; Notice; Page |
@@ -2331,6 +2484,7 @@ Additional pending-review labels:
 | [Say It Over And Over Again](../src/openbook/s/say_it_over_and_over_again.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Say It With Music](../src/openbook/s/say_it_with_music.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Say Say Say](../src/pop/say_say_say.ly.tera) | Batch 11 (200) | M, S, B, E | Spacing: 97; Notice; Index |
+| [Say, Has Anybody Seen My Sweet Gypsy Rose](../src/pop/say_has_anybody_seen_my_sweet_gypsy_rose.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 9, "To Coda" at 23, "D.S. al Coda" at 35, coda at 36, "Coda" at 36 |
 | [Sayonara](../src/openbook/s/sayonara.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Scarlet Ribbons](../src/folk/scarlet_ribbons.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Scatter-Brain](../src/openbook/s/scatter_brain.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
@@ -2338,8 +2492,10 @@ Additional pending-review labels:
 | [Scions, Scions, Scions Du Bois](../src/folk/scions_scions_scions_du_bois.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; No chords |
 | [Scotch and Soda](../src/openbook/s/scotch_and_soda.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Scotland The Brave](../src/folk/scotland_the_brave.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
+| [Sea Of Love](../src/pop/sea_of_love.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: "To Coda" at 7, "D.C. al Coda" at 15, coda at 16; Endings: forward repeat assumed at 1 |
 | [Sealed With a Kiss](../src/pop/sealed_with_a_kiss.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Seasons In The Sun](../src/pop/seasons_in_the_sun.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 2, "To Coda" at 8, "D.S. al Coda" at 48, coda at 49 |
+| [Secret Agent Man](../src/pop/secret_agent_man.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 1, 2, 3, 4, 28, 29, 30, 31; Notice; Index |
 | [Secret Love](../src/openbook/s/secret_love.ly.tera) | Initial 328 | M, S, B | Notice |
 | [See Amid The Winter's Snow](../src/christmas/see_amid_the_winters_snow.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [See You Later, Alligator](../src/rockbook/bill_haley/see_you_later_alligator.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
@@ -2355,6 +2511,7 @@ Additional pending-review labels:
 | [September Morn](../src/pop/september_morn.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Serenade (From The Student Prince)](../src/openbook/s/serenade_from_the_student_prince.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Serenade In Blue](../src/openbook/s/serenade_in_blue.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 7, 8, 15, 30; Notice; Page |
+| [Serenade In The Night](../src/openbook/s/serenade_in_the_night.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Serenata](../src/openbook/s/serenata.ly.tera) | Initial 328 | M, S, B | - |
 | [Sesame Street Theme](../src/pop/sesame_street_theme.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Seven Spanish Angels](../src/country/seven_spanish_angels.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
@@ -2374,13 +2531,16 @@ Additional pending-review labels:
 | [She Wears My Ring](../src/country/she_wears_my_ring.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [She'll Be Coming Round The Mountain](../src/folk/shell_be_coming_round_the_mountain.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [She's A Lassie From Lancashire](../src/openbook/s/shes_a_lassie_from_lancashire.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [She's Always A Woman](../src/rockbook/billy_joel/shes_always_a_woman.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 17, "To Coda" at 29, "D.S. al Coda" at 34, coda at 35 |
 | [She's Not You](../src/rockbook/elvis_presley/shes_not_you.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Sheila](../src/pop/sheila.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
+| [Sheila Take A Bow](../src/rockbook/smiths/sheila_take_a_bow.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 13, 19, 33, 36, 43 |
 | [Sheltered In The Arms Of God](../src/gospel/sheltered_in_the_arms_of_god.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Ties: 38 |
 | [Shenandoah](../src/folk/shenandoah.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Shilo](../src/pop/shilo.ly.tera) | Batch 11 (200) | M, S, B, E | Spacing: 26; Notice; Index |
 | [Shine On Harvest Moon](../src/openbook/s/shine_on_harvest_moon.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Shine On You Crazy Diamond](../src/rockbook/pink_floyd/shine_on_you_crazy_diamond.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
+| [Shine Through My Dreams](../src/openbook/s/shine_through_my_dreams.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 12; Notice; Index |
 | [Shoe Shine Boy](../src/openbook/s/shoe_shine_boy.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Shoes With Wings On](../src/openbook/s/shoes_with_wings_on.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Should I](../src/openbook/s/should_i.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
@@ -2442,6 +2602,7 @@ Additional pending-review labels:
 | [So Deep Is The Night (aka Tristesse)](../src/openbook/s/so_deep_is_the_night_aka_tristesse.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [So In Love](../src/openbook/s/so_in_love.ly.tera) | Initial 328 | M, S, B | - |
 | [So Many Stars](../src/openbook/s/so_many_stars.ly.tera) | Initial 328 | M, S, B | Spacing: 36; Notice |
+| [So Much In Love](../src/pop/so_much_in_love.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 9, 17, 19, 23, 35, 37, 39, 40; Notice; Index |
 | [So Rare](../src/openbook/s/so_rare.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 8, 36; Notice; Page |
 | [So Round, So Firm, So Fully Packed](../src/country/so_round_so_firm_so_fully_packed.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [So What's New](../src/openbook/s/so_whats_new.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page; Endings: 10; Ties: 18 |
@@ -2453,6 +2614,7 @@ Additional pending-review labels:
 | [Soldiers' Chorus](../src/classical/soldiers_chorus.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Solitaire](../src/pop/solitaire.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Some Day](../src/openbook/s/some_day.ly.tera) | Batch 14 (200) | M, S, B, E | Spacing: 24; Notice; Index |
+| [Some Day My Heart Will Awake](../src/openbook/s/some_day_my_heart_will_awake.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 8, "Fine" at 39, "D.S. al Fine" at 51 |
 | [Some Days Are Diamonds](../src/country/some_days_are_diamonds.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Some Other Blues](../src/openbook/s/some_other_blues.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Some Other Time](../src/openbook/s/some_other_time.ly.tera) | Initial 328 | M, S, B | Spacing: 32, 40 |
@@ -2484,6 +2646,7 @@ Additional pending-review labels:
 | [Somewhere In The Night](../src/openbook/s/somewhere_in_the_night.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Somewhere Out There](../src/pop/somewhere_out_there.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "To Coda" at 26, "D.C. al Coda" at 34, "Coda" at 36 |
 | [Somewhere, My Love](../src/openbook/s/somewhere_my_love.ly.tera) | Batch 5 (100) | M, S, B, E | Notice; Page; Endings: 23 |
+| [Song For A Winter's Night](../src/country/song_for_a_winters_night.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 1; Notice; Index; Endings: forward repeat assumed at 1, 29 |
 | [Song For The Mira](../src/folk/song_for_the_mira.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Song of India](../src/openbook/s/song_of_india.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 6; Notice; Index |
 | [Song Sung Blue](../src/openbook/s/song_sung_blue.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page; Route: "To Coda" at 10, "D.C. al Coda" at 20, coda at 21 |
@@ -2495,6 +2658,7 @@ Additional pending-review labels:
 | [Spanish Eyes](../src/openbook/s/spanish_eyes.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Spanish Flea](../src/pop/spanish_flea.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Spanish Harlem](../src/pop/spanish_harlem.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
+| [Sparks Fly](../src/pop/sparks_fly.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 19, 55; Notice; Index; Endings: 44 |
 | [Speak No Evil](../src/openbook/s/speak_no_evil.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Speak Now](../src/pop/speak_now.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Speak Softly Love (Godfather Love Theme)](../src/openbook/s/speak_softly_love_godfather_love_theme.ly.tera) | Batch 5 (100) | M, S, B, E | Notice; Page |
@@ -2534,12 +2698,14 @@ Additional pending-review labels:
 | [Stumbling](../src/openbook/s/stumbling.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Stupid Cupid](../src/pop/stupid_cupid.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Suddenly It's Spring](../src/openbook/s/suddenly_its_spring.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
+| [Suedehead](../src/rockbook/morrissey/suedehead.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 9, 10, 13, 16, 19, 51, 52 |
 | [Sugar Blues](../src/openbook/s/sugar_blues.ly.tera) | Initial 328 | M, S, B | - |
 | [Sugartime](../src/pop/sugartime.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Suicide is Painless](../src/openbook/s/suicide_is_painless.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Sukiyaki](../src/pop/sukiyaki.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Endings: 19 |
 | [Sultry Serenade](../src/openbook/s/sultry_serenade.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Summer Holiday](../src/pop/summer_holiday.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 30; Notice; Index |
+| [Summer Of '69](../src/rockbook/bryan_adams/summer_of_69.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 11, "To Coda" at 31, "D.S. al Coda" at 53, coda at 54 |
 | [Summer song](../src/openbook/s/summer_song.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 8; Notice; Index |
 | [Summer Wind](../src/openbook/s/summer_wind.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 31, 47; Notice; Page |
 | [Sunday](../src/openbook/s/sunday.ly.tera) | Initial 328 | M, S, B | - |
@@ -2553,12 +2719,14 @@ Additional pending-review labels:
 | [Supercalifragilisticexpialidocious](../src/openbook/s/supercalifragilisticexpialidocious.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Superman (It's Not Easy)](../src/rockbook/five_for_fighting/superman_its_not_easy.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Superstar](../src/pop/superstar.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page; Route: segno at 17, to coda at 23, segno at 35, D.S. at 35, coda at 36 |
+| [Surf's Up](../src/rockbook/beach_boys/surfs_up.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 17, 54, 55, 56 |
 | [Surrender](../src/rockbook/elvis_presley/surrender.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Suspicion](../src/rockbook/elvis_presley/suspicion.ly.tera) | Batch 7 (149) | M, S, B, E | Spacing: 78; Notice; Page |
 | [Suzy Snowflake](../src/christmas/suzy_snowflake.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Swanee](../src/openbook/s/swanee.ly.tera) | Initial 328 | M, S, B | - |
 | [Sway](../src/openbook/s/sway.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Sweet Adeline](../src/openbook/s/sweet_adeline.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Sweet Beulah Land](../src/gospel/sweet_beulah_land.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 12, 44, 52, 76 |
 | [Sweet Dreams (Are Made Of This)](../src/rockbook/eurythmics/sweet_dreams_are_made_of_this.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Route: "D.C." at 36; Endings: forward repeat assumed at 1 |
 | [Sweet Georgia Bright](../src/openbook/s/sweet_georgia_bright.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page; Route: "D.C. al Coda" at 14, "Repeat head in/out After solos, D.C. al coda" at 18, coda at 19 |
 | [Sweet Gingerbread Man](../src/openbook/s/sweet_gingerbread_man.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index; Route: "Fine" at 20, "D.C. al Fine, no repeat" at 30; Ties: 14 |
@@ -2569,6 +2737,7 @@ Additional pending-review labels:
 | [Swing 39](../src/openbook/s/swing_39.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Swing Low Sweet Chariot](../src/gospel/swing_low_sweet_chariot.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Swingin' Down The Lane](../src/openbook/s/swingin_down_the_lane.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 8, 24; Notice; Index; Endings: 32 |
+| [Swingin' On Nothin'](../src/openbook/s/swingin_on_nothin.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 3, 4, 5, 6, 17, 18, 19, 20, 21, 22, 23, 24; Notice; Index; Endings: forward repeat assumed at 1 |
 | [Swinging On A Star](../src/openbook/s/swinging_on_a_star.ly.tera) | Batch 7 (149) | M, S, B, E | Spacing: 9, 19, 27, 29, 30, 32; Notice; Page |
 | [Sympathy](../src/openbook/s/sympathy.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Endings: 39 |
 | [Symphony](../src/openbook/s/symphony.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index; Endings: 7 |
@@ -2607,10 +2776,12 @@ Additional pending-review labels:
 | [Tequila](../src/rockbook/champs/tequila.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 4, 19, 20, 21, 22, 23; Notice; Index |
 | [Thank God I'm A Country Boy](../src/country/thank_god_im_a_country_boy.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Thank Heaven For Little Girls](../src/openbook/t/thank_heaven_for_little_girls.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 16, 28; Notice; Page |
+| [Thank You For The Music](../src/pop/thank_you_for_the_music.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 4, 5, 6, 9, 17, 22, 25, 26, 27, 30, 32, 34, 35, 37, 44, 48, 49, 50, 52, 53, 54, 57, 59; Notice; Index |
 | [Thanks A Million](../src/openbook/t/thanks_a_million.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Thanks For The Memory](../src/openbook/t/thanks_for_the_memory.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 16, 32, 37; Notice; Page |
 | [That Certain Feeling](../src/openbook/t/that_certain_feeling.ly.tera) | Initial 328 | M, S, B | - |
 | [That Christmas Feeling](../src/christmas/that_christmas_feeling.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 4, 8; Notice; Index; Endings: 31; Ties: 7 |
+| [That Joke Isn't Funny Anymore](../src/rockbook/smiths/that_joke_isnt_funny_anymore.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 6, 7, 17, 42, 45, 99, 100 |
 | [That Lucky Old Sun](../src/openbook/t/that_lucky_old_sun.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [That Old Black Magic](../src/openbook/t/that_old_black_magic.ly.tera) | Initial 328 | M, S, B | Notice |
 | [That Old Feeling](../src/openbook/t/that_old_feeling.ly.tera) | Initial 328 | M, S, B | Spacing: 16, 28, 32 |
@@ -2644,6 +2815,7 @@ Additional pending-review labels:
 | [The Birthday of a King](../src/christmas/the_birthday_of_a_king.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [The Black Velvet Band](../src/folk/the_black_velvet_band.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [The Blackboard Of My Heart](../src/country/the_blackboard_of_my_heart.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
+| [The Blue Skirt Waltz](../src/folk/the_blue_skirt_waltz.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [The Boy Next Door](../src/openbook/t/the_boy_next_door.ly.tera) | Initial 328 | M, S, B | Spacing: 32, 33; Notice |
 | [The Boy With The Thorn In His Side](../src/rockbook/smiths/the_boy_with_the_thorn_in_his_side.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Ties: 32, 61 |
 | [The Boys From The County Armagh](../src/folk/the_boys_from_the_county_armagh.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
@@ -2663,6 +2835,7 @@ Additional pending-review labels:
 | [The Dickey-Bird Song](../src/openbook/t/the_dickey_bird_song.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1, 7 |
 | [The Dipsy Doodle](../src/openbook/t/the_dipsy_doodle.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [The Donkey Serenade](../src/openbook/t/the_donkey_serenade.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
+| [The Dream Of Olwen](../src/classical/the_dream_of_olwen.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [The End Of The World](../src/pop/the_end_of_the_world.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [The Entertainer](../src/openbook/t/the_entertainer.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [The Face I Love](../src/openbook/t/the_face_i_love.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
@@ -2707,6 +2880,7 @@ Additional pending-review labels:
 | [The Last Time I Felt Like This](../src/pop/the_last_time_i_felt_like_this.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 17, 42; Notice; Index |
 | [The Last Waltz](../src/pop/the_last_waltz.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [The Late Late Show](../src/openbook/t/the_late_late_show.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
+| [The Lazy Song](../src/pop/the_lazy_song.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 2, coda at 16, "D.S. al Coda" at 37, coda at 38 |
 | [The Lion Sleeps Tonight](../src/pop/the_lion_sleeps_tonight.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [The Little Boy That Santa Claus Forgot](../src/christmas/the_little_boy_that_santa_claus_forgot.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [The Little Drummer Boy](../src/openbook/t/the_little_drummer_boy.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
@@ -2724,6 +2898,7 @@ Additional pending-review labels:
 | [The Lullaby Of Broadway](../src/openbook/t/the_lullaby_of_broadway.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 29, 30, 37, 38; Notice; Page |
 | [The Magic Touch](../src/pop/the_magic_touch.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [The Magnificent Seven](../src/pop/the_magnificent_seven.ly.tera) | Batch 11 (200) | M, S, B, E | Spacing: 5, 9, 33, 37; Notice; Index |
+| [The Man From Laramie](../src/openbook/t/the_man_from_laramie.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [The Man on the Flying Trapeze](../src/folk/the_man_on_the_flying_trapeze.ly.tera) | Initial 328 | M, S, B | - |
 | [The Man Who Shot Liberty Valance](../src/pop/the_man_who_shot_liberty_valance.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Endings: 51 |
 | [The Man With The Bag](../src/christmas/the_man_with_the_bag.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
@@ -2755,7 +2930,9 @@ Additional pending-review labels:
 | [The Poor People Of Paris](../src/openbook/t/the_poor_people_of_paris.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [The Prayer](../src/pop/the_prayer.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [The Prisoner's Song](../src/folk/the_prisoners_song.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
+| [The Rattlin' Bog](../src/folk/the_rattlin_bog.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 4, 8, 9, 12, 13, 14, 15, 16; Notice; Index |
 | [The Riff Song](../src/openbook/t/the_riff_song.ly.tera) | Batch 12 (300) | M, S, B, E | Spacing: 1, 3, 9, 11; Notice; Index |
+| [The River Seine](../src/openbook/t/the_river_seine.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [The Rose Of Glamorgan](../src/folk/the_rose_of_glamorgan.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [The Rose Of No Man's Land](../src/openbook/t/the_rose_of_no_mans_land.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [The Rose Of Tralee](../src/folk/the_rose_of_tralee.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
@@ -2763,6 +2940,7 @@ Additional pending-review labels:
 | [The Savior Is Waiting](../src/gospel/the_savior_is_waiting.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [The Second Time Around](../src/openbook/t/the_second_time_around.ly.tera) | Initial 328 | M, S, B | - |
 | [The Secret Of Christmas](../src/christmas/the_secret_of_christmas.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 12, 16; Notice; Index |
+| [The Seventh Dawn](../src/openbook/t/the_seventh_dawn.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 16, 24, 32, 34; Notice; Index; Endings: 32 |
 | [The Siamese Cat Song](../src/openbook/t/the_siamese_cat_song.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [The Sidewalks Of New York](../src/folk/the_sidewalks_of_new_york.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 52; Notice; Index; Endings: 63 |
 | [The Simple Life](../src/openbook/t/the_simple_life.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
@@ -2800,21 +2978,25 @@ Additional pending-review labels:
 | [The Water Is Wide](../src/folk/the_water_is_wide.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [The Way He Makes Me Feel](../src/openbook/t/the_way_he_makes_me_feel.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [The Way We Were](../src/openbook/t/the_way_we_were.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 39, 41; Notice; Page |
+| [The Way You Do The Things You Do](../src/pop/the_way_you_do_the_things_you_do.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 8, 10, 12, 14, 16, 23; Notice; Index |
 | [The Wayfaring Stranger](../src/folk/the_wayfaring_stranger.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Ties: 6; No chords |
 | [The Wayward Wind](../src/country/the_wayward_wind.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [The Wedding Of The Painted Doll](../src/openbook/t/the_wedding_of_the_painted_doll.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Route: segno at 5, "Fine" at 35, "D.S. al Fine" at 68 |
 | [The Whiffenpoof Song](../src/openbook/t/the_whiffenpoof_song.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [The White Cliffs of Dover](../src/openbook/t/the_white_cliffs_of_dover.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
+| [The White Dove](../src/openbook/t/the_white_dove.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [The White World Of Winter](../src/openbook/t/the_white_world_of_winter.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 16; Notice; Index |
 | [The Wild Colonial Boy](../src/folk/the_wild_colonial_boy.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [The Wind Beneath My Wings](../src/openbook/t/the_wind_beneath_my_wings.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [The Windmills Of Your Mind](../src/openbook/t/the_windmills_of_your_mind.ly.tera) | Batch 8 (34) | M, S, B, E | Notice; Index; Ties: 38 |
+| [The Wonder Of It All](../src/gospel/the_wonder_of_it_all.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 12, 17, 28, 29, 36, 44, 49, 60, 61, 68, 76, 81, 92, 93, 100 |
 | [The Wonder Of You](../src/pop/the_wonder_of_you.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [The Wonderful World of Christmas](../src/christmas/the_wonderful_world_of_christmas.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [The Yellow Rose Of Texas](../src/folk/the_yellow_rose_of_texas.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [The Young Ones](../src/pop/the_young_ones.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Them There Eyes](../src/openbook/t/them_there_eyes.ly.tera) | Initial 328 | M, S, B | - |
 | [Theme From Dr. Kildare](../src/pop/theme_from_dr_kildare.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
+| [Theme From Frasier](../src/pop/theme_from_frasier.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 9, 14, 15, 16, 18; Notice; Index |
 | [Theme from Ice Castles](../src/openbook/t/theme_from_ice_castles.ly.tera) | Batch 7 (149) | M, S, B, E | Spacing: 8, 8, 9, 9, 10, 10, 10, 11, 11, 13, 19, 20, 20, 22, 23, 29, 29, 30, 30, 31, 31, 31, 32, 32, 34, 36, 38, 41, 41; Notice; Page; Route: segno at 18; Endings: 12 |
 | [Theme From New York, New York](../src/openbook/t/theme_from_new_york_new_york.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Theme From The Godfather II](../src/pop/theme_from_the_godfather_ii.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
@@ -2825,9 +3007,11 @@ Additional pending-review labels:
 | [There Is No Christmas Like A Home Christmas](../src/christmas/there_is_no_christmas_like_a_home_christmas.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 8; Notice; Index |
 | [There You'll Be](../src/pop/there_youll_be.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [There! I've Said It Again](../src/openbook/t/there_ive_said_it_again.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 9; Notice; Page |
+| [There'll Always Be An England](../src/folk/therell_always_be_an_england.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: "Fine" at 17, "D.S. al Fine" at 25 |
 | [There's A Bridle Hangin' On The Wall](../src/country/theres_a_bridle_hangin_on_the_wall.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: 64 |
 | [There's A Kind Of Hush](../src/pop/theres_a_kind_of_hush.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Ties: 13 |
 | [There's A Long, Long Trail](../src/openbook/t/theres_a_long_long_trail.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [There's A Moon Out Tonight](../src/pop/theres_a_moon_out_tonight.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 17; Notice; Index |
 | [There's A Rainbow 'Round My Shoulder](../src/openbook/t/theres_a_rainbow_round_my_shoulder.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [There's A Tear In My Beer](../src/country/theres_a_tear_in_my_beer.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [There's No Business Like Show Business](../src/openbook/t/theres_no_business_like_show_business.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
@@ -2846,8 +3030,10 @@ Additional pending-review labels:
 | [This Could Be The Start Of Something Big](../src/openbook/t/this_could_be_the_start_of_something_big.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [This Funny World](../src/openbook/t/this_funny_world.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [This Guy's In Love](../src/openbook/t/this_guys_in_love.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 25; Notice; Page; Ties: 23 |
+| [This Happy Feeling](../src/openbook/t/this_happy_feeling.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [This Heart of Mine](../src/openbook/t/this_heart_of_mine.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [This I Dig of You](../src/openbook/t/this_i_dig_of_you.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page; Ties: 8, 24 |
+| [This Is A Great Country](../src/openbook/t/this_is_a_great_country.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [This Is All I Ask](../src/openbook/t/this_is_all_i_ask.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [This Is My Father's World](../src/gospel/this_is_my_fathers_world.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [This Is My Song](../src/pop/this_is_my_song.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
@@ -2860,6 +3046,8 @@ Additional pending-review labels:
 | [This Train (Is Bound For Glory)](../src/gospel/this_train_is_bound_for_glory.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [This World Is Not My Home](../src/gospel/this_world_is_not_my_home.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Thoroughly Modern Millie](../src/openbook/t/thoroughly_modern_millie.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
+| [Those Lazy-Hazy-Crazy Days Of Summer](../src/pop/those_lazy_hazy_crazy_days_of_summer.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 2, "To Coda" at 13, "D.S. al Coda" at 33, coda at 34 |
+| [Those Magnificent Men In Their Flying Machines](../src/pop/those_magnificent_men_in_their_flying_machines.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 2, "Fine" at 32, "D.S. al Fine" at 49 |
 | [Those Were The Days](../src/openbook/t/those_were_the_days.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 1, 2, 4, 5, 6; Notice; Page; Endings: 32 |
 | [Thou Swell](../src/openbook/t/thou_swell.ly.tera) | Initial 328 | M, S, B | - |
 | [Three Coins In The Fountain](../src/openbook/t/three_coins_in_the_fountain.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 8, 20, 31, 32, 33, 34; Notice; Page |
@@ -2870,10 +3058,13 @@ Additional pending-review labels:
 | [Through It All](../src/gospel/through_it_all.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Ties: 13, 45, 77 |
 | [Ticket To Ride](../src/rockbook/beatles/ticket_to_ride.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Tie A Yellow Ribbon Round The Ole Oak Tree](../src/pop/tie_a_yellow_ribbon_round_the_ole_oak_tree.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
+| [Tie Me Kangaroo Down, Sport](../src/folk/tie_me_kangaroo_down_sport.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Tiger Rag](../src/openbook/t/tiger_rag.ly.tera) | Initial 328 | M, S, B | - |
 | [Tijuana Taxi](../src/pop/tijuana_taxi.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
+| [Til The Storm Passes By](../src/gospel/til_the_storm_passes_by.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 25, 57, 89, 121 |
 | [Till](../src/openbook/t/till.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 31, 33; Notice; Page |
 | [Till I Waltz Again With You](../src/openbook/t/till_i_waltz_again_with_you.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
+| [Till The End Of The World](../src/country/till_the_end_of_the_world.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 11; Notice; Index; Endings: 51 |
 | [Till The End Of Time](../src/openbook/t/till_the_end_of_time.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Till Then](../src/openbook/t/till_then.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Till There Was You](../src/openbook/t/till_there_was_you.ly.tera) | Initial 328 | M, S, B | Notice |
@@ -2897,6 +3088,7 @@ Additional pending-review labels:
 | [To Love Somebody](../src/pop/to_love_somebody.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [To Make You Feel My Love](../src/rockbook/bob_dylan/to_make_you_feel_my_love.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [To Sir With Love](../src/pop/to_sir_with_love.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Ties: 11 |
+| [To Where You Are](../src/pop/to_where_you_are.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 21, 38, 43; Notice; Index; Route: segno at 13, "To Coda" at 20, "D.S. al Coda" at 38, coda at 39 |
 | [To You](../src/openbook/t/to_you.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 15, 16, 32; Notice; Index |
 | [To You, Sweetheart, Aloha](../src/folk/to_you_sweetheart_aloha.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Tom Dooley](../src/folk/tom_dooley.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
@@ -2911,6 +3103,7 @@ Additional pending-review labels:
 | [Too-ra-loo-ra-loo-ral](../src/openbook/t/too_ra_loo_ra_loo_ral.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Toot, Toot, Tootsie](../src/openbook/t/toot_toot_tootsie.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 3, 5, 7, 20, 36, 48, 52; Notice; Page |
 | [Topsy](../src/openbook/t/topsy.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 4, 8, 28; Notice; Page |
+| [Total Eclipse Of The Heart](../src/pop/total_eclipse_of_the_heart.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 1, "To Coda" at 39, "D.S. al Coda" at 41, coda at 42; Endings: forward repeat assumed at 1 |
 | [Town Without Pity](../src/openbook/t/town_without_pity.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Toyland](../src/christmas/toyland.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Endings: 11 |
 | [Traumerei](../src/classical/traumerei.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
@@ -2930,6 +3123,7 @@ Additional pending-review labels:
 | [Tu Mi Delirio](../src/openbook/t/tu_mi_delirio.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index; Route: "D.C." at 43 |
 | [Tu Scendi Dalle Stelle](../src/christmas/tu_scendi_dalle_stelle.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Tul A Vizen](../src/folk/tul_a_vizen.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
+| [Tulips From Amsterdam](../src/folk/tulips_from_amsterdam.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Tumbalalaika](../src/folk/tumbalalaika.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Tumbling Tumbleweeds](../src/country/tumbling_tumbleweeds.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Turkey In The Straw](../src/folk/turkey_in_the_straw.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -2946,6 +3140,7 @@ Additional pending-review labels:
 | [Two Little Girls In Blue](../src/openbook/t/two_little_girls_in_blue.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Two Sleepy People](../src/openbook/t/two_sleepy_people.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 32; Notice; Page |
 | [Tzena, Tzena, Tzena](../src/openbook/t/tzena_tzena_tzena.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
+| [Uber Den Wolken](../src/folk/uber_den_wolken.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Udvaromon Aranyvalyu, Aranykut](../src/folk/udvaromon_aranyvalyu_aranykut.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; No chords |
 | [Ugly Beauty](../src/openbook/u/ugly_beauty.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Ukulele Lady](../src/openbook/u/ukulele_lady.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
@@ -2956,6 +3151,7 @@ Additional pending-review labels:
 | [Under The Double Eagle](../src/classical/under_the_double_eagle.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Under The Sea](../src/openbook/u/under_the_sea.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Underneath The Arches](../src/openbook/u/underneath_the_arches.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
+| [Underneath Your Clothes](../src/pop/underneath_your_clothes.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 5, coda at 26, segno at 36, coda at 37 |
 | [Unintended](../src/rockbook/muse/unintended.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Unless It's You](../src/openbook/u/unless_its_you.ly.tera) | Initial 328 | M, S, B | - |
 | [Until It's Time For You To Go](../src/openbook/u/until_its_time_for_you_to_go.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page; Route: Fine at 16, D.C. at 49 |
@@ -2968,6 +3164,7 @@ Additional pending-review labels:
 | [Va, Pensiero](../src/classical/va_pensiero.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Route: "Fine" at 9, "D.S." at 29 |
 | [Valencia](../src/openbook/v/valencia.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Endings: 11, 57 |
 | [Veni Jesu](../src/classical/veni_jesu.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Venus](../src/pop/venus.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Endings: 38 |
 | [Venus In Blue Jeans](../src/pop/venus_in_blue_jeans.ly.tera) | Batch 14 (200) | M, S, B, E | Spacing: 74; Notice; Index |
 | [Vilia](../src/openbook/v/vilia.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Ties: 31 |
 | [Vincent](../src/pop/vincent.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 2, "To Coda" at 23, "D.S. al Coda" at 41, coda at 42 |
@@ -3019,6 +3216,7 @@ Additional pending-review labels:
 | [We'll Meet Again](../src/openbook/w/well_meet_again.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [We'll Understand It Better By and By](../src/gospel/well_understand_it_better_by_and_by.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Ties: 15, 31, 47 |
 | [We're All Alone](../src/openbook/w/were_all_alone.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
+| [We're Gonna Hang Out The Washing On The Siegfried Line](../src/folk/were_gonna_hang_out_the_washing_on_the_siegfried_line.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [We're In The Money](../src/openbook/w/were_in_the_money.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [We've Got Tonight](../src/rockbook/bob_seger/weve_got_tonight.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 41; Notice; Index |
 | [We've Only Just Begun](../src/openbook/w/weve_only_just_begun.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 13, 17, 19, 20, 21, 22, 23, 24, 25, 36, 37, 38, 39, 40, 41, 42, 43, 44; Notice; Page |
@@ -3028,6 +3226,7 @@ Additional pending-review labels:
 | [Weekend In New England](../src/openbook/w/weekend_in_new_england.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page; Route: segno at 10, "Fine" at 20, "D.C. al Fine" at 39 |
 | [Weep No More](../src/openbook/w/weep_no_more.ly.tera) | Batch 8 (34) | M, S, B, E | Spacing: 25; Notice; Index; Ties: 14 |
 | [Weisst Du, Wieviel Sternlein Stehen](../src/folk/weisst_du_wieviel_sternlein_stehen.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; No chords |
+| [Welcome To My World](../src/country/welcome_to_my_world.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 16, 33, 35; Notice; Index; Endings: 33 |
 | [Well All Right](../src/rockbook/buddy_holly/well_all_right.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Well, Did You Evah?](../src/openbook/w/well_did_you_evah.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Were You There](../src/gospel/were_you_there.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -3041,9 +3240,11 @@ Additional pending-review labels:
 | [What Can I Say After I Say I'm Sorry](../src/openbook/w/what_can_i_say_after_i_say_im_sorry.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 16; Notice; Index; Endings: 31 |
 | [What Child Is This](../src/christmas/what_child_is_this.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 2 |
 | [What did I have that I dont have?](../src/openbook/w/what_did_i_have_that_i_dont_have.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 23; Notice; Page; Route: to coda at 5, D.C. at 24, coda at 25 |
+| [What Difference Does It Make?](../src/rockbook/smiths/what_difference_does_it_make.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 7, 11, 12, 16, 21, 34, 46, 50, 65, 81, 90, 93 |
 | [What Do You Want To Make Those Eyes At Me For?](../src/openbook/w/what_do_you_want_to_make_those_eyes_at_me_for.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [What Have They Done To My Song, Ma?](../src/pop/what_have_they_done_to_my_song_ma.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [What I Did For Love](../src/openbook/w/what_i_did_for_love.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
+| [What If](../src/rockbook/coldplay/what_if.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 13, 28; Route: coda at 38, coda at 45 |
 | [What is There to Say](../src/openbook/w/what_is_there_to_say.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [What Is This Thing Called Love?](../src/openbook/w/what_is_this_thing_called_love.ly.tera) | Initial 328 | M, S, B | Spacing: 4, 12 |
 | [What Now, My Love?](../src/openbook/w/what_now_my_love.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page; Ties: 20 |
@@ -3068,6 +3269,7 @@ Additional pending-review labels:
 | [When I Survey The Wondrous Cross](../src/gospel/when_i_survey_the_wondrous_cross.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [When I Take My Sugar To Tea](../src/openbook/w/when_i_take_my_sugar_to_tea.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [When I Was Young](../src/openbook/w/when_i_was_young.ly.tera) | Batch 8 (34) | M, S, B, E | Spacing: 26, 30, 32; Notice; Index |
+| [When I'm Cleaning Windows](../src/folk/when_im_cleaning_windows.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [When Irish Eyes Are Smiling](../src/openbook/w/when_irish_eyes_are_smiling.ly.tera) | Initial 328 | M, S, B | - |
 | [When It's Sleepy Time Down South](../src/openbook/w/when_its_sleepy_time_down_south.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [When Johnny Comes Marching Home Again](../src/folk/when_johnny_comes_marching_home_again.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -3129,8 +3331,10 @@ Additional pending-review labels:
 | [Will You Still Love Me Tomorrow](../src/pop/will_you_still_love_me_tomorrow.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Winchester Cathedral](../src/pop/winchester_cathedral.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Wings Of A Dove](../src/country/wings_of_a_dove.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
+| [Winnie The Pooh](../src/openbook/w/winnie_the_pooh.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: coda at 9, "D.C. al Coda" at 32, coda at 33 |
 | [Winter Weather](../src/openbook/w/winter_weather.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 3, 4, 7, 8, 9, 11, 12, 14, 15, 16; Notice; Index |
 | [Winter Wonderland](../src/openbook/w/winter_wonderland.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
+| [Wish Me Luck As You Wave Me Goodbye](../src/folk/wish_me_luck_as_you_wave_me_goodbye.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Wish You Were Here](../src/openbook/w/wish_you_were_here.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 16; Notice; Page |
 | [Wishing](../src/openbook/w/wishing.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Wishing You Were Somehow Here Again](../src/openbook/w/wishing_you_were_somehow_here_again.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
@@ -3142,6 +3346,7 @@ Additional pending-review labels:
 | [With The Wind And The Rain In Your Hair](../src/openbook/w/with_the_wind_and_the_rain_in_your_hair.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [With These Hands](../src/openbook/w/with_these_hands.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Without a Song](../src/openbook/w/without_a_song.ly.tera) | Initial 328 | M, S, B | Spacing: 16, 21 |
+| [Without Him](../src/gospel/without_him.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 30, 33, 63, 66, 96, 99 |
 | [Wives And Lovers](../src/openbook/w/wives_and_lovers.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Wolverton Mountain](../src/country/wolverton_mountain.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1; Ties: 2 |
 | [Won't You Be My Neighbor?](../src/pop/wont_you_be_my_neighbor.ly.tera) | Batch 14 (200) | M, S, B, E | Spacing: 15; Notice; Index; Endings: forward repeat assumed at 1 |
@@ -3157,6 +3362,7 @@ Additional pending-review labels:
 | [Wouldn't It Be Nice](../src/rockbook/beach_boys/wouldnt_it_be_nice.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Written on the Wind](../src/openbook/w/written_on_the_wind.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Wunderbar](../src/openbook/w/wunderbar.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
+| [Y Viva Espana](../src/folk/y_viva_espana.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Y.M.C.A.](../src/pop/y_m_c_a.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Yakety Sax](../src/pop/yakety_sax.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Route: "Fine" at 16, "D.C. al Fine" at 32 |
 | [Yankee Doodle](../src/folk/yankee_doodle.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -3175,11 +3381,13 @@ Additional pending-review labels:
 | [Yesterday's Songs](../src/pop/yesterdays_songs.ly.tera) | Batch 14 (200) | M, S, B, E | Spacing: 5; Notice; Index; Endings: forward repeat assumed at 1 |
 | [You](../src/openbook/y/you.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 7, 15, 16, 41; Notice; Page |
 | [You Always Hurt The One You Love](../src/openbook/y/you_always_hurt_the_one_you_love.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
+| [You And I (We Can Conquer The World)](../src/pop/you_and_i_we_can_conquer_the_world.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 8, 9, 17; Notice; Index |
 | [You And Me](../src/rockbook/lifehouse/you_and_me.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [You and Me Against the World](../src/pop/you_and_me_against_the_world.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "Coda" at 46 |
 | [You And The Night And The Music](../src/openbook/y/you_and_the_night_and_the_music.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 4, 12, 21, 25, 29; Notice; Page |
 | [You Are Beautiful](../src/openbook/y/you_are_beautiful.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 24, 32, 36; Notice; Page |
 | [You Are My Destiny](../src/pop/you_are_my_destiny.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 41; Notice; Index |
+| [You Are My Heart's Delight](../src/openbook/y/you_are_my_hearts_delight.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 4, "To Coda" at 17, coda at 18, "D.S. al Coda" at 38, "CODA" at 39 |
 | [You Are My Lucky Star](../src/openbook/y/you_are_my_lucky_star.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [You Are My Sunshine](../src/openbook/y/you_are_my_sunshine.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [You Are So Beautiful](../src/openbook/y/you_are_so_beautiful.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
@@ -3199,6 +3407,7 @@ Additional pending-review labels:
 | [You Got It](../src/pop/you_got_it.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Ties: 42, 43 |
 | [You Hit The Spot](../src/openbook/y/you_hit_the_spot.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [You Keep Coming Back Like A Song](../src/openbook/y/you_keep_coming_back_like_a_song.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index; Endings: 32 |
+| [You Know I'm No Good](../src/pop/you_know_im_no_good.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 9, 18, 20, 42, 44, 46, 48, 57, 63, 66, 68 |
 | [You Leave Me Breathless](../src/openbook/y/you_leave_me_breathless.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [You Light Up My Life](../src/openbook/y/you_light_up_my_life.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [You Look Good To Me](../src/openbook/y/you_look_good_to_me.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 14, 15; Notice; Index |
@@ -3212,6 +3421,7 @@ Additional pending-review labels:
 | [You Oughta Be In Pictures](../src/openbook/y/you_oughta_be_in_pictures.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [You Raise Me Up](../src/pop/you_raise_me_up.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [You Say You Care](../src/openbook/y/you_say_you_care.ly.tera) | Initial 328 | M, S, B | Notice |
+| [You Send Me](../src/pop/you_send_me.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 2, 4, 6, 9, 14, 19, 22, 23 |
 | [You Stepped Out Of A Dream](../src/openbook/y/you_stepped_out_of_a_dream.ly.tera) | Initial 328 | M, S, B | - |
 | [You Tell Me Your Dream](../src/openbook/y/you_tell_me_your_dream.ly.tera) | Batch 12 (300) | M, S, B, E | Spacing: 7, 63, 65; Notice; Index |
 | [You Took Advantage Of Me](../src/openbook/y/you_took_advantage_of_me.ly.tera) | Initial 328 | M, S, B | Spacing: 8, 24, 32 |
@@ -3223,6 +3433,7 @@ Additional pending-review labels:
 | [You'd Better Love Me](../src/openbook/y/youd_better_love_me.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 16, 21, 24; Notice; Page |
 | [You'll Never Get To Heaven](../src/pop/youll_never_get_to_heaven.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [You'll Never Know](../src/openbook/y/youll_never_know.ly.tera) | Initial 328 | M, S, B | - |
+| [You're A Grand Old Flag](../src/openbook/y/youre_a_grand_old_flag.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 1, 2, 3, 5, 6, 7, 9, 10, 12, 13, 18, 19, 21, 25, 26, 28, 33; Notice; Index; Endings: 32 |
 | [You're All I Want For Christmas](../src/christmas/youre_all_i_want_for_christmas.ly.tera) | Batch 11 (200) | M, S, B, E | Spacing: 7, 42; Notice; Index |
 | [You're Driving Me Crazy](../src/openbook/y/youre_driving_me_crazy.ly.tera) | Initial 328 | M, S, B | Spacing: 31, 33 |
 | [You're Getting To Be A Habit With Me](../src/openbook/y/youre_getting_to_be_a_habit_with_me.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
@@ -3232,11 +3443,13 @@ Additional pending-review labels:
 | [You're Looking At Me](../src/openbook/y/youre_looking_at_me.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index; Route: coda at 6, "D.C. al Coda" at 18, coda at 19; Endings: forward repeat assumed at 1 |
 | [You're My Thrill](../src/openbook/y/youre_my_thrill.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [You're My World](../src/pop/youre_my_world.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: 25 |
+| [You're Nobody 'Til Somebody Loves You](../src/openbook/y/youre_nobody_til_somebody_loves_you.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 20, 27, 35, 37; Notice; Index; Endings: 35 |
 | [You're Sensational](../src/openbook/y/youre_sensational.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [You're Sixteen](../src/pop/youre_sixteen.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [You're The Devil In Disguise](../src/rockbook/elvis_presley/youre_the_devil_in_disguise.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "To Coda" at 13, "D.S. al Coda" at 21, coda at 22 |
 | [You're The One That I Want](../src/pop/youre_the_one_that_i_want.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 36, "D.S." at 52 |
 | [You're The Only Star In My Blue Heaven](../src/country/youre_the_only_star_in_my_blue_heaven.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
+| [You're The Reason I'm Living](../src/pop/youre_the_reason_im_living.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 40; Notice; Index |
 | [You're The Top](../src/openbook/y/youre_the_top.ly.tera) | Initial 328 | M, S, B | Spacing: 16, 32, 34 |
 | [You've Got a Friend](../src/pop/youve_got_a_friend.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 37; Notice; Index |
 | [You've Got A Friend In Me](../src/pop/youve_got_a_friend_in_me.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 17; Notice; Index |

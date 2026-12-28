@@ -1,0 +1,166 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "50 Ways To Leave Your Lover"
+style = "Rock"
+composer = "Paul Simon"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e3df51c7-e336-5a82-bcf2-08441cbe4024"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Paul Simon - '50 Ways To Leave Your Lover'.mxl.
+	- source revision: http://wikifonia.org/node/13538/revisions/18169/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the archived rehearsal letters as boxed marks in the melody.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 2, 10; the archive places successive symbols at the same offset.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e2:m/g d2:6 |
+	c2:maj7 b4:7.9- b4:7 |
+	s8. e1*5/16:m dis2:dim |
+	fis2:m6 b2:aug7 | \myEndLine
+	e2:m d2:6 |
+	c2:maj7 b4:7.9- b4:7 |
+	e2:m7 a2:m7 |
+	e1:m | \myEndLine
+	e2:m/g d2:6 |
+	c2:maj7 b4:7.9- b4:7 |
+	s2 dis2:dim |
+	fis2:m6 b2:aug7 | \myEndLine
+	e2:m d2:6 |
+	c2:maj7 b4:7.9- b4:7 |
+	e2:m7 a2:m7 |
+	e1:m | \myEndLine
+	e2:m a2:m |
+	e1:m |
+	\repeat volta 2 {
+	g1:7 |
+	s1 | \myEndLine
+	bes1 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	g1:7 |
+	s1 |
+	g1 |
+	s1 | \myEndLine
+	bes1 |
+	s1 |
+	c1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	g1 |
+	s1 |
+	s1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 96
+	\time 4/4
+	\key g \major
+
+	r8. b'16 b'16 b'16 b'8 d''8 d''8 d''8 c''8 |
+	c''8 b'8 b'8 a'8 b'2 |
+	r8. e'16 e'16 e'16 g'8 b'8 a'8 a'8 g'8 |
+	g'8 fis'8 fis'8 e'8 fis'2 |
+	r8 b'8 b'8 b'8 d''8 d''8 d''8 c''8 |
+	c''8 b'8 b'8 a'8 b'8 e'8 e'8 g'8 |
+	r4 b'8 a'8 a'8. g'16 a'8 g'8 |
+	a'8 e'4. r2 |
+	r8 b'8 b'8 b'8 d''8 d''8 d''8 c''8 |
+	c''8 b'8 b'8 a'8 b'2 |
+	r8 e'8 e'8 g'8 b'8 a'8 a'8 g'8 |
+	g'8 fis'8 fis'8 e'8 fis'4. r16 e'16 |
+	b'8 b'8 a'8 a'8 a'4 a'8 g'8 |
+	a'8 a'8 a'8 g'8 b'8 e'8 e'8 g'8 |
+	r4 b'8 a'8 a'8. g'16 a'8 g'8 |
+	a'8 e'4. r2 |
+	r4 e'8 g'8 a'8. g'16 a'8 g'8 |
+	a'8 e'4. r8 b'8 b'16 b'8 b'16 |
+	\repeat volta 2 {
+	\mark \markup { \box "B" } g'2 b'2 |
+	r2 r8 b'8 b'8 b'8 |
+	g'2 bes'2 |
+	r8 d''8 d''4 d''8 d''8 d''4 |
+	g'2 bes'2 |
+	r4 g'4 bes'8 g'8 g'4 |
+	g'1 |
+	r2 d''8 d''4 d''8 |
+	g'2 b'2 |
+	r8 d''8 g''4 g''8 g''8 e''8 g''8 ~ |
+	g''4 g''2. ~ |
+	g''4 d''4 d''8 d''4 d''8 |
+	g'2 bes'2 |
+	} \alternative {
+	{
+	r4 g'4 bes'8 g'8 g'4 |
+	}
+	{
+	g'1 |
+	r2 d''8 c''4 b'8 |
+	g'1 |
+	R1 |
+	}
+	}
+	R1 |
+	R1 |
+	g'1 ^ "D.C al Coda (with repeats)" |
+	R1 ^ "Coda" |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}

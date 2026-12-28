@@ -1,0 +1,150 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "You're A Grand Old Flag"
+style = "Jazz"
+composer = "George M. Cohan"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f587a362-04c6-5e37-831c-bee8871ba061"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/George M. Cohen - You're A Grand Old Flag.mxl.
+	- source revision: http://wikifonia.org/node/15063/revisions/20087/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 1, 2, 3, 5, 6, 7, 9, 10, 12, 13, 18, 19, 21, 25, 26, 28, 33; the archive places successive symbols at the same offset.
+	- check the first ending at source measure 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s4 d8:7 d8:7 |
+	\repeat volta 2 {
+	g4 c8 c8 |
+	g4 d8:7 d8:7 |
+	g4 b4:m | \myEndLine
+	g4 d8:7 d8:7 |
+	g4 d8:7 d8:7 |
+	g4 d8:dim d8:dim |
+	d2:7 | \myEndLine
+	s4. a16:m a16:m |
+	d4:7 a8:m7 a8:m7 |
+	d2:7 |
+	g4 b8:7 b8:7 | \myEndLine
+	e4.:m e16:m7 e16:m7 |
+	a2:7 |
+	s2 |
+	d4:7 a4:m | \myEndLine
+	d2:7 |
+	g4 c8 c8 |
+	g4 d8:7 d8:7 |
+	g4 b4:m | \myEndLine
+	g4 b16:m b16:m g16:7 g16:7 |
+	e2:7 |
+	s2 |
+	a2:m | \myEndLine
+	s4 d8:7 d8:7 |
+	g4. d16:7 d16:7 |
+	g2 |
+	d4.:7 d16:dim d16:dim | \myEndLine
+	d2:7 |
+	a2:7 |
+	d2:7 |
+	} \alternative {
+	{
+	g2 | \myEndLine
+	s4 d8:7 d8:7 | \myEndLineVoltaNotLast
+	}
+	{
+	g2 | \myEndLineVoltaLast
+	}
+	}
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key g \major
+
+	r4 d''8. b'16 |
+	\repeat volta 2 {
+	g'4 g'4 |
+	g'4 e'8 d'8 |
+	g'8 a'4 fis'8 |
+	g'4 e'8 d'8 |
+	g'4 e'8 d'8 |
+	g'4 e'8 d'8 |
+	fis'2 ~ |
+	fis'8 r8 d'8 e'8 |
+	fis'4 g'4 |
+	a'4. d'8 |
+	g'4 a'4 |
+	b'4. g'8 |
+	a'8 b'4 g'8 |
+	a'8 b'4 g'8 |
+	a'2 ~ |
+	a'8 r8 d''8. b'16 |
+	g'4 g'4 |
+	g'4 e'8 d'8 |
+	g'8 a'4 fis'8 |
+	g'4 fis'8 f'8 |
+	e'4 gis'8 b'8 |
+	e'4 b'4 |
+	a'2 ~ |
+	a'8 r8 d'8 d'8 |
+	g'4. fis'8 |
+	g'4 b'4 |
+	a'4. gis'8 |
+	a'4 fis'8 d'8 |
+	e'8 g'4 e'8 |
+	g'4 fis'4 |
+	} \alternative {
+	{
+	g'4 r4 |
+	r4 d''8. b'16 |
+	}
+	{
+	g'2 ~ |
+	}
+	}
+	g'8 r8 r4 |
+	\endBar
+}
+{% endif %}

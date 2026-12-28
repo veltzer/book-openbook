@@ -1,0 +1,156 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Big Spender"
+style = "Jazz"
+composer = "Cy Coleman"
+poet = "Dorothy Fields"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1cf0fe7e-5fe5-5ea0-b0b9-438be75f9474"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Cy Coleman, Dorothy Fields - Big Spender.mxl.
+	- source revision: http://wikifonia.org/node/294/revisions/402/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the written key and meter changes at source measures 24, 33.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	d1:m |
+	s1 |
+	bes1 |
+	e1:7 | \myEndLine
+	a1:7 |
+	d1:m |
+	bes1:7 |
+	s4. a1*5/8:aug7 | \myEndLine
+	d1:m |
+	s1 |
+	bes1 |
+	e1:7 | \myEndLine
+	d1:m |
+	s1 |
+	bes1*1023/1024:7 a1*1/1024:7 |
+	s1 | \myEndLine
+	d1:m |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	d2 fis2:m |
+	b2:m d2 |
+	e2:m b2:aug |
+	e1:m7 | \myEndLine
+	bes1:9 |
+	a1:9 |
+	bes1:9 |
+	a1:13 | \myEndLine
+	s1 |
+	ees1:m |
+	s1 |
+	d1:m | \myEndLine
+	bes1:9 |
+	a1:9 |
+	d1:m |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s4. d1*5/8:m6 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	d'4 d'8. d'16 d'4 c'8 d'8 ~ |
+	d'4 r8 d'''8 r2 |
+	d'4 d'8. d'16 d'4 c'8 d'8 ~ |
+	d'4 r4 r8 a8 \tuplet 3/2 { b8 c'8 cis'8 } |
+	d'4 f'8. e'16 f'4 r4 |
+	r4 f'8. e'16 f'8. e'16 d'8. c'16 |
+	bes4 d'8. bes16 e'8 f'4 g'8 |
+	gis'4 gis'4 g'8 f'8 ~ f'4 |
+	r4 gis'4 gis'8 a'8 ~ a'4 |
+	f'4 e'8 d'8 ~ d'4. bes8 |
+	\tuplet 3/2 { e'8 e'8 d'8 } c'8. bes16 e'8. d'16 c'8. bes16 |
+	e'8. dis'16 e'8 f'8 ~ f'8. a16 \tuplet 3/2 { b8 c'8 cis'8 } |
+	d'4 f'8. e'16 f'4 r4 |
+	r4 f'8. e'16 f'8. e'16 d'8. c'16 |
+	bes4 d'4 f'4 g'8 gis'8 ~ |
+	gis'1 |
+	a'4 d''4 a'8 d''8 ~ d''4 |
+	\textMark \markup { \musicglyph "scripts.coda" } R1 ^ "Coda" |
+	as'2 r2 |
+	r8 g'8 f'8 d'8 as'8 g'8 f'4 |
+	d'4 d'8. d'16 d'4 c'8 d'8 ~ |
+	d'4 r8 d''8 r2 |
+	d'4 d'8. d'16 d'4 c'8 d'8 ~ |
+	\key a \major d'4 \tuplet 3/2 { a8 a8 ais8 } b8. b16 a4 |
+	fis'4 r4 fis'4 r4 |
+	fis'4 a8. ais16 b8. ais16 a4 |
+	r4 gis'4 r4 gis'4 |
+	r4 a8. ais16 b8. ais16 a4 |
+	r2 gis'8 a'4. ~ |
+	a'4 a8. ais16 b8. ais16 a4 |
+	r2 gis'8 a'4. ~ |
+	\textMark \markup { "D.S.al Coda" } a'2 r8 r16 a16 \tuplet 3/2 { b8 c'8 cis'8 } |
+	\key f \major \textMark \markup { \musicglyph "scripts.coda" } bes'4 es''4 bes'8 es''8 ~ es''4 ^ "Coda" |
+	R1 |
+	a'4 d''4 a'8 d''8 ~ d''4 |
+	R1 |
+	as'1 ~ |
+	as'8 g'8 f'8 d'8 as'8 g'8 f'4 |
+	d'1 |
+	as'8 g'8 f'8 d'8 as'8 g'8 f'4 |
+	d'1 |
+	as'8 g'8 f'8 d'8 as'8 g'8 f'4 |
+	d'1 ~ |
+	d'4 r8 d''8 ~ d''2 |
+	\endBar
+}
+{% endif %}

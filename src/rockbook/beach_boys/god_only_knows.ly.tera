@@ -1,0 +1,150 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "God Only Knows"
+style = "Rock"
+composer = "Brian Wilson"
+poet = "Tony Asher"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "775e3cc0-5f18-5b30-9bec-26ec85d951bb"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Brian Wilson, Tony Asher - God Only Knows.mxl.
+	- source revision: http://www.wikifonia.org/node/1922/revisions/2600/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the archived rehearsal letters as boxed marks in the melody.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a1 |
+	e1 |
+	a1 |
+	e1 | \myEndLine
+	a1 |
+	e1/gis |
+	fis1:m7 |
+	e4. e8 fis8 g4. | \myEndLine
+	\repeat volta 2 {
+	d1/a |
+	b1:m6 |
+	fis1:m7 |
+	fis1:m6/a | \myEndLine
+	e1/b |
+	c1:dim |
+	e1/b |
+	ais1:m7.5- | \myEndLine
+	a1 |
+	e1/gis |
+	fis1:m7 |
+	e4. e8 fis8 g4. | \myEndLine
+	}
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	g1/d |
+	e1:m6 |
+	b2:m/fis b2:m7 |
+	e1:7/d | \myEndLine
+	a1/e |
+	f1:dim |
+	a1/e |
+	dis1:m7.5- | \myEndLine
+	d1 |
+	a1/cis |
+	b1:m |
+	a1 | \myEndLine
+	e1/gis |
+	fis1:m7 |
+	e1/gis |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key e \major
+
+	r4 cis'4 ~ cis'4. dis'8 |
+	e'2. b'4 |
+	a'1 |
+	gis'1 |
+	r4 cis'4 ~ cis'4. dis'8 |
+	e'2. b'4 |
+	a'1 |
+	gis'4. ~ gis'8 ~ gis'8 ~ gis'4. |
+	\repeat volta 2 {
+	\mark \markup { \box "A" } r2 \tuplet 3/2 { d''4 cis''4 d''4 } |
+	cis''4 b'4 fis'4 b'4 |
+	r4 r8 a'8 a'8 gis'8 a'8 cis''8 ~ |
+	cis''8 fis''4 a'8 b'8 cis''4. |
+	r4 r8 e''8 \tuplet 3/2 { e''4 dis''4 e''4 } |
+	fis''4 a'8 b'8 ~ b'8 c''4. |
+	r4 r8 e''8 \tuplet 3/2 { e''4 dis''4 e''4 ~ } |
+	e''8 gis''8 cis''8 dis''8 e''8 r8 r4 ^ "To Coda" |
+	r2 cis''8 b'8 cis''8 b'8 ~ |
+	\tuplet 3/2 { b'4 e''4 b'4 } a'4 gis'8 e'8 ~ |
+	e'2 fis'2 |
+	r4. r8 r8 r4. |
+	}
+	\mark \markup { \box "B" } cis''4 a'4 \tuplet 3/2 { r4 cis''4 a'4 } |
+	b'4 r8 a'8 g'8 f'8 e'8 d'8 |
+	cis''4 a'4 \tuplet 3/2 { r4 cis''4 a'4 } |
+	b'4 r8 a'8 g'8 f'8 e'8 d'8 |
+	r2 r2 |
+	r2 r2 |
+	r2 r2 |
+	r2 r2 |
+	r2 r2 |
+	r2 r2 |
+	r2 r2 |
+	R1 |
+	R1 |
+	R1 |
+	R1 ^ "Play through A then to Coda" |
+	\textMark \markup { \musicglyph "scripts.coda" } R1 |
+	R1 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}

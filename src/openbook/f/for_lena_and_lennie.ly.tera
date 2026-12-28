@@ -1,0 +1,133 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "For Lena And Lennie"
+style = "Jazz"
+composer = "Quincy Jones"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b1186e01-bda8-5b20-a366-1598ded0012e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Quincy Jones - For Lena and Lenny.mxl.
+	- source revision: http://wikifonia.org/node/12176/revisions/16464/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 1, 2, 4, 6, 9, 10, 11, 13, 16, 17, 20, 21, 23, 25; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c2 cis4:dim cis4:dim |
+	d2:m7 g4:7 g4:7 |
+	c1:9 |
+	f2:maj7 bes4:7 bes4:7 | \myEndLine
+	e1:maj7 |
+	} \alternative {
+	{
+	s4. aes4:maj7 aes4:maj7 e16:m7 e16:m7 |
+	s2 a2:7 |
+	d2:m7 g2:9 | \myEndLineVoltaNotLast
+	}
+	{
+	s4. aes4:maj7 aes4:maj7 c16:9 c16:9 |
+	s2.. g16:m7 g16:m7 |
+	s4. c1*5/16:9 c1*5/16:9 | \myEndLineVoltaLast
+	}
+	}
+	f1 |
+	fis2..:dim c16 c16 |
+	s1 |
+	c1:9 | \myEndLine
+	f2.. fis16:dim fis16:dim |
+	s1*5/8 aes8.:9 aes8.:9 |
+	g1:7 |
+	g1:7 | \myEndLine
+	c2 cis4:dim cis4:dim |
+	d2:m7 g4:7 g4:7 |
+	c1:9 |
+	f4.:maj7 bes1*5/16:9 bes1*5/16:9 | \myEndLine
+	ees1:maj7 |
+	aes4.:maj7 d8.:m7 d8.:m7 g8:7.9- g8:7.9- |
+	c1 |
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+	r8 g'8 gis'8. e'16 a'8 e''4. |
+	r8 a'8 ais'8. f'16 b'8 e''4. |
+	r8 g'8 c''8 g''8 f''8 e''8 d''8 c''8 |
+	a''8 c''8 cis''8 d''8 ~ d''2 |
+	r8 f''8 g''8 bes''8 g''8 g''4 f''8 |
+	} \alternative {
+	{
+	g''8 bes''8 g''8 g''8 ~ g''8 c''8 d''8 e''8 ~ |
+	e''1 ~ |
+	e''1 |
+	}
+	{
+	g''8 bes''8 g''8 g''8 ~ g''8 c''8 e''8 c''8 |
+	r4 r8 c''8 r4 r8 f''8 |
+	r4 r8 g''8 r8. d''16 d''8. d''16 |
+	}
+	}
+	d''8 c''8 ~ c''2 a'8 c''8 |
+	r8 ges''8 ~ ges''8. f''16 es''8 c''8 a'8 g'8 |
+	R1 |
+	\tuplet 3/2 { r4 d''4 d''4 } \tuplet 3/2 { d''4 d''4 d''4 } |
+	d''8 c''8 a'8 c''8 r4 r8 ges''8 ~ |
+	ges''4 f''8 es''8 c''8 bes'4. |
+	g'4 r4 r2 |
+	R1 |
+	r8 g'8 gis'8. e'16 a'8 e''4. |
+	r8 a'8 ais'8. f'16 b'8 e''4. |
+	r8 g'8 c''8 g''8 f''8 e''8 d''8 c''8 |
+	a''8 c''8 cis''8 d''8 ~ d''2 |
+	r8 f''8 g''8 bes''8 g''8 g''4 f''8 |
+	g''8 bes''8 g''8 g''8 ~ g''8 c''8 e''8 c''8 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}

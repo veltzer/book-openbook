@@ -1,0 +1,118 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Swingin' On Nothin'"
+style = "Jazz"
+composer = "Sy Oliver, Billy Moore Jr."
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6abceacd-134a-5812-8943-e8ca38ff0fa7"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Tommy Dorsey - Swingin' on Nothin'.mxl.
+	- source revision: http://wikifonia.org/node/12555/revisions/16941/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 3, 4, 5, 6, 17, 18, 19, 20, 21, 22, 23, 24; the archive places successive symbols at the same offset.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f2:m ees2 |
+	des2:7 c2:7 |
+	f4:m f4:m ees4 ees4 |
+	des4:7 des4:7 c4:7 c4:7 | \myEndLine
+	f4:m f4:m ees4 ees4 |
+	des4:7 des4:7 c4:7 c4:7 |
+	bes1 |
+	f1:m | \myEndLine
+	}
+	a1:7 |
+	s1 |
+	d1:7 |
+	s1 | \myEndLine
+	g1:7 |
+	s1 |
+	c1:7 |
+	s1 | \myEndLine
+	f4:m f4:m ees4 ees4 |
+	des4:7 des4:7 c4:7 c4:7 |
+	f1*1/6:m f1*1/6:m f1*1/6:m ees1*1/6 ees1*1/6 ees1*1/6 |
+	des1*1/6:7 des1*1/6:7 des1*1/6:7 c1*1/6:7 c1*1/6:7 c1*1/6:7 | \myEndLine
+	f1*1/6:m f1*1/6:m f1*1/6:m ees1*1/6 ees1*1/6 ees1*1/6 |
+	des1*1/6:7 des1*1/6:7 des1*1/6:7 c1*1/6:7 c1*1/6:7 c1*1/6:7 |
+	bes2 bes2 |
+	f2:m f2:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	\tuplet 3/2 { gis'4 f'4 g'4 } gis'2 |
+	\tuplet 3/2 { gis'4 f'4 g'4 } gis'4 g'4 |
+	\tuplet 3/2 { gis'4 f'4 g'4 } gis'2 |
+	\tuplet 3/2 { gis'4 f'4 g'4 } gis'4 g'4 |
+	\tuplet 3/2 { gis'4 f'4 g'4 } gis'2 |
+	\tuplet 3/2 { gis'4 f'4 g'4 } gis'4 g'4 |
+	gis'1 |
+	f'1 |
+	}
+	bes'4 b'4 c''4 f'4 |
+	bes'4 b'4 c''4 f'4 |
+	bes'4 b'4 c''4 f''4 |
+	\tuplet 3/2 { gis''4 g''4 f''4 } c''2 |
+	bes'4 b'4 c''4 f'4 |
+	bes'4 b'4 c''4 f'4 |
+	bes'4 b'4 c''4 f''4 |
+	\tuplet 3/2 { gis''4 g''4 fis''4 } f''2 |
+	\tuplet 3/2 { gis'4 f'4 g'4 } gis'2 |
+	\tuplet 3/2 { gis'4 f'4 g'4 } gis'4 g'4 |
+	\tuplet 3/2 { gis'4 f'4 g'4 } gis'2 |
+	\tuplet 3/2 { gis'4 f'4 g'4 } gis'4 g'4 |
+	\tuplet 3/2 { gis'4 f'4 g'4 } gis'2 |
+	\tuplet 3/2 { gis'4 f'4 g'4 } gis'4 g'4 |
+	gis'1 |
+	f'1 |
+	\endBar
+}
+{% endif %}

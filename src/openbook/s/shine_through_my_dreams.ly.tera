@@ -1,0 +1,98 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Shine Through My Dreams"
+style = "Jazz"
+composer = "Ivor Novello"
+poet = "Christopher Hassall"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6b5fbdc9-523e-5581-a42c-cdf8c50ec53e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Ivor Novello, Christopher Hassall - Shine Through My Dreams.mxl.
+	- source revision: http://wikifonia.org/node/8183/revisions/11340/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 12; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	aes1 |
+	c2.:m b4:dim |
+	bes2.:m7 ees4:7 |
+	aes4 ees2.:7 | \myEndLine
+	aes1 |
+	f1:7 |
+	ees2./bes bes4:7 |
+	ees1 | \myEndLine
+	bes2:m7.5- ees2:7 |
+	c2:m f2:m |
+	bes2:m7 c2:7 |
+	ees2:m6/ges f2:7 | \myEndLine
+	des1:m |
+	c1*5/8:m7 f4.:m7 |
+	bes2:m7.5- ees2:7 |
+	aes1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key as \major
+
+	c''2 bes'8 as'8 f'8 c'8 |
+	es'8 es'8 es'2 \tuplet 3/2 { as'8 as'8 as'8 } |
+	es'8 es'8 es'2 \tuplet 3/2 { bes'8 g'8 f'8 } |
+	es'8 es'8 es'2. |
+	c''2 bes'8 as'8 f'8 c'8 |
+	es'8 es'8 es'2 \tuplet 3/2 { g'8 es'8 g'8 } |
+	bes'8 bes'8 bes'2 \tuplet 3/2 { c''8 as'8 f'8 } |
+	bes'1 |
+	des''2 c''8 bes'8 as'8 g'8 |
+	es''4. c''8 as'4 bes'8 c''8 |
+	des''4. bes'8 g'4 as'8 bes'8 |
+	c''1 |
+	c''2 bes'8 as'8 e'8 des'8 |
+	g'8 g'8 g'4. f'8 g'8 as'8 |
+	des''8 des''8 c''8 des''8 bes'4. as'8 |
+	as'1 |
+	\endBar
+}
+{% endif %}

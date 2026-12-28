@@ -1,0 +1,135 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Real Men"
+style = "Rock"
+composer = "Joe Jackson"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "08f549ff-331c-5951-b477-eeee58934502"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Joe Jackson - REAL MEN.mxl.
+	- source revision: http://wikifonia.org/node/14022/revisions/18804/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 4, 12, 16, 21, 23, 24, 25, 27, 28, 30, 31: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	e1:m |
+	d2 g2 |
+	d2/fis e2:m7 |
+	d2 d4/c c4 | \myEndLine
+	e1:m |
+	d2 g2 |
+	d2/fis e2:m9 |
+	d2 d2/c | \myEndLine
+	e1:m |
+	d2 g2 |
+	d2/fis e2:m7 |
+	d2 d4/c c4 | \myEndLine
+	e1:m |
+	d2 g2 |
+	d2/fis e2:m9 |
+	d2 d4/c c4 | \myEndLine
+	c1*5/8 d4. |
+	c4. d2 c8 |
+	s8 d4 c4 d4. |
+	g2 a2 | \myEndLine
+	b1 |
+	fis1/b |
+	b1 |
+	e2/a a2:9 | \myEndLine
+	a1 |
+	fis1/b |
+	b1 |
+	e2/a a2:9 | \myEndLine
+	a1 |
+	g1 |
+	b1:m |
+	s8 c4 d1*5/8 | \myEndLine
+	c8 d4 c4 d4. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	b'8 e'8 e'4 e'4 r4 |
+	a'8 g'8 a'8 b'8 b'4 b'8 b'8 |
+	b'8 a'8 a'8 a'8 a'8 g'8 g'8 g'8 |
+	g'8 fis'8 fis'8 d'8 fis'4 e'4 |
+	b'8 e'8 e'4 e'4 r4 |
+	a'8 g'8 a'8 b'8 b'4 b'8 b'8 |
+	b'8 a'8 a'8 a'8 a'8 g'8 g'8 g'8 |
+	g'8 fis'8 fis'8 d'8 fis'4 e'8 e'8 |
+	b'8 e'8 e'4 e'4 g'4 |
+	a'8 g'8 a'8 b'8 b'4 b'8 b'8 |
+	b'8 a'8 a'8 a'8 a'8 g'8 g'8 g'8 |
+	g'8 fis'8 fis'8 d'8 fis'4 e'4 |
+	b'8 e'8 e'4 e'4 r8 b8 |
+	a'8 g'8 a'8 b'8 b'4 b'8 b'8 |
+	b'8 a'8 a'8 a'8 a'8 g'8 g'8 g'8 |
+	g'8 fis'8 fis'8 d'8 fis'4 e'4 |
+	r4 r8 e'8 e'8 fis'8 fis'4 |
+	r8 e'8 e'8 fis'8 fis'4 r8 e'8 |
+	e'8 fis'8 fis'8 e'8 e'8 fis'8 fis'8 g'8 |
+	g'2 a'2 |
+	b'2 r4 b'4 |
+	fis''1 |
+	r4 fis''4 fis'4 fis''4 |
+	e''4 dis''4 b'4 cis''4 ~ |
+	cis''2 r4 b'4 |
+	fis''1 |
+	r4 fis''4 fis'4 fis''4 |
+	e''4 dis''4 b'4 cis''4 ~ |
+	cis''2 r4 r4 |
+	cis''4 b'8 d''8 cis''4 b'4 |
+	fis'2 e'4 d'4 |
+	r8 e'8 e'8 fis'8 fis'4. e'8 |
+	e'8 fis'8 fis'8 e'8 e'8 fis'8 fis'4 |
+	}
+	\endBar
+}
+{% endif %}

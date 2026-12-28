@@ -1,0 +1,146 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Jack The Ripper"
+style = "Rock"
+composer = "Boz Boorer"
+poet = "Morrissey"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1195939f-b029-501a-99a2-f079783377d9"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Morrissey, Boz Boorer - Jack the Ripper.mxl.
+	- source revision: http://wikifonia.org/node/16431/revisions/21856/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 7, 11: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	fis1:m |
+	d2 b2:m |
+	fis1:m |
+	d2 b2:m | \myEndLine
+	fis1:m |
+	d2 b2:m |
+	fis1:m |
+	d2 b2:m | \myEndLine
+	\repeat volta 2 {
+	a1 |
+	e1 |
+	d1 |
+	e1 | \myEndLine
+	a1 |
+	e1 |
+	d1 |
+	e1 | \myEndLine
+	fis1:m |
+	d2 b2:m |
+	fis1:m |
+	d2 b2:m | \myEndLine
+	fis1:m |
+	d2 b2:m |
+	fis1:m |
+	d2 b2:m | \myEndLine
+	fis1:m |
+	d2 b2:m |
+	fis1:m |
+	d2 b2:m | \myEndLine
+	fis1:m |
+	d2 b2:m |
+	fis1:m |
+	d2 b2:m | \myEndLine
+	}
+	\repeat volta 2 {
+	fis1:m |
+	d2 b2:m |
+	fis1:m |
+	d1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	r4 a'8 fis'8 a'4 a'8 fis'8 ~ |
+	fis'2 r4 r4 |
+	a'2 a'8 a'8 r8 fis'8 ~ |
+	fis'2 r4 gis'4 |
+	a'2 r8 gis'8 a'8 gis'8 |
+	fis'4 r4 r4 gis'4 |
+	a'4 a'8 fis'8 a'4 gis'8 a'8 |
+	a'4 a'8 fis'8 r2 |
+	\repeat volta 2 {
+	r2 a'4 b'4 |
+	b'2 gis'2 |
+	a'8 fis'8 ~ fis'8 r8 b'8 cis''8 ~ cis''4 |
+	gis'4 e'4 r2 |
+	r4 r8 a'8 a'4 b'8 b'8 ~ |
+	b'2 b'8 b'8 b'8 b'8 ~ |
+	b'8 a'4 r8 cis''4 a'4 |
+	e'4 r4 r2 |
+	r4 fis'4 fis'4 gis'8 a'8 |
+	fis'4 r4 r4 gis'4 |
+	a'4 a'8 fis'8 a'8 b'8 r8 a'8 |
+	fis'8 r8 r4 r2 |
+	r8 gis'8 r8 a'8 r8 a'8 a'8 a'8 |
+	fis'4 r4 r4 fis'8 gis'8 |
+	a'4 fis'4 a'8 b'8 a'8 fis'8 ~ |
+	fis'2 r4 r4 |
+	r4 a'8 fis'8 a'4 a'8 fis'8 ~ |
+	fis'2 r4 fis'8 gis'8 |
+	a'4 a'8 fis'8 a'4 fis'4 |
+	fis'4 r4 r4 d'4 |
+	cis'2 r4 d'4 |
+	d'4 r4 r8 a'8 a'16 a'16 fis'8 |
+	a'4 a'8 fis'8 a'8 a'8 a'4 |
+	a'4 r8 b'16 a'16 gis'4 fis'4 |
+	}
+	\repeat volta 2 {
+	a'4 a'4 a'16 b'16 a'16 gis'16 fis'4 |
+	a'4 a'4 a'16 b'16 a'16 gis'16 fis'4 |
+	a'4 a'4 a'16 b'16 a'16 gis'16 fis'4 ~ |
+	fis'1 |
+	}
+	\endBar
+}
+{% endif %}
