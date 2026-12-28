@@ -1,0 +1,139 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Pania Of The Reef"
+style = "Folk"
+composer = "Sam Freedman"
+poet = "Alby Bennett"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "56913e69-d8c5-5a43-b851-adba7952abc4"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Sam Freedman, Alby Bennett - Pania Of The Reef.mxl.
+	- source revision: http://wikifonia.org/node/6003/revisions/8344/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	g1 | \myEndLine
+	c1:7 |
+	f1 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	g1 |
+	s1 |
+	a2:m d2:7 | \myEndLine
+	g1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	}
+	c1 |
+	f2.:7 c4 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r4 e'8 f'8 e'4. d'8 |
+	\repeat volta 2 {
+	f'1 ~ |
+	f'8 f'8 g'8 f'4. e'8 r8 |
+	g'1 ~ |
+	g'4 c''8 c''8 c''4 b'8 a'8 |
+	b'2. a'8 b'8 |
+	a'2. g'8 r8 |
+	e'1 ~ |
+	e'4 e'8 f'8 e'4. d'8 |
+	f'1 ~ |
+	f'4 f'8 g'8 f'4. e'8 |
+	g'1 ~ |
+	g'4 c''8 c''8 c''4 b'8 a'8 |
+	b'2. a'8 b'8 |
+	a'2. g'4 |
+	c''1 ~ |
+	c''2 r2 |
+	a'2 f'4 f'4 |
+	c''2. a'4 |
+	g'4 g'4 e'4 e'4 |
+	c''2. a'4 |
+	b'4 b'4 b'4. a'8 |
+	b'4 d''8 b'8 ~ b'4 r8 b'8 |
+	c''8 c''4. b'4 d'4 |
+	g'4 e'8 f'8 e'4. d'8 |
+	f'1 ~ |
+	f'4 f'8 g'8 f'4. e'8 |
+	g'1 ~ |
+	g'4 c''8 c''8 c''4 b'8 a'8 |
+	b'2. a'8 b'8 |
+	a'2 g'2 |
+	c''1 ~ |
+	c''8 e'8 f'8 e'4. d'8 r8 |
+	}
+	c''1 ~ |
+	c''2. r4 |
+	\endBar
+}
+{% endif %}

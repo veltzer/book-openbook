@@ -1,0 +1,97 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "What A Day For A Daydream"
+style = "Rock"
+composer = "John Sebastian"
+poet = "John Sebastian"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d96778b7-df92-50b2-8449-5bad35cecc40"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Lovin' Spoonful - What A Day For a Daydream.mxl.
+	- source revision: http://wikifonia.org/node/10768/revisions/14532/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	a1:7 |
+	d1:m7 |
+	g1:7 | \myEndLine
+	c1 |
+	a1:7 |
+	d1:m |
+	g1:7 | \myEndLine
+	f2 d2:7/fis |
+	c4. a1*5/8:7 |
+	f2 d2:7/fis |
+	c4. a1*5/8:7 | \myEndLine
+	f2 d2:7/fis |
+	c4. a1*5/8:7 |
+	g2 c2/g |
+	g1:7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r4 e'8 es'8 e'8 g'8 a'8 c''8 ~ |
+	c''4 a'2 r4 |
+	r4 c''8 a'8 c''4 c''8 a'8 |
+	c''8 b'8 a'8 e'8 ~ e'2 |
+	r4 e'8 es'8 e'8 g'8 a'8 c''8 ~ |
+	c''4 a'2 r4 |
+	r4 c''8 a'8 c''4 c''4 |
+	c''8 b'8 a'8 e'8 ~ e'2 |
+	r8 f'8 \tuplet 3/2 { a'8 c''8 d''8 } es''8 c''8 d''8 c''8 |
+	es''8 d''4 c''4 r8 r4 |
+	r8 f'8 \tuplet 3/2 { a'8 c''8 d''8 } es''8 c''8 d''8 c''8 |
+	es''8 d''4 c''4 r8 r4 |
+	r8 f'8 \tuplet 3/2 { a'8 c''8 d''8 } es''8 c''8 d''8 c''8 |
+	es''8 d''8 des''8 c''4 r8 r4 |
+	r8 g'8 b'8 c''8 des''8 d''4 b'8 |
+	d''8 b'8 d''8 e''8 f''4 r4 |
+	\endBar
+}
+{% endif %}

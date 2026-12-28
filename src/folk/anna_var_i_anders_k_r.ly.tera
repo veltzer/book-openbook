@@ -1,0 +1,113 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Anna Var I Anders Kær"
+style = "Folk"
+composer = "J. Saxtorph-Mikkelsen"
+poet = "Jeppe Aakjær"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "20d5dbd7-97ec-5896-95cd-b7f583f58931"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Saxtorph-Mikkelsen J. 1906, Aakjr, Jeppe 1906 - Anna var i Anders kr.mxl.
+	- source revision: http://wikifonia.org/node/22180/revisions/29258/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d2 |
+	s2 |
+	g2 |
+	e2:m | \myEndLine
+	a2:7 |
+	s2 |
+	d4 g4 |
+	d2 | \myEndLine
+	d2 |
+	s2 |
+	g4 a4 |
+	b2:m | \myEndLine
+	e2:m |
+	s4 a4 |
+	d4 g4 |
+	d2 | \myEndLine
+	d2 |
+	s2 |
+	a2:7 |
+	d2 | \myEndLine
+	e4:m a4:7 |
+	d4 b4:m |
+	a2:7 |
+	d2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key d \major
+
+	d'8. d'16 a8. a16 |
+	d'8. d'16 fis'8. fis'16 |
+	e'8. e'16 b8. b16 |
+	b4 r4 |
+	cis'8. cis'16 cis'8. d'16 |
+	e'8. e'16 fis'8. e'16 |
+	d'8. d'16 d'8. d'16 |
+	d'4 r4 |
+	fis'8. fis'16 fis'8. g'16 |
+	a'8. a'16 d'8. d'16 |
+	b'8. b'16 a'8. g'16 |
+	fis'4 r4 |
+	e'8. e'16 e'8. fis'16 |
+	g'8. g'16 e'8. cis'16 |
+	d'8. d'16 d'8. d'16 |
+	d'4 r4 |
+	d'4 ~ d'16 cis'16 d'16 e'16 |
+	fis'2 |
+	g'8. fis'16 e'8. fis'16 |
+	d'2 |
+	g'8. g'16 e'8. e'16 |
+	a'8. a'16 d''8. d''16 |
+	fis'8. fis'16 e'8. e'16 |
+	d'4 r4 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,199 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Bermuda"
+style = "Pop"
+composer = "Cynthia Strother"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f2b9229c-3ff8-57ba-83cc-4a0a435bb179"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/The Bell Sisters - Bermuda.mxl.
+	- source revision: http://wikifonia.org/node/18872/revisions/24966/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 55: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	f2 ges2 |
+	aes2 ges2 |
+	f2 ges2 | \myEndLine
+	aes2 ges2 |
+	f2 ges2 |
+	aes2 ges2 |
+	f2 ges2 | \myEndLine
+	aes2 ges2 |
+	f1 |
+	\repeat volta 2 {
+	s1 |
+	ges1 | \myEndLine
+	f1 |
+	ges1 |
+	s2 f2 |
+	ges1 | \myEndLine
+	f1 |
+	s1 |
+	s1 |
+	ges1 | \myEndLine
+	f1 |
+	ges1 |
+	f1 |
+	ges1 | \myEndLine
+	f1 |
+	s1 |
+	ges1 |
+	aes2:7 ges2 | \myEndLine
+	s2 f2 |
+	s1 |
+	ges1 |
+	aes2:7 ges2 | \myEndLine
+	f1 |
+	s1 |
+	ges1 |
+	aes2:7 ges2 | \myEndLine
+	s2 f2 |
+	s2 ges2 |
+	f1 |
+	ges1 | \myEndLine
+	f1 |
+	s1 |
+	s1 |
+	ges1 | \myEndLine
+	f1 |
+	ges1 |
+	s2 f2 |
+	ges1 | \myEndLine
+	f1 |
+	ges1 |
+	f1 |
+	s1 | \myEndLine
+	ges1 |
+	s1 |
+	} \alternative {
+	{
+	f1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	ges1 |
+	aes2 ges2 |
+	f1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key f \major
+
+	r4 f'4 a'4 c''4 |
+	f'4 f'2. ~ |
+	f'4 es'8 f'8 es'4 c'4 |
+	c'1 |
+	r4 f'4 es'4 f'4 |
+	c'4 c'2. |
+	c'2 \tuplet 3/2 { bes4 c'4 bes4 } |
+	a4 c'2. ~ |
+	c'1 |
+	r2 f'4 a'4 |
+	\repeat volta 2 {
+	c''2 c''2 ~ |
+	c''8 bes'4 bes'8 bes'4 c''4 |
+	a'1 ~ |
+	a'2 bes'4 c''4 |
+	bes'2 a'2 |
+	r4 ges'4 \tuplet 3/2 { ges'4 ges'4 as'4 } |
+	f'1 ~ |
+	f'4 r4 f'4 a'4 |
+	c''2 c''2 ~ |
+	c''2 \tuplet 3/2 { bes'4 bes'4 c''4 } |
+	a'1 ~ |
+	a'4 bes'4 \tuplet 3/2 { bes'4 bes'4 c''4 } |
+	a'4 a'2. |
+	r4 ges'4 ges'4 as'4 |
+	f'1 ~ |
+	f'4 r4 \tuplet 3/2 { f'4 a'4 c''4 } |
+	bes'1 ~ |
+	bes'2 bes'4 ges'4 |
+	bes'2 a'2 ~ |
+	a'4 r4 \tuplet 3/2 { f'4 a'4 c''4 } |
+	bes'1 ~ |
+	bes'2 bes'8 bes'8 a'8 ges'8 |
+	f'1 ~ |
+	f'4 r4 \tuplet 3/2 { f'4 a'4 c''4 } |
+	bes'1 ~ |
+	bes'2 des''8 des''8 des''8 es''8 |
+	des''2 c''2 |
+	r2 \tuplet 3/2 { bes'4 bes'4 c''4 } |
+	a'1 ~ |
+	a'2 \tuplet 3/2 { ges'4 ges'4 as'4 } |
+	f'1 ~ |
+	f'4 r4 f'8 f'8 f'8 a'8 |
+	c''2 c''2 ~ |
+	c''8 bes'4 bes'8 bes'4 c''4 |
+	a'1 ~ |
+	a'4. bes'8 bes'4 c''4 |
+	bes'2 a'2 ~ |
+	a'4. ges'8 ges'4 as'4 |
+	f'1 ~ |
+	f'4 r8 ges'4 ges'8 as'4 |
+	f'1 ~ |
+	f'2 r4 f'4 |
+	ges'4. ges'8 ges'4 ges'4 ~ |
+	ges'4. ges'8 bes'4 des''4 |
+	} \alternative {
+	{
+	c''1 ~ |
+	c''8 r8 r4 f'4 a'4 |
+	}
+	{
+	c''1 ~ |
+	}
+	}
+	c''1 ~ |
+	c''1 ~ |
+	c''2. r4 |
+	\endBar
+}
+{% endif %}

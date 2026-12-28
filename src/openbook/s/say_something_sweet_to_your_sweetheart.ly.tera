@@ -1,0 +1,128 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Say Something Sweet To Your Sweetheart"
+style = "Jazz"
+composer = "Roy C. Bennett, Sid Tepper"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "4b760b99-fb07-5c21-b26a-ca3563f57436"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Roy C Bennet & Sid Tepper - Say Something Sweet To Your Sweetheart.mxl.
+	- source revision: http://wikifonia.org/node/18885/revisions/24982/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	s1 |
+	a1:7 |
+	s1 | \myEndLine
+	d1:7 |
+	s1 |
+	g1 |
+	d1:7 | \myEndLine
+	g1 |
+	g1:dim |
+	a1:m7 |
+	d1:7 | \myEndLine
+	a1:7 |
+	s1 |
+	d1:7 |
+	s1 | \myEndLine
+	g1 |
+	s1 |
+	a1:7 |
+	s1 | \myEndLine
+	d1:7 |
+	a1:m7 |
+	b1:7 |
+	s1 | \myEndLine
+	a1:m |
+	g1:dim |
+	g1 |
+	e1:7 | \myEndLine
+	a1:7 |
+	d1:7 |
+	g1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	b'2 a'4 g'4 |
+	d'2 e'4 d'4 |
+	cis'2 a'2 ~ |
+	a'1 |
+	c''2 b'4 a'4 |
+	e'2 fis'2 |
+	d'1 ~ |
+	d'1 |
+	a'2 g'4 fis'4 |
+	a'4 g'4 fis'4 e'4 |
+	g'4 g'4 g'4 e'4 |
+	fis'1 |
+	b'2 a'4 gis'4 |
+	b'4 a'4 g'4 e'4 |
+	fis'4 g'4 a'4 fis'4 |
+	e'2. d'4 |
+	b'2 a'4 g'4 |
+	d'2 e'4 d'4 |
+	cis'2 a'2 ~ |
+	a'2. b'4 |
+	c''2 b'4 a'4 |
+	d''2 a'4 ais'4 |
+	b'1 ~ |
+	b'2. bes'4 |
+	a'2 gis'4 a'4 |
+	e''2 e''4 es''4 |
+	d''2 b'2 ~ |
+	b'4 b'4 c''4 b'4 |
+	a'4 e'2 g'4 |
+	a'2 b'2 |
+	g'1 ~ |
+	g'2 r2 |
+	\endBar
+}
+{% endif %}

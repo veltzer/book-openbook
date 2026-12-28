@@ -1,0 +1,130 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Stars Will Remember"
+style = "Jazz"
+composer = "Don Pelosi, Leo Towers"
+poet = "Don Pelosi, Leo Towers"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "314ae6f8-817c-5600-a1b5-2ce37e8cedd7"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Don Pelosi, Leo Towers - The Stars Will Remember.mxl.
+	- source revision: http://wikifonia.org/node/10296/revisions/14000/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 8, 9; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. g4:7 |
+	c1 |
+	a1:m |
+	d1:m7 | \myEndLine
+	g1:7 |
+	c1/e |
+	d2:m7 g2:7 |
+	c2 cis2:dim | \myEndLine
+	d2:m7 g2:7 |
+	c1 |
+	a1:m |
+	d1:m7 | \myEndLine
+	g1:7 |
+	c1/e |
+	d2:m7 g2:7 |
+	c1 | \myEndLine
+	s1 |
+	d1:m7 |
+	g1:7 |
+	c1 | \myEndLine
+	s1 |
+	a1:m7 |
+	d1:7 |
+	d1:m/g | \myEndLine
+	g1:7 |
+	c1 |
+	a1:m |
+	d1:m7 | \myEndLine
+	g1:7 |
+	c1/e |
+	d2:m7 g2:7 |
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r4 r4 r4 g'4 |
+	g'2 e'4 g'4 |
+	a'4 e'2 e'4 |
+	a'4 a'4 f'4 a'4 |
+	b'2. g'4 |
+	d''2 c''4 e'4 |
+	e'4 d'4 a'4 b4 |
+	g'1 ~ |
+	g'2. g'4 |
+	g'2 e'4 g'4 |
+	a'4 e'2 e'4 |
+	a'4 a'4 f'4 a'4 |
+	b'2. g'4 |
+	d''2 c''4 e'4 |
+	e'4 d'4 a'4 b4 |
+	c'1 ~ |
+	c'4 c'4 d'4 e'4 |
+	f'4. g'8 f'2 ~ |
+	f'4 d'4 e'4 f'4 |
+	g'4. a'8 g'2 ~ |
+	g'4 e'4 fis'4 g'4 |
+	a'4. a'8 a'4 a'4 |
+	a'4 a'4 b'4 c''4 |
+	d''2. a'4 |
+	b'2. g'4 |
+	g'2 e'4 g'4 |
+	a'4 e'2 e'4 |
+	a'4 a'4 f'4 a'4 |
+	b'2. g'4 |
+	d''2 c''4 e'4 |
+	e'4 d'4 a'4 b'4 |
+	c''1 |
+	\endBar
+}
+{% endif %}

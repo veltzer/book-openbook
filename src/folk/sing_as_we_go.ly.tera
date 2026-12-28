@@ -1,0 +1,137 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Sing As We Go"
+style = "Folk"
+composer = "Harry Parr-Davies"
+poet = "Gracie Fields"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d6d0546f-4410-5b87-8d24-d96886f8ef9d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/unknown - Sing as we go.mxl.
+	- source revision: http://wikifonia.org/node/8650/revisions/11946/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	a2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	d2. | \myEndLine
+	e2. |
+	s2. |
+	s2. |
+	a2. | \myEndLine
+	s2. |
+	e2. |
+	b2.:7 |
+	e2. | \myEndLine
+	e2.:7 |
+	a2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	a2. |
+	a2. |
+	d2. | \myEndLine
+	c2. |
+	f2.:m |
+	e2. |
+	a2. | \myEndLine
+	s2. |
+	f2.:m |
+	s2. |
+	s2. | \myEndLine
+	e2.:7 |
+	a2. |
+	s2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 120
+	\time 6/8
+	\key a \major
+
+	r4 r8 e'8 fis'8 gis'8 |
+	a'4. ~ a'4 fis'8 |
+	gis'4 e'8 fis'4 cis'8 |
+	e'2. ~ |
+	e'2. |
+	a8 b8 cis'8 e'4 cis'8 |
+	b4 a8 gis4 a8 |
+	fis'2. |
+	e'2. |
+	d'4. e'4. |
+	fis'4. gis'4 r8 |
+	a'4. e'4. ~ |
+	e'4 e'8 e'8 fis'8 as'8 |
+	a'4. b4. ~ |
+	b4 e'8 fis'8 gis'8 a'8 |
+	b'2. ~ |
+	b'4. e'8 fis'8 gis'8 |
+	a'4. ~ a'4 fis'8 |
+	gis'4 e'8 fis'4 cis'8 |
+	e'2. ~ |
+	e'2. |
+	a8 b8 cis'8 e'4 cis'8 |
+	b4 a8 gis4 a8 |
+	fis'2. |
+	gis'4. cis'4. |
+	a'4. gis'4 a'8 |
+	b'4. a'4 b'8 |
+	cis''4. a'4. |
+	gis'4. fis'4. |
+	a'2. ~ |
+	a'2. ~ |
+	a'4. fis'4 a'8 |
+	cis''4. cis''4. |
+	a'2. ~ |
+	a'2. ~ |
+	a'4. r8 r4 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,151 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Senza Mamma"
+style = "Folk"
+composer = "Francesco Pennino"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "cefe249b-c625-51f3-9490-ebf8ff484ea0"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Francesco Pennino - Senza Mamma (Without A Mother).mxl.
+	- source revision: http://wikifonia.org/node/10512/revisions/14220/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 18.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 |
+	f2:m |
+	g2:7 |
+	c2:m | \myEndLine
+	f2:m |
+	c2:m |
+	d4:m g4:7 |
+	c2:m | \myEndLine
+	s2 |
+	f2:m |
+	g2:7 |
+	c2:m | \myEndLine
+	f2:m |
+	c2:m |
+	d4:m g4:7 |
+	c2:m | \myEndLine
+	s2 |
+	s2 |
+	c2 |
+	s2 | \myEndLine
+	d2:m |
+	s2 |
+	g2:7 |
+	s2 | \myEndLine
+	c2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	d2:m |
+	s2 |
+	g2:7 |
+	s2 | \myEndLine
+	c2 |
+	s4 g4:7 |
+	c2 |
+	s2 | \myEndLine
+	e8:m a8 d4:m |
+	s2 |
+	g2:9 |
+	g2:7 | \myEndLine
+	g8 c8:m g8:7 c8:m |
+	s2 |
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key es \major
+
+	r8 c''8 c''8 c''8 |
+	\tuplet 3/2 { b'16 c''16 b'16 } as'8 ~ as'8 as'8 |
+	b'8 b'8 c''8 b'8 |
+	\tuplet 3/2 { as'16 a'16 as'16 } g'8 ~ g'4 ~ |
+	g'8 as'8 as'8 as'8 |
+	\tuplet 3/2 { f'16 g'16 f'16 } es'8 ~ es'8 es'8 |
+	f'8 f'8 f'8. es'16 |
+	\tuplet 3/2 { d'16 es'16 d'16 } c'8 ~ c'4 ~ |
+	c'8 c''8 c''8 c''8 |
+	\tuplet 3/2 { b'16 c''16 b'16 } as'8 ~ as'8 as'8 |
+	b'8 b'8 c''8 b'8 |
+	\tuplet 3/2 { as'16 a'16 as'16 } g'8 ~ g'4 |
+	g'8 as'8 as'8 as'8 |
+	\tuplet 3/2 { f'16 g'16 f'16 } es'8 ~ es'8 es'8 |
+	f'8 f'8 f'8. es'16 |
+	e'32 f'32 e'32 d'32 c'8 ~ c'4 ~ |
+	c'4. r8 |
+	\key c \major r4. g'8 |
+	a'8 b'8 c''8 d''8 |
+	c''8 a'8 b'8 c''8 |
+	\tuplet 3/2 { g'16 a'16 g'16 } f'8 ~ f'4 ~ |
+	f'4. f'8 |
+	g'8 a'8 b'8 c''8 |
+	b'8 a'8 b'8 c''8 |
+	\tuplet 3/2 { a'16 b'16 a'16 } g'8 ~ g'4 ~ |
+	g'4 r8 g'8 |
+	a'8 b'8 c''8 d''8 |
+	c''8 a'8 b'8 c''8 |
+	\tuplet 3/2 { g'16 a'16 g'16 } f'8 ~ f'4 ~ |
+	f'4. f'8 |
+	g'8 a'8 b'8 c''8 |
+	b'8 a'8 g'8. f'16 |
+	\tuplet 3/2 { d'16 e'16 d'16 } c'8 ~ c'4 ~ |
+	c'8 r8 d''8 \fermata e''8 \fermata |
+	\tuplet 3/2 { d''16 e''16 d''16 } c''8 ~ c''4 ~ |
+	c''16 b'16 c''16 d''16 c''16 b'16 a'16 c''16 |
+	b'8 a'8 \tuplet 3/2 { g'16 a'16 g'16 } f'8 ~ |
+	f'4 c''8 d''8 |
+	\tuplet 3/2 { b'16 c''16 b'16 } a'8 ~ a'4 ~ |
+	a'16 f'16 g'16 a'16 b'16 a'16 g'16 a'16 |
+	b'8 c''8 \tuplet 3/2 { d''16 es''16 d''16 } c''8 ~ |
+	c''2 ~ |
+	c''8 r8 r4 |
+	\endBar
+}
+{% endif %}

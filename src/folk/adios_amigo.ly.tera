@@ -1,0 +1,172 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Adios Amigo"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6920643a-d826-5d03-a41c-58deb6d96b6a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Unknown - Adios Amigo.mxl.
+	- source revision: http://wikifonia.org/node/7898/revisions/10915/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	e2.:7 |
+	a2. |
+	e2.:7 | \myEndLine
+	s2. |
+	s2. |
+	\repeat volta 2 {
+	a2. |
+	s2. | \myEndLine
+	s2. |
+	e2.:7 |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	a2. |
+	s2. |
+	a2.:7 | \myEndLine
+	d2. |
+	a2. |
+	e2.:7 |
+	a2. | \myEndLine
+	b2.:7 |
+	e2.:7 |
+	a2. |
+	s2. | \myEndLine
+	s2. |
+	e2.:7 |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	a2. |
+	s2. |
+	a2.:7 | \myEndLine
+	d2. |
+	a2. |
+	e2.:7 |
+	a2. | \myEndLine
+	e2.:7 |
+	a2. |
+	s2. |
+	e2.:7 | \myEndLine
+	a2. |
+	e2.:7 |
+	} \alternative {
+	{
+	a2. |
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	a2. | \myEndLineVoltaLast
+	}
+	}
+	s2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key a \major
+
+	\partial 4 e'8 e'8 |
+	gis'2 fis'8 cis'8 |
+	fis'8 e'8 ~ e'4. a8 |
+	cis'4 cis'2 |
+	b4 a2 ~ |
+	a2 ~ a8 e8 |
+	\repeat volta 2 {
+	a8 cis'8 ~ cis'4. e'8 |
+	fis'8 e'8 ~ e'4. a8 |
+	cis'8 cis'8 ~ cis'4. d'8 |
+	b2 ~ b8 a8 |
+	gis8 b8 ~ b4 d'4 |
+	gis'8 fis'8 ~ fis'4. e'8 |
+	d'8 cis'8 ~ cis'4 bis4 |
+	cis'2 ~ cis'8 b8 |
+	a4 cis'4. e'8 |
+	e'8 cis'8 ~ cis'4. a8 |
+	d'2 fis'8 a'8 |
+	e'2 ~ e'8 e'8 |
+	gis'2 fis'8 cis'8 |
+	fis'4 e'4. e'8 |
+	dis'4 e'4 fis'4 |
+	e'2 ~ e'8 e8 |
+	a8 cis'8 ~ cis'4. e'8 |
+	fis'8 e'8 ~ e'4. a8 |
+	cis'2 cis'8 d'8 |
+	b2 ~ b8 a8 |
+	gis4 b4. d'8 |
+	gis'4 fis'4. e'8 |
+	d'4 cis'4 bis4 |
+	cis'2 ~ cis'8 b8 |
+	a4 cis'4. e'8 |
+	e'4 cis'4. a8 |
+	d'2 fis'8 a'8 |
+	e'2 ~ e'8 e'8 |
+	gis'2 ~ gis'8 cis'8 |
+	fis'8 e'8 ~ e'4 a8 a8 |
+	cis'2 b4 |
+	a2. ~ |
+	a2 e'8 e'8 |
+	gis'2 fis'8 cis'8 |
+	fis'4 e'4. a8 |
+	cis'2 b4 |
+	} \alternative {
+	{
+	a2. ~ |
+	a2 ~ a8 e8 |
+	}
+	{
+	a4 cis'4 e'4 |
+	}
+	}
+	a'2. ~ |
+	a'4 r4 r4 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,103 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Montauk"
+style = "Jazz"
+composer = "Joseph Borrello"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3a84cd0c-fb0a-514a-a449-5fb153244a28"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Joseph Borrello - Montauk.mxl.
+	- source revision: http://wikifonia.org/node/12464/revisions/16819/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f1:maj7 |
+	f1:7 |
+	bes1:maj9 |
+	s8 bes2..:m7+ | \myEndLine
+	a1:m7 |
+	d1:7.9- |
+	g1:m9 |
+	c1:7sus4 | \myEndLine
+	}
+	bes1:maj9 |
+	a1:7.5+ |
+	d1:m7 |
+	g1:7 | \myEndLine
+	des1:7 |
+	c1:7 |
+	a2:m7 d2:7.11 |
+	g2:m9 c2:7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	r4 a'8 bes'8 a'8 f'4. |
+	a'8 bes'8 a'8 f'8 ~ f'2 |
+	r4 a'8 bes'8 a'8 f'4. |
+	a'8 bes'8 a'8 f'8 ~ f'2 |
+	r4 g'8 a'8 g'8 f'4. |
+	es'8 f'8 es'8 d'8 ~ d'2 |
+	r4 f'8 g'8 f'8 d'4. |
+	g'8 f'8 e'8 d'4 c'4. |
+	}
+	r4 f'8 g'8 f'8 d'4. |
+	f'8 g'8 f'8 des'8 ~ des'2 |
+	r4 f'8 g'8 f'8 d'4. |
+	f'8 g'8 f'8 d'8 ~ d'2 |
+	r4 f'8 g'8 f'8 des'4. |
+	e'8 f'8 e'8 c'8 ~ c'4 bes4 |
+	a2 g'8 f'8 ~ f'4 |
+	d'2 a'8 g'8 ~ g'4 ^ "D.C. al Fine" |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,90 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Indiansummer Tuesday"
+style = "Jazz"
+composer = "Damian Maria Rabe"
+poet = "Damian Maria Rabe"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "da5b5153-c6fc-52ab-8b52-f14b2474e828"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Damian Maria Rabe - Indiansummer Thuesday.mxl.
+	- source revision: http://wikifonia.org/node/8013/revisions/16445/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 3, 4, 5, 6, 7, 8, 9, 10, 11; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	a1:m |
+	c2 d4:m d4:m |
+	a2.:m g8:7 g8:7 | \myEndLine
+	c2 a4:m a4:m |
+	d2:m c4 c4 |
+	f2 c8 c8 e8:7 e8:7 |
+	a4:m g8:7 g8:7 c4 c4 | \myEndLine
+	f2 g4 g4 |
+	g2:7 c4 c4 |
+	a2:m g4:7 g4:7 |
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	c''4. g'8 c''4 d''8 e''8 |
+	c''4. c''8 e''4 f''4 |
+	g''4. g''8 f''4 g''8 f''8 |
+	e''4. c''8 c''4 b'4 |
+	c''2 c''2 |
+	f''4 g''8 f''8 e''2 |
+	f''4. e''8 e''4 d''4 |
+	c''4 b'4 c''2 |
+	f''2 g''2 |
+	g''4 d''4 e''2 |
+	e''2 d''4 c''8 b'8 |
+	c''2. r4 |
+	\endBar
+}
+{% endif %}

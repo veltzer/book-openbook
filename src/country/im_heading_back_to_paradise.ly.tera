@@ -1,0 +1,150 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I'm Heading Back To Paradise"
+style = "Country"
+composer = "Bill Kenny"
+poet = "Bill Kenny"
+piece = "Country"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d869df38-013d-5914-80b2-1adabf39305d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Bill Kenny  - I'm Heading Back To Paradise .mxl.
+	- source revision: http://wikifonia.org/node/19785/revisions/29462/view.
+	- taken from the archive for the country book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	\repeat volta 2 {
+	fis1:m7.5- |
+	b1:7 |
+	s2 b2:aug7 | \myEndLine
+	s1 |
+	fis1:m7.5- |
+	b1:7 |
+	s2 b2:aug7 | \myEndLine
+	s1 |
+	e1:7 |
+	s1 |
+	d1:7 | \myEndLine
+	g2 b2:7 |
+	fis1:m7.5- |
+	b1:7 |
+	s2 b2:aug7 | \myEndLine
+	s1 |
+	s1 |
+	fis2:m7.5- b2:7 |
+	s1 | \myEndLine
+	s1 |
+	fis1:m7.5- |
+	b1:7 |
+	s1 | \myEndLine
+	c4:7 b2.:7 |
+	fis1:m7.5- |
+	b1:7 |
+	s2 b2:aug7 | \myEndLine
+	e1:m |
+	e1:7 |
+	a1:m |
+	} \alternative {
+	{
+	fis2:m7.5- b2:7 | \myEndLine
+	e1:m | \myEndLineVoltaNotLast
+	}
+	{
+	fis2:m7.5- b4:7 b4:aug7 | \myEndLineVoltaLast
+	}
+	}
+	e1:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 2 r8 fis'8 g'8 a'8 |
+	\repeat volta 2 {
+	b'2 ~ b'8 a'8 g'8 fis'8 |
+	a'2 ~ a'8 b8 es'8 fis'8 |
+	a'2 ~ a'8 g'8 fis'8 e'8 |
+	g'2 ~ g'8 fis'8 g'8 a'8 |
+	b'2 ~ b'8 a'8 g'8 fis'8 |
+	a'2 ~ a'8 b8 es'8 fis'8 |
+	a'2 ~ a'8 g'8 fis'8 g'8 |
+	e'2 ~ e'8 e'8 gis'8 b'8 |
+	e''2 ~ e''8 d''8 c''8 b'8 |
+	c''2 ~ c''8 d'8 fis'8 a'8 |
+	d''2 ~ d''8 c''8 b'8 a'8 |
+	b'2 ~ b'8 fis'8 g'8 a'8 |
+	b'2 ~ b'8 a'8 g'8 fis'8 |
+	a'2 ~ a'8 b8 es'8 fis'8 |
+	a'2 ~ a'8 g'8 fis'8 g'8 |
+	e'2 r2 |
+	a'2. a'8 a'8 |
+	c''2. c''8 c''8 |
+	b'8 e'8 ~ e'2 r4 |
+	R1 |
+	fis'2. fis'8 fis'8 |
+	a'8 a'8 r4 r2 |
+	g'8 e'8 ~ e'2 r4 |
+	g'8 g'8 r4 r8 fis'8 g'8 a'8 |
+	b'2 ~ b'8 a'8 g'8 fis'8 |
+	a'2 ~ a'8 b8 es'8 fis'8 |
+	a'2 ~ a'8 g'8 fis'8 e'8 |
+	g'2 ~ g'8 e'8 gis'8 b'8 |
+	e''2 ~ e''8 d''8 c''8 b'8 |
+	c''2 ~ c''8 b8 es'8 fis'8 |
+	} \alternative {
+	{
+	b'2 ~ b'8 a'8 fis'8 g'8 |
+	e'2 ~ e'8 fis'8 g'8 a'8 |
+	}
+	{
+	b'4. a'8 fis'4 b'4 |
+	}
+	}
+	e''1 |
+	\endBar
+}
+{% endif %}

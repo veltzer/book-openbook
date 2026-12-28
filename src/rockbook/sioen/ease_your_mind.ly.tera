@@ -1,0 +1,203 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Ease Your Mind"
+style = "Rock"
+composer = "Frederik Sioen"
+poet = "Frederik Sioen"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e3846d5e-5898-5fe4-8f2b-3f546fae48b3"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Frederik Sioen - Ease Your Mind.mxl.
+	- source revision: http://wikifonia.org/node/733/revisions/971/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:m |
+	s1 |
+	f1:m |
+	s1 | \myEndLine
+	g1:m |
+	s1 |
+	f1:m |
+	s1 | \myEndLine
+	g1:m |
+	s1 |
+	f1:m |
+	s1 | \myEndLine
+	g1:m |
+	s1 |
+	f1:m |
+	s1 | \myEndLine
+	g1:m |
+	s1 |
+	f1:m |
+	s1 | \myEndLine
+	\repeat volta 2 {
+	g1:m |
+	s1 |
+	f1:m |
+	s1 | \myEndLine
+	}
+	c1:m |
+	s1 |
+	bes1:m |
+	s1 | \myEndLine
+	c1:m |
+	s1 |
+	bes1:m |
+	s1 | \myEndLine
+	g1:m |
+	s1 |
+	f1:m |
+	s1 | \myEndLine
+	g1:m |
+	s1 |
+	f1:m |
+	s1 | \myEndLine
+	\repeat volta 2 {
+	g1:m |
+	s1 |
+	f1:m |
+	s1 | \myEndLine
+	}
+	f1:m |
+	\repeat volta 2 {
+	g4:m aes4:maj7 g4:m aes4:maj7 |
+	g8:m aes4:maj7 g1*5/16:m aes1*5/16:maj7 |
+	f1:m | \myEndLine
+	s1 |
+	}
+	g4:m aes4:maj7 g4:m aes4:maj7 |
+	g8:m aes4:maj7 g1*5/16:m aes1*5/16:maj7 |
+	bes1 | \myEndLine
+	s1 |
+	c1:m |
+	s1 |
+	bes1:m | \myEndLine
+	s1 |
+	c1:m |
+	s1 |
+	bes1:m | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	r8. d'16 a'16 a'8 a'16 ~ a'8 bes'16 g'16 ~ g'4 |
+	r8. d'16 a'16 a'8 a'16 ~ a'8 bes'16 bes'16 ~ bes'8 g'16 g'16 ~ |
+	g'4 r4 r2 |
+	R1 |
+	r8. d'16 a'16 a'8 a'16 ~ a'8 bes'16 bes'16 ~ bes'4 |
+	r8. d'16 d''16 d''8 d''16 ~ d''8 d''16 d''16 ~ d''8 d''16 d''16 ~ |
+	d''4 r4 r2 |
+	R1 |
+	r4 d''16 d''16 d''16 d''16 ~ d''16 g'16 g'16 g'16 ~ g'8. g'16 |
+	a'16 a'16 a'16 a'16 ~ a'8 g'16 g'16 g'16 g'16 \tuplet 3/2 { g'16 g'16 bes'16 ~ } bes'16 bes'8. |
+	r2 r16 c'16 f'16 f'16 r4 |
+	R1 |
+	r8 d''16 d''16 d''16 d''8 d''16 d''16 d''16 g''16 d''16 d''8 d''16 d''16 |
+	f''16 g''16 g''16 g''16 ~ g''8 g''8 \tuplet 3/2 { d''8 d''8 g''8 } d''4 |
+	r2. r8. d''16 |
+	f''16 d''8 f''16 ~ f''16 g''8 d''16 ~ d''16 c''8. ~ c''4 |
+	\repeat volta 2 {
+	a''4. g''16 d''16 ~ d''2 |
+	g''4. g''16 d''16 ~ d''8. d''16 d''8 e''8 ~ |
+	e''4. d''16 bes'16 bes'2 |
+	es''8 es''8 es''8 d''16 a'16 ~ a'16 g'8. ~ g'4 |
+	}
+	d''8 d''8 d''8 d''16 es''16 c''8 c''8 c''8 c''8 |
+	d''8 d''8 d''8 d''16 es''16 c''8 c''8 c''8 c''8 |
+	c''8 c''8 c''8 c''16 des''16 bes'8 bes'8 bes'8 bes'8 |
+	c''8 c''8 c''8 c''16 des''16 bes'8 bes'8 bes'8 bes'8 |
+	d''8 d''8 d''8 d''16 es''16 c''8 c''8 c''8 c''8 |
+	d''8 d''8 d''8 d''16 es''16 c''8 c''8 c''8 c''8 |
+	c''8 c''8 c''8 c''16 des''16 bes'8 bes'8 bes'8 r8 |
+	c''8 c''8 c''8 c''16 des''16 bes'8 bes'8 bes'8 bes'8 |
+	r8 d''16 c''16 d''16 d''16 d''16 c''16 d''16 d''16 d''16 g''16 d''8 d''8 ~ |
+	d''16 d''16 d''16 c''16 d''16 d''16 d''16 c''16 d''16 f''16 d''16 c''16 d''8 d''16 c''16 |
+	r8 f''16 es''16 f''16 es''16 f''16 es''16 f''16 f''16 f''16 es''16 f''8 f''8 |
+	r16 c''16 f''16 es''16 f''16 es''16 f''16 es''16 f''16 as''16 f''16 es''16 f''16 es''16 f''8 |
+	r16 d''16 d''16 c''16 d''16 d''16 d''16 c''16 d''8 g''16 d''16 ~ d''16 d''8. |
+	r16 d''16 f''16 g''16 g''16 g''16 g''16 g''16 \tuplet 3/2 { g''8 g''8 g''8 } d''8 d''8 |
+	c''16 r16 f''16 es''16 f''8 f''16 es''16 f''16 as''16 f''16 es''16 f''16 es''16 f''8 |
+	r16 c''16 c''16 c''16 f''4 ~ f''16 c''8 c''16 ~ c''4 |
+	\repeat volta 2 {
+	a''4. g''16 d''16 ~ d''2 |
+	g''4. g''16 d''16 ~ d''8. d''16 d''8 e''8 ~ |
+	e''4. d''16 bes'16 ~ bes'2 |
+	es''8 es''8 es''8 d''8 a'16 g'8. ~ g'4 |
+	}
+	R1 |
+	\repeat volta 2 {
+	d''8 d''16 d''16 e''8 e''8 d''16 d''16 \tuplet 3/2 { d''16 d''16 d''16 } e''8 e''8 |
+	r8 e''8 e''8 d''16 d''16 d''16 d''16 d''16 e''16 ~ e''16 e''8. |
+	g''4. g''8 ~ g''8 d''16 c''16 ~ c''4 |
+	R1 |
+	}
+	d''8 d''16 d''16 es''8 es''8 d''16 d''16 \tuplet 3/2 { d''16 d''16 d''16 } es''8 es''8 |
+	r8 es''8 es''8 d''16 d''16 d''16 d''16 d''16 g''16 ~ g''16 g''8. |
+	f''2 r2 |
+	R1 |
+	d''8 d''8 d''8 d''16 es''16 c''8 c''8 c''8 c''8 |
+	d''8 d''8 d''8 d''16 es''16 c''8 c''8 c''8 c''8 |
+	c''8 c''8 c''8 c''16 des''16 bes'8 bes'8 bes'8 r8 |
+	c''8 c''8 c''8 c''16 des''16 bes'8 bes'8 bes'8 r8 |
+	d''8 d''8 d''8 d''16 es''16 c''8 c''8 c''8 c''8 |
+	d''8 d''8 d''8 d''16 es''16 c''8 c''8 c''8 c''8 |
+	c''8 c''8 c''8 c''16 des''16 bes'8 bes'8 bes'8 r8 |
+	c''8 c''8 c''8 c''16 des''16 bes'8 bes'8 bes'8 r8 |
+	c''8 c''8 c''8 c''16 des''16 bes'8 bes'8 bes'8 r8 |
+	c''8 c''8 c''8 c''16 des''16 bes'8 bes'8 r4 |
+	\endBar
+}
+{% endif %}

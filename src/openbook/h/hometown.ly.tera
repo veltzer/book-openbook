@@ -1,0 +1,168 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Hometown"
+style = "Jazz"
+composer = "Jimmy Kennedy, Michael Carr"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "ae35eec1-36be-540d-8f64-8ca569625fe7"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jimmy Kennedy & Michael Carr - Hometown.mxl.
+	- source revision: http://wikifonia.org/node/19792/revisions/26117/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes4 bes4:7/aes ees4/g ees4:m/ges |
+	bes8/f bes4:dim/e f1*5/8:7/ees |
+	bes1 |
+	f2:7 bes2 | \myEndLine
+	bes1 |
+	d2:7/a d2:7 |
+	ees1 |
+	bes1 | \myEndLine
+	s1 |
+	f1:7/c |
+	bes1 |
+	f1:7 | \myEndLine
+	bes1 |
+	d4.:7/a d1*5/8:7 |
+	ees1 |
+	bes1 | \myEndLine
+	f2:7 c4:7 b4:dim |
+	c2:7 ees2:dim |
+	c2:7 f4:7 c4:7 |
+	f1:7 | \myEndLine
+	\repeat volta 2 {
+	bes1 |
+	d1:aug7 |
+	g1:7 |
+	c1:7 | \myEndLine
+	c2:m7 f2:7 |
+	c2:m7 f2:7 |
+	bes2 g2:m |
+	} \alternative {
+	{
+	c2:m7 f2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c4:m7 f4:7 bes2 | \myEndLineVoltaLast
+	}
+	}
+	d1 |
+	d1:7 |
+	g1 |
+	g1:7 | \myEndLine
+	c1 |
+	c1:7 |
+	f2:7 c2:m7 |
+	f2:7 c4:m7 f4:7 | \myEndLine
+	bes1 |
+	d1:aug7 |
+	g1:7 |
+	c1:7 | \myEndLine
+	c2:m7 f2:7 |
+	c2:m7 f2:7 |
+	bes2 g2:m |
+	c4:m7 f4:7 bes2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key bes \major
+
+	bes'8. d''16 f'8. g'16 bes'8. d'16 es'8. e'16 |
+	f'8 f'4 f'8 ~ f'4 r8 cis''8 |
+	d''8. f''16 bes'8. cis''16 d''8. bes'16 g'8. d'16 |
+	f'8 g'4 bes'8 ~ bes'4 r4 |
+	d''8. cis''16 d''8. cis''16 d''4 f'4 |
+	d''4 cis''8 c''8 ~ c''2 |
+	c''8. bes'16 c''8. bes'16 c''8. bes'16 c''8. bes'16 |
+	g'8 f'4 f'8 ~ f'4 d'8. es'16 |
+	f'2 d''2 |
+	r8. f'16 f'8. e'16 es'4 c''4 |
+	bes'2 f'2 |
+	f'4 g'8. a'16 g'4 f'4 |
+	d''8. cis''16 d''8. cis''16 d''4 f'4 |
+	d''4 cis''8 c''8 ~ c''2 |
+	c''8. bes'16 c''8. bes'16 c''8. bes'16 c''8. bes'16 |
+	g'8 f'4 f'8 ~ f'4 r4 |
+	f'4 a'8. a'16 bes'4 b'4 |
+	c''2 a'4. bes'8 |
+	c''4 bes'4 a'4 g'4 |
+	f'2 r2 |
+	\repeat volta 2 {
+	bes'2 bes'2 |
+	r4 bes'8. bes'16 bes'8. a'16 d''8. bes'16 |
+	a'2 g'2 |
+	r4 a'8. a'16 a'8. g'16 c''8. a'16 |
+	g'2 f'2 ~ |
+	f'4 d''4 d''4 c''4 |
+	bes'8. d''16 f'8. g'16 bes'8. d'16 es'8. e'16 |
+	} \alternative {
+	{
+	f'8. g'16 a'8 g'8 ~ g'2 |
+	}
+	{
+	f'8. g'16 a'8. bes'16 ~ bes'4 c''8. cis''16 |
+	}
+	}
+	d''2 cis''4 d''4 |
+	c''2 ~ c''8. b'16 c''8. cis''16 |
+	d''4 d''4 cis''4 d''4 |
+	b'2. fis'8. g'16 |
+	c''2 b'4 c''4 |
+	bes'2 ~ bes'8. a'16 bes'8. b'16 |
+	c''8. d''16 c''8. g'16 bes'8. c''16 bes'8. f'16 |
+	a'8 a'4 g'8 ~ g'2 |
+	bes'2 bes'2 |
+	r4 bes'8. bes'16 bes'8. a'16 d''8. bes'16 |
+	a'2 g'2 |
+	r4 a'8. a'16 a'8. g'16 c''8. a'16 |
+	g'2 f'2 ~ |
+	f'4 d''4 d''4 c''4 |
+	bes'8. d''16 f'8. g'16 bes'8. d'16 es'8. e'16 |
+	f'8. g'16 a'8. bes'16 ~ bes'4 r4 |
+	\endBar
+}
+{% endif %}

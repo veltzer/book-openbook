@@ -1,0 +1,153 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Ring, Telephone, Ring"
+style = "Jazz"
+composer = "Buck Ram"
+poet = "Peter Tinturin"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "00583a6c-1e93-58b1-af3e-7530d1ec0a35"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Buck Ram , Peter Tinturin  - Ring, Telephone, Ring .mxl.
+	- source revision: http://wikifonia.org/node/19867/revisions/26216/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	aes2 ees2:aug |
+	aes1 |
+	aes2 ees2:m |
+	f1:7sus4 | \myEndLine
+	bes2:m des2:m6 |
+	aes2 f2:m |
+	bes2:m7 ees2:7 |
+	c4:aug f4:9 bes4:9 ees4:7 | \myEndLine
+	aes2 ees2:aug |
+	aes1 |
+	aes2 ees2:m |
+	f1:7sus4 | \myEndLine
+	bes2:m des2:m6 |
+	aes2 f2:m |
+	bes2:m7 ees2:7 |
+	aes1 | \myEndLine
+	ees1:m7 |
+	aes1:7 |
+	des2 aes2:aug |
+	des1 | \myEndLine
+	des1:m |
+	s1 |
+	bes1:m7 |
+	ees1:aug | \myEndLine
+	aes2 ees2:aug |
+	aes1 |
+	s2 ees2:m |
+	f1:7sus4 | \myEndLine
+	bes2:m des2:m6 |
+	aes2 f2:m |
+	bes4.:m7 ees1*5/8:7 |
+	c4:aug c4:7 f2:7sus4 | \myEndLine
+	bes2:m des2:m6 |
+	aes2 fes2:7 |
+	bes2:m ees2:7 |
+	} \alternative {
+	{
+	aes4:6 bes4:9 ees4:7 ees4:aug | \myEndLineVoltaNotLast
+	}
+	{
+	aes1:6 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key as \major
+
+	\repeat volta 2 {
+	es'2 \tuplet 3/2 { f'4 es'4 f'4 } |
+	c''1 |
+	c''2 \tuplet 3/2 { c''4 des''4 es''4 } |
+	c''1 |
+	r4 bes'4 \tuplet 3/2 { bes'4 c''4 des''4 } |
+	es''2 as'2 |
+	des''4. f'8 \tuplet 3/2 { g'4 as'4 bes'4 } |
+	c''1 |
+	es'2 \tuplet 3/2 { f'4 es'4 f'4 } |
+	c''1 |
+	c''2 \tuplet 3/2 { c''4 des''4 es''4 } |
+	c''1 |
+	r4 bes'4 \tuplet 3/2 { bes'4 c''4 des''4 } |
+	es''2 as'2 |
+	des''4. f'8 \tuplet 3/2 { g'4 as'4 bes'4 } |
+	as'1 |
+	bes'4. bes'8 \tuplet 3/2 { c''4 des''4 d''4 } |
+	es''4. es''8 f''8 f''4 f''8 |
+	as'2 \tuplet 3/2 { c''4 c''4 c''4 } |
+	as'1 |
+	as'2 \tuplet 3/2 { c''4 c''4 c''4 } |
+	as'2. a'4 |
+	\tuplet 3/2 { bes'4 bes'4 bes'4 } bes'4 es''4 |
+	\tuplet 3/2 { b'4 b'4 b'4 } b'2 |
+	es'2 \tuplet 3/2 { f'4 es'4 f'4 } |
+	c''1 |
+	c''2 \tuplet 3/2 { c''4 des''4 es''4 } |
+	c''1 |
+	r4 bes'4 \tuplet 3/2 { bes'4 c''4 des''4 } |
+	es''2 as'2 |
+	des''4. f'8 \tuplet 3/2 { g'4 as'4 bes'4 } |
+	c''1 |
+	r4 bes'4 \tuplet 3/2 { bes'4 c''4 des''4 } |
+	es''2 fes''2 |
+	f''2 \tuplet 3/2 { g'4 as'4 bes'4 } |
+	} \alternative {
+	{
+	as'2 r2 |
+	}
+	{
+	as'1 |
+	}
+	}
+	\endBar
+}
+{% endif %}

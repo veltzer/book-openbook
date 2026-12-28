@@ -1,0 +1,142 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "El Rancho Rock"
+style = "Rock"
+composer = "Silvano R. Ramos"
+poet = "Ben Raleigh"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "008ed24a-908f-54ca-b7ea-c5420eb9b19f"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Silvano R. Ramos, Ben Raleigh - EL RANCHO ROCK.mxl.
+	- source revision: http://wikifonia.org/node/16812/revisions/25400/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 28: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	f2. c4:7 |
+	s4 f2. |
+	bes4 f4 bes4 b4 | \myEndLine
+	c1:7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	f1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	f1 |
+	c2:7 f2 |
+	c1:7 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	f1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	c1:7 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	f1 | \myEndLine
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key f \major
+
+	r2 r4 c'4 |
+	\repeat volta 2 {
+	a'4 a'4 a'4 g'4 |
+	g'4 f'2 a'4 |
+	bes'4 a'4 bes'4 b'4 |
+	c''2 e'2 ~ |
+	e'2 r4 c'4 |
+	d'4 c'4 b4 c'4 |
+	bes'4 g'2 c'4 |
+	d'4 c'4 b4 c'4 |
+	a'4 f'2 c'4 |
+	d'4 c'4 a4 c'4 |
+	f'2 a'2 |
+	r4 c'4 f'4 a'4 |
+	c''1 |
+	bes'2 a'2 |
+	c''4 e'2. |
+	r4 c'4 e'4 g'4 |
+	c''1 |
+	bes'2 a'2 |
+	g'4 f'2. |
+	r4 c'4 f'4 a'4 |
+	c''1 |
+	bes'2 a'2 |
+	c''4 e'2. |
+	r4 c'4 e'4 g'4 |
+	c''1 |
+	bes'2 a'2 |
+	} \alternative {
+	{
+	g'4 f'2. |
+	r2 r4 c'4 |
+	}
+	{
+	g'4 f'2. ~ |
+	}
+	}
+	f'2. r4 |
+	\endBar
+}
+{% endif %}

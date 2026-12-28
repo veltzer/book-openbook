@@ -1,0 +1,150 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Move On (Sintel's Song)"
+style = "Pop"
+composer = "Jan Morgenstern"
+poet = "Esther Wouda"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3cceb1f5-3ce8-5012-b0e9-3e8aa48247cd"
+location = "Wikifonia"
+copyright = "Creative Commons BY-NC-SA"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jan Morgenstern, Esther Wouda - I Move On (Sintel's song).mxl.
+	- source revision: http://wikifonia.org/node/8331/revisions/11527/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 1, 2, 3, 4, 5, 6, 7, 26, 30; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2:m bes2/d |
+	f2:m g2:m |
+	c2:m bes2 |
+	f2:m aes2 | \myEndLine
+	ees2 g2:m |
+	f2 c2:m |
+	g2:m f2 |
+	ees1 | \myEndLine
+	c2:m bes2/d |
+	f2:m g2:m |
+	c2:m bes2 |
+	f2:m aes2 | \myEndLine
+	ees2 g2:m |
+	f2 c2:m |
+	g2:m f2 |
+	ees1 | \myEndLine
+	\repeat volta 2 {
+	c2:m d2:m7.5+ |
+	f2:m/c g2:m |
+	c2:m d2:m7.5+ |
+	f2:m/c aes4:sus2 aes4 | \myEndLine
+	ees2 g2:m |
+	des2/f aes2 |
+	ces1 |
+	bes2.:7sus4 bes4 | \myEndLine
+	c1*5/8:m aes8 g8:m aes8 |
+	ees4. bes4.:sus4 bes4 |
+	c2:m f2 |
+	aes2 g2:m | \myEndLine
+	c2:m g4:m aes4 |
+	} \alternative {
+	{
+	ees2 g2 |
+	c1:m |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	ees2 g2:7 | \myEndLineVoltaLast
+	}
+	}
+	aes2 f2:m9 |
+	c1:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 72
+	\time 4/4
+	\key es \major
+
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	r8 g'8 g'8 bes'8 f'8 d'4. |
+	c'4. bes8 d'2 |
+	r8 c'8 c'8 es'8 es'8 d'4. |
+	c'4. f'8 f'4 es'4 |
+	r8 g'8 g'8 bes'8 bes'2 |
+	a'8 g'8 f'8 c'8 es'4. r8 |
+	d'8 c'8 bes8 d'8 c'4 f'4 |
+	bes2. r4 |
+	\repeat volta 2 {
+	r8 g'8 g'8 bes'8 f'8 d'4. |
+	c'4. bes8 d'2 |
+	r8 c'8 c'8 es'8 es'8 d'4. |
+	c'4. f'8 f'4 es'4 |
+	r8 g'8 g'8 bes'8 bes'2 |
+	f'8 es'8 f'8 as'8 as'4. r8 |
+	as'8 ges'8 ges'8 f'8 as'4. bes'8 |
+	bes'2. r8 c''16 d''16 |
+	es''2 ~ es''8 c''8 bes'8 es'8 |
+	bes'2. r8 c''16 d''16 |
+	es''2 ~ es''8 c''8 f''8 c''8 |
+	c''4. bes'8 g'4. bes'8 |
+	es'4. r8 g'8 bes'8 es'8. f'16 |
+	} \alternative {
+	{
+	g'2. r4 |
+	R1 |
+	R1 |
+	}
+	{
+	g'2 ~ g'8 r8 b'4 |
+	}
+	}
+	c''2 g'8 bes'8 f'8 c'8 |
+	es'1 \fermata |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,192 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Wandering The King's Highway"
+style = "Folk"
+composer = "Leslie Coward"
+poet = "Leslie Coward"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "653ef4cb-96b6-5916-b1d0-7096c148b2ab"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Leslie Coward - Wandering The King's Highway.mxl.
+	- source revision: http://wikifonia.org/node/18005/revisions/23842/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 51: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2 f2:m |
+	c1 |
+	ees2 f2:m6 |
+	g4:7 f4:m/aes g4:aug g4:7 | \myEndLine
+	\repeat volta 2 {
+	c2 f2:m |
+	c2. g4:7 |
+	c2 f2:m |
+	c1 | \myEndLine
+	d2:m g2:7 |
+	c1 |
+	d2:m g2:7 |
+	c2 f4 g4:7 | \myEndLine
+	c2 f2:m |
+	c1 |
+	f2:m bes2:7 |
+	ees1 | \myEndLine
+	g2 e2:m |
+	g2 gis2:dim |
+	a2:m d2:7 |
+	g1:7 | \myEndLine
+	c2 a2:m |
+	d2:m g2:7 |
+	c2 a2:m |
+	d2:m g2:7 | \myEndLine
+	c2. c4:aug |
+	f2 d2:m |
+	c2 g2:7 |
+	c2 d4:m g4:7 | \myEndLine
+	c2 a2:m |
+	d2:m g2:7 |
+	c1 |
+	c1:7 | \myEndLine
+	f2 f2:m |
+	c2 a2:7 |
+	d2:m7 g2:7 |
+	c1 | \myEndLine
+	f2.:m7 bes4:7 |
+	ees1 |
+	f2:m7 bes2:7 |
+	ees1 | \myEndLine
+	g1:7 |
+	c2. ees4:7 |
+	g2 d2:7 |
+	d2:m7 g2:7 | \myEndLine
+	c2 a2:m |
+	d2:m7 g2:7 |
+	c1 |
+	c1:7 | \myEndLine
+	f2 f2:m |
+	c2 a2:m |
+	} \alternative {
+	{
+	d4:m cis4:dim d4:m g4:7 |
+	c1 | \myEndLineVoltaNotLast
+	}
+	{
+	d4:m cis4:dim d4:m7 g4:7 | \myEndLineVoltaLast
+	}
+	}
+	c1 |
+	c2 c4:dim g4:7 |
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	g''4 e''8. g''16 as''4 f''4 |
+	g''4 g''2. |
+	bes''4 g''8. e''16 f''4 d''4 |
+	g''4 f'4 es'4 d'4 |
+	\repeat volta 2 {
+	g'4 e'8 g'8 as'4 f'4 |
+	g'4 g'2. |
+	g'4 e'8 g'8 as'4 f'4 |
+	g'1 |
+	d'8. d'16 d'8. d'16 f'4 e'4 |
+	c'4 c'2. |
+	d'8 d'4 d'8 f'4 e'4 |
+	c'4 c''8. c''16 a'4 g'4 |
+	g'4 e'8 g'8 as'4 f'4 |
+	g'4 g'2 g'8 g'8 |
+	as'4 as'8 as'8 bes'8 as'4. |
+	g'4 bes4 c'4 cis'4 |
+	d'4 e'8 e'8 g'4 a'4 |
+	b'4 b'2. |
+	c''4 b'8. c''16 b'4 d'4 |
+	g'4 d'8. d'16 e'4 f'4 |
+	g'8 g'4 e'8 c'2 |
+	\tuplet 3/2 { f'8 f'8 f'8 } f'8. e'16 d'8. e'16 f'4 |
+	g'8 g'4 e'8 c'2 |
+	\tuplet 3/2 { f'8 f'8 f'8 } f'8. e'16 d'8. e'16 f'4 |
+	g'4 g'4 c''4 c''4 |
+	d''8 c''4. a'2 |
+	g'4 c''4 f'8. f'16 b'8. b'16 |
+	e'4 a'4 d'2 |
+	g'8 g'4 e'8 c'2 |
+	\tuplet 3/2 { f'8 f'8 f'8 } f'8. e'16 d'8. e'16 f'8. fis'16 |
+	g'4 g'4 c''4 b'4 |
+	bes'2. g'4 |
+	a'4 c''4 f'2 |
+	g'4 c''4 e'2 |
+	a'8. a'16 g'8. g'16 f'4 b4 |
+	c'4 g'4 a'4 g'4 |
+	as'2. f'4 |
+	g'4 d'4 c'4 bes4 |
+	as'8. as'16 as'8. as'16 as'4 f'4 |
+	g'4 bes4 c'4 cis'4 |
+	f'2. d'4 |
+	e'2. es'8. es'16 |
+	d'4 d'4 d'4 e'8. fis'16 |
+	a'8. a'16 a'8. as'16 g'2 |
+	g'8 g'4 e'8 c'2 |
+	\tuplet 3/2 { f'8 f'8 f'8 } f'8. e'16 d'8. e'16 f'8. fis'16 |
+	g'4 g'4 c''4 b'4 |
+	bes'4 e'4 f'4 g'4 |
+	a'4 c''4 f'2 |
+	g'4 c''4 e'2 |
+	} \alternative {
+	{
+	a'8. a'16 g'8. g'16 f'4 b4 |
+	c'2 ~ c'4 r4 |
+	}
+	{
+	a'8. a'16 g'8. g'16 f'4 b4 |
+	}
+	}
+	c'1 |
+	g'8. g'16 g'8. g'16 a'4 d''4 \fermata |
+	c''2 ~ c''8 r8 r4 |
+	\endBar
+}
+{% endif %}

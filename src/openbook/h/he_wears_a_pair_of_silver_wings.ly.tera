@@ -1,0 +1,145 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "He Wears A Pair Of Silver Wings"
+style = "Jazz"
+composer = "Michael Carr"
+poet = "Eric Maschwitz"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d13cc605-a184-5d18-9f4b-b8e23139a9a1"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Michael Carr, Eric Maschwitz - He Wears A Pair Of Silver Wings.mxl.
+	- source revision: http://wikifonia.org/node/19236/revisions/25413/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f2. f4:aug |
+	g2:m b4:m6 c4:7 |
+	f2 d2:m7 |
+	g2.:7 gis4:dim | \myEndLine
+	g2:m7 c2:7 |
+	f2 d2:7 |
+	g2:m g2:9 |
+	g2:m7 c2:7 | \myEndLine
+	f2. f4:aug |
+	g2:m bes4:m6 c4:7 |
+	f2 d2:m7 |
+	g2.:7 gis4:dim7 | \myEndLine
+	g2:m7 c2:7 |
+	f2 d2:7 |
+	g2:m g4:9 c4:7 |
+	f1 | \myEndLine
+	ees2:m aes2:7 |
+	des2. des4:dim7 |
+	ees2:m7 aes2:7 |
+	des1 | \myEndLine
+	g2:m c2:7 |
+	f1 |
+	d2:m7 g2:9 |
+	c1:7 | \myEndLine
+	f2. f4:aug |
+	g2:m bes4:m6 c4:7 |
+	f2 d2:m7 |
+	g2:7 gis2:dim7 | \myEndLine
+	g2:m7 c2:7 |
+	f2 d2:7 |
+	g2:m g4:9 c4:7.9- |
+	} \alternative {
+	{
+	f4:6 b4:m6 g4:m7 c4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f4:6 bes4:6/g f2 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	r8. c''16 bes'8. c''16 bes'8. a'16 e'8. f'16 |
+	a'8. g'16 \tuplet 3/2 { fis'8 g'8 bes'8 ~ } bes'4. a'8 |
+	g'8. f'16 e'8. f'16 a'8. a'16 \tuplet 3/2 { f'8 f'8 e'8 ~ } |
+	e'2. r8 d'8 |
+	f'8. f'16 d'8. f'16 a'8. g'16 \tuplet 3/2 { a'8 bes'8 c''8 ~ } |
+	c''8. c''16 a'8. c''16 e''4. d''8 |
+	c''8. bes'16 a'8. bes'16 d''4 a'4 |
+	g'1 |
+	r8. c''16 bes'8. c''16 bes'8. a'16 e'8. f'16 |
+	a'8. g'16 \tuplet 3/2 { fis'8 g'8 bes'8 ~ } bes'4. a'8 |
+	g'8. f'16 e'8. f'16 a'8. a'16 \tuplet 3/2 { f'8 f'8 e'8 ~ } |
+	e'2. r8 d'8 |
+	f'8. f'16 d'8. f'16 a'8. g'16 \tuplet 3/2 { a'8 bes'8 c''8 ~ } |
+	c''8. c''16 a'8. c''16 e''4. d''8 |
+	c''8. bes'16 a'8. bes'16 a'4 a'4 |
+	f'1 |
+	f'8. es'16 d'8. es'16 ges'8. f'16 e'8. f'16 |
+	as'4 as'2 a'8 bes'8 |
+	des''4 bes'4 c''4 as'4 |
+	f'1 |
+	\tuplet 3/2 { a'4 fis'4 g'4 } \tuplet 3/2 { bes'4 gis'4 a'4 } |
+	c''4 c''2. |
+	\tuplet 3/2 { c''4 c''4 c''4 } \tuplet 3/2 { e''4 e''4 e''4 } |
+	c''1 |
+	r8. c''16 bes'8. c''16 bes'8. a'16 e'8. f'16 |
+	a'8. g'16 \tuplet 3/2 { fis'8 g'8 bes'8 ~ } bes'4. a'8 |
+	g'8. f'16 e'8. f'16 a'8. a'16 \tuplet 3/2 { f'8 f'8 e'8 ~ } |
+	e'2. r8 d'8 |
+	f'8. f'16 d'8. f'16 a'8. g'16 \tuplet 3/2 { a'8 bes'8 c''8 ~ } |
+	c''8. c''16 a'8. c''16 e''4. d''8 |
+	c''8. bes'16 a'8. bes'16 d''4 e'4 |
+	} \alternative {
+	{
+	f'2. r4 |
+	}
+	{
+	f'2 ~ f'4 r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

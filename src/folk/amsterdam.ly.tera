@@ -1,0 +1,179 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Amsterdam"
+style = "Folk"
+composer = "Jacques Brel"
+poet = "Jacques Brel"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f1ef64d7-1b44-523d-8413-224e8ed89c3d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jacques Brel - Amsterdam.mxl.
+	- source revision: http://wikifonia.org/node/864/revisions/23452/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a1.:m |
+	\repeat volta 2 {
+	a1.:m |
+	e1.:m |
+	f1. | \myEndLine
+	e1.:7 |
+	a1.:m |
+	e1.:m |
+	f2. e2.:7 | \myEndLine
+	a1.:m |
+	c1. |
+	g1*5/4:7 e4:7 |
+	a1.:m | \myEndLine
+	e1.:7 |
+	f1. |
+	e1.:m |
+	d2.:m7 e2.:7 |
+	} \alternative {
+	{
+	a1.:m | \myEndLineVoltaNotLast
+	}
+	{
+	a1.:m | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	a1.:m |
+	e1.:m |
+	f1. |
+	e1.:7 | \myEndLine
+	a1.:m |
+	e1.:m |
+	f2. e2.:7 |
+	a1.:m | \myEndLine
+	c1. |
+	g1*5/4:7 e4:7 |
+	a1.:m |
+	e1.:7 | \myEndLine
+	f1. |
+	e1.:m |
+	d2.:m7 e2.:7 |
+	a1.:m | \myEndLine
+	}
+	a1.:m |
+	c1. |
+	g1*5/4:7 e4:7 |
+	a1.:m | \myEndLine
+	e1.:7 |
+	f1. |
+	e1.:m |
+	d2.:m7 e2.:7 | \myEndLine
+	a1.:m |
+	s1. |
+	e1.:m |
+	d2.:m e2.:7 | \myEndLine
+	a1.:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 6/4
+	\key c \major
+
+	r1 r4 e'8 e'8 |
+	\repeat volta 2 {
+	a'4 a'4 b'4 c''2 d''8 c''8 |
+	b'4 g'4 g'4 g'2 a'8 b'8 |
+	c''4 a'4 a'4 a'2 g'8 a'8 |
+	b'4 b'4 gis'4 e'2 e'8 e'8 |
+	a'4 a'4 b'4 c''2 d''8 c''8 |
+	b'4 g'4 g'4 g'2 a'8 b'8 |
+	c''4 a'4 a'4 gis'2 fis'8 gis'8 |
+	a'4 a'4 a'4 a'2 c''8 d''8 |
+	e''4 e''4 e''4 e''2 f''8 e''8 |
+	d''4 d''4 d''4 d''2 e''8 d''8 |
+	c''4 a'4 a'4 a'2 b'8 c''8 |
+	b'4 b'4 gis'4 e'2 e'8 e'8 |
+	a'4 a'4 a'4 a'2 c''8 a'8 |
+	b'4 g'4 g'4 g'2 a'8 b'8 |
+	c''4 a'4 a'4 gis'2 fis'8 gis'8 |
+	} \alternative {
+	{
+	a'4 a'4 a'4 a'2 e'8 e'8 |
+	}
+	{
+	a'4 a'4 a'4 a'2 c''8 c''8 |
+	}
+	}
+	\repeat volta 2 {
+	c''4 c''4 d''4 e''2 e''8 c''8 |
+	d''4 b'4 b'4 b'2 a'8 b'8 |
+	c''4 c''4 c''4 c''2 d''8 c''8 |
+	b'4 b'4 b'4 b'2 e''8 e''8 |
+	e''4 c''4 b'4 a'2 e''8 c''8 |
+	d''4 b'4 b'4 b'2 a'8 b'8 |
+	c''4 c''4 c''4 b'2 c''8 b'8 ^ "To Coda" |
+	a'4 a'4 a'4 a'2 e''8 e''8 |
+	e''4 e''4 e''4 e''2 e''8 c''8 |
+	d''4 d''4 d''4 d''2 c''8 d''8 |
+	e''4 e''4 e''4 e''2 e''8 e''8 |
+	e''4 e''4 e''4 e''2 b'8 b'8 |
+	c''4 c''4 c''4 c''2 d''8 c''8 |
+	b'4 b'4 b'4 b'2 a'8 b'8 |
+	c''4 c''4 c''4 b'2 c''8 b'8 |
+	a'4 a'4 a'4 a'2 c''8 c''8 |
+	}
+	\textMark \markup { \musicglyph "scripts.coda" } c''4 c''4 c''4 c''2 c''8 d''8 |
+	e''4 e''8 e''8 e''8 e''8 e''2 e''8 c''8 |
+	d''4 d''4 d''4 g''2 d''8 d''8 |
+	e''4 e''4 e''4 e''2 e''8 e''8 |
+	e''4 e''4 e''4 e''2 ~ e''8 e''8 |
+	e''4 e''8 e''8 e''8 e''8 e''2 e''8 e''8 |
+	e''4 e''4 e''4 e''2 e''8 e''8 |
+	e''4 e''4 e''4 e''2 e''8 e''8 |
+	e''4 e''4 e''4 e''2 e''8 e''8 |
+	e''4 e''4 e''4 e''2 d''8 c''8 |
+	b'4 b'4 b'4 b'2 c''8 b'8 |
+	a'4 a'4 a'4 gis'2 fis'8 gis'8 |
+	a'4 a'4 a'4 a'2. |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,129 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Somebody's Prayin'"
+style = "Gospel"
+composer = "John Elliott"
+poet = "John Elliott"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f182212f-5a50-579b-96ad-e79536b8a116"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Elliott - SOMEBODY'S PRAYIN'.mxl.
+	- source revision: http://wikifonia.org/node/16543/revisions/21992/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g2 c8 g4. |
+	c4 g4 c2 |
+	g2 c2 |
+	d1 | \myEndLine
+	g2 c8 g4. |
+	b2:7 e4:m c4:m/ees |
+	g2/b c2 |
+	g2/b c2 | \myEndLine
+	c1/d |
+	g1 |
+	s1 |
+	g2 c8 g4. | \myEndLine
+	c4 g4 c2 |
+	g2 c2 |
+	d1 |
+	g2 c8 g4. | \myEndLine
+	b2:7 e4:m c4:m/ees |
+	g2/b c2 |
+	g2/b c2 |
+	c1/d | \myEndLine
+	g1 |
+	s1 |
+	a2:m d2:7 |
+	g1 | \myEndLine
+	c2 g2 |
+	d1:7 |
+	e2:m c2 |
+	b2:7 e2:m | \myEndLine
+	c1 |
+	c1/d |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	r8 d'8 d'8 d'8 e'8 g'4 r8 |
+	c''4 b'4 a'8 g'8 r4 |
+	r8 d'8 d'8 d'8 e'8 g'8 ~ g'8 e'8 |
+	d'2 r2 |
+	b'8 d''8 d''8 b'8 e''8 d''8 d''8 a'16 b'16 |
+	c''8 b'8 c''8 b'8 b'8 b'8 g'4 |
+	r8 b'8 b'8 a'8 g'2 |
+	r8 b'8 d''8 b'8 g'2 |
+	r8 g'8 g'8 g'8 e'8 d'8 d'8 e'8 |
+	g'2 r2 |
+	r4 r4 r4 r4 |
+	r8 d'8 d'8 d'8 e'8 g'4 r8 |
+	c''4 b'4 a'8 g'8 r4 |
+	r8 d'8 d'8 d'8 e'8 g'8 g'8 e'8 |
+	d'2 r8 g'8 g'8 a'8 |
+	b'8 d''8 d''8 b'8 e''8 d''8 d''8 a'16 b'16 |
+	c''8 b'8 c''8 b'8 b'8 b'8 g'4 |
+	r8 b'8 b'8 a'8 g'2 |
+	r8 b'8 d''8 b'8 g'2 |
+	r8 g'8 g'8 g'8 e'8 d'8 d'8 e'8 |
+	g'2 r2 |
+	r4 r4 r4 d'8 e'8 |
+	a'8 a'8 a'8 b'8 c''8 b'8 ~ b'8 g'16 a'16 |
+	b'8 b'8 b'8 c''8 d''8 d''8 d''8 b'8 |
+	e''8 d''8 d''8 b'8 c''8 b'8 a'8 g'8 |
+	a'8 a'8 a'8 b'8 c''8 ~ c''8 b'8 b'8 |
+	a'8 g'8 ~ g'8 g'16 g'16 g'16 a'16 g'16 ~ g'16 g'8 a'8 |
+	b'4 a'8 a'8 g'4 d'8 d'8 |
+	e'8 g'8 g'8 e'8 e'8 d'8 g'8 g'8 |
+	a'8 a'8 a'8 g'8 a'2 |
+	}
+	\endBar
+}
+{% endif %}

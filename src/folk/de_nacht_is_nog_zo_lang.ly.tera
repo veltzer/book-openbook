@@ -1,0 +1,165 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "De Nacht Is Nog Zo Lang"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "fc75cb8f-e4f0-50ea-9b2e-9baad769ec5c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional - De Nacht is Nog Zo Lang.mxl.
+	- source revision: http://wikifonia.org/node/8054/revisions/11140/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measure 38: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	e2.:7 |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	a2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	a2. |
+	s2. |
+	s2. | \myEndLine
+	e2.:7 |
+	a2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	\repeat volta 2 {
+	e2.:7 |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	a2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	fis2.:7 | \myEndLine
+	s2. |
+	b2.:m |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	a2. |
+	s2. |
+	e2.:7 | \myEndLine
+	s2. |
+	a2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key a \major
+
+	\partial 4 \textMark \markup { \musicglyph "scripts.segno" } a'4 |
+	gis'2. |
+	fis'4 d'4 b4 |
+	gis'2. |
+	d'4 fis'4 e'4 |
+	cis'2. ~ |
+	cis'2. ~ |
+	cis'2. ~ |
+	cis'2 a4 |
+	cis'2. |
+	cis'4 cis'4 cis'4 |
+	e'2. |
+	d'4 b4 d'4 |
+	cis'2 a4 ~ |
+	a2. ~ |
+	a2. ~ |
+	a2 fis'4 |
+	\repeat volta 2 {
+	e'2. |
+	d'4 b4 gis4 |
+	e'2. |
+	d'4 fis'4. e'8 |
+	d'2 cis'4 ~ |
+	cis'2. ~ |
+	cis'2. |
+	e4 a4 b4 |
+	cis'2. |
+	cis'4 cis'4 b4 |
+	ais2. |
+	ais4 cis'4. ais8 |
+	d'2 b4 ~ |
+	b2. ~ |
+	b2. ~ |
+	b2 d'4 |
+	cis'2. |
+	b4 cis'4 d'4 |
+	b2. |
+	a4 b4 cis'4 |
+	a4 a'4 gis'4 |
+	fis'4 e'4 cis'4 |
+	a4. a8 cis'8 e'8 |
+	} \alternative {
+	{
+	a'4 r4 fis'4 |
+	}
+	{
+	\textMark \markup { \musicglyph "scripts.segno" } a'4 r4 a'4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

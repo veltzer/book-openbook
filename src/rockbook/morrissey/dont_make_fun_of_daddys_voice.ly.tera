@@ -1,0 +1,115 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Don't Make Fun Of Daddy's Voice"
+style = "Rock"
+composer = "Alain Whyte"
+poet = "Morrissey"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "0671781e-63d5-5c78-92c3-cdfa7085db36"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Whyte, Morrissey - DON'T MAKE FUN OF DADDY'S VOICE.mxl.
+	- source revision: http://wikifonia.org/node/14437/revisions/19349/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 9, 17.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 1, 6, 11, 15: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e1 |
+	gis1 |
+	a1 |
+	c2 fis2 | \myEndLine
+	e1 |
+	gis1 |
+	a1 |
+	c2 d2:7 | \myEndLine
+	d2 ais2 |
+	fis1 |
+	g2 e2 |
+	a2 c2 | \myEndLine
+	d2 ais2 |
+	fis1 |
+	g2 e2 |
+	a2 c2 | \myEndLine
+	e1 |
+	gis1 |
+	a1 |
+	c2 fis2 | \myEndLine
+	e1 |
+	gis1 |
+	a1 |
+	c2 d2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key e \major
+
+	r4 r4 gis'8 fis'8 gis'4 |
+	e'4 r4 r4 r4 |
+	r4 r4 r8 e'8 e'8 fis'8 |
+	g'4 g'4 g'4 fis'4 |
+	r4 r4 gis'8 fis'8 gis'4 ~ |
+	gis'4 r4 gis'8 fis'8 gis'4 |
+	e'4 r4 r4 r8 fis'8 |
+	g'8 g'8 g'4 fis'8 fis'8 fis'8 fis'8 |
+	\key d \major r4 r4 fis''4 d''4 |
+	cis''4 r8 cis''8 e''8 e''8 e''8 e''8 ~ |
+	e''8 d''8 b'4 r4 r8 b'8 |
+	cis''8 cis''8 cis''4 e''4 e''4 |
+	r4 r4 fis''4 d''4 |
+	cis''4 cis''8 e''8 ~ e''8 e''8 ~ e''8 e''8 ~ |
+	e''8 d''8 b'4 r4 r4 |
+	cis''8 cis''8 cis''4 e''8 e''8 e''8 e''8 |
+	\key e \major r4 r4 gis'8 fis'8 gis'4 |
+	e'4 r4 r4 r4 |
+	r4 r4 r4 r8 fis'8 |
+	g'4 g'4 g'8 fis'8 ~ fis'4 |
+	r4 r4 gis'8 a'8 b'4 |
+	e'2 r4 r4 |
+	r4 r4 r4 e'8 e'8 |
+	g'8 g'8 r8 g'8 g'8 fis'8 ~ fis'4 |
+	\endBar
+}
+{% endif %}

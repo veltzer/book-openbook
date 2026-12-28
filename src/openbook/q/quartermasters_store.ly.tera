@@ -1,0 +1,117 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Quartermaster's Store"
+style = "Jazz"
+composer = "Bert Reed, Desmond Cox, Elton Box"
+poet = "Bert Reed, Desmond Cox, Elton Box"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "96659dc4-f856-571c-8c4b-255c6da02d47"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Bert Reed., Desmond Cox, Elton Box - Quartermaster's Store.mxl.
+	- source revision: http://wikifonia.org/node/7260/revisions/10082/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	g1 |
+	s1 |
+	c2 d2:7 | \myEndLine
+	g2:maj7 g2 |
+	s1 |
+	s1 |
+	c2 d2:7 | \myEndLine
+	c2 g2 |
+	s2 b2:7 |
+	c2 e2:7 |
+	a2:m7 ees2:7 | \myEndLine
+	d1:7 |
+	g2 b2:7 |
+	c1 |
+	} \alternative {
+	{
+	d1:7 | \myEndLine
+	c2 g2 | \myEndLineVoltaNotLast
+	}
+	{
+	a2:m7 d2:7 |
+	g1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r2 r4 d'8 g'8 |
+	\repeat volta 2 {
+	b'2 b'2 |
+	b'8 a'8 g'8 e'8 d'4 g'8 b'8 |
+	a'2 r4 g'8 a'8 |
+	b'2 r4 d'8 g'8 |
+	b'2 b'2 |
+	b'8 a'8 g'8 e'8 d'4 g'8 b'8 |
+	a'4 c''4 b'4 a'4 |
+	g'2 r4 d'4 |
+	g'4 b'8 a'8 g'4 fis'4 |
+	e'4 e'4 e'4 e'4 |
+	a'4 c''8 b'8 a'4 g'4 |
+	fis'4 a'4 d''4 d'4 |
+	b'2 g'4 fis'4 |
+	e'2 c''4 a'4 |
+	} \alternative {
+	{
+	d''2 fis'2 |
+	g'2 r4 d'8 g'8 |
+	}
+	{
+	d''2 d''2 |
+	g'4 r4 r2 |
+	}
+	}
+	\endBar
+}
+{% endif %}

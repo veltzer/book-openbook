@@ -1,0 +1,130 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Fickle Fingers"
+style = "Pop"
+composer = "Ken Taylor, Vera Kersten"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "70ed4c59-953b-5f29-b0d7-06d6b64e79b8"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Ken Taylor & Vera Kersten - Fickle Fingers.mxl.
+	- source revision: http://wikifonia.org/node/22681/revisions/29837/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	d2:9 gis2:dim |
+	d2:9 gis2:dim |
+	d2:9 gis2:dim | \myEndLine
+	d2:9 d2:7 |
+	g2 d2:aug |
+	g2 d2:aug |
+	g1 | \myEndLine
+	s2 g2:7 |
+	c1 |
+	c1:m |
+	b1:m | \myEndLine
+	e2:7 ees4:7 e4:7 |
+	a1:7 |
+	s1 |
+	d1:7 | \myEndLine
+	s2 g4 ees4:7 |
+	d2:9 gis2:dim |
+	d2:9 gis2:dim |
+	d2:9 gis2:dim | \myEndLine
+	d2:9 d2:7 |
+	g2 d2:aug |
+	g2 d2:aug |
+	g1 | \myEndLine
+	s2 g2:7 |
+	c1 |
+	c1:m |
+	g1 | \myEndLine
+	e1:9 |
+	a1:m7 |
+	d1:7 |
+	g2 c2:m | \myEndLine
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key g \major
+
+	\partial 2 d'4 es'4 |
+	e'4 fis'4 e'4 d'4 |
+	e'4 fis'4 e'4 d'4 |
+	e'1 ~ |
+	e'2 d'4 es'4 |
+	e'4 fis'4 e'4 d'4 |
+	e'4 fis'4 e'4 d'4 |
+	b'1 ~ |
+	b'2 g'4 gis'4 |
+	a'4 a'4 a'4 g'4 |
+	a'2 g'4 es'4 |
+	fis'4 fis'4 fis'4 d'4 |
+	e'2 es'4 e'4 |
+	b'4 b'4 b'4 a'4 |
+	b'2 a'4 e'4 |
+	g'4 fis'4 fis'4 f'4 |
+	fis'2 d'4 dis'4 |
+	e'4 fis'4 e'4 d'4 |
+	e'4 fis'4 e'4 d'4 |
+	e'1 ~ |
+	e'2 d'4 es'4 |
+	e'4 fis'4 e'4 d'4 |
+	e'4 fis'4 e'4 d'4 |
+	b'1 ~ |
+	b'2 g'4 gis'4 |
+	a'4 a'4 a'4 g'4 |
+	b'2 a'4 b'4 |
+	d''4 d''4 b'4 g'4 |
+	fis'2 d'4 es'4 |
+	e'4 fis'4 e'4 d'4 |
+	e'4 fis'4 e'4 d'4 |
+	g'1 ~ |
+	g'2. r4 |
+	\endBar
+}
+{% endif %}

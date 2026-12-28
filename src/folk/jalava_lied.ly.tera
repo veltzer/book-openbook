@@ -1,0 +1,131 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Jalava-Lied"
+style = "Folk"
+composer = "Willi Resetarits, Georg Herrnstadt"
+poet = "Heinz Rudolf Unger"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1c225e80-a69c-5270-a531-65427448de7e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Willi Resetarits, Georg Herrnstadt, Heinz Rudolf Unger - Jalava-Lied.mxl.
+	- source revision: http://wikifonia.org/node/6936/revisions/9570/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	a1 |
+	s2 e2 |
+	s1 | \myEndLine
+	s2 a2 |
+	d1 |
+	a1 |
+	e1 | \myEndLine
+	a2. e4 |
+	a1 |
+	s2 e2 |
+	s1 | \myEndLine
+	s2 a2 |
+	d1 |
+	a1 |
+	e1 | \myEndLine
+	s8 a2.. |
+	d1 |
+	a1 |
+	e1 | \myEndLine
+	a2. e4 |
+	\repeat volta 2 {
+	d1 |
+	a1 |
+	e1 |
+	} \alternative {
+	{
+	a2 a4 a4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	a4 e4 e2 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 8 e'8 |
+	e'8 c''8 c''8 b'8 a'8 g'16 f'8. e'8 |
+	e'8 e'8 d'8 c'8 b4 r8 e'8 |
+	e'8 b'8 b'8 a'8 gis'8 f'8 e'8 e'8 |
+	b'8 gis'8 e'8 d'8 c'4 r8 e'8 |
+	f'8 a'8 a'8 a'8 a'8 gis'16 a'8. f'8 |
+	e'8 e'8 a'8 b'8 c''4 r8 e'16 e'16 |
+	e'16 e'16 e'8 e'8 e'8 gis'8 a'8 b'8 e'8 |
+	a'8 a'8 a'8 b'8 c''4 b'8 r16 d'16 |
+	e'8 c''8 c''8 b'8 a'8 g'16 f'8. e'8 |
+	e'8 e'8 d'8 c'8 b8 b8 r8 e'8 |
+	e'8 b'8 b'8 a'8 gis'8 f'8 e'8 e'8 |
+	b'8 gis'8 e'8 d'8 c'8 e'8 r4 |
+	f'16 a'16 a'4 a'16 gis'16 a'8 a'8 a'16 a'16 f'8 |
+	e'8 e'16 e'16 a'16 a'16 b'8 c''4 r8 e'8 |
+	e'8 e'8 r8 e'8 gis'8 a'8 b'8 e'8 |
+	r8 a'8 a'8. gis'16 a'16 b'8 c''8. e'8 |
+	f'8 a'8 a'8 gis'8 a'8 a'8 r8 f'8 |
+	e'8 e'8 a'8 b'8 c''4 r8 e'8 |
+	e'8 e'8 e'16 e'16 gis'8 b'8 ais'8 b'8 e'16 e'16 |
+	a'8 a'16 a'16 a'8 b'8 c''4 b'4 |
+	\repeat volta 2 {
+	d''8 d''8 r4 d''16 cis''16 d''16 e''16 d''4 |
+	c''8 c''8 r4 c''16 b'16 c''16 d''16 c''4 |
+	b'8 b'8 r4 b'16 ais'16 b'16 c''16 b'4 |
+	} \alternative {
+	{
+	c''8 c''8 r4 cis''4 e''4 |
+	}
+	{
+	c''8 r8 b'8 r8 a'8 r8 r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

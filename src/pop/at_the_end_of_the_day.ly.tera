@@ -1,0 +1,143 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "At The End Of The Day"
+style = "Pop"
+composer = "Donald O'Keefe"
+poet = "Donald O'Keefe"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "62116dd6-ffa4-524f-b398-5dd0716cb954"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Donald O'Keefe - At The End Of The Day.mxl.
+	- source revision: http://wikifonia.org/node/16715/revisions/29952/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the written key and meter changes at source measures 18, 33.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 28, 35, 36; the archive places successive symbols at the same offset.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	ees2. |
+	c2.:m |
+	g2.:m | \myEndLine
+	ees2.:7 |
+	aes2. |
+	f2.:m7 |
+	ees2./g | \myEndLine
+	c2.:7.9- |
+	f2.:m7 |
+	bes2.:7 |
+	ees2. | \myEndLine
+	c2.:m |
+	f2.:m |
+	bes2.:7 |
+	ees2. | \myEndLine
+	s2. |
+	f2.:m7 |
+	f4.:dim ees4. |
+	f2.:m7 | \myEndLine
+	bes4.:7 ees4. |
+	aes2. |
+	ees4 bes8 ees4 e8:dim |
+	bes1*5/8 ees8:m | \myEndLine
+	f4.:7 bes4. |
+	f2.:m7 |
+	bes4.:7.9- ees4. |
+	f8.:m7 f8.:m7 f4.:m7.5- | \myEndLine
+	bes4.:7 ees4. |
+	aes2. |
+	ees4. f4:7 aes8:m |
+	ees4 g8:m f4:m7 bes8:7 | \myEndLine
+	ees2. |
+	f2.:m7 |
+	ees4 ees4 bes4:m6 |
+	aes2 aes8:m aes8:m | \myEndLine
+	ees2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key es \major
+
+	r2 bes8 bes8 |
+	\textMark \markup { \musicglyph "scripts.segno" } es'2 es'8 es'8 |
+	es'2 g'4 |
+	bes'2 bes'4 |
+	bes'2. |
+	c''2 c''4 |
+	c''4 d''4 es''4 |
+	bes'2 g'4 |
+	bes'2 bes'4 |
+	as'4. bes'8 c''4 |
+	f'2 g'8 as'8 |
+	g'4. as'8 bes'4 |
+	es'2 f'8 g'8 |
+	f'2 g'8 as'8 |
+	d'4 es'4 f'4 ^ "To Coda" |
+	es'2. ~ |
+	es'2 bes4 |
+	\time 6/8 f'4 f'8 f'8 es'8 f'8 |
+	g'4 g'8 es'4 bes8 |
+	as'8 as'8 as'8 as'4 g'16 as'16 |
+	bes'4 bes'8 g'4 es'8 |
+	c''8 c''8 c''8 c''8 d''8 es''8 |
+	bes'4 as'8 g'4 bes'16 c''16 |
+	d''8. cis''16 d''8 f'8 bes'8 c''8 |
+	d''8 d''8 c''8 bes'4. |
+	f'8 f'8 f'8 f'8 es'8 f'8 |
+	g'8 fis'8 g'8 es'4 bes8 |
+	as'8 as'8 as'8 as'8 g'8 as'8 |
+	bes'8. a'16 bes'8 g'4. |
+	c''8 c''8 c''8 es''4 d''16 c''16 |
+	bes'8. c''16 bes'8 es'4 f'8 |
+	g'4 bes'8 as'4 f'8 |
+	\time 3/4 es'4 bes8 c'8 es'8 g'8 ^ "D.S. al Coda" |
+	bes'2 bes8 bes8 ^ "D.S. al Coda" |
+	es''2 ^ "CODA" g'4 |
+	as'4 c''4 es''4 |
+	es''2. |
+	\endBar
+}
+{% endif %}

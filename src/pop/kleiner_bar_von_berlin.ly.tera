@@ -1,0 +1,129 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Kleiner Bär Von Berlin"
+style = "Pop"
+composer = "Fred Oldörp"
+poet = "Fred Oldörp"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "df694778-49cb-5f3f-9da8-e2986aa4e542"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Fred Old?rp - Kleiner B?r von Berlin.mxl.
+	- source revision: http://wikifonia.org/node/1581/revisions/2062/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e1 |
+	cis1:m/e |
+	s1 |
+	b1:7 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	e1 | \myEndLine
+	s1 |
+	cis1:m/e |
+	a1:9 |
+	fis1 | \myEndLine
+	a1 |
+	e2 cis2 |
+	fis1 |
+	fis2:m/a b2 | \myEndLine
+	e1 |
+	fis1:m |
+	s2 b2 |
+	e1 | \myEndLine
+	s1 |
+	a1 |
+	cis2:m fis2 |
+	fis2:m/a b2 | \myEndLine
+	e1 |
+	fis1:m |
+	s2 b2 |
+	e1 | \myEndLine
+	s1 |
+	a2 fis2:m/a |
+	b2 b2:7 |
+	e1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key e \major
+
+	gis8 gis8 b8 b8 cis'8 cis'8 e'8 e'8 |
+	cis'8 cis'8 ~ cis'2 r4 |
+	gis8 gis8 b8 b8 cis'8 cis'8 e'8 e'8 |
+	dis'2. r4 |
+	a8 a8 b8 b8 cis'8 cis'8 e'8 e'8 |
+	cis'8 cis'8 ~ cis'2 r4 |
+	dis'8 dis'8 cis'8 cis'8 b8 b8 a8 a8 |
+	gis2. r4 |
+	gis8 gis8 b8 b8 cis'8 cis'8 e'8 e'8 |
+	cis'8 cis'8 ~ cis'2 r4 |
+	b8 b8 cis'8 cis'8 e'8 e'8 gis'8 gis'8 |
+	fis'2. r4 |
+	e'8 e'8 dis'8 e'8 fis'8 e'8 dis'8 cis'8 |
+	b8 b8 e'8 fis'8 gis'4 a'8 gis'8 |
+	fis'4 cis'4 dis'4 e'4 |
+	fis'2 ~ fis'4 gis8 a8 |
+	b4 gis'8 fis'8 e'4 gis8 b8 |
+	a4 r4 r4 fis8 gis8 |
+	a4 fis'8 e'8 dis'8 cis'8 b8 a8 |
+	gis4 r4 r4 gis8 a8 |
+	b4 gis'8 fis'8 e'4 b8 c'8 |
+	cis'4 a'8 gis'8 fis'4 cis'8 e'8 |
+	e'4 e'8 dis'8 cis'8 cis'8 dis'8 e'8 |
+	fis'2 ~ fis'4 gis8 a8 |
+	b4 gis'8 fis'8 e'4 gis8 b8 |
+	a4 r4 r4 fis8 gis8 |
+	a4 fis'8 e'8 dis'8 cis'8 b8 a8 |
+	gis4 r4 r4 gis8 a8 |
+	b4 gis'8 fis'8 e'4 b8 c'8 |
+	cis'4 a'8 gis'8 fis'4 fis'8 e'8 |
+	dis'4 dis'8 cis'8 b4 cis'8 dis'8 |
+	e'1 |
+	\endBar
+}
+{% endif %}

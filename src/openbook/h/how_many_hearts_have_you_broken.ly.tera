@@ -1,0 +1,145 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "How Many Hearts Have You Broken"
+style = "Jazz"
+composer = "Al Kaufman"
+poet = "Marty Symes"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "06901f9d-f386-5b12-8487-f51e46d0b834"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Al Kaufman, Marty Symes - How Many Hearts Have You Broken.mxl.
+	- source revision: http://wikifonia.org/node/19198/revisions/25368/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	bes2 c2:m6 |
+	g2:m7 a4:m7 g4:m7 |
+	c1:7 |
+	s4 g2:m7 c4:7 | \myEndLine
+	f1:9 |
+	s2.. f8:aug7 |
+	bes2 ees2:7 |
+	bes1 | \myEndLine
+	d1:7 |
+	s1 |
+	g1:9 |
+	s2 g2:7 | \myEndLine
+	c1:7 |
+	s1 |
+	c1:m7 |
+	f2.:7 f4:aug7 | \myEndLine
+	bes2 c2:m6 |
+	g2:m7 a4:m7 g4:m7 |
+	c1:7 |
+	g2:m7 c2:7 | \myEndLine
+	f1:9 |
+	c1:m6 |
+	d1:7 |
+	ees2:9 d2:9 | \myEndLine
+	g2:7 fis4:7 g4:7 |
+	aes2:7 g2:9 |
+	c1:7 |
+	e2:dim f2:aug7 | \myEndLine
+	bes2 c2:m6 |
+	g4:m7 d4:7.5- g2:7 |
+	} \alternative {
+	{
+	g2:m6 c4:m7 f4:7 |
+	bes2 f4:7 f4:aug7 | \myEndLineVoltaNotLast
+	}
+	{
+	bes1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+	d'8. cis'16 d'8. es'16 ~ es'8. d'16 es'8. f'16 ~ |
+	f'8 d''4. a'4 bes'4 |
+	c''4 c''4 c''8. d''16 a'8 g'8 ~ |
+	g'2. r8 g'8 |
+	c''4 c''4 c''8. d''16 a'8 g'8 ~ |
+	g'2. r8 a'8 |
+	bes'4 bes'4 bes'8. a'16 g'8 f'8 ~ |
+	f'1 |
+	d'8 cis'8 d'8 es'8 ~ es'8 cis'8 d'4 |
+	bes'4 a'4 fis'8 d'4. |
+	a'4 a'4 a'8 f'8 d'8 f'8 ~ |
+	f'1 |
+	d'8 b8 c'8 d'8 ~ d'4 c'4 |
+	a'2 g'4. a'8 |
+	bes'8 bes'4. bes'8. g'16 es'8 c'8 ~ |
+	c'2. cis'4 |
+	d'8. cis'16 d'8. es'16 ~ es'8. d'16 es'8. f'16 ~ |
+	f'8 d''4. a'4 bes'4 |
+	c''4 c''4 c''8. d''16 a'8 g'8 ~ |
+	g'1 |
+	c''4 c''4 c''8. d''16 a'8 g'8 ~ |
+	g'2 es''2 |
+	d''2 c''2 |
+	bes'2 a'2 |
+	d''4 g'4 fis'4 g'4 |
+	es''2 d''2 |
+	c''4 d''4 c''8 bes'4 g'8 ~ |
+	g'2. f'4 |
+	d'8. cis'16 d'8. es'16 ~ es'8. d'16 es'8. f'16 ~ |
+	f'8 d''4. ~ d''4 fis'8 g'8 |
+	} \alternative {
+	{
+	d''4 d''4 d''8 bes'8 c''4 |
+	bes'2 r2 |
+	}
+	{
+	bes'2. r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

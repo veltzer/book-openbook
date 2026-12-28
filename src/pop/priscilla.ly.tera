@@ -1,0 +1,165 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Priscilla"
+style = "Pop"
+composer = "Eddie Cooley"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c54276e5-57ba-5b30-8e59-02468e4c48dc"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Eddie Cooley - Priscilla.mxl.
+	- source revision: http://wikifonia.org/node/5504/revisions/7477/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 40: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 g2:7 |
+	\repeat volta 2 {
+	c1 |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	g1:7 |
+	c1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	c1:7 |
+	f1 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	c1:7 |
+	f1 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	s2 g2:7 |
+	c1 |
+	s1 |
+	d1:7 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	} \alternative {
+	{
+	c1 | \myEndLine
+	f2 g2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c1 | \myEndLineVoltaLast
+	}
+	}
+	f2. c4 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 e'4 f'4 |
+	\repeat volta 2 {
+	g'4 g'2. |
+	r4 c''4 c''4 c''4 |
+	a'2 a'2 ~ |
+	a'2 r4 a'4 |
+	b'2 b'2 |
+	g'4 g'4 a'4 g'4 |
+	e'2 e'2 |
+	r4 e'2 f'4 |
+	g'4 g'2. |
+	r4 c''4 c''4 c''4 |
+	a'2 ~ a'2 ~ |
+	a'2 r4 a'4 |
+	b'2. a'4 |
+	g'2 a'4 g'4 |
+	e'4 c'2. |
+	r4 a'4 c''4 c''4 |
+	c''1 |
+	d''4 d''4 c''4 r8 a'8 |
+	a'8 g'8 r4 r2 |
+	R1 |
+	b'4 b'8 b'8 b'4 a'4 |
+	b'4 a'4 a'4 a'4 |
+	r4 g'4 a'4 c''4 |
+	a'8 g'8 a'4 c''4 c''4 |
+	c''1 |
+	d''4 d''4 c''4 r8 a'8 |
+	a'8 g'8 r4 r2 |
+	r2 r4 a'8 g'8 |
+	b'4 b'4 b'4 g'4 |
+	b'4 a'4 a'4 g'4 |
+	e'4 c'2. ~ |
+	c'4 r4 e'4 f'4 |
+	g'2 g'2 |
+	r4 c''4 c''4 c''4 |
+	c''4 a'2. |
+	r2 r4 a'4 |
+	b'2. a'4 |
+	g'4 g'4 f'4 d'4 |
+	} \alternative {
+	{
+	c'1 |
+	r2 e'4 f'4 |
+	}
+	{
+	c'1 ~ |
+	}
+	}
+	c'2. r4 |
+	\endBar
+}
+{% endif %}

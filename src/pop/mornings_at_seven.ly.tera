@@ -1,0 +1,122 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Mornings At Seven"
+style = "Pop"
+composer = "Klaus Wunderlich"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "39ee9f17-97b1-5bcf-8260-5f306dbc82f4"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Klaus Wunderlich - Mornings At Seven.mxl.
+	- source revision: http://wikifonia.org/node/5417/revisions/7369/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f2. c4:7 |
+	f2. c4:7 |
+	f2 a2:m |
+	g2:m c2:7 | \myEndLine
+	g2.:m d4:7 |
+	g2.:m d4:7 |
+	g2:m c2:7 |
+	f1 | \myEndLine
+	f2. c4:7 |
+	f2. c4:7 |
+	f1 |
+	bes1 | \myEndLine
+	bes1:m |
+	f2 bes2 |
+	g2:m7 c2:7 |
+	} \alternative {
+	{
+	f2. c4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	bes1:m |
+	f2 bes2 |
+	g2:m7 c2:7 |
+	f1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	a'2. \tuplet 3/2 { g'8 f'8 g'8 } |
+	a'2. \tuplet 3/2 { g'8 f'8 g'8 } |
+	a'2 c''2 |
+	c''4. bes'16 a'16 g'2 |
+	bes'2. \tuplet 3/2 { c''8 bes'8 a'8 } |
+	bes'2. \tuplet 3/2 { c''8 bes'8 a'8 } |
+	bes'2 d''2 |
+	d''4. c''16 bes'16 a'2 |
+	a'2. \tuplet 3/2 { g'8 f'8 g'8 } |
+	a'2. \tuplet 3/2 { g'8 f'8 g'8 } |
+	a'2 c''4 c''8 g''8 |
+	g''4. f''16 es''16 d''2 |
+	des''2 es''4. des''8 |
+	c''4. a'16 c''16 d''2 |
+	bes'2 c''2 |
+	} \alternative {
+	{
+	g'4. a'16 g'16 f'8 r8 c''4 |
+	}
+	{
+	g'4. a'16 g'16 f'2 |
+	}
+	}
+	des''2 es''4 e''8 des''8 |
+	c''4. a'16 c''16 d''2 |
+	bes'2 c''2 |
+	g'4. a'16 g'16 f'2 ~ |
+	f'2. r4 |
+	\endBar
+}
+{% endif %}

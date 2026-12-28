@@ -1,0 +1,183 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Park Your Troubles Here"
+style = "Jazz"
+composer = "Ray Overton"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f6931afb-ce73-5109-a01d-fa6314cd3efb"
+location = "Wikifonia"
+copyright = "Creative Commons BY"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Ray Overton - Park Your Troubles Here.mxl.
+	- source revision: http://wikifonia.org/node/5829/revisions/8150/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the archived rehearsal letters as boxed marks in the melody.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:m |
+	s4 d1*1/3:aug7 d1*5/12:9.5+ |
+	c2:9 ees2:dim |
+	d4.:aug7 d1*5/8:9.5+ | \myEndLine
+	g1:m9 |
+	c1:9 |
+	g1:m9 |
+	d1:aug7 | \myEndLine
+	g1:m9 |
+	c1:9 |
+	g1:m9 |
+	ees2:7.5- d2:7 | \myEndLine
+	\repeat volta 2 {
+	g1:m7 |
+	c1:9 |
+	g1:m7 |
+	c1:9 | \myEndLine
+	g1:m7 |
+	c1:9 |
+	f2:aug7 ees4:7.5- d4:aug7 |
+	} \alternative {
+	{
+	g1:m9 | \myEndLine
+	c1:9 |
+	g1:m9 |
+	d1:aug7 | \myEndLineVoltaNotLast
+	}
+	{
+	g1:m9 | \myEndLineVoltaLast
+	}
+	}
+	c1:9 |
+	f2:7sus4 f2:7 |
+	bes2 f2:7 |
+	bes1 | \myEndLine
+	g1:m7 |
+	bes1 |
+	g1:m7 |
+	ees1:7 | \myEndLine
+	f1:7 |
+	ees1:7 |
+	d1:aug7 |
+	g1:m7 | \myEndLine
+	c1:9 |
+	g1:m7 |
+	c1:9 |
+	g1:m7 | \myEndLine
+	c1:9 |
+	f2:aug7 ees4:7.5- d4:aug7 |
+	g1:m9 |
+	c1:9 | \myEndLine
+	g1:m9 |
+	d1:aug7 |
+	g1:m |
+	s4 d1*1/3:aug7 d1*5/12:9.5+ | \myEndLine
+	c2:9 ees2:dim |
+	s4. d1*5/8:9.5+ |
+	g1:m9 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	r4 fis''8 bes'8 es''8 a'8 d''8 g'8 |
+	cis''8 fis'8 \tuplet 3/2 { cis''8 c''8 bes'8 } \tuplet 3/2 { c''8 bes'4 \fermata } \tuplet 3/2 { r8 c''8 cis''8 } |
+	d''8 a''4. g''8 cis''4. |
+	\tuplet 3/2 { cis''8 c''8 bes'8 } c''8 bes'8 ~ bes'2 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	r2 r4 \tuplet 3/2 { r8 cis''8 d''8 } |
+	\repeat volta 2 {
+	\mark \markup { \box "A" } \textMark \markup { \musicglyph "scripts.segno" } \tuplet 3/2 { c''8 bes'8 g'8 ~ } g'2. |
+	r2 r4 \tuplet 3/2 { r8 cis''8 d''8 } |
+	\tuplet 3/2 { c''8 bes'8 g'8 ~ } g'2. |
+	r2 r4 \tuplet 3/2 { r8 cis''8 d''8 } |
+	a''8 a''8 g''8 g''8 f''8 f''8 es''8 es''8 |
+	d''1 ^ "To Coda" |
+	cis''8 c''8 bes'8 g'8 c''8 bes'8 g'8 bes'8 |
+	} \alternative {
+	{
+	R1 |
+	R1 |
+	R1 |
+	r2 r4 \tuplet 3/2 { r8 cis''8 d''8 } |
+	}
+	{
+	R1 |
+	}
+	}
+	R1 |
+	r2 r2 |
+	r2 r4 \tuplet 3/2 { r8 bes'8 c''8 } |
+	\mark \markup { \box "B" } d''2. \tuplet 3/2 { r8 des''8 c''8 } |
+	bes'2 r4 \tuplet 3/2 { r8 bes'8 c''8 } |
+	f''8 d''8 ~ d''2 \tuplet 3/2 { r8 des''8 c''8 } |
+	bes'8 g'8 ~ g'2 \tuplet 3/2 { r8 bes'8 c''8 } |
+	des''2. ~ \tuplet 3/2 { des''8 g''8 des''8 } |
+	f'2. ~ \tuplet 3/2 { f'8 bes'8 c''8 } |
+	des''2. ~ \tuplet 3/2 { des''8 g''8 des''8 } |
+	fis'2. \tuplet 3/2 { f'8 cis''8 d''8 } |
+	\mark \markup { \box "C" } \tuplet 3/2 { c''8 bes'8 g'8 ~ } g'2. |
+	r2 r4 \tuplet 3/2 { r8 cis''8 d''8 } |
+	\tuplet 3/2 { c''8 bes'8 g'8 ~ } g'2. |
+	r2 r4 \tuplet 3/2 { r8 cis''8 d''8 } |
+	a''8 a''8 g''8 g''8 f''8 f''8 es''8 es''8 |
+	d''1 |
+	cis''8 c''8 bes'8 g'8 c''8 bes'8 g'8 bes'8 |
+	R1 |
+	R1 |
+	R1 |
+	\textMark \markup { "D.S. al Coda" } r2 r4 \tuplet 3/2 { r8 cis''8 d''8 } |
+	\textMark \markup { \musicglyph "scripts.coda" } r4 fis''8 bes'8 es''8 a'8 d''8 g'8 |
+	cis''8 fis'8 \tuplet 3/2 { cis''8 c''8 bes'8 } \tuplet 3/2 { c''8 bes'4 \fermata } \tuplet 3/2 { r8 c''8 cis''8 } |
+	d''8 a''4. g''8 cis''4. |
+	\tuplet 3/2 { cis''8 c''8 bes'8 } c''8 bes'8 ~ bes'2 |
+	R1 |
+	\endBar
+}
+{% endif %}

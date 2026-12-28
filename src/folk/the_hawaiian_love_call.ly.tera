@@ -1,0 +1,149 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Hawaiian Love Call"
+style = "Folk"
+composer = "Irmgard F. Aluli"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d1cbfa78-c417-5b3d-8724-30d26ca92155"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Irmgard F. Aluli - The Hawaiian Love call.mxl.
+	- source revision: http://wikifonia.org/node/6277/revisions/8697/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 32: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	c1 |
+	s1 |
+	f1 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	c1 | \myEndLine
+	s1 |
+	c1 |
+	s1 |
+	f1 | \myEndLine
+	s1 |
+	c1 |
+	g1:7 |
+	c1 | \myEndLine
+	s1 |
+	g1:m |
+	s1 |
+	s2 f2 | \myEndLine
+	s1 |
+	d1:7 |
+	s1 |
+	s2 g2 | \myEndLine
+	s1 |
+	c1 |
+	s1 |
+	f1 | \myEndLine
+	s1 |
+	c1 |
+	g1:7 |
+	} \alternative {
+	{
+	c1 | \myEndLine
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	c1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 g'8 ges'8 f'8 e'8 |
+	\repeat volta 2 {
+	g'1 ~ |
+	g'4 c''4 c''4 c''4 |
+	c''2 d'2 |
+	r4 a'4 a'4 a'4 |
+	a'4. b8 b2 ~ |
+	b2 a'4. b'8 |
+	a'4. e'8 e'2 ~ |
+	e'4 r4 g'8 ges'8 f'8 e'8 |
+	g'1 ~ |
+	g'4 c''4 c''4 c''4 |
+	c''2 d'2 |
+	r4 a'4 a'4 a'4 |
+	a'4 g'4 fis'4 g'4 |
+	f'2 b2 |
+	c'1 ~ |
+	c'8 r8 c'4 e'4 g'4 |
+	d''1 ~ |
+	d''2 c''4. b'8 |
+	b'4 \tuplet 3/2 { b'8 c''8 bes'8 } a'2 |
+	r4 d'4 fis'4 a'4 |
+	e''1 ~ |
+	e''2 d''4. c''8 |
+	c''4 \tuplet 3/2 { c''8 d''8 c''8 } b'2 ~ |
+	b'4 r4 g'8 ges'8 f'8 e'8 |
+	g'1 ~ |
+	g'4 c''4 c''4 c''4 |
+	c''2 d'2 |
+	r4 a'4 a'4 a'4 |
+	a'4 g'4 fis'4 g'4 |
+	d''2 e''2 |
+	} \alternative {
+	{
+	c''1 |
+	g'8 ges'8 f'8 e'8 r2 |
+	}
+	{
+	c''1 ~ |
+	}
+	}
+	c''2 r2 |
+	\endBar
+}
+{% endif %}

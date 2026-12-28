@@ -1,0 +1,130 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "If I Had Words"
+style = "Pop"
+composer = "John Hodge"
+poet = "John Hodge"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3183266d-3b3b-5e0b-af11-4d26e287dd7c"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Hodge - If I Had Words.mxl.
+	- source revision: http://wikifonia.org/node/6799/revisions/9405/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 18, 19, 23, 24.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	g1 |
+	s1 |
+	g1 | \myEndLine
+	\repeat volta 2 {
+	s1 |
+	d2 g2 |
+	e2:m d2 |
+	g1 | \myEndLine
+	c2 g2 |
+	s1 |
+	s2 c2 |
+	a2:m e2:7 | \myEndLine
+	a2:m d2:7 |
+	g1 |
+	d1 |
+	d1:7 | \myEndLine
+	g2 d2 |
+	g2 e2:m d2 |
+	g2 c2 |
+	b1 | \myEndLine
+	s1 |
+	c2 a2:m |
+	e2:7 a1:m |
+	g2 d2:7 | \myEndLine
+	g1 |
+	s1 |
+	}
+	g1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key g \major
+
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	\repeat volta 2 {
+	r2 b'2 |
+	a'2 b'2 |
+	g'2 a'2 |
+	b'2 d''2 |
+	e''4. d''8 d''2 |
+	R1 |
+	d''2 e''2 |
+	c''2 b'2 |
+	c''2 a'2 |
+	b'4 c''4 d''2 |
+	a'1 |
+	R1 |
+	b'2 a'2 |
+	\time 3/2 b'2 g'2 a'2 |
+	\time 2/2 b'4 d''4 e''2 |
+	dis''1 ~ |
+	dis''1 |
+	e''2 c''2 |
+	\time 3/2 b'2 c''2 a'4 c''4 |
+	\time 2/2 b'2 a'2 |
+	g'1 |
+	R1 |
+	}
+	g'1 |
+	R1 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}

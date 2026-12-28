@@ -1,0 +1,126 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Le Sud"
+style = "Pop"
+composer = "Nino Ferrer"
+poet = "Nino Ferrer"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "73e13990-1dff-57ba-ad64-6d7d1a0db29d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Nino Ferrer - Le Sud.mxl.
+	- source revision: http://wikifonia.org/node/1330/revisions/1742/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 1, 2, 15, 19, 21, 22, 25, 26; the archive places successive symbols at the same offset.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees2 g2:m |
+	c2:m ees2 |
+	a2:dim aes2:m |
+	ees1 | \myEndLine
+	ees2 g2:m |
+	c2:m ees2 |
+	a2:dim aes2 |
+	ees1 | \myEndLine
+	s2 g2:m |
+	c2:m ees2 |
+	a1*5/8:dim aes4. |
+	g1:m | \myEndLine
+	g1:m |
+	aes1 |
+	ees2 ees2:9 |
+	aes1:maj7 | \myEndLine
+	ees2. ees4:9 |
+	aes1:maj7 |
+	ees2 g2:m |
+	c1:m | \myEndLine
+	f2:7 c2:m7 |
+	c2:m c2:m9 |
+	f1:m7 |
+	bes1:9 | \myEndLine
+	ees2 g2:m |
+	c2:m ees2 |
+	a2:dim aes2:m |
+	ees1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	bes''2. as''16 g''16 f''8 |
+	g''2. f''16 es''16 d''8 |
+	c''2 ces''2 |
+	bes'2 bes16 c'16 es'16 f'16 g'8 bes'8 |
+	\textMark \markup { \musicglyph "scripts.segno" } r8 bes8 c'8 bes8 es'8 f'4 es'8 |
+	g'8 g'8 f'8 g'8 f'8 es'4. |
+	r2 r8 c'8 es'8 f'8 |
+	g'2 bes16 c'16 es'16 f'16 g'8 bes'8 |
+	r8 bes8 c'8 bes8 es'4 f'8 es'8 |
+	g'8 g'8 f'8 g'8 f'4 es'4 |
+	r2 r8 c'8 es'8 f'8 |
+	g'1 ~ |
+	g'2. r4 |
+	r4 c'4 es'8 f'8 es'8 g'8 ~ |
+	g'1 |
+	r4 r8 c'8 es'8 f'8 g'8 bes'8 ~ |
+	bes'8 g'8 ~ g'2 ~ g'4 |
+	r4 r8 c'8 es'8 f'8 es'8 g'8 ~ |
+	g'1 |
+	r4 r8 es'8 es'8 f'8 g'8 es'8 |
+	f'1 ~ |
+	f'1 ~ |
+	f'1 |
+	r4 bes8 bes8 c'8 es'8 f'8 es'8 ~ |
+	es'2. f''16 es''16 d''8 |
+	es''2. d''16 c''16 bes'8 |
+	a'2 as'2 ^ "To Coda" |
+	g'2 bes16 c'16 es'16 f'16 g'8 bes'8 ^ "D.S. al Coda" |
+	\textMark \markup { \musicglyph "scripts.coda" } g'1 |
+	\endBar
+}
+{% endif %}

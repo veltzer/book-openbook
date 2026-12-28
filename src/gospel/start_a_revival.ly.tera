@@ -1,0 +1,95 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Start A Revival"
+style = "Gospel"
+composer = "Hank Zeck"
+poet = "Hank Zeck"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b96c3e66-4e35-5088-9275-c188e924bac9"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Hank Zeck - Start A Revival.mxl.
+	- source revision: http://wikifonia.org/node/16037/revisions/21354/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2.:5.2 |
+	g4 e4:m/g g4/b |
+	c2. |
+	c4/e c2:dim7 | \myEndLine
+	c2:5.2 c4:maj7/b |
+	g4/b e4:m/g g4/b |
+	c2. |
+	c2:7/bes c4:7/e | \myEndLine
+	f1*5/8 c8/e |
+	d4:m7 c4/e f4 |
+	c4:5.2 c4:dim/ees c8/e g8:7/d |
+	c2/e f4 | \myEndLine
+	c4/g f4/a f4:m/aes |
+	c4:5.2 e4:m/g g4:7/b |
+	c2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	e'2 e'8 e'8 |
+	d'4 e'4 d'4 |
+	c'2 c'8 d'8 |
+	e'4 f'4 fis'4 |
+	g'2 g'8 g'8 |
+	f'4 g'4 f'4 |
+	e'2. ~ |
+	e'2 g'8 g'8 |
+	a'4. g'8 a'8 g'8 |
+	f'2 g'8 a'8 |
+	g'4. fis'8 g'8 f'8 |
+	e'2 a'4 |
+	g'2 c'8 d'8 |
+	e'4 e'4 d'4 |
+	c'2. |
+	\endBar
+}
+{% endif %}
