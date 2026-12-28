@@ -1,0 +1,93 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Braes Of Tulliemet"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "ff70a5ca-e473-5541-a751-712a5e594061"
+location = "TheSession:3084"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/3084#setting23904, strathspey).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode G dorian notated using its equivalent major/minor key signature.
+	- kept source grace notes as LilyPond grace notes.
+	- preserved irregular written bar length via Timing.measureLength at source measures 5, 6.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 8 s8 |
+	d1:m |
+	f1 |
+	d1:m | \myEndLine
+	\grace { s16 s16 } f2 g4.:m |
+	}
+	s8 |
+	\grace { s16 s16 } g1:m |
+	\grace { s16 s16 } f1 | \myEndLine
+	\grace { s16 s16 } g1:m |
+	\grace { s16 s16 } f2 g2:m |
+	\grace { s16 s16 } g1:m |
+	\grace { s16 s16 } f1 | \myEndLine
+	g2 f2 |
+	d2:m g4.:m
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \minor
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) \partial 8 c''8 |
+	a'16 d''8. \grace { e''8 } d''8. c''16 d''8. c''16 d''16 f''8. |
+	a'16 f'8. c''8. f'16 d''8. f'16 c''8. f'16 |
+	a'16 d''8. \grace { e''8 } d''8. c''16 d''8. c''16 d''16 g''8. |
+	\set Timing.measureLength = #(ly:make-moment 7/8) \grace { f''16 g''16 } f''8. c''16 d''16 c''16 bes'16 a'16 bes'16 g'8. g'8 |
+	}
+	\set Timing.measureLength = #(ly:make-moment 1/8) fis''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) \grace { g''16 fis''16 } g''8. d''16 g''16 bes''8. \grace { g''16 a''16 } g''8. d''16 g''16 bes''8. |
+	\grace { f''16 g''16 } f''8. c''16 f''16 a''8. \grace { f''16 a''16 } f''8. c''16 f''16 a''8. |
+	\grace { g''16 a''16 } g''8. d''16 g''16 bes''8. \grace { g''16 bes''16 } g''8. d''16 g''16 bes''8. |
+	\grace { f''16 g''16 } f''8. c''16 d''16 c''16 bes'16 a'16 bes'16 g'8. g'8. fis''16 |
+	\grace { g''16 fis''16 } g''8. d''16 g''16 bes''8. \tuplet 3/2 { d''8 g''8 a''8 } \tuplet 3/2 { bes''8 a''8 g''8 } |
+	\grace { f''16 g''16 } f''8. c''16 f''16 a''8. \tuplet 3/2 { c''8 f''8 g''8 } \tuplet 3/2 { a''8 g''8 f''8 } |
+	g''16 d''8. d''8. e''16 \grace { f''16 e''16 } f''8. g''16 a''8. g''16 |
+	\tuplet 3/2 { f''8 e''8 d''8 } \tuplet 3/2 { c''8 bes'8 a'8 } bes'16 g'8. g'8
+	\endBar
+}
+{% endif %}

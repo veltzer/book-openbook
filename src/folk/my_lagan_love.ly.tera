@@ -1,0 +1,111 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "My Lagan Love"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "e98869ed-f182-502b-be9a-120214182ca9"
+location = "TheSession:2652"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/2652#setting2652, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 7, 8, 14, 15.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s4. |
+	s8 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s4. |
+	s8 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s4.
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key c \major
+
+	\partial 8 \tuplet 3/2 { g'16 a'16 b'16 } |
+	c''4 g'8 f'16 e'16 |
+	c'4 b8. c'16 |
+	e'4 f'8 e'8 |
+	c'4. c'8 |
+	c'2 |
+	\set Timing.measureLength = #(ly:make-moment 3/8) c'4. |
+	\set Timing.measureLength = #(ly:make-moment 1/8) g'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) a'4 \tuplet 3/2 { bes'8 a'8 bes'8 } |
+	c''4 g'8 f'16 e'16 |
+	c'4 b8. c'16 |
+	e'4 f'8 e'8 |
+	c'4. c'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/8) c'4. |
+	\set Timing.measureLength = #(ly:make-moment 1/8) c'16 c'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) e'8 f'8 a'8. g'16 |
+	\tuplet 3/2 { g'8 f'8 e'8 } f'8 a'16 b'16 |
+	c''4 f'8 \tuplet 3/2 { a'16 g'16 a'16 } |
+	b'4 c''4 |
+	es''8 c''4 b'8 |
+	c''4 g'8 f'16 e'16 |
+	c'4 b8 r16 c'16 |
+	e'4 f'8 e'8 |
+	c'4. c'8 |
+	c'4.
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,135 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Aires De Pontevedra"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "2324ecbd-78eb-5275-ae93-cad7688234b5"
+location = "TheSession:4587"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/4587#setting45054, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode A mixolydian notated using its equivalent major/minor key signature.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	a1 |
+	a1 |
+	a1 | \myEndLine
+	a1 |
+	a1 |
+	a1 |
+	a1 |
+	} \alternative {
+	{
+	a1 | \myEndLineVoltaNotLast
+	}
+	{
+	a1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	b2:m fis2:m |
+	g2 a2 |
+	a4 g4 a2 |
+	g2 a2 | \myEndLine
+	e1:m7 |
+	s1 |
+	d1 |
+	s1 | \myEndLine
+	a1 |
+	s1 |
+	g2 a2 |
+	s2 g2 |
+	} \alternative {
+	{
+	e2 a2 | \myEndLineVoltaNotLast
+	}
+	{
+	e2 a2 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 4 e''4 |
+	\repeat volta 2 {
+	a''4 e''4 cis''4 d''8 e''8 |
+	fis''8 e''8 d''8 cis''8 b'4. cis''8 |
+	d''8 e''8 d''8 cis''8 b'4 cis''8 d''8 |
+	e''8 d''8 cis''8 b'8 a'4 e''4 |
+	a''4 e''4 cis''4 d''8 e''8 |
+	fis''8 e''8 d''8 cis''8 b'4. cis''8 |
+	d''8 cis''8 d''8 e''8 fis''8 e''8 cis''8 a'8 |
+	} \alternative {
+	{
+	e''8 d''8 b'8 g'8 a'4 e''4 |
+	}
+	{
+	e''8 d''8 b'8 g'8 a'4 b'8 cis''8 |
+	}
+	}
+	\repeat volta 2 {
+	d''8 cis''8 d''8 b'8 cis''8 a'8 b'8 cis''8 |
+	d''8 cis''8 d''8 b'8 cis''8 a'8 b'8 cis''8 |
+	e''8 cis''8 d''8 b'8 cis''8 a'8 b'8 cis''8 |
+	d''8 g'8 b'8 d''8 cis''8 a'8 cis''8 e''8 |
+	g''2 ~ g''8 fis''8 g''8 e''8 |
+	a''8 g''8 fis''8 e''8 d''8 cis''8 d''8 e''8 |
+	a'8 d''8 d''8 cis''8 d''8 cis''8 d''8 e''8 |
+	a''8 g''8 fis''8 e''8 d''8 cis''8 d''8 e''8 |
+	cis''4 cis''8 b'8 cis''8 b'8 cis''8 e''8 |
+	a''8 g''8 fis''8 e''8 d''8 cis''8 d''8 e''8 |
+	b'2 cis''8 e''8 cis''8 a'8 |
+	cis''8 e''8 cis''8 a'8 b'8 d''8 b'8 g'8 |
+	} \alternative {
+	{
+	b'4 e''4 a'4 b'8 cis''8 |
+	}
+	{
+	b'4 e''4 a'2 |
+	}
+	}
+	\endBar
+}
+{% endif %}

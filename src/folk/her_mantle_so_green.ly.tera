@@ -1,0 +1,131 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Her Mantle So Green"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "ace1a1e5-1ff2-5ba1-85ad-6f3d317f38c3"
+location = "TheSession:2888"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/2888#setting35392, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measure 33.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 4 s4 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key e \minor
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) \partial 4 g'8 fis'8 |
+	e'4 e'4 fis'8 e'8 |
+	d'4 b4 b8 g'8 |
+	a'4 a'8 fis'8 g'8 a'8 |
+	b'4 b'4 b'8 d''8 |
+	e''4 d''4 d''8 e''8 |
+	b'8 c''16 b'16 a'4 b'8 a'8 |
+	g'4 e'4 e'8 d'16 b16 |
+	d'4 d'4 g'8 fis'8 |
+	e'4 e'8 fis'16 g'16 fis'8 e'8 |
+	d'4 b4 b8 g'8 |
+	a'4 a'8 fis'8 g'8 a'8 |
+	b'4 b'4 b'8 d''8 |
+	e''8 fis''16 e''16 d''4 d''8 e''8 |
+	b'8 c''16 b'16 a'4 b'8 a'8 |
+	g'4 e'4 e'4 |
+	e'4 e'4 b'8 d''8 |
+	e''4 e''4 fis''8 e''8 |
+	d''4 b'4 b'8 d''8 |
+	e''4 e''4 d''8 b'8 |
+	d''4 d''4 g''8 fis''8 |
+	e''8 fis''16 e''16 d''4 d''8 e''8 |
+	b'8 c''16 b'16 a'4 b'8 a'8 |
+	g'4 e'4 e'8 d'16 b16 |
+	d'4 d'4 g'8 fis'8 |
+	e'4 e'8 fis'16 g'16 fis'8 e'8 |
+	d'4 b4 b8 g'8 |
+	a'4 a'8 fis'8 g'8 a'8 |
+	b'4 b'4 b'8 d''8 |
+	e''8 fis''16 e''16 d''4 d''8 e''8 |
+	b'8 c''16 b'16 a'4 b'8 a'8 |
+	g'4 e'4 e'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) e'4 e'4 |
+	}
+	\endBar
+}
+{% endif %}

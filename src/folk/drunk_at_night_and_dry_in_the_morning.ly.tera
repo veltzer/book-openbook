@@ -1,0 +1,186 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Drunk At Night And Dry In The Morning"
+style = "Folk"
+composer = "Niel Gow"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "a9cd2c6b-20a4-5d3d-9e4f-76cfa6411f75"
+location = "TheSession:2458"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/2458#setting2458, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key a \major
+
+	\partial 4 a'8 b'8 |
+	\repeat volta 2 {
+	cis''2 b'4 |
+	cis''8 b'8 a'8 b'8 cis''4 |
+	e'4 a'4 b'8 cis''8 |
+	d''4 cis''4 b'4 |
+	cis''8 b'8 a'8 b'8 cis''4 |
+	e'8 d'8 cis'8 d'8 e'4 |
+	fis'4 a'4 gis'4 |
+	} \alternative {
+	{
+	a'2 a'8 b'8 |
+	}
+	{
+	a'2. |
+	}
+	}
+	\repeat volta 2 {
+	a'4 e''8 fis''8 e''8 cis''8 |
+	a'4 e''8 fis''8 e''8 cis''8 |
+	a'4 e''4 e''4 |
+	e''4. d''8 cis''4 |
+	a'4 e''8 fis''8 e''8 cis''8 |
+	a'4 e''8 fis''8 e''8 cis''8 |
+	a'4 cis''4 cis''4 |
+	cis''4. b'8 a'8 b'8 |
+	cis''8 b'8 a'8 b'8 cis''4 |
+	e'8 d'8 cis'8 d'8 e'4 |
+	fis'4 a'4 b'8 cis''8 |
+	d''4 cis''4 b'4 |
+	cis''8 b'8 a'8 b'8 cis''4 |
+	e'8 d'8 cis'8 d'8 e'4 |
+	fis'4 a'4 gis'4 |
+	a'2. |
+	}
+	\repeat volta 2 {
+	d''4 fis''8 d''8 fis''8 d''8 |
+	cis''4 e''8 cis''8 e''8 cis''8 |
+	e'4 a'4 b'8 cis''8 |
+	d''4 cis''4 b'4 |
+	d''4 fis''8 d''8 fis''8 d''8 |
+	cis''4 e''8 cis''8 e''8 cis''8 |
+	e'4 a'4 gis'4 |
+	a'2. |
+	}
+	\repeat volta 2 {
+	a'4 fis''4 fis''4 |
+	a'4 e''4 e''4 |
+	a'4 e''4 e''4 |
+	e''4. d''8 cis''4 |
+	a'4 fis''4 fis''4 |
+	a'4 e''4 e''4 |
+	a'4 cis''4 cis''4 |
+	cis''4. b'8 a'8 b'8 |
+	cis''8 b'8 a'8 b'8 cis''4 |
+	e'8 d'8 cis'8 d'8 e'4 |
+	fis'4 a'4 b'8 cis''8 |
+	d''4 cis''4 b'4 |
+	cis''8 b'8 a'8 b'8 cis''4 |
+	e'8 d'8 cis'8 d'8 e'4 |
+	fis'4 a'4 gis'4 |
+	a'2. |
+	}
+	\endBar
+}
+{% endif %}

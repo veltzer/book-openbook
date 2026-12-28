@@ -1,0 +1,88 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Up In The Garret"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "e34234cd-eeff-5c59-9ac3-5c0d0768350e"
+location = "TheSession:3340"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/3340#setting3340, slip jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode A dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	\grace { s8 } s1*9/8 |
+	s1*9/8 |
+	s1*9/8 | \myEndLine
+	s1*9/8 |
+	}
+	\repeat volta 2 {
+	\grace { s8 } s1*9/8 |
+	s1*9/8 |
+	s1*9/8 | \myEndLine
+	s1*9/8 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 9/8
+	\key e \minor
+
+	\partial 8 d''8 |
+	\repeat volta 2 {
+	\grace { e''8 } d''8 c''8 b'8 a'8 b'8 e'8 \grace { b'8 } a'4. |
+	d''8 c''8 b'8 a'8 b'8 a'8 e''8 fis''8 g''8 |
+	d''8 c''8 b'8 a'8 b'8 e'8 \grace { b'8 } a'4 e''8 |
+	d''8 b'8 g'8 \grace { a'8 } g'8 fis'8 g'8 b'8 c''8 d''8 |
+	}
+	\repeat volta 2 {
+	\grace { d''8 } b'8 a'8 b'8 \grace { fis''8 } e''4 d''8 \grace { fis''8 } e''4. |
+	b'4. \grace { fis''8 } e''4 d''8 e''8 fis''8 g''8 |
+	a'8 b'8 b'8 \grace { fis''8 } e''4 d''8 e''8 fis''8 e''8 |
+	d''8 b'8 g'8 \grace { a'8 } g'8 fis'8 g'8 b'8 c''8 d''8 |
+	}
+	\endBar
+}
+{% endif %}

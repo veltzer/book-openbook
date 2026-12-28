@@ -1,0 +1,112 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Denis Doody's"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "e89ba3b6-00c2-5b8c-b359-a5583132d11a"
+location = "TheSession:1338"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/1338#setting35406, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	}
+	\repeat volta 2 {
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	} \alternative {
+	{
+	s2 | \myEndLineVoltaNotLast
+	}
+	{
+	s2 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key e \minor
+
+	\repeat volta 2 {
+	g'8 e'8 e'16 fis'16 e'16 d'16 |
+	b8 e'8 e'4 |
+	fis'16 g'16 fis'16 e'16 d'8. e'16 |
+	fis'8 g'8 a'8 b'16 a'16 |
+	g'8 e'8 e'16 fis'16 e'16 d'16 |
+	b8 e'8 e'8. fis'16 |
+	g'8 a'8 b'8. a'16 |
+	g'8 fis'8 d'4 |
+	}
+	\repeat volta 2 {
+	b'8 e''8 e''16 fis''16 e''16 d''16 |
+	b'8 e''8 e''8. d''16 |
+	b'8 d''8 e''8 fis''8 ~ |
+	fis''8 g''8 e''8 fis''8 |
+	fis''4 fis''8 g''16 fis''16 |
+	e''8 b'8 b'8 a'8 |
+	b'4 e'8. fis'16 |
+	} \alternative {
+	{
+	g'8 a'8 b'8 d''8 |
+	}
+	{
+	g'8 a'8 b'4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

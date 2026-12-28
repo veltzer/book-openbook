@@ -1,0 +1,123 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "An Seanchaí Muimhneach"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "bca25fb7-ad2c-58ee-9202-8b6404c6df5b"
+location = "TheSession:11060"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/11060#setting11060, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode E dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 9.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 17.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key b \minor
+
+	\repeat volta 2 {
+	b'4 e'8 e'8 fis'8 a'8 |
+	b'4 a'8 b'8 cis''8 d''8 |
+	b'4 e'8 e'8 fis'8 a'8 |
+	b'8 a'8 g'8 fis'8 e'8 d'8 |
+	b'4 e'8 e'8 fis'8 a'8 |
+	b'4 a'8 b'8 cis''8 d''8 |
+	a'8 fis'8 d'8 d'8 e'8 fis'8 |
+	fis'8 a'8 g'8 fis'8 e'8 d'8 |
+	}
+	\repeat volta 2 {
+	g''4 e''8 fis''8 e''8 d''8 |
+	e''4 b'8 b'8 a'8 fis'8 |
+	b'4 e'8 e'8 fis'8 a'8 |
+	b'8 a'8 g'8 fis'8 e'8 d'8 |
+	g''8 fis''8 e''8 fis''8 e''8 d''8 |
+	e''8 d''8 b'8 b'16 cis''16 d''8 b'8 |
+	a'8 fis'8 d'8 d'8 e'8 fis'8 |
+	fis'8 a'8 g'8 fis'8 e'8 d'8 |
+	}
+	\repeat volta 2 {
+	e'4. e'8 fis'8 e'8 |
+	e'8 fis'8 e'8 e'4 d'8 |
+	e'8 fis'8 e'8 e'8 fis'8 a'8 |
+	b'8 a'8 g'8 fis'8 e'8 d'8 |
+	e'4. e'8 fis'8 e'8 |
+	e'8 fis'8 e'8 b'16 cis''16 d''8 b'8 |
+	a'8 fis'8 d'8 d'8 e'8 fis'8 |
+	fis'8 a'8 g'8 fis'8 e'8 d'8 |
+	}
+	\endBar
+}
+{% endif %}
