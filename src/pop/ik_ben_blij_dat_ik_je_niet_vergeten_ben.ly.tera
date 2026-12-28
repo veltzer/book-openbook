@@ -1,0 +1,197 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Ik Ben Blij Dat Ik Je Niet Vergeten Ben"
+style = "Pop"
+composer = "Traditional"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "04c0359c-4ebf-53e7-ac3d-f7b72795620b"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Unknown - IK BEN BLIJ DAT IK JE NIET VERGETEN BEN.mxl.
+	- source revision: http://wikifonia.org/node/8713/revisions/12031/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the written key and meter changes at source measure 34.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8*5 bes1*5/8 |
+	f1:7 |
+	bes1 |
+	f1:7 | \myEndLine
+	bes1 |
+	f1:7 |
+	bes1 |
+	f1:7 | \myEndLine
+	bes2 bes2 |
+	bes2 ees2 |
+	f2:7 bes2 |
+	c2:7 f2:7 | \myEndLine
+	bes1 |
+	s2 ees2 |
+	f2:7 bes2 |
+	ees2 f2:7 | \myEndLine
+	bes2 bes2:7 |
+	ees2 f2:7 |
+	bes2 bes2:7 |
+	ees2 f2:7 | \myEndLine
+	bes1 |
+	ees2 f2 |
+	g2:m f2:7 |
+	bes2 f2:7 | \myEndLine
+	bes1 |
+	f1:7 |
+	bes1 |
+	f1:7 | \myEndLine
+	bes1 |
+	f1:7 |
+	bes1 |
+	f1:7 | \myEndLine
+	bes1 |
+	\repeat volta 2 {
+	b2 e2 |
+	fis2:7 b2 |
+	e2 fis2:7 | \myEndLine
+	b1 |
+	s2 e2 |
+	fis2:7 b2 |
+	e2 fis2:7 | \myEndLine
+	b1 |
+	e2 fis2:7 |
+	b1 |
+	e2 fis2:7 | \myEndLine
+	b1 |
+	e2 fis2:7 |
+	gis2:m fis2:7 |
+	b2 fis2:7 |
+	} \alternative {
+	{
+	b1 | \myEndLineVoltaNotLast
+	}
+	{
+	b1 | \myEndLineVoltaLast
+	}
+	}
+	fis1:7 |
+	b1 |
+	fis1:7 |
+	b1 | \myEndLine
+	fis1:7 |
+	b1 |
+	fis1:7 |
+	b1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\partial 8*5 d'8 es'8 d'8 c'8 d'8 |
+	es'8 es'8 r8 es'16 es'16 f'8 es'8 d'8 es'8 |
+	f'4. f'8 d'8 f'8 bes'8. a'16 |
+	a'8 bes'8 a'8 g'8 f'8 g'8 f'8 es'8 |
+	\textMark \markup { \musicglyph "scripts.segno" } d'8 f'8 r8 d'8 es'8 d'8 c'8 d'8 |
+	es'8 es'8 r8 es'16 es'16 f'8 es'8 d'8 es'8 |
+	f'4. f'8 d'8 f'8 bes'8. a'16 |
+	\tuplet 3/2 { c''16 d''16 c''16 } bes'8 a'8 g'8 \tuplet 3/2 { f'16 g'16 f'16 } es'8 d'8 c'8 |
+	bes8 c'16 d'16 es'16 f'16 g'16 a'16 bes'8 f'8 f'8 f'8 |
+	f'8. bes16 bes8 bes8 g'8. bes16 bes8 bes8 |
+	c'8 c'8 c'8 d'8 d'4 r8 f'8 |
+	g'8. g'16 g'8 g'8 f'8 c'8 c'8 d'8 |
+	d'2 r8 f'8 f'8 f'8 |
+	f'8. bes16 bes8 bes8 g'8. bes16 bes8 bes8 |
+	c'8. c'16 c'8 bes8 bes8 r8 r4 |
+	g'8. f'16 es'8 d'8 c'8 c'8 c'8 bes8 |
+	bes2 r8 f'8 f'8 f'8 |
+	g'8. g'16 g'8 g'8 f'8 c'8 c'8 c'8 |
+	d'4. r8 r8 f'8 f'8 f'8 |
+	g'8. f'16 es'8 d'8 c'8 c'8 c'8 d'8 |
+	d'2 r8 f'8 f'8 f'8 |
+	g'8. f'16 es'8 d'8 c'8 c'8 f'8 f'8 |
+	g'8. g'16 bes'8 bes'8 a'8 a'8 a'8 a'8 |
+	bes'8. bes16 bes8 bes8 c'8 c'8 c'8 bes8 |
+	\textMark \markup { \musicglyph "scripts.segno" } bes8 r8 r8 d'8 es'8 d'8 c'8 d'8 |
+	es'8 es'8 r8 es'16 es'16 f'8 es'8 d'8 es'8 |
+	f'4. f'8 d'8 f'8 bes'8. a'16 |
+	a'8 bes'8 a'8 g'8 f'8 g'8 f'8 es'8 |
+	d'8 f'8 r8 d'8 es'8 d'8 c'8 d'8 |
+	es'8 es'8 r8 es'16 es'16 f'8 es'8 d'8 es'8 |
+	f'4. f'8 d'8 f'8 bes'8. a'16 |
+	\tuplet 3/2 { c''16 d''16 c''16 } bes'8 a'8 g'8 \tuplet 3/2 { f'16 g'16 f'16 } es'8 d'8 c'8 |
+	bes8 c'16 d'16 es'16 f'16 g'16 a'16 bes'8 fis'8 fis'8 fis'8 |
+	\repeat volta 2 {
+	\key b \major fis'8. b16 b8 b8 gis'8. b16 b8 b8 |
+	cis'8 cis'8 cis'8 dis'8 dis'4 r8 fis'8 |
+	gis'8. gis'16 gis'8 gis'8 fis'8 cis'8 cis'8 dis'8 |
+	dis'2 r8 fis'8 fis'8 fis'8 |
+	fis'8. b16 b8 b8 gis'8. b16 b8 b8 |
+	cis'8. cis'16 cis'8 b8 b8 r8 r4 |
+	gis'8. fis'16 e'8 dis'8 cis'8 cis'8 cis'8 b8 |
+	b2 r8 fis'8 fis'8 fis'8 |
+	gis'8. gis'16 gis'8 gis'8 fis'8 cis'8 cis'8 cis'8 |
+	dis'4. r8 r8 fis'8 fis'8 fis'8 |
+	gis'8. fis'16 e'8 dis'8 cis'8 cis'8 cis'8 dis'8 |
+	dis'2 r8 fis'8 fis'8 fis'8 |
+	gis'8. fis'16 e'8 dis'8 cis'8 cis'8 fis'8 fis'8 |
+	gis'8. gis'16 b'8 b'8 ais'8 ais'8 ais'8 ais'8 |
+	b'8. b16 b8 b8 cis'8 cis'8 cis'8 b8 |
+	} \alternative {
+	{
+	b4 r8 r8 r8 fis'8 fis'8 fis'8 |
+	}
+	{
+	b8 r8 r8 dis'8 e'8 dis'8 cis'8 dis'8 |
+	}
+	}
+	e'8 e'8 r8 e'16 e'16 fis'8 e'8 dis'8 e'8 |
+	fis'4. fis'8 dis'8 fis'8 b'8. ais'16 |
+	ais'8 b'8 ais'8 gis'8 fis'8 gis'8 fis'8 e'8 |
+	dis'8 fis'8 r8 dis'8 e'8 dis'8 cis'8 dis'8 |
+	e'8 e'8 r8 e'16 e'16 fis'8 e'8 dis'8 e'8 |
+	fis'4. fis'8 dis'8 fis'8 b'8. ais'16 |
+	\tuplet 3/2 { cis''16 dis''16 cis''16 } b'8 ais'8 gis'8 \tuplet 3/2 { fis'16 gis'16 fis'16 } e'8 dis'8 cis'8 |
+	b8 cis'16 dis'16 e'16 fis'16 gis'16 ais'16 b'8 r8 r4 |
+	\endBar
+}
+{% endif %}

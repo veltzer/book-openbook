@@ -1,0 +1,141 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Bone Vamp"
+style = "Jazz"
+composer = "Mark Zanter"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e776ebb4-c55a-5606-9e37-866ac7118ea8"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Mark Zanter - Bone Vamp.mxl.
+	- source revision: http://wikifonia.org/node/1283/revisions/1689/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- converted archived MusicXML forward elements to spacer rests.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 29, 2, 4, 22, 24: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+	- check the first ending at source measure 6: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	s2 c4.:m7 des8:maj7 |
+	s1 |
+	s2 c4.:m7 f8:m7 | \myEndLine
+	s2.. aes8:maj7 |
+	} \alternative {
+	{
+	s1 |
+	g2:m7.5- c4.:7.9- f8:m7 |
+	s1 | \myEndLine
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	g2:m7.5- c4.:7.9- f8:maj7 |
+	s1 |
+	s2.. des8:maj7 |
+	s1 | \myEndLine
+	s1 |
+	aes1:maj7 |
+	s2.. des8:maj7 |
+	s1 | \myEndLine
+	bes2..:7 g8:m7.5- |
+	s1 |
+	c1:7.9- |
+	s2 c4.:m7 des8:maj7 | \myEndLine
+	s1 |
+	s2 c4.:m7 f8:m7 |
+	s2.. aes8:maj7 |
+	s1 | \myEndLine
+	g2:m7.5- c4.:7.9- f8:maj7 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key as \major
+
+	s2 es'8 c'8 f'8 es'8 ~ |
+	\repeat volta 2 {
+	<< { \voiceOne es'2 s2 } \new Voice { \voiceTwo s2 bes4. bes8 } >> \oneVoice |
+	<< { \voiceOne s2 es'8 c'8 g'8 es'8 ~ } \new Voice { \voiceTwo bes2 s2 } >> \oneVoice |
+	<< { \voiceOne es'2 s2 } \new Voice { \voiceTwo s2 bes4. bes8 } >> \oneVoice |
+	<< { \voiceOne s2 es'8 c'8 f'8 es'8 ~ } \new Voice { \voiceTwo bes2 s2 } >> \oneVoice |
+	} \alternative {
+	{
+	es'2. es'4 |
+	es'4 es'4 des'8 des'4 c'8 ~ |
+	c'1 |
+	r2 es'8 c'8 f'8 es'8 ~ |
+	}
+	{
+	es'2. es'4 |
+	}
+	}
+	es'4 es'4 des'8 des'4 c'8 ~ |
+	c'1 |
+	r2 as'8 f'8 bes'8 as'8 ~ |
+	as'2 r8 <es' g'>4 <f'~ as'~>8 |
+	<f' as'>8 <f' as'>4 <f' as'>8 <es' g'>4 <des' f'>4 |
+	<c' es'>1 |
+	r2 as'8 f'8 bes'8 as'8 ~ |
+	as'1 |
+	r2 g'8 f'8 bes'8 g'8 ~ |
+	g'1 |
+	r2 es'8 c'8 f'8 es'8 ~ |
+	<< { \voiceOne es'2 s2 } \new Voice { \voiceTwo s2 bes4. bes8 } >> \oneVoice |
+	<< { \voiceOne s2 es'8 c'8 g'8 es'8 ~ } \new Voice { \voiceTwo bes2 s2 } >> \oneVoice |
+	<< { \voiceOne es'2 s2 } \new Voice { \voiceTwo s2 bes4. bes8 } >> \oneVoice |
+	<< { \voiceOne s2 es'8 c'8 f'8 es'8 ~ } \new Voice { \voiceTwo bes2 s2 } >> \oneVoice |
+	es'2. es'4 |
+	es'4 es'4 des'8 des'4 c'8 ~ |
+	c'1 |
+	r2 es'8 c'8 f'8 es'8 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,119 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "An die Musik"
+style = "Classical"
+composer = "Franz Schubert"
+poet = "Franz von Schober"
+piece = "Classical"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "91ff756a-b4c3-5457-967d-98be47769c82"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Franz Peter Schubert - An die Musik.mxl.
+	- source revision: http://wikifonia.org/node/7678/revisions/10595/view.
+	- taken from the archive for the classical book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept archived grace notes as LilyPond grace notes.
+	- extracted the lead part (part 1) from the archived multi-part score.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	\repeat volta 2 {
+	s1 |
+	s1 | \myEndLine
+	\grace { s8 } s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	\grace { s8 } s1 |
+	s1 |
+	s1 | \myEndLine
+	\grace { s4 } s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 112
+	\time 2/2
+	\key d \major
+
+	R1 |
+	R1 |
+	\repeat volta 2 {
+	r4 a'4 d''4 d''4 |
+	fis'2. b'4 |
+	\grace { b'8 } d'4. d'8 fis'8 e'8 d'8 e'8 |
+	fis'4 d'4 r2 |
+	r4 a'4 b'4 b'4 |
+	cis'4. cis'8 d'4. d'8 |
+	fis'8 e'8 d'8 e'8 fis'2 |
+	R1 |
+	r4 d''4 e''4. g'8 |
+	fis'4 a'2 b'8 cis''8 |
+	d''4. fis''8 e''8 cis''8 a'8 g'8 |
+	\grace { g'8 } fis'4 fis'4 r4 a'4 |
+	b'4. b'8 b'4 cis''8 d''8 |
+	d''4. d''8 fis''4. e''8 |
+	\grace { e''4 } d''2 r8 b'8 cis''8 d''8 |
+	d''4 fis'8 fis'8 a'4 cis'8 cis'8 |
+	d'2 r2 |
+	R1 |
+	R1 |
+	R1 |
+	}
+	R1 |
+	\endBar
+}
+{% endif %}

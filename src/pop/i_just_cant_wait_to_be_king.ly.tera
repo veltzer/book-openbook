@@ -1,0 +1,188 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Just Can't Wait to Be King"
+style = "Pop"
+composer = "Elton John"
+poet = "Tim Rice"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e15509e5-8cbe-5f8c-a7b3-3d3ac80f0b97"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Elton John - Bb, Tim Rice - I Just Can't Wait to be King .mxl.
+	- source revision: http://wikifonia.org/node/11668/revisions/22979/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 55, 56.
+	- converted archived MusicXML forward elements to spacer rests.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 50, 52, 54, 56: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	g1 |
+	g1 |
+	s1 | \myEndLine
+	s1 |
+	g1 |
+	s1 |
+	s1 | \myEndLine
+	e1/g |
+	a1 |
+	d1 |
+	c1 | \myEndLine
+	g1 |
+	s1 |
+	c1 |
+	a1:m | \myEndLine
+	d1/ges |
+	d1:sus4/g |
+	c1 |
+	d1 | \myEndLine
+	c1 |
+	d1/g |
+	s1 |
+	g1 | \myEndLine
+	d1/g |
+	c1 |
+	s1 |
+	g1 | \myEndLine
+	d1/g |
+	s1 |
+	s1 |
+	a1 | \myEndLine
+	d1 |
+	c1 |
+	g1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	des1 |
+	bes1:m |
+	ees1/g |
+	ees1:sus4/aes | \myEndLine
+	des1 |
+	ees1 |
+	des1 |
+	ees1 | \myEndLine
+	des1 |
+	ees1 |
+	des1:7^5 |
+	aes1 | \myEndLine
+	des1:7^5 |
+	aes1 |
+	des2:7^5 |
+	ees1 | \myEndLine
+	s1 |
+	aes1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2. r8. d'16 |
+	d'16 d'8 e'8 g'8 b'8 a'8 g'4 d'16 |
+	e'16 g'8 g'8 a'8 g'4 d'8 d'8 e'16 |
+	r8 g'8 g'8 g'8 bes'16 a'8 g'8 g'8 bes'16 |
+	r8 bes'8 bes'16 a'8 g'4 r4 d'16 |
+	d'16 d'8 e'8 g'8 b'8 a'8 g'4 d'16 |
+	e'16 g'8 g'8 a'16 g'2 r16 d'16 |
+	e'16 g'8 g'8 e'8. bes'16 a'8 g'4 g'16 |
+	b'16 g'8 g'8 g'16 g'2 d'8 |
+	e'8 g'8 g'8 g'8 g'8 g'8 b'8 g'8 |
+	a'2. e'16 g'8 bes'16 ~ |
+	bes'4 a'8 g'8 d''4 a'16 g'16 g'8 ~ |
+	g'4 r2. |
+	r2. e'16 g'16 g'16 g'16 |
+	a'8 g'4 r4. e'16 g'16 g'16 g'16 |
+	b'8 a'4 r4. e'16 g'16 g'16 g'16 |
+	b'8 a'4 r4. e'16 g'16 g'16 g'16 |
+	c''4 b'2. |
+	e'8 g'8 g'8 e'8 g'4 b'8 g'8 |
+	a'4 r2. |
+	bes'8 bes'8 a'8 g'8 a'4 a'8 g'8 |
+	g'4 r2. |
+	r2.. d'8 |
+	d'8 d'8 g'8. g'16 b'16 a'8 g'4 g'16 |
+	b'8 a'8 g'8 a'8 g'2 |
+	e'8 g'8 g'16 e'8 g'8 a'8. g'16 a'8 b'16 |
+	r8 b'8 b'16 a'16 g'2 d'8 |
+	g'8 g'8 g'8 g'8 a'16 g'8 g'8 a'8. |
+	b'16 b'8 b'8. a'16 g'4 g'8 g'8 e'16 |
+	r8 g'8 g'8 e'8 g'8 g'16 g'8 g'8 b'16 |
+	r8 b'8 b'8 a'8 g'32. r4 r16 r64 d'8 |
+	e'8 g'8 g'8 g'8 g'8 g'8 b'8 g'8 |
+	a'2. e'16 g'8 bes'16 ~ |
+	bes'4 a'8 g'8 d''4 a'16 g'16 g'8 ~ |
+	g'4 r2. |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	r2. f'16 gis'16 gis'16 gis'16 |
+	bes'8 gis'2 r8 f'16 gis'16 gis'16 gis'16 |
+	c''8 bes'2 r8 f'16 gis'16 gis'16 gis'16 |
+	c''8 bes'2 r8 gis'16 gis'16 gis'16 gis'16 |
+	cis''8 c''4. r4. es'8 |
+	<cis' f'>8 gis'16 <c' es' gis'>8. gis'16 <cis' f' gis'>8. gis'16 <f' gis' c''>8 gis'8. |
+	<< { \voiceOne <es' g'>1 } \new Voice { \voiceTwo bes'2.. es'8 } >> \oneVoice |
+	<cis' f'>8 gis'16 <c' es' gis'>8. gis'16 <cis' f' gis'>8. gis'16 <f' gis' c''>8 gis'8. |
+	<< { \voiceOne <es' g'>1 } \new Voice { \voiceTwo bes'2.. es'8 } >> \oneVoice |
+	<cis' f'>8 gis'16 <c' es' gis'>8. gis'16 <cis' f' gis'>8. gis'16 <f' gis' c''>8 gis'8. |
+	<< { \voiceOne es'1 } \new Voice { \voiceTwo <g' bes'>2. f'16 gis'8 <cis' f' b'>16 } >> \oneVoice |
+	<cis' f' b'>4 <cis' f' bes'>8 gis'8 <es' g' bes'>4 <cis' es' bes'>16 gis'8. |
+	<< { \voiceOne c'1 } \new Voice { \voiceTwo <es' gis'>2. f'16 gis'8 <cis' f' b'>16 } >> \oneVoice |
+	<cis' f' b'>4 <cis' f' bes'>8 gis'8 <es' g' bes'>4 <cis' es' bes'>16 gis'8. |
+	<< { \voiceOne c'1 } \new Voice { \voiceTwo <es' gis'>2. f'16 gis'8 <cis' f' b'>16 } >> \oneVoice |
+	\time 2/4 <cis' f' b'>4 <cis' f' bes'>8 gis'8 |
+	\time 4/4 << { \voiceOne bes'1 ~ } \new Voice { \voiceTwo <es' g'>2 bes'2 } \new Voice { \voiceThree s2 <g' es'' g''>2 } >> \oneVoice |
+	<< { \voiceOne bes'2 s2 } \new Voice { \voiceTwo bes'2 s2 } \new Voice { \voiceThree <bes' es'' g'' bes''>2 <es'' es'''>4 bes'16 gis'8. } >> \oneVoice |
+	<< { \voiceOne gis'2. s4 } \new Voice { \voiceTwo r16 c''16 es''16 <c'' es'' gis''>8 <c'' es'' gis''>8 gis''16 <cis'' f''>8 cis''16 <c'' es''>4 r16 } >> \oneVoice |
+	gis'16 c''16 es''16 <c'' es'' gis''>8 <c'' es'' gis''>8 es''16 <c'' es'' gis''>4 gis4 |
+	\endBar
+}
+{% endif %}

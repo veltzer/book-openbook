@@ -1,0 +1,84 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Just Dropped In (To See What Condition My Condition Was In)"
+style = "Rock"
+composer = "Mickey Newbury"
+poet = "Mickey Newbury"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "bc096eb1-0abc-5b45-9101-44afef93bc72"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Mickey Newbury - Just Dropped In (To See What Condition My Condition Was In).mxl.
+	- source revision: http://wikifonia.org/node/18071/revisions/23931/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- transposed the archived transposing part (key, melody and chords) into concert pitch.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	a1:m |
+	d1:7 |
+	a1:m | \myEndLine
+	d1:7 |
+	a1:m |
+	d1:7 |
+	e1:7 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 4 a'4 ~ |
+	a'8 c''8 a'4 c''8 a'8 r4 |
+	r8 a16 a16 c'8 d'8 e'8 e'8 \tuplet 3/2 { es'16 d'16 c'16 } a8 |
+	d'8 d'8 r4 r8 a'8 ~ a'8 c''8 |
+	a'4 c''8 a'8 r8 c'8 d'8 e'8 |
+	r8 a8 c'16 d'16 r8 r8 a8 c'16 d'8 c'16 |
+	r16 c'16 r8 r8 a8 c'16 d'16 r8 c'8 d'8 |
+	dis'16 e'16 e'8 e'8. e'16 ~ e'16 e'16 e'8 r16 e'8. |
+	e'2 \tuplet 3/2 { d'16 es'16 d'16 } c'8 d'8 c'8 |
+	\endBar
+}
+{% endif %}

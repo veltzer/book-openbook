@@ -1,0 +1,81 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Strasbourg / St. Denis"
+style = "Jazz"
+composer = "Roy Hargrove"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "87ada39a-7f6f-509e-953d-4a9f3df52bcb"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Roy Hargrove - Strasbourg St. Denis.mxl.
+	- source revision: http://wikifonia.org/node/6721/revisions/29690/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- transposed the archived transposing part (key, melody and chords) into concert pitch.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	aes1*5/8:m7 bes4.:m7 |
+	ces1:maj7 |
+	aes2:m7 bes2:m7 |
+	ces1:maj7 | \myEndLine
+	aes2:m7 bes2:m7 |
+	ces2:maj7 des2:sus4 |
+	ges1:maj7 |
+	ees1:7.9- |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key des \major
+
+	ges''16 es''16 des''16 es''16 bes'16 as'16 ges'16 bes'16 des'8 as'8 ges'4 ~ |
+	ges'1 |
+	ges''16 es''16 des''16 es''16 bes'16 as'16 ges'16 bes'16 des'8 as'8 ges'4 ~ |
+	ges'1 |
+	ges''16 es''16 des''16 es''16 bes'16 as'16 ges'16 bes'16 des'8 as'8 ges'4 ~ |
+	ges'4. es'16 ges'16 bes'4 as'8. ges'16 |
+	f'8. es'16 des'4 bes8 des'8 es'8 fes'8 ~ |
+	fes'8 ges'4 es'2 r8 |
+	\endBar
+}
+{% endif %}

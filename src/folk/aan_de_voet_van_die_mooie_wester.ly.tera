@@ -1,0 +1,176 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Aan de voet van die mooie Wester"
+style = "Folk"
+composer = "Traditional Dutch"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b1d9ace5-548a-53e5-9017-797b316921fc"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Arr. H. Laukens - Aan De Voet Van Die Mooie Wester.mxl.
+	- source revision: http://wikifonia.org/node/7895/revisions/10918/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- converted archived MusicXML forward elements to spacer rests.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 36, 8, 24: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	g2. |
+	d2.:7 |
+	g2. | \myEndLine
+	s2. |
+	g2. |
+	bes2.:dim |
+	a4:m7 d2:7 | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	g2. | \myEndLine
+	s2. |
+	s2. |
+	bes2.:dim |
+	d2 e4:m | \myEndLine
+	b2:7 c4:dim |
+	a2.:7 |
+	s2. |
+	d2.:7 | \myEndLine
+	s2. |
+	d2.:7 |
+	s2. |
+	g2. | \myEndLine
+	s2. |
+	e2.:7 |
+	s2. |
+	a2.:m | \myEndLine
+	s2. |
+	c2. |
+	cis2.:dim |
+	g2. | \myEndLine
+	s2. |
+	a2.:7 |
+	s2. |
+	d2. | \myEndLine
+	d2.:aug |
+	g2. |
+	e2.:7 |
+	a2.:7 | \myEndLine
+	s2. |
+	d2.:7 |
+	s2. |
+	g2. | \myEndLine
+	s2. |
+	s2 g4:7 |
+	e2.:7 |
+	a2. | \myEndLine
+	c2.:m |
+	g2. |
+	d2.:7 |
+	g2. | \myEndLine
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \major
+
+	\partial 4 << { \voiceOne es'4 } \new Voice { \voiceTwo g'8 a'8 } >> \oneVoice |
+	<d' b'>4 <b d'>4. <d' b'>8 |
+	<e' fis' c''>4 <d' fis' b'>4 <c' fis' a'>4 |
+	<b d' g'>2. |
+	\textMark \markup { \musicglyph "scripts.segno" } <g' b' d'' g''>4 r4 d'4 |
+	<< { \voiceOne d'2. } \new Voice { \voiceTwo a'4 g'4. fis'8 } >> \oneVoice |
+	<< { \voiceOne cis'2. } \new Voice { \voiceTwo e'4 fis'4. g'8 } >> \oneVoice |
+	<< { \voiceOne c'2 d'4 } \new Voice { \voiceTwo g'4 fis'2 } >> \oneVoice |
+	<< { \voiceOne fis'2 d'4 } \new Voice { \voiceTwo c'4 a4 s4 } >> \oneVoice |
+	<< { \voiceOne c'2. } \new Voice { \voiceTwo fis'4 e'4 d'4 } >> \oneVoice |
+	<< { \voiceOne c'2. } \new Voice { \voiceTwo fis'4 a'4. fis'8 } >> \oneVoice |
+	<< { \voiceOne e'2. ~ } \new Voice { \voiceTwo b4 a4 g4 } >> \oneVoice |
+	<b e'>2 d'4 |
+	<< { \voiceOne g2. } \new Voice { \voiceTwo d'4 e'4 fis'4 } >> \oneVoice |
+	<< { \voiceOne <g cis'>2. } \new Voice { \voiceTwo g'4 fis'4 e'4 } >> \oneVoice |
+	<< { \voiceOne fis'4 a'2 ~ } \new Voice { \voiceTwo d'2 e'4 } >> \oneVoice |
+	<dis' a'>2 <c' b'>4 |
+	<< { \voiceOne cis'2. } \new Voice { \voiceTwo a'4 e'4. fis'8 } >> \oneVoice |
+	<b cis' g'>4 <a cis' fis'>4 <g cis' e'>4 |
+	<fis~ a~ d'~>2. |
+	<fis a d'>2 d'4 |
+	<< { \voiceOne c'2. } \new Voice { \voiceTwo a'4 gis'4 a'4 } >> \oneVoice |
+	<< { \voiceOne c'2. } \new Voice { \voiceTwo e'4 fis'4. a'8 } >> \oneVoice |
+	<< { \voiceOne b2. } \new Voice { \voiceTwo g'4 d'2 } \new Voice { \voiceThree b2 s4 } >> \oneVoice |
+	<< { \voiceOne d'2 d'4 } \new Voice { \voiceTwo b2 s4 } >> \oneVoice |
+	<d' e' b'>4 <d' e' b'>4. <d' e' b'>8 |
+	<e' gis' c''>4 <e' gis' c''>4. <d' gis' b'>8 |
+	<c'~ e'~ a'~>2. |
+	<c' e' a'>2 g'4 |
+	<< { \voiceOne e'2. } \new Voice { \voiceTwo g'4 fis'4 g'4 } >> \oneVoice |
+	<< { \voiceOne e'2. } \new Voice { \voiceTwo bes'4 a'4 g'4 } >> \oneVoice |
+	<d' g' b'>4 <d'~ g'~ b'~ d''~>2 |
+	<d' g' b' d''>2 <d' g' b'>8 <d' g' b'>8 |
+	<< { \voiceOne cis'2. ~ } \new Voice { \voiceTwo b'4 e'4 e'4 } >> \oneVoice |
+	<< { \voiceOne cis'2. } \new Voice { \voiceTwo e'4 fis'4 g'4 } >> \oneVoice |
+	<c'~ fis'~ a'>2. |
+	<c' fis' ais'>2 d'8 d'8 |
+	<d' g' b'>2 <d' g' b'>8 <d' g' b'>8 |
+	<< { \voiceOne <gis' c''>2 <gis' b'>4 } \new Voice { \voiceTwo e'4 es'4 d'4 } >> \oneVoice |
+	<cis'~ g' a'>2. |
+	<cis' e'>2 dis'8 e'8 |
+	<< { \voiceOne fis'2 e'8 fis'8 } \new Voice { \voiceTwo c'2. } >> \oneVoice |
+	<< { \voiceOne <d' fis' a'>4 <c' fis'>4. <ais fis'>8 } \new Voice { \voiceTwo s4 a'4. s8 } >> \oneVoice |
+	<b~ e'~>2. |
+	<b e'>2 d'8 d'8 |
+	<d' g' b'>2 <d' g' b'>4 |
+	<e' gis' c''>2 <d' gis' b'>4 |
+	<cis' e' a'>2. |
+	<< { \voiceOne <c' g'>2 es'4 } \new Voice { \voiceTwo s2 g'8 a'8 } >> \oneVoice |
+	<d' g' b'>4 <b d'>4. <d' g' b'>8 |
+	<e' fis' c''>4 <d' fis' b'>4 <c' fis' a'>4 |
+	<b d' g'>2. |
+	\textMark \markup { \musicglyph "scripts.segno" } <g' b' d'' g''>4 r4 d'4 ^ "Fine" |
+	\endBar
+}
+{% endif %}

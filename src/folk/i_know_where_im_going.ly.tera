@@ -1,0 +1,114 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Know Where I'm Going"
+style = "Folk"
+composer = "Traditional Scottish"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b17c5243-9954-57ce-a136-84f566618b43"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/traditional Celtic - I Know Where I'm Going.mxl.
+	- source revision: http://wikifonia.org/node/15980/revisions/21284/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 1, 3, 5, 9, 11, 13; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s4 ees1*1/12 ees1*1/12 ees1*1/12 f16..:m7 f16..:m7 f16..:m7 f16..:m7 ees16 |
+	ees2/g aes2 |
+	ees2/g f4:m7 f4:m7 |
+	bes1:7 | \myEndLine
+	ees2 ees16 ees16 ees16 ees16 ees16.:7 ees16.:7 ees16 |
+	c1:m7 |
+	f1:m7 |
+	bes1:7 | \myEndLine
+	ees2 f4:m f4:m |
+	ees2/g aes2 |
+	ees2/g f4:m9 f4:m9 |
+	bes1:7 | \myEndLine
+	ees2 ees8/d ees8/d ees8:7/des ees8:7/des |
+	c1:m7 |
+	f1:m9 |
+	} \alternative {
+	{
+	bes1:7 | \myEndLineVoltaNotLast
+	}
+	{
+	bes1:7 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key es \major
+
+	\repeat volta 2 {
+	<< { \voiceOne r4 es'4 es'4 f'8 g'8 } \new Voice { \voiceTwo r4 es'8 es'8 f'4 f'8 r8 } >> \oneVoice |
+	es'8 es'8 es'2 r8 bes8 |
+	g'4 g'4 g'4 g'8 as'8 |
+	g'4 f'2. |
+	<< { \voiceOne r4 bes'4 bes'4 bes'8 bes'8 } \new Voice { \voiceTwo bes4 bes'8 bes'8 r2 } >> \oneVoice |
+	bes'4 es'2 es'8 es'8 |
+	f'4 g'4 as'4 g'4 |
+	g'4 f'2 bes4 |
+	es'4 es'4 f'8 f'8 g'4 |
+	es'2. bes4 |
+	g'4 g'4 g'4 as'4 |
+	g'4 f'2. |
+	bes'4. bes'8 bes'8 bes'8 bes'4 |
+	bes'4 es'2 es'8 es'8 |
+	f'4 g'4 as'4 g'4 |
+	} \alternative {
+	{
+	g'4 f'2. |
+	}
+	{
+	g'4 f'2. \fermata |
+	}
+	}
+	\endBar
+}
+{% endif %}

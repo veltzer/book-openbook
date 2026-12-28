@@ -1,0 +1,129 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Somebody Prayed for Me"
+style = "Gospel"
+composer = "Robert Sterling"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "251350da-68d3-5cf7-baf9-e76c27c586bd"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Robert Sterling - Somebody prayed for me.mxl.
+	- source revision: http://wikifonia.org/node/19883/revisions/26237/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- transposed the archived transposing part (key, melody and chords) into concert pitch.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 5, 9, 24, 26, 28: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 95
+	\time 4/4
+	\key c \major
+
+	c'8 d'8 e'2 d'8 c'8 |
+	e'4. d'8 c'8 f'4. |
+	e'8 d'8 f'2 r8 d'8 |
+	f'4. e'8 d'8 f'4. |
+	g'4 d'8 e'16 d'16 e'4. r8 |
+	e'4. f'8 g'8 e'4. |
+	r8 f'4. g'8 a'8 f'4 ~ |
+	f'8 d'4. e'8 f'8 <f' d''~>8 <e'~ d''~>8 |
+	<e' d''>8 <c' c''>8 <c'~ d''>4 <c' c''>2 |
+	g'8 g'8 g'8 g'4 f'8 e'8 g'8 ~ |
+	g'8 g'8 g'4 e'4 f'8 f'8 |
+	f'8 f'4 e'8 d'8 f'4. |
+	r8 f'8 f'8 f'8 f'4 e'8 d'8 |
+	f'4 f'8 f'4 g'4 r8 |
+	e'8 e'8 e'8 e'4 e'8 f'8 g'8 ~ |
+	g'8 r8 a'8 a'8 a'8 a'4 g'8 |
+	f'8 a'8 a'8 a'8 a'4 b'8 e'8 |
+	c''8 c''8 c''8 c''4 b'8 a'8 e'8 ~ |
+	e'8 r8 e'8 e'8 e'8 e'4 f'8 |
+	g'8 c'4 c'8 d'4 e'8. r16 |
+	f'8 f'8 f'8 f'8. e'8. c'8 c'8 ~ ^ "To Coda" |
+	c'2 r4 r4 |
+	f'8 ^ "Coda" f'8 f'8 f'8 ~ f'2 |
+	a'8 a'8 a'8 g'4 a'8 b'4 |
+	g'8 g'8 g'8 g'8 ~ g'2 |
+	bes'8 bes'8 bes'8 a'4 g'8 e'4 |
+	f'8 f'8 f'8 f'8 ~ f'2 |
+	f'8 f'8 f'8 f'4. e'8 c'8 |
+	c'2 r2 |
+	\endBar
+}
+{% endif %}

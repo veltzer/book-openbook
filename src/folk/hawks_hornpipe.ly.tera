@@ -1,0 +1,137 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Hawk's Hornpipe"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "17c56bbc-a789-56ad-b9c5-6e24d632601f"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/traditional Irish hornpipe - collected by J. McFadden - Hawk's Hornpipe.mxl.
+	- source revision: http://wikifonia.org/node/14839/revisions/19839/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 19.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat ending after source measure 9: the archive omits a second-ending bracket after the backward repeat.
+	- check the repeat ending after source measure 19: the archive omits a second-ending bracket after the backward repeat.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 e4 |
+	\repeat volta 2 {
+	a1 |
+	e1 |
+	e1 | \myEndLine
+	e1 |
+	a1 |
+	d1 |
+	a1 |
+	} \alternative {
+	{
+	a1 | \myEndLineVoltaLast
+	}
+	{
+	}
+	}
+	a1 |
+	\repeat volta 3 {
+	e1 |
+	a1 |
+	e1 | \myEndLine
+	e1 |
+	e1 |
+	a1 |
+	a1 |
+	} \alternative {
+	{
+	a1 | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	{
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key a \major
+
+	\partial 4 e''8 d''8 |
+	\repeat volta 2 {
+	cis''4 e'8 fis'8 gis'4 e'8 fis'8 |
+	gis'8 fis'8 gis'8 a'8 gis'8 a'8 cis''8 d''8 |
+	e''8 gis''8 e''8 cis''8 a'8 d''8 cis''8 a'8 |
+	gis'8 fis'8 e'8 fis'8 gis'4 fis'8 gis'8 |
+	a'8 gis'8 a'8 b'8 cis''8 b'8 cis''8 a'8 |
+	d''8 cis''8 d''8 e''8 gis''4 fis''8 gis''8 |
+	\tuplet 3/2 { a''8 gis''8 fis''8 } gis''8 e''8 fis''8 d''8 e''8 cis''8 |
+	} \alternative {
+	{
+	a'4 \tuplet 3/2 { a'8 a'8 a'8 } a'8 gis'8 a'8 b'8 |
+	}
+	{
+	}
+	}
+	a'4 \tuplet 3/2 { a'8 a'8 a'8 } a'8 cis''8 e''8 fis''8 |
+	\repeat volta 3 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) gis''8 fis''8 gis''8 a''8 gis''8 fis''8 e''8 d''8 |
+	cis''8 d''8 e''8 fis''8 gis''8 fis''8 e''8 d''8 |
+	e''8 a''8 a''8 b''8 cis'''8 b''8 a''8 gis''8 |
+	e''4 a''4 a''4 e''8 fis''8 |
+	\tuplet 3/2 { gis''8 fis''8 e''8 } a''8 fis''8 \tuplet 3/2 { gis''8 fis''8 e''8 } d''8 b'8 |
+	cis''8 d''8 e''8 fis''8 gis''4 fis''8 gis''8 |
+	\tuplet 3/2 { a''8 gis''8 fis''8 } gis''8 e''8 fis''8 d''8 e''8 cis''8 |
+	} \alternative {
+	{
+	a'4 \tuplet 3/2 { a'8 a'8 a'8 } a'8 cis''8 e''8 fis''8 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 3/4) a'4 \tuplet 3/2 { a'8 a'8 a'8 } a'4 |
+	}
+	{
+	}
+	}
+	\endBar
+}
+{% endif %}

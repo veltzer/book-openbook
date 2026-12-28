@@ -1,0 +1,151 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Sweet Mama"
+style = "Jazz"
+composer = "Duke Ellington"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "46179fc6-81a4-5243-b267-33ab77ae700a"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Duke Ellington -1930, none - Sweet Mama - Duke Ellington -1930.mxl.
+	- source revision: http://wikifonia.org/node/13308/revisions/17868/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- extracted the lead part (part 1) from the archived multi-part score.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	}
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	b'8 e''4 g''8 ~ g''4 b'8 a'8 ~ |
+	a'4 g'8 e''8 ~ e''4 c''8 b'8 ~ |
+	b'4 g'4 g'4 g'8 g'8 |
+	R1 |
+	\repeat volta 2 {
+	r4 d'4 e'8 g'4. |
+	b'8 g'8 b'8 g'8 d''4 e''8 e''8 ~ |
+	e''2. fis''8 fis''8 ~ |
+	fis''8 fis''8 b'8 b'8 e''4 e'8 e'8 |
+	e'8 e''8 ~ e''2. ~ |
+	\tuplet 3/2 { e''8 e'8 eis'8 } \tuplet 3/2 { fis'8 g'8 gis'8 } \tuplet 3/2 { a'4 ais'4 b'4 } |
+	g''8 e''8 ~ e''2. |
+	c''8 e''8 e'8 g'8 b'4 a'4 |
+	r4 d'4 e'8 g'4. |
+	b'8 g'8 b'8 g'8 d''4 e''8 e''8 ~ |
+	e''2. fis''8 fis''8 ~ |
+	fis''8 fis''8 b'8 b'8 e''4 e'8 e'8 |
+	e'8 e''8 ~ e''2. |
+	g'8 e'8 g'8 e'8 b'4 b'8 g'8 ~ |
+	g'2 a'8 b'8 c''8 d''8 ~ |
+	d''4 c''8 b'8 a'4 g'4 |
+	fis'8 e'8 ~ e'2. |
+	r8 fis'8 gis'8 b'8 e''4 b'4 |
+	e'1 |
+	g'16 fis'16 f'16 e'16 g'16 fis'16 f'16 e'16 b'8 b'4 e'8 ~ |
+	e'8 e''4. e''2 ~ |
+	\tuplet 3/2 { e''8 e'8 eis'8 } \tuplet 3/2 { fis'8 g'8 gis'8 } \tuplet 3/2 { a'4 ais'4 b'4 } |
+	g''8 e''8 ~ e''2. |
+	c''8 e''8 e'8 g'8 b'4 a'4 |
+	r4 d'4 e'8 g'4. |
+	b'8 g'8 b'8 g'8 d''4 e''8 e''8 ~ |
+	e''2. fis''8 fis''8 ~ |
+	fis''8 fis''8 b'8 b'8 e''4 e'8 e'8 |
+	e'8 d'8 ~ d'2 ~ d'8 d'8 |
+	\tuplet 3/2 { dis'8 e'8 eis'8 } \tuplet 3/2 { fis'8 g'8 gis'8 } \tuplet 3/2 { a'4 ais'4 b'4 } |
+	g''2 a'8 b'8 c''8 d''8 ~ |
+	d''4 b'8 g'8 e'2 |
+	}
+	b'8 e''4 g''8 ~ g''4 b'8 a'8 ~ |
+	a'4 g'8 e''8 ~ e''4 c''8 b'8 ~ |
+	b'4 g'4 g'4 g'8 g'8 ~ |
+	g'2. r4 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,109 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Oh Mr. Sun"
+style = "Pop"
+composer = "Traditional"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "45d1fe2f-80cd-5e9b-9ac9-654560cd98fe"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Barney - Mr. Sun.mxl.
+	- source revision: http://wikifonia.org/node/21429/revisions/28281/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- converted archived MusicXML forward elements to spacer rests.
+	- preserved irregular written bar length via Timing.measureLength at source measure 18.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the form and repeat signs: the archive has inconsistent repeat/ending markup, so measures were kept in written order without volta repeats.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	g1 |
+	a1:7 |
+	d1:7 | \myEndLine
+	s1 |
+	s1 |
+	a1:7 |
+	s1 | \myEndLine
+	s1 |
+	g1 |
+	s1 |
+	g1 | \myEndLine
+	d2. d4:7 |
+	s1 |
+	s1 |
+	d1:7 | \myEndLine
+	g1 |
+	d2..:7 |
+	s1 |
+	s1 | \myEndLine
+	s2.
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4. s16 d'16 e'8. fis'16 |
+	g'4 r4 b'4 r4 |
+	a'8. b'16 a'8. g'16 e'4 r4 |
+	b'4 b'4 b'8 a'4. |
+	g'2 r8. d'16 e'8. fis'16 |
+	g'4 r4 b'4 r4 |
+	a'8. b'16 a'8. g'16 e'4 r4 |
+	a'8 a'4 a'8 a'4 b'4 |
+	a'2. r4 |
+	b'4 b'8. ais'16 b'8. a'16 g'8. b'16 |
+	a'4 fis'4 d'4 r8 d'8 |
+	b'4 b'4 b'8. a'16 g'8. b'16 |
+	a'4 fis'4 d'8. d'16 e'8. fis'16 |
+	g'4 r4 b'4 r4 |
+	a'8. b'16 a'8. g'16 e'4 r4 |
+	b'4 b'4 b'8 a'4. |
+	g'2 r8. d'16 e'8. fis'16 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) b'4 b'4 b'8 a'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) b'4 b'4 b'8 a'4 r8 |
+	b'4 b'4 b'8 a'4. |
+	g'2.
+	\endBar
+}
+{% endif %}

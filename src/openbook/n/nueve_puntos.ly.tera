@@ -1,0 +1,166 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Nueve Puntos"
+style = "Jazz"
+composer = "Francisco Canaro"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "25e01afc-ce4a-5364-b470-af5034cdae85"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Francisco Canaro - 9 Puntos.mxl.
+	- source revision: http://wikifonia.org/node/9455/revisions/12930/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the archived rehearsal letters as boxed marks in the melody.
+	- kept the written key and meter changes at source measure 18.
+	- preserved irregular written bar length via Timing.measureLength at source measures 5, 7, 32.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the form and repeat signs: the archive has inconsistent repeat/ending markup, so measures were kept in written order without volta repeats.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	aes2 c2:m |
+	f2:dim d2:m |
+	s1 | \myEndLine
+	g2..:7 |
+	s1 |
+	s2.. |
+	s1 | \myEndLine
+	c1:m |
+	aes2 c2:m |
+	f2:dim c2:m |
+	ees1:7 | \myEndLine
+	aes1 |
+	a1:dim |
+	ees2 c2:m |
+	f2:m bes2:7 | \myEndLine
+	ees1 |
+	ees1 |
+	s1 |
+	bes1:7 | \myEndLine
+	s1 |
+	ees1 |
+	s1 |
+	bes1:7 | \myEndLine
+	s1 |
+	ees1 |
+	c1:7 |
+	f1:m | \myEndLine
+	bes1:7 |
+	ees1 |
+	c1:7 |
+	f4.:m bes2:7 | \myEndLine
+	ees1 |
+	ees1 |
+	bes1:7 |
+	s1 | \myEndLine
+	ees1 |
+	s1 |
+	b1:7 |
+	s1 | \myEndLine
+	ees1 |
+	c1:7 |
+	f1:m |
+	bes1:7 | \myEndLine
+	ees1:7 |
+	c1:7 |
+	f1:m |
+	bes1:7 | \myEndLine
+	ees1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \minor
+
+	r2 r4 fis'8 g'8 |
+	\mark \markup { \box "A" } as'4. g'8 c''4. b'8 |
+	d''4. c''8 es''4. d''8 |
+	f''2 ~ f''8 es''8 d''8 c''8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) c''4 b'8 d''2 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) r4 fis'8 g'8 as'8 g'8 fis'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) as'4 g'8 d''4. c''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) b'2 ~ b'8 as'8 g'8 f'8 |
+	f'4 es'4 r4 fis'8 g'8 |
+	as'4. g'8 c''4. b'8 |
+	d''4. c''8 es''4. d''8 |
+	bes''2 ~ bes''8 g''8 es''8 des''8 |
+	f''4. c''8 es''2 |
+	r4 es''8 d''8 f''8 es''8 d''8 c''8 |
+	es''4 bes'4 g'4 c''4 |
+	bes'4 as'4 f'4 bes'4 |
+	es'2 r4 fis'8 g'8 |
+	\key es \major \mark \markup { \box "B" } es'4 bes'8 c''8 bes'4 bes'8 c''8 |
+	bes'4 g''8 g''8 f''8 f''8 es''8 es''8 |
+	d''4 bes'8 c''8 bes'4 bes'8 c''8 |
+	bes'4 as''8 as''8 g''8 g''8 f''8 f''8 |
+	es''4 bes'8 c''8 bes'4 bes'8 c''8 |
+	bes'4 g''8 g''8 f''8 f''8 es''8 es''8 |
+	d''4 bes'8 c''8 bes'4 bes'8 c''8 |
+	bes'4 as''8 as''8 g''8 g''8 f''8 f''8 |
+	es''4 bes'8 c''8 bes'4 bes'8 c''8 |
+	bes'4 bes''8 bes''8 as''8 as''8 g''8 g''8 |
+	f''4 c'''8 c'''8 bes''8 bes''8 as''8 as''8 |
+	g''8 f''4 e''8 f''4 fis''4 |
+	g''8 bes8 es'8 g'8 bes'8 as'8 g'8 f'8 |
+	e'4 as''8 as''8 g''8 g''8 f''4 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) g''8 es''8 f''8 f''8 d''8 es''8 f''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) es''4 r4 r2 |
+	r4 g'8 f'8 f'4. es'8 |
+	as'1 |
+	r4 as'8 g'8 g'4. f'8 |
+	bes'1 |
+	r4 bes'8 as'8 as'4. g'8 |
+	c''2 bes'2 |
+	f'2 as'2 |
+	g'1 |
+	r4 g'4 as'4 bes'4 |
+	c''2. as'4 |
+	g'8 f'4 es'8 f'4 fis'4 |
+	g'1 |
+	r4 g'4 as'4 bes'4 |
+	es''1 |
+	bes'2 d''2 |
+	es''1 |
+	\endBar
+}
+{% endif %}

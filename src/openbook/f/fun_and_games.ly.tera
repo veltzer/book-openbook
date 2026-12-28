@@ -1,0 +1,171 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Fun and Games"
+style = "Jazz"
+composer = "Chuck Mangione"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "043a737e-c73a-5402-b3f1-afcfcfe0700c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Chuck Mangione - Fun and Games.mxl.
+	- source revision: http://wikifonia.org/node/5836/revisions/7956/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the archived rehearsal letters as boxed marks in the melody.
+	- kept archived grace notes as LilyPond grace notes.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2 f2 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	\grace { s8 } s1 |
+	s1 | \myEndLine
+	}
+	\repeat volta 2 {
+	c2 bes4. f8 |
+	s4 bes4 b4 c4 |
+	s2 bes2 |
+	f4 bes2 f4 | \myEndLine
+	s1 |
+	s4. c1*5/8 |
+	f4. c4. f4 |
+	s1 | \myEndLine
+	}
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	<< { \voiceOne r2 a'8 c''8 d''8 f''8 } \new Voice { \voiceTwo f'4 r4 r2 } >> \oneVoice |
+	r8 g''8 f''2 \grace { as''8 } a''4 |
+	r2 \grace { as''8 } a''4 r8 g''8 |
+	<< { \voiceOne r8 g''8 f''2 r4 } \new Voice { \voiceTwo r2 r8 f'8 f'4 } >> \oneVoice |
+	<< { \voiceOne r2 a'8 c''8 d''8 f''8 } \new Voice { \voiceTwo f'4 r4 r2 } >> \oneVoice |
+	r8 g''8 f''2. |
+	\grace { as''8 } a''8 g''8 f''8 g''8 r8 d''8 f''4 ~ |
+	<< { \voiceOne f''2 r2 } \new Voice { \voiceTwo r8 a'8 f'4 f'4 f'4 } >> \oneVoice |
+	}
+	\repeat volta 2 {
+	\mark \markup { \box "B" } c''4 c''8 c''8 d''8 d''8 f''8 f''8 ~ |
+	f''4 bes''4 b''4 c'''4 ~ |
+	c'''2 bes''4 a''8 a''8 |
+	f''8 f''8 g''8 g''8 r8 d''8 f''4 ~ |
+	f''4 r8 d''8 r8 f''8 r8 d''8 |
+	f''8 f''8 d''8 c''8 ~ c''4 \grace { as''8 } a''8 g''8 |
+	a''8 g''8 f''8 g''8 r8 d''8 f''4 ~ |
+	<< { \voiceOne f''2 r2 } \new Voice { \voiceTwo r8 a'8 f'4 f'4 f'4 } >> \oneVoice |
+	}
+	\mark \markup { \box "C" } R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}

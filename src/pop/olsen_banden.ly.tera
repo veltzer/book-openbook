@@ -1,0 +1,167 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Olsen-Banden"
+style = "Pop"
+composer = "Bent Fabricius-Bjerre"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "efba50d5-2e8d-57ac-9974-8198936fc01a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Bent Fabricius Bjerre - Olsen-Banden.mxl.
+	- source revision: http://wikifonia.org/node/4402/revisions/5920/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- converted archived MusicXML forward elements to spacer rests.
+	- preserved irregular written bar length via Timing.measureLength at source measures 15, 16, 17, 18, 32.
+	- extracted the melody staff (staff 1) from the archived two-staff score.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 15: the archived bracket stops before its repeat sign and was extended to it.
+	- check the first ending at source measure 28: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	\repeat volta 2 {
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	}
+	s1 | \myEndLine
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s\breve |
+	s1*3 | \myEndLineVoltaNotLast
+	}
+	{
+	s1*3 | \myEndLineVoltaLast
+	}
+	}
+	s1*3 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	s\breve |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	g4 as4 g8 as4 bes8 ~ |
+	bes1 |
+	g4 as4 bes8 c'4 des'8 ~ |
+	des'1 |
+	c'4 des'4 c'8 des'4 es'8 ~ |
+	es'8 es'4 es'8 d'4 c'4 |
+	bes4 bes4 a8 as4 g8 ~ |
+	\repeat volta 2 {
+	g4 bes8 bes8 ~ bes8 c'8 bes4 |
+	as1 ~ |
+	as4 as8 as8 ~ as8 bes8 as4 |
+	g1 ~ |
+	}
+	g4 r4 r4 r4 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) f4 fis4 g4 a4 |
+	bes2 f2 |
+	} \alternative {
+	{
+	\set Timing.measureLength = #(ly:make-moment 2/1) f4 f8 f8 ~ f8 e8 es4 s1 |
+	\set Timing.measureLength = #(ly:make-moment 3/1) d1 r1 s1 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 3/1) f4 f8 f8 ~ f8 g8 a4 s\breve |
+	}
+	}
+	\set Timing.measureLength = #(ly:make-moment 3/1) bes1 r1 s1 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) g4 as4 g8 as4 bes8 ~ |
+	bes1 |
+	g4 as4 bes8 c'4 des'8 ~ |
+	des'1 |
+	c'4 des'4 c'8 des'4 es'8 ~ |
+	es'8 es'4 es'8 d'4 c'4 |
+	bes4 bes4 a8 as4 g8 ~ |
+	\repeat volta 2 {
+	g4 bes8 bes8 ~ bes8 c'8 bes4 |
+	as1 ~ |
+	} \alternative {
+	{
+	as4 as8 as8 ~ as8 bes8 as4 |
+	g1 |
+	}
+	{
+	as4 as8 as8 ~ as8 c'8 d'4 |
+	}
+	}
+	es'1 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) r4 bes4 es'4 r4 s1 |
+	\endBar
+}
+{% endif %}

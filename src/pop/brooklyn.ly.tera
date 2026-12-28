@@ -1,0 +1,202 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Brooklyn"
+style = "Pop"
+composer = "Michael Grubbs"
+poet = "Michael Grubbs"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c0c1f18e-2207-52b7-975c-313eba94c473"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Wakey! Wakey! - Brooklyn.mxl.
+	- source revision: http://wikifonia.org/node/11801/revisions/19178/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the written key and meter changes at source measures 8, 9, 21, 22, 24, 25, 52, 53.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- extracted the melody staff (staff 1) from the archived two-staff score.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	}
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s2 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s2 |
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s2 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	}
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s2 |
+	s1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	<c c'>2. \fermata g'4 |
+	\repeat volta 2 {
+	\tuplet 3/2 { e'8 g8 c'8 } \tuplet 3/2 { f'8 g8 c'8 } \tuplet 3/2 { g'8 g8 c'8 } \tuplet 3/2 { as'8 c'8 f'8 } |
+	\tuplet 3/2 { f'8 c'8 f'8 } \tuplet 3/2 { g'8 c'8 f'8 } \tuplet 3/2 { f'8 c'8 f'8 } r4 |
+	}
+	\tuplet 3/2 { e'8 g8 c'8 } \tuplet 3/2 { f'8 g8 c'8 } \tuplet 3/2 { g'8 g8 c'8 } \tuplet 3/2 { as'8 c'8 f'8 } |
+	\tuplet 3/2 { g'4 bes'4 as'4 } as'8 as'8 as'8 g'8 |
+	\tuplet 3/2 { g'4 bes'4 as'4 } as'8 as'8 as'8 as'8 |
+	as'8 g'8 \tuplet 3/2 { g'4 bes'4 as'4 } as'8 as'8 |
+	\time 2/4 as'8 as'8 g'4 |
+	\time 4/4 es''16 d''8 as''16 g''8 es'''16 d'''16 ~ d'''4 ~ d'''8. r16 |
+	\textMark \markup { \musicglyph "scripts.segno" } <d' c''>2. r4 |
+	\tuplet 3/2 { <c' g' c''>4 c'4 g'4 } \tuplet 3/2 { <c' f' c''>4 c'4 f'4 } |
+	\tuplet 3/2 { <c' e' c''>4 c'4 <c' g' c''>4 } \tuplet 3/2 { c'4 g'4 <c' f' c''>4 } |
+	\tuplet 3/2 { c'4 f'4 <c' e' c''>4 } \tuplet 3/2 { c'4 <c' g' c''>4 c'4 } |
+	\tuplet 3/2 { g'4 <c' f' c''>4 c'4 } \tuplet 3/2 { f'4 <c' e' c''>4 c'4 } |
+	\tuplet 3/2 { <c' g' c''>4 c'4 g'4 } \tuplet 3/2 { <c' f' c''>4 c'4 f'4 } |
+	\tuplet 3/2 { <c' e' c''>4 c'4 <c' g' c''>4 } \tuplet 3/2 { c'4 g'4 <c' f' c''>4 } |
+	\tuplet 3/2 { c'4 f'4 <c' e' c''>4 } \tuplet 3/2 { c'4 <c' g' c''>4 c'4 } |
+	\tuplet 3/2 { g'4 <c' f' c''>4 c'4 } \tuplet 3/2 { f'4 <c' e' c''>4 c'4 } |
+	\tuplet 3/2 { <c' g' c''>4 c'4 g'4 } \tuplet 3/2 { <c' f' c''>4 c'4 f'4 } |
+	\tuplet 3/2 { <c' e' c''>4 c'4 f'4 } \tuplet 3/2 { c'4 d'4 g'4 } |
+	\time 2/4 b2 \fermata |
+	\repeat volta 2 {
+	\time 4/4 \tuplet 3/2 { g'4 c'4 g'4 } \tuplet 3/2 { f'4 c'4 f'4 } |
+	\tuplet 3/2 { e'4 c'4 f'4 } \tuplet 3/2 { c'4 d'4 g'4 } |
+	} \alternative {
+	{
+	\time 2/4 b2 |
+	}
+	{
+	\time 4/4 b2 \fermata ~ b4 g4 |
+	}
+	}
+	e'8 g8 c'8 g8 e'8 g8 c'8 g8 |
+	e'8 g8 c'8 g8 e'8 g8 c'8 g8 |
+	e'8 g8 c'8 g8 e'8 g8 c'8 g8 |
+	e'8 g8 c'8 g8 e'8 g8 c'8 g8 |
+	e'8 a8 c'8 a8 e'8 a8 c'8 a8 |
+	e'8 a8 c'8 a8 e'8 a8 c'8 a8 |
+	e'8 a8 c'8 a8 e'8 a8 c'8 a8 |
+	e'8 a8 c'8 a8 e'8 a8 c'8 a8 |
+	e'8 a8 c'8 a8 e'8 a8 c'8 a8 |
+	e'8 a8 c'8 a8 e'8 a8 c'8 a8 |
+	e'8 a8 c'8 a8 e'8 a8 c'8 a8 |
+	e'8 a8 c'8 a8 e'8 a8 c'8 a8 |
+	e'8 a8 c'8 a8 e'8 a8 c'8 a8 |
+	e'8 a8 c'8 a8 e'8 a8 c'8 a8 |
+	e'8 a8 c'8 a8 e'8 a8 c'8 a8 |
+	e'8 a8 c'8 a8 e'8 a8 c'8 a8 |
+	d'8 g8 b8 g8 d'8 g8 b8 g8 |
+	d'8 g8 b8 g8 d'8 g8 b8 g8 |
+	d'8 g8 b8 g8 d'8 g8 b8 g8 |
+	c'8 d'8 c'8 b8 c'2 ^ "D.S. al Fine" |
+	\repeat volta 2 {
+	\tuplet 3/2 { e'8 g8 c'8 } \tuplet 3/2 { f'8 g8 c'8 } \tuplet 3/2 { g'8 g8 c'8 } \tuplet 3/2 { as'8 c'8 f'8 } |
+	\tuplet 3/2 { f'8 c'8 f'8 } \tuplet 3/2 { g'8 c'8 f'8 } \tuplet 3/2 { f'8 c'8 f'8 } r4 |
+	}
+	\tuplet 3/2 { e'8 g8 c'8 } \tuplet 3/2 { f'8 g8 c'8 } \tuplet 3/2 { g'8 g8 c'8 } \tuplet 3/2 { as'8 c'8 f'8 } |
+	\tuplet 3/2 { g'4 bes'4 as'4 } as'8 as'8 as'8 g'8 |
+	\tuplet 3/2 { g'4 bes'4 as'4 } as'8 as'8 as'8 as'8 |
+	as'8 g'8 \tuplet 3/2 { g'4 bes'4 as'4 } as'8 as'8 |
+	\time 2/4 as'8 as'8 g'4 |
+	\time 4/4 es''16 d''8 as''16 g''8 es'''16 d'''16 ~ d'''4 ~ d'''8. r16 |
+	<c' g' c''>1 |
+	\endBar
+}
+{% endif %}

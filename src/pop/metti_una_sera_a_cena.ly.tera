@@ -1,0 +1,215 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Metti, una sera a cena"
+style = "Pop"
+composer = "Ennio Morricone"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "869bb213-3c2f-5819-a5c1-8ca6876b94a2"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Ennio Morricone - Metti, una Sera a Cena.mxl.
+	- source revision: http://wikifonia.org/node/20991/revisions/27748/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 37.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 53, 55, 57, 59, 61, 63, 65, 67: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1:maj7 |
+	s1 |
+	g1:maj7 |
+	s1 | \myEndLine
+	\repeat volta 2 {
+	d1:maj7 |
+	s1 |
+	g1:maj7 |
+	s1 | \myEndLine
+	cis1:7 |
+	s1 |
+	s1 |
+	a1:7 | \myEndLine
+	d1:maj7 |
+	s1 |
+	g1:maj7 |
+	s1 | \myEndLine
+	cis1:7 |
+	s1 |
+	g1:m7 |
+	c1:7 | \myEndLine
+	f1:maj7 |
+	s1 |
+	bes1:maj7 |
+	s1 | \myEndLine
+	e1:7 |
+	s1 |
+	a1:maj7 |
+	a2:m7 d2:7 | \myEndLine
+	g1:maj7 |
+	s1 |
+	c1:maj7 |
+	s1 | \myEndLine
+	fis1:7 |
+	s1 |
+	b1:maj7 |
+	b1:7 | \myEndLine
+	e1:maj7 |
+	fis1:m7 |
+	gis1:m7 |
+	s1 | \myEndLine
+	a1:maj7 |
+	fis1:m7 |
+	cis1:m7 |
+	s1 | \myEndLine
+	fis1:m7 |
+	s1 |
+	s1 |
+	b1:7 | \myEndLine
+	e1:maj7 |
+	s1 |
+	a1:9.11+ |
+	a1 | \myEndLine
+	e1:maj7 |
+	fis1:m7 |
+	gis1:m7 |
+	s1 | \myEndLine
+	a1:maj7 |
+	s1 |
+	cis1:m7 |
+	s1 | \myEndLine
+	fis1:m7 |
+	s1 |
+	s1 |
+	b1:7 | \myEndLine
+	e1:maj7 |
+	s1 |
+	a1:9.11+ |
+	a1 | \myEndLine
+	}
+	a1:maj7 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 150
+	\time 4/4
+	\key d \major
+
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	\repeat volta 2 {
+	\key d \major cis'8 d'4 b4 cis'4 d'8 ~ |
+	d'8 b4 cis'8 ~ cis'8 d'8 b8 cis'8 |
+	d'8 b4 cis'4 d'4 b8 ~ |
+	b8 cis'4 d'8 ~ d'8 b8 cis'8 d'8 |
+	b8 cis'4 d'4 b4 cis'8 ~ |
+	cis'8 d'4 b8 ~ b8 cis'8 d'8 fis'8 |
+	a'1 |
+	e'1 |
+	cis'8 d'4 b4 cis'4 d'8 ~ |
+	d'8 b4 cis'8 ~ cis'8 d'8 b8 cis'8 |
+	d'8 b4 cis'4 d'4 b8 ~ |
+	b8 cis'4 d'8 ~ d'8 b8 cis'8 d'8 |
+	b8 cis'4 d'4 b4 cis'8 ~ |
+	cis'8 d'4 b8 ~ b8 d'8 fis'8 a'8 |
+	c''1 |
+	g'1 |
+	e'8 f'4 d'4 e'4 f'8 ~ |
+	f'8 d'4 e'8 ~ e'8 f'8 d'8 e'8 |
+	f'8 d'4 e'4 f'4 d'8 ~ |
+	d'8 e'4 f'8 ~ f'8 d'8 e'8 f'8 |
+	d'8 e'4 f'4 d'4 e'8 ~ |
+	e'8 f'4 d'8 ~ d'8 e'8 f'8 d'8 |
+	e'1 ~ |
+	e'4 r4 r2 |
+	fis'8 g'4 e'4 fis'4 g'8 ~ |
+	g'8 e'4 fis'8 ~ fis'8 g'8 e'8 fis'8 |
+	g'8 e'4 fis'4 g'4 e'8 ~ |
+	e'8 fis'4 g'8 ~ g'8 e'8 fis'8 g'8 |
+	e'8 fis'4 g'4 e'4 fis'8 ~ |
+	fis'8 g'4 e'8 ~ e'8 fis'8 g'8 e'8 |
+	fis'1 ~ |
+	fis'4 r4 r2 |
+	\key e \major gis'1 |
+	a'2. b'4 |
+	b'1 |
+	fis'1 |
+	gis'1 |
+	a'2. b'4 |
+	fis'1 |
+	e'1 |
+	e''1 |
+	cis''2. a'4 |
+	e''1 |
+	dis''1 |
+	dis''1 |
+	b'2. gis'4 |
+	dis''1 |
+	cis''1 |
+	<< { \voiceOne gis'1 } \new Voice { \voiceTwo dis'8 e'4 cis'4 dis'4 e'8 } >> \oneVoice |
+	<< { \voiceOne a'2. b'4 } \new Voice { \voiceTwo e'8 cis'4 dis'8 ~ dis'8 e'8 cis'8 dis'8 } >> \oneVoice |
+	<< { \voiceOne b'1 } \new Voice { \voiceTwo e'8 cis'4 dis'4 e'4 cis'8 } >> \oneVoice |
+	<< { \voiceOne fis'1 } \new Voice { \voiceTwo cis'8 dis'4 e'8 ~ e'8 cis'8 dis'8 e'8 } >> \oneVoice |
+	<< { \voiceOne gis'1 } \new Voice { \voiceTwo cis'8 dis'4 e'4 cis'4 dis'8 } >> \oneVoice |
+	<< { \voiceOne a'2. b'4 } \new Voice { \voiceTwo dis'8 e'4 cis'8 ~ cis'8 dis'8 e'8 cis'8 } >> \oneVoice |
+	<< { \voiceOne fis'1 } \new Voice { \voiceTwo dis'8 e'4 cis'4 dis'4 e'8 } >> \oneVoice |
+	<< { \voiceOne e'1 } \new Voice { \voiceTwo e'8 cis'4 dis'8 ~ dis'8 e'8 cis'8 dis'8 } >> \oneVoice |
+	<< { \voiceOne e''1 } \new Voice { \voiceTwo e'8 cis'4 dis'4 e'4 cis'8 } >> \oneVoice |
+	<< { \voiceOne cis''2. a'4 } \new Voice { \voiceTwo cis'8 dis'4 e'8 ~ e'8 cis'8 dis'8 e'8 } >> \oneVoice |
+	<< { \voiceOne e''1 } \new Voice { \voiceTwo cis'8 dis'4 e'4 cis'4 dis'8 } >> \oneVoice |
+	<< { \voiceOne dis''1 } \new Voice { \voiceTwo dis'8 e'4 cis'8 ~ cis'8 dis'8 e'8 cis'8 } >> \oneVoice |
+	<< { \voiceOne dis''1 } \new Voice { \voiceTwo dis'8 e'4 cis'4 dis'4 e'8 } >> \oneVoice |
+	<< { \voiceOne b'2. gis'4 } \new Voice { \voiceTwo e'8 cis'4 dis'8 ~ dis'8 e'8 cis'8 dis'8 } >> \oneVoice |
+	<< { \voiceOne dis''1 } \new Voice { \voiceTwo e'8 cis'4 dis'4 e'4 cis'8 } >> \oneVoice |
+	<< { \voiceOne cis''1 } \new Voice { \voiceTwo cis'8 dis'4 e'8 ~ e'8 cis'4. } >> \oneVoice |
+	}
+	cis''1 ~ |
+	cis''4 \fermata r4 r2 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}

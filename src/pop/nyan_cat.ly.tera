@@ -1,0 +1,107 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Nyan Cat"
+style = "Pop"
+composer = "daniwellP"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "8db0bf13-8011-5e18-8252-062082f6dbcc"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/daniwel, momomomo - Nyan Cat.mxl.
+	- source revision: http://wikifonia.org/node/21609/revisions/28590/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- extracted the melody staff (staff 1) from the archived two-staff score.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	\repeat volta 2 {
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 142
+	\time 4/4
+	\key b \major
+
+	dis''16 e''16 fis''8 ais''16 e''16 dis''16 e''16 fis''16 b''16 dis'''16 e'''16 dis'''16 ais''16 b''8 |
+	fis''8 dis''16 e''16 fis''8 b''16 cis'''16 ais''16 b''16 cis'''16 e'''16 dis'''16 e'''16 cis'''8 |
+	\repeat volta 2 {
+	fis''8 gis''8 d''16 dis''8 cis''16 d''16 cis''16 b'8 b'8 cis''8 |
+	d''8 d''16 cis''16 b'16 cis''16 dis''16 fis''16 gis''16 dis''16 fis''16 cis''16 dis''16 b'16 cis''16 b'16 |
+	dis''8 fis''8 gis''16 dis''16 fis''16 cis''16 dis''16 b'16 d''16 es''16 d''16 cis''16 b'16 cis''16 |
+	dis''8 b'16 cis''16 dis''16 fis''16 cis''16 d''16 cis''16 d''16 cis''8 b'8 cis''8 |
+	fis''8 gis''8 d''16 dis''8 cis''16 d''16 cis''16 b'8 b'8 cis''8 |
+	d''8 d''16 cis''16 b'16 cis''16 dis''16 fis''16 gis''16 dis''16 fis''16 cis''16 dis''16 b'16 cis''16 b'16 |
+	dis''8 fis''8 gis''16 dis''16 fis''16 cis''16 dis''16 b'16 d''16 es''16 d''16 cis''16 b'16 cis''16 |
+	dis''8 b'16 cis''16 dis''16 fis''16 cis''16 d''16 cis''16 d''16 cis''8 b'8 b'8 |
+	b'8 fis'16 gis'16 b'8 fis'16 gis'16 b'16 cis''16 dis''16 cis''16 e''16 dis''16 e''16 fis''16 |
+	b'8 b'8 fis'16 gis'16 b'16 fis'16 e''16 dis''16 cis''16 b'16 e'16 dis'16 e'16 fis'16 |
+	b'8 fis'16 gis'16 b'8 fis'16 gis'16 b'16 b'16 cis''16 dis''16 b'16 fis'16 gis'16 fis'16 |
+	b'8 b'16 ais'16 b'16 fis'16 gis'16 b'16 e''16 dis''16 e''16 fis''16 dis''8 cis''8 |
+	b'8 fis'16 gis'16 b'8 fis'16 gis'16 b'16 cis''16 dis''16 cis''16 e''16 dis''16 e''16 fis''16 |
+	b'8 b'8 fis'16 gis'16 b'16 fis'16 e''16 dis''16 cis''16 b'16 e'16 dis'16 e'16 fis'16 |
+	b'8 fis'16 gis'16 b'8 fis'16 gis'16 b'16 b'16 cis''16 dis''16 b'16 fis'16 gis'16 fis'16 |
+	b'8 b'16 ais'16 b'16 fis'16 gis'16 b'16 e''16 dis''16 e''16 fis''16 b'8 b'8 |
+	}
+	\endBar
+}
+{% endif %}

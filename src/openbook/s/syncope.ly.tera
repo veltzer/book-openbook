@@ -1,0 +1,97 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Syncope"
+style = "Jazz"
+composer = "Benjamin Benedikt Flückiger"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "cf35dad2-319c-58bf-99d8-411620aa7547"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Benjamin Benedikt Fluckiger - Syncope.mxl.
+	- source revision: http://wikifonia.org/node/13814/revisions/18517/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- extracted the melody staff (staff 1) from the archived two-staff score.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key des \major
+
+	\partial 4 f'8 ges'8 |
+	bes'4. as'4. ges'4 |
+	f'1 ~ |
+	f'4. r8 r2 |
+	r2. f'8 ges'8 |
+	bes'8 r8 des''4 ~ des''16 r8. bes'4 |
+	r16 as'8. ~ as'8 r8. ges'8. ~ ges'8 r8 |
+	r8 es'8 ~ es'2. ~ |
+	es'2 r2 |
+	r2 r4 r8 f'8 |
+	ges'8 bes'4. as'4. ges'8 ~ |
+	ges'8 es''4. des''4 r8 es''8 ~ |
+	es''4 des''4 r8 bes'4 as'8 ~ |
+	as'8 bes'2. r8 |
+	as'8 ges'8 es'2. |
+	\endBar
+}
+{% endif %}

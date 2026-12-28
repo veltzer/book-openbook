@@ -1,0 +1,185 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Sundown"
+style = "Rock"
+composer = "Gordon Lightfoot"
+poet = "Gordon Lightfoot"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3f716905-31d8-5f38-a5cc-8e0d1284bf81"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Gordon Lightfoot - Sundown.mxl.
+	- source revision: http://wikifonia.org/node/8216/revisions/11493/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 2.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat end: the archive marks no backward repeat at the end of the first ending; it was assumed at source measure 31.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2. s2. |
+	s4 |
+	\repeat volta 2 {
+	s1 |
+	s1 | \myEndLine
+	d1:7 |
+	g1 |
+	s1 |
+	c1 | \myEndLine
+	f1 |
+	g1 |
+	s1 |
+	c1 | \myEndLine
+	f1 |
+	g1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	s1 |
+	\repeat volta 2 {
+	g1 |
+	s1 | \myEndLine
+	d1:7 |
+	g1 |
+	s1 |
+	c1 | \myEndLine
+	f1 |
+	g1 |
+	s1 |
+	c1 | \myEndLine
+	f1 |
+	g1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	c1 |
+	f1 |
+	g1 |
+	s1 | \myEndLine
+	s1 |
+	c1 |
+	f1 |
+	g1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 2. s2 r4 |
+	\set Timing.measureLength = #(ly:make-moment 1/4) g'8 a'8 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) b'8 b'8 b'8 b'8 b'4 a'8 g'8 |
+	a'8 g'4 b'8 ~ b'4 fis'8 g'8 |
+	a'4 a'8 g'8 a'8 g'8 a'8 b'8 |
+	a'4 g'8 g'8 ~ g'16 e'16 d'8 r4 |
+	r4 d''4 d''4. b'8 |
+	c''8 b'8 a'8 g'8 ~ g'4 e'8 g'8 |
+	a'4 a'8 bes'8 a'8 g'8 f'8 e'8 |
+	f'8 g'8 g'8 g'8 g'16 e'16 d'8 r4 |
+	r4 d''4 d''4. b'8 |
+	c''8 b'8 a'8 g'8 ~ g'4 e'8 g'8 |
+	a'4 a'8 bes'8 a'8 g'8 f'8 e'8 |
+	f'8 g'8 g'8 g'8 ~ g'2 |
+	} \alternative {
+	{
+	r2 r4 g'8 a'8 |
+	}
+	{
+	R1 |
+	}
+	}
+	R1 |
+	r2 r4 g'8 a'8 |
+	\repeat volta 2 {
+	b'8 b'8 b'8 b'8 b'4 a'8 g'8 |
+	a'8 g'8 g'8 b'8 ~ b'4 fis'8 g'8 |
+	a'4 a'8 g'8 a'8 g'8 a'8 g'8 |
+	a'8 g'4 g'8 ~ g'2 |
+	r4 d''4 d''4. b'8 |
+	c''8 b'8 a'8 g'8 ~ g'4 e'8 g'8 |
+	a'4 a'8 bes'8 a'8 g'8 f'8 e'8 |
+	f'8 g'8 g'8 g'8 ~ g'16 e'16 d'8 r4 |
+	r4 d''4 d''4. b'8 |
+	c''8 b'8 a'8 g'8 ~ g'4 e'8 g'8 |
+	a'4 a'8 bes'8 a'8 g'8 f'8 e'8 |
+	f'8 g'8 g'8 g'8 ~ g'2 |
+	} \alternative {
+	{
+	r2 r4 g'8 a'8 |
+	}
+	{
+	r4 d''4 d''4. b'8 |
+	}
+	}
+	c''8 b'8 a'8 g'8 ~ g'4 e'8 g'8 |
+	a'4 a'8 bes'8 a'8 g'8 f'8 e'8 |
+	f'8 g'4 g'8 ~ g'16 e'16 d'8 r4 |
+	R1 |
+	r4 d''4 d''4. b'8 |
+	c''8 b'8 a'8 g'8 ~ g'4 e'8 g'8 |
+	a'4 a'8 bes'8 a'8 g'8 f'8 e'8 |
+	f'8 g'8 g'8 g'8 g'16 e'16 d'8 r4 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,253 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Fawn Eyes"
+style = "Jazz"
+composer = "Charles L. Johnson"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "17fe63cb-fa22-59f1-9bb4-ca42224b5bff"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Charles L. Johnson, Hoyle Osborne - Fawn Eyes.mxl.
+	- source revision: http://wikifonia.org/node/3303/revisions/4206/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the written key and meter changes at source measure 44.
+	- converted archived MusicXML forward elements to spacer rests.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- preserved irregular written bar length via Timing.measureLength at source measure 4.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measure 43: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the first ending at source measure 58: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 |
+	s2 |
+	s2 |
+	s1 | \myEndLine
+	g4. g8/gis |
+	d2:7/a |
+	g2 |
+	s2 | \myEndLine
+	\repeat volta 2 {
+	g2 |
+	s2 |
+	a2:7 |
+	s2 | \myEndLine
+	d2:7 |
+	s2 |
+	s2 |
+	g2 | \myEndLine
+	g2 |
+	s2 |
+	a2:7 |
+	s2 | \myEndLine
+	e2:7 |
+	a8:m e8 a4:m |
+	d2:7 |
+	} \alternative {
+	{
+	g2 | \myEndLineVoltaNotLast
+	}
+	{
+	g4 b4:7 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	e2:m |
+	s4 c4 |
+	e2:m |
+	s2 | \myEndLine
+	g2 |
+	d2:7 |
+	g2 |
+	b2:7 | \myEndLine
+	e2:m |
+	s4 c4 |
+	e2:m |
+	s2 | \myEndLine
+	g2 |
+	d2:7 |
+	g2 |
+	} \alternative {
+	{
+	s4 b4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	s2 | \myEndLineVoltaLast
+	}
+	}
+	g2 |
+	\repeat volta 2 {
+	c2 |
+	s2 |
+	g2:7 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	c2 | \myEndLine
+	g2:7 |
+	c2 |
+	a2:7 |
+	d2:7 | \myEndLine
+	s2 |
+	c4 a4:7 |
+	d4:7 g4:7 |
+	} \alternative {
+	{
+	c2 | \myEndLine
+	s2 | \myEndLineVoltaNotLast
+	}
+	{
+	c2 | \myEndLineVoltaLast
+	}
+	}
+	s2 |
+	e2 |
+	f4:7/ees e4 |
+	g2 | \myEndLine
+	aes4/ges g4 |
+	g2:7 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key g \major
+
+	e''8 b'8 b'4 ~ |
+	b'8 a'16 g'16 a'8 b'8 |
+	<< { \voiceOne a'8 g'8 e'8 r8 } \new Voice { \voiceTwo a'8 g'8 e'8 b'8 } >> \oneVoice |
+	\set Timing.measureLength = #(ly:make-moment 1/1) s2 a'8 g'8 e'8 d'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) << { \voiceOne r8 b'8 d''4 ~ } \new Voice { \voiceTwo g'8 s8 s8 gis'8 } >> \oneVoice |
+	<< { \voiceOne d''8 a'16 b'16 c''16 b'16 a'8 } \new Voice { \voiceTwo a'8 s8 s4 } >> \oneVoice |
+	<< { \voiceOne g'2 ~ } \new Voice { \voiceTwo s8 cis'16 d'16 e'8 d'8 } >> \oneVoice |
+	<< { \voiceOne g'8 r8 g''8. fis''16 } \new Voice { \voiceTwo g8 s8 s4 } >> \oneVoice |
+	\repeat volta 2 {
+	<b' e''>8 <b' e''>16 fis''16 <b' e''>8 <b' e''>16 fis''16 |
+	<b' e''>8 <b' e''>16 fis''16 <b' e''>16 d''16 b'16 g'16 |
+	a'16 b'16 a'16 e'16 a'16 b'16 a'16 g'16 |
+	e'4 ~ e'8 e'16 fis'16 |
+	e'8 d'16 fis'16 e'8 d'16 fis'16 |
+	e'8 d'16 fis'16 e'16 d'16 fis'16 a'16 |
+	d''8 e''8 d''16 e''8. |
+	b'8 g''8 fis''8 d''8 |
+	<b' e''>8 <b' e''>16 fis''16 <b' e''>8 <b' e''>16 fis''16 |
+	<b' e''>8 <b' e''>16 fis''16 <b' e''>16 d''16 b'16 g'16 |
+	a'16 b'16 a'16 e'16 a'16 b'16 a'16 g'16 |
+	e'4 ~ e'8 r8 |
+	r8 e'16 fis'16 gis'16 fis'16 e'8 |
+	<< { \voiceOne a'8 b'8 c''8 d''16 e''16 } \new Voice { \voiceTwo c'8 b8 a8 s8 } >> \oneVoice |
+	\textMark \markup { \musicglyph "scripts.coda" } e'8 f'8 fis'16 b'8. |
+	} \alternative {
+	{
+	g'8 r8 g''8. fis''16 |
+	}
+	{
+	g'8 r8 b'4 |
+	}
+	}
+	\repeat volta 2 {
+	e''8 b'8 b'4 ~ |
+	b'8 a'16 g'16 a'8 b'8 |
+	<< { \voiceOne a'8 g'8 e'8 e''8 } \new Voice { \voiceTwo s8 s8 s8 b'8 } >> \oneVoice |
+	<< { \voiceOne e''8 e''8 r8 r8 } \new Voice { \voiceTwo a'8 g'8 e'8 d'8 } >> \oneVoice |
+	<< { \voiceOne r8 b'8 d''4 ~ } \new Voice { \voiceTwo g'8 s8 s8 gis'8 } >> \oneVoice |
+	<< { \voiceOne d''8 a'16 b'16 c''16 b'16 a'8 } \new Voice { \voiceTwo a'8 s8 s4 } >> \oneVoice |
+	<< { \voiceOne d''2 } \new Voice { \voiceTwo r8 g'8 fis'8 e'8 } >> \oneVoice |
+	<< { \voiceOne dis''2 } \new Voice { \voiceTwo fis'8 g'8 a'8 b'8 } >> \oneVoice |
+	e''8 b'8 b'4 ~ |
+	b'8 a'16 g'16 a'8 b'8 |
+	<< { \voiceOne a'8 g'8 e'8 e''8 } \new Voice { \voiceTwo s8 s8 s8 b'8 } >> \oneVoice |
+	<< { \voiceOne e''8 e''8 e''8 r8 } \new Voice { \voiceTwo a'8 g'8 e'8 d'8 } >> \oneVoice |
+	<< { \voiceOne r8 b'8 d''4 ~ } \new Voice { \voiceTwo g'8 s8 s8 gis'8 } >> \oneVoice |
+	<< { \voiceOne d''8 a'16 b'16 c''16 b'16 a'8 } \new Voice { \voiceTwo a'8 s8 s4 } >> \oneVoice |
+	<< { \voiceOne g'2 ~ } \new Voice { \voiceTwo s8 cis'16 d'16 e'8 d'8 } >> \oneVoice |
+	} \alternative {
+	{
+	<< { \voiceOne g'8 r8 a'4 } \new Voice { \voiceTwo g8 s8 s4 } >> \oneVoice |
+	}
+	{
+	<< { \voiceOne g'8 r8 g''8. fis''16 } \new Voice { \voiceTwo g8 s8 s4 } >> \oneVoice |
+	}
+	}
+	\textMark \markup { \musicglyph "scripts.coda" } g'8 fis'8 g'8 gis'8 |
+	\repeat volta 2 {
+	\key c \major a'8. g'16 e''4 ~ |
+	e''8 fis'8 g'8 gis'8 |
+	a'8. g'16 f''4 ~ |
+	f''8 fis'8 g'8 gis'8 |
+	a'8. g'16 b'8 d''8 |
+	f''8. g''16 b''8 a''8 |
+	a''8. g''16 a''16 g''16 e''16 c''16 |
+	e''8. d''16 e''16 d''16 b'16 g'16 |
+	<< { \voiceOne a'8. g'16 e''4 ~ } \new Voice { \voiceTwo c'8 r8 r8 bes8 } >> \oneVoice |
+	<< { \voiceOne e''8 a'16 b'16 cis''8 e''8 } \new Voice { \voiceTwo a8 s8 s4 } >> \oneVoice |
+	<fis' c'' e''>8. d''16 b''4 ~ |
+	b''4 a''4 |
+	a''8. g''16 f''8 e''8 |
+	gis'16 a'16 gis'16 a'16 e''8 d''8 |
+	} \alternative {
+	{
+	<< { \voiceOne c''2 ~ } \new Voice { \voiceTwo c'8. fis'16 g'8 e'8 } >> \oneVoice |
+	<< { \voiceOne c''8 fis'8 g'8 gis'8 } \new Voice { \voiceTwo c'8 r8 r4 } >> \oneVoice |
+	}
+	{
+	<< { \voiceOne c''2 ~ } \new Voice { \voiceTwo c'8. fis'16 g'8 e'8 } >> \oneVoice |
+	}
+	}
+	<< { \voiceOne c''8 r8 <c'' c'''>8 r8 } \new Voice { \voiceTwo c'8 r8 c'8 r8 } >> \oneVoice |
+	e''8. b'16 e''16 b'16 e''8 |
+	f''16 c''16 f''8 e''8 r8 |
+	g''8. d''16 g''16 d''16 g''8 |
+	as''16 es''16 as''8 g''8 r8 |
+	b''8 \tuplet 3/2 { a''16 b''16 a''16 } g''8 a''8 |
+	b''8 \tuplet 3/2 { a''16 b''16 a''16 } g''8 r8 |
+	b'8 \tuplet 3/2 { a'16 b'16 a'16 } g'8 c''8 |
+	b'8 fis'8 g'8 gis'8 |
+	\endBar
+}
+{% endif %}

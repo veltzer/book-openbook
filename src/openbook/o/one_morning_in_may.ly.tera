@@ -1,0 +1,139 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "One Morning in May"
+style = "Jazz"
+composer = "Hoagy Carmichael"
+poet = "Mitchell Parish"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "7129709e-f1bf-51de-9aef-361529618c94"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Hoagy Carmichael, Mitchell Parish - One Morning In May.mxl.
+	- source revision: http://wikifonia.org/node/19746/revisions/26053/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 16; the archive places successive symbols at the same offset.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the form and repeat signs: the archive has inconsistent repeat/ending markup, so measures were kept in written order without volta repeats.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	ees1 |
+	c1:7 |
+	f1:7 |
+	bes1:7 | \myEndLine
+	ees1 |
+	c1:7.9- |
+	f1:7 |
+	bes1:7 | \myEndLine
+	ees1 |
+	ees1:7 |
+	aes1 |
+	aes1:m | \myEndLine
+	ees1 |
+	f1:7 |
+	bes2:7 f2:m7 |
+	bes2:7 bes2:7 | \myEndLine
+	f2:7 bes2:7 |
+	ees2 aes2 |
+	ees1 |
+	f1:m7 | \myEndLine
+	bes1:7 |
+	ees1/g |
+	c1:m7 |
+	f1:m7 | \myEndLine
+	bes1:7 |
+	ees1 |
+	s1 |
+	ges1 | \myEndLine
+	des1:7 |
+	ges1 |
+	ees1:m/ges |
+	bes1/f | \myEndLine
+	f1:7 |
+	f1:m7 |
+	bes1:7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key es \major
+
+	g'1 |
+	g'4 c''2 bes'4 |
+	c'2 d'4 es'4 |
+	f'4 g'2 as'4 |
+	bes'1 |
+	bes'4 des''2 c''4 |
+	c'2 d'4 es'4 |
+	f'4 g'2 as'4 |
+	bes'1 |
+	bes'4 f''2 es''4 |
+	f'1 |
+	g'4 bes'2 as'4 |
+	es'1 |
+	es'4 g'2 f'4 |
+	d'1 |
+	d'1 |
+	es'4 g'2 f'4 |
+	es'1 ~ |
+	es'2. r4 ^ "Fine" |
+	bes'2 as'4 g'4 |
+	f'2 g'4 as'4 |
+	bes'2 g''2 |
+	f''2 es''2 |
+	bes'2 as'4 g'4 |
+	f'2 g'4 as'4 |
+	bes'1 ~ |
+	bes'1 |
+	des''2 b'4 bes'4 |
+	as'2 bes'4 b'4 |
+	des''2 des''2 |
+	es''1 |
+	f''2. d''4 |
+	c''2. g'4 |
+	bes'1 ~ ^ "D.C. al Fine" |
+	bes'1 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,96 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Bandiera Rossa"
+style = "Folk"
+composer = "Traditional Italian"
+poet = "Carlo Tuzzi"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "44ab6507-2e6a-5a18-8995-ac0894fdaefd"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Italian Traditional, Carlo Tuzzi, Ernst Busch - Bandiera Rossa.mxl.
+	- source revision: http://wikifonia.org/node/11235/revisions/15164/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 6.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 16*5 s1*5/16 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s2 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1*11/16
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\partial 16*5 c'16 f'8. g'16 |
+	a'8. a'16 a'4 a'8. c'16 f'8. g'16 |
+	a'4 a'4 a'8. a'16 bes'8. a'16 |
+	a'4 a'4 a'8. a'16 bes'8. a'16 |
+	a'4 a'4 a'8. bes'16 a'8. g'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) f'2 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) c''4 c''8. c''16 c''8 a'8 r8 c''8 |
+	d''4 c''4 bes'2 |
+	bes'4 bes'8. bes'16 bes'8 g'8 r8 bes'8 |
+	c''4 bes'4 a'4 r4 |
+	c''4 c''8. c''16 c''8 a'8 r8 c''8 |
+	d''4 c''4 bes'4 r8 bes'8 |
+	bes'8. bes'16 bes'8. bes'16 a'8 c''8 r8 bes'8 |
+	a'4 g'4 f'8.
+	\endBar
+}
+{% endif %}

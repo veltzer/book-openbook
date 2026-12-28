@@ -1,0 +1,156 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Suspicious Minds"
+style = "Rock"
+composer = "Mark James"
+poet = "Mark James"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "86ef6771-9a78-52b7-89bf-bb3dbe701a46"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Mark James - Suspicious minds.mxl.
+	- source revision: http://wikifonia.org/node/9298/revisions/20800/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 26, 37.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 11; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g1 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	d1 |
+	c1 |
+	g1 |
+	s2. c4 | \myEndLine
+	g1 |
+	s1 |
+	c1*15/16 c16 |
+	s1 | \myEndLine
+	d1 |
+	c1 |
+	d2 c2 |
+	b2:m d2:7 | \myEndLine
+	c1 |
+	g1 |
+	b1:m |
+	c2 d2 | \myEndLine
+	e1:m |
+	b1:m |
+	c1 |
+	} \alternative {
+	{
+	d2 d2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	s2 b2:7 | \myEndLineVoltaLast
+	}
+	}
+	e2.:m |
+	b2.:m |
+	c2. |
+	d2. | \myEndLine
+	e2.:m |
+	b2.:m |
+	c2. |
+	d2. | \myEndLine
+	g2. |
+	c2. |
+	g2. |
+	d4:7 d2.:11 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	r8 b'8 b'8 b'8 b'8 c''8 a'8 b'8 ~ |
+	b'2 r2 |
+	r8 c''8 c''8 c''8 c''8 d''4 c''8 ~ |
+	c''2 r2 |
+	r4 r8 d''8 d''8 d''4 d''8 ~ |
+	d''8 c''4 c''8 ~ c''8 d''4. |
+	c''8 b'4 g'8 ~ g'4 r4 |
+	r2. r4 |
+	r4 b'8 b'8 b'8 c''8 a'8 b'8 ~ |
+	b'4 r4 r2 |
+	<< { \voiceOne r4 c''8 c''8 c''8 d''8 b'8 c''8 ~ } \new Voice { \voiceTwo r2 c''8 d''4 c''8 } >> \oneVoice |
+	c''4 r4 r2 |
+	r4 d''8 d''8 d''8 d''4 d''8 ~ |
+	d''8 c''4 c''8 ~ c''8 b'4. |
+	b'8 a'4. ~ a'2 ~ |
+	a'2 r2 |
+	r4 e''4 fis''8 g''4 g''8 ~ |
+	g''4 d''8 d''8 ~ d''8 b'4. |
+	r4 b'8 b'8 d''8 a'4 g'8 ~ |
+	g'2 r2 |
+	r4 e''4 fis''8 g''4 fis''8 ~ |
+	fis''8 d''4 b'8 ~ b'4 r4 |
+	r4 g'8 g'8 g'8 a'4. |
+	} \alternative {
+	{
+	b'4. c''16 b'16 a'2 |
+	}
+	{
+	b'4. c''16 b'16 a'2 |
+	}
+	}
+	\time 6/8 r4 r8 e''8 fis''8 g''8 |
+	fis''4 e''8 d''4. |
+	r4 e''8 ~ e''8 d''8 e''8 |
+	b'4 a'16 g'16 a'4. |
+	r4 r8 b'8 d''8 d''16 b'16 |
+	e''8 fis''4 d''8 b'4 |
+	r4 e'8 g'8 g'8 r16 g'16 |
+	b'8 a'8 g'8 b'8 d''4 |
+	r8 a'8 g'8 g'4. |
+	b'4. a'8 b'16 a'16 g'8 |
+	r4 r8 b'4. |
+	\time 4/4 a'8 b'16 a'16 g'2. |
+	\endBar
+}
+{% endif %}

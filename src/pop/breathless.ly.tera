@@ -1,0 +1,247 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Breathless"
+style = "Pop"
+composer = "Corinne Bailey Rae, Marc Nelkin"
+poet = "Corinne Bailey Rae, Marc Nelkin"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "0584f6d7-b62d-5afc-b3f9-754a69d6c48c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Corinne Bailey Rae & Marc Nelkin - Breathless.mxl.
+	- source revision: http://wikifonia.org/node/11857/revisions/16089/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 33, 35, 54, 66, 68; the archive places successive symbols at the same offset.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+	- check the repeat ending after source measure 69: the archive omits a second-ending bracket after the backward repeat.
+	- check the first ending at source measure 36: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a2.:maj7 |
+	s2. |
+	c2.:maj7 |
+	d2./e | \myEndLine
+	a2.:maj7 |
+	fis2.:m7 |
+	b2.:7 |
+	bes2.:maj7 | \myEndLine
+	a2.:maj7 |
+	fis2.:m7 |
+	b2.:7 |
+	bes2.:maj7 | \myEndLine
+	a2.:maj7 |
+	fis2.:m7 |
+	b2.:7 |
+	bes2.:maj7 | \myEndLine
+	fis2.:m7 |
+	b2.:7 |
+	b2.:m7 |
+	bes2.:maj7 | \myEndLine
+	a2. |
+	d2.:m9 |
+	c2.:maj9 |
+	s2. | \myEndLine
+	a2. |
+	d2.:m9 |
+	c2.:maj9 |
+	s2. | \myEndLine
+	a2. |
+	d2.:m9 |
+	c2.:maj9 |
+	e2.:sus4 | \myEndLine
+	f4. f8.:7 f8.:7 |
+	s2. |
+	e2 e8:7 e8:7 |
+	} \alternative {
+	{
+	s2. | \myEndLine
+	a2.:maj7 |
+	s2. |
+	c2.:maj7 |
+	d2./e | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	d2.:m7 |
+	e2.:7 |
+	a2.:maj7 |
+	s2. | \myEndLine
+	d2.:m7 |
+	e2.:7 |
+	a2.:maj7 |
+	s2. | \myEndLine
+	fis2.:m7 |
+	b2.:7 |
+	b2.:m7 |
+	s2. | \myEndLine
+	\repeat volta 2 {
+	a8 b8:m7 b8:m7 a1*5/64 a1*5/64 a1*5/64 a1*5/64 a32 b32:m7 |
+	d2.:m9 |
+	c2.:maj9 |
+	s2. | \myEndLine
+	a2. |
+	d2.:m9 |
+	c2.:maj9 |
+	s2. | \myEndLine
+	a2. |
+	d2.:m9 |
+	c2.:maj9 |
+	e2.:sus4 | \myEndLine
+	f4. f8.:7 f8.:7 |
+	s2. |
+	e2 e8:7 e8:7 |
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	{
+	}
+	}
+	s2. |
+	a2.:maj7 |
+	s2. |
+	c2.:maj7 | \myEndLine
+	d2./e |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 90
+	\time 6/8
+	\key a \major
+
+	\repeat volta 2 {
+	r4. r4. |
+	r4. r4. |
+	r4. r4. |
+	r4. r4. |
+	r8 cis'8 cis'8 cis'8 cis'8 cis'8 |
+	cis'8 cis'8 cis'8 fis'4. |
+	cis'8 b8 b8 ~ b4. |
+	R2. |
+	r8 cis'8 cis'8 cis'8 cis'8 cis'8 |
+	cis'8 cis'8 cis'8 a'4. |
+	cis'8 b8 b8 ~ b4 a8 |
+	a4. r4. |
+	r8 cis'8 cis'8 cis'8 cis'8 cis'8 |
+	cis'8 cis'8 cis'8 a'4. |
+	cis'8 b8 b8 ~ b4 a8 ~ |
+	a4. r8 fis8 a8 |
+	cis'4 d'8 b4. ~ |
+	b4. r8 fis8 a8 |
+	cis'8 d'8 e'8 ~ e'4. ~ |
+	e'8 f'8 e'8 d'4. |
+	cis'4 d'8 ~ d'8 e'4 |
+	a'4 g'8 e'8 e'4 |
+	g'4 e'8 ~ e'8 d'8 c'8 |
+	e'4. r8 r4 |
+	cis'4 d'8 ~ d'8 e'4 |
+	b'4 a'8 e'8 e'4 |
+	g'4 e'8 ~ e'8 d'8 cis'8 |
+	e'4. r8 e'8 fis'8 |
+	g'8 fis'8 e'8 g'8 fis'8 e'8 |
+	a'8 g'8 e'8 a'8 g'8 e'8 |
+	g'4 e'8 ~ e'8 d'16 c'16 e'8 |
+	d'8 r8 b8 e'4 b8 |
+	a4. r4. |
+	r4. es'4 \tuplet 3/2 { es'16 d'16 c'16 ~ } |
+	c'8 e'4 d'16 c'16 d'4 |
+	} \alternative {
+	{
+	r8 d'8 cis'8 d'8 e'8 c'16 b16 |
+	a4. r8 r4 |
+	r4. r4. |
+	r4. r4. |
+	R2. |
+	}
+	{
+	r8 a'4 r8 d'8 e'8 |
+	}
+	}
+	f'4. r8 e'8 f'8 |
+	g'8 e'4 g'4. |
+	e'4 \tuplet 3/2 { fis'16 e'16 cis'16 } e'4. |
+	r8 a8 a8 e'8 d'8 d'16 c'16 |
+	d'8 c'8 a8 r8 e'8 d'8 |
+	d'8 c'8 a8 e'8 d'8 e'8 ~ |
+	e'8 cis'8 d'8 e'4. ~ |
+	e'4. r8 fis'4 ~ |
+	fis'8 fis'8 fis'8 fis'8 fis'16 e'16 fis'16 e'16 |
+	cis'8 b8 r8 r8 a'4 |
+	a'8 a'8 a'8 a'16 fis'16 e'4 |
+	r8 a'8 e'8 fis'8 a'8 cis''8 ~ |
+	\repeat volta 2 {
+	<< { \voiceOne cis''8 b'4 ~ b'4. } \new Voice { \voiceTwo cis'4 d'8 ~ d'8 e'4 } >> \oneVoice |
+	a'4 g'8 e'8 e'4 |
+	g'4 e'8 ~ e'8 d'8 c'8 |
+	e'4. r8 r4 |
+	cis'4 d'8 ~ d'8 e'4 |
+	b'4 a'8 e'8 e'4 |
+	g'4 e'8 ~ e'8 d'8 cis'8 |
+	e'4. r8 e'8 fis'8 |
+	g'8 fis'8 e'8 g'8 fis'8 e'8 |
+	a'8 g'8 e'8 a'8 g'8 e'8 |
+	g'4 e'8 ~ e'8 d'16 c'16 e'8 |
+	d'8 r8 b8 e'4 b8 |
+	a4. r4. |
+	r4. es'4 \tuplet 3/2 { es'16 d'16 c'16 ~ } |
+	c'8 e'4 d'16 c'16 d'4 |
+	} \alternative {
+	{
+	r8 d'8 cis'8 d'8 e'8 c'16 b16 |
+	}
+	{
+	}
+	}
+	r8 d'8 cis'8 d'8 e'8 c'16 b16 |
+	a4. r8 r4 |
+	d'16 c'16 a8 c'8 a4. |
+	c'4 r8 r4. |
+	<a d' e'>2. |
+	\endBar
+}
+{% endif %}

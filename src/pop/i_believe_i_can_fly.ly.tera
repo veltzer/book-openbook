@@ -1,0 +1,194 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Believe I Can Fly"
+style = "Pop"
+composer = "R. Kelly"
+poet = "R. Kelly"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "48604a3c-6849-5566-924d-3be96c3db839"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/R. Kelly - I Believe I can Fly.mxl.
+	- source revision: http://wikifonia.org/node/316/revisions/534/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 34.
+	- kept archived grace notes as LilyPond grace notes.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:5.2/g |
+	f1:m6/g |
+	c1:5.2/g |
+	f1:m6/g | \myEndLine
+	c1:5.2/g |
+	f1:m6/g |
+	\repeat volta 2 {
+	c1 |
+	f1:m6/c | \myEndLine
+	c1 |
+	f1:m6/c |
+	c1 |
+	f1:m6/c | \myEndLine
+	c1 |
+	f2.:m6/c e4:aug7 |
+	a1:m7 |
+	f1:m6/aes | \myEndLine
+	c1/g |
+	d1:m7/g |
+	c1 |
+	a1:m7 | \myEndLine
+	d1:m7 |
+	d2.:m7 gis4:dim7 |
+	a1:m7 |
+	f1:m6/aes | \myEndLine
+	c1/g |
+	} \alternative {
+	{
+	f1:m6/aes |
+	a1:m7 |
+	f1:maj7/g | \myEndLineVoltaNotLast
+	}
+	{
+	s4 f2.:m6/aes | \myEndLineVoltaLast
+	}
+	}
+	a1:m7 |
+	d1:m7 |
+	c1/e |
+	f1:maj7/g | \myEndLine
+	bes1:m7 |
+	ges1:m6/a |
+	des1/aes |
+	ees1:m7/aes | \myEndLine
+	des1 |
+	bes1:m7 |
+	ees1:m7 |
+	ees2.:m7/aes a4:dim7 | \myEndLine
+	bes1:m7 |
+	ges1:m6/a |
+	des1/aes |
+	ges1:m6/a | \myEndLine
+	des1/aes |
+	ges1:m6/a |
+	des1/aes |
+	ges1:m6/a | \myEndLine
+	des1/aes |
+	ges1:m6/a |
+	des1/aes |
+	ges1:m6/a | \myEndLine
+	des1/aes |
+	ges1:m6/a |
+	des1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	c''2 e'4 g'4 |
+	as'4. g'8 as'4 c''8. g'16 |
+	g'8 c''16 c''16 ~ c''8 d''16 d''16 ~ d''8 e''16 e''16 ~ e''8. c''16 |
+	d''16 c''16 d''4 bes'8 c''4 d''4 |
+	e''4. g''16 d''16 e''4. g'16 c''16 |
+	d''16 c''16 d''4. ~ d''4 \fermata r8. g'16 |
+	\repeat volta 2 {
+	g'8 c''16 c''16 ~ c''8 d''16 d''16 ~ d''8 e''16 e''16 ~ e''8. c''16 |
+	d''2 r4 r8. g'16 |
+	g'8 c''16 c''16 ~ c''8 d''16 d''16 ~ d''8 e''16 e''16 ~ e''8. c''16 |
+	d''8 c''16 d''16 ~ d''2 r8. \grace { as'8 } g'16 |
+	g'8 c''16 c''16 ~ c''8 d''16 d''16 ~ d''8 e''16 e''16 ~ e''8. c''16 |
+	d''8 \tuplet 3/2 { es''16 d''16 c''16 } d''2 r8. g'16 |
+	g'8 c''16 c''16 ~ c''8 d''16 d''16 ~ d''8 e''16 e''16 ~ e''8. c''16 |
+	d''8 \tuplet 3/2 { es''16 d''16 c''16 } \tuplet 3/2 { e''16 d''16 c''16 } d''8 ~ d''8 e''8 \tuplet 3/2 { c''8 c''8 c''8 } |
+	a'8 c''4. r4 \tuplet 3/2 { a'8 c''8 d''8 } |
+	e''8 d''16 c''16 d''2 c''16 c''16 c''16 b'16 |
+	a'8 g'4. ~ g'4 \tuplet 3/2 { c''8 d''8 e''8 } |
+	f''8 e''16 d''16 ~ d''16 c''8 a'16 g'8 e''16 e''16 e''8 d''16 c''16 |
+	c''2 r8 e''16 e''16 e''8 d''16 c''16 |
+	d''8 c''16 c''16 ~ c''4 r16 g'16 e''16 e''16 e''16 e''16 e''16 e''16 |
+	e''8 f''16 f''16 ~ f''4 r8 e''16 e''16 e''8 e''8 |
+	e''8 d''16 d''16 ~ d''8 e''8 r8 e''16 e''16 e''8 d''16 c''16 |
+	c''4 a'4 r16 g'16 e''16 e''16 e''16 d''16 d''16 c''16 |
+	d''8 c''16 d''16 ~ d''16 e''8 f''16 ~ f''8 f''16 f''16 e''8 d''16 c''16 |
+	c''2 r8 e''16 e''16 e''8 d''16 c''16 |
+	} \alternative {
+	{
+	d''4 ~ d''16 c''8. r8 d''16 d''16 d''8 c''16 b'16 |
+	c''16 b'16 a'4. r2 |
+	r2. r8. g'16 |
+	}
+	{
+	d''4 c''16 as'8. r16 g'16 d''16 d''16 d''8 c''16 b'16 |
+	}
+	}
+	c''8 b'16 a'16 ~ a'2. |
+	r8 c''8 ~ c''16 d''8 c''16 c''8 d''16 e''16 ~ e''8 f''8 |
+	e''4 c''4 r4 r16 g'8 f'16 |
+	e'8 g'16 c''16 ~ c''8 d''16 c''16 ~ c''8 d''8 \tuplet 3/2 { des''8 des''8 c''8 } |
+	\key des \major bes'8 des''4. r4 \tuplet 3/2 { bes'8 des''8 es''8 } |
+	f''8 es''16 des''16 es''2 des''16 des''16 des''16 c''16 |
+	bes'8 as'4. ~ as'4 \tuplet 3/2 { des''8 es''8 f''8 } |
+	ges''8 f''16 es''16 ~ es''16 des''8 bes'16 as'8 f''16 f''16 f''8 es''16 des''16 |
+	des''2 r8 f''16 f''16 f''8 es''16 des''16 |
+	es''8 des''16 des''16 ~ des''4 r16 as'16 f''16 f''16 f''16 f''16 f''16 f''16 |
+	f''8 ges''16 ges''16 ~ ges''4 r8 f''16 f''16 f''8 f''8 |
+	f''8 es''16 es''16 ~ es''8 f''8 r8 f''16 f''16 f''8 es''16 des''16 |
+	des''4 bes'4 r16 as'16 f''16 f''16 f''16 es''16 es''16 des''16 |
+	es''8 des''16 es''16 ~ es''16 f''8 ges''16 ~ ges''8 ges''16 ges''16 f''8 es''16 des''16 |
+	des''2 r8 f''16 f''16 f''8 es''16 des''16 |
+	es''4 ~ es''16 des''8. r8 f''16 ges''16 f''8 des''16 es''16 |
+	des''8. bes'16 as'4 r8 f''8 \tuplet 3/2 { des''8 es''8 f''8 } |
+	ges''8 ges''16 f''16 ~ f''16 es''16 des''8 ~ des''4 as''8. ges''16 |
+	f''2 r4 as''8. ges''16 |
+	es''4 f''4 r4 as''8. ges''16 |
+	f''2 f''4 \tuplet 3/2 { des''8 es''8 f''8 } |
+	as''8 as''16 as''16 ~ as''8 a''16 as''16 ges''4 as''8. ges''16 |
+	<< { \voiceOne f''1 } \new Voice { \voiceTwo f''2 des''16 es''16 f''4. } >> \oneVoice |
+	es''2 \tuplet 3/2 { es''8 f''8 ges''8 ~ } ges''4 |
+	f''2 des''16 es''16 f''8 r8. f16 |
+	ges8 as8 a8 b8 des'8 es'8 f'8 ges'8 |
+	as'1 |
+	\endBar
+}
+{% endif %}

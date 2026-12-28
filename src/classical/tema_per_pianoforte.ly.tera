@@ -1,0 +1,87 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Tema per pianoforte"
+style = "Classical"
+composer = "Alberto Marafioti"
+piece = "Classical"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "63604602-7f11-5c80-b774-649b8633eb7d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Alberto Marafioti - Tema per Pianoforte.mxl.
+	- source revision: http://wikifonia.org/node/555/revisions/739/view.
+	- taken from the archive for the classical book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- kept archived non-treble clef markings.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- extracted the melody staff (staff 1) from the archived two-staff score.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measure 7: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1.. |
+	s1.. |
+	s1.. |
+	s1.. | \myEndLine
+	s1.. |
+	s1.. |
+	s1.. |
+	s1.. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 7/4
+	\key fis \major
+
+	<eis' gis' cis''>4 <cis' eis' gis'>4 <eis' gis' cis''>4 <fis' ais' dis''>4 <cis'~ eis'~ ais'~>4 <cis' eis' ais'>8 <dis' fis' bis'>8 <eis' gis' cis''>4 |
+	<gis' bis' eis''>4 <fis' ais' dis''>4 <eis' gis' cis''>4 <gis' bis' eis''>8 <ais' dis'' fis''>8 <bis' eis'' gis''>4 <ais' dis'' fis''>4 <gis' bis' eis''>4 |
+	\tuplet 3/2 { <fis' ais' dis''>8 <gis' bis' eis''>8 <fis' ais' dis''>8 } <ais' cis'' fis''>4 <gis' bis' eis''>4 <fis' ais' dis''>4 <fis' bis' dis''>4 <eis' gis' cis''>4 <cis' eis' ais'>4 |
+	\clef bass << { \voiceOne gis'8 fis'8 eis'4 dis'4 eis'4 dis'4 cis'4 gis4 } \new Voice { \voiceTwo <bis dis'>4 <gis bis>2 <fis ais>2 <eis gis>4 <cis eis>4 } >> \oneVoice |
+	<eis gis cis'>4 <fis ais dis'>4 <cis~ eis~ ais~>4 <cis eis ais>8 <dis fis bis>8 <eis gis cis'>4 <gis bis eis'>4 <fis ais dis'>4 |
+	<eis gis cis'>4 <gis bis eis'>8 <ais dis' fis'>8 <bis eis' gis'>4 <ais dis' fis'>4 <gis bis eis'>4 \tuplet 3/2 { <fis ais dis'>8 <gis bis eis'>8 <fis ais dis'>8 } <ais cis' fis'>4 |
+	<< { \voiceOne <gis bis eis'>4 <fis ais dis'>4 <fis bis dis'>4 <eis gis cis'>4 <cis eis ais>4 gis8 fis8 eis4 } \new Voice { \voiceTwo gis4 fis4 fis4 eis4 cis4 <bis, dis>4 <gis, bis,>4 } >> \oneVoice |
+	<gis, bis, dis>4 <eis gis cis'>2 <eis~ gis~ cis'>4 <eis~ gis>4 eis4 r4 |
+	\endBar
+}
+{% endif %}

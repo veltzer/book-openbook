@@ -1,0 +1,137 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Smooth Talk"
+style = "Jazz"
+composer = "Greg Johnston"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2be3fa0f-3395-5ab3-998c-939d9fcb2ff4"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Greg Johnston - Smooth Talk.mxl.
+	- source revision: http://wikifonia.org/node/547/revisions/1090/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- converted archived MusicXML forward elements to spacer rests.
+	- kept archived non-treble clef markings.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 18, 26: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+	\clef bass
+
+	\repeat volta 2 {
+	s2 r4 r8 fis,8 |
+	d,8 e,8 fis,8 a,8 ~ a,8 fis,8 ~ fis,8 e,8 |
+	cis,8 d,8 e,8 fis,8 ~ fis,8 e,8 ~ e,8 cis,8 |
+	b,,8 cis,8 d,8 e,8 ~ e,8 fis,8 gis,8 a,8 ~ |
+	a,8 gis,8 a,8 b,8 ~ b,8 a,8 ~ a,8 gis,8 |
+	a,8 gis,8 a,8 b,8 ~ b,4 r4 |
+	a,8 cis8 cis4 ~ cis8 b,8 ~ b,8 ~ b,16 gis,16 |
+	a,4 ~ a,8 r8 a,8 gis,8 fis,8 e,8 |
+	} \alternative {
+	{
+	<< { \voiceOne b,,8 cis,4 e,8 r2 } \new Voice { \voiceTwo s2. r8 fis,8 } >> \oneVoice |
+	}
+	{
+	b,,8 cis,8 ~ cis,8 d,8 ~ d,8 e,8 ~ e,8 r8 |
+	}
+	}
+	s8 dis,8 e,8 fis,8 gis,8 a,8 ~ a,8 r8 |
+	s8 dis,8 e,8 fis,8 e,8 dis,8 ~ dis,8 r8 |
+	s8 fis,8 e,8 dis,8 e,8 dis,8 e,8 fis,8 |
+	gis,8 a,8 gis,8 fis,8 ~ fis,8 e,8 dis,8 cis,8 ~ |
+	cis,8 dis,8 fis,8 e,8 ~ e,8 r8 r4 |
+	s8 cis,8 fis,8 a,8 r4 r4 |
+	s8 cis,8 fis,8 gis,8 s8 cis,8 fis,8 g,8 |
+	<< { \voiceOne r2 dis,8 e,8 ~ e,8 fis,8 } \new Voice { \voiceTwo s8 cis,8 ~ cis,8 dis,8 s2 } >> \oneVoice |
+	d,8 e,8 fis,8 a,8 ~ a,8 fis,8 ~ fis,8 e,8 |
+	cis,8 d,8 e,8 fis,8 ~ fis,8 e,8 ~ e,8 cis,8 |
+	b,,8 cis,8 d,8 e,8 ~ e,8 fis,8 gis,8 a,8 ~ |
+	a,8 gis,8 a,8 b,8 ~ b,8 a,8 ~ a,8 gis,8 |
+	a,8 gis,8 a,8 b,8 ~ b,4 r4 |
+	a,8 cis8 cis4 ~ cis8 b,8 ~ b,8 ~ b,16 gis,16 |
+	a,4 ~ a,8 r8 a,8 gis,8 fis,8 e,8 |
+	<< { \voiceOne b,,8 cis,4 gis,8 r2 } \new Voice { \voiceTwo s1*5/8 e,8 r8 r8 } >> \oneVoice |
+	\endBar
+}
+{% endif %}

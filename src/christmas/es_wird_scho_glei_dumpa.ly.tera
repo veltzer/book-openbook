@@ -1,0 +1,108 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Es wird scho glei dumpa"
+style = "Christmas"
+composer = "Traditional Tyrolean"
+poet = "Anton Reidinger"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d63682c5-b5c0-52ee-8f62-fd81a3f65ab8"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Volksweise aus Tirol - Es wird scho glei dumpa.mxl.
+	- source revision: http://wikifonia.org/node/19582/revisions/25854/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- extracted the melody staff (staff 1) from the archived two-staff score.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	d2 a4 |
+	d2. |
+	s2 a4 | \myEndLine
+	d2. |
+	d2 a4 |
+	d2. |
+	s2 a4 | \myEndLine
+	d2. |
+	d2. |
+	a2. |
+	d2. | \myEndLine
+	a2. |
+	d2 a4 |
+	d2. |
+	s2 a4 | \myEndLine
+	d2 a4 |
+	d2 a4 |
+	d2. |
+	s2 a4 | \myEndLine
+	d2
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key d \major
+
+	\partial 4 a4 |
+	d'4 d'4 e'4 |
+	fis'8 a'8 a'4. g'8 |
+	fis'4 fis'4 e'4 |
+	d'2 a4 |
+	d'4 d'4 e'4 |
+	fis'8 a'8 a'4. g'8 |
+	fis'4 fis'4 e'4 |
+	d'2 a'4 |
+	a'4 fis'4 a'4 |
+	a'8 g'8 e'4. g'8 |
+	fis'4 d'4 fis'4 |
+	e'2 a4 |
+	d'4 d'4 e'4 |
+	fis'8 a'8 a'4. g'8 |
+	fis'4 fis'4 e'4 |
+	d'2 g'8 cis'8 |
+	d'2 e'8 a8 |
+	d'2 d'8 fis'8 |
+	a'4 fis'8 d'8 e'8 a8 |
+	d'2
+	\endBar
+}
+{% endif %}

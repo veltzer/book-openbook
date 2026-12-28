@@ -1,0 +1,206 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Bachelors III"
+style = "Jazz"
+composer = "Pat Metheny"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "58b2b3b5-d05a-5737-88e8-62dc0c9d71c1"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Pat Metheny - Bachelors III.mxl.
+	- source revision: http://wikifonia.org/node/329/revisions/389/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept archived non-treble clef markings.
+	- kept non-triplet tuplet ratios using LilyPond tuplet notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f2.:7sus4/c |
+	s2. |
+	f2.:7/c |
+	s2. | \myEndLine
+	des2.:maj7/c |
+	s2. |
+	c2.:7sus4 |
+	s2. | \myEndLine
+	f2.:7sus4/c |
+	s2. |
+	d2.:5.9/c |
+	s2. | \myEndLine
+	cis4 cis2:maj7 |
+	c2.:7sus4 |
+	f2. |
+	c2.:7sus4 | \myEndLine
+	\repeat volta 2 {
+	f2. |
+	c2.:7sus4 |
+	des2.:maj7 |
+	c2.:sus4.7.9.11.13 | \myEndLine
+	bes2.:m7 |
+	g2.:7.5+.9+ |
+	ges2.:maj7.11+ |
+	s2. | \myEndLine
+	b2.:maj7.5- |
+	c2.:7.5+.9+ |
+	des2.:maj7 |
+	d2.:7.5- | \myEndLine
+	g2.:m7.5- |
+	c2.:7 |
+	f2.:sus4 |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	}
+	bes2.:7sus4 |
+	bes2.:7 | \myEndLine
+	ges2.:maj7 |
+	s2. |
+	bes2.:7sus4 |
+	bes2.:7 | \myEndLine
+	g2.:m7 |
+	s2. |
+	ges2.:maj7 |
+	ees2.:m7 | \myEndLine
+	ges2.:maj7 |
+	ees2.:m7 |
+	b4:maj7.11+ e2/g |
+	g4./bes b4.:maj7/e | \myEndLine
+	a4.:7.5+.9+ d4.:7.9+ |
+	des4.:maj7 c4.:7 |
+	f2. |
+	c2.:7sus4 | \myEndLine
+	des2.:maj7 |
+	c2.:sus4.7.9.11.13 |
+	bes2.:m7 |
+	g2.:7.5+.9+ | \myEndLine
+	ges2.:maj7.11+ |
+	s2. |
+	b2.:maj7.5- |
+	c2.:7.5+.9+ | \myEndLine
+	des2.:maj7 |
+	d2.:7.5- |
+	g2.:m7.5- |
+	c2.:7 | \myEndLine
+	f2.:sus4 |
+	s2. |
+	s2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key f \minor
+
+	bes'4. bes'4. |
+	bes'4 r4 bes'4 |
+	a'4. a'4. |
+	a'4 r4 a'4 |
+	as'4. as'4. |
+	as'4 r4 as'4 |
+	g'4. g'4. |
+	g'4 r4 g'4 |
+	bes'4. bes'4. |
+	bes'4 r4 bes'4 |
+	a'4. a'4. |
+	a'4 r4 a'4 |
+	r4 r4 r4 |
+	R2. |
+	R2. |
+	R2. |
+	\repeat volta 2 {
+	\tuplet 4/3 { r4 r4 f'4 a'4 } |
+	bes'2 r8 as'8 |
+	f'2 c''4 |
+	f''2 \tuplet 3/2 { r8 f''8 g''8 } |
+	as''4 f''4 c''4 |
+	bes'4. as'4. |
+	c''2. |
+	R2. |
+	r4 f'4 b'8 f'8 |
+	\tuplet 4/3 { bes'4 ~ bes'4 as'4 bes'4 } |
+	c''4 es''4 f''4 |
+	as''4 r4 bes'8 as'8 |
+	\tuplet 4/3 { bes'4 ~ bes'4 as'4 f'4 } |
+	es''4 r8 c''8 f''4 |
+	\clef bass f,4 as,4 ~ as,4 |
+	bes,4. c4. |
+	es4. f4. |
+	ges4. as4. |
+	}
+	\clef treble R2. |
+	\tuplet 4/3 { r4 r4 f'4 f'4 } |
+	as'4. f'4. |
+	R2. |
+	R2. |
+	\tuplet 4/3 { r4 r4 f'4 f'4 } |
+	a'4. f'4. |
+	R2. |
+	R2. |
+	r4 f'4 f'4 |
+	c''4. f'4. |
+	R2. |
+	f'4 as'4 r4 |
+	ces''4. bes'4. |
+	a'4. c''4. |
+	f''4. es''4. |
+	\tuplet 4/3 { r4 r4 f'4 a'4 } |
+	bes'2 r8 as'8 |
+	f'2 c''4 |
+	f''2 \tuplet 3/2 { r8 f''8 g''8 } |
+	as''4 f''4 c''4 |
+	bes'4. as'4. |
+	c''2. |
+	R2. |
+	r4 f'4 b'8 f'8 |
+	\tuplet 4/3 { bes'4 ~ bes'4 as'4 bes'4 } |
+	c''4 es''4 f''4 |
+	as''4 r4 bes'8 as'8 |
+	\tuplet 4/3 { bes'4 ~ bes'4 as'4 f'4 } |
+	es''4 r8 c''8 f''4 |
+	\clef bass f,4 as,4 ~ as,4 |
+	bes,4. c4. |
+	es4. f4. |
+	ges4. as4. |
+	\endBar
+}
+{% endif %}

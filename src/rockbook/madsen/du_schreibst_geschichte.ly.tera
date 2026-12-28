@@ -1,0 +1,147 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Du schreibst Geschichte"
+style = "Rock"
+composer = "Sebastian Madsen"
+poet = "Sebastian Madsen"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "81b8c842-4f8a-570c-b419-f41ef1f01190"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Madsen - Du schreibst Geschichte.mxl.
+	- source revision: http://wikifonia.org/node/8004/revisions/11029/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e1:m |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	a1:m |
+	b1:m |
+	e1:m |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	a1:m |
+	b1:m |
+	e1:m |
+	s1 | \myEndLine
+	c1 |
+	b1:m |
+	e1:m |
+	s1 | \myEndLine
+	c1 |
+	b1:m |
+	a1:m |
+	d1 | \myEndLine
+	e1:m |
+	s1 |
+	a1:m |
+	s1 | \myEndLine
+	c1 |
+	s1 |
+	g1 |
+	b1:7 | \myEndLine
+	e1:m |
+	s1 |
+	a1:m |
+	s1 | \myEndLine
+	c1 |
+	s1 |
+	a1:m |
+	d2 b2:7 | \myEndLine
+	e1:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r4 e'8 e'8 d'4 d'4 |
+	c'4 d'4 b4 r4 |
+	r4 e'8 e'8 d'4 d'4 |
+	c'4 d'4 b4 b4 |
+	c'2 r2 |
+	r4 d'4 d'4 e'4 ~ |
+	e'4 b2 r4 |
+	R1 |
+	r4 e'8 e'8 d'4 d'4 |
+	c'4 d'8 b8 ~ b4 r4 |
+	r8 e'8 e'8 e'8 d'4 d'4 |
+	c'4 d'4 b4 b4 |
+	c'2 r4 c'4 |
+	d'4 d'4 e'2 |
+	b2 r2 |
+	r2 r4 e4 |
+	e'4 e'4 e'4 e'4 |
+	d'4 b4 d'4 e'4 ~ |
+	e'4 b2 r4 |
+	R1 |
+	e'4 e'4 e'4 e'4 |
+	fis'4 e'4 d'4 d'4 |
+	e'1 |
+	r4 b8 b8 g'4 fis'4 |
+	fis'4 e'4 ~ e'2 |
+	r4 b4 g'4 fis'4 |
+	e'1 |
+	r4 b4 g'4 fis'4 |
+	e'1 |
+	r4 c'4 c'4 d'4 |
+	b1 |
+	r4 b4 g'4 fis'4 |
+	fis'4 e'2. |
+	r4 b4 g'4 fis'4 |
+	e'1 |
+	r4 b4 g'4 fis'4 |
+	e'1 |
+	R1 |
+	r4 fis'4 fis'4 e'4 |
+	fis'2 g'2 |
+	e'1 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,99 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Blues for Barry"
+style = "Jazz"
+composer = "Barry Goldberg"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "81de5b4c-ed35-5e45-a318-3abd8cd7fb1a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Barry Goldberg - Blues for Barry.mxl.
+	- source revision: http://www.wikifonia.org/node/142/revisions/146/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- extracted the lead part (part 1) from the archived multi-part score.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s8 f2:maj7 ees4.:7 |
+	s8 e4.:m7.5- a2:aug7 |
+	d2:m7 g2:7 |
+	s8 c4.:m7 f2:7 | \myEndLine
+	s1*1/6 bes1*5/6:maj7 |
+	s16 bes4..:m7 ees2:7 |
+	a1*7/12:m7 d1*5/12:7 |
+	s8 aes4..:m7 des4..:7 | \myEndLine
+	g1:m7 |
+	c1:7 |
+	a2:m7 aes2:dim7 |
+	g2:m7 des4:7 c4:7 | \myEndLine
+	g2:m7 des4.:7 c8:7 |
+	f1:maj7 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	c''8 d''8 e''8 f''8 e''8 d''8 c''8 a'8 |
+	g'8 a'8 g'8 f'8 r4 g'8 a'8 |
+	g'8 f'8 r4 r4 r8 a'8 |
+	g'8 a'8 f'8 e'8 es'8 d''4 c''8 |
+	\tuplet 3/2 { a'8 bes'8 b'8 } c''8 a'8 bes'8 f'8 g'8 as'8 ~ |
+	as'16 bes'16 as'16 f'16 g'4 r2 |
+	r2 \tuplet 3/2 { b'8 c''8 cis''8 } d''8 c''8 |
+	des''8 es'8 ges'8 bes'8 ~ bes'16 ces''16 bes'16 g'16 a'8 bes'8 |
+	c''8 d''8 e''8 f''8 e''8 d''8 c''8 b'8 |
+	bes'8 c''8 d''8 bes'8 a'8 c'8 d'8 e'8 |
+	g'8 fis'8 f'8 es'8 e'4 r8 cis'8 |
+	\textMark \markup { \musicglyph "scripts.coda" } d'8 f'8 g'8 gis'8 r8 a'8 r4 |
+	\textMark \markup { \musicglyph "scripts.coda" } d'8 f'8 g'8 gis'8 r8 a'4 e'8 ~ |
+	e'1 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}

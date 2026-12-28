@@ -1,0 +1,171 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Love Crucified Arose"
+style = "Gospel"
+composer = "Michael Card"
+poet = "Michael Card"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "854b8b6a-1c64-57b1-8be1-0aa0c5ef23e2"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Michael Card 1983 - Love Crucified Arose.mxl.
+	- source revision: http://wikifonia.org/node/14433/revisions/19344/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 12, 30: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2 d2/fis |
+	c2/e d2:7 |
+	g2 g2:maj9 |
+	c2/g d2:7/g | \myEndLine
+	g4.. d1*9/16/fis |
+	g4./f c1*5/8/e |
+	c4..:m/ees g1*9/16/d |
+	a2:m7 d4:sus4 c8./d d16 | \myEndLine
+	g4.. d1*9/16/fis |
+	g4../f c1*9/16/e |
+	c2:m/ees g2/d |
+	a2:m7 d2:sus4 | \myEndLine
+	s4 d4 g2 |
+	s2 c4.. g16/b |
+	s2 c4.. g16/b |
+	s2 a4.:m7 c8/d | \myEndLine
+	s2 g4.. b16:m7 |
+	s1 |
+	s1 |
+	s2 a8.:m7 d1*5/16:7 | \myEndLine
+	g2 g2:maj9 |
+	s1 |
+	g4.. d1*9/16/fis |
+	g4./f c1*5/8/e | \myEndLine
+	c4..:m/ees g1*9/16/d |
+	a2:m7 d4:sus4 c8./d d16 |
+	g4.. d1*9/16/fis |
+	g4../f c1*9/16/e | \myEndLine
+	c2:m/ees g2/d |
+	a2:m7 d2:sus4 |
+	s4 d4 g2 |
+	s2 c4.. g16/b | \myEndLine
+	s2 c4.. g16/b |
+	s2 a4.:m7 c8/d |
+	s2 g4.. b16:m7 |
+	s1 | \myEndLine
+	s1 |
+	s2 a8.:m7 d1*5/16:7 |
+	g1 |
+	g1 | \myEndLine
+	c4.. g1*9/16/b |
+	c4.. g1*9/16/b |
+	a4.:m7 c1*5/8/d |
+	g4.. b1*9/16:m7 | \myEndLine
+	s1 |
+	s1 |
+	a8.:m7 d1*5/16:7 g2 |
+	d2/fis c4/e d4:7 | \myEndLine
+	s2 g2 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r2 r2 |
+	r2 r2 |
+	r2 r2 |
+	r2 r2 |
+	d'8 g'16 g'8. a'16 a'8 g'16 g'8 r8 d''8 |
+	d''8 c''16 c''8 b'16 c''4. r8 c'8 |
+	d''8 c''16 c''8. b'16 b'8. a'16 g'16 r8 g'16 a'16 |
+	b'8 c''16 b'8. a'16 a'16 ~ a'4 r8. d'16 |
+	d'8 g'16 g'8 a'8 a'8 g'16 g'8 r8 d''8 |
+	d''8 c''16 c''8 b'8 c''16 ~ c''4 r8. d'16 |
+	d''16 c''8. d''16 c''8. b'8 a'16 g'16 r8 d'8 |
+	<< { \voiceOne b'8 c''16 b'8 a'8 a'16 ~ a'2 ~ } \new Voice { \voiceTwo r2 b'8 a'16 a'16 ~ a'4 } >> \oneVoice |
+	<< { \voiceOne a'4 r8 d'8 d'8 g'16 g'8. d''16 d''16 ~ } \new Voice { \voiceTwo a'2 r2 } >> \oneVoice |
+	d''4 r8. d''16 d''16 c''8 c''8 b'8 b'16 ~ |
+	b'16 a'16 g'8 r8. d'16 d''8 c''16 c''8. b'16 b'16 ~ |
+	b'16 a'16 g'8 r8 g'16 a'16 b'8 c''16 b'8 a'16 a'8 ~ |
+	a'4 r8 d'8 d'8 g'16 g'8. d''16 d''16 ~ |
+	d''4 r8 d''16 d''16 d''8 c''16 c''8. b'16 b'16 ~ |
+	b'16 a'16 g'8 r8 b'16 d''16 d''8 c''16 c''8 b'8 b'16 ~ |
+	b'16 a'8 g'4 g'16 g'8 fis'16 e'8. fis'16 g'16 ~ |
+	g'2 r2 |
+	r2 r4 r8. d'16 |
+	d'8 g'16 g'8. a'16 a'8 g'16 g'8 r8 d''8 |
+	d''8 c''16 c''8 b'16 c''4. r8 c'8 |
+	d''8 c''16 c''8. b'16 b'8. a'16 g'16 r8 g'16 a'16 |
+	b'8 c''16 b'8. a'16 a'16 ~ a'4 r8. d'16 |
+	d'8 g'16 g'8 a'8 a'8 g'16 g'8 r8 d''8 |
+	d''8 c''16 c''8 b'8 c''16 ~ c''4 r8. d'16 |
+	d''16 c''8. d''16 c''8. b'8 a'16 g'16 r8 d'8 |
+	<< { \voiceOne b'8 c''16 b'8 a'8 a'16 ~ a'2 ~ } \new Voice { \voiceTwo r2 b'8 a'16 a'16 ~ a'4 } >> \oneVoice |
+	<< { \voiceOne a'4 r8 d'8 d'8 g'16 g'8. d''16 d''16 ~ } \new Voice { \voiceTwo a'2 r2 } >> \oneVoice |
+	d''4 r8. d''16 d''16 c''8 c''8 b'8 b'16 ~ |
+	b'16 a'16 g'8 r8. d'16 d''8 c''16 c''8. b'16 b'16 ~ |
+	b'16 a'16 g'8 r8 g'16 a'16 b'8 c''16 b'8 a'16 a'8 ~ |
+	a'4 r8 d'8 d'8 g'16 g'8. d''16 d''16 ~ |
+	d''4 r8 d''16 d''16 d''8 c''16 c''8. b'16 b'16 ~ |
+	b'16 a'16 g'8 r8 b'16 d''16 d''8 c''16 c''8 b'8 b'16 ~ |
+	b'16 a'8 g'4 g'16 g'8 fis'16 e'8. fis'16 g'16 ~ |
+	g'2 r4 r8 d'8 |
+	d'8 g'16 g'8. d''16 d''16 ~ d''4 r8. d''16 |
+	d''16 c''8 c''8 b'8 b'8 a'16 g'8 r8. d'16 |
+	d''8 c''16 c''8. b'16 b'8 a'16 g'8 r8 g'16 a'16 |
+	b'8 c''16 b'8 a'16 a'4. r8 d'8 |
+	d'8 g'16 g'8. d''16 d''16 ~ d''4 r8 d''16 d''16 |
+	d''8 c''16 c''8. b'16 b'8 a'16 g'8 r8 b'16 d''16 |
+	d''8 c''16 c''8 b'8 b'8 a'8 g'4 g'16 |
+	g'8 fis'16 e'8. fis'16 g'16 ~ g'2 ~ |
+	g'2 r2 |
+	r2 r2 |
+	r2 r2 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}

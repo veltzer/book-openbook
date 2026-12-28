@@ -1,0 +1,132 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Glitrende hav"
+style = "Folk"
+composer = "Inger Lauritzen"
+poet = "Inger Lauritzen"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "79e7c265-4d1c-5864-84f9-71b743d6a054"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Inger Lauritzen - Glitrende Hav.mxl.
+	- source revision: http://wikifonia.org/node/14520/revisions/19489/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- transposed the archived transposing part (key, melody and chords) into concert pitch.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key es \major
+
+	bes4 es'4 d'4 |
+	c'2 as4 |
+	f4 d'4 c'4 |
+	bes2 g4 |
+	es4 c'4 bes4 |
+	as2 f4 |
+	d4 bes4 as4 |
+	g2. |
+	bes4 es'4 d'4 |
+	c'2 as4 |
+	f4 d'4 c'4 |
+	bes2 g4 |
+	es4 c'4 bes4 |
+	as4 c'4 es'4 |
+	d'4 c'4 d'4 |
+	es'2. |
+	es'4 bes4 es'4 |
+	d'2. |
+	c'4 as4 c'4 |
+	bes2. |
+	f'4 e'4 f'4 |
+	as'4 g'4 f'4 |
+	g'4 es'4 c'4 |
+	bes2. |
+	es'4 bes4 es'4 |
+	d'2. |
+	c'4 as4 c'4 |
+	bes2. |
+	f'4 e'4 f'4 |
+	as'2 d'4 |
+	es'2. ~ |
+	es'4 r2 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,190 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Lord's Prayer"
+style = "Gospel"
+composer = "Albert Hay Malotte"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "290a1633-c12b-5173-b050-e099098d12a6"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Albert Hay Malotte - The Lord's Prayer.mxl.
+	- source revision: http://wikifonia.org/node/5022/revisions/22718/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 38, 55, 58.
+	- kept non-triplet tuplet ratios using LilyPond tuplet notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s4. c4. |
+	g2./c |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	c2. |
+	s2. |
+	f2.:6 | \myEndLine
+	g2. |
+	c2./e |
+	a2.:m |
+	d2.:m7 | \myEndLine
+	g2.:7 |
+	s2. |
+	s2. |
+	c2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	a2.:m | \myEndLine
+	e4.:m/b b4.:7 |
+	e2.:m |
+	s2. |
+	a2.:m | \myEndLine
+	d4.:m/a dis4.:dim/a |
+	e2. |
+	e2.:7 |
+	a2.:m | \myEndLine
+	f2. |
+	c2./g |
+	s2. |
+	d2.:m7/g | \myEndLine
+	g2.:7 |
+	c2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	f4./a c4./g d4.:m6/f |
+	c2./e a4.:m |
+	f2./a g4.:7 | \myEndLine
+	c2. c8/e a4:m6/e |
+	a1*9/8:m6/c |
+	b1*9/8 |
+	a1*5/8:m/b a2:m6/b | \myEndLine
+	s2. b4. |
+	fis2.:m7.5- a4.:m6/c |
+	a4.:m6/b b4 b2:7 |
+	c2.:maj7 c4. | \myEndLine
+	d1*9/8:m |
+	d1*9/8:7 |
+	g2. g4.:7 |
+	c1*9/8 | \myEndLine
+	f1*9/8 |
+	d1*9/8:9/fis |
+	f1.:m6/aes |
+	c1./g | \myEndLine
+	f4./g d2.:m7 d4:m/g g8:7 |
+	f2./c c4. |
+	f2./c c4. |
+	f2./c c4. | \myEndLine
+	f2./c c4. |
+	s1*9/8 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 120
+	\time 6/8
+	\key c \major
+
+	r4. g'4. |
+	g'2. |
+	g'2. ~ |
+	g'2. |
+	R2. |
+	r4. c''4. |
+	b'4. a'4. |
+	a'2. |
+	g'2. ~ |
+	g'2. |
+	r4. c'8 d'8 e'8 |
+	f'2. ~ |
+	f'2. ~ |
+	f'2. ~ |
+	f'4. f'4. |
+	e'2. ~ |
+	e'2. ~ |
+	e'4. r8 r4 |
+	R2. |
+	r4. c''4. |
+	b'4. a'4. |
+	g'2. ~ |
+	g'2. |
+	r4. e''4. |
+	d''4. c''4. |
+	b'2. ~ |
+	b'4. b'4. |
+	c''2. ~ |
+	c''4. \tuplet 2/3 { a'8 f'8 } |
+	g'2. ~ |
+	g'4. c'4. |
+	d'2. ~ |
+	d'2. |
+	c'2. ~ |
+	c'2. ~ |
+	c'2. ~ |
+	c'4. r8 r4 |
+	\time 9/8 f'4. e'4. a'4. |
+	g'2. c'4. |
+	f'2. f'4. |
+	e'2. r8 g'8 g'8 |
+	a'4. a'4. a'4. |
+	b'4. ~ b'8 r8 r8 fis'4. |
+	a'4. ~ a'4 e'8 e'4 e'8 |
+	e'4. es'4. fis''4. |
+	a''2. e''4. |
+	e''4. es''4 r8 es'4. |
+	e'4 e'8 e'4 r8 e'8 e'8 e'8 |
+	g'4. f'4. r8 f'8 f'8 |
+	fis'4 fis'8 fis'4 r8 fis'4. |
+	a'4. g'4. g'4. |
+	c''2. b'4 c''8 |
+	e''4. d''4. ~ d''8 des''8 d''8 |
+	e''4. d''4. ~ d''8 des''8 d''8 |
+	\time 12/8 f''2. e''4. ~ e''4 d''8 |
+	g''2. ~ g''4. c''4. ~ |
+	c''4 r8 d''2. ~ d''4 c''8 |
+	\time 9/8 c''2. ~ c''4. ~ |
+	c''2. c'4. ~ |
+	c'2. ~ c'4. |
+	c'2. ~ c'4. ~ |
+	c'2. ~ c'4. |
+	\endBar
+}
+{% endif %}

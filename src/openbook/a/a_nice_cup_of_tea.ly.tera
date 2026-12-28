@@ -1,0 +1,124 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Nice Cup of Tea"
+style = "Jazz"
+composer = "Henry Sullivan"
+poet = "A. P. Herbert"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6d7fdd67-f3c1-5d9f-8388-2c3ea24def0b"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/A.P.Herbert, Henry Sullivan - A Nice Cup of Tea.mxl.
+	- source revision: http://wikifonia.org/node/7291/revisions/10090/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the form and repeat signs: the archive has inconsistent repeat/ending markup, so measures were kept in written order without volta repeats.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 g2:7 |
+	c1 |
+	s1 |
+	g1:7 | \myEndLine
+	s1 |
+	c1 |
+	s1 |
+	f1 | \myEndLine
+	a2:7 d2:m |
+	d1:m7 |
+	g1:7 |
+	s1 | \myEndLine
+	c1 |
+	a1:m7 |
+	d1:7 |
+	g1 | \myEndLine
+	s2 g2:7 |
+	c1 |
+	c1 |
+	f1 | \myEndLine
+	a2:7 d2:m |
+	f1 |
+	d2:m g2:7 |
+	c1 | \myEndLine
+	a1:7 |
+	d1:7 |
+	g1:7 |
+	c1 | \myEndLine
+	f2.:7 c4 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r4 e'4 f'4 fis'4 |
+	g'2 e'4 f'4 |
+	g'2 f'4 e'4 |
+	f'4 g'2. ~ |
+	g'2 a'4 b'4 |
+	c''2. c''4 |
+	e''2. e''4 |
+	a'1 ~ |
+	a'2 a'4 b'4 |
+	c''2 d'4 e'4 |
+	f'4 g'2 a'4 |
+	b'4 c''4 d''4 b'4 |
+	a'4 g'4 a'4 b'4 |
+	d''1 |
+	b'2 d''2 |
+	a'1 ~ |
+	a'4 e'4 f'4 fis'4 |
+	c''2 c''4 c''4 |
+	e''2 e''4 e''4 |
+	a'1 ~ |
+	a'2 r4 c''4 |
+	e''4 d''4 cis''4 d''4 |
+	a'2 b'4 c''4 |
+	d''2 c''4 e'4 |
+	b'2 gis'4 a'4 |
+	c''1 |
+	a'2 g'2 |
+	c''1 ~ |
+	c''2. r4 |
+	\endBar
+}
+{% endif %}

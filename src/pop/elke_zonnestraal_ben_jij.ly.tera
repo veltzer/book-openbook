@@ -1,0 +1,224 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Elke Zonnestraal Ben Jij"
+style = "Pop"
+composer = "Traditional"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d90abdb7-07a6-56e4-b738-429df7891fd1"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Unknown - Elke Zonnestraal Ben Jij.mxl.
+	- source revision: http://wikifonia.org/node/8113/revisions/11243/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 53.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	e1 |
+	s1 |
+	a1 | \myEndLine
+	s1 |
+	b1:7 |
+	s1 |
+	e1 | \myEndLine
+	b1:7 |
+	\repeat volta 2 {
+	e1 |
+	s1 |
+	s1 | \myEndLine
+	b1:7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	e1 |
+	s1 |
+	s1 |
+	e1:7 | \myEndLine
+	a1 |
+	s1 |
+	e1 |
+	fis1 | \myEndLine
+	b1:7 |
+	s1 |
+	e1 |
+	s1 | \myEndLine
+	a1 |
+	s1 |
+	b1:7 |
+	s1 | \myEndLine
+	e1 |
+	b1:7 |
+	e1 |
+	s1 | \myEndLine
+	a1 |
+	s1 |
+	b1:7 |
+	s1 |
+	} \alternative {
+	{
+	e1 | \myEndLine
+	b1:7 | \myEndLineVoltaNotLast
+	}
+	{
+	e1 | \myEndLineVoltaLast
+	}
+	}
+	e1:7 |
+	a1 |
+	s1 |
+	e1 | \myEndLine
+	s1 |
+	fis1:7 |
+	s1 |
+	b1:7 | \myEndLine
+	c1:7 |
+	f1 |
+	s1 |
+	bes1 | \myEndLine
+	s1 |
+	c1:7 |
+	s1 |
+	f1 | \myEndLine
+	c1:7 |
+	f1 |
+	s1 |
+	bes1 | \myEndLine
+	s1 |
+	c1:7 |
+	s1 |
+	f1 | \myEndLine
+	s1 |
+	c1:7 |
+	s1 |
+	f1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key e \major
+
+	\partial 4. gis'8 gis'8 gis'8 |
+	gis'4 fis'4 a'8 gis'4 b8 ~ |
+	b2 r8 a'8 a'8 a'8 |
+	a'4 gis'4 b'8 a'4 cis'8 ~ |
+	cis'2 cis'4 e'4 |
+	e'4. dis'8 dis'2 ~ |
+	dis'4 e'4 gis'4. fis'8 |
+	<< { \voiceOne e'1 ~ } \new Voice { \voiceTwo r4 gis'4 fis'4 e'4 } >> \oneVoice |
+	<< { \voiceOne e'4 r2. } \new Voice { \voiceTwo r4 dis'4 cis'4 b4 } >> \oneVoice |
+	\repeat volta 2 {
+	gis'4 gis'8 gis'8 ~ gis'4 fis'4 |
+	fis'4 e'8 e'8 ~ e'2 |
+	e'4 e'8 dis'8 ~ dis'4 b4 |
+	a1 |
+	fis'4 fis'8 fis'8 ~ fis'4 e'4 |
+	e'4 dis'8 dis'8 ~ dis'2 |
+	e'4 e'4 dis'4 cis'8 b8 ~ |
+	b1 |
+	gis'4 gis'8 gis'8 ~ gis'4 fis'4 |
+	fis'4 e'8 e'8 ~ e'2 |
+	gis'4 gis'4 fis'4 e'4 |
+	cis'1 |
+	cis'4. dis'8 e'4 fis'4 |
+	e'4 b8 b8 ~ b4. b8 |
+	cis'8 cis'4 dis'8 e'4 dis'8 e'8 |
+	fis'1 |
+	b'4 b'4 b'8 gis'8 gis'8 gis'8 |
+	gis'4 fis'4 a'8 gis'4 b8 ~ |
+	b2 ~ b8 a'8 a'8 a'8 |
+	a'4 gis'4 b'8 a'4 cis'8 ~ |
+	cis'2 cis'4 e'4 |
+	e'4. dis'8 dis'2 ~ |
+	dis'4 e'4 dis'4. cis'8 |
+	b1 ~ |
+	b2 ~ b8 gis'8 gis'8 gis'8 |
+	gis'4 fis'4 a'8 gis'4 b8 ~ |
+	b2 ~ b8 a'8 a'8 a'8 |
+	a'4 gis'4 b'8 a'4 cis'8 ~ |
+	cis'2 cis'4 e'4 |
+	e'4. dis'8 dis'2 ~ |
+	dis'4 e'4 gis'4. fis'8 |
+	} \alternative {
+	{
+	<< { \voiceOne e'1 ~ } \new Voice { \voiceTwo r4 gis'4 fis'4 e'4 } >> \oneVoice |
+	<< { \voiceOne e'4 r2. } \new Voice { \voiceTwo r4 dis'4 cis'4 b4 } >> \oneVoice |
+	}
+	{
+	e'1 ~ |
+	}
+	}
+	e'4 r2. |
+	cis'4 cis'8 cis'8 ~ cis'4 dis'4 |
+	fis'4 e'8 dis'8 ~ dis'4 cis'4 |
+	b4 b4 e'4. fis'8 |
+	gis'1 |
+	fis'4 fis'8 fis'8 ~ fis'4 gis'4 |
+	fis'4 cis'4 gis'4 g'4 |
+	fis'1 |
+	g'4 g'4 g'8 a'8 a'8 a'8 |
+	\key f \major a'4 g'4 bes'8 a'4 c'8 ~ |
+	c'2 ~ c'8 bes'8 bes'8 bes'8 |
+	bes'4 a'4 c''8 bes'4 d'8 ~ |
+	d'2 d'4 f'4 |
+	f'4. e'8 e'2 ~ |
+	e'4 f'4 e'4. d'8 |
+	c'1 ~ |
+	c'2 ~ c'8 a'8 a'8 a'8 |
+	a'4 g'4 bes'8 a'4 c'8 ~ |
+	c'2 ~ c'8 bes'8 bes'8 bes'8 |
+	bes'4 a'4 c''8 bes'4 d'8 ~ |
+	d'2 d'4 f'4 |
+	f'4. e'8 e'2 ~ |
+	e'4 f'4 a'4. g'8 |
+	f'1 ~ |
+	f'2 d'4 f'4 |
+	f'4. e'8 e'2 ~ |
+	e'4 f'4 a'4. g'8 |
+	f'1 ~ |
+	f'4 r4 r4 r4 |
+	\endBar
+}
+{% endif %}

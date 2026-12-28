@@ -1,0 +1,120 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "That's the Way I've Always Heard It Should Be"
+style = "Rock"
+composer = "Carly Simon"
+poet = "Jacob Brackman"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "5c6f694c-0f82-58c8-87cd-d66be1e194c0"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Carly Simon and Jacob Brackman - That's The Way I've Always Heard It Could Be.mxl.
+	- source revision: http://wikifonia.org/node/16940/revisions/22491/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the form and repeat signs: the archive has inconsistent repeat/ending markup, so measures were kept in written order without volta repeats.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s8 b2..:m9/d |
+	g1:maj7 |
+	b1:m9/d |
+	g1:maj7 | \myEndLine
+	d1:m9 |
+	c1:maj7 |
+	a2.:m/g aes4 |
+	g1 | \myEndLine
+	b1:m9/d |
+	g1:maj7 |
+	b1:m9/d |
+	g1 | \myEndLine
+	d1:m9 |
+	c2..:maj7 a8:m/g |
+	aes1 |
+	g1 | \myEndLine
+	f1 |
+	e1:m7 |
+	d1:m7 |
+	c1:maj7 | \myEndLine
+	f1 |
+	e1:m7 |
+	s8 a2.. |
+	d1 | \myEndLine
+	a1 |
+	d1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	r8 b'8 cis''8 b'8 cis''8 b'16 cis''16 ~ cis''8 d''8 |
+	e''16 fis''8. ~ fis''16 d''8 d''16 ~ d''2 |
+	r4 b'16 cis''16 b'16 cis''16 ~ cis''16 b'8. ~ b'16 cis''8 d''16 ~ |
+	d''8 b''4. ~ b''2 |
+	r4 a''16 a''16 f''16 f''16 ~ f''16 g''8 f''16 ~ f''4 |
+	r8 g''8 e''8 e''8 ~ e''8. d''16 e''4 ~ |
+	e''16 cis''16 g'4. ~ g'8 r8 r4 |
+	R1 |
+	r8 b'8 cis''8 b'8 cis''8 b'8 cis''8 d''8 |
+	fis''4 d''8 d''8 ~ d''2 |
+	r8 b'8 cis''8 b'8 cis''8 b'8 ~ \tuplet 3/2 { b'8 cis''8 d''8 } |
+	b''1 |
+	r8 a''8 a''16 f''8 f''16 g''8 f''4 r8 |
+	r8 g''8 g''8 e''8 e''8 e''4 c''8 |
+	g'1 |
+	R1 |
+	r4 r8 c''16 c''16 f''16 g''8 g''16 a''8 a''8 |
+	a''8 g''8 e''8 g''8 ~ g''8 e''8 r4 |
+	r8 r16 a'16 f''8 f''16 a''16 ~ a''8 a''8 a''16 a''8 g''16 |
+	a''8 g''8 d''16 e''8. ~ e''2 |
+	r8 c''8 d''8 f''16 a''16 ~ a''8 a''8 a''8 a''8 |
+	a''8 g''8 e''8 g''8 r8 e''8 e''8 g''8 |
+	b''8 a''8 a''8 e''8 ~ e''4 r8 g''8 |
+	a''4 a''2. |
+	b''8 a''8 a''8 e''8 ~ e''4 g''4 |
+	a''8 g''8 fis''8 e''8 d''8 b'8 a'4 ~ |
+	a'4 r4 r2 |
+	\endBar
+}
+{% endif %}

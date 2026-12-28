@@ -1,0 +1,75 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Minden, mi él"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e54e4727-dbe0-586d-9d0e-30a6626b95ca"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Unknown - Minden, mi ?l.mxl.
+	- source revision: http://wikifonia.org/node/1774/revisions/2257/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 1, 2, 3, 4: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1 |
+	b1:m |
+	g1 |
+	a2 a2:7 | \myEndLine
+	d1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	fis'16 fis'8 e'16 fis'4 fis'16 fis'8 e'16 fis'16 e'16 d'8 |
+	fis'16 fis'8 e'16 fis'4 fis'16 fis'8 e'16 fis'16 e'16 d'8 |
+	g'16 g'8 fis'16 g'4 g'16 g'8 fis'16 g'16 fis'16 e'8 |
+	a'16 a'8 b'16 a'4 a'16 a'8 a'16 b'16 a'16 b'16 a'16 |
+	fis'16 fis'8 e'16 fis'2. |
+	\endBar
+}
+{% endif %}

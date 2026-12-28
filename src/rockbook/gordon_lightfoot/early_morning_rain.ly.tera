@@ -1,0 +1,152 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Early Morning Rain"
+style = "Rock"
+composer = "Gordon Lightfoot"
+poet = "Gordon Lightfoot"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "cc4249b9-fcc3-5fef-92b3-3c6a8f4ebe9a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Gordon Lightfoot - Early Mornin' Rain.mxl.
+	- source revision: http://wikifonia.org/node/16050/revisions/21694/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept archived grace notes as LilyPond grace notes.
+	- converted archived MusicXML forward elements to spacer rests.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 9, 20, 34; the archive places successive symbols at the same offset.
+	- check the form and repeat signs: the archive has inconsistent repeat/ending markup, so measures were kept in written order without volta repeats.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	d1 |
+	s1 |
+	a1 |
+	s1 | \myEndLine
+	a1*15/16 a16 |
+	g1:6 |
+	d1 |
+	g1:6 | \myEndLine
+	d1 |
+	g1:6 |
+	s1 |
+	s1 | \myEndLine
+	g1:6 |
+	s1 |
+	d1 |
+	s2 g4:6 g4:6 | \myEndLine
+	d1 |
+	s1 |
+	g1:6 |
+	s1 | \myEndLine
+	s1 |
+	a1 |
+	d1 |
+	s2 g2:6 | \myEndLine
+	d1 |
+	s1 |
+	a1 |
+	s1 | \myEndLine
+	s1 |
+	g1*15/16:6 g16:6 |
+	d1 |
+	g1:6 | \myEndLine
+	a1 |
+	g1:6 |
+	d1 |
+	g1:6 | \myEndLine
+	d1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key d \major
+
+	a'4 a'4 a'8 g'8 fis'4 |
+	g'4 g'4 g'8 fis'8 e'4 |
+	fis'4 fis'4 fis'8 e'8 d'4 |
+	d'2 a'2 |
+	r2 a'4 a'4 |
+	a'4 a'4 a'8 g'8 fis'4 |
+	a'1 |
+	a'1 |
+	<< { \voiceOne r2 e'4 e'4 } \new Voice { \voiceTwo r2 e'8 e'8 e'8 e'8 } >> \oneVoice |
+	g'4 g'8 g'8 g'4 fis'4 |
+	d'1 |
+	d'1 |
+	r2 fis'4 fis'4 |
+	fis'4 fis'4 \grace { fis'8 } e'4 d'4 |
+	e'4. d'8 b2 |
+	b1 |
+	<< { \voiceOne r2 e'4 fis'4 } \new Voice { \voiceTwo s2 e'8 e'8 r8 r8 } >> \oneVoice |
+	e'4 d'4 d'8 d'4. |
+	b4 a2. |
+	a2 r2 |
+	r2 a4. a8 |
+	b2 d'4 d'4 |
+	e'4. d'8 b2 |
+	R1 |
+	r2 d'4 d'4 |
+	g'4 g'4 g'4 a'4 |
+	fis'4. e'8 d'2 |
+	d'1 |
+	r2 a'4 a'4 |
+	a'4 a'4 a'8 g'8 fis'4 |
+	a'1 |
+	a'1 |
+	<< { \voiceOne r2 r4 e'4 } \new Voice { \voiceTwo r2 r4 e'8 e'8 } >> \oneVoice |
+	<< { \voiceOne g'2 g'4. fis'8 } \new Voice { \voiceTwo g'4 g'4 r2 } >> \oneVoice |
+	d'1 |
+	d'1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}

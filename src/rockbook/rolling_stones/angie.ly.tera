@@ -1,0 +1,214 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Angie"
+style = "Rock"
+composer = "Mick Jagger, Keith Richards"
+poet = "Mick Jagger, Keith Richards"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "8cc3f1cb-b7ee-5966-8be0-03ce29a4985e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Keith Richards, Mick Jagger - Angie.mxl.
+	- source revision: http://wikifonia.org/node/1099/revisions/1455/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- converted archived MusicXML forward elements to spacer rests.
+	- preserved irregular written bar length via Timing.measureLength at source measure 33.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 4, 16, 20, 32, 68, 72; the archive places successive symbols at the same offset.
+	- check source measures 33, 38: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a1:m |
+	e1:7 |
+	g2 bes8/f f4. |
+	s2 c4 e4:m/b | \myEndLine
+	a1:m |
+	e1:7 |
+	g2 bes8/f f4. |
+	s2 c2 | \myEndLine
+	g1 |
+	d2:m a2:m |
+	c2 f2 |
+	g1 | \myEndLine
+	a1:m |
+	e1:7 |
+	g2 bes8/f f4. |
+	s2 c4 e4:m/b | \myEndLine
+	a1:m |
+	e1:7 |
+	g2 bes8/f f4. |
+	s2 c4 e4:m/b | \myEndLine
+	a1:m |
+	e1:7 |
+	g2 bes8/f f4. |
+	s2 c2 | \myEndLine
+	g1 |
+	d2:m a2:m |
+	c2 f2 |
+	g1 | \myEndLine
+	a1:m |
+	e1:7 |
+	g2 bes8 f4. |
+	s8 c8 d4:m c4 e4:m/b | \myEndLine
+	a1*15/16:m |
+	e1:7 |
+	g2 bes8. f1*5/16 |
+	s8 c8 d8:m c4.. e8.:m/b | \myEndLine
+	a1:m |
+	e1:7 |
+	g2 bes8. f1*5/16 |
+	s8 c8 d8:m c1*5/8 | \myEndLine
+	g1 |
+	d2:m a2:m |
+	c2 f2 |
+	g1 | \myEndLine
+	a1:m |
+	e1:7 |
+	g2 bes8/f f4. |
+	s4 c2 e4:m/b | \myEndLine
+	a1:m |
+	e1:7 |
+	g2 bes8 f4. |
+	s8 c8 d8:m c1*5/8 | \myEndLine
+	g1 |
+	d2:m a2:m |
+	c2 f2 |
+	g1 | \myEndLine
+	d1:m |
+	a1:m |
+	d1:m |
+	a1:m | \myEndLine
+	d1:m |
+	a1:m |
+	c2 f2 |
+	g1 | \myEndLine
+	a1:m |
+	e1:7 |
+	g2 bes8/f f4. |
+	s2 c4 e4:m/b | \myEndLine
+	a1:m |
+	e1:7 |
+	g2 bes8/f f4. |
+	s16 e8.:m d4.:m c4. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 e''8 e''4 r8 |
+	r4 e''8 d''8 d''4 r4 |
+	r8 d''8 d''8 d''8 d''8 c''8 c''16 b'16 d''8 ~ |
+	d''16 e''16 d''16 c''16 ~ c''4 r2 |
+	r4 e''8 e''8 ~ e''4 r4 |
+	e''4. d''8 d''4 r4 |
+	r8 d''8 d''8 d''8 d''8 c''8 r8 a'8 |
+	d''16 e''16 d''16 c''16 ~ c''4 r4 e''8 e''8 |
+	e''16 d''8. d''16 e''8 d''16 ~ d''4 d''8 d''8 |
+	d''16 d''8. d''16 c''8 a'16 ~ a'4 r4 |
+	r4 e''16 g''8 g''16 a''8 g''8 g''16 e''8 g''16 |
+	e''8 d''4. r4 r8. g'16 |
+	e''16 e''8. r4 r2 |
+	e''4. d''8 d''4 r4 |
+	r4 d''16 d''8. d''8 c''8 c''16 a'16 d''8 ~ |
+	d''16 e''16 d''16 c''16 ~ c''4 r2 |
+	r2 e''8 e''8 ~ e''16 r16 r16 c''16 |
+	e''16 e''16 d''4. r2 |
+	r8. g'16 d''8 d''8 d''8 c''8 c''8 a'16 d''16 ~ |
+	d''16 e''16 d''16 c''16 ~ c''4 r2 |
+	r2 e''8 e''4 r8 |
+	r4 e''16 e''8 d''16 ~ d''16 e''8. r4 |
+	r8. g'16 d''8 d''16 e''16 ~ e''8 d''8 c''8 a'16 d''16 ~ |
+	d''16 e''16 d''16 c''16 ~ c''4 r4 e''8 e''8 |
+	d''8 c''16 d''16 ~ d''16 e''8 d''16 ~ d''8 r8 d''8 c''16 d''16 ~ |
+	d''8 d''8 d''16 c''8 a'16 ~ a'4 r4 |
+	r4 e''16 g''8 a''16 ~ a''8 g''8 g''8 e''16 g''16 ~ |
+	g''16 e''8 d''16 ~ d''4 r2 |
+	b'8 b'8 r4 r2 |
+	b'8 b'8 r4 r2 |
+	r8 d''8 d''8 d''8 d''8 c''8 r8 a'8 |
+	d''16 e''16 d''16 c''16 ~ c''4 r2 |
+	\set Timing.measureLength = #(ly:make-moment 15/16) << { \voiceOne r4 c'''8 b''16 b''16 a''8 e'16 e''16 c''16 a'16 e'16 } \new Voice { \voiceTwo s4.. b''16 s4.. } >> \oneVoice |
+	\set Timing.measureLength = #(ly:make-moment 1/1) e''8 e'8 b''8 a''16 a''16 ~ a''16 gis''8. e'16 gis'16 b'16 e''16 |
+	d''4 b''16 a''16 g''8 bes''16 a''16 g''16 a''16 ~ a''16 a'16 c''16 f''16 |
+	f''8 e''8 d''8 e''8 ~ e''8 c''16. d''32 e''16 g''16 d''16 g''16 |
+	c''4 c'''16 b''16 c'''16 a''16 ~ a''16 e''8. e''16 c''16 a'8 |
+	e''4 b''16 a''16 b''16 gis''16 g''16 e''8. e'16 gis'16 b'16 e''16 |
+	d''8 b''16 b''16 b''16 a''16 g''8 bes''16 a''16 g''16 a''16 ~ a''16 g'16 a'16 c''16 |
+	g''8 e''8 d''8 e''8 ~ e''8 g'8 c''16 e''8. |
+	d''8 d''16 d''16 ~ d''8 e''16 d''16 r4 d''8 c''16 d''16 ~ |
+	d''16 d''8. d''8 c''8 a'4 r4 |
+	r8. c''16 e''8 g''8 a''8 g''8 g''16 e''16 e''16 g''16 ~ |
+	g''16 e''8 d''16 ~ d''2 ~ d''8. c''16 |
+	e''16 e''8. r4 r2 |
+	e''4. d''8 d''4 r4 |
+	r4 d''8 d''16 d''16 ~ d''8 c''8 c''8 g'8 |
+	d''8 d''8 c''2 b'4 |
+	a'4 e''16 e'16 e''16 c''16 a'16 e'16 g'16 a'16 c''16 a'16 g'16 e'16 |
+	b'8 e'16 e'16 b'16 e'16 b'16 gis'16 ~ gis'16 a'16 b'16 d'16 e'16 gis'16 b'16 e''16 |
+	b'8 d'16 g'16 d''16 g'16 d'8 bes'8 a'8 g16 a16 c'16 d'16 |
+	f'8 e'8 d'8 e'8 ~ e'8 r8 e''8 e''8 |
+	e''16 d''16 r8 d''16 e''8 d''16 ~ d''4 d''8 d''8 |
+	d''16 d''8. d''16 c''8 a'16 ~ a'4 r4 |
+	r4 e''16 g''8 a''16 ~ a''16 g''16 g''8 g''16 e''16 g''8 |
+	e''8 d''4. ~ d''4 r8. g'16 |
+	d''16 d''8. r4 d''16 d''16 c''8 d''8 c''16 e''16 ~ |
+	e''16 a'8. r4 r2 |
+	r8 d''16 c''16 d''16 d''16 c''8 d''8. a'16 d''16 c''16 e''16 c''16 |
+	a'4 r4 r2 |
+	r4 d''16 d''8 c''16 c''8 c''16 d''16 ~ d''8 d''16 c''16 |
+	e''8 a'8 c''4 r2 |
+	r4 e''16 g''8 g''16 a''16 g''16 g''8 g''16 e''16 e''16 g''16 ~ |
+	g''16 e''8 d''16 ~ d''4 r4 r8. g'16 |
+	e''16 e''8. r4 r2 |
+	e''4. d''8 d''4 r4 |
+	r4 d''8 d''8 d''8 c''8 c''16 a'16 d''8 ~ |
+	d''16 e''16 d''16 c''16 ~ c''4 r2 |
+	r4 e''8 e''8 r2 |
+	e''4. d''8 d''4 r4 |
+	r4 d''16 d''8. d''8 c''8 c''16 a'8. |
+	d''16 e''16 d''16 c''16 ~ c''2. |
+	\endBar
+}
+{% endif %}

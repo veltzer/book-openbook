@@ -1,0 +1,161 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Are You Sincere"
+style = "Country"
+composer = "Wayne Walker"
+poet = "Wayne Walker"
+piece = "Country"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "5c29458a-7f66-51b6-9f67-27e71266eddf"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Wayne Walker & Lucky Moeller 1957 - Are You Sincere.mxl.
+	- source revision: http://wikifonia.org/node/20227/revisions/26709/view.
+	- taken from the archive for the country book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 8, 18, 24, 27, 37: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	des1:maj7 |
+	ges2.. aes8:7 |
+	aes1:7 | \myEndLine
+	s1 |
+	des1:maj7 |
+	ges1 |
+	aes1:7 | \myEndLine
+	s1 |
+	des1*2/3 des1*1/3:maj7 |
+	des1:7 |
+	ges1 | \myEndLine
+	s2. aes4:m/des |
+	ges1 |
+	des1 |
+	aes1:7 | \myEndLine
+	des4 des4/f ges4 ges4/bes |
+	des1 |
+	des1:maj7 |
+	ges1 | \myEndLine
+	aes2:13 aes2:sus4.7.9.11.13 |
+	aes1:9 |
+	des1:maj7 |
+	ges1 | \myEndLine
+	aes2:13 aes2:sus4.7.9.11.13 |
+	s1 |
+	s1 |
+	des1:7 | \myEndLine
+	ges1 |
+	s2. aes4:m/des |
+	ges1 |
+	d1:9 | \myEndLine
+	aes1:7 |
+	des4 des4/f ges4 ges4/bes |
+	des2. des4:6 |
+	des2:maj7 ges2 | \myEndLine
+	aes1 |
+	s1*5/8 des4.:maj7 |
+	des2.:7 des8:maj7 des8:7 |
+	ges1 | \myEndLine
+	ges1:m |
+	ges1 |
+	des1/aes |
+	a1:7 | \myEndLine
+	s1 |
+	des4 des4/f ges4 ges4/bes |
+	des1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 80
+	\time 4/4
+	\key des \major
+
+	r4 f'4 \fermata as'4 \fermata bes'4 \fermata |
+	c''2. \tuplet 3/2 { r8 as'8 f'8 } |
+	bes'2. r8 f'8 |
+	f'8 es'4 ~ es'4. r4 |
+	r4. f'8 as'4 bes'8 c''8 ~ |
+	c''2 r4 \tuplet 3/2 { r8 as'8 f'8 } |
+	bes'2 r4. bes8 |
+	c'8 f'8 es'2. |
+	r2. f'8 ges'8 |
+	as'2 \tuplet 3/2 { fes'4 es'4 des'4 } |
+	des'2. r8 des''8 |
+	es''2 des''4. des'8 |
+	ges'2 r8 f'8 \tuplet 3/2 { es'8 des'8 bes'8 ~ } |
+	bes'2 r8 ges'8 \tuplet 3/2 { f'8 es'8 as'8 ~ } |
+	as'2 r8 f'8 es'8 des'8 |
+	ges'4. r8 \tuplet 3/2 { es'4 des'4 c'4 } |
+	<< { \voiceOne r4 as'4 bes'4 des''4 } \new Voice { \voiceTwo des'2. r4 } >> \oneVoice |
+	f''4 f'8 as8 as'8 as8 bes'4 |
+	c''2. \tuplet 3/2 { r8 as'8 f'8 } |
+	bes'2. r8 f'8 |
+	f'8 es'4. f'4 f'4 |
+	es'4 f'4 as'4 bes'4 |
+	c''2. \tuplet 3/2 { r8 as'8 f'8 } |
+	bes'2. \tuplet 3/2 { r8 bes8 des'8 } |
+	f'8 es'4. f'4 f'4 |
+	es'4. r8 f'8 ges'4 as'8 ~ |
+	as'2 fes'8 es'4 des'8 |
+	des'2 r4 \tuplet 3/2 { c''8 des''8 es''8 ~ } |
+	es''2. des''8 des'8 |
+	ges'2 r8 f'8 \tuplet 3/2 { es'8 des'8 bes'8 ~ } |
+	bes'2 r8 ges'8 \tuplet 3/2 { f'8 es'8 as'8 ~ } |
+	as'2 r8 f'8 es'8 des'8 |
+	ges'4. r8 \tuplet 3/2 { es'4 des'4 c'4 } |
+	<< { \voiceOne r4 f'4 ges'4 bes'4 } \new Voice { \voiceTwo des'1 } >> \oneVoice |
+	des''4 r2 r4 |
+	r2 r2 |
+	r2 \tuplet 3/2 { r4 f'4 ges'4 } |
+	as'4. es'8 fes'8 es'8 des'8 bes8 |
+	des'2 r4 c''8 des''8 |
+	es''2. des''8. des'16 |
+	ges'2 r8 f'8 \tuplet 3/2 { es'8 des'8 bes'8 ~ } |
+	<< { \voiceOne bes'2 r8 ges'8 \tuplet 3/2 { f'8 es'8 as'8 ~ } } \new Voice { \voiceTwo r8 ges'8 ges'8 ges'8 ges'4 r4 } >> \oneVoice |
+	<< { \voiceOne as'2 r8 f'8 es'8 des'8 } \new Voice { \voiceTwo r8 as'8 as'8 as'8 as'4 r4 } >> \oneVoice |
+	<< { \voiceOne ges'2 r4 c''4 } \new Voice { \voiceTwo r8 ges'8 ges'8 ges'8 ges'4 r4 } >> \oneVoice |
+	des''2 es''2 |
+	<< { \voiceOne des''4 ~ des''4 ~ des''4 ~ des''4 ~ } \new Voice { \voiceTwo r4 f'4 ges'4 bes'4 } >> \oneVoice |
+	<< { \voiceOne des''2. r4 } \new Voice { \voiceTwo as'2. r4 } >> \oneVoice |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,177 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Mandolinen in Nicosia"
+style = "Pop"
+composer = "Johnny Hoes"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "df85805b-3f49-5237-935d-747f7d3930e0"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/J. Hoes - MANDOLINEN IN NICOSIA.mxl.
+	- source revision: http://wikifonia.org/node/8745/revisions/12077/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- converted archived MusicXML forward elements to spacer rests.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a1 |
+	s2 fis2:7 |
+	b1:m |
+	s2 a4:dim e4:7 | \myEndLine
+	a1 |
+	s1 |
+	\repeat volta 2 {
+	a1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	e1:7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	a1 |
+	e1:7 |
+	s1 | \myEndLine
+	a1 |
+	s1 |
+	e1:7 |
+	s1 | \myEndLine
+	a1 |
+	s1 |
+	a1 |
+	s1 | \myEndLine
+	s1 |
+	e1:7 |
+	b1:7 |
+	e1 | \myEndLine
+	b1:7 |
+	e1:7 |
+	a1 |
+	s1 | \myEndLine
+	e1:7 |
+	a1 |
+	}
+	a1 |
+	s1 | \myEndLine
+	e1:7 |
+	s1 |
+	a1 |
+	s1 | \myEndLine
+	e1:7 |
+	s1 |
+	a1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key a \major
+
+	<< { \voiceOne s4 <a' cis'' e''>4 s4 <a' cis'' e''>4 } \new Voice { \voiceTwo a'4 s4 e'4 s8 s8 } >> \oneVoice |
+	<< { \voiceOne <a' cis'' e''>4 bis'8. cis''16 fis''8. cis''16 fis''8. cis''16 } \new Voice { \voiceTwo a'4 s8 s8 s4. s8 } >> \oneVoice |
+	e''4 ~ e''8 d''16 e''16 d''2 ~ |
+	d''4 <e'' gis''>4 <es'' a''>4 <d'' b''>4 |
+	<cis''~ e''~ a''~>1 |
+	<< { \voiceOne <cis'' e'' a''>4 r4 r2 } \new Voice { \voiceTwo s4 e'4 fis'4 gis'4 } >> \oneVoice |
+	\repeat volta 2 {
+	cis''8. cis''16 cis''8. cis''16 cis''4 d''4 |
+	e''4. e''8 d''4 cis''4 |
+	e''4 ~ e''8 fis''16 e''16 cis''2 ~ |
+	cis''4 r4 cis''4 e''4 |
+	a''4. a''8 a''4 a''4 |
+	a''4 r4 gis''8. gis''16 fis''4 |
+	gis''4. gis''8 fis''4 e''4 |
+	d''2. r4 |
+	b'8. b'16 b'8. b'16 b'4 cis''4 |
+	d''4. d''8 cis''4 b'4 |
+	d''4 ~ d''8 e''16 d''16 b'2 ~ |
+	b'4 r4 b'4 d''4 |
+	gis''4. gis''8 gis''4 gis''4 |
+	gis''4 r4 gis''4 fis''4 |
+	e''4. d''8 cis''4 b'4 |
+	a'4 r4 a''8. a''16 a''8. a''16 |
+	gis''2 d''2 ~ |
+	d''4 b'4 d''4. gis''8 |
+	fis''2 e''2 ~ |
+	e''4 r4 fis''8. fis''16 fis''8. fis''16 |
+	e''2 d''2 ~ |
+	\textMark \markup { \musicglyph "scripts.coda" } d''4 r4 e''4. cis''8 |
+	b'2 a'2 ~ |
+	a'2. r8 e''8 |
+	e''8. dis''16 e''8. dis''16 e''8. fis''16 e''8. d''16 |
+	cis''2. r8 e''8 |
+	e''8. dis''16 e''8. dis''16 e''8. dis''16 e''8. fis''16 |
+	gis''2. r8 gis''8 |
+	fis''8. fis''16 fis''8. fis''16 fis''8. fis''16 gis''8. a''16 |
+	a''4 gis''2 r8 gis''8 |
+	fis''8. fis''16 fis''8. fis''16 fis''8. fis''16 gis''8. fis''16 |
+	fis''4 e''2 r8 e''8 |
+	e''8. dis''16 e''8. dis''16 e''8. fis''16 e''8. d''16 |
+	cis''1 |
+	e''8. e''16 e''8. d''16 cis''4 b'4 |
+	a'2. r4 |
+	}
+	\textMark \markup { \musicglyph "scripts.coda" } b'2 a'2 ~ |
+	a'4 r4 a''8. a''16 a''8. a''16 |
+	gis''2 d''2 ~ |
+	d''4 b'4 d''4 gis''4 |
+	fis''2 e''2 ~ |
+	e''4 r4 fis''8. fis''16 fis''8. fis''16 |
+	e''2 d''2 ~ |
+	d''4 r4 e''4. cis''8 |
+	b'2 a'2 ~ |
+	<a' cis'' e'' a''>4 r4 r2 |
+	\endBar
+}
+{% endif %}

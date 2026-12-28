@@ -1,0 +1,156 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Tico-Tico no Fuba"
+style = "Jazz"
+composer = "Zequinha de Abreu"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d54bdf3b-8f4b-57fe-9ce2-246dafc54641"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Zequinha Abreu - Tico tico (Samba).mxl.
+	- source revision: http://wikifonia.org/node/4628/revisions/16500/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the written key and meter changes at source measure 29.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the form and repeat signs: the archive has inconsistent repeat/ending markup, so measures were kept in written order without volta repeats.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 |
+	a2:m |
+	e2:7 |
+	s2 | \myEndLine
+	a2:m |
+	d2:m |
+	a2:m |
+	b2:7 | \myEndLine
+	e2 |
+	e2:7 |
+	a2:m |
+	c2 | \myEndLine
+	g2:7 |
+	s2 |
+	c2 |
+	s2 | \myEndLine
+	g2:7 |
+	s2 |
+	c2 |
+	s2 | \myEndLine
+	g2:7 |
+	s2 |
+	c2 |
+	f4 fis4:dim | \myEndLine
+	c4/g a4:7 |
+	d4:m7 g4:7 |
+	c2 |
+	c2 | \myEndLine
+	a2 |
+	s2 |
+	s2 |
+	e2:7 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	a2 | \myEndLine
+	s2 |
+	s2 |
+	fis2:7 |
+	b2:m | \myEndLine
+	b4:m c4:dim |
+	cis4:m7 fis4:7 |
+	b4:m7 e4:7 |
+	a2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key c \major
+
+	r4 r16 e'16 dis'16 e'16 |
+	\textMark \markup { \musicglyph "scripts.segno" } f'16 e'8 a'16 r16 e'16 dis'16 e'16 |
+	f'16 e'8 gis'16 r16 e'16 dis'16 e'16 |
+	f'16 e'16 d''16 b'16 gis'16 e'16 d'16 des'16 |
+	c'4 r16 a'16 as'16 g'16 |
+	f'16 a'8 d''16 r16 c''16 a'16 f'16 |
+	e'16 a'8 c''16 r16 c''16 b'16 ais'16 |
+	b'16 b16 dis'16 fis'16 a'16 c''16 b'16 a'16 |
+	gis'4 r16 e'16 dis'16 e'16 |
+	b'16 e'16 gis'16 b'16 e''16 d''16 c''16 b'16 |
+	a'4 r16 b'16 a'16 as'16 |
+	g'16 c'16 e'16 g'16 c'16 e'16 g'16 gis'16 |
+	a'8 f'8 r16 b'16 a'16 as'16 |
+	g'16 b16 d'16 f'16 b16 d'16 f'16 g'16 |
+	a'8 e'8 r16 c''16 c''16 c''16 |
+	c''16 b'16 b'16 b'16 ~ b'16 a'16 a'16 a'16 |
+	a'16 f'16 f'16 f'16 r16 b'16 b'16 b'16 |
+	b'16 g'16 g'16 b'16 a'16 f'16 f'16 a'16 |
+	g'4 r16 b'16 a'16 as'16 |
+	g'16 c'16 e'16 g'16 c'16 e'16 g'16 gis'16 |
+	a'8 f'8 r16 b'16 a'16 as'16 |
+	g'16 b16 d'16 f'16 b16 d'16 f'16 g'16 |
+	a'8 e'8 r16 c''16 b'16 bes'16 |
+	a'16 gis'16 a'16 b'16 d''16 c''16 b'16 c''16 |
+	e''16 g'16 c''16 e''16 g''16 ges''16 f''16 e''16 |
+	d''16 c''16 b'16 a'16 g'16 f'16 e'16 d'16 |
+	\textMark \markup { \musicglyph "scripts.coda" } c'4 r16 e'16 dis'16 e'16 ^ "D.S. al Coda" |
+	\textMark \markup { \musicglyph "scripts.coda" } c'4 r16 a'16 cis''16 e''16 |
+	\key a \major a''16 a'16 cis''16 gis''16 ~ gis''16 a'16 cis''16 fis''16 |
+	fis''16 a'16 cis''16 e''16 r16 a'16 cis''16 fis''16 |
+	fis''16 a'16 cis''16 e''16 ~ e''16 a'16 cis''16 fis''16 |
+	fis''16 b'16 d''16 e''16 r16 d''16 e''16 fis''16 |
+	a''16 d''16 e''16 gis''16 ~ gis''16 d''16 e''16 fis''16 |
+	fis''16 b'16 d''16 e''16 r16 d''16 e''16 fis''16 |
+	a''16 d''16 e''16 gis''16 ~ gis''16 d''16 e''16 fis''16 |
+	fis''16 a'16 cis''16 e''16 r16 a'16 cis''16 e''16 |
+	a''16 a'16 cis''16 gis''16 ~ gis''16 a'16 cis''16 fis''16 |
+	fis''16 a'16 cis''16 e''16 r16 a'16 cis''16 e''16 |
+	fis''16 e''16 cis''16 ais'16 fis''16 e''16 cis''16 ais'16 |
+	b'16 ais'16 b'16 cis''16 d''8 r8 |
+	d'16 cis'16 d'16 e'16 fis'16 gis'16 a'16 b'16 |
+	cis''16 d''16 dis''16 e''16 fis''16 e''16 d''16 cis''16 |
+	b'16 a'16 gis'16 fis'16 e'16 d'16 cis'16 b16 |
+	a8 r16 a'16 r4 ^ "D.C." |
+	\endBar
+}
+{% endif %}

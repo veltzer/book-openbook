@@ -1,0 +1,105 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Without You"
+style = "Rock"
+composer = "Pete Ham, Tom Evans"
+poet = "Pete Ham, Tom Evans"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "bb9cf50c-4dac-5973-98ce-8fac36590a90"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Peter Ham and Tom Evans - Without You.mxl.
+	- source revision: http://wikifonia.org/node/15156/revisions/20219/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- transposed the archived transposing part (key, melody and chords) into concert pitch.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the form and repeat signs: the archive has inconsistent repeat/ending markup, so measures were kept in written order without volta repeats.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	f1 |
+	d1:m |
+	g1:m | \myEndLine
+	a2:aug7 a2:7 |
+	d2:m d2:m/c |
+	bes4 bes4/a bes2/g |
+	f1 | \myEndLine
+	c2.:9 c4:7 |
+	c2.:9 c4:7 |
+	f1 |
+	d1:m | \myEndLine
+	g1:m |
+	c1:7 |
+	f1 |
+	d1:m | \myEndLine
+	g1:m |
+	c1:7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	r2 r4 a8 c'8 |
+	d'8 d'8 d'8 c'8 c'16 g16 a8 a8 c'8 |
+	d'8 d'8 d'8 c'8 c'16 g16 a8 c'8 c'8 |
+	c'8 bes8 bes8 a8 a8 g8 g8 f8 |
+	a2 ~ a8 a8 a8 g8 |
+	f8 a8 a8 d'8 d'8 f'8 f'8 d'8 |
+	d'4 ~ d'4 ~ d'4 d'8 d'8 |
+	c'8 g8 a2. |
+	d4 e4 d4 a8 c'8 |
+	d4 e4 d4 e16 f16 f8 |
+	\textMark \markup { \musicglyph "scripts.segno" } a2 ~ a4. f8 |
+	g16 f16 f16 d16 f8 g8 ~ g16 f16 d8 a8 a8 |
+	bes2. a8 a8 |
+	bes8 a8 g8 bes8 ~ bes4 r16 f16 f8 |
+	a2 ~ a4. f8 |
+	g16 f16 f16 d16 f8 g8 ~ g16 f16 d8 a8 a8 |
+	bes2. a8 a8 |
+	bes8 a8 g8 bes8 ~ bes4 r16 f16 f8 |
+	\endBar
+}
+{% endif %}

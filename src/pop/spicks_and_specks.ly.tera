@@ -1,0 +1,128 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Spicks and Specks"
+style = "Pop"
+composer = "Barry Gibb"
+poet = "Barry Gibb"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "297f28f7-8c8e-5951-a07a-5166ee7a5eb8"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Barry Gibb - Spicks And Specks.mxl.
+	- source revision: http://wikifonia.org/node/21124/revisions/27892/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the form and repeat signs: the archive has inconsistent repeat/ending markup, so measures were kept in written order without volta repeats.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	g1 |
+	d1 | \myEndLine
+	e1:m |
+	b1 |
+	c1 |
+	g1 | \myEndLine
+	a1 |
+	d1 |
+	g1 |
+	d1 | \myEndLine
+	e1:m |
+	b1 |
+	c1 |
+	g1 | \myEndLine
+	d1 |
+	g2 d2 |
+	g1 |
+	d1 | \myEndLine
+	e1:m |
+	b1 |
+	c1 |
+	g1 | \myEndLine
+	d1 |
+	g2 d2 |
+	g2 d2 |
+	g1 | \myEndLine
+	c1 |
+	g1 |
+	c2. g4 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	g4 g4 g4 g4 |
+	g4 g4 g4 g8 d8 |
+	g4 g4 g'8 a'8 b'8 d''8 ~ |
+	d''4 r4 r8 b'8 a'8 g'8 ~ |
+	g'4 r4 r8 a'8 b'8 b'8 ~ |
+	b'4 r4 r2 |
+	r4 r8 g'8 g'8 fis'8 e'8 d'8 ~ |
+	d'4 r4 r8 g'8 b'8 a'8 ~ |
+	a'4 r4 r8 fis'8 g'8 a'8 ~ |
+	a'4 r4 r2 |
+	r2 g'8 a'8 b'8 d''8 ~ |
+	d''4 r4 r8 b'8 a'8 g'8 ~ |
+	g'4 r4 r8 a'8 b'8 b'8 ~ |
+	b'4 r4 r2 |
+	r4 r8 g'8 g'8 fis'8 e'8 d'8 ~ |
+	d'4 r4 r8 g'8 b'8 a'8 ~ |
+	a'4 r4 r8 g'8 fis'8 g'8 ~ |
+	g'4 r4 r2 |
+	r2 g'8 a'8 b'8 d''8 ~ |
+	d''4 r4 r8 b'8 a'8 g'8 ~ |
+	g'4 r4 r8 a'8 b'8 b'8 ~ |
+	b'4 r4 r2 |
+	r4 r8 g'8 g'8 fis'8 e'8 d'8 ~ |
+	d'4 r4 r8 g'8 b'8 a'8 ~ |
+	a'4 r4 r8 g'8 fis'8 g'8 ~ |
+	g'4 r4 r2 |
+	g'4 r4 r2 |
+	R1 |
+	r2 e''8 e''4 d''8 ~ |
+	d''4 r4 r2 |
+	r2 e''8 e''4 d''8 |
+	\endBar
+}
+{% endif %}

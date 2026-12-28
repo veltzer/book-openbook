@@ -1,0 +1,165 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Quando me'n vo' (Musetta's Waltz)"
+style = "Classical"
+composer = "Giacomo Puccini"
+poet = "Luigi Illica, Giuseppe Giacosa"
+piece = "Classical"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f5fea82e-1bdb-56d5-a20c-1f69f98610b6"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Giacomo Puccini - Musetta's Waltz.mxl.
+	- source revision: http://wikifonia.org/node/14932/revisions/27475/view.
+	- taken from the archive for the classical book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 24, 25, 32, 33.
+	- kept archived grace notes as LilyPond grace notes.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 7, 23, 27, 39, 46; the archive places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2. |
+	e2.:m |
+	f2. |
+	s2 d4:m7 | \myEndLine
+	g2.:7 |
+	s2. |
+	\grace { s8 } c4. c4. |
+	s2. | \myEndLine
+	c2. |
+	c2./e |
+	f2 f4/e |
+	d2.:m7 | \myEndLine
+	c4 g4:7sus4 f4:maj7 |
+	c2/g g4:9 |
+	c2. |
+	s2. | \myEndLine
+	s4 d4:m a4:m |
+	f2 c4:7 |
+	\grace { s8 s8 } s2. |
+	s2. | \myEndLine
+	f4 d4:m a4:m |
+	d4.:m a4.:m |
+	\grace { s8 } c4.:7 c4.:7 |
+	g4:m7 g4:9 c2 | \myEndLine
+	f2.:6 |
+	s4. c4.:9 |
+	\grace { s8 } c16.:7 c16.:7 c16.:7 c16.:7 c16.:7 c16.:7 c16.:7 c16.:7 |
+	s2. | \myEndLine
+	ees2.:6 |
+	d4.:7 g4.:m |
+	c2.:7 |
+	s4. f1*5/8 | \myEndLine
+	c2. |
+	c2.:maj7/e |
+	f2. |
+	d2.:m7 | \myEndLine
+	s2. |
+	g2.:7 |
+	\grace { s8 } c8. c8. c8. c8. |
+	s2. | \myEndLine
+	s2. |
+	c2.:maj7/e |
+	f2. |
+	d2.:m7 | \myEndLine
+	c4 a4:m d4:m9 |
+	\grace { s16 } c4 c4 g4:9 |
+	c2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	c''2 c'16 e'16 g'16 c''16 |
+	b'2 c'16 e'16 g'16 b'16 |
+	a'2. ~ |
+	a'8 a'8 b'8 \grace { d''8 } c''8 b'8 a'8 |
+	c''8 f'8 f'4 f'4 ~ |
+	f'8 g'8 a'8 \grace { c''8 } b'8 a'8 g'8 |
+	\grace { g'8 } b'8 e'8 e'4 e'4 ~ |
+	e'8 g8 a8 c'8 e'8 g'8 |
+	c''2 c'16 e'16 g'16 c''16 |
+	b'2 c'16 e'16 g'16 b'16 |
+	a'2. ~ |
+	a'8 a'8 b'8 \grace { d''8 } c''8 b'8 a'8 |
+	g''8 e''8 d''8 c''8 a'8 e'8 ~ |
+	e'8 g'8 ~ g'4 d'8 e'8 |
+	c'4 ~ c'8 g8 c'8 e'8 |
+	c''8 c'8 g'8 g8 c'4 |
+	r8 c'8 d'4 e'4 ~ |
+	e'8 f'4 d'8 e'8 f'8 |
+	\grace { e'8 f'8 } e'8 d'8 c'8 d'8 e'8 f'8 |
+	g'8 a'8 bes'8 c''8 cis''8 d''8 |
+	r8 c'8 d'4 e'4 ~ |
+	e'8 f'4 d'8 e'8 f'8 |
+	\grace { <e' f'>8 } e'8 d'8 c'4 e'8 f'8 |
+	\time 4/4 g'4 a'8 d''8 c''4. r8 |
+	\time 3/4 r8 c''8 d''4 e''4 ~ |
+	e''8 f''4 d''8 e''8 f''8 |
+	\grace { <e'' f''>8 } e''8 d''8 c''8 d''8 e''8 f''8 |
+	g''8 a''8 bes''8 c'''8 cis'''8 d'''8 |
+	r8 es''8 d''4 c''4 |
+	d''8 c''4 bes'4 r8 |
+	r8 bes'8 a'4 g'4 |
+	\time 4/4 r8 a'8 g'8 f'8 r8 f'8 \tuplet 3/2 { f'8 a'8 b'8 } |
+	\time 3/4 c''2 c'16 e'16 g'16 c''16 |
+	b'4 ~ b'4 c'16 e'16 g'16 b'16 |
+	a'2 ~ a'4 ~ |
+	a'8 a'8 b'8 \grace { d''8 } c''8 b'8 a'8 |
+	c''8 f'8 f'4 f'4 ~ |
+	f'8 g'8 a'8 \grace { c''8 } b'8 a'8 g'8 |
+	\grace { g'8 } b'8 e'8 e'4 e'4 ~ |
+	e'8 g8 a8 c'8 e'8 g'8 |
+	c''2 c'16 e'16 g'16 c''16 |
+	b'4 ~ b'4 c'16 e'16 g'16 b'16 |
+	a'8 g'8 f'8 e'8 d'8 c'8 |
+	f'8 a'8 b'8 \grace { d''8 } c''8 b'8 a'8 |
+	g''8 e''8 d''8 c''8 a'8 e'8 |
+	\grace { <g c'>16 } e'16 g'16 c''16 e''16 g''4 d''8 e''8 |
+	c''2. ~ |
+	c''8 r8 r2 |
+	\endBar
+}
+{% endif %}

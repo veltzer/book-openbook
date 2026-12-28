@@ -1,0 +1,94 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Cristo Redentor"
+style = "Jazz"
+composer = "Duke Pearson"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "fa556fcd-4e1a-5a29-b2e7-6382b70c32ab"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Donald Byrd - Christo Redentor.mxl.
+	- source revision: http://wikifonia.org/node/11123/revisions/15030/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- converted archived MusicXML forward elements to spacer rests.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	c2:m d2:m |
+	c2:m d2:m |
+	c2:m d2:m | \myEndLine
+	c2:m d2:m |
+	c2:m d2:m |
+	c2:m d2:m |
+	c2:m d2:m | \myEndLine
+	c2:m d2:m |
+	bes2:m ees2:9 |
+	aes2:maj7 g2:13 |
+	c2:m d2:m | \myEndLine
+	c2:m d2:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	\partial 4 g'8 bes'8 |
+	<< { \voiceOne c''1 ~ } \new Voice { \voiceTwo c''2 s2 } \new Voice { \voiceThree c''4 c''4 c''4 c''4 } >> \oneVoice |
+	<< { \voiceOne c''2. d''8 bes'8 } \new Voice { \voiceTwo f2 f2 } >> \oneVoice |
+	<< { \voiceOne g'1 ~ } \new Voice { \voiceTwo f2 f2 } >> \oneVoice |
+	<< { \voiceOne g'2. g'8 bes'8 } \new Voice { \voiceTwo f2 f2 } >> \oneVoice |
+	<< { \voiceOne c''4 c''4 c''4 c''4 } \new Voice { \voiceTwo f2 f2 } >> \oneVoice |
+	<< { \voiceOne c''2. d''8 bes'8 } \new Voice { \voiceTwo es2 f2 } >> \oneVoice |
+	<< { \voiceOne g'1 ~ } \new Voice { \voiceTwo f2 f2 } >> \oneVoice |
+	<< { \voiceOne g'2. g'8 bes'8 } \new Voice { \voiceTwo g2 g2 } >> \oneVoice |
+	<< { \voiceOne d''2. c''8 bes'8 } \new Voice { \voiceTwo f2 f2 } >> \oneVoice |
+	<< { \voiceOne g'2 f'4 d'8 f'8 } \new Voice { \voiceTwo f2 f2 } >> \oneVoice |
+	<< { \voiceOne g'1 ~ } \new Voice { \voiceTwo f2 es2 } >> \oneVoice |
+	\textMark \markup { "Fine" } << { \voiceOne g'1 } \new Voice { \voiceTwo es2 es2 } >> \oneVoice |
+	\endBar
+}
+{% endif %}

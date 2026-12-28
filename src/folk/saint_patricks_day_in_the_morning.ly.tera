@@ -1,0 +1,118 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Saint Patrick's Day in the Morning"
+style = "Folk"
+composer = "Traditional Irish"
+poet = "Kermit Lyons"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "fbb512be-c63d-5886-948f-d13c96820a47"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional Irish Folk Song, Kermit Lyons - Saint Patrick's Day in the Morning.mxl.
+	- source revision: http://wikifonia.org/node/21203/revisions/27996/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 6, 7, 17.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	f2. |
+	s2. |
+	c4.:7 f4. |
+	} \alternative {
+	{
+	c2.:7 | \myEndLineVoltaNotLast
+	}
+	{
+	c4.:7 f4 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s8 |
+	f4. bes4. |
+	f2. |
+	s4. bes4. | \myEndLine
+	f2. |
+	s4. bes4. |
+	f2. |
+	s2. | \myEndLine
+	s2. |
+	c4.:7 f4. |
+	c4.:7 f4 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 120
+	\time 6/8
+	\key f \major
+
+	\partial 8 c'8 |
+	\repeat volta 2 {
+	f'8. g'16 f'8 f'8 g'8 a'8 |
+	c''8 d''8 c''8 c''8 a'8 f'8 |
+	g'8 f'8 g'8 a'8 f'8 c'8 |
+	} \alternative {
+	{
+	d'8 e'8 d'8 d'4 c'8 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 5/8) d'4 e'8 f'4 |
+	}
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) d''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) c''8 d''8 e''8 f''4 d''8 |
+	e''8 d''8 c''8 d''8 c''8 a'8 |
+	c''8 d''8 e''8 f''4 d''8 |
+	e''8 d''8 c''8 d''4 c''8 |
+	c''8 d''8 e''8 f''4 d''8 |
+	e''4 c''8 d''8 e''8 f''8 |
+	f'8 g'8 f'8 f'8 g'8 a'8 |
+	c''8 d''8 c''8 c''8 a'8 f'8 |
+	g'8 f'8 g'8 a'8 f'8 c'8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) d'4 e'8 f'4 |
+	}
+	\endBar
+}
+{% endif %}

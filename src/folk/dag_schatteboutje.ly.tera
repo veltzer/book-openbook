@@ -1,0 +1,164 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Dag, Schatteboutje!"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "033967af-3e17-5f11-9b2f-7869247122a8"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional - Dag, Schatteboutje!.mxl.
+	- source revision: http://wikifonia.org/node/8059/revisions/11148/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- converted archived MusicXML forward elements to spacer rests.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the form and repeat signs: the archive has inconsistent repeat/ending markup, so measures were kept in written order without volta repeats.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1 |
+	d1:m |
+	g1:m7 |
+	c1:7 | \myEndLine
+	d1:7 |
+	g2:m c2:7 |
+	f1 |
+	c2:m7 c2:7 | \myEndLine
+	f1 |
+	d1:m |
+	g1:m |
+	c1:7 | \myEndLine
+	d1:7 |
+	g2:m7 c2:7 |
+	f1 |
+	f1:7 | \myEndLine
+	bes1 |
+	bes1:m |
+	f1 |
+	s1 | \myEndLine
+	bes1 |
+	bes1:m |
+	g1:7 |
+	c1:7 | \myEndLine
+	f1 |
+	d1:m |
+	g1:m7 |
+	c1:7 | \myEndLine
+	d1:7 |
+	g2:m7 c2:7 |
+	f2 bes2:m |
+	f1 | \myEndLine
+	f2 d2:m |
+	g2:m7 c2:7 |
+	f2 g2:7 |
+	c1:7 | \myEndLine
+	f2 f2:m7 |
+	c2.. c8:m |
+	d2:7 g2:7 |
+	c1 | \myEndLine
+	bes2 c2:7 |
+	f1 |
+	bes2 c2:7 |
+	f1 | \myEndLine
+	c2 g2:7 |
+	c2. c4:m |
+	d2:7 g2:7 |
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key f \major
+
+	\textMark \markup { \musicglyph "scripts.segno" } a'1 |
+	g'4 f'4 e'4 d'4 |
+	bes'1 |
+	a'4 g'4 f'4 e'4 |
+	c''1 |
+	bes'4 a'4 g'4 gis'4 |
+	a'1 ~ |
+	a'1 |
+	a'1 |
+	g'4 f'4 e'4 d'4 |
+	bes'1 |
+	a'4 g'4 f'4 e'4 |
+	c''1 |
+	bes'4 a'4 g'4 a'4 |
+	f'1 ~ |
+	f'4 r4 r2 |
+	bes'4 bes'4 bes'4 bes'4 |
+	bes'4 bes'4 f'4 g'4 |
+	a'1 |
+	f'1 |
+	bes'4 bes'4 bes'4 bes'4 |
+	bes'4 bes'4 f'4 g'4 |
+	a'1 |
+	g'1 |
+	a'1 |
+	g'4 f'4 e'4 d'4 |
+	bes'1 |
+	a'4 g'4 f'4 e'4 |
+	c''1 |
+	bes'4 a'4 g'4 a'4 |
+	f'1 ~ |
+	f'2. a'8 bes'8 ^ "Fine" |
+	c''4 a'4 f'4 g'8 a'8 |
+	bes'4 g'4 e'4 f'8 g'8 |
+	a'4 f'4 e'4 f'4 |
+	g'2. a'8 bes'8 |
+	c''4 c''4 d''4 d''4 |
+	e''4 c''4 g'4. g'8 |
+	a'4 c''4 c''4 b'4 |
+	c''2. c''8 c''8 |
+	bes'4 c''4 bes'2 |
+	a'4 c''4 a'4 c''8 c''8 |
+	bes'4 c''4 bes'4. c''8 |
+	a'4 c''4 a'4 c''8 c''8 |
+	c''4 c''4 d''4 d''4 |
+	e''2. g'4 |
+	a'4 c''4 c''4 b'4 |
+	\textMark \markup { \musicglyph "scripts.segno" } c''1 |
+	\endBar
+}
+{% endif %}

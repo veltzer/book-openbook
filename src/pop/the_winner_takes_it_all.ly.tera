@@ -1,0 +1,218 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Winner Takes It All"
+style = "Pop"
+composer = "Benny Andersson, Bjorn Ulvaeus"
+poet = "Benny Andersson, Bjorn Ulvaeus"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "287aa356-a34a-5622-875b-1462e919fc0d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Benny Andersson & Bjorn Ulvaeus - The Winner Takes it All.mxl.
+	- source revision: http://wikifonia.org/node/14429/revisions/19339/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 14.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 3 {
+	ges1 |
+	s1 |
+	des1/f | \myEndLine
+	s1 |
+	aes1:m/ees |
+	s1 |
+	des1 | \myEndLine
+	s1 |
+	ges1 |
+	s1 |
+	des1/f | \myEndLine
+	s1 |
+	aes2:m/ees |
+	s1 |
+	des1 | \myEndLine
+	s1 |
+	ges1 |
+	s2 bes2:7/d |
+	ees1:m | \myEndLine
+	s2 ees2:7/g |
+	aes1:m |
+	s1 |
+	des1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 |
+	ges1 |
+	s2 b2:7/d |
+	ees1:m | \myEndLine
+	s2 e2:7/g |
+	aes1:m |
+	s1 |
+	des1 | \myEndLine
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 |
+	ges1 | \myEndLineVoltaLast
+	}
+	}
+	s2 bes2:7/d |
+	ees1:m |
+	s2 ees2:7/g |
+	aes1:m | \myEndLine
+	s1 |
+	des1 |
+	s1 |
+	s1 | \myEndLine
+	ges1 |
+	s1 |
+	des1/f |
+	s1 | \myEndLine
+	aes1:m/ees |
+	s1 |
+	des1 |
+	s1 | \myEndLine
+	ges1 |
+	s1 |
+	des1/f |
+	s1 | \myEndLine
+	aes1:m/ees |
+	s1 |
+	des1 |
+	s1 | \myEndLine
+	ges1 |
+	s2 bes2:7/d |
+	ees1:m |
+	s2 ees2:7/g | \myEndLine
+	aes1:m |
+	s1 |
+	des1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key ges \major
+
+	r2 des'8 es'8 f'8. ges'16 |
+	\repeat volta 3 {
+	bes2. r4 |
+	r2 bes8 ces'8 des'8. es'16 |
+	es'4 des'2 r4 |
+	r4 r8 des'8 des'8 ces'8 bes8 as8 |
+	ces'2. r4 |
+	r4 r8 des'8 des'8 ces'8 bes8. as16 |
+	ces'2. r4 |
+	r2 des'8 es'8 f'8. ges'16 |
+	bes2. r4 |
+	r2 bes8 ces'8 des'8 es'8 |
+	es'4 des'2 r4 |
+	r2 des'8 ces'8 bes8 as8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) ces'2 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) r2 des'8 ces'8 bes8. as16 |
+	ces'2. r4 |
+	r4 r8 des'8 des'8 ces''8 ces''8. bes'16 |
+	bes'2. r4 |
+	r4 r8 bes8 bes8 as'8 as'8 ges'8 |
+	ges'2. r4 |
+	r4 r8 es'8 es'8 des''8 des''8 ces''8 |
+	ces''1 ~ |
+	ces''4 ces''4 ~ ces''8 bes'8 as'8 bes'8 |
+	ces''1 |
+	} \alternative {
+	{
+	ces''4 r4 des'8 es'8 f'8 ges'8 |
+	}
+	{
+	ces''4 r8 des'4 des'8 ces''8 ces''16 bes'16 |
+	bes'2 r4 r4 |
+	r4 r8 bes8 bes8 as'8 as'8 ges'8 |
+	ges'2. r4 |
+	r4 r8 es'8 es'8 des''8 des''8 ces''8 |
+	ces''1 |
+	ces''4 r8 ces''8 ces''8 bes'8 as'8 bes'8 |
+	ces''1 |
+	ces''4 r8 des'8 des'8 es'8 f'8. ges'16 |
+	}
+	{
+	ces''4 r8 des'4 des'8 ces''8 ces''16 bes'16 |
+	bes'2 r4 r4 |
+	}
+	}
+	r4 r8 bes8 bes8 as'8 as'8 ges'8 |
+	ges'2. r4 |
+	r4 r8 es'8 es'8 des''8 des''8 ces''8 |
+	ces''1 |
+	ces''4 r8 ces''8 ces''8 bes'8 as'8 bes'8 |
+	ces''1 |
+	ces''4 r4 r2 |
+	r2 des'8 es'8 f'8 ges'8 |
+	bes2. r4 |
+	r2 bes8 ces'8 des'8. es'16 |
+	es'4 des'2 r4 |
+	r2 des'8 ces'8 bes8 as8 |
+	ces'2. r4 |
+	r4 r8 des'8 des'8 ces'8 bes8. as16 |
+	ces'2. r4 |
+	r2 des'8 es'8 f'8. ges'16 |
+	bes2. r4 |
+	r2 bes8 ces'8 des'8 es'8 |
+	es'4 des'2 r4 |
+	r2 des'8 ces'8 bes8 as8 |
+	ces'2 r2 |
+	r2 des'8 ces'8 bes8. as16 |
+	ces'2. r4 |
+	r4 r8 des'8 des'8 des''8 des''8 ces''8 |
+	ces''1 ~ |
+	ces''1 ~ |
+	ces''2. r4 |
+	r4 r8 des'8 des'8 des''8 des''8 ces''8 |
+	ces''1 ~ |
+	ces''1 ~ |
+	ces''1 |
+	\endBar
+}
+{% endif %}

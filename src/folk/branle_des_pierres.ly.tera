@@ -1,0 +1,139 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Branle des pierres"
+style = "Folk"
+composer = "Michel Platre"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "cefbf5c8-5d4a-5c6e-ba0e-776e41811cbf"
+location = "Wikifonia"
+copyright = "Creative Commons BY-NC-SA"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Michel PLATRE - BRANLE DES PIERRES.mxl.
+	- source revision: http://wikifonia.org/node/12513/revisions/16899/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- converted archived MusicXML forward elements to spacer rests.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the first ending at source measure 8: the archived bracket stops before its repeat sign and was extended to it.
+	- check the first ending at source measure 18: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	} \alternative {
+	{
+	s2 | \myEndLine
+	s2 | \myEndLineVoltaNotLast
+	}
+	{
+	s2 | \myEndLineVoltaLast
+	}
+	}
+	s2 |
+	\repeat volta 2 {
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	} \alternative {
+	{
+	s2 | \myEndLine
+	s2 | \myEndLineVoltaNotLast
+	}
+	{
+	s2 | \myEndLineVoltaLast
+	}
+	}
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key c \major
+
+	\partial 8 g'8 |
+	\repeat volta 2 {
+	c''8. \tuplet 3/2 { d''32 c''32 b'32 } c''8 d''8 |
+	c''4. c''8 |
+	d''8. e''16 f''8 d''8 |
+	e''4 c''8 g'8 |
+	c''8. \tuplet 3/2 { d''32 c''32 b'32 } c''8 d''8 |
+	c''4. c''8 |
+	} \alternative {
+	{
+	d''8. e''16 f''8 e''8 |
+	d''4. g'8 |
+	}
+	{
+	d''8. f''16 e''8 d''8 |
+	}
+	}
+	c''2 |
+	\repeat volta 2 {
+	d''8. e''16 f''8 d''8 |
+	g''8. f''16 e''8 d''8 |
+	c''8. \tuplet 3/2 { d''32 c''32 b'32 } c''8 d''8 |
+	e''4 c''4 |
+	d''8. e''16 f''8 d''8 |
+	g''8. f''16 e''8 d''8 |
+	} \alternative {
+	{
+	c''8. \tuplet 3/2 { d''32 c''32 b'32 } c''8 d''8 |
+	b'2 |
+	}
+	{
+	c''8. g'16 a'8 b'8 |
+	}
+	}
+	c''4. s8 |
+	\endBar
+}
+{% endif %}

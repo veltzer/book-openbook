@@ -1,0 +1,123 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Through the Fire"
+style = "Pop"
+composer = "David Foster, Tom Keane, Cynthia Weil"
+poet = "Cynthia Weil"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "87a73d42-6089-5291-95b7-75b3764e4944"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Through The Fire - Chaka Khan .mxl.
+	- source revision: http://wikifonia.org/node/22736/revisions/29898/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- converted archived MusicXML forward elements to spacer rests.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- preserved irregular written bar length via Timing.measureLength at source measures 2, 5, 7, 9, 15, 16.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 2, 20: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+	- check the repeat end: the archive marks no closing backward repeat; it was assumed at source measure 24.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s2.. |
+	s1 |
+	s1 | \myEndLine
+	s1*9/8 |
+	s1 |
+	des2:maj7 c4:m7 f4:m bes8:m7 |
+	s2 d2/ees | \myEndLine
+	aes2 c1*5/8:aug7 |
+	f4..:m ees4:m7 aes1*5/16:7 |
+	des4.. c1*5/16:m7 f8.:m bes16:m7 |
+	s2 des2/ees | \myEndLine
+	des1*31/32:m7/e c32:m7/ees |
+	s2 des2:m7/e |
+	s1*9/8 |
+	s1*23/24 | \myEndLine
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	aes2 des4.. bes16:m |
+	s4 bes4 c2 | \myEndLine
+	f4..:m bes1*9/16:m7 |
+	ees1/g |
+	aes2 des4.. g16:m7 |
+	s2 c2:7.5+.9- |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 66
+	\time 4/4
+	\key as \major
+
+	<g' es' bes>8 <as' c'>16 <g' bes~>16 <g' bes>16 <as' c'>8 <g' bes~>16 <g' bes>16 <as' c'>8 <g' bes~>16 <g' bes>16 <c' as' es'>8. |
+	\set Timing.measureLength = #(ly:make-moment 7/8) << { \voiceOne <g' es' bes>8 <as' c'>16 <g' bes~>16 <g' bes>16 <as' c'>8 <as~ es' f'>16 as8 <f' des' as es'>4 } \new Voice { \voiceTwo s2 es'8. s8. } \new Voice { \voiceThree s2 f'8. s8. } \new Voice { \voiceFour s1*9/16 <ges' des' b>16 s4 } >> \oneVoice |
+	\set Timing.measureLength = #(ly:make-moment 1/1) <g' es' bes>8 <as' c'>16 <g' bes~>16 <g' bes>16 <as' c'>8 <g' bes~>16 <g' bes>16 <as' c'>8 <g' bes~>16 <g' bes>16 <c' as' es'>8. |
+	<g' es' bes>8 <as' c'>16 <g' bes~>16 <g' bes>16 <as' c'>8 <es' as~ f'>16 <eses' as f'~>4 <eses' as f'>4 |
+	\set Timing.measureLength = #(ly:make-moment 9/8) es'4 as8 bes8 c'8 des'8 c'16 bes16 ~ bes8 as16 c'16 ~ |
+	\set Timing.measureLength = #(ly:make-moment 1/1) c'16 bes16 c'8 ~ c'8 as16 f'16 ~ f'8 es'16 es'16 ~ es'8 es'16 c'16 ~ |
+	\set Timing.measureLength = #(ly:make-moment 9/8) c'16 bes16 c'8 ~ c'4 f'8 es'8 as8 bes8 c'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) des'8. c'16 bes16 as16 c'8 bes8. as16 ~ as4 |
+	\set Timing.measureLength = #(ly:make-moment 9/8) es'4 as8 bes8 c'8 r8 des'16 c'16 bes16 c'8 bes16 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) c'16 bes8. ~ bes8. as16 f'8 es'16 es'16 ~ es'8 as'16 as'16 ~ |
+	as'4 ~ as'8. as16 f'8 es'16 as16 ~ as16 bes16 c'16 des'16 ~ |
+	des'8 c'16 f'16 ~ f'8 c'16 f'16 ~ f'16 es'8. ~ es'4 |
+	r4 \tuplet 3/2 { dis'8 e'8 fis'8 } fis'8 dis'16 gis'16 ~ gis'8. fis'32 dis'32 |
+	dis'32 e'32 dis'8. ~ dis'32 cis'32 c'8. ~ c'2 |
+	\set Timing.measureLength = #(ly:make-moment 9/8) r4 \tuplet 3/2 { e'8 e'8 fis'8 } fis'8 e'16 dis'16 cis'8 b8 b8 ~ |
+	\set Timing.measureLength = #(ly:make-moment 23/24) b16 es'8. ~ es'4 ~ \tuplet 3/2 { es'16 f'16 es'16 c'8 } r16 f'16 g'16 as'16 ~ |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) as'8 f'8 r16 f'16 g'16 as'16 as'16 bes'16 c''16 bes'16 as'16 as'16 g'16 g'16 ~ |
+	g'8 f'16 es'16 ~ es'4 r16 es'16 es'16 des''16 des''16 es''8 des''16 ~ |
+	des''16 c''8 c''16 ~ c''8. as'16 c''8 des''16 c''16 bes'16 as'16 bes'16 bes'16 ~ |
+	<< { \voiceOne bes'2. r16 f'16 g'16 as'16 ~ } \new Voice { \voiceTwo bes'4 s2 s4 } \new Voice { \voiceThree s4 bes'16 c''16 c''8 ~ c''4 s4 } >> \oneVoice |
+	as'8 f'8 r16 f'16 g'16 as'16 as'16 bes'16 c''16 bes'16 as'16 as'16 g'16 g'32 as'32 |
+	<< { \voiceOne \tuplet 3/2 { g'8 f'16 } \tuplet 3/2 { es'16 } es'4 r16 s1*17/48 \tuplet 3/2 { es''8 es''16 } \tuplet 3/2 { des''16 ~ } } \new Voice { \voiceTwo s1*5/12 \tuplet 3/2 { des''8 } s1*1/12 \tuplet 3/2 { des''16 } s1*1/12 \tuplet 3/2 { es''16 des''8 } \tuplet 3/2 { des''16 es''8 } \tuplet 3/2 { des''16 } } \new Voice { \voiceThree s2 \tuplet 3/2 { es'8 } s1*1/24 \tuplet 3/2 { es'8 } s1*7/24 } >> \oneVoice |
+	<< { \voiceOne des''8 c''16 c''16 c''8. as'16 c''8 des''16 es''16 es''8 c''16 bes'16 ~ } \new Voice { \voiceTwo des''16 c''8 c''16 c''8 s16 as'16 c''8 des''16 c''16 ~ c''16 as'16 bes'16 bes'16 } >> \oneVoice |
+	<< { \voiceOne bes'2 c''8 bes'16 as'16 as'16 g'16 g'16 as'16 } \new Voice { \voiceTwo bes'8. c''16 r4 s2 } >> \oneVoice |
+	}
+	\endBar
+}
+{% endif %}

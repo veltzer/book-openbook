@@ -1,0 +1,128 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Strange Meeting"
+style = "Jazz"
+composer = "Bill Frisell"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2a3375b8-2fa3-549b-a904-01d1cea23f46"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Bill Frisell - Strange Meeting.mxl.
+	- source revision: http://wikifonia.org/node/932/revisions/1241/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1:m |
+	d1/fis |
+	s1 |
+	s1 | \myEndLine
+	aes1:m9 |
+	s1 |
+	c1:m |
+	s1 | \myEndLine
+	c1:m |
+	d1/fis |
+	s1 |
+	s1 | \myEndLine
+	aes1:m9 |
+	s1 |
+	c1:m |
+	s1 | \myEndLine
+	f1:m9 |
+	g1:7.9- |
+	c1:m |
+	s1 | \myEndLine
+	f1:m9 |
+	g1:7.9- |
+	c1:m |
+	g1:7.9- | \myEndLine
+	f1:m |
+	d1/fis |
+	s1 |
+	s1 | \myEndLine
+	aes1:m9 |
+	s1 |
+	c1:m |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 110
+	\time 4/4
+	\key c \minor
+
+	es''1 |
+	d''1 |
+	c''1 ~ |
+	c''2 r4 r8 ges''8 |
+	f''1 |
+	R1 |
+	es''1 |
+	r2. r8 g'8 |
+	es''1 |
+	d''1 |
+	c''1 ~ |
+	c''2 r4 r8 ges''8 |
+	f''1 |
+	R1 |
+	es''1 |
+	r2. es''8 f''8 |
+	g''2. r8 as''8 |
+	f''2. r8 g''8 |
+	es''1 |
+	r2. es''8 f''8 |
+	g''2. r8 as''8 |
+	f''2. r8 g''8 |
+	es''1 |
+	d''2. r8 g'8 |
+	as'1 |
+	d''1 |
+	c''1 |
+	r2. r8 ges''8 |
+	f''1 |
+	R1 |
+	es''1 |
+	R1 |
+	\endBar
+}
+{% endif %}

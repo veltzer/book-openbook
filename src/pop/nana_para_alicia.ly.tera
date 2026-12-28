@@ -1,0 +1,97 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Nana para Alicia"
+style = "Pop"
+composer = "Juanma Belda"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "282386a1-7688-58f4-a41f-9e8547e947ea"
+location = "Wikifonia"
+copyright = "Creative Commons BY"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Juanma Belda - Nana para Alicia.mxl.
+	- source revision: http://wikifonia.org/node/12011/revisions/16266/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1 |
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	a8 <c'' e''>8 <c'' e''>8 <c'' e''>8 e8 <c'' e''>8 <c'' e''>8 <c'' e''>8 |
+	}
+	\repeat volta 2 {
+	<< { \voiceOne c'''2 b''4. a''8 } \new Voice { \voiceTwo a8 <c'' e''>8 <c'' e''>8 <c'' e''>8 e8 <c'' e''>8 <c'' e''>8 a''8 } >> \oneVoice |
+	<< { \voiceOne gis''2 e''2 } \new Voice { \voiceTwo e8 <b' d''>8 <b' d''>8 <b' d''>8 b8 <b' d''>8 <b' d''>8 <b' d''>8 } >> \oneVoice |
+	<< { \voiceOne bes''2 a''4. g''8 } \new Voice { \voiceTwo es'8 <des'' g''>8 <des'' g''>8 <des'' g''>8 a8 <c'' d''>8 <c'' d''>8 g''8 } >> \oneVoice |
+	<< { \voiceOne f''1 } \new Voice { \voiceTwo d'8 <a' c''>8 <a' c''>8 <a' c''>8 a8 <a' c''>8 <a' c''>8 <a' c''>8 } >> \oneVoice |
+	<< { \voiceOne d'''2 c'''4. a''8 } \new Voice { \voiceTwo d'8 <f'' a''>8 <f'' a''>8 <f'' a''>8 a8 <d'' f''>8 <d'' f''>8 a''8 } >> \oneVoice |
+	<< { \voiceOne b''2 e''2 } \new Voice { \voiceTwo e'8 <d'' gis''>8 <d'' gis''>8 <d'' gis''>8 b8 <gis' b'>8 <gis' b'>8 <gis' b'>8 } >> \oneVoice |
+	<< { \voiceOne e''2 gis''2 } \new Voice { \voiceTwo e8 <gis' b'>8 <gis' b'>8 <gis' b'>8 b8 <b' d''>8 <b' d''>8 <b' d''>8 } >> \oneVoice |
+	<< { \voiceOne a''1 } \new Voice { \voiceTwo a8 <c'' e''>8 <c'' e''>8 <c'' e''>8 e8 <c'' e''>8 <c'' e''>8 <c'' e''>8 } >> \oneVoice |
+	}
+	a1 |
+	\endBar
+}
+{% endif %}

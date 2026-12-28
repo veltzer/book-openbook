@@ -1,0 +1,78 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Ó, gyönyörű szép"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "29e3f499-7597-5341-a09a-c67f9f40b4de"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Unknown - ?, gy?ny?r? sz?p.mxl.
+	- source revision: http://wikifonia.org/node/1776/revisions/2259/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1 |
+	s4 a4 d2 |
+	d1 |
+	s4 a4 d2 | \myEndLine
+	b4:m a4 d4 g4 |
+	b4:m a4 d4 g4 |
+	d4 a4 d2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	d'4 fis'8 g'8 a'4 b'4 |
+	a'8 a'8 g'8 g'8 fis'4 r4 |
+	d'4 fis'8 g'8 a'4 b'4 |
+	a'8 a'8 g'8 g'8 fis'4 r4 |
+	fis'8 fis'8 e'8 e'8 a'8 a'8 g'4 |
+	fis'8 fis'8 e'8 e'8 a'8 a'8 g'4 |
+	fis'8 fis'8 e'8 e'8 d'4 d'4 |
+	\endBar
+}
+{% endif %}

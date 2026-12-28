@@ -1,0 +1,140 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "ALF Theme"
+style = "Pop"
+composer = "Alf Clausen, Tom Kramer"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "bb119b90-2b66-57bb-8776-87212f44986a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/alf - alf theme.mxl.
+	- source revision: http://wikifonia.org/node/8599/revisions/11881/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- converted archived MusicXML forward elements to spacer rests.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- preserved irregular written bar length via Timing.measureLength at source measures 2, 6, 18, 19, 21, 22, 25.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1*17/16 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1*17/16 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1*17/16 |
+	s1*17/16 |
+	s1 | \myEndLine
+	s1*11/8 |
+	s1. |
+	s1 |
+	s1 | \myEndLine
+	s1*17/16 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	r2 r4 r8 r16 r32 fis'32 |
+	\set Timing.measureLength = #(ly:make-moment 17/16) gis'8. a'8 ~ a'8 b'8 ~ b'4. r8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) r4 <b' cis''>8 e''8 ~ \tuplet 3/2 { e''4 b'4 gis'4 } |
+	b'4. a'16 gis'16 fis'2 |
+	R1 |
+	\set Timing.measureLength = #(ly:make-moment 17/16) <fis' gis'>8. a'8 ~ a'8 b'8 ~ b'2 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) r4 <b' cis''>8 <b'~ e''~>8 \tuplet 3/2 { <b' e''>4 <gis' b'>4 gis'4 } |
+	<a'~ cis''~>2 <a' cis''>4 <b' cis''>8 b'8 ~ |
+	b'2 \tuplet 3/2 { b'4 cis''4 dis''4 } |
+	dis''8 r8 r4 r8 e''8 fis''8 e''8 ~ |
+	e''2 \tuplet 3/2 { <gis' cis''>4 <gis' dis''>4 <gis' e''>4 } |
+	<cis'' e'' gis''>4. fis''16 e''16 <a' cis'' fis''>2 |
+	<fis' b' dis''>2 <e' a' cis''>2 |
+	b'8 cis''8 dis''8 dis''8 ~ dis''4 r4 |
+	r8 e''8 cis''8 <gis'~ e''~>8 <gis' e''>8 <gis' b'>4 gis'8 |
+	<e' a' cis''>2 <e' a' b'>2 |
+	<< { \voiceOne <cis' e' a'>2 <dis' fis'>8 r8 r4 } \new Voice { \voiceTwo s2 b8 <b dis'~>8 <cis' dis'~>16 <dis' e'>8. } >> \oneVoice |
+	\set Timing.measureLength = #(ly:make-moment 17/16) gis'8. a'8 ~ a'8 b'8 ~ b'4. r8 |
+	\set Timing.measureLength = #(ly:make-moment 17/16) r4 <b' cis''>8 e''8 ~ e''8 <e'~ b'~>8 <e' b'>8 <e' gis'>8. |
+	\set Timing.measureLength = #(ly:make-moment 1/1) <d' b'>4. a'16 gis'16 <d' fis'~>4. fis'8 |
+	\set Timing.measureLength = #(ly:make-moment 11/8) r8 fis'16 gis'16 a'8 gis'8 fis'8 gis'8 a'16 gis'16 fis'4 gis'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) << { \voiceOne gis'8. a'8 ~ a'8 b'8 s1*15/16 } \new Voice { \voiceTwo e'1 b'2 } >> \oneVoice |
+	\set Timing.measureLength = #(ly:make-moment 1/1) << { \voiceOne r4 <b' cis''>8 e''8 ~ \tuplet 3/2 { e''4 b'4 r4 } } \new Voice { \voiceTwo s4 gis'4 ~ \tuplet 3/2 { gis'2 gis'4 } } >> \oneVoice |
+	<e' a' cis''>2 r4 <a' cis'' e''>8 <fis'~ b' dis''~>8 |
+	\set Timing.measureLength = #(ly:make-moment 17/16) <fis' b' dis''>4 r4 <fis' b'>8. <fis' cis''~>8 <fis' cis''>8 <fis' dis''>8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) <fis' b' dis''>4 r4 r8 e''8 cis''8 <gis' cis'' e''>8 |
+	r2 \tuplet 3/2 { <gis' cis''>4 <gis' dis''>4 <gis' e''>4 } |
+	<cis'' e'' gis''>4. fis''16 e''16 <a' cis'' fis''>2 |
+	<fis' b' dis''>2 <e' a' cis''>2 |
+	b'8 cis''8 dis''8 dis''8 ~ dis''4 r4 |
+	r8 e''8 cis''8 <gis'~ e''~>8 <gis' e''>8 <gis' b'>4 gis'8 |
+	<e' a' cis''>2 <e' a' b'>2 |
+	<cis' e' a'>2 <b dis'~ fis'~>8 <dis' fis'>4. |
+	r4 cis4 eis4 gis4 |
+	eis'4 gis4 r2 |
+	\endBar
+}
+{% endif %}

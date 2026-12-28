@@ -1,0 +1,162 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Morgens um sieben (ist die Welt noch in Ordnung)"
+style = "Pop"
+composer = "James Last"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3bfc147e-1f0c-57b8-b3d2-212663b051da"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/J. Last - MORGENS UM SIEBEN.mxl.
+	- source revision: http://wikifonia.org/node/8753/revisions/22707/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 20.
+	- converted archived MusicXML forward elements to spacer rests.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	s1 |
+	\repeat volta 2 {
+	g2. d4:7 |
+	g2. d4:7 | \myEndLine
+	g2 b2:m |
+	a2:m d2 |
+	a2.:m e4:7 |
+	a2.:m e4:7 | \myEndLine
+	a2:m d2:7 |
+	g1 |
+	g2. d4:7 |
+	g2. d4:7 | \myEndLine
+	g2 g2:7 |
+	c1 |
+	c1:m |
+	g2 c2 | \myEndLine
+	a2:m d2:7 |
+	} \alternative {
+	{
+	g1 | \myEndLineVoltaNotLast
+	}
+	{
+	g2. e4:7 | \myEndLineVoltaLast
+	}
+	}
+	a2. e4:7 |
+	a2. e4:7 |
+	a2 cis2:m |
+	b2:m e2:7 | \myEndLine
+	b2.:m fis4:7 |
+	b2.:m fis4:7 |
+	b2:m e2:7 |
+	a1 | \myEndLine
+	a2. e4:7 |
+	a2. e4:7 |
+	a2 a2:7 |
+	d1 | \myEndLine
+	d1:m |
+	a2 d2 |
+	b2:m e2:7 |
+	a1 | \myEndLine
+	d1:m |
+	a2 d2 |
+	b2:m e2:7 |
+	a1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	g'4 ~ \tuplet 3/2 { g'4 d'8 } g'4 d'4 |
+	g'4 ~ \tuplet 3/2 { g'4 d'8 } g'4 d'4 |
+	\repeat volta 2 {
+	<g' b'>2. \tuplet 3/2 { <fis' a'>8 <e' g'>8 <fis' a'>8 } |
+	<g' b'>2. \tuplet 3/2 { <fis' a'>8 <e' g'>8 <fis' a'>8 } |
+	<g' b'>2 <b' d''>2 |
+	<b'~ d''~>4 \tuplet 3/2 { <b' d''>8 <a' c''>8 <g' b'>8 } <fis' a'>2 |
+	<a' c''>2. \tuplet 3/2 { <b' d''>8 <a' c''>8 <gis' b'>8 } |
+	<a' c''>2. \tuplet 3/2 { <b' d''>8 <a' c''>8 <gis' b'>8 } |
+	<a' c''>2 <c'' e''>2 |
+	<b'~ e''~>4 \tuplet 3/2 { <b' e''>8 <b' d''>8 <a' c''>8 } <g' b'>2 |
+	<g' b'>2. \tuplet 3/2 { <fis' a'>8 <e' g'>8 <fis' a'>8 } |
+	<g' b'>2. \tuplet 3/2 { <fis' a'>8 <e' g'>8 <fis' a'>8 } |
+	<g' b'>2 <b' d''>4 <f'' a''>4 |
+	<e''~ a''~>4 \tuplet 3/2 { <e'' a''>8 <e'' g''>8 <d'' f''>8 } <c'' e''>2 |
+	<c'' es''>2 <d'' f''>4. <c'' es''>8 |
+	<b'~ d''~>4 \tuplet 3/2 { <b' d''>8 <g' b'>8 <b' d''>8 } <b' e''>2 |
+	<a' c''>2 <fis' d''>2 |
+	} \alternative {
+	{
+	<fis'~ a'~>4 \tuplet 3/2 { <fis' a'>8 <g' b'>8 <d' a'>8 } <b g'>2 |
+	}
+	{
+	<< { \voiceOne <fis'~ a'~>4 \tuplet 3/2 { <fis' a'>8 <g' b'>8 <d' a'>8 } g'4 gis'4 } \new Voice { \voiceTwo s2 b2 } >> \oneVoice |
+	}
+	}
+	\key a \major <a' cis''>2. \tuplet 3/2 { <gis' b'>8 <fis' a'>8 <gis' b'>8 } |
+	<a' cis''>2. \tuplet 3/2 { <gis' b'>8 <fis' a'>8 <gis' b'>8 } |
+	<a' cis''>2 <cis'' e''>2 |
+	<cis''~ e''~>4 \tuplet 3/2 { <cis'' e''>8 <b' d''>8 <a' cis''>8 } <gis' b'>2 |
+	<b' d''>2. \tuplet 3/2 { <cis'' e''>8 <b' d''>8 <ais' cis''>8 } |
+	<b' d''>2. \tuplet 3/2 { <cis'' e''>8 <b' d''>8 <ais' cis''>8 } |
+	<b' d''>2 <d'' fis''>2 |
+	<cis''~ fis''~>4 \tuplet 3/2 { <cis'' fis''>8 <cis'' e''>8 <b' d''>8 } <a' cis''>2 |
+	<a' cis''>2. \tuplet 3/2 { <gis' b'>8 <fis' a'>8 <gis' b'>8 } |
+	<a' cis''>2. \tuplet 3/2 { <gis' b'>8 <fis' a'>8 <gis' b'>8 } |
+	<a' cis''>2 <cis'' e''>4 <g'' b''>4 |
+	<fis''~ b''~>4 \tuplet 3/2 { <fis'' b''>8 <fis'' a''>8 <e'' g''>8 } <d'' fis''>2 |
+	<d'' f''>2 <e'' g''>4. <d'' f''>8 |
+	<cis''~ e''~>4 \tuplet 3/2 { <cis'' e''>8 <a' cis''>8 <cis'' e''>8 } <cis'' fis''>2 |
+	<b' d''>2 <gis' e''>2 |
+	<gis'~ b'~>4 \tuplet 3/2 { <gis' b'>8 <a' cis''>8 <e' b'>8 } <cis' a'>2 |
+	<d'' f''>2 <e'' g''>4. <d'' f''>8 |
+	<cis''~ e''~>4 \tuplet 3/2 { <cis'' e''>8 <a' cis''>8 <cis'' e''>8 } <cis'' fis''>2 |
+	<b' d''>2 <gis' e''>2 |
+	<gis'~ b'~>4 \tuplet 3/2 { <gis' b'>8 <a' cis''>8 <e' b'>8 } <cis'~ a'~>2 |
+	<cis' a'>2. r4 |
+	\endBar
+}
+{% endif %}

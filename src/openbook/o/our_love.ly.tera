@@ -1,0 +1,150 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Our Love"
+style = "Jazz"
+composer = "Larry Clinton, Buddy Bernier, Bob Emmerich"
+poet = "Buddy Bernier"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "fb965996-69e6-53f0-943f-5d08bcb7a13a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/L.Clinton, B. Bernier, B. Emmerich - Our Love.mxl.
+	- source revision: http://wikifonia.org/node/15651/revisions/20828/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept non-triplet tuplet ratios using LilyPond tuplet notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+	- check the first ending at source measure 13: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g1 |
+	c1:m6/g |
+	g1 |
+	c1:m6/g | \myEndLine
+	g2:dim g2 |
+	d2:7 a4:m ees4:dim |
+	g1 |
+	c1:7 | \myEndLine
+	b1:7 |
+	e1:7.9- |
+	s2 a2:m7.5- |
+	d2:sus4 d2:7.5- |
+	} \alternative {
+	{
+	g1 | \myEndLine
+	s2. d4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	g1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	ees1 |
+	f2.:m7 bes4:7 |
+	aes2/ees ees2 | \myEndLine
+	s1 |
+	c1:m6/ees |
+	a1:7/e |
+	ees1:9 | \myEndLine
+	s2 d2:7 |
+	g2:dim g2 |
+	d2:7 a4:m7 ees4:dim |
+	g1 | \myEndLine
+	c2:7 c2:7.5- |
+	b1:7 |
+	e1:7.9- |
+	s2 a2:m7.5- | \myEndLine
+	d2:sus4 d2:7.5- |
+	g2:6 c2:9 |
+	g1:6 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	g'4 g'2 g'4 |
+	a'4 a'2 a'4 |
+	b'4 b'2 b'4 |
+	c''4 c''2 c''4 |
+	cis''2 d''4 d'4 |
+	c'4 fis'4 g'4 a'4 |
+	e'4 d'4 g'4 b4 |
+	bes4 r4 e'4 fis'4 |
+	dis'2 b'4 a4 |
+	gis4 d'4 e'4 f'4 |
+	b4 c'4 es'2 ~ |
+	es'2 d'2 |
+	} \alternative {
+	{
+	d'4 b2 b4 |
+	b2 \tuplet 6/4 { e'8 fis'8 g'8 a'8 b'8 c''8 } |
+	}
+	{
+	d'4 b2 b4 |
+	}
+	}
+	b4 b2 b4 |
+	r4 es'4 d'4 es'4 |
+	c''2. bes'4 |
+	as'4. g'8 g'2 ~ |
+	g'4 es8 g8 bes8 es'8 g'8 bes'8 |
+	c''4 g'4 fis'4 g'4 |
+	a'2. e'4 |
+	a'2 ~ a'8 des'8 f'8 a'8 |
+	bes'4. a'8 a'4 \tuplet 3/2 { g'8 a'8 b'8 } |
+	cis''2 d''4 d'4 |
+	c'4 fis'4 g'4 a'4 |
+	e'4 d'4 g'4 b4 |
+	bes4 r4 e'4 fis'4 |
+	dis'2 b'2 ~ |
+	b'4 d'4 e'4 f'4 |
+	b4 c'4 es'2 ~ |
+	es'2 d'2 |
+	d''2 ~ d''2 ~ |
+	d''2. r4 |
+	\endBar
+}
+{% endif %}

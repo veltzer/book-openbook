@@ -1,0 +1,151 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Undercover"
+style = "Jazz"
+composer = "Pierre Van Dormael"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "496778a4-96bf-5128-9a34-52cdda1b44da"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Pierre van Dormael - Undercover.mxl.
+	- source revision: http://wikifonia.org/node/22014/revisions/29051/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the archived rehearsal letters as boxed marks in the melody.
+	- converted archived MusicXML forward elements to spacer rests.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	fis1:m7 |
+	fis1:m7/e |
+	d1:maj7 |
+	cis1:sus4 | \myEndLine
+	fis1:m |
+	fis1:m7/e |
+	d1:maj7 |
+	cis1:sus4 | \myEndLine
+	fis1:m |
+	fis1:m7/e |
+	d1:maj7 |
+	cis1:sus4 | \myEndLine
+	fis1:m |
+	fis1:m7/e |
+	d1:maj7 |
+	cis1:sus4 | \myEndLine
+	fis1:m |
+	fis1:m7/e |
+	s8 b2..:9/dis |
+	fis1:7/e | \myEndLine
+	b1:m |
+	cis1 |
+	fis2.:m fis4:m7/e |
+	s8 dis2..:m7.5- | \myEndLine
+	d2.:maj7 d4:maj7/cis |
+	b2.:m b4:m/a |
+	gis2:7 d2:7 |
+	cis1 | \myEndLine
+	d2.:maj7 d4:maj7/cis |
+	b2.:m b4:m7/a |
+	gis2:7 d2:7 |
+	cis1 | \myEndLine
+	fis1:m |
+	fis1:m7/e |
+	d1:maj7 |
+	cis1:sus4 | \myEndLine
+	fis1:m |
+	fis1:m7/e |
+	d1:maj7 |
+	cis1:sus4 | \myEndLine
+	fis1:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	<< { \voiceOne r8 a'8 cis''8 a'8 fis''8 a'8 cis''8 a'8 } \new Voice { \voiceTwo fis'1 } >> \oneVoice |
+	<< { \voiceOne r8 a'8 cis''8 a'8 fis''8 a'8 cis''8 a'8 } \new Voice { \voiceTwo e'1 } >> \oneVoice |
+	<< { \voiceOne r8 a'8 cis''8 a'8 fis''8 a'8 cis''8 a'8 } \new Voice { \voiceTwo d'1 } >> \oneVoice |
+	<< { \voiceOne r8 gis'8 cis''8 gis'8 fis''8 gis'8 cis''8 gis'8 } \new Voice { \voiceTwo cis'1 } >> \oneVoice |
+	<< { \voiceOne r8 a'8 cis''8 a'8 fis''8 a'8 cis''8 a'8 } \new Voice { \voiceTwo fis'1 } >> \oneVoice |
+	<< { \voiceOne r8 a'8 cis''8 a'8 fis''8 a'8 cis''8 a'8 } \new Voice { \voiceTwo e'1 } >> \oneVoice |
+	<< { \voiceOne r8 a'8 cis''8 a'8 fis''8 a'8 cis''8 a'8 } \new Voice { \voiceTwo d'1 } >> \oneVoice |
+	<< { \voiceOne r8 gis'8 cis''8 gis'8 r8 cis''8 fis''8 gis''8 } \new Voice { \voiceTwo cis'2 s2 } >> \oneVoice |
+	\mark \markup { \box "B" } \textMark \markup { \musicglyph "scripts.segno" } a''1 |
+	b''2. ~ b''8 a''8 |
+	gis''8 fis''8 ~ fis''2. |
+	r2 r8 cis''8 fis''8 gis''8 |
+	a''1 |
+	R1 |
+	cis'''8 cis'''8 ~ cis'''2 b''8 a''8 |
+	fis''1 |
+	r2 d'''8 cis'''8 b''8 a''8 |
+	cis'''8 a''8 b''2 r4 |
+	r8 cis'''8 r8 cis'''8 b''4 a''8 fis''8 ~ |
+	fis''2 r4 fis''8 gis''8 ^ "To Coda" |
+	\mark \markup { \box "C" } a''2. b''8 a''8 ^ "To Coda" ^ "To Coda" |
+	gis''2. r8 gis''8 |
+	a''4 gis''8 b''8 ~ b''4 a''8 gis''8 ~ |
+	gis''2 r8 cis''8 fis''8 gis''8 ^ "D.S. al Coda" |
+	\textMark \markup { \musicglyph "scripts.coda" } a''1 |
+	R1 |
+	R1 |
+	r2 r8 b''8 r8 a''8 |
+	gis''8 fis''8 ~ fis''2. |
+	R1 |
+	R1 |
+	b''16 cis'''16 b''8 ~ b''2 r8 a''8 |
+	gis''8 fis''8 ~ fis''2. |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}

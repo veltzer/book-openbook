@@ -1,0 +1,174 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Everybody Hurts"
+style = "Rock"
+composer = "Bill Berry, Peter Buck, Mike Mills, Michael Stipe"
+poet = "Michael Stipe"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2f28f6e7-e9d2-5795-8745-00e61d6e28dc"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/REM - Everybody Hurts continued.mxl.
+	- source revision: http://wikifonia.org/node/296/revisions/1077/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the written key and meter changes at source measures 35, 36.
+	- kept non-triplet tuplet ratios using LilyPond tuplet notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measure 43: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1. |
+	g1. |
+	d1. |
+	g1. | \myEndLine
+	\repeat volta 2 {
+	d1. |
+	g1. |
+	d1. |
+	g1. | \myEndLine
+	d1. |
+	g1. |
+	d1. |
+	g1. | \myEndLine
+	e1.:m |
+	a1. |
+	e1.:m |
+	a1. | \myEndLine
+	e1.:m |
+	} \alternative {
+	{
+	a1. |
+	d1. |
+	g1. | \myEndLine
+	s1. |
+	g1. | \myEndLineVoltaNotLast
+	}
+	{
+	a1. |
+	fis1.:7 | \myEndLineVoltaLast
+	}
+	}
+	b1.:m |
+	fis1.:7 |
+	b1.:m |
+	fis1.:7 | \myEndLine
+	b1.:m |
+	c1. |
+	g1. |
+	c1*17/16 g4../b | \myEndLine
+	a1.:m |
+	s2. a2. |
+	s2. |
+	d1. | \myEndLine
+	g1. |
+	d1. |
+	g1. |
+	\repeat volta 2 {
+	d1.:7 | \myEndLine
+	g1. |
+	d1.:7 |
+	g1. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 120
+	\time 12/8
+	\key d \major
+
+	fis'8 a8 d'8 fis'8 d'8 a8 fis'4 d'8 ~ d'4 a8 |
+	b4. d'4 b8 ~ b4. g'8 a'4 |
+	fis'4. a'4. fis'4 e'8 ~ e'8 d'8 a8 |
+	\textMark \markup { \musicglyph "scripts.segno" } b4. d'4 g'8 ~ g'4 d'8 ~ d'8 a'4 |
+	\repeat volta 2 {
+	a'4. r4 a'16 a'16 g''8 fis''8 d''8 ~ d''4. |
+	b'4. r4. r4. r8 b'16 d''16 a'8 ~ |
+	a'4. r4 a'16 a'16 g''8 fis''8 e''8 ~ e''8 d''8 b'8 ~ |
+	b'4. r4. r2. |
+	r4. r4 a'16 a'16 g''8 fis''4 ~ fis''8 e''8 d''8 |
+	b'4. r4. r4. r8 b'16 d''16 a'8 ~ |
+	a'4. r4. r4. r8 d'16 fis'16 d'8 ~ |
+	d'4. r4. r2. |
+	r4. r4 b'8 fis''4 e''8 ~ e''8 d''4 |
+	e''2. r4. r8 r8 fis''8 |
+	e''4. r8 r8 b'8 fis''4 e''8 ~ e''8 d''8 b'8 |
+	a'4. r4. r2. |
+	r4. r4 g'8 fis''4 e''8 ~ e''8 d''8 b'8 |
+	} \alternative {
+	{
+	\textMark \markup { \musicglyph "scripts.coda" } e''2. r4. r8 d''4 ~ ^ "To Coda" |
+	d''4 a'8 ~ a'2. r4. |
+	r2. r8 b'8 b'8 \tuplet 4/6 { c''16 b'16 a'16 g'16 } |
+	a'4. r4. r2. |
+	r2. r8 d'16 d'16 c''8 ~ \tuplet 4/6 { c''16 b'16 a'16 g'16 } |
+	}
+	{
+	e''2. r4. r4. |
+	r4. r8 fis''8 r8 fis''4 e''8 ~ e''8 e''8 fis''8 ~ |
+	}
+	}
+	fis''8 e''8 d''8 ~ d''4. r4. r8 d''4 ~ |
+	d''4 cis''8 ~ cis''2. ~ cis''4 b'8 ~ |
+	b'4. r4. r2. |
+	r4. r4 fis''8 a''8 fis''4 ~ fis''8 e''8 fis''8 ~ |
+	fis''8 e''8 d''8 ~ d''4. r4. r4. |
+	r4. r4 g'16 g'16 e''8 d''4 ~ d''8 d''16 e''16 b'8 ~ |
+	b'16 a'16 g'8 r8 r4. r4. r4. |
+	c''8 r8 r8 c''8 r8 r8 c''4 g'16 g'16 c''16 b'16 a'4 ~ |
+	a'4. r4. r2. |
+	e''2. r4. r4. ^ "D.S. al Coda" |
+	\time 6/8 \textMark \markup { \musicglyph "scripts.coda" } r4. d''4. ~ |
+	\time 12/8 d''4 a'8 ~ a'4. r2. |
+	r4. r4 g'8 g''4 fis''8 ~ fis''8 e''8 d''8 |
+	a'2. r4. r8 d''4 ~ |
+	d''4 b'8 ~ b'4. r4. r8 g'8 d''8 ~ |
+	\repeat volta 2 {
+	d''8 a'4 ~ a'4. r4. r8 d''4 ~ |
+	d''8 b'4 ~ b'4. r4. r8 d''4 ~ |
+	d''8 a'4 ~ a'4. r4. r8 d''4 ~ |
+	d''8 b'16 a'16 g'8 ~ g'4. r4. r8 d''4 |
+	}
+	\endBar
+}
+{% endif %}

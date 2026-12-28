@@ -1,0 +1,147 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Ribbon of Darkness"
+style = "Rock"
+composer = "Gordon Lightfoot"
+poet = "Gordon Lightfoot"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6ae2aa64-8e7e-5f30-97f0-53571cf5b156"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Gordon Lightfoot - Ribbon of Darkness.mxl.
+	- source revision: http://wikifonia.org/node/16051/revisions/21372/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept archived grace notes as LilyPond grace notes.
+	- kept two-voice polyphonic measures using LilyPond voiceOne/voiceTwo notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 11, 14, 17; the archive places successive symbols at the same offset.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the form and repeat signs: the archive has inconsistent repeat/ending markup, so measures were kept in written order without volta repeats.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	a1 |
+	s1 | \myEndLine
+	s1 |
+	a1 |
+	\grace { s8 } d2 d2 |
+	s1 | \myEndLine
+	s1 |
+	d1*15/16:7 d16:7 |
+	g1 |
+	s1 | \myEndLine
+	d1*15/16 d16 |
+	a1 |
+	d1 |
+	s1 | \myEndLine
+	e1:m |
+	a1:7 |
+	d1 |
+	s1 | \myEndLine
+	e1:m |
+	a1:7 |
+	d1 |
+	s1 | \myEndLine
+	e1:m |
+	a1:7 |
+	d1 |
+	d1 | \myEndLine
+	e1:m7 |
+	a1:7 |
+	e1:m7 |
+	a1:7 | \myEndLine
+	d1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key d \major
+
+	r2 fis'8 fis'8 fis'4 |
+	a'4 a'4 fis'4. fis'8 |
+	d'1 |
+	d'1 |
+	\textMark \markup { \musicglyph "scripts.segno" } << { \voiceOne r2 d'8 d'8 e'4 } \new Voice { \voiceTwo r2 d'4 r4 } >> \oneVoice |
+	fis'4 fis'4 a'4 a'4 |
+	e'1 |
+	e'4 r4 r2 |
+	r4 e'4 e'4 e'4 |
+	g'4 g'4 a'4. a'8 |
+	\grace { g'8 } fis'1 |
+	fis'1 |
+	r2 fis'4 g'4 |
+	<< { \voiceOne a'8 a'4. b'4. a'8 } \new Voice { \voiceTwo r2 b'8 b'4 r8 } >> \oneVoice |
+	g'1 |
+	g'4 r4 r2 |
+	<< { \voiceOne r2 fis'8 fis'8 fis'4 } \new Voice { \voiceTwo r2 fis'8 fis'8 fis'8 fis'8 } >> \oneVoice |
+	a'4 a'4 fis'4. fis'8 |
+	d'1 |
+	d'1 |
+	r2 e'4 fis'4 |
+	g'4 g'4 g'4 fis'4 |
+	e'4 fis'4 d'2 |
+	d'1 |
+	r4 e'4 e'4 fis'4 |
+	g'4 g'4 b'4 a'4 |
+	a'1 |
+	a'4 r4 r2 |
+	r4 e'4 e'4 fis'4 |
+	g'2 g'4 fis'4 |
+	d'4 fis'4 d'2 |
+	d'1 |
+	d'1 |
+	e'1 |
+	g'1 |
+	\textMark \markup { \musicglyph "scripts.segno" } a'2. a'4 ^ "D.S." |
+	d'1 |
+	d'2. r4 |
+	\endBar
+}
+{% endif %}

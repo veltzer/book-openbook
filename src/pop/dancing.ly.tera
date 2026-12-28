@@ -1,0 +1,115 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Dancing"
+style = "Pop"
+composer = "John W Wright"
+poet = "John W Wright"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f9765f8c-fbb1-5709-9760-03703ef8d96f"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/ John W Wright, John W Wright - Dancing.mxl.
+	- source revision: http://wikifonia.org/node/20287/revisions/27213/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- transposed the archived transposing part (key, melody and chords) into concert pitch.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat end: the archive marks no closing backward repeat; it was assumed at source measure 20.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1 |
+	c1 |
+	f1 |
+	f1 | \myEndLine
+	c1 |
+	c1 |
+	f1 |
+	f1 | \myEndLine
+	d1:m7 |
+	e1:m7 |
+	d1:m7 |
+	g1:maj7 | \myEndLine
+	d1:m7 |
+	e1:m7 |
+	d1:m7 |
+	g1:maj7 | \myEndLine
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 130
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	b,4 c4 c4 b,4 |
+	c8 c4. c4 d4 |
+	e8 f4. f4 e4 |
+	f2 e4 d4 |
+	b,8 c4 c4. b,4 |
+	c8 c4. c4 d4 |
+	e8 f4 f4. e4 |
+	f2 e4 d4 |
+	d2. c8 d8 |
+	e2. d8 e8 |
+	f2. d8 f8 |
+	g2 f4 e4 |
+	f2. g8 f8 |
+	e2. g8 e8 |
+	d2. c8 b,8 |
+	g,1 |
+	}
+	\repeat volta 2 {
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	}
+	\endBar
+}
+{% endif %}
