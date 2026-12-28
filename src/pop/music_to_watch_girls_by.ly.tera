@@ -1,0 +1,129 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Music To Watch Girls By"
+style = "Pop"
+composer = "Sid Ramin"
+poet = "Tony Velona"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "1146dc1d-e687-59a5-8f04-161097ec36e9"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Sid Ramin, Tony Velona - Music To Watch Girls By.mxl.
+	- source revision: http://wikifonia.org/node/3836/revisions/5047/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	d1:m |
+	s1 |
+	e1:7 | \myEndLine
+	s1 |
+	g1:m |
+	s1 |
+	e1:7 | \myEndLine
+	a1:7 |
+	}
+	a1:7 |
+	d1:7 |
+	g1:m | \myEndLine
+	s8 c2..:7 |
+	f1 |
+	a1:7 |
+	d1:m | \myEndLine
+	e1:7 |
+	a1 |
+	d1:m |
+	s1 | \myEndLine
+	e1:7 |
+	s1 |
+	g1:m |
+	s1 | \myEndLine
+	e1:7 |
+	a1:7 |
+	d2:m g2:m |
+	d1:m | \myEndLine
+	d2:m g2:m |
+	d1:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 8 d''8 |
+	\repeat volta 2 {
+	e''4 e''8 d''8 e''4 e''8 d''8 |
+	e''4 e''8 d''8 e''8 d''8 a'8 d''8 |
+	e''4 d''4 gis'2 ~ |
+	gis'2 r2 |
+	a''4 g''4 d''2 |
+	r4 r8 d''8 c''8 bes'8 a'8 g'8 |
+	gis'4 r8 gis'8 gis'4 gis'4 |
+	a'4 r4 r8 cis''8 d''8 dis''8 |
+	}
+	a'2 r2 |
+	c'''2 a''4 r4 |
+	bes''2 g''4 r4 |
+	r8 g''8 gis''8 a''8 bes''4 bes''4 |
+	a''2 r2 |
+	g''2 e''4 r4 |
+	f''2 d''4 r4 |
+	r8 d''8 e''8 d''8 e''4 e''4 |
+	e''4 r4 r8 cis''8 d''8 dis''8 |
+	e''4 e''8 d''8 e''4 e''8 d''8 |
+	e''4 e''8 d''8 e''8 d''8 a'8 d''8 |
+	e''4 d''4 gis'2 ~ |
+	gis'2 r2 |
+	a''4 g''4 d''2 |
+	r4 r8 d''8 c''8 bes'8 a'8 g'8 |
+	gis'4 r8 gis'8 gis'4 gis'4 |
+	a'4 r4 r8 a'8 b'8 cis''8 |
+	d''4 d''8 d''8 d''8 d''8 r4 |
+	d''4 r4 r8 a'8 b'8 cis''8 |
+	d''4 d''8 d''8 d''8 d''8 r4 |
+	d''4 r4 r2 |
+	\endBar
+}
+{% endif %}

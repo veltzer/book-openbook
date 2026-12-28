@@ -1,0 +1,122 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Going Home"
+style = "Rock"
+composer = "Mark Knopfler"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "adfe3fd9-7942-5c03-a8e8-5a9847fec029"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Mark Knopfler - Going Home.mxl.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 4, 5, 13, 14.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	d1 |
+	s1 |
+	g2 | \myEndLine
+	d1 |
+	s1 |
+	a1 |
+	s2 d2/g | \myEndLine
+	d2 g2 |
+	e2:m g4 a4 |
+	d1 |
+	s1 | \myEndLine
+	g2 |
+	d1 |
+	s1 |
+	a1 | \myEndLine
+	a1/g |
+	d2 g2 |
+	a2 d2 |
+	s1 | \myEndLine
+	g2 d2 |
+	e2:m d2/f |
+	g2 a2 |
+	s1 | \myEndLine
+	g2 d2 |
+	e2:m g2 |
+	a1:7 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 4 a'4 |
+	\repeat volta 2 {
+	fis'8 fis'4 fis'8 a'4 a'4 |
+	a'2 fis'4 a'4 |
+	\time 2/4 b'8. cis''16 b'8 a'8 |
+	\time 4/4 fis'1 |
+	fis'4. fis'16 e'16 fis'4 a'4 |
+	e'8 e'4 d'8 e'2 |
+	e'2 \tuplet 3/2 { a4 d'4 e'4 } |
+	\tuplet 3/2 { fis'4 d'4 a4 } b2 |
+	b4. cis'8 d'4 e'4 |
+	fis'8 fis'4 fis'8 a'4 a'4 |
+	a'4. d'16 e'16 fis'8 a'8 d''8 cis''8 |
+	\time 2/4 b'8. cis''16 b'8 a'8 |
+	\time 4/4 fis'1 |
+	fis'4. e'8 fis'4 a'4 |
+	e'8 e'4 d'8 e'2 ~ |
+	e'2 \tuplet 3/2 { a4 d'4 e'4 } |
+	\tuplet 3/2 { fis'4 d'4 a4 } \tuplet 3/2 { b4 d'4 fis'4 } |
+	e'4. d'8 d'8 d'16 e'16 fis'8 a'8 |
+	\tuplet 3/2 { d''4 d''4 d''4 } \tuplet 3/2 { d''4 cis''4 a'4 } |
+	b'4. a'16 g'16 a'4. g'16 fis'16 |
+	\tuplet 3/2 { g'4 a'4 g'4 } \tuplet 3/2 { fis'4 d'4 a4 } |
+	\tuplet 3/2 { b4 d'4 fis'4 } e'2 |
+	\tuplet 3/2 { d''4 e''4 d''4 } \tuplet 3/2 { cis''4 a'4 fis'4 } |
+	b'4. a'16 g'16 a'4. fis'8 |
+	\tuplet 3/2 { g'4 a'4 g'4 } \tuplet 3/2 { fis'4 d'4 b4 } |
+	e'2. a4 |
+	}
+	\endBar
+}
+{% endif %}

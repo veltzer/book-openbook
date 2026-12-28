@@ -1,0 +1,96 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Sing We Now Of Christmas"
+style = "Christmas"
+composer = "Traditional"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b69e5e31-f91a-5de4-b3c7-1e26d8e75dde"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Traditional French Carol - Sing We Now Of Christmas.mxl.
+	- source revision: http://wikifonia.org/node/13849/revisions/18567/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2:m7 c2:6 |
+	g1:m7 |
+	a2:m7.5- ees4:9 d4:7.9- |
+	g1:m5.9 | \myEndLine
+	g2:m7 c2:6 |
+	g1:m7 |
+	a2:m7.5- ees4:9 d4:7.9- |
+	g1:m5.9 | \myEndLine
+	g2:m7 c2:9 |
+	f1:maj7 |
+	g2:m7 a2:7 |
+	a2:m7.5- d2:7.9- | \myEndLine
+	g2:m7 c2:6 |
+	g1:m7 |
+	a2:m7.5- ees4:9 d4:7.9- |
+	g1:m5.9 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	g'4 d''4 e''4 c''4 |
+	d''2 bes'2 |
+	c''4 c''8 d''8 bes'4 a'4 |
+	g'1 |
+	g'4 d''4 e''4 c''4 |
+	d''2 bes'2 |
+	c''4 c''8 d''8 bes'4 a'4 |
+	g'1 |
+	bes'2 a'4 g'4 |
+	a'2. d'4 |
+	bes'4 bes'4 a'4 g'4 |
+	a'1 |
+	g'4 d''4 e''4 c''4 |
+	d''2 bes'2 |
+	c''4 c''8 d''8 bes'4 a'4 |
+	g'1 |
+	\endBar
+}
+{% endif %}

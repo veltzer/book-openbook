@@ -1,0 +1,129 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "When I Grow Too Old To Dream"
+style = "Jazz"
+composer = "Sigmund Romberg"
+poet = "Oscar Hammerstein II"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "73fe14e8-d527-5db3-9283-61f85184b34a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Sigmund Romberg - When I Grow Too Old To Dream.mxl.
+	- source revision: http://wikifonia.org/node/13439/revisions/18038/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	c1:7 |
+	s1 |
+	f1 |
+	s1 | \myEndLine
+	bes1 |
+	s1 |
+	f1 |
+	d1:m | \myEndLine
+	f1 |
+	c1:7 |
+	f1 |
+	s1 | \myEndLine
+	a1:m |
+	g1:m |
+	f1 |
+	s1 | \myEndLine
+	f1 |
+	a1:7 |
+	d1:m |
+	f1:7 | \myEndLine
+	bes1 |
+	c1:7 |
+	f1 |
+	d1:m | \myEndLine
+	f1 |
+	c1:7 |
+	f1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	f'2. g'4 |
+	a'2. bes'4 |
+	c''2. a'4 |
+	f'1 |
+	g'2. g'4 |
+	g'2. g'4 |
+	a'4 f'4 f'2 ~ |
+	f'1 |
+	bes'2. c''4 |
+	d''2. e''4 |
+	f''2. c''4 |
+	a'2. f'4 |
+	a'2. c'4 |
+	g'4 f'4 g'2 |
+	f'1 ~ |
+	f'2. c'4 |
+	c''1 |
+	bes'2 c''2 |
+	a'1 ~ |
+	a'1 |
+	a'2 a'2 |
+	g'2 a'2 |
+	f'1 ~ |
+	f'2. f'4 |
+	bes'2. c''4 |
+	d''2. e''4 |
+	f''2. c''4 |
+	a'2. f'4 |
+	a'2. c'4 |
+	g'4 f'4 g'2 |
+	f'1 ~ |
+	f'1 |
+	\endBar
+}
+{% endif %}

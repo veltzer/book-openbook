@@ -1,0 +1,127 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Moonraker"
+style = "Jazz"
+composer = "John Barry"
+poet = "Hal David"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "5a9a9f74-4e3b-50e8-8e27-7b338eb2c874"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Barry, Hal David - Moonraker.mxl.
+	- source revision: http://wikifonia.org/node/10996/revisions/14850/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	g1 |
+	c1:m |
+	s1 | \myEndLine
+	g1 |
+	s1 |
+	c1:m |
+	d1:7 | \myEndLine
+	b1:m |
+	e1:m7 |
+	b1:m |
+	e1:m7 | \myEndLine
+	a1:m |
+	d1:7 |
+	a1:m |
+	d1:7 | \myEndLine
+	g1 |
+	c1:m |
+	g1 |
+	c1:m | \myEndLine
+	g1 |
+	c1:m |
+	g1 |
+	e1:m7 | \myEndLine
+	a1:m7 |
+	s1 |
+	b1:m/d |
+	a1:m/d | \myEndLine
+	g1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r2 d'2 |
+	a'2 b'2 ~ |
+	b'2 \tuplet 3/2 { a'4 b'4 c'4 } |
+	a'1 |
+	r2 \tuplet 3/2 { g'4 a'4 b'4 } |
+	d''4. e''8 d''4 d'4 |
+	d''4 ~ \tuplet 3/2 { d''8 c''8 b'8 } c''2 |
+	r4 a'4 b'4 c''4 |
+	d''2 ~ \tuplet 3/2 { d''4 d'4 d'4 } |
+	d''2. d''4 |
+	d''2 ~ \tuplet 3/2 { d''4 d'4 d'4 } |
+	d''4. e''8 d''2 |
+	c''2 ~ \tuplet 3/2 { c''4 d'4 e'4 } |
+	c''2. c''4 |
+	c''2 ~ \tuplet 3/2 { c''4 d'4 e'4 } |
+	c''4. d''8 c''4 a'4 |
+	b'2. d''4 |
+	g'2 \tuplet 3/2 { r4 a'4 c''4 } |
+	b'2. d''4 |
+	g'1 |
+	b'2. d''4 |
+	g'2 \tuplet 3/2 { r4 a'4 c''4 } |
+	b'2. d''4 |
+	fis''2. g''4 |
+	g''1 |
+	a'1 |
+	fis''1 |
+	e''1 |
+	g''1 ~ |
+	g''1 |
+	R1 |
+	\endBar
+}
+{% endif %}

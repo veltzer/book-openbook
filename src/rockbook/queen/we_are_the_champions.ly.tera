@@ -1,0 +1,165 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "We Are The Champions"
+style = "Rock"
+composer = "Freddie Mercury"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "56b4b0dc-6ef7-51a0-8db5-8eb3e40977c1"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Freddie Mercury - We are the Champions.mxl.
+	- source revision: http://wikifonia.org/node/275/revisions/28531/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 19, 36.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	\repeat volta 2 {
+	c2.:m |
+	bes2./c |
+	c2.:m | \myEndLine
+	bes2./c |
+	c2.:m |
+	bes2./c |
+	c2.:m | \myEndLine
+	bes2./c |
+	ees2. |
+	aes2./ees |
+	ees2. | \myEndLine
+	aes2./ees |
+	ees4. bes4./d |
+	c4.:m f4.:7 |
+	bes2. | \myEndLine
+	s2. |
+	s4. c4. |
+	f2. |
+	a2.:m7 | \myEndLine
+	d2.:m7 |
+	bes4. c4. |
+	f2. |
+	a2.:m7 | \myEndLine
+	bes2 a8:m g8:m |
+	s1*9/64 fis1*39/64:dim7 |
+	g2.:m |
+	c2. | \myEndLine
+	bes2.:dim7 |
+	e2.:dim7 |
+	f2. |
+	g2.:m9 |
+	} \alternative {
+	{
+	aes2.:6 | \myEndLine
+	bes2.:7 |
+	c2.:7sus4 |
+	f2.:m |
+	bes2. | \myEndLine
+	f2.:m |
+	s4. bes4./f |
+	f2.:m |
+	c2.:7sus4 | \myEndLineVoltaNotLast
+	}
+	{
+	bes2. |
+	s1*131/1024 c1*637/1024:7sus4 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 120
+	\time 6/8
+	\key es \major
+
+	r4. g'8 bes'8 c''8 |
+	\repeat volta 2 {
+	c''4. ~ c''4 r8 |
+	r4. g'8 bes'8 c''8 |
+	c''4. r4. |
+	r4. g'8 bes'8 c''8 ~ |
+	c''8 c''8 g'8 r4. |
+	r4 g'16 g'16 d''16 c''8. bes'16 c''16 |
+	c''4. ~ c''8 r4 |
+	r4. bes'8 d''8 es''8 |
+	es''4. r4. |
+	r4. bes'8 d''16 d''16 es''8 ~ |
+	es''2. |
+	r4. bes'8 d''8 es''8 |
+	es''16 es''8. es''16 f''16 f''8. f''16 g''8 |
+	g''4 g''8 a''4 a''8 |
+	bes''4. bes'16 d''16 f''16 g''16 as''8 |
+	c'''4 bes''8 c'''4 bes''8 |
+	c'''4 bes''8 c'''4. |
+	\key f \major f''4. ~ f''8 e''8 f''8 |
+	e''4 c''8 ~ c''4 a'8 |
+	d''4 a'8 ~ a'4. |
+	r4. r4 c''8 |
+	f''4. ~ f''8 g''8 a''8 |
+	c'''4 a''8 ~ a''8 d''8 e''8 |
+	d''4. ~ d''8 r8 r8 |
+	R2. |
+	d''4. c''4 d''8 |
+	c''4. bes'4. |
+	bes''4. beses''4 bes''8 |
+	a''4. g''4. |
+	a''4. f''4 bes''8 |
+	a''4. f''4 bes''8 |
+	} \alternative {
+	{
+	as''4. f''4 bes''8 |
+	as''4. f''4. |
+	r4. r8 es''8 c''8 |
+	\key es \major f''2. ~ |
+	f''2. ~ |
+	f''2. |
+	R2. |
+	R2. |
+	r4 g'8 g'8 bes'8 c''8 |
+	}
+	{
+	as''4. f''4. |
+	R2. |
+	}
+	}
+	\endBar
+}
+{% endif %}

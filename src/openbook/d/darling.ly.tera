@@ -1,0 +1,129 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Darling"
+style = "Jazz"
+composer = "John Dankworth"
+poet = "Gene Lees"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a59f7472-f52d-52c8-83fa-9c3d22f1c690"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Dankworth, Gene Lees - Darling.mxl.
+	- source revision: http://wikifonia.org/node/11814/revisions/15854/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	b4 c4 f2:9 |
+	b4 c2. |
+	c2 f2:9 |
+	b4 c2. | \myEndLine
+	b4 c4 f2:9 |
+	b4 c4 des4. c8 |
+	e4 f2. |
+	aes4 a2.:7 | \myEndLine
+	s2 d2:m |
+	b2:m7.5- e2:7.9- |
+	a2.:m9 a4:m |
+	s1 | \myEndLine
+	a1:m9/d |
+	s2 d2:13 |
+	d1:m7/g |
+	d4:7 d4:m g4:9 g4:7 | \myEndLine
+	b4 c4 f2:9 |
+	b4 c2. |
+	c2 d2:9 |
+	dis4:m g2.:13 | \myEndLine
+	b4 c4 f2:9 |
+	b4 c4 des4. c8 |
+	e4 f2. |
+	aes4 g2. | \myEndLine
+	a2:7 d2:m |
+	b2:m7.5- e2:7.9- |
+	a1:m9 |
+	a2.:m7/d d4:9.11+ | \myEndLine
+	cis4:m7 d2.:m7 |
+	aes4:9 g2.:13 |
+	b4:6 c2.:6 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	b4 c'4 b'4. a'8 |
+	fis'4 g'2. |
+	b8. c'16 b8. c'16 b'4. a'8 |
+	fis'4 g'2. |
+	b4 c'4 b'4. a'8 |
+	fis'4 g'4 f''4. e''8 |
+	b'4 c''2. |
+	gis'4 a'2. |
+	e'2 f'2 ~ |
+	f'4 g'4 gis'4 b'4 |
+	\tuplet 3/2 { d''4 d''4 d''4 } d''4 e''4 ~ |
+	e''1 |
+	\tuplet 3/2 { b'4 b'4 b'4 } b'4 c''4 ~ |
+	c''2 d''2 |
+	a'1 |
+	a'4 ~ a'4 ~ a'4 ~ a'4 |
+	b4 c'4 b'4. a'8 |
+	fis'4 g'2. |
+	b8. c'16 b8. c'16 b'4. a'8 |
+	fis'4 g'2. |
+	b4 c'4 b'4. a'8 |
+	fis'4 g'4 f''4. e''8 |
+	b'4 c''2. |
+	gis'4 a'2. |
+	e'2 f'2 |
+	f'4 g'4 gis'4 b'4 |
+	\tuplet 3/2 { d''4 d''4 d''4 } d''4 e''4 |
+	\tuplet 3/2 { b'4 b'4 b'4 } b'4 c''4 |
+	gis'4 a'2. |
+	dis'4 e'2. |
+	b4 c'2. ~ |
+	c'1 |
+	\endBar
+}
+{% endif %}

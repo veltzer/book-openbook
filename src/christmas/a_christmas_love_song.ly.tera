@@ -1,0 +1,136 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Christmas Love Song"
+style = "Christmas"
+composer = "Johnny Mandel"
+poet = "Alan Bergman, Marilyn Bergman"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b47acbd1-1d48-548f-8277-3000ced42edd"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Johnny Mandel, Alan and Marilyn Bergman - A Christmas Love Song.mxl.
+	- source revision: http://wikifonia.org/node/17059/revisions/22635/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 11.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	f1 |
+	e1:m7 |
+	a1:m7 | \myEndLine
+	d1:m7 |
+	g1:7 |
+	c1 |
+	g1:7 | \myEndLine
+	c1 |
+	f1 |
+	e1:maj7 |
+	s1 | \myEndLine
+	s2 b2:7 |
+	fis2:m7 b2:7 |
+	e1 |
+	e2:m7 ees2:7 | \myEndLine
+	g1:m7 |
+	s2 c2:9 |
+	f1 |
+	s1 | \myEndLine
+	d1:m7 |
+	s1 |
+	e4:m7 ees2.:m7 |
+	s4 d2.:m7 | \myEndLine
+	c1 |
+	f1 |
+	e1:m7 |
+	a1:m7 | \myEndLine
+	d1:m7 |
+	s1 |
+	e1:m7 |
+	a1:9 | \myEndLine
+	f1 |
+	d2.:m7 g4:7 |
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	e'8 f'8 g'2 c'4 |
+	b'4 c''2 a'4 |
+	g'1 ~ |
+	g'2 e''4 c''4 |
+	f'8 g'8 f'8 g'8 a'2 ~ |
+	a'2 d''4 b'4 |
+	e'1 ~ |
+	e'1 |
+	e'8 f'8 g'2 c'4 |
+	b'4 c''2 a'4 |
+	\key e \major gis'1 ~ |
+	gis'2 b'4 e'4 |
+	fis'8 gis'8 fis'8 gis'8 a'2 |
+	a'8 b'8 a'8 b'8 cis''2 |
+	cis''8 dis''8 cis''8 dis''8 e''2 |
+	e''8 f''8 e''8 f''8 g''4 gis''4 |
+	a''4. g''8 bes'2 ~ |
+	bes'4. bes'8 a''4. g''8 |
+	bes'4 a'2. ~ |
+	a'1 |
+	f''4. e''8 g'2 ~ |
+	g'2 f''4. e''8 |
+	g'4 ges'2. |
+	ges'4 f'2. |
+	e'8 f'8 g'2 c'4 |
+	b'4 c''2 a'4 |
+	g'1 ~ |
+	g'2 e''4 c''4 |
+	f'8 g'8 f'8 g'8 a'2 ~ |
+	a'2 f''4 d''4 |
+	g'8 a'8 g'8 a'8 b'2 ~ |
+	b'2 g''4 e''4 |
+	a'8 b'8 a'8 b'8 c''2 |
+	a'4 a''2 b'4 |
+	c''1 |
+	\endBar
+}
+{% endif %}

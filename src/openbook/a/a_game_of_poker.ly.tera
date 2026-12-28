@@ -1,0 +1,167 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A Game Of Poker"
+style = "Jazz"
+composer = "Harold Arlen"
+poet = "Johnny Mercer"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b815e29d-659b-5e51-97ae-8c6fd9b70d0d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Harold Arlen, Johnny Mercer - A Game of Poker.mxl.
+	- source revision: http://wikifonia.org/node/11427/revisions/15401/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	s1 |
+	c1:9 |
+	s1 | \myEndLine
+	g1:maj7 |
+	s8 g2..:6 |
+	c1:9 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	g1:maj7 |
+	s1 | \myEndLine
+	f1:6 |
+	s1 |
+	a1:m7 |
+	s2 d2:7 | \myEndLine
+	g1 |
+	s1 |
+	c1:9 |
+	s1 | \myEndLine
+	g1:maj7 |
+	s8 g2..:6 |
+	c1:9 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	g1:maj7 |
+	s1 | \myEndLine
+	f1:6 |
+	s1 |
+	f1:7 |
+	s1 | \myEndLine
+	a1:m |
+	s1 |
+	s2 d4:9 d4:7.9- |
+	g1 | \myEndLine
+	s1 |
+	c1:9 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	g1:6 |
+	s1 |
+	g1:maj7 | \myEndLine
+	s2 g2:aug7 |
+	c1:6 |
+	s1 |
+	a1:m | \myEndLine
+	s2 d2:9 |
+	g1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	g'1 ~ |
+	g'8 fis'4 e'8 fis'4 e'4 |
+	fis'2 fis'2 ~ |
+	fis'2 \tuplet 3/2 { a'4 as'4 g'4 } |
+	fis'1 ~ |
+	fis'8 e'4 d'8 e'4 d'4 |
+	e'1 ~ |
+	e'4 r4 bes'2 |
+	e'1 ~ |
+	e'8 e'4 fis'8 g'4 a'4 |
+	b'2 b'2 ~ |
+	b'2 d''2 |
+	a'1 ~ |
+	a'8 a'4 b'8 c''4 d''4 |
+	e''1 ~ |
+	e''4 r4 d''2 |
+	g'1 |
+	g'8 fis'4 e'8 fis'4 e'4 |
+	fis'2 fis'2 ~ |
+	fis'2 \tuplet 3/2 { a'4 as'4 g'4 } |
+	fis'1 ~ |
+	fis'8 e'4 d'8 e'4 d'4 |
+	e'1 ~ |
+	e'4 r4 bes'2 |
+	e'1 ~ |
+	e'8 e'4 fis'8 g'4 a'4 |
+	b'2 b'2 ~ |
+	b'8 g'4 a'8 b'4 a'4 |
+	c''2 c''2 ~ |
+	c''8 a'4 b'8 c''4 b'4 |
+	d''1 ~ |
+	d''4 r4 e''2 |
+	e'2. e'4 |
+	c''4. c''8 c''4 b'4 |
+	a'4 g'4 fis'4 fis'4 |
+	g'1 ~ |
+	g'2 fis'4 g'4 |
+	e'1 ~ |
+	e'2 fis'4 g'4 |
+	a'1 ~ |
+	a'4 r4 fis'4 g'4 |
+	e'1 ~ |
+	e'2 fis'4 g'4 |
+	b'1 ~ |
+	b'4 r4 a'4 b'4 |
+	c''1 ~ |
+	c''2 a'4 c''4 |
+	e''1 ~ |
+	e''4 r4 c''4 e''4 |
+	g''1 ~ |
+	g''1 |
+	\endBar
+}
+{% endif %}

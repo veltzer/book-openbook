@@ -1,0 +1,152 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Once Upon A Time In America"
+style = "Pop"
+composer = "Ennio Morricone"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d5bbba55-487d-56dd-8aca-b16875b15cbc"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Ennio Morricone - Once Upon A Time In America.mxl.
+	- source revision: http://wikifonia.org/node/18202/revisions/24115/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e1:maj7 |
+	s1 |
+	fis1:m/e |
+	s1 | \myEndLine
+	e1:maj7 |
+	s1 |
+	a1/e |
+	s1 | \myEndLine
+	b1:m7/d |
+	cis2:7 cis2:m7.5- |
+	a1:maj7 |
+	dis1:m7.5- | \myEndLine
+	gis1:m7 |
+	cis1:m7 |
+	fis1:m7 |
+	b2:7sus4 b2:7 | \myEndLine
+	e2:maj7 a2/e |
+	s2 fis2:m/e |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	e1:maj7 |
+	s1 | \myEndLine
+	fis1:m/e |
+	s1 |
+	e1:maj7 |
+	s1 | \myEndLine
+	a1/e |
+	s1 |
+	b1:m7/d |
+	cis2:7 cis2:7.5- | \myEndLine
+	a1:maj7 |
+	dis1:m7.5- |
+	gis1:m7 |
+	cis1:m7 | \myEndLine
+	fis1:m7 |
+	b2:7sus4 b2:7 |
+	s1 |
+	e1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key e \major
+
+	gis'1 ~ |
+	gis'4 b4 dis'4 e'4 |
+	fis'1 ~ |
+	fis'4 cis'4 e'4 fis'4 |
+	gis'1 ~ |
+	gis'4 b4 fis'4 e'4 |
+	a'1 ~ |
+	a'2 gis'4 fis'4 |
+	b'1 ~ |
+	b'4. b'8 a'4 gis'4 |
+	cis''1 ~ |
+	cis''4 fis'4 e'4 dis'4 |
+	b'1 ~ |
+	b'4 e'4 fis'4 gis'4 |
+	a'2. fis'4 |
+	e'2 dis'2 |
+	gis'1 |
+	e'2 fis'2 ~ |
+	fis'1 ~ |
+	fis'1 ~ |
+	fis'1 |
+	e'2. fis'4 |
+	gis'1 ~ |
+	gis'4 b4 dis'4 e'4 |
+	fis'1 ~ |
+	fis'4 cis'4 e'4 fis'4 |
+	gis'1 ~ |
+	gis'4 b4 fis'4 e'4 |
+	a'1 ~ |
+	a'2 gis'4 fis'4 |
+	b'1 ~ |
+	b'4 b'4 a'4 gis'4 |
+	cis''1 ~ |
+	cis''4 dis''4 e''4 fis''4 |
+	b'1 ~ |
+	b'4 e'4 fis'4 gis'4 |
+	a'2. fis'4 |
+	e'2 dis'2 ~ |
+	dis'1 |
+	e'1 ~ |
+	e'1 |
+	e''1 ~ |
+	e''1 ~ |
+	e''2 r2 |
+	\endBar
+}
+{% endif %}

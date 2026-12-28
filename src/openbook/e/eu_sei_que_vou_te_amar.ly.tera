@@ -1,0 +1,130 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Eu Sei Que Vou Te Amar"
+style = "Jazz"
+composer = "Antonio Carlos Jobim"
+poet = "Vinicius de Moraes"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f75b7161-7ba1-5f83-93d6-db07d1e22e05"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jobim, de Moraes - Eu sei que vou te amar.mxl.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	d1:maj7 |
+	f1:dim |
+	e1:m7 | \myEndLine
+	a1*5/8:sus4 a4.:7 |
+	a1:m7 |
+	d1:aug7 |
+	} \alternative {
+	{
+	g1:maj7 | \myEndLine
+	g1:m6 |
+	fis1:m7 |
+	f1:dim |
+	e1:m7 | \myEndLine
+	a2.:sus4 a4:7.9- |
+	fis1:m7.5- |
+	b1:7.9- |
+	b1:m6 | \myEndLine
+	bes1:m6 | \myEndLineVoltaNotLast
+	}
+	{
+	g1:maj7 |
+	g1:m6 |
+	fis1:m7 |
+	f1:dim | \myEndLine
+	fis1:m7.5- |
+	b1:7.9- |
+	e1:9 |
+	a1:sus4 | \myEndLine
+	bes2:9 d2:6.9 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key d \major
+
+	r2 r4 r8 a'8 |
+	\repeat volta 2 {
+	cis''8 cis''8 cis''8 cis''8 cis''2 |
+	r4. b'8 cis''8 d''8 cis''8 b'8 |
+	d''8 d''8 d''8 d''8 d''2 |
+	r4. cis''8 d''8 e''8 d''8 cis''8 |
+	e''8 e''8 e''8 e''8 e''2 |
+	r4. d''8 e''8 fis''8 e''8 d''8 |
+	} \alternative {
+	{
+	fis''8 fis''8 fis''8 fis''8 fis''4 e''8 fis''8 ~ |
+	fis''2 r4 g''4 |
+	a''2. d''4 |
+	cis''2. b'4 |
+	g''2. cis''4 |
+	b'2. a'4 |
+	fis''2. a''4 |
+	g''2. fis''4 |
+	e''8 e''8 e''8 d''8 e''4. e''8 |
+	f''8 f''8 f''8 f''8 f''8 f''4 a'8 |
+	}
+	{
+	fis''8 fis''8 fis''8 fis''8 fis''2 |
+	r2 r4 r8 a''8 |
+	cis'''8 cis'''8 cis'''8 cis'''8 cis'''2 |
+	r4. b''8 cis'''8 d'''8 cis'''8 b''8 |
+	a''8 a''8 a''8 a''8 a''2 |
+	r4. fis''8 g''8 a''8 g''8 fis''8 |
+	d''8 d''8 d''8 d''8 d''2 |
+	r4. cis''8 d''8 e''8 d''8 cis''8 |
+	e''2 d''2 |
+	}
+	}
+	\endBar
+}
+{% endif %}
