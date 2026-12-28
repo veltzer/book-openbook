@@ -1,0 +1,121 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Pop Waltz"
+style = "Pop"
+composer = "Mark Niemann-Ross"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3c32acb1-990b-5988-81f1-e72c1a76a1d3"
+location = "Wikifonia"
+copyright = "Creative Commons BY"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Mark Niemann-Ross - Pop Waltz.mxl.
+	- source revision: http://wikifonia.org/node/3445/revisions/4942/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the archived rehearsal letters as boxed marks in the melody.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 11.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	b2.:m7 |
+	g2.:7 |
+	d2.:7 |
+	a2.:7 | \myEndLine
+	b2.:m7 |
+	g2.:7 |
+	} \alternative {
+	{
+	d2.:7 |
+	a2.:7 | \myEndLineVoltaNotLast
+	}
+	{
+	d2.:7 |
+	a2.:7 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	d2.:7 |
+	b2.:m7 |
+	fis2.:m7 |
+	cis2.:dim | \myEndLine
+	d2.:7 |
+	b2.:m7 |
+	fis2.:m7 |
+	cis2.:dim |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 140
+	\time 3/4
+	\key d \major
+
+	\repeat volta 2 {
+	a'8 fis''4 d''8 b'4 |
+	r4 f'4 g'4 |
+	a'4. d''8 a'4 |
+	r4 cis''4 a'4 |
+	b'2 a'4 |
+	r4 g'4 b'4 |
+	} \alternative {
+	{
+	d''2 fis'4 |
+	e'8 a'4 e''8 cis''4 |
+	}
+	{
+	e'4. g'8 fis'4 |
+	a'4. g'8 cis''4 |
+	}
+	}
+	\repeat volta 2 {
+	\mark \markup { \box "B" } d''4 fis'4 cis''4 |
+	g'4 r4 a'4 |
+	<fis' a' cis'' e''>2. |
+	<cis' e' g' b'>2. |
+	cis''4 a'4 d''4 |
+	a'4 cis''4 e'4 |
+	<b d' fis' a'>2. |
+	<g' b' d'' fis''>2. |
+	}
+	\endBar
+}
+{% endif %}

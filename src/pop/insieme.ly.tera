@@ -1,0 +1,176 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Insieme"
+style = "Pop"
+composer = "Lucio Battisti"
+poet = "Mogol"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "7877acc3-224b-55df-9d8c-92e28e5fc99e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Lucio Battisti, Mogol - Insieme.mxl.
+	- source revision: http://wikifonia.org/node/20994/revisions/27751/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d1 |
+	s1 |
+	}
+	d1 |
+	s1 | \myEndLine
+	s1 |
+	e1:m |
+	s4 b4:7 e2:m |
+	s4 b4:7 e2:m | \myEndLine
+	s2 cis2:dim |
+	d1 |
+	b1:m |
+	fis1:m | \myEndLine
+	a1:m6/c |
+	g1 |
+	g1:m |
+	d1 | \myEndLine
+	e1:7 |
+	e2.:m a4:7.5+ |
+	d1 |
+	fis1:7 | \myEndLine
+	a1:m6/c |
+	g1/b |
+	g1:m/bes |
+	d2.. e8:7/d | \myEndLine
+	s2.. a8:7 |
+	s1 |
+	d1 |
+	fis1:7 | \myEndLine
+	a1:m6/c |
+	g1/b |
+	g1:m/bes |
+	d2.. e8:7/d | \myEndLine
+	s2.. a8:7 |
+	s1 |
+	d1 |
+	fis1:7 | \myEndLine
+	a1:m6/c |
+	g1/b |
+	g1:m/bes |
+	d2.. e8:7/d | \myEndLine
+	s1 |
+	a1:7 |
+	ees1 |
+	d1 | \myEndLine
+	a1:m6/c |
+	g1/b |
+	g1:m/bes |
+	d2.. e8:7/d | \myEndLine
+	s1 |
+	a2..:7 g8 |
+	s4 d4 e2:m |
+	d1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+	d'8 a'8 d''8 fis''8 ~ fis''8 d'16 a'16 ~ a'16 d''8 fis''16 |
+	d'8 a'8 d''8 fis''8 ~ fis''8 d'16 a'16 ~ a'16 d''8 fis''16 |
+	}
+	a8 e'8 d'8 g'16 fis'16 ~ fis'8 a8 r4 |
+	a8 e'8 d'8 g'16 fis'16 ~ fis'4 r4 |
+	a8 e'8 d'8 g'8 fis'8 a8 r8 fis'16 fis'16 |
+	fis'8 e'8 e'8 b16 b16 ~ b4 r4 |
+	b8 g'8 fis'8 a'16 g'16 ~ g'8 b8 r4 |
+	b8 g'8 fis'8 a'8 g'4 r8. g'16 |
+	g'8 a'8 a'8 bes'8 bes'4. bes'8 |
+	a'16 e'16 fis'8 ~ fis'4 r2 |
+	b'8 b'8 fis'16 a'8 b'16 ~ b'4 r4 |
+	a'8 a'8 fis'16 g'8 a'16 ~ a'4 r4 |
+	a'8 a'8 fis'8 g'8 a'4. c''8 |
+	b'16 a'16 g'8 ~ g'4 r2 |
+	g'8 g'8 e'8 fis'16 g'16 ~ g'4. g'8 |
+	fis'16 e'16 d'8 \tuplet 3/2 { e'8 d'4 ~ } d'4 r4 |
+	e'8 fis'8 b16 d'8. e'8 e'4. |
+	e'16 fis'16 b8 ~ b8 d'8 e'8 e'8 eis'8 eis'8 |
+	fis'2. g'8 fis'8 ~ |
+	fis'2. g'8 fis'8 ~ |
+	fis'2. a'8 g'8 ~ |
+	g'8 d'4 b8 ~ b2 |
+	d'2. g'8 fis'8 ~ |
+	fis'8 d'4 a8 ~ a4 a8 b8 ~ |
+	b8 e'8 ~ e'2 d'8 e'8 ~ |
+	e'8 a'8 ~ a'2. |
+	fis'2. g'8 fis'8 ~ |
+	fis'2. g'8 fis'8 ~ |
+	fis'4 b'8 a'8 c''8 b'4 a'8 |
+	b'16 a'16 g'8 ~ g'4 r8 a'8 g'8 a'16 bes'16 ~ |
+	bes'2 r8 bes'8 bes'8 a'8 ~ |
+	\tuplet 3/2 { a'8 g'8 fis'8 } \tuplet 3/2 { g'8 fis'8 e'8 } fis'16 e'16 d'8 a8 b8 ~ |
+	b8 e'8 ~ e'2 d'8 e'8 ~ |
+	e'8 a'4. c''8 c''8 c''8 b'8 ~ |
+	b'8 a'8 ~ a'2 a'8 ais'8 ~ |
+	ais'2. ais'8 a'8 ~ |
+	a'2. c''8 b'8 ~ |
+	b'8 g'4 d'8 ~ d'4 r4 |
+	d'2. g'8 fis'8 ~ |
+	fis'8 d'4 a8 ~ a4 a8 b8 ~ |
+	b8 e'8 ~ e'2 d'8 e'8 ~ |
+	e'8 a'8 ~ a'2. |
+	bes'8 bes'8 bes'8 a'16 bes'16 ~ bes'8 bes'4. |
+	r8 a'16 a'16 a'8 g'16 a'16 ~ a'16 g'16 fis'4. ^ "D.S. al Coda" |
+	a'2. c''8 b'8 ~ |
+	b'8 g'4 d'8 ~ d'4 r4 |
+	d'2. g'8 fis'8 ~ |
+	fis'8 d'4 a8 ~ a4 a8 b8 ~ |
+	b8 e'8 ~ e'2 d'8 e'8 ~ |
+	e'8 a'8 ~ a'2 r8 g'8 ~ |
+	g'4 fis'4 e'8 d'8 b4 |
+	<fis a>1 \fermata |
+	\endBar
+}
+{% endif %}

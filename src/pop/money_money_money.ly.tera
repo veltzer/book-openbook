@@ -1,0 +1,203 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Money, Money, Money"
+style = "Pop"
+composer = "Benny Andersson"
+poet = "Björn Ulvaeus"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "c711b7e0-f26c-5666-8525-f15812a79f73"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Benny Andersson, Bjorn Ulvaeus - Money Money Money.mxl.
+	- source revision: http://wikifonia.org/node/9595/revisions/13098/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 44.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a1:m |
+	f1:7 |
+	d2:m e4.:7 a8:m |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	\repeat volta 2 {
+	a1:m |
+	e1:7/gis | \myEndLine
+	e1:7 |
+	a1:m |
+	a1:m |
+	e1:7/gis | \myEndLine
+	e1:7 |
+	a1:m |
+	s1 |
+	s2. a4:m/g | \myEndLine
+	bes2/f f2 |
+	s2. c4/e |
+	d1:m |
+	b1:7/dis | \myEndLine
+	s1 |
+	s1 |
+	a2..:m b8:7 |
+	s2.. e8:7 | \myEndLine
+	s2 e2:7 |
+	a1:m |
+	s2.. b8:7 |
+	s2.. e8:7 | \myEndLine
+	s2 e2:7 |
+	a1:m |
+	d1:m |
+	e1:7 | \myEndLine
+	a2..:7 d8:m |
+	s2 f4:7 e4:7 |
+	a1:m |
+	d2:m e2:7 |
+	} \alternative {
+	{
+	a1:m | \myEndLine
+	f1:7 |
+	d2:m e2:7 |
+	s1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	a1:m | \myEndLineVoltaLast
+	}
+	}
+	f1:7 |
+	bes2..:m c8:7 |
+	s2.. f8:7 |
+	s2 f2:7 | \myEndLine
+	bes1:m |
+	s2.. c8:7 |
+	s2.. f8:7 |
+	s2 f2:7 | \myEndLine
+	bes1:m |
+	ees1:m |
+	f1:7 |
+	bes2..:7 ees8:m | \myEndLine
+	s2 ges4:7 f4:7 |
+	bes1:m |
+	ees2:m f2:7 |
+	bes1:m | \myEndLine
+	ges1:7 |
+	ees2:m f2:7 |
+	bes1:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	e''8 e''8 e''8 e''8 e''8 e''8 e'16 a'16 c''16 e''16 |
+	es''8 es''8 es''8 es''8 es''8 es''8 f'16 a'16 c''16 es''16 |
+	d''4 c''8 a'8 <d' gis' c''>8 <d' gis' c''>4 a'8 ~ |
+	a'2 <a' c'' e'' a''>8 r8 r4 |
+	a16 b16 c'16 e'16 a16 b16 c'16 e'16 a16 b16 c'16 e'16 a16 b16 c'16 e'16 |
+	a16 b16 c'16 e'16 a16 b16 c'16 e'16 a16 b16 c'16 e'16 r8 e'8 |
+	\repeat volta 2 {
+	e'8 f'8 f'8 e'8 e'8 f'8 f'8 e'8 |
+	e'8 f'8 f'8 e'8 e'8 a'8 a'8 gis'8 |
+	r2 d''8 d''4 d''8 |
+	c''4 r4 r4 r8 e'8 |
+	e'8 f'8 f'8 e'8 e'8 f'8 f'8 e'8 |
+	e'8 f'8 f'8 e'8 e'8 a'8 a'8 gis'8 |
+	r2 f''8 f''4 f''8 |
+	e''4 r4 r4. e'8 |
+	d''8 d''4 c''8 ~ c''4 r8 c''8 |
+	b'8 b'4 c''16 b'16 a'4 r4 |
+	r8 d''8 d''4 c''8 c''4 c''8 |
+	b'8 b'4 c''16 b'16 a'4 r8 a'8 |
+	a'8 b'8 b'8 a'8 a'8 b'8 b'8 a'8 |
+	a'8 b'8 b'8 a'8 a'8 c''8 c''8 b'8 |
+	e'8 f'8 d'8 e'8 c'8 d'8 b8 e'8 |
+	f'8 d'8 e'8 c'8 d'8 b8 c'4 |
+	a'8 b'8 c''8 a'8 b'8 c''8 <c' e'>8 <b~ dis'~>8 |
+	<b dis'>4 b'8 a'8 b'8 c''8 <a dis'>8 <gis~ d'~>8 |
+	<gis d'>4 b'8 a'8 c''8 c''4 a'8 ~ |
+	a'4 r4 e'16 d'16 c'16 a16 c'8 a8 |
+	a'8 b'8 c''8 a'8 b'8 c''8 <c' e'>8 <b~ dis'~>8 |
+	<b dis'>4 b'8 a'8 b'8 c''8 <a dis'>8 <gis~ d'~>8 |
+	<gis d'>4 b'8 a'8 c''8 c''4 a'8 ~ |
+	a'4 r4 e'16 d'16 c'8 a'8 f''8 ~ |
+	f''2 ~ f''8 g''16 f''16 d''8 e''8 ~ |
+	e''1 |
+	r4 f''8 e''8 f''8 e''8 a'8 d''8 ~ |
+	d''2 c''4 b'4 |
+	a'8 b'8 c''8 a'8 b'8 c''8 <c' e'>8 <d'~ f'~>8 |
+	<d' f'>4 b'8 a'8 c''8 c''4 a'8 ~ |
+	} \alternative {
+	{
+	a'4 e''8 e''8 e''8 e''8 e'16 a'16 c''16 e''16 |
+	es''8 es''8 es''8 es''8 es''8 es''8 f'16 a'16 c''16 es''16 |
+	r4 c''8 a'8 c''8 c''4 a'8 ~ |
+	a'4 a16 b16 c'16 e'16 a16 b16 c'16 e'16 a16 b16 c'16 e'16 |
+	a16 b16 c'16 e'16 a16 b16 c'16 e'16 a16 b16 c'16 e'16 r8 e'8 |
+	}
+	{
+	a'4 e''8 e''8 e''8 e''8 e'16 a'16 c''16 e''16 |
+	}
+	}
+	es''8 es''8 es''8 es''8 es''2 |
+	\key des \major bes'8 c''8 des''8 bes'8 c''8 des''8 <des' f'>8 <c'~ e'~>8 |
+	<c' e'>4 c''8 bes'8 c''8 des''8 <bes e'>8 <a~ es'~>8 |
+	<a es'>4 c''8 bes'8 des''8 des''4 bes'8 ~ |
+	bes'4 r4 f'16 es'16 des'16 bes16 des'8 bes8 |
+	bes'8 c''8 des''8 bes'8 c''8 des''8 <des' f'>8 <c'~ e'~>8 |
+	<c' e'>4 c''8 bes'8 c''8 des''8 <bes e'>8 <a~ es'~>8 |
+	<a es'>4 c''8 bes'8 des''8 des''4 bes'8 ~ |
+	bes'4 r4 f'16 es'16 des'8 bes'8 ges''8 ~ |
+	ges''2 ~ ges''8 as''16 ges''16 es''8 f''8 ~ |
+	f''1 |
+	r4 ges''8 f''8 ges''8 f''8 bes'8 es''8 ~ |
+	es''2 des''4 c''4 |
+	bes'8 c''8 des''8 bes'8 c''8 des''8 <des' f'>8 <es'~ ges'~>8 |
+	<es' ges'>4 c''8 bes'8 des''8 des''4 bes'8 ~ |
+	bes'4 f''8 f''8 f''8 f''8 f'16 bes'16 des''16 f''16 |
+	fes''8 fes''8 fes''8 fes''8 fes''8 fes''8 ges'16 bes'16 des''16 fes''16 |
+	r4 des''8 bes'8 des''8 des''4 bes'8 ~ |
+	bes'4 f'16 bes'16 des''16 f''16 bes''8 r8 r4 |
+	\endBar
+}
+{% endif %}

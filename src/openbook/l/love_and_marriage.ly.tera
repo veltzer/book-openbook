@@ -1,0 +1,150 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Love And Marriage"
+style = "Jazz"
+composer = "Jimmy Van Heusen"
+poet = "Sammy Cahn"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f35ecd0c-1a9b-5906-b28e-9517a777cade"
+location = "Wikifonia"
+copyright = "Creative Commons BY-NC-SA"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jimmy Van Heusen, Sammy Cahn - Love and Marriage.mxl.
+	- source revision: http://wikifonia.org/node/14177/revisions/19136/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:6 |
+	b1:dim |
+	d1:7 |
+	g1:6 | \myEndLine
+	g1 |
+	d1:7 |
+	g1:maj7 |
+	c1 | \myEndLine
+	g1:maj7 |
+	b2:7 c2:6 |
+	bes2:dim b2:m |
+	a2:7 d2:7 | \myEndLine
+	g1 |
+	d1:7 |
+	g1:maj7 |
+	c1 | \myEndLine
+	g1:maj7 |
+	b2:7 c2:6 |
+	bes2:dim b2:m |
+	d2:7 g2:7 | \myEndLine
+	\repeat volta 2 {
+	ees1:maj7 |
+	ees1:6 |
+	f2:m bes2 |
+	ees1 | \myEndLine
+	ees1:maj7 |
+	ees1:6 |
+	g2/d d2:6 |
+	d1:7 | \myEndLine
+	g1 |
+	d1:7 |
+	g1:maj7 |
+	c1 | \myEndLine
+	g1:maj7 |
+	b2:7 c2:6 |
+	bes2:dim b2:m |
+	bes2:dim b2:m | \myEndLine
+	bes2:dim b2:m |
+	a2:m7 d2:7 |
+	g1 |
+	d2 g2:6 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	<b' d'' e'' g''>4 \tuplet 3/2 { d'8 cis'8 d'8 } es'4 d'4 |
+	<b' d'' f'' gis''>4 \tuplet 3/2 { d'8 cis'8 d'8 } es'4 d'4 |
+	<c'' d'' fis'' a''>4 \tuplet 3/2 { d'8 cis'8 d'8 } es'4 d'4 |
+	g8 d'8 c'4 b4 a4 |
+	g'4 d''4 dis''4 e''4 |
+	fis'4 d''4 dis''4 e''4 |
+	r4 g'8 fis'8 g'8 a'8 b'8 d''8 |
+	c''4 g''4 gis''4 a''4 |
+	b''4. a''8 g''4 d''4 |
+	dis''2 e''4. fis''8 |
+	g''4 e''4 d''8 e''8 fis''8 g''8 |
+	r4 a''4 d''2 |
+	g'4 d''4 dis''4 e''4 |
+	fis'4 d''4 dis''4 e''4 |
+	r4 g'8 fis'8 g'8 a'8 b'8 d''8 |
+	c''4 g''4 gis''4 a''4 |
+	b''4. a''8 g''4 d''4 |
+	dis''2 e''4. fis''8 |
+	g''4 e''4 d''8 e''8 fis''8 g''8 |
+	r4 a''4 g''2 |
+	\repeat volta 2 {
+	g''2 g''2 |
+	g''8 f''8 es''8 d''8 c''4 bes'4 |
+	c''2 ~ c''8 b'8 a'4 |
+	g'4 bes'4 ~ bes'2 |
+	g''2 g''2 |
+	g''8 f''8 es''8 d''8 c''4 bes'4 |
+	d''4 g'8 fis'8 g'8 a'8 b'4 |
+	r8 d''8 c''8 b'8 a'4 d''4 |
+	g'4 d''4 dis''4 e''4 |
+	fis'4 d''4 dis''4 e''4 |
+	r4 g'8 fis'8 g'8 a'8 b'8 d''8 |
+	c''4 g''4 gis''4 a''4 |
+	b''4. a''8 g''4 d''4 |
+	dis''2 e''4. fis''8 |
+	g''4 e''4 d''4. e''8 |
+	g''4 e''4 d''4. e''8 |
+	g''4 e''4 d''8 e''8 fis''8 g''8 |
+	r4 a''4 ~ a''8 gis''8 a''4 |
+	g''4 \tuplet 3/2 { d'8 cis'8 d'8 } es'4 d'4 |
+	r4 d'4 g'2 |
+	}
+	\endBar
+}
+{% endif %}

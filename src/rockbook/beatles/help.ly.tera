@@ -1,0 +1,171 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Help!"
+style = "Rock"
+composer = "John Lennon, Paul McCartney"
+poet = "John Lennon, Paul McCartney"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "62c365d4-57f0-5a81-9ba6-1287c0bbad8d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Lewnnon, Paul McCartney - Help!.mxl.
+	- source revision: http://wikifonia.org/node/10604/revisions/23012/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measure 38: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+	- check the repeat ending after source measure 40: the archive omits a second-ending bracket after the backward repeat.
+	- check the first ending at source measure 39: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a1:m |
+	s2 a2:m7/g |
+	f1 |
+	f2 f2/e | \myEndLine
+	d1:7 |
+	s1 |
+	g1:7 |
+	f2:7 d2:m6 | \myEndLine
+	\repeat volta 2 {
+	g1 |
+	s1 |
+	b1:m |
+	s1 | \myEndLine
+	e1:m |
+	s1 |
+	c2 f2 |
+	g1 | \myEndLine
+	g1 |
+	s1 |
+	b1:m |
+	s1 | \myEndLine
+	e1:m |
+	s1 |
+	c2 f2 |
+	g1 | \myEndLine
+	s1 |
+	a1:m |
+	s1 |
+	s2 a2:m/g | \myEndLine
+	f2 d2:m/c |
+	f1 |
+	s1 |
+	f2 e2/f | \myEndLine
+	d1:7 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	g1:7 |
+	s1 |
+	} \alternative {
+	{
+	g1 |
+	s1 | \myEndLineVoltaLast
+	}
+	{
+	}
+	}
+	e1:m |
+	e1:m |
+	g1 |
+	g1:6 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key g \major
+
+	<c'' e''>2. r8 d''8 |
+	e''4 d''4 d''4 c''4 |
+	c''2 \tuplet 3/2 { r4 a'4 c''4 } |
+	e''4 d''4 d''4 c''8 a'8 |
+	c''2 r8 a'8 c''8 a'8 |
+	e''4 d''8 d''8 ~ d''2 |
+	b''4. a''8 g''4 r4 |
+	r2 r2 |
+	\repeat volta 2 {
+	r4 b'8 b'8 ~ b'4 b'4 |
+	b'4 b'8 b'8 ~ b'4 b'4 |
+	b'4 b'8 b'8 ~ b'4 d''4 |
+	b'1 |
+	r8 ais'8 b'8 ais'8 b'4 ais'4 |
+	b'4 ais'4 b'8 b'4. |
+	c''4 c''4 c''8 c''4 b'8 ~ |
+	b'2 r2 |
+	r4 ais'4 b'4 ais'4 |
+	b'4 b'8 b'8 ~ b'4 b'4 |
+	b'4 b'4 b'4 d''8 b'8 ~ |
+	b'2 ~ b'16 a'16 g'8 r4 |
+	r4 b'8 ais'8 b'4. ais'8 |
+	b'8 ais'8 b'2 r8 g'8 |
+	c''4 c''4 c''4 c''8 b'8 ~ |
+	b'2. r4 |
+	d''4 d''4 d''4 d''4 |
+	c''4 c''4 b'4 a'4 |
+	c''2 b'4 a'4 ~ |
+	a'4 r4 b'8 c''4 d''8 ~ |
+	d''4 d''4 d''4 d''8 c''8 ~ |
+	c''4 c''4 b'8 a'4 c''8 ~ |
+	c''2 b'4 a'4 ~ |
+	a'4 r4 r2 |
+	d''4 d''8 d''8 ~ d''4 d''4 |
+	d''4 c''4 b'8 a'4 c''8 ~ |
+	c''2 b'4 a'4 ~ |
+	a'4 r4 d''4 d''4 |
+	<b' b''>1 |
+	<a' a''>8 <g' g''>4. d''8 c''4 b'8 ~ |
+	} \alternative {
+	{
+	b'4 r4 r2 |
+	R1 |
+	}
+	{
+	}
+	}
+	b'4 r4 e''2 |
+	e''2 e''2 |
+	<d'' g''>2 <b' d''>2 |
+	<c'' e''>1 \fermata |
+	\endBar
+}
+{% endif %}

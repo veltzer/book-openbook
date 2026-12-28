@@ -1,0 +1,149 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "When Santa Claus Gets Your Letter"
+style = "Christmas"
+composer = "Johnny Marks"
+poet = "Johnny Marks"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "12985c01-4627-5f3c-b89c-44d21c909487"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Johnny Marks - When Santa Claus Gets Your Letter.mxl.
+	- source revision: http://wikifonia.org/node/7732/revisions/10618/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 33; the archive places successive symbols at the same offset.
+	- check the repeat ending after source measure 33: the archive omits a second-ending bracket after the backward repeat.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	c2 c4:dim c4 |
+	s1 |
+	g1:7 | \myEndLine
+	c2. g4:7 |
+	a2:m e4:m d4:m |
+	c2 a2:7 |
+	d1:7 | \myEndLine
+	g1:7 |
+	c2 c4:dim c4 |
+	s1 |
+	g1:7 | \myEndLine
+	c2. g4:7 |
+	a2:m e4:m d4:m |
+	c2 a2:7 |
+	d2:7 g2:7 | \myEndLine
+	c2. c4:7 |
+	f1 |
+	s2 b2:7 |
+	c2 c2:dim | \myEndLine
+	c2. c4:7 |
+	f1 |
+	s2 ees2:dim |
+	d1:7 | \myEndLine
+	g1:7 |
+	c2 c4:dim c4 |
+	s1 |
+	g1:7 | \myEndLine
+	c2. g4:7 |
+	a2:m e4:m d4:m |
+	c2 a2:7 |
+	d2:7 g2:7 |
+	} \alternative {
+	{
+	c4. d4.:m7 g4:7 | \myEndLineVoltaLast
+	}
+	{
+	}
+	}
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key c \major
+
+	r2 r4 g'4 |
+	\repeat volta 2 {
+	a'8 a'8 g'4 fis'4 g'4 |
+	e'4 e'2 g'4 |
+	b'4 a'4 f'4 a'4 |
+	g'2. g'4 |
+	c''4 c''4 b'4 a'4 |
+	g'4 c''4 g'4. f'8 |
+	e'4 e'4 d'4 c'4 |
+	d'2. g'4 |
+	a'8 a'8 g'4 fis'4 g'4 |
+	e'4 e'2 g'4 |
+	b'4 a'4 f'4 a'4 |
+	g'2. g'4 |
+	c''4 c''4 b'4 a'4 |
+	g'4 c''4 g'4. f'8 |
+	e'4 e'4 d'4 d'4 |
+	c'2. c'4 |
+	a'4 a'4 f'4 a'4 |
+	c''4 c''4 b'4. a'8 |
+	g'4 g'4 fis'4 a'4 |
+	g'2. c'4 |
+	a'4 a'4 f'4 a'4 |
+	c''4 c''4 b'4. a'8 |
+	d''4 c''4 b'4 a'4 |
+	g'2. g'4 |
+	a'8 a'8 g'4 fis'4 g'4 |
+	e'4 e'2 g'4 |
+	b'4 a'4 f'4 a'4 |
+	g'2. g'4 |
+	c''4 c''4 b'4 a'4 |
+	g'4 c''4 g'4. a'8 |
+	e'8 d'8 c'4 e'4 g'4 |
+	} \alternative {
+	{
+	c''2. g'4 |
+	}
+	{
+	}
+	}
+	c''2. r4 |
+	\endBar
+}
+{% endif %}

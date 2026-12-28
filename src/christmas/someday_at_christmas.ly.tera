@@ -1,0 +1,198 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Someday At Christmas"
+style = "Christmas"
+composer = "Bryan Wells"
+poet = "Ron Miller"
+piece = "Christmas"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "614ca060-33b7-5a4f-9036-b1262f656130"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Bryan Wells, Ronald N. Miller - Someday at Christmas.mxl.
+	- source revision: http://wikifonia.org/node/7845/revisions/10804/view.
+	- taken from the archive for the christmas book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 11, 28, 36.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat end: the archive marks no backward repeat at the end of the first ending; it was assumed at source measure 7.
+	- check the repeat ending after source measure 8: the archive omits a second-ending bracket after the backward repeat.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 3 {
+	a1 |
+	e1/gis |
+	e1:m/g |
+	d2 d2:6 | \myEndLine
+	d1:m6 |
+	a1:maj7 |
+	} \alternative {
+	{
+	b2:m7 e2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	b2:m7 e2:7 | \myEndLineVoltaLast
+	}
+	{
+	}
+	}
+	b1:m7 |
+	a1 |
+	bes1 |
+	f1/a | \myEndLine
+	f1:m/aes |
+	ees1:9 |
+	ees1:m6 |
+	bes1:maj7 | \myEndLine
+	c2:m7 f2:7 |
+	bes2 c4:m7 f4:7 |
+	\repeat volta 2 {
+	bes1 |
+	f1/a | \myEndLine
+	f1:m/aes |
+	ees2 ees2:6 |
+	ees1:m6 |
+	bes1:maj7 | \myEndLine
+	c2:m7 f2:7 |
+	c2:m7 f2:7 |
+	}
+	bes1 |
+	b1 | \myEndLine
+	fis1/ais |
+	fis1:m/a |
+	e2 e2:6 |
+	e1:m6 | \myEndLine
+	b1:maj7 |
+	cis2:m7 fis2:7 |
+	b1 |
+	s8 c2.. | \myEndLine
+	g1/b |
+	g1:m/bes |
+	f2 f2:6 |
+	f1:m6 | \myEndLine
+	c1:maj7 |
+	d1:m7 |
+	g1:7 |
+	c1 | \myEndLine
+	g1/b |
+	g1:m/bes |
+	f2 f2:6 |
+	f1:m6 | \myEndLine
+	c1:maj7 |
+	d2:m7 g2:7 |
+	e2:7 a2:7 |
+	d1:m7 | \myEndLine
+	g1:7 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\repeat volta 3 {
+	a4 e'8 fis'8 e'4 e'4 |
+	gis4 e'8 fis'8 e'2 |
+	r8 g8 e'8 fis'8 e'4 e'4 |
+	e'4 d'8 cis'8 d'2 |
+	f4 d'8 e'8 d'4 d'4 |
+	d'4 cis'8 b8 cis'4 r8 fis8 |
+	} \alternative {
+	{
+	b4 fis4 b4 cis'16 b16 a8 |
+	}
+	{
+	b2 r2 |
+	}
+	{
+	}
+	}
+	b4. fis8 gis4 cis'16 b16 a8 |
+	a2 r2 |
+	\key bes \major r4 f'8 f'8 f'8 f'8 f'8 f'8 |
+	g'4. f'8 f'2 |
+	r4 f'8 f'8 f'8 g'8 g'8 f'8 |
+	f'4 es'8 es'8 ~ es'2 |
+	r4 es'8 es'8 es'8 ges'8 f'8 es'8 |
+	es'4 d'8 d'8 ~ d'4 r8 d'8 |
+	c'4 g8 g8 a4 c'4 |
+	bes2 r4 r4 |
+	\repeat volta 2 {
+	bes4 f'8 g'8 f'4 f'4 |
+	r8 a4 f'16 g'16 f'4 r4 |
+	r16 as16 g'8 g'8 f'8 f'8 f'8 f'4 |
+	r8 f'8 es'8 f'8 es'2 |
+	r8 es'8 es'8 ges'8 f'4 es'4 |
+	r8 bes'8 f'8 es'8 d'16 c'16 bes8 r8 d'8 |
+	c'4 g4 a4 d'16 c'16 bes8 |
+	c'2 r2 |
+	}
+	bes2 r2 |
+	\key b \major r4 b'8 gis'8 fis'8 gis'8 fis'8 gis'8 |
+	gis'4 fis'8 fis'8 ~ fis'2 |
+	r4 a'8 gis'8 gis'8 a'8 gis'8 fis'8 |
+	fis'4 gis'8 e'8 ~ e'4 r4 |
+	r8 e'4 e'8 e'8 g'8 fis'8 e'8 |
+	e'4 dis'8 dis'8 ~ dis'4. dis'8 |
+	cis'4 gis8 gis8 ais4 cis'16 b16 ais8 |
+	b2 r2 |
+	\key c \major r8 c''8 a'8 g'8 g'8 a'8 r4 |
+	a'4 a'8 b'8 g'2 |
+	r8 g'8 a'8 g'8 a'4 g'8 g'8 ~ |
+	g'4 g'8 a'8 f'4 r4 |
+	r8 f'8 f'8 g'8 g'8 f'4 f'8 |
+	f'4 e'8 e'8 ~ e'4. e'8 |
+	d'4 a4 b4 c'8 d'8 ~ |
+	d'2 r2 |
+	r4 g'8 g'8 g'8 g'8 g'8 g'8 |
+	a'4. g'8 g'2 |
+	r4 g'8 g'8 g'8 bes'8 a'8 g'8 |
+	g'4. f'8 f'2 |
+	r4 f'8 f'8 f'8 as'8 g'8 f'8 |
+	f'4 e'8 e'8 ~ e'4. e'8 |
+	d'4 a8 a8 b4 d'4 |
+	e'2 r4 e'4 |
+	f'2 g'2 |
+	c'2 g'2 |
+	c'1 |
+	\endBar
+}
+{% endif %}

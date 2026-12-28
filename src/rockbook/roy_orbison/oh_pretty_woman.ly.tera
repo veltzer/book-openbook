@@ -1,0 +1,230 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Oh, Pretty Woman"
+style = "Rock"
+composer = "Roy Orbison, Bill Dees"
+poet = "Roy Orbison, Bill Dees"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "88e8263a-51cb-594b-ac45-b103bd9f86a7"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Roy Orbison - Oh, Pretty Woman.mxl.
+	- source revision: http://wikifonia.org/node/1907/revisions/28580/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the written key and meter changes at source measures 3, 4, 5, 6, 15, 16, 61, 62, 63, 64.
+	- converted archived MusicXML forward elements to spacer rests.
+	- preserved irregular written bar length via Timing.measureLength at source measures 61, 63.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	e1:7 |
+	s2 |
+	s1 | \myEndLine
+	s2 |
+	e1:9 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	\repeat volta 2 {
+	a1 |
+	fis1:m |
+	a1 | \myEndLine
+	fis1:m |
+	d1 |
+	s2 |
+	e1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	e1:9 | \myEndLine
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	d1:m |
+	g1:7 |
+	c1 |
+	a1:m | \myEndLine
+	d1:m |
+	g1:7 |
+	c1 |
+	s1 | \myEndLine
+	d1:m |
+	g1:7 |
+	c1 |
+	a1:m | \myEndLine
+	d1:m |
+	g1:7 |
+	c1 |
+	a1:7 | \myEndLine
+	fis1:m |
+	d1:m |
+	e1 |
+	a1 | \myEndLine
+	fis1:m |
+	d1:m |
+	e1:9 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	e1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	e1:7 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	e1:9 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	a1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	R1 |
+	R1 |
+	\time 2/4 R2 |
+	\time 4/4 R1 |
+	\time 2/4 R2 |
+	\time 4/4 R1 |
+	R1 |
+	R1 |
+	r2. cis'8 cis'8 |
+	\repeat volta 2 {
+	\textMark \markup { \musicglyph "scripts.segno" } b8 a2 r8 cis'8 cis'8 |
+	b8 a4 cis'4 r8 b8 cis'8 |
+	b8 a2 r8 cis'8 cis'8 |
+	b8 a4 cis'4 r8 b8 cis'8 |
+	b8 a2. r8 |
+	\time 2/4 r8 fis'8 fis'8 fis'8 |
+	\time 4/4 fis'4 e'4 r8 d'8 b8 d'8 |
+	e'2 r8 fis'8 fis'8 fis'8 |
+	fis'4 e'4 d'4 b4 |
+	e'1 |
+	R1 ^ "To Coda" |
+	a'1 |
+	R1 |
+	} \alternative {
+	{
+	r2. cis'8 cis'8 |
+	}
+	{
+	R1 |
+	}
+	}
+	r4 f'8 f'8 f'4 e'8 r8 |
+	e'8 d'8 r8 d'8 ~ d'2 |
+	r4 e'8 e'8 e'4 d'8 r8 |
+	d'8 c'8 r8 c'8 ~ c'2 |
+	r4 d'8 d'8 d'4 c'8 r8 |
+	c'8 b4 a4. r8 b8 |
+	c'1 |
+	R1 |
+	r4 f'8 f'8 f'4 e'8 r8 |
+	e'8 d'4 e'2 r8 |
+	r4 e'8 e'8 e'4 d'8 r8 |
+	d'8 c'8 r8 c'2 r8 |
+	r4 d'8 d'8 d'4 c'8 r8 |
+	c'8 b4 a4. r8 b8 |
+	c'1 |
+	cis'2. b8 a8 |
+	gis8 r8 a4 ~ a2 |
+	r4 a4 b4. a8 |
+	gis1 |
+	r4 cis'4 b4 a4 |
+	gis8 r8 a4 ~ a2 |
+	r4 a4 b4. a8 |
+	gis1 |
+	b1 |
+	e'1 ~ |
+	e'2 r4 cis'8 cis'8 ^ "D.S. al Coda" |
+	\textMark \markup { \musicglyph "scripts.coda" } r2 r8 e'8 e'8 e'8 |
+	e'8 d'8 d'4 b4 r8 b8 |
+	e2 r2 |
+	r2. a8 gis8 |
+	a8 gis4 a4 r8 gis8 b8 ~ |
+	b4. r4 e'8 e'8 e'8 |
+	e'4 d'4 b4. gis8 |
+	e2 r8 d'8 b8 d'8 |
+	e'1 |
+	R1 |
+	\time 2/4 \set Timing.measureLength = #(ly:make-moment 1/1) r2 s2 |
+	\time 4/4 R1 |
+	\time 2/4 \set Timing.measureLength = #(ly:make-moment 1/1) r4 e'8 e'8 s2 |
+	\time 4/4 e'4 d'4 b4. d'8 |
+	e'1 ~ |
+	e'2 r2 |
+	e'2. r8 e'8 |
+	e'4 d'4 b4 r8 gis8 |
+	e1 ~ |
+	e2 r2 |
+	e'1 |
+	d'2. cis'8 cis'8 |
+	b8 a8 r2. |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,188 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Real Live Girl"
+style = "Jazz"
+composer = "Cy Coleman"
+poet = "Carolyn Leigh"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "0938844b-4234-5faf-9645-35a92dcb6d3e"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Cy Coleman, Carolyn Leigh - Real Live Girl.mxl.
+	- source revision: http://wikifonia.org/node/8632/revisions/11924/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 38, 42, 43; the archive places successive symbols at the same offset.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+	- check the repeat end: the archive marks no backward repeat at the end of the first ending; it was assumed at source measure 40.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g2. |
+	g2.:maj7 |
+	g2.:6 |
+	g2.:maj7 | \myEndLine
+	a2.:m |
+	s2. |
+	a2.:m7 |
+	d2.:9 | \myEndLine
+	a2.:m7 |
+	d2.:9 |
+	a2.:m7 |
+	d2.:9 | \myEndLine
+	g2.:6 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	g2.:13 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	f2.:aug |
+	s2. | \myEndLine
+	g2. |
+	bes2.:dim |
+	a2.:m7 |
+	d4 a4:m7 d4:7 | \myEndLine
+	s2. |
+	b2.:7 |
+	s2. |
+	e2.:7 | \myEndLine
+	e2.:m7 |
+	a2.:9 |
+	a2.:m7 |
+	d2.:7 |
+	} \alternative {
+	{
+	g2. | \myEndLine
+	c4. g4. |
+	s2 c4 |
+	g2. | \myEndLineVoltaNotLast
+	}
+	{
+	g2. |
+	c4.:6 g4. |
+	c4.:6 g4. |
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	c2. |
+	cis2.:dim |
+	g2. |
+	e2.:m7 | \myEndLine
+	a2.:13 |
+	s2. |
+	a2.:m7 |
+	d2.:7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \major
+
+	\repeat volta 2 {
+	g'4 fis'4 g'4 |
+	fis'4 e'4 d'4 |
+	g'4 fis'4 g'4 |
+	fis'4 e'4 d'4 |
+	e'2. |
+	e'2. |
+	e'2. ~ |
+	e'2 r4 |
+	g'4 fis'4 g'4 |
+	fis'4 e'4 d'4 |
+	g'4 fis'4 g'4 |
+	fis'4 e'4 d'4 |
+	e'2. |
+	e'2. |
+	e'2. ~ |
+	e'2 r4 |
+	b'4 a'4 b'4 |
+	a'4 g'4 a'4 |
+	b'4 a'4 b'4 |
+	a'2. |
+	b'4 a'4 b'4 |
+	a'4 g'4 a'4 |
+	b'4 a'4 b'4 |
+	a'2. |
+	g'4 fis'4 g'4 |
+	fis'4 e'4 fis'4 |
+	e'4 d'4 e'4 |
+	fis'4 g'4 a'4 |
+	b'2. ~ |
+	b'4 dis'4 e'4 |
+	c''2. ~ |
+	c''4 dis'4 e'4 |
+	a'2. ~ |
+	a'2. |
+	b'2. ~ |
+	b'2. |
+	} \alternative {
+	{
+	g'2. ~ |
+	g'2. ~ |
+	g'4 r4 r4 |
+	r4 a'4 g'4 |
+	}
+	{
+	g'2. ~ |
+	g'2. ~ |
+	g'2. ~ |
+	g'4 r4 r4 ^ "Fine" |
+	}
+	}
+	fis'8 g'8 g'2 |
+	r4 a'4 g'4 |
+	fis'8 g'8 g'2 |
+	r4 b'4 a'4 |
+	gis'4 a'4 b'4 |
+	gis'4 a'4 b'4 |
+	c''2. |
+	d'2. ^ "D.C. al Fine" |
+	\endBar
+}
+{% endif %}

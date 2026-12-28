@@ -1,0 +1,130 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Don't Know Why"
+style = "Jazz"
+composer = "Jesse Harris"
+poet = "Jesse Harris"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "9ca9432f-6e5e-5e7b-947f-0f23aea9990d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jesse Harris - Don't Know Why.mxl.
+	- source revision: http://wikifonia.org/node/8809/revisions/26918/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	bes2 bes2:7 |
+	ees2 d2 |
+	g2:m7 c2:7 |
+	f1:7 | \myEndLine
+	\repeat volta 2 {
+	bes2 bes2:7 |
+	ees2 d2:7.5+ |
+	g2:m7 c2:7 |
+	f2:7sus4 bes2 | \myEndLine
+	bes2 bes2:7 |
+	ees2 d2:7.5+ |
+	} \alternative {
+	{
+	g2:m7 c2:7 |
+	f2:7sus4 bes2 | \myEndLine
+	g2:m7 c2:7 |
+	f1:7sus4 | \myEndLineVoltaNotLast
+	}
+	{
+	g2:m7 c2:7 | \myEndLineVoltaLast
+	}
+	}
+	f2:7sus4 bes2 |
+	g1:m7 |
+	c1:7 |
+	f1:7 | \myEndLine
+	s1 |
+	g1:m7 |
+	c1:7 |
+	f4.:7 bes2/ees bes8/d | \myEndLine
+	s4. f1*5/8/c |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	a'4 bes'8 as'8 ~ as'8 bes'8 f'8 d'8 |
+	r4 g'8 fis'8 ~ fis'8 d'8 fis'8 f'8 ~ |
+	f'8 d'8 f'8 e'8 ~ e'8 <d' g'>8 e'8 f'8 ~ |
+	f'4 r4 r8 bes8 ~ bes4 |
+	\repeat volta 2 {
+	\textMark \markup { \musicglyph "scripts.segno" } r8 a'8 f'8 f'8 ~ f'8 d'4 d'16 c'16 ~ |
+	c'16 bes16 bes4. r2 |
+	r16 g16 bes8 d'8 c'8 ~ c'8 bes8 bes8 bes8 |
+	c'8 d'4. r2 |
+	r16 bes16 a'8 f'8 f'8 ~ f'8 d'8 ~ d'8 d'16 d'16 ~ |
+	d'8 bes16 bes16 ~ bes4 r2 |
+	} \alternative {
+	{
+	r16 g16 bes8 d'8 c'8 ~ c'8 bes8 bes8 bes8 |
+	c'8 d'4. r8 bes8 ~ bes4 |
+	r8 bes8 d'8 c'8 r4 bes8 bes16 c'16 |
+	d'2 r2 |
+	}
+	{
+	bes8 d'4 c'8 bes8 bes8 r4 |
+	}
+	}
+	bes8 c'8 bes8 bes8 ~ bes4 r4 |
+	r4 r8. g16 bes'4 bes'4 |
+	a'4. a'8 ~ a'8 g'8 f'8 f'8 ~ |
+	f'4 r4 r2 |
+	R1 |
+	r4 r8. g16 bes'4 bes'4 |
+	a'4. a'8 ~ a'8 g'8 f'8 f'8 ~ |
+	f'4. es'8 ~ es'4 r8 d'8 ~ |
+	\textMark \markup { \musicglyph "scripts.segno" } d'4. c'8 ~ c'4 r4 |
+	\endBar
+}
+{% endif %}

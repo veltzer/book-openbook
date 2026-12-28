@@ -1,0 +1,158 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Remembering"
+style = "Jazz"
+composer = "Avishai Cohen"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "2bc477de-a61b-5322-b6e9-f87fa64bf1ab"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Avishai Cohen - Remembering.mxl.
+	- source revision: http://wikifonia.org/node/2455/revisions/20566/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 2, 11, 12, 14, 15, 19, 20, 28, 29, 38, 39, 41, 42.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1*9/8 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1*9/8 |
+	s1 | \myEndLine
+	s1 |
+	s1*17/16 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1*9/8 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1*9/8 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1*9/8 |
+	s1 |
+	s1 | \myEndLine
+	s1*17/16 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 120
+	\time 9/8
+	\key c \major
+
+	c'''16 e'''16 e'8 a'16 e'''8 c''8 e'''16 e'8 g'16 e'''8 b'8 e'''16 |
+	\time 4/4 d'8 f'16 d'''8 a'8 d'''16 g'8 b'16 d'''8 d''16 c'''16 e'''16 |
+	a'8 c''16 a''8 e''8 a''16 g'8 b'16 a''8 e''8 a''16 |
+	fis'8 a'16 a''8 c''16 b''16 e''16 e'8 b'16 e''8 d''16 e''16 e'''16 |
+	a'8 c''16 e'''8 e''8 e'''16 f'8 a'16 f'''8 c''16 g'''16 g'''16 |
+	d'8 f'16 d'''8 a''16 e'''16 d'''16 c'8 e'16 c'''8 g''16 c'''16 a'''16 |
+	f'8 a'16 a'''8 c'''8 a'''16 e'8 a''16 b'''8 c'''16 c''''16 c''''16 |
+	d'8 f''16 f'''8 a''16 g'''16 f'''16 c'8 e''16 e'''8 g''16 c'''16 a''16 ~ |
+	<f~ c'~ f'~ a'~ c'' a''~>1 |
+	<f c' f' a' a''>1 |
+	\time 9/8 c'''16 e'''16 e'8 a'16 e'''8 c''8 e'''16 e'8 g'16 e'''8 b'8 e'''16 |
+	\time 4/4 d'8 f'16 d'''8 a'8 d'''16 g'8 b'16 d'''8 d''16 c'''16 e'''16 |
+	a'8 c''16 a''8 e''8 a''16 a'8 d''16 a''8 f''8 a''16 |
+	\time 17/16 a'8 e''16 a''8 g''4 a'8 d''8. f''16 c'''16 e'''16 |
+	\time 4/4 a'8 c''16 a''8 e''8 a''16 g'8 b'16 a''8 e''8 a''16 |
+	fis'8 c''16 a''8 d''16 b''16 e''16 e'8 gis'16 e''8 b'16 c'''16 a''16 ~ |
+	<d'~ e'~ f'~ a'~ a''~>1 |
+	<d' e' f' a' a''>1 |
+	\time 9/8 c'''16 a''16 a'8 c''16 a''8 e''8 a''16 fis'8 dis''16 a''8 c''8 a''16 |
+	\time 4/4 f'8 b'16 a''8 d''8 a''16 e'8 d''16 a''8 b'16 c'''16 a''16 |
+	a'8 c''16 a''8 e''8 a''16 fis'8 dis''16 a''8 c''8 a''16 |
+	f'8 b'16 a''8 d''8 a''16 e'8 d''16 a''8 b'16 e''16 a''16 |
+	a'8 c''16 a''8 e''8 b''16 fis'8 dis''16 b''8 c''8 b''16 |
+	f'8 b'16 b''8 d''8 b''16 e'8 d''16 b''8 b'16 c'''16 a''16 |
+	a'8 c''16 a''8 e''8 b''16 fis'8 dis''16 b''8 c''8 b''16 |
+	f'8 b'16 b''8 d''8 b''16 e'8 b'16 b''8 b'8. ~ |
+	b'1 |
+	\time 9/8 e''16 e'''16 e'8 a'16 e'''8 c''8 e'''16 e'8 g'16 e'''8 b'8 e'''16 |
+	\time 4/4 d'8 f'16 d'''8 a'8 d'''16 g'8 b'16 d'''8 d''16 c'''16 e'''16 |
+	a'8 c''16 a''8 e''8 a''16 g'8 b'16 a''8 e''8 a''16 |
+	fis'8 c''16 a''8 d''16 b''16 e''16 e'8 gis'16 e''8 b'16 e''16 e'''16 |
+	a'8 c''16 e'''8 e''8 e'''16 f'8 a'16 f'''8 c''16 g'''16 g'''16 |
+	d'8 f'16 d'''8 a''16 e'''16 d'''16 c'8 e'16 c'''8 g''16 c'''16 a'''16 |
+	f'8 a'16 a'''8 c'''8 a'''16 e'8 a''16 b'''8 c'''16 c''''16 c''''16 |
+	d'8 f''16 f'''8 a''16 g'''16 f'''16 c'8 e''16 e'''8 g''16 c'''16 a''16 ~ |
+	<f~ c'~ f'~ a'~ c'' a''~>1 |
+	<f c' f' a' a''>1 |
+	\time 9/8 c'''16 e'''16 e'8 a'16 e'''8 c''8 e'''16 e'8 g'16 e'''8 b'8 e'''16 |
+	\time 4/4 d'8 f'16 d'''8 a'8 d'''16 g'8 b'16 d'''8 d''16 c'''16 e'''16 |
+	a'8 c''16 a''8 e''8 a''16 a'8 d''16 a''8 f''8 a''16 |
+	\time 17/16 a'8 e''16 a''8 g''4 a'8 d''8. f''16 c'''16 e'''16 |
+	\time 4/4 a'8 c''16 a''8 e''8 a''16 g'8 b'16 a''8 e''8 a''16 |
+	fis'8 c''16 a''8 d''16 b''16 e''16 e'8 gis'16 e''8 b'16 c'''16 a''16 ~ |
+	<d'~ e'~ f'~ a'~ a''~>1 |
+	<d' e' f' a' a''>1 |
+	\endBar
+}
+{% endif %}

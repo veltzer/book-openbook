@@ -1,0 +1,106 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Come, Thou Fount Of Every Blessing"
+style = "Gospel"
+composer = "John Wyeth"
+poet = "Robert Robinson"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "bb5601a1-b187-5369-ae5b-5ee86cf21059"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Wyeth, Robert Robinson - Come, Thou Fount of Every Blessing.mxl.
+	- source revision: http://wikifonia.org/node/19432/revisions/25659/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 5, 6, 10, 11, 15, 16.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 d8 a8:7 |
+	d2. |
+	a2 d4 |
+	g4 d4 a4:7 | \myEndLine
+	d2 |
+	a4:7 |
+	d2. |
+	a2 d4 | \myEndLine
+	g4 d4 a4:7 |
+	d2 |
+	a4:7 |
+	d2 g4 | \myEndLine
+	d2 a4:7 |
+	d2 g4 |
+	d2 |
+	a4:7 | \myEndLine
+	d2. |
+	a2 d4 |
+	g4 d4 a4:7 |
+	d2
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key d \major
+
+	\partial 4 fis'8 e'8 |
+	d'4 d'4 fis'8 a'8 |
+	e'4 e'4 fis'8 a'8 |
+	b'4 a'4 fis'8 e'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d'2 |
+	\set Timing.measureLength = #(ly:make-moment 1/4) fis'8 e'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d'4 d'4 fis'8 a'8 |
+	e'4 e'4 fis'8 a'8 |
+	b'4 a'4 fis'8 e'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d'2 |
+	\set Timing.measureLength = #(ly:make-moment 1/4) a'8 b'16 cis''16 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''4 cis''4 b'8 a'8 |
+	b'8 a'8 fis'4 a'8 b'16 cis''16 |
+	d''4 cis''4 b'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d''2 |
+	\set Timing.measureLength = #(ly:make-moment 1/4) fis'8 e'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d'4 d'4 fis'8 a'8 |
+	e'4 e'4 fis'8 a'8 |
+	b'4 a'4 fis'8 e'8 |
+	d'2
+	\endBar
+}
+{% endif %}

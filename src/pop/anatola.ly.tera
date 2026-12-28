@@ -1,0 +1,174 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Anatola"
+style = "Pop"
+composer = "Fred Roosendaal"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f8875abb-6d17-5eec-b17c-2ff9480d4d90"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Fred Roosendaal, . - Anatola.mxl.
+	- source revision: http://wikifonia.org/node/17642/revisions/23405/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat end: the archive marks no closing backward repeat; it was assumed at source measure 52.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c2. |
+	g2. |
+	d2.:7 |
+	g2. | \myEndLine
+	\repeat volta 2 {
+	g2.:m |
+	g2.:m |
+	g2.:m |
+	d2.:7 | \myEndLine
+	d2.:7 |
+	d2.:7 |
+	d2.:7 |
+	g2.:m | \myEndLine
+	g2.:m |
+	g2.:m |
+	g2.:7 |
+	c2.:m | \myEndLine
+	c2.:m |
+	g2.:m |
+	d2.:7 |
+	g2. | \myEndLine
+	s8. g1*9/16 |
+	g2. |
+	g2. |
+	d2.:7 | \myEndLine
+	d2.:7 |
+	d2.:7 |
+	d2.:7 |
+	g2. | \myEndLine
+	g2. |
+	g2. |
+	d2.:7 |
+	d2.:7 | \myEndLine
+	d2.:7 |
+	d2.:7 |
+	g2. |
+	g2. | \myEndLine
+	g2. |
+	g2. |
+	g2. |
+	d2.:7 | \myEndLine
+	d2.:7 |
+	d2.:7 |
+	d2.:7 |
+	g2. | \myEndLine
+	g2. |
+	g2. |
+	d2.:7 |
+	d2.:7 | \myEndLine
+	c2. |
+	g2. |
+	d2.:7 |
+	g2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \major
+
+	<e'' g''>8. <e'' g''>16 <c'' e''>2 |
+	<b' g''>8. <b' g''>16 <b' d''>2 |
+	fis''8. d''16 e''8. fis''16 e''8. d''16 |
+	<b' g''>4 <b' g''>4 r4 |
+	\repeat volta 2 {
+	g'8. a'16 bes'8. g'16 a'8. bes'16 |
+	a'4 g'2 |
+	g'8. a'16 bes'8. g'16 a'8. bes'16 |
+	<fis' a'>2. |
+	fis'8. g'16 a'8. fis'16 g'8. a'16 |
+	g'4 fis'2 |
+	fis'8. g'16 a'8. fis'16 g'8. a'16 |
+	<bes d' g'>2. |
+	g'8. a'16 bes'8. g'16 a'8. bes'16 |
+	a'4 g'2 |
+	g'8. a'16 b'8. g'16 a'8. bes'16 |
+	<es' c''>2. |
+	c''8. d''16 es''8. c''16 d''8. es''16 |
+	<bes' d'' g''>4 <bes' d''>2 |
+	c''8. d''16 c''8. bes'16 a'8. b'16 |
+	<b d' g'>2. |
+	<b' d''>8. <b' d''>16 <g' b'>2 |
+	<b' d''>8. <b' d''>16 <g' b'>2 |
+	<b' d''>8. <g' b'>16 <a' c''>8. <b' d''>16 <a' c''>8. <g' b'>16 |
+	<a' c''>4 <fis' a'>2 |
+	<c'' e''>8. <c'' e''>16 <a' c''>2 |
+	<c'' e''>8. <c'' e''>16 <a' c''>2 |
+	<c'' e''>8. <a' c''>16 <b' d''>8. <c'' e''>16 <b' d''>8. <a' c''>16 |
+	<b' d''>4 <g' b'>2 |
+	<b' g''>4 <b' fis''>4 <b' e''>4 |
+	<b' d''>4 <a' c''>4 <g' b'>4 |
+	<fis' d''>2 <a' c''>4 |
+	<fis' a'>2. |
+	<c'' e''>4 <b' d''>4 <a' c''>4 |
+	<a' c''>2. |
+	<c'' e''>4 <b' d''>4 <a' c''>4 |
+	<g' b'>2. |
+	<b' d''>8. <b' d''>16 <g' b'>2 |
+	<b' d''>8. <b' d''>16 <g' b'>2 |
+	<b' d''>8. <g' b'>16 <a' c''>8. <b' d''>16 <a' c''>8. <g' b'>16 |
+	<a' c''>4 <fis' a'>2 |
+	<c'' e''>8. <c'' e''>16 <a' c''>2 |
+	<c'' e''>8. <c'' e''>16 <a' c''>2 |
+	<c'' e''>8. <a' c''>16 <b' d''>8. <c'' e''>16 <b' d''>8. <a' c''>16 |
+	<b' d''>4 <g' b'>2 |
+	<b' g''>4 <b' fis''>4 <b' e''>4 |
+	<b' d''>4 <a' c''>4 <g' b'>4 |
+	<fis' d''>2 <a' c''>4 |
+	<c'' e''>2. |
+	<e'' g''>8. <e'' g''>16 <c'' e''>2 |
+	<b' g''>8. <b' g''>16 <b' d''>2 |
+	fis''8. d''16 e''8. fis''16 e''8. d''16 |
+	<b' g''>4 <b' g''>4 r4 |
+	}
+	\endBar
+}
+{% endif %}

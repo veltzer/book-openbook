@@ -1,0 +1,171 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Today"
+style = "Folk"
+composer = "Randy Sparks"
+poet = "Randy Sparks"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "72b7d1cc-5ebe-5e20-a8ff-b9e9b462387a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Randy Sparks - Today.mxl.
+	- source revision: http://wikifonia.org/node/21138/revisions/27915/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept multi-pass repeat endings using LilyPond volta syntax.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 27.
+	- check the repeat end: the archive marks no backward repeat at the end of the first ending; it was assumed at source measure 22.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 3 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	} \alternative {
+	\volta 1,2 {
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. | \myEndLineVoltaNotLast
+	}
+	\volta 3 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key f \major
+
+	\repeat volta 3 {
+	r2 r8 c'8 |
+	f'2 g'8 a'8 |
+	f'4 g'4 a'4 |
+	bes'2 g'8 f'8 |
+	e'2 c'4 |
+	f'4 g'4 a'8 ~ a'8 |
+	f'4 g'4 a'4 |
+	bes'4 g'4 f'4 |
+	e'2 r8 <a' a'>8 |
+	c''4 c''4. c''8 |
+	c''8 ~ c''8 e''4 e''4 |
+	d''2 d''8 d''8 |
+	d''2. |
+	a'4 bes'4 c''4 |
+	f'2 g'8 a'8 |
+	g'2 a'8 bes'8 |
+	e'2. ~ |
+	e'2 r8 e'8 |
+	} \alternative {
+	\volta 1,2 {
+	f'2. ~ |
+	f'2. |
+	R2. |
+	R2. |
+	}
+	\volta 3 {
+	f'2. ~ |
+	f'2. ~ |
+	f'2. ~ |
+	f'2 \fermata r4 |
+	}
+	}
+	\repeat volta 2 {
+	c''2 a'8 g'8 |
+	f'4 g'4 a'4 |
+	bes'2 g'8 f'8 |
+	e'4 f'4. g'8 |
+	a'2 f'8 e'8 |
+	d'2 e'8 f'8 |
+	g'2 e'8 d'8 |
+	c'2 c'4 |
+	c''2 a'8 g'8 |
+	f'4 g'4 a'4 |
+	bes'4 g'4 f'4 |
+	e'4 f'4 r8 c'8 |
+	d'2 e'8 f'8 |
+	e'4 f'4 g'4 |
+	f'2. |
+	}
+	\endBar
+}
+{% endif %}

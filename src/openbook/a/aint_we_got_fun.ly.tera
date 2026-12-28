@@ -1,0 +1,119 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Ain't We Got Fun?"
+style = "Jazz"
+composer = "Richard A. Whiting"
+poet = "Gus Kahn, Raymond B. Egan"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "9986de74-0a39-5b80-acbf-44c4085a63d0"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Richard A. Whiting, Gus Kahn, Raymond B. Egan - Ain't We Got Fun?.mxl.
+	- source revision: http://wikifonia.org/node/16587/revisions/24398/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 10, 14, 16, 17, 18, 19; the archive places successive symbols at the same offset.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the repeat end: the archive marks no closing backward repeat; it was assumed at source measure 23.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	ees1 |
+	s1 |
+	bes1:7 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	ees1 |
+	ees1:7 | \myEndLine
+	aes1 |
+	s2 b4:7 b4:7 |
+	ees1 |
+	c1:m7 | \myEndLine
+	g1:m |
+	d2:7 d4:dim d4:dim |
+	d1:7 |
+	g4:m g8:dim g8:dim f8:m f8:m bes8:aug bes8:aug | \myEndLine
+	g2 c4:m c4:m |
+	f2:m d4:7 d4:7 |
+	ees2 aes4:m6 aes4:m6 |
+	ees1 | \myEndLine
+	f1:9 |
+	bes1:7 |
+	ees1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key es \major
+
+	\repeat volta 2 {
+	bes4 g'4 fis'4 g'4 |
+	bes4 g'4 fis'4 g'4 |
+	r4 as'4 as'4 g'4 |
+	as'1 |
+	bes4 as'4 g'4 as'4 |
+	bes4 as'4 g'4 as'4 |
+	r4 bes'4 bes'4 a'4 |
+	bes'1 |
+	r4 c''4 b'4 c''4 ^ "To Coda" |
+	es''4 r4 es'2 ~ |
+	es'4 es'4 es'8 f'8 g'4 |
+	bes'1 |
+	r4 bes'4 a'4 g'4 |
+	d''4 r4 d'2 ~ |
+	d'4 c''4 c''8 b'8 a'4 |
+	g'4 r4 r4 r4 ^ "D.C. al Coda" |
+	d''2 ^ "CODA" es''4. e''8 |
+	f''4 es''4 d''4 c''8 c''8 |
+	bes'4 es''4 es'4 f'4 |
+	r4 g'8 g'8 fis'4 g'4 |
+	r4 g'8 g'8 fis'4 g'4 |
+	r4 bes'4 f'4 g'4 |
+	es'2. r4 |
+	}
+	\endBar
+}
+{% endif %}

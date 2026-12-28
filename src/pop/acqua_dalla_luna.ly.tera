@@ -1,0 +1,179 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Acqua Dalla Luna"
+style = "Pop"
+composer = "Renato Falerni"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b3bb4d20-b54d-5889-b1d5-528a5035755c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Renato Falerni - ACQUA DALLA LUNA.mxl.
+	- source revision: http://wikifonia.org/node/15077/revisions/20105/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 15, 37.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measure 56: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d1 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	d1 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	g1 |
+	s1 |
+	d1 |
+	s1 | \myEndLine
+	a1 |
+	s1 |
+	f1 |
+	s1 | \myEndLine
+	c1 |
+	s1 |
+	d1:m |
+	s1 | \myEndLine
+	bes1:maj7 |
+	s1 |
+	aes1 |
+	s1 | \myEndLine
+	ees1 |
+	s1 |
+	a1:maj7 |
+	s1 | \myEndLine
+	b1:maj7 |
+	s1 |
+	f1:maj7 |
+	d1:m | \myEndLine
+	bes1:maj7.11+ |
+	e1:m7.11 |
+	a1:m7 |
+	ees1:7.9+ | \myEndLine
+	d1 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	d1 |
+	s1 |
+	c1 |
+	s1 | \myEndLine
+	g1 |
+	s1 |
+	d1 |
+	s1 | \myEndLine
+	a1 |
+	s1 |
+	d1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 136
+	\time 2/2
+	\key d \major
+
+	b'2. a'4 |
+	e'4 fis'4 b'4 a'4 |
+	e'1 ~ |
+	e'1 |
+	b'2. a'4 |
+	e'4 fis'4 b'4 a'4 |
+	e''1 ~ |
+	e''2 fis''4 g''4 |
+	d''2. cis''4 |
+	a'4 b'4 e''4 d''4 |
+	a'2. fis'4 |
+	e'4 fis'4 b'4 a'4 |
+	e'1 |
+	cis''2 d''4 e''4 |
+	\key f \major g''2. f''4 |
+	c''4 d''4 g''4 c'''4 |
+	c''1 ~ |
+	c''2 d''4 e''4 |
+	<f' f''>2. <e' e''>4 |
+	<a a'>4 <bes bes'>4 <f' f''>4 <e' e''>4 |
+	<a'~ d''~ f''~ a''~>1 |
+	<a' d'' f'' a''>2 <bes' bes''>4 <c'' c'''>4 |
+	<c'' es'' as'' c'''>2. <bes' bes''>4 |
+	<g' g''>4 <as' as''>4 <f'' f'''>4 <es'' es'''>4 |
+	<bes' es'' g'' bes''>1 |
+	<g' bes' es'' g''>2 <es' bes' es''>2 |
+	<b' cis'' e'' gis''>2. fis''4 |
+	dis''4 e''4 b''4 ais''4 |
+	<ais' dis'' fis''>2. eis''4 |
+	cis''4 dis''4 gis''4 fis''4 |
+	<a' c'' e''>2. d''4 |
+	<e' f' a'>2 a''2 |
+	<f' a' c'' e''>2. d''4 |
+	<b d' fis' a'>2 a''2 |
+	<g' c'' e''>2. d''4 |
+	<des' fis' a'>2 \fermata b'''2 |
+	\key d \major b'2. a'4 |
+	e'4 fis'4 b'4 a'4 |
+	e'1 ~ |
+	e'1 |
+	b'2. a'4 |
+	e'4 fis'4 b'4 a'4 |
+	e''1 ~ |
+	e''2 fis''4 g''4 |
+	d''2. cis''4 |
+	a'4 b'4 e''4 d''4 |
+	a'2. fis'4 |
+	e'4 fis'4 b'4 a'4 |
+	e'1 |
+	<a'' a'''>1 |
+	b'''2. a'''4 |
+	e'''4 fis'''4 b'''4 a'''4 |
+	e'''4 fis'''4 b'''4 a'''4 |
+	e'''4 fis'''4 b'''4 a'''4 |
+	<d''''~ e''''~ fis''''~ g''''~ a''''~>1 |
+	<d'' d'''' e'''' fis'''' g'''' a''''>1 \fermata |
+	\endBar
+}
+{% endif %}

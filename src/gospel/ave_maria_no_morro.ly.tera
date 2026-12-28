@@ -1,0 +1,169 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Ave Maria No Morro"
+style = "Gospel"
+composer = "Herivelto Martins"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "96f56a25-2fcc-55a6-a97e-5403b2c6ed57"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/H. Martins - Ave Maria no morro.mxl.
+	- source revision: http://wikifonia.org/node/13548/revisions/18184/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 2, 3, 4, 5, 11, 14, 20, 23, 25, 26, 27; the archive places successive symbols at the same offset.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1 |
+	s4 c4.:7 c4.:7 |
+	s8 f4.. f4.. |
+	s8 f4..:m f4..:m | \myEndLine
+	s2.. c16 c16 |
+	g1:7 |
+	s4 c2. |
+	s1 | \myEndLine
+	c1:7 |
+	s1 |
+	s8 f4.. f4.. |
+	f1:m | \myEndLine
+	c1 |
+	s4 g4.:7 g4.:7 |
+	c1 |
+	s1 | \myEndLine
+	s1 |
+	c1:7 |
+	f1 |
+	f4:m c8. c8. c8. c8. | \myEndLine
+	s1 |
+	s1 |
+	g4:7 c4 c4:7 c4:7 |
+	f1:m | \myEndLine
+	s4 c4. c4. |
+	s4 g4.:7 g4.:7 |
+	s4 c8 c8 c2:7 |
+	f1:m | \myEndLine
+	c1 |
+	g1:7 |
+	c1 |
+	s1 | \myEndLine
+	cis1:dim |
+	d1:m |
+	g1:7 |
+	s1 | \myEndLine
+	f1 |
+	e1:7 |
+	s1 |
+	f1 | \myEndLine
+	s1 |
+	c1 |
+	s1 |
+	g1:7 | \myEndLine
+	f1 |
+	c1 |
+	s1 |
+	}
+	s1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	g'4 g'2 r8 g'8 |
+	c''4 c''4. c''8 c''8 c''8 |
+	c''8 a'4. r8 c''8 c''8 c''8 |
+	c''8 as'4. r8 c''8 d''8 c''8 |
+	g'4 g'4. g'8 g'8 g'8 |
+	g'4 g'4. g'8 a'8 b'8 |
+	g'1 ~ |
+	g'2 r8 d''8 c''8 b'8 |
+	bes'4 bes'4. d''8 c''8 b'8 |
+	bes'4 bes'4. d''8 c''8 b'8 |
+	c''8 a'4. r8 c''8 c''8 c''8 |
+	c''8 as'4. r8 c''8 d''8 c''8 |
+	g'4 g'4. g'8 g'8 g'8 |
+	g'4 g'4. a'8 g'8 fis'8 |
+	g'1 ~ |
+	g'2 r8 g''8 f''8 e''8 |
+	g''8 e''4. r8 g''8 f''8 e''8 |
+	g''8 e''4. r8 g''8 f''8 e''8 |
+	f''2 r8 f''8 f''8 f''8 |
+	f''4 f''4 ~ f''8 f''8 e''8 d''8 |
+	e''4 e''4. e''8 d''8 c''8 |
+	d''4 d''4. d''8 c''8 b'8 |
+	c''2 r8 c''8 d''8 c''8 |
+	as'4 as'4. c''8 d''8 c''8 |
+	g'4 g'4. g'8 g'8 g'8 |
+	g'4 g'4. g'8 g'8 g'8 |
+	g'4 ~ g'4. c''8 d''8 c''8 |
+	as'4 as'4. c''8 d''8 c''8 |
+	g'4 g'4. g'8 g'8 g'8 |
+	g'4 g'4. g'8 g'8 g'8 |
+	g'1 |
+	e''1 ~ |
+	e''2. dis''8 e''8 |
+	g''2. f''4 |
+	b'1 |
+	c'''1 ~ |
+	c'''2. d'''8 c'''8 |
+	b''1 |
+	b''1 |
+	a''4 a''8 a''8 a''4 a''8 a''8 |
+	a''4 a''2. |
+	g''4 g''8 g''8 g''4 g''8 g''8 |
+	g''4 g''2. |
+	<f' f' f' f' f' f' f' f' g' g' g' g' g' g' g' g'>1 |
+	<f' f' f' f' f' f' f' f' a' a' a' a' a' a' a' a'>2. <f' f' f' f' f' f' f' f' f' f' f' f' f' f' f' f' f' f' f' f' f' f' f' f' f' f' f' a' a' a' a' a' a' a' a' a' a' a' a' a' a' a' a' a' a' a' a' a' a' a' a' a' a' a' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c''>4 |
+	<g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g''>1 |
+	<g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' g' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' c'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' e'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g'' g''>1 |
+	}
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}

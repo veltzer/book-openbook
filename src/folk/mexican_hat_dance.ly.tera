@@ -1,0 +1,146 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Mexican Hat Dance"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "352000de-ba07-50d2-84a9-04e45a64764a"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Unknown - MEXICAN HAT DANCE.mxl.
+	- source revision: http://wikifonia.org/node/8748/revisions/12080/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept archived grace notes as LilyPond grace notes.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	f2. |
+	c2.:7 |
+	s2. | \myEndLine
+	f2. |
+	g2.:m7 |
+	c2.:7 |
+	f2. | \myEndLine
+	s2. |
+	f2. |
+	s2. |
+	s2. | \myEndLine
+	c2.:7 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	f2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	c2.:7 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	f2. |
+	g2.:7 |
+	c2. |
+	g2.:7 | \myEndLine
+	c2. |
+	g2.:7 |
+	c2. |
+	g2.:7 | \myEndLine
+	c2. |
+	c2.:7 |
+	s2. |
+	s2. | \myEndLine
+	f2. |
+	\grace { s16 s16 s16 } s2. |
+	\grace { s16 s16 s16 } s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4. = 120
+	\time 6/8
+	\key f \major
+
+	\partial 4 f''8 e''8 |
+	f''8 d''8 cis''8 d''8 bes'8 a'8 |
+	bes'4. ~ bes'8 e''8 dis''8 |
+	e''8 c''8 b'8 c''8 a'8 gis'8 |
+	a'4. ~ a'8 d''8 cis''8 |
+	d''8 bes'8 a'8 bes'8 g'8 fis'8 |
+	g'8 e'8 dis'8 e'8 f'8 g'8 |
+	f'2. ~ |
+	f'4. ~ f'8 c''8 b'8 |
+	\textMark \markup { \musicglyph "scripts.segno" } c''8 a'8 gis'8 a'8 f'8 e'8 |
+	f'8 c'8 r8 r8 <f' a'>8 <g' bes'>8 |
+	<a' c''>8 <bes' d''>8 <c'' e''>8 <d'' f''>8 <e'' g''>8 <f'' a''>8 |
+	<g'' bes''>8 <e'' g''>8 r8 r8 bes'8 a'8 |
+	bes'8 g'8 fis'8 g'8 e'8 dis'8 |
+	e'8 c'8 r8 r8 <e' c''>8 <e' c''>8 |
+	<e' c''>8 <f' d''>8 <e' c''>8 <d' bes'>8 <c' a'>8 <bes g'>8 |
+	<c'~ a'~>4. <c' a'>8 c'''8 b''8 |
+	c'''8 a''8 gis''8 a''8 f''8 e''8 |
+	f''8 c''8 r8 r8 a'8 bes'8 |
+	c''8 d''8 e''8 f''8 g''8 a''8 |
+	bes''8 g''8 r8 r8 bes''8 a''8 |
+	bes''8 g''8 fis''8 g''8 e''8 dis''8 |
+	\textMark \markup { \musicglyph "scripts.coda" } e''8 c''8 r8 r8 c'''8 c'''8 |
+	c'''8 d'''8 c'''8 bes''8 a''8 g''8 |
+	f''4. ~ f''8 <b' g''>8 <b' g''>8 |
+	<b' g''>8 <f' d''>8 <f' d''>8 <f' d''>8 <a' f''>8 <a' f''>8 |
+	<a' f''>8 <g'~ e''~>4 <g' e''>8 <b' g''>8 <b' g''>8 |
+	<b' g''>8 <f' d''>8 <f' d''>8 <f' d''>8 <a' f''>8 <a' f''>8 |
+	<g'~ e''~>4. <g' e''>8 <b' g''>8 <b' g''>8 |
+	<b' g''>8 <f' d''>8 <f' d''>8 <f' d''>8 <a' f''>8 <a' f''>8 |
+	<a' f''>8 <g'~ e''~>4 <g' e''>8 <b' g''>8 <b' g''>8 |
+	<b' g''>8 <c'' a''>8 <b' g''>8 <a' f''>8 <g' e''>8 <f' d''>8 |
+	\textMark \markup { \musicglyph "scripts.segno" } <e'~ c''~>4. <e' c''>8 c''8 b'8 |
+	\textMark \markup { \musicglyph "scripts.coda" } c'''8 d'''8 c'''8 bes''8 a''8 g''8 |
+	c''8 d''8 c''8 bes'8 a'8 g'8 |
+	c'8 d'8 c'8 cis'8 d'8 e'8 |
+	f'4. ~ f'8 r8 r8 |
+	\grace { c''16 d''16 e''16 } <a' f''>8 r8 r8 \grace { c''16 d''16 e''16 } <a' f''>8 r8 r8 |
+	\grace { c''16 d''16 e''16 } <a' f''>8 r8 r8 r4 r8 |
+	\endBar
+}
+{% endif %}

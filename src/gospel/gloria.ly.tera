@@ -1,0 +1,188 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Glória"
+style = "Gospel"
+composer = "Traditional"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "5c476c72-ee86-5996-a1cc-ad2a6356c0ea"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Unknown - Gl?ria.mxl.
+	- source revision: http://wikifonia.org/node/1683/revisions/2147/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 42.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 32, 33, 40, 45, 49, 57: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s2.. |
+	}
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	d'4 a4 fis'4 e'8 d'8 |
+	e'2 a'2 |
+	a'4 fis'4 gis'4 a'8 b'8 |
+	cis''8. d''16 cis''8 b'8 a'2 |
+	b'8 fis'8 b'4 gis'8 a'8 b'8 a'8 |
+	cis''2 r2 |
+	d''16 cis''16 b'16 cis''16 d''16 e''16 fis''16 d''16 e''16 fis''16 e''8 b'16 cis''16 b'8 |
+	a'2 r2 |
+	d'4 a4 fis'4 e'8 d'8 |
+	e'2 a'2 |
+	a'16 fis'16 d'16 fis'16 a'16 d''16 fis''16 d''16 e''4 cis''8 b'8 |
+	cis''2 r2 |
+	b'8 a'8 b'8 d''8 e''4 b'8 d''8 |
+	cis''2 a'2 |
+	b'16 cis''16 b'16 a'16 b'4 e'16 fis'16 gis'16 a'16 b'16 cis''16 d''16 e''16 |
+	cis''2 r2 |
+	d''4 d''4 e''4 e''8 fis''8 |
+	cis''4 cis''8 b'8 a'4 r4 |
+	fis'4 a'4 a'8 b'4 cis''8 |
+	b'2 r4 r8 b'8 |
+	cis''4 cis''8 cis''8 cis''4 b'4 |
+	b'8 a'4 gis'8 fis'4 r4 |
+	gis'4 gis'8 gis'8 gis'4 a'8 b'8 |
+	cis''2 r2 |
+	d''4 d''4 e''4 e''8 fis''8 |
+	cis''4 cis''8 b'8 a'4 r4 |
+	fis'4. a'8 a'8 b'4 cis''8 |
+	b'2 r4 r8 b'8 |
+	cis''4 cis''8 cis''8 cis''4 b'4 |
+	b'8 a'4 gis'8 fis'4 r4 |
+	gis'4 gis'8 gis'8 e''4. e''8 |
+	fis''2 e''2 |
+	fis''2 gis''2 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) a''4. gis''8 fis''4 r4 |
+	fis''16 fis''8. fis''8 fis''8 fis''16 gis''8. a''8 b''8 |
+	a''4. gis''8 fis''4 r4 |
+	r8 fis''8 fis''8 fis''8 fis''8. e''16 e''8 d''8 |
+	cis''8. e''16 fis''2. |
+	r4 fis''4 a''16 b''8. gis''16 a''8. |
+	gis''8 fis''8 e''2 fis''8 r8 |
+	r8 fis''8 fis''8. a''16 a''8 a''8 cis'''8 b''8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) a''8 a''2. |
+	}
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis'4. fis'8 gis'2 |
+	a'4. gis'8 fis'2 |
+	gis'4 gis'4 gis'4 fis'8 gis'8 |
+	a'2 gis'2 |
+	fis'4. fis'8 gis'2 |
+	a'4. gis'8 fis'2 |
+	fis'4 fis'4 gis'4. a'8 |
+	a'2 r2 |
+	fis'2 gis'4 cis''8 b'8 |
+	a'8. b'16 a'8 gis'8 fis'2 |
+	gis'2. fis'8 gis'8 |
+	gis'4. b'16 a'16 gis'2 |
+	fis'2 gis'4 a'8 b'8 |
+	cis''8 b'8 a'8 gis'8 a'8 gis'8 fis'8 e'8 |
+	fis'2 gis'4. a'8 |
+	a'2 r2 |
+	\endBar
+}
+{% endif %}

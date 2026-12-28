@@ -1,0 +1,139 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "We're Doing Something We Shouldn't Be Doing"
+style = "Pop"
+composer = "Kevin Cavanaugh"
+poet = "Kevin Cavanaugh"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "585c8ddd-9ff2-5ba4-8bf8-998255197a22"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Cavanaugh - WE'RE DOING SOMETHING WE SHOULDN'T BE DOING.mxl.
+	- source revision: http://wikifonia.org/node/13152/revisions/17639/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 10, 16: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 25.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s8 g2../d |
+	f1:9 |
+	c1/e |
+	c1:m9/ees | \myEndLine
+	g1/d |
+	f1:9 |
+	ees4. f1*5/8:9 |
+	ees4.:9 f4. g4 | \myEndLine
+	\repeat volta 2 {
+	g2 a4:m/g g4 |
+	s2 c2/g |
+	g1 |
+	ees4:9 f2.:9 | \myEndLine
+	g2 a4:m/g g4 |
+	g1 |
+	g1 |
+	ees2:9 f2:9 | \myEndLine
+	g2 f2:9 |
+	ees2:9 f2:9 |
+	g2 f2:9 |
+	ees2:9 f2:9 | \myEndLine
+	b2:m7 f2:sus4 |
+	e1:m |
+	ees4. f1*5/8:9 |
+	ees4. f1*5/8:9 | \myEndLine
+	}
+	\repeat volta 2 {
+	s2 a4:m/g g4 |
+	g2/d a4:m/d g4/d |
+	s2 a4:m/d d4 |
+	ees2 f2:9 | \myEndLine
+	}
+	g2 f2:9 |
+	ees1:9 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r8 b'8 b'8 b'8 a'8 g'8 ~ g'4 |
+	r8 g'8 g'8 g'8 a'4 g'4 |
+	r8 g'8 bes'8 a'8 g'8 g'8 a'8 g'8 |
+	d''8 d''8 bes'8 a'8 g'2 |
+	r8 b'16 b'16 b'16 b'16 b'8 r4 r8 g'8 |
+	g'8 g'8 a'8 bes'8 a'8 g'8 fis'8 g'8 |
+	bes'8 a'8 r8 g'8 ~ g'4 fis'8 g'8 |
+	d''8 d''8 r8 c''8 ~ c''4 d''4 |
+	\repeat volta 2 {
+	r8 b'8 b'8 b'8 c''8 c''8 d''8 r8 |
+	r8 b'8 b'16 b'16 b'8 c''8 b'8 b'4 |
+	r8 b'8 b'8 b'8 c''4 b'8 c''8 |
+	d''8. g'16 ~ g'8 g'8 a'4 r4 |
+	r8 b'8 b'8 b'8 c''8 c''8 d''8 r8 |
+	r8 b'8 b'16 b'16 b'8 c''8 b'8 g'8 a'8 ^ "3rd time to CODA" |
+	bes'8 bes'8 a'8 bes'8 a'4 g'8 g'8 |
+	d''8 d''8 d''4 d''4 c''4 |
+	r8 d''8 d''8 d''8 d''8 g'8 g'8 e'8 |
+	g'8 g'8 a'8 bes'8 a'8 g'8 ~ g'8 g'16 g'16 |
+	d''8 d''8 bes'8 a'8 g'8 g'8 ~ g'4 |
+	es'8 g'16 g'16 ~ g'16 g'16 a'8 g'2 |
+	r8 b'8 b'8 c''8 d''8. c''16 r8 b'8 |
+	g'2. ~ g'8 g'16 a'16 |
+	bes'8 a'8 r8 g'8 ~ g'4 fis'8 g'8 |
+	d''8 d''8 r8 c''8 ~ c''8. d''16 ~ d''4 |
+	}
+	\repeat volta 2 {
+	r8 g'8 d'8 g'8 a'8 a'8 b'4 |
+	r8 d'8 d'16 d'16 d'8 a'8 g'8 g'4 |
+	r8 d'8 d'8 d'16 r16 e'16 r16 e'16 r16 g'4 |
+	r4 r4 r4 r4 |
+	}
+	r8 ^ "CODA" g'16 g'16 bes'8 a'16 r16 g'8. g'16 r8 g'8 |
+	bes'8 a'8 g'8 f'8 r16 g'8. ~ g'4 ~ |
+	g'1 |
+	\endBar
+}
+{% endif %}

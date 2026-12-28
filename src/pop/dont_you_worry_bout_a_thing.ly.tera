@@ -1,0 +1,221 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Don't You Worry 'Bout A Thing"
+style = "Pop"
+composer = "Stevie Wonder"
+poet = "Stevie Wonder"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "38b837d2-6041-5ba8-a9e0-f0f43feb6f62"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Stevie Wonder - Don't You Worry 'bout a Thing.mxl.
+	- source revision: http://wikifonia.org/node/18655/revisions/24689/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 20.
+	- check the first ending at source measure 17: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	ees2:m bes2:aug |
+	ees2:m7 aes2:7 |
+	des2:m7 ges2:7 | \myEndLine
+	ces2:maj7 bes2:aug/fes |
+	ees2:m bes2:aug |
+	ees2:m7 aes2:7 |
+	des2:m7 ges2:7 | \myEndLine
+	ces1:maj7 |
+	bes1:aug/fes |
+	ges1 |
+	ges1:7 | \myEndLine
+	bes1:m |
+	ces1:maj7 |
+	aes1:maj7 |
+	des1:11 |
+	} \alternative {
+	{
+	ges1:maj9 | \myEndLine
+	bes1:aug | \myEndLineVoltaNotLast
+	}
+	{
+	ges2 f2 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	fes2 ees2 |
+	d2 des4 ges4 |
+	s1 |
+	ges2 f2 | \myEndLine
+	fes2 ees2 |
+	d2 des4 ges4 |
+	s1 |
+	ees4.:m bes2:aug ees8:m7 | \myEndLine
+	s4. ees1*5/8:m6/bes |
+	fes1:maj7 |
+	s1 |
+	ees4.:m bes2:aug ees8:m7 | \myEndLine
+	s4. ees1*5/8:m6/bes |
+	fes1:maj7 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	s1 |
+	ges1:7 |
+	bes1:m | \myEndLine
+	ces1:maj7 |
+	aes1:maj7 |
+	des1:11 |
+	ges2 f2 | \myEndLine
+	fes2 ees2 |
+	d2 des4 ges4 |
+	s1 |
+	ges2 f2 | \myEndLine
+	fes2 ees2 |
+	d2 des4 ges4 |
+	s1 |
+	ges1 | \myEndLine
+	bes1:aug |
+	\repeat volta 2 {
+	ees4.:m bes2:aug ees8:m7 |
+	s4. ees1*5/8:m6/bes |
+	fes1:maj7 | \myEndLine
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key ges \major
+
+	\partial 4 r8 bes'8 ~ |
+	\repeat volta 2 {
+	\textMark \markup { \musicglyph "scripts.segno" } bes'4 ges'8 as'8 ~ as'4 es'8 ges'8 ~ |
+	ges'4 es'8 as'8 ~ as'4 r8 es'8 |
+	fes'8 es'8 des'8 ges'8 ~ ges'8 des'8 des'8 des'8 ~ |
+	des'8 ces'4 ges'8 ~ ges'4 r8 es'8 |
+	bes'4 ges'8 as'8 ~ as'4 es'8 ges'8 ~ |
+	ges'4 es'8 as'8 ~ as'4 r8 es'8 |
+	fes'8 es'8 des'8 ges'8 ~ ges'8 des'8 des'8 des'8 ~ |
+	des'8 ces'4 es'8 ~ es'8 ges'8 bes'8 as'8 ~ |
+	as'8 as'8 as'8 bes'8 ces''8 des''8 bes'8 as'8 |
+	bes'4 r4 r2 |
+	r4 as'8 bes'8 ces''8 des''8 bes'8 as'8 |
+	bes'4 ges'8 as'8 ~ as'8 ges'8 ~ ges'4 |
+	r2 r16 ges'8. f'8 fes'8 |
+	es'4 bes'8 bes'8 as'8 as'8 es'8 es'8 ~ |
+	es'8 ges'8 ges'8 ges'8 f'8 f'8 ~ f'4 ^ "To Coda" |
+	} \alternative {
+	{
+	as'2. r4 |
+	r2 r4 ges'8 bes'8 |
+	}
+	{
+	ces''4 bes'8 bes'8 ~ bes'8 a'4 a'8 |
+	}
+	}
+	\repeat volta 2 {
+	bes'8 as'4 as'8 ~ as'8 g'4 ges'8 ~ |
+	ges'8 ges'4 ges'8 ~ ges'8 f'8 as'4 |
+	r2 r8 des'8 es'16 ges'8. |
+	ces''8 bes'4 bes'8 ~ bes'8 a'4 a'8 ~ |
+	a'8 as'4 as'8 ~ as'8 g'4 ges'8 ~ |
+	ges'8 ges'4 ges'8 ~ ges'8 f'8 as'4 |
+	r4 bes'8 des''8 es''8 ges''8 as''8 ges''8 |
+	bes''8 as''8 ges''8 as''8 ~ as''8 ges''8 es''8 ges''8 ~ |
+	ges''8 es''8 des''8 es''8 ~ es''8 des''8 bes'4 |
+	ges'8 as'4. ~ as'2 |
+	r4 bes'8 des''8 es''8 ges''8 as''8 ges''8 |
+	bes''8 as''8 ges''8 as''8 ~ as''8 ges''8 es''8 ges''8 ~ |
+	ges''8 es''8 des''8 es''8 ~ es''8 des''8 bes'4 |
+	ges'8 as'4. ~ as'2 |
+	R1 |
+	bes''4 ges''8 as''8 ~ as''4 es''8 ges''8 ~ |
+	ges''4 es''8 ges''8 ~ ges''4 r8 es''8 |
+	fes''8 es''8 des''8 ges''8 ~ ges''8 des''4 des''8 ~ |
+	} \alternative {
+	{
+	des''8 ces''4 ges''8 ~ ges''4 r8 bes''8 |
+	}
+	{
+	des''8 ces''4 es''8 ~ es''8 ges''8 bes''8 as''8 |
+	}
+	}
+	as''4 as''8 as''8 as''8 ges''8 es''8 des''8 |
+	bes'4 r4 r2 |
+	r4 as'8 bes'8 ces''8 des''8 bes'8 as'8 |
+	bes'4 ges'8 as'8 ~ as'8 ges'8 ~ ges'4 |
+	r2 r16 ges'8. f'8 fes'8 |
+	es'4 bes'8 bes'8 as'8 as'8 es'8 es'8 ~ |
+	es'8 ges'8 ges'8 ges'8 f'8 f'8 ~ f'4 |
+	ces''4 bes'8 bes'8 ~ bes'8 a'4 a'8 |
+	bes'8 as'4 as'8 ~ as'8 g'4 ges'8 ~ |
+	ges'8 ges'4 ges'8 ~ ges'8 f'8 as'4 |
+	r2 r8 des'8 es'16 ges'8. |
+	ces''8 bes'4 bes'8 ~ bes'8 a'4 a'8 ~ |
+	a'8 as'4 as'8 ~ as'8 g'4 ges'8 ~ |
+	ges'8 ges'4 ges'8 ~ ges'8 f'8 as'4 ~ |
+	as'4 r4 r4 r8 bes'8 ^ "D.S. al Coda" |
+	\textMark \markup { \musicglyph "scripts.coda" } as'4. bes'8 bes2 |
+	r4 bes'8 des''8 es''8 ges''8 as''8 ges''8 |
+	\repeat volta 2 {
+	bes''8 as''8 ges''8 as''8 ~ as''8 ges''8 es''8 ges''8 ~ |
+	ges''8 es''8 des''8 es''8 ~ es''8 des''8 bes'4 |
+	ges'8 as'4. ~ as'2 |
+	r4 bes'8 des''8 es''8 ges''8 as''8 ges''8 |
+	}
+	\endBar
+}
+{% endif %}

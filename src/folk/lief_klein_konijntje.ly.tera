@@ -1,0 +1,117 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Lief Klein Konijntje"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "d143cc6f-ca37-5f3f-9082-4b3e6b062143"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Unknown - LIEF KLEIN KONIJNTJE.mxl.
+	- source revision: http://wikifonia.org/node/8738/revisions/12070/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f1 |
+	s1 |
+	bes1 |
+	f1 | \myEndLine
+	s1 |
+	s4 a4:7 d2:m |
+	g2:m c2:7 |
+	f1 | \myEndLine
+	f1 |
+	s1 |
+	bes1 |
+	f1 | \myEndLine
+	s1 |
+	s4 a4:7 d2:m |
+	g2:m c2:7 |
+	f1 | \myEndLine
+	f1 |
+	s1 |
+	bes1 |
+	f1 | \myEndLine
+	s1 |
+	s4 a4:7 d2:m |
+	g2:m c2:7 |
+	f1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	f'4 <f' a' c''>4 c'4 <f' a' c''>4 |
+	f'4 <f' a' c''>4 c'4 <f' a' c''>4 |
+	bes4 <bes d' f'>4 f4 <bes d' f'>4 |
+	c'4 <f' a' c''>4 f'4 <f' a' c''>4 |
+	c'4 <f' a' c''>4 f'4 <f' a' c''>4 |
+	<f' a' c''>4 <e' g' a' cis''>4 d'4 <d' f' a'>4 |
+	g'4 <g' bes' d''>4 c'4 <bes c' e'>4 |
+	<a c' f'>4 r4 r2 |
+	c'4 c'8. bes16 a8. c'16 f'8. g'16 |
+	a'8. a'16 a'8. g'16 f'2 |
+	d'4 d'8. e'16 f'8. e'16 f'8. d'16 |
+	c'8. d'16 c'8. a16 c'2 |
+	c'4 c'8. bes16 a8. c'16 f'8. g'16 |
+	a'8. a'16 a'8. g'16 f'4 f'8. f'16 |
+	g'4 g'4 f'4 e'4 |
+	f'4 r4 r2 |
+	c'4 ~ c'8. bes16 a8. c'16 f'8. g'16 |
+	a'4 g'4 f'4 r4 |
+	d'4 ~ d'8. e'16 f'8. g'16 f'8. d'16 |
+	c'4 bes4 a4 r4 |
+	c'4 ~ c'8. bes16 a8. c'16 f'8. g'16 |
+	a'4 g'4 f'4 f'8. f'16 |
+	g'4 g'4 f'4 e'4 |
+	f'4 r4 r2 |
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,135 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Just Let Me Cry"
+style = "Pop"
+composer = "Ben Raleigh"
+poet = "Mark Barkan"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "eb20ed1c-51e6-5c9d-a511-d692705ecdea"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Raleigh, Barkan - JUST LET ME CRY.mxl.
+	- source revision: http://wikifonia.org/node/13099/revisions/17575/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 4, 9, 12, 13, 14, 18, 23, 24, 27, 28, 29: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 16.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	d1 |
+	s1 |
+	b1:m | \myEndLine
+	s1 |
+	s1 |
+	s2 a2 |
+	g1 | \myEndLine
+	g1 |
+	s1 |
+	a1:7 |
+	d1 | \myEndLine
+	b1:m |
+	g1 |
+	a1:7 |
+	}
+	\repeat volta 2 {
+	b1:m | \myEndLine
+	s1 |
+	g1:6 |
+	d1 |
+	b1:m | \myEndLine
+	s1 |
+	g1:9 |
+	a4 a2.:7 |
+	}
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 4 fis'4 |
+	\repeat volta 2 {
+	a'4 fis'4 fis'4 e'4 |
+	e'4 d'4 d'4 b4 |
+	d'4. e'8 d'2 ~ |
+	d'2 r4 d'4 |
+	fis'4 d'4 d'4 b4 |
+	a4 a4 a4 b4 |
+	b1 |
+	r4 b4 d'4 e'8 b8 |
+	b1 |
+	r4 d'4 e'4 d'4 |
+	a'1 |
+	fis'1 |
+	e'4. fis'16 e'16 d'2 |
+	r4 r4 r4 a'4 |
+	}
+	\repeat volta 2 {
+	fis'2 d'4 e'4 |
+	fis'4 b'4 a'4 fis'4 |
+	e'2. d'8 fis'8 ~ |
+	fis'8 fis'8 ~ fis'2. |
+	fis'2 d'4 e'4 |
+	fis'4 b'4 a'4 fis'4 |
+	a'2 r8 b'4 a'8 |
+	b'4 a'2 r4 |
+	}
+	r4 b4 d'4 e'8 b8 |
+	b1 |
+	r4 d'4 e'4 d'4 |
+	a'1 |
+	fis'1 |
+	e'4. fis'16 e'16 d'2 ~ |
+	d'1 |
+	\endBar
+}
+{% endif %}

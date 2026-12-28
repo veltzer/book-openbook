@@ -1,0 +1,192 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Kissed A Girl"
+style = "Pop"
+composer = "Katy Perry, Dr. Luke, Max Martin, Cathy Dennis"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3e2a793e-bcdf-5282-a387-ecd82c87a35c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Katy Perry - I Kissed a Girl.mxl.
+	- source revision: http://wikifonia.org/node/826/revisions/4352/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the written key and meter changes at source measure 21.
+	- preserved irregular written bar length via Timing.measureLength at source measures 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 11; the archive places successive symbols at the same offset.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 13.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a1 |
+	g1:7 |
+	d1:m |
+	f1*5/8 e4. | \myEndLine
+	}
+	\repeat volta 2 {
+	a1:m |
+	g1:7 |
+	d1:m |
+	f1*5/8 e4. | \myEndLine
+	}
+	\repeat volta 2 {
+	a2..:m c8 |
+	s1*5/8 d4.:m |
+	s2. e8:m f8 |
+	s1*5/8 e4. | \myEndLine
+	}
+	\repeat volta 2 {
+	a2..:m c8 |
+	s2.. d8:m |
+	f1*5/8 d4:m f8 |
+	s2 e2:m | \myEndLine
+	a2..:m c8 |
+	s2.. d8:m |
+	s1 |
+	f1*5/8 e4.:m |
+	} \alternative {
+	{
+	s2 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 |
+	e1:m | \myEndLineVoltaLast
+	}
+	}
+	a1:m |
+	g1:7 |
+	f1 |
+	e1:m | \myEndLine
+	f1 |
+	g1:7/d |
+	f1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	\repeat volta 2 {
+	a1:m |
+	c1*5/8 d4.:m | \myEndLine
+	s2 d4:m e4:m |
+	f1*5/8 e4. |
+	}
+	a2..:m c8 |
+	s2.. d8:m | \myEndLine
+	s2.. f8 |
+	s2 e2:m |
+	a2..:m c8 |
+	s2.. d8:m | \myEndLine
+	s1 |
+	f1 |
+	a2:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	r4 e'4 e'4 e'4 |
+	e'4 d'8 c'4 g'8 ~ g'4 |
+	f'4 r4 f'4 r4 |
+	f'4 f'8 f'4 e'8 ~ e'4 |
+	}
+	\repeat volta 2 {
+	r4 e'4 e'4 e'4 |
+	r4 e'4 e'4 f'4 |
+	r2 f'4 r4 |
+	c''4 b'8 c''4 b'4 e'8 |
+	}
+	\repeat volta 2 {
+	r4 c''4 b'4 a'8 e'8 ~ |
+	e'4 c''8 b'4 g'4. |
+	f'8. d'16 f'4 f'4 f'4 |
+	f'4 g'8 f'4 e'8 ~ e'4 |
+	}
+	\repeat volta 2 {
+	\time 4/4 r4 a4 c'8 d'4 e'8 ~ |
+	e'4 a4 c'8 d'4 e'8 ~ |
+	e'4 a4 c'8 d'4 e'8 ~ |
+	e'4 c'4 d'4 c'4 |
+	r4 c''4 b'4 a'8 e'8 ~ |
+	e'4 c''8 b'4 g'4 f'8 ~ |
+	f'2 r2 |
+	r4 c''8 b'4 g'4 e'8 ~ |
+	} \alternative {
+	{
+	\time 2/4 e'2 ^ "D.C. al Fine" |
+	}
+	{
+	\time 2/4 \set Timing.measureLength = #(ly:make-moment 1/1) r4 d''4 a'4 d''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) a'4 d''4 a'4 d''8 a'8 ~ |
+	}
+	}
+	\set Timing.measureLength = #(ly:make-moment 1/1) a'4 d''4 a'4 d''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) a'4 d''4 a'4 d''8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) r4 d''4 a'4 d''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) a'4 d''4 a'4 d''8 a'8 ~ |
+	\set Timing.measureLength = #(ly:make-moment 1/1) a'4 c''8 b'4 a'8 ~ a'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) r4 b'8 a'4 g'8 ~ g'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) r4 d''4 a'4 d''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) a'4 d''4 a'4 d''8 e''8 ~ |
+	\set Timing.measureLength = #(ly:make-moment 1/1) e''4. d''4. ~ d''8 c''8 ~ |
+	\set Timing.measureLength = #(ly:make-moment 1/1) c''4. b'8 b'2 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) r4 c''4 b'4 g'8 e'8 ~ |
+	\set Timing.measureLength = #(ly:make-moment 1/1) e'4 c''8 b'4 g'4. |
+	\set Timing.measureLength = #(ly:make-moment 1/1) f'8. d'16 f'4 f'4 f'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) f'4 g'8 f'4 e'8 ~ e'4 |
+	}
+	\set Timing.measureLength = #(ly:make-moment 1/1) r4 a4 c'8 d'4 e'8 ~ |
+	\set Timing.measureLength = #(ly:make-moment 1/1) e'4 a4 c'8 d'4 e'8 ~ |
+	\set Timing.measureLength = #(ly:make-moment 1/1) e'4 a4 c'8 d'4 e'8 ~ |
+	\set Timing.measureLength = #(ly:make-moment 1/1) e'4 c'4 d'4 c'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) r4 c''4 b'4 a'8 e'8 ~ |
+	\set Timing.measureLength = #(ly:make-moment 1/1) e'4 c''8 b'4 g'4 f'8 ~ |
+	\set Timing.measureLength = #(ly:make-moment 1/1) f'2 r2 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) r4 c''8 b'4 g'4 a'8 ~ |
+	\set Timing.measureLength = #(ly:make-moment 1/2) a'2 |
+	\endBar
+}
+{% endif %}

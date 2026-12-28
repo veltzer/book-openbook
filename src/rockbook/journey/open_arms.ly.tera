@@ -1,0 +1,159 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Open Arms"
+style = "Rock"
+composer = "Steve Perry, Jonathan Cain"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "291ba216-9a32-5099-bc38-f42a49983c0c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Steve Perry, Jonathan Cain - Open Arms.mxl.
+	- source revision: http://wikifonia.org/node/1070/revisions/1421/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d2. |
+	s2. |
+	a2./cis |
+	g2./b | \myEndLine
+	b2.:m |
+	a2. |
+	g2. |
+	s2. | \myEndLine
+	\repeat volta 2 {
+	d2. |
+	s2. |
+	a2./cis |
+	g2./b | \myEndLine
+	b2.:m |
+	a2. |
+	g2. |
+	s2. | \myEndLine
+	}
+	e2.:m |
+	s2. |
+	b2.:m |
+	s2 a4 | \myEndLine
+	d2. |
+	a2. |
+	g2. |
+	s2. | \myEndLine
+	s2. |
+	g2. |
+	\repeat volta 2 {
+	d2. |
+	s2. | \myEndLine
+	fis2.:m |
+	s2. |
+	g2. |
+	s2. | \myEndLine
+	c2. |
+	s2. |
+	}
+	d2. |
+	s2. | \myEndLine
+	d2./c |
+	s2. |
+	g2./b |
+	d2./c | \myEndLine
+	d2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key d \major
+
+	a'4 e''4 ~ e''8 fis''8 |
+	d''8 a'8 ~ a'2 |
+	a'4 e''4 ~ e''8 cis''8 |
+	d''2. |
+	d''4 cis''4 d''4 |
+	cis''4 a'4 ~ a'8 fis'8 |
+	b'2. |
+	a'2. |
+	\repeat volta 2 {
+	a'4 e''4 ~ e''8 fis''8 |
+	d''8 a'8 ~ a'2 |
+	a'4 e''4 ~ e''8 cis''8 |
+	d''2. |
+	d''4 cis''4 d''4 |
+	cis''4 a'4 ~ a'8 fis'8 |
+	b'2. |
+	R2. |
+	}
+	e''4 e''4 ~ e''8 d''8 |
+	e''16 b'8. r4 r8 e''8 |
+	fis''4 e''8 d''8 d''4 |
+	b'4 r4 cis''4 |
+	d''2 d''4 |
+	cis''4 d''4 cis''8 b'8 |
+	cis''8 b'8 ~ b'2 |
+	R2. |
+	R2. |
+	d''4 fis''4 g''4 |
+	\repeat volta 2 {
+	a''2 ~ a''8 fis''8 |
+	a''2 ~ a''8 fis''8 |
+	a''2 b''4 |
+	b''8 a''8 ~ a''2 |
+	a''4 g''4 ~ g''8 fis''8 |
+	e''2 r8 d''8 |
+	a''4 g''4 fis''4 |
+	e''4 d''4 r8 d''8 ^ "D.C." |
+	}
+	a'4 e''4 ~ e''8 fis''8 |
+	d''4 a'2 |
+	a'4 e''4 ~ e''8 fis''8 |
+	d''4 a'2 |
+	a'4 e''4 ~ e''8 fis''8 |
+	d''4 c''4 bes'4 |
+	a'4 a'8 a'8 d''8 e''8 |
+	<d' a' d'' fis''>2. |
+	\endBar
+}
+{% endif %}

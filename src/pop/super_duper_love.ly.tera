@@ -1,0 +1,173 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Super Duper Love"
+style = "Pop"
+composer = "Willie Garner"
+poet = "Willie Garner"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3336fb76-0235-59ec-a1f0-3d27625acbdf"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Willie Garner - Super Duper Love.mxl.
+	- source revision: http://wikifonia.org/node/7309/revisions/10087/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 29, 31, 32; the archive places successive symbols at the same offset.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	a1:m7 |
+	g1 |
+	a1:m7 | \myEndLine
+	\repeat volta 2 {
+	g2 g2 |
+	a2:m7 a2:m7 |
+	g2 g2 |
+	a2:m7 a2:m7 | \myEndLine
+	g2 g2 |
+	a2:m7 a2:m7 |
+	g2 g2 |
+	} \alternative {
+	{
+	a2:m7 a2:m7 | \myEndLineVoltaNotLast
+	}
+	{
+	a1*13/32:m7 a1*13/32:m7 bes16.:m7 bes16.:m7 | \myEndLineVoltaLast
+	}
+	}
+	b4:m7 b4:m7 b4:m7 b4:m7 |
+	a1*13/16:m7 bes32.:m7 bes32.:m7 bes32.:m7 bes32.:m7 |
+	b2:m7 b2:m7 |
+	s1 | \myEndLine
+	b2:m7 b2:m7 |
+	a1*13/32:m7 a1*13/32:m7 bes16.:m7 bes16.:m7 |
+	b2:m7 b2:m7 |
+	a8:m7 b4:m7 c4 d4.:7 | \myEndLine
+	\repeat volta 2 {
+	g1 |
+	a1:m7 |
+	g1 |
+	a1:m7 | \myEndLine
+	g1 |
+	a1:m7 |
+	g1 |
+	} \alternative {
+	{
+	a2:m7 a2:m7 | \myEndLineVoltaNotLast
+	}
+	{
+	s1*13/16 bes8.:m7 | \myEndLineVoltaLast
+	}
+	}
+	b2:m7 b2:m7 |
+	a1*13/32:m7 a1*13/32:m7 bes16.:m7 bes16.:m7 |
+	b1:m7 |
+	s1 | \myEndLine
+	b1:m7 |
+	a1*13/16:m7 bes8.:m7 |
+	b1:m7 |
+	a8:m7 b4:m7 c4 d4.:7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	\repeat volta 2 {
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	} \alternative {
+	{
+	R1 |
+	}
+	{
+	<a' c''>2 r8 <a' c''>8 r16 <bes' des''>8. |
+	}
+	}
+	<b' d''>1 |
+	<a' c''>2 r8 <a' c''>8 r16 <bes' des''>8. |
+	<b' d''>1 |
+	<a' c''>2 r8 <a' c''>8 r16 <bes' des''>8. |
+	<b' d''>1 |
+	<a' c''>2 r8 <a' c''>8 r16 <bes' des''>8. |
+	<b' d''>1 |
+	<a' c''>8 <b' b' d''>8 r8 <c'' e''>8 r8 <d'' d'' fis''>8 <d'' fis''>4 ^ "Fine" |
+	\repeat volta 2 {
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	} \alternative {
+	{
+	R1 |
+	}
+	{
+	<a' c''>2 r8 <a' c''>8 r16 <bes' des''>8. |
+	}
+	}
+	<b' d''>1 |
+	<a' c''>2 r8 <a' c''>8 r16 <bes' des''>8. |
+	<b' d''>1 |
+	<a' c''>2 r8 <a' c''>8 r16 <bes' des''>8. |
+	<b' d''>1 |
+	<a' c''>2 r8 <a' c''>8 r16 <bes' des''>8. |
+	<b' d''>1 |
+	<a' c''>8 <b' d''>8 r8 <c'' e''>8 r8 <d'' fis''>8 <d'' fis''>4 ^ "D.C. al Fine" |
+	\endBar
+}
+{% endif %}

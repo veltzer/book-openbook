@@ -1,0 +1,129 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Look To You"
+style = "Pop"
+composer = "R. Kelly"
+poet = "R. Kelly"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "63a09189-4b08-51ea-b511-c4149dfc1dab"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/R Kelley - I LOOK TO YOU.mxl.
+	- source revision: http://wikifonia.org/node/15301/revisions/20394/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 21, 22: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a2 e2 |
+	fis2:m e2 |
+	\repeat volta 2 {
+	a1 |
+	e1 | \myEndLine
+	fis1:m |
+	cis1:m |
+	b1:m |
+	cis1:m | \myEndLine
+	b1:m |
+	e1 |
+	s8 a2.. |
+	e1 | \myEndLine
+	fis1:m |
+	cis1:m |
+	b1:m |
+	cis1:m | \myEndLine
+	b1:m |
+	e1 |
+	a2 e2 |
+	fis2:m cis2:m | \myEndLine
+	b2:m cis2:m |
+	b2:m e2 |
+	a2 e2 |
+	fis2.:m cis4:m | \myEndLine
+	d2 cis2:m |
+	b2:m e2 |
+	a2 e2 |
+	fis2:m e2 | \myEndLine
+	}
+	a1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	r4 r4 r4 r4 |
+	r4 r4 r4 r4 |
+	\repeat volta 2 {
+	r4 cis'8 e'8 b'4 a'8 e'8 ~ |
+	e'2 r2 |
+	r4 cis'8 e'8 fis'4 e'8 cis'8 ~ |
+	cis'2 r2 |
+	r8 e'8 d'16 cis'16 b8 cis'16 a8. ~ a4 ~ |
+	a2 r2 |
+	r8 cis'8 ~ cis'8 e'8 d'8 cis'8 b8 a16 b16 ~ |
+	b2. r4 |
+	r8 cis'8 cis'8 e'8 b'4 a'8 e'8 ~ |
+	e'2 r2 |
+	r4 cis'8 e'8 fis'4 e'8 cis'8 ~ |
+	cis'2 r2 |
+	r8 e'8 e'8 e'16 e'16 d'16 cis'16 b8 cis'16 a8. ~ |
+	a2 r2 |
+	r8 cis'8 ~ cis'8 e'8 d'8 cis'8 b8 a16 b16 ~ |
+	b4 r4 r8 a'8 a'8 b'16 cis''16 ~ |
+	cis''4. e''8 b'4. a'8 |
+	a'8 e'8 ~ e'8 e'8 ~ e'4. a'16 cis''16 |
+	d''8 cis''8 b'8 a'8 b'16 cis''8. ~ cis''8. a'16 |
+	d''8. cis''16 b'8 a'16 b'16 b'4 r16 e'16 a'16 b'16 |
+	cis''4 ~ cis''8. e''16 b'4. a'8 |
+	a'8. e'16 e'2 r8 fis'16 a'16 |
+	d''8 cis''8 b'8 a'8 a'8 b'8 ~ b'8. cis''16 |
+	d''8. cis''16 b'8 a'8 b'8. b'16 cis''8 a'8 |
+	a'2 r4 r4 |
+	r4 r4 r4 r4 |
+	}
+	<cis' e' a'>1 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,132 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Chorales"
+style = "Classical"
+composer = "Richard Williams, Jeff King"
+piece = "Classical"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3387ca59-6879-5262-9b6e-c7e77285fe99"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Richard Williams and Jeff King arr. By R.C.O. Lomboy - Chorales.mxl.
+	- source revision: http://wikifonia.org/node/12992/revisions/17424/view.
+	- taken from the archive for the classical book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 10, 11, 22.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1*5/4 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	<c' e'>4 <c' f'>4 <d' g'>4 <d' a'>8 <d' b'>8 |
+	<f' c''>8 b'8 <f' a'>4 <e' g'>2 |
+	<f' a'>4 <d' f'>4 <e' g'>4 <e' g'>4 |
+	<f' a'>4 <fis' a'>4 <g' b'>2 |
+	<e' c''>4. <e' c''>8 <d' d''>2 |
+	<e' c''>4 <f' b'>8 a'8 <e' g'>2 |
+	<c' a'>4 <c' f'>4 <c' f'>4 <c' e'>4 |
+	<d' f'>8 e'8 <d' f'>8 c'8 <c' f'>4 <c' e'>4 \fermata |
+	<e' g'>4 <f' a'>4. <e' g'>8 <c' f'>4 |
+	\key g \major \time 5/4 <e e'>16 <f f'>16 <g g'>16 <a a'>16 <d' b'>4 <e' c''>8 f'8 <g' d''>4 <g' d''>4 |
+	\time 4/4 <g' c''>8 fis'8 <g' b'>4 <fis' a'>2 |
+	<g' b'>4 <fis' c''>8 g'8 <b' d''>8 a'8 <g' c''>8 <fis' b'>8 |
+	<e' a'>4. <d' g'>8 <d' g'>2 |
+	<fis' a'>4 <gis' b'>4 <a' c''>8 g'8 <a' c''>8 e'8 |
+	<f' b'>4 <e' b'>8 d'8 <e' a'>2 |
+	<e' c''>4 <g' d''>4 <g' e''>8 f'8 <g' e''>8 e'8 |
+	<a' d''>4 <g' d''>8 f'8 <d' g'>2 |
+	<e' b'>4 <fis' c''>4 <g' d''>4 <g' d''>4 |
+	<e' c''>4 <d' b'>8 e'8 <fis' a'>2 |
+	<g' b'>4 <fis' c''>4 <g' d''>8 fis'8 <e' c''>8 <d' b'>8 |
+	<d' g'>4 <d' g'>8 fis'8 <d'~ g'~>2 |
+	\key c \major <d' g'>2. d''16 c''16 b'16 a'16 |
+	<e' g'>2 <d' g'>4 a'8 b'8 |
+	<e' c''>2 <d' b'>4 a'4 |
+	<c' a'>4 <c' g'>4 <d' f'>4 d'4 |
+	<c' e'>4 <d' f'>4 <e' g'>2 |
+	f'2 <f' a'>2 |
+	<e' g'>4 e'8 g'8 <c' g'>4 <c' f'>4 |
+	<c' e'>2 <c' d'>4 <b d'>4 |
+	<c'~ e'~>1 |
+	<c' e'>1 |
+	R1 |
+	\endBar
+}
+{% endif %}

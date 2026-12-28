@@ -1,0 +1,104 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Calon Lân"
+style = "Folk"
+composer = "John Hughes"
+poet = "Daniel James"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "500e5ac0-32b6-5bad-983e-187f9c606f99"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Hughes, Gwyrosydd - Calon Lan.mxl.
+	- source revision: http://wikifonia.org/node/15967/revisions/21266/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat end: the archive marks no closing backward repeat; it was assumed at source measure 17.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 f8/c f8/a |
+	f2 c8:7/g f8/a |
+	f2/c bes8 c8:7 |
+	d4:m d8:m7/c bes8 g8:m f8/a | \myEndLine
+	f4/bes f4/c c8 f8/c |
+	f4/a f8 c4:7/g f8/a |
+	bes2. |
+	f4./c c4.:7 | \myEndLine
+	\repeat volta 2 {
+	f2. |
+	a4.:m f8 c8:7/g f8/a |
+	bes4 c2:7 |
+	s4 c8:9 c4.:7 | \myEndLine
+	f2 f4/a |
+	bes4 g4:m c8:7 c8:7/bes |
+	d4:m c4/e d8:m bes8:m7/des |
+	f2/c c4:7 | \myEndLine
+	f4:sus4 f2 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key f \major
+
+	\partial 4 c'8 f'8 |
+	a'4. f'8 g'8 a'8 |
+	f'4 c'4 d'8 e'8 |
+	f'4. d'8 bes'8 a'8 |
+	a'4 g'4 c'8 f'8 |
+	a'4. f'8 g'8 a'8 |
+	f'4 d'4 f'8 e'16 d'16 |
+	c'4. f'8 f'8 e'8 |
+	\repeat volta 2 {
+	f'2 a'8. f'16 |
+	c''4. a'8 g'8 f'8 |
+	f'4 e'4 g'8. a'16 |
+	bes'4. bes'8 a'8 g'8 |
+	a'2 c'8 c'8 |
+	d'4. d'8 e'8 e'8 |
+	f'4 g'4 f'8 g'8 |
+	a'4. f'8 g'16 f'16 e'8 |
+	f'2 r4 |
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,140 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Baby, Make My Day"
+style = "Pop"
+composer = "Les Kettley"
+poet = "Les Kettley"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "fcf935dc-4855-52bf-aeb0-37c0918801a2"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Les Kettley - Baby, Make My Day.mxl.
+	- source revision: http://wikifonia.org/node/4234/revisions/5646/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 22.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat ending after source measure 25: the archive omits a second-ending bracket after the backward repeat.
+	- check the first ending at source measure 24: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d2 e2:m |
+	s1 |
+	s4 a2.:7 |
+	d2 g2 | \myEndLine
+	e1:m |
+	a2:7 d2 |
+	s1 |
+	b2:m e2:m | \myEndLine
+	s1 |
+	g2:dim d2:maj7 |
+	d1 |
+	s2 g2 | \myEndLine
+	g1:m |
+	s2 d2:maj7 |
+	b1:m |
+	s2 g2 | \myEndLine
+	a1:7 |
+	s2. d4:maj7 |
+	d1 |
+	s4 a2.:m | \myEndLine
+	s4. d1*5/8:7 |
+	\repeat volta 2 {
+	g2 e2:m |
+	g2:maj7 e2:m |
+	} \alternative {
+	{
+	c2 c2:m | \myEndLine
+	g1 | \myEndLineVoltaLast
+	}
+	{
+	}
+	}
+	c2 c2:m |
+	g1 |
+	e1:m |
+	a1:7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 108
+	\time 4/4
+	\key d \major
+
+	d''8 cis''8 b'8 a'8 g'4 e'4 ~ |
+	e'4 g'8 b'8 d''4. b'8 |
+	d''8 fis''8 e''2 r4 |
+	d''8 cis''8 b'8 cis''8 d''2 |
+	b'1 |
+	d''8 cis''8 b'8 bes'8 a'2 ~ |
+	a'1 |
+	a'8 g'8 fis'8 g'8 a'2 |
+	g'1 |
+	g'8 fis'8 e'8 d'8 fis'2 ~ |
+	fis'1 |
+	d'8 e'8 fis'8 g'8 a'2 |
+	g'1 |
+	g'8 fis'8 e'8 d'8 fis'2 ~ |
+	fis'1 |
+	b8 cis'8 d'8 e'8 fis'2 |
+	e'1 |
+	fis'8 e'8 d'8 e'8 d'2 ~ |
+	d'2. fis'8 e'8 |
+	d'8 e'8 fis'2 e'8 d'8 |
+	c'8 a8 e'8 d'2 r8 |
+	\repeat volta 2 {
+	\key g \major b'8 c''8 d''4 b'8 c''8 d''4 |
+	b'8 c''8 d''8 e''8 d''2 |
+	} \alternative {
+	{
+	d''8 c''8 b'8 c''8 d''8 c''8 g'8 a'8 |
+	b'1 |
+	}
+	{
+	}
+	}
+	d''8 c''8 b'8 c''8 d''8 c''8 g'8 a'8 |
+	g'1 |
+	g'8 e'8 g'8 b'8 d''4. cis''8 |
+	cis''1 |
+	\endBar
+}
+{% endif %}

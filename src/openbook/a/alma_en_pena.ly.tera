@@ -1,0 +1,145 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Alma En Pena"
+style = "Jazz"
+composer = "Anselmo Aieta"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "db4946d5-58d0-5956-86dd-e35fea389f99"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Anselma Aieta - Alma en Pena.mxl.
+	- source revision: http://wikifonia.org/node/9166/revisions/12584/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	b2:m |
+	s2 |
+	fis2:m | \myEndLine
+	s2 |
+	cis2:7 |
+	s2 |
+	fis2:m | \myEndLine
+	s2 |
+	b2:m |
+	s2 |
+	fis2:m | \myEndLine
+	s2 |
+	cis2:7 |
+	fis4:m cis4:7 |
+	s4 d4 | \myEndLine
+	cis4:m b4:m |
+	e4 f4 |
+	a4 e4:7 |
+	a2 | \myEndLine
+	a2 |
+	a2 |
+	e2:7 |
+	a2 | \myEndLine
+	a2 |
+	s2 |
+	e2:7 |
+	a2 | \myEndLine
+	d2 |
+	a2 |
+	e2:7 |
+	a2 | \myEndLine
+	d2 |
+	a2 |
+	e2:7 |
+	a2 | \myEndLine
+	d2 |
+	a2 |
+	e2:7 |
+	a2
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\partial 2 r8 fis'16 eis'16 fis'16 gis'16 a'16 ais'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) b'8 r16 fis''16 eis''16 gis''8 fis''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d''16 b'8 fis''16 d''16 b'8 fis''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) cis''16 a'8 d''16 cis''16 a'8 fis''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) cis''16 a'8 d''16 cis''16 a'8 fis'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) b'16 gis'8 cis''16 b'16 gis'8 b'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) cis''16 b'8 cis''16 b'16 gis'8 b'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) a'8 r8 r4 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) r8 fis'16 eis'16 fis'16 gis'16 a'16 ais'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) b'8 r16 fis''16 eis''16 gis''8 fis''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d''16 b'8 fis''16 d''16 b'8 fis''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) cis''16 a'8 d''16 cis''16 a'8 fis''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) cis''16 a'8 d''16 cis''16 a'8 fis''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) b'16 gis'8 cis''16 b'16 gis'8 b'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) a'16 fis'8 a'16 gis'16 eis'8 gis'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) fis'8 r8 a''16 fis''16 d''16 b'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) gis''16 e''16 cis''16 a'16 fis''16 d''16 b'16 gis'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) e''8 r8 f''16 c''16 a'16 f'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) e''16 cis''16 a'16 e'16 cis''16 b'16 gis'16 e'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) a'8 r8 r4 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) cis''16 e'8 e'16 cis''16 bis'16 cis''16 d''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) cis''16 e'8 e'16 cis''16 bis'16 cis''16 d''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) b'16 e'8 e'16 bis'16 ais'16 bis'16 cis''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) a'8 e'8 ~ e'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) cis''16 e'8 e'16 cis''16 bis'16 cis''16 d''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) cis''16 e'8 e'16 cis''16 bis'16 cis''16 d''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) b'16 e'8 e'16 bis'16 ais'16 bis'16 cis''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) a'4 r16 a'16 b'16 cis''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d''16 d''8 d''16 d''8 cis''16 bis'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d''16 cis''8 bis'16 cis''8 b'16 ais'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) cis''16 b'8 ais'16 b'8 a'16 gis'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) b'8 a'8 r16 a'16 b'16 cis''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d''16 d''8 d''16 d''8 cis''16 bis'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d''16 cis''8 bis'16 cis''8 b'16 ais'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) cis''16 b'8 ais'16 b'8 a'16 gis'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) b'8 a'8 r16 a'16 b'16 cis''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d''16 d''8 d''16 d''8 cis''16 bis'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d''16 cis''8 bis'16 cis''8 b'16 ais'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) cis''16 b'8 ais'16 b'8 a'16 gis'16 |
+	a'4 r4
+	\endBar
+}
+{% endif %}

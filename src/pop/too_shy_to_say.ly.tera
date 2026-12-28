@@ -1,0 +1,136 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Too Shy To Say"
+style = "Pop"
+composer = "Stevie Wonder"
+poet = "Stevie Wonder"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "cba36168-56bb-57cb-a3e1-f9259e112580"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Stevie Wonder - Too Shy to Say.mxl.
+	- source revision: http://wikifonia.org/node/22039/revisions/29087/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat ending after source measure 17: the archive omits a second-ending bracket after the backward repeat.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 b2:sus4 |
+	\repeat volta 2 {
+	e1 |
+	e1:aug |
+	a2 e2/gis | \myEndLine
+	fis2:m7 b2 |
+	e1 |
+	e1:aug |
+	a2 e2/gis | \myEndLine
+	fis2:m7 b2 |
+	d1 |
+	cis1 |
+	c1 | \myEndLine
+	b1 |
+	bes1 |
+	a1 |
+	d1 |
+	} \alternative {
+	{
+	fis2:m7 b2 | \myEndLineVoltaLast
+	}
+	{
+	}
+	}
+	s1 |
+	d1 |
+	cis1 |
+	c1 | \myEndLine
+	b1 |
+	bes1 |
+	a1 |
+	d1 | \myEndLine
+	fis1:m7 |
+	g1 |
+	d1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key e \major
+
+	\partial 2 r8 e'16 fis'16 ~ fis'8 gis'16 b'16 ~ |
+	\repeat volta 2 {
+	b'2 ~ b'8 e'16 fis'16 ~ fis'8 gis'16 c''16 ~ |
+	c''2 ~ c''8 e'16 fis'16 ~ fis'8 gis'16 cis''16 ~ |
+	cis''4 b'4 gis'4 fis'8 fis'8 ~ |
+	fis'2 ~ fis'8 e'16 fis'16 ~ fis'8 gis'16 b'16 ~ |
+	b'2 ~ b'8 e'16 fis'16 ~ fis'8 gis'16 c''16 ~ |
+	c''2 ~ c''8 e'16 fis'16 ~ fis'8 gis'16 cis''16 ~ |
+	cis''4 b'4 gis'8 fis'8 e'8 fis'8 ~ |
+	fis'2 r4 b'16 cis''8. |
+	cis''4 ~ cis''16 cis''16 b'8 ~ b'4 cis''8 d''8 |
+	cis''8 b'8 ~ b'4 r4 a'16 b'8. |
+	b'4 ~ b'16 b'16 a'8 ~ a'4 b'8 c''8 |
+	b'8 a'8 ~ a'2 a'8 a'8 ~ |
+	a'4 a'8 g'8 ~ g'4 a'8 ais'8 |
+	a'8 g'8 ~ g'4 r16 a16 a'8 g'16 e'8 fis'16 ~ |
+	fis'8 d''8 ~ d''2. |
+	} \alternative {
+	{
+	r2 r8 e'16 fis'16 ~ fis'8 gis'16 b'16 |
+	}
+	{
+	}
+	}
+	r2 r4 b'16 cis''8. |
+	cis''4 ~ cis''16 cis''16 b'8 ~ b'4 cis''8 d''8 |
+	cis''8 b'8 ~ b'4 r4 a'16 b'8 b'16 ~ |
+	b'4 ~ b'16 b'16 a'8 ~ a'4 b'8 c''8 |
+	b'8 a'8 ~ a'2 a'8 a'8 ~ |
+	a'4 a'8 g'8 ~ g'4 a'8 ais'8 |
+	a'8 g'8 ~ g'4 r16 a16 a'8 g'16 e'8 fis'16 ~ |
+	fis'8 d''8 ~ d''2. |
+	fis''2. fis''8 e''8 |
+	d''2. ~ d''8 b'8 ~ |
+	b'8 a'8 ~ a'2. |
+	\endBar
+}
+{% endif %}

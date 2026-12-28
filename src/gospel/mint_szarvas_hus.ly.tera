@@ -1,0 +1,98 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Mint Szarvas Hűs"
+style = "Gospel"
+composer = "Traditional"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "ee10e1d6-4e1f-5fce-acdc-e95f32f62dcb"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Unknown - Mint szarvas hus.mxl.
+	- source revision: http://wikifonia.org/node/4641/revisions/6293/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	r4 a4 d'4 e'4 |
+	fis'1 |
+	r4 e'4 d'4 b8 a8 ~ |
+	a1 |
+	r4 a4 d'4 cis'8 d'8 ~ |
+	d'1 |
+	r4 e'4 fis'4 g'8 fis'8 ~ |
+	fis'8 e'8 ~ e'2. |
+	r4 e'4 fis'4 g'4 |
+	a'1 |
+	r8 g'8 g'8 fis'8 e'4 d'8 fis'8 ~ |
+	fis'1 |
+	r4 r8 e'8 d'4 b4 |
+	a1 |
+	r4 a4 d'4 cis'8 d'8 ~ |
+	d'1 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,166 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Poema"
+style = "Jazz"
+composer = "Mario Melfi"
+poet = "Eduardo Bianco"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f7d5e963-4330-5312-b263-209d341ff3b9"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Francisco Canaro, . - Poema.mxl.
+	- source revision: http://wikifonia.org/node/22351/revisions/29450/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f1:m |
+	c1:m |
+	g1:7 |
+	c1:m | \myEndLine
+	f1:m |
+	c1:m |
+	g1:7 |
+	c1 | \myEndLine
+	}
+	s4 c4 d4 e4 |
+	\repeat volta 2 {
+	c1 |
+	c1 |
+	c1 | \myEndLine
+	d1:m |
+	s1 |
+	g1:7 |
+	g1:7 | \myEndLine
+	c1 |
+	c1 |
+	a1:7 |
+	a1:7 | \myEndLine
+	a1:7 |
+	d1:m |
+	b1:7 |
+	b1:7 | \myEndLine
+	e2:m d2:7 |
+	d4:7 c4 d4 e4 |
+	c1 |
+	c1 | \myEndLine
+	c2 d2:m |
+	d1:m |
+	g1:7 |
+	g1:7 | \myEndLine
+	c1 |
+	c1 |
+	f1:m |
+	s1 | \myEndLine
+	c1 |
+	s1 |
+	d1:m |
+	d4:m g2.:7 | \myEndLine
+	c1 |
+	c2 ges2 |
+	ges2 g2:7 |
+	g1:7 | \myEndLine
+	s1 |
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	f'8 as'8 g'8 as'8 f'4 r4 |
+	es'8 g'8 ges'8 g'8 es'4 r4 |
+	d'8 f'8 e'8 f'8 d'4 d'4 |
+	c'16 b16 c'16 d'16 es'16 f'8 g'8 <c' es' g'>4 r16 r8 |
+	f'8 as'8 g'8 as'8 f'4 r4 |
+	es'8 g'8 ges'8 g'8 es'4 r4 |
+	d'8 f'8 e'8 f'8 d'4 d'4 |
+	<e g c'>1 |
+	}
+	r4 <e' g'>4 <f' a'>4 <g' b'>4 |
+	\repeat volta 2 {
+	<e' g' c''>2 <e' g' c''>2 |
+	<e' g' c''>2. d''8 e''8 |
+	d''8 c''8 b'8 a'8 <f' a'>4 <f' a'>8 <f' d''>8 |
+	<d' f' a'>2. <d' f' a'>4 |
+	<d' f' a'>4 <d' f' a'>4 a'8 d''8 <d' f' a'>4 |
+	<f' g' b'>2 <f' g' b'>2 |
+	<f' g' b'>4 c''8 d''8 c''8 b'8 a'8 g'8 |
+	<e' g'>8 <e' g'>8 <e' g'>4 g'8 c''8 <e' g'>4 |
+	<e' g'>2. <e' g'>4 |
+	<des' e' a'>1 |
+	<des' e' a'>2. e'4 |
+	f'8 g'8 f'8 e'8 <d' f' a'>2 |
+	<d' f' a'>2 f'4 g'8 a'8 |
+	<e' fis' b'>2 <e' fis' b'>2 |
+	<e' f' b'>4 fis'8 g'8 a'8 g'8 fis'8 b'8 |
+	b'2 <e' fis' d''>2 |
+	<e' fis' d''>4 <e' g'>4 <fis' a'>4 <g' b'>4 |
+	<e' g' c''>2 <e' g' c''>2 |
+	<e' g' c''>2. d''8 e''8 |
+	d''8 c''8 b'8 a'8 <f' a'>4 <f' a'>8 <f' d''>8 |
+	<d' f' a'>2. <d' f' a'>4 |
+	<f' g' b'>2 <f' g' b'>2 |
+	<f' g' b'>4 c''8 d''8 c''8 b'8 a'8 g'8 |
+	<e' g'>8 <e' g'>8 <e' g'>4 g'8 c''8 <e' g'>4 |
+	<e' g'>2. <e' g'>4 |
+	<c' f' as'>1 |
+	r4 c''4 d''4 c''4 |
+	<g' c'' e''>1 |
+	e'4 f'4 g'4 f'4 |
+	<d' f' a'>1 |
+	<d' f' a'>4 b'4 c''4 d''4 |
+	<e' g' c''>1 |
+	<c' e' a' c''>2 <e' ges' bes'>2 |
+	<e' ges' as'>2 <b d' g'>2 |
+	<b d' g'>2 r4 r4 |
+	g'8 fis'8 g'8 as'8 a'8 bes'8 b'8 c''8 |
+	}
+	R1 |
+	\endBar
+}
+{% endif %}

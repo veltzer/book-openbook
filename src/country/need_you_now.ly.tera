@@ -1,0 +1,242 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Need You Now"
+style = "Country"
+composer = "Dave Haywood, Charles Kelley, Hillary Scott, Josh Kear"
+poet = "Dave Haywood, Charles Kelley, Hillary Scott, Josh Kear"
+piece = "Country"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a671771d-c71b-54a5-8270-2dfde7071d67"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/DAVE HAYWOOD, CHARLES KELLEY, HILLARY SCOTT and JOSH KEAR - Need you now.mxl.
+	- source revision: http://wikifonia.org/node/9918/revisions/13476/view.
+	- taken from the archive for the country book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 39; the archive places successive symbols at the same offset.
+	- check source measure 63: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a1 |
+	s1 |
+	cis1:m |
+	s1 | \myEndLine
+	a1:maj9 |
+	s1 |
+	cis1:m |
+	s1 | \myEndLine
+	\repeat volta 2 {
+	a1 |
+	s1 |
+	cis1:m |
+	s1 | \myEndLine
+	a1 |
+	s1 |
+	cis1:m |
+	s1 | \myEndLine
+	a1:maj9 |
+	s1 |
+	cis1:m |
+	s1 | \myEndLine
+	a1:maj9 |
+	s1 |
+	e1 |
+	s1 | \myEndLine
+	gis1:m |
+	s1 |
+	e1 |
+	s1 | \myEndLine
+	gis1:m |
+	s1 |
+	a1 |
+	s1 |
+	} \alternative {
+	{
+	s1 | \myEndLine
+	a1:maj9 |
+	s1 |
+	cis1:m7 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	cis1*5/8:m b8. e8. |
+	s1 |
+	a1 |
+	b1 | \myEndLine
+	cis1*5/8:m b4 e8 |
+	s1 |
+	a1 |
+	b1 | \myEndLine
+	a1:maj9 |
+	s1 |
+	cis1:m |
+	b1 | \myEndLine
+	e1 |
+	s1 |
+	gis1:m |
+	s1 | \myEndLine
+	e1 |
+	s1 |
+	gis1:m |
+	s1 | \myEndLine
+	a1 |
+	s1 |
+	s1 |
+	e1 | \myEndLine
+	s1 |
+	gis1:m |
+	s1 |
+	e1 | \myEndLine
+	s1 |
+	gis1:m |
+	s1 |
+	e1 | \myEndLine
+	s1 |
+	gis1:m |
+	s1 |
+	e1 | \myEndLine
+	s1 |
+	gis1:m |
+	s1 |
+	e1 | \myEndLine
+	s1 |
+	e1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key e \major
+
+	<a cis' e'>1 |
+	dis''4 e''4 a'2 |
+	gis'1 |
+	dis''4 e''4 gis'4. gis'8 ~ |
+	<b cis' e' gis'>1 |
+	dis''4 e''4 a'2 |
+	gis'1 |
+	dis''4 e''4 gis'2 |
+	\repeat volta 2 {
+	b'8 cis''8 b'8 cis''8 b'4 gis'4 |
+	b'8 cis''8 b'8 cis''8 b'4 cis''8 gis'8 ~ |
+	gis'2 r2 |
+	r2 r4. b'8 ~ |
+	b'8 cis''8 b'8 cis''8 b'4 gis'8 b'8 ~ |
+	b'8 cis''8 b'8 cis''8 b'4 cis''8 gis'8 ~ |
+	gis'2 r2 |
+	r2 <cis' gis'>8 <dis' b'>4 <e'~ cis''~>8 |
+	<e' cis''>8 <dis' b'>8 r8 <e'~ cis''~>8 <e' cis''>8 <dis' b'>8 r8 <e'~ cis''~>8 |
+	<e' cis''>8 <dis' b'>8 r8 <e' cis''>4 <fis' dis''>4 <gis'~ e''~>8 |
+	<gis' e''>4 r4 r2 |
+	r4. b8 cis'8 dis'4 e'8 ~ |
+	e'8 dis'4 e'8 ~ e'4 dis'8 e'8 ~ |
+	e'2 r4 <b b'>8 <b b'>8 |
+	<fis' dis''>8 <gis' e''>8 <gis' e''>8 <fis' dis''>8 <gis' e''>4 r8 <fis'~ dis''~>8 |
+	<fis' dis''>8 <gis' e''>8 <gis' e''>8 <fis' dis''>8 <gis' e''>8 <fis' dis''>8 <gis' e''>8 <b'~ gis''~>8 |
+	<b' gis''>8 <cis' a'>8 <dis' b'>8 <dis' b'~>8 <dis' b'>16 <cis' a'>16 <b gis'>8 r4 |
+	r2 r4 b8 <fis'~ dis''~>8 |
+	<fis' dis''>8 <gis' e''>8 <gis' e''>8 <fis' dis''>8 <gis' e''>8 b8 b8 <fis'~ dis''~>8 |
+	<fis' dis''>8 <gis' e''>4 <fis' dis''>8 <gis' e''>8 <fis' dis''>8 <gis' e''>8 <b'~ gis''~>8 |
+	<b' gis''>8 <cis' a'>8 <dis' b'>8 <dis' b'~>8 <dis' b'>16 <cis' a'>16 <b gis'>8 r4 |
+	r2 r8 cis'8 dis'8 <b'~ e''~>8 |
+	<b' e''>8 <cis' a'>4 <cis'~ a'~>8 <cis' a'>8 <b gis'>8 <b gis'>8 <b'~ e''~>8 |
+	<b' e''>4 <cis' a'>8 <cis'~ a'~>8 <cis' a'>8 <b gis'>8 r8 <fis'~ dis''~>8 |
+	} \alternative {
+	{
+	<fis' dis''>8 <gis' e''>4 <a' fis''>4 <gis' e''>4 <gis' e''>8 |
+	<gis'~ e''~>2 <gis' e''>16 <fis' cis''>16 <e'~ b'~>4. |
+	<e' b'>4 e''4 a'2 |
+	gis'1 |
+	dis''4 e''4 gis'2 |
+	}
+	{
+	<fis' dis''>8 <gis' e''>4 <a' fis''>4 <gis' e''>4 <gis'~ e''~>8 |
+	}
+	}
+	<gis'~ e''~>2 <gis' e''>16 <fis' cis''>16 <e'~ b'~>4. |
+	<e' b'>4 <b e' gis'>8 <b e' gis'>8 <b e' gis'>8 <b e' gis'>4. |
+	<b cis' e'>4 <b cis' e'>8 <b cis' e'>8 <b cis' e'>8 <b cis' e'>4. |
+	r2 r8 dis''8 e''8 e''8 ~ |
+	e''16 dis''16 cis''8 <cis' e' gis'>8 <cis' e' gis'>8 <cis' e' gis'>8 <b dis' fis'>8 r8 <b e' gis'>8 |
+	<e' b'>4 <b e' gis'>8 <b e' gis'>8 <b e' gis'>8 <b e' gis'>4. |
+	<b cis' e'>4 <b cis' e'>8 <b cis' e'>8 <b cis' e'>8 <b cis' e'>4. |
+	r2 <cis' gis'>8 <dis' b'>4 <e'~ cis''~>8 |
+	<e' cis''>8 <dis' b'>8 r8 <e' cis''>4 <dis' b'>4 <e'~ cis''~>8 |
+	<e' cis''>8 <dis' b'>4 <e' cis''>4 r8 <fis' dis''>8 <gis'~ e''~>8 |
+	<gis'~ e''~>2 <gis' e''>4. <a' fis''>16 <gis' e''>16 |
+	<fis' dis''>2 r4 b8 b8 |
+	fis'8 gis'8 gis'8 fis'8 gis'4 r8 fis'8 ~ |
+	fis'8 gis'4 fis'8 gis'8 fis'8 gis'8 b'8 ~ |
+	b'8 cis'8 dis'8 dis'8 dis'16 cis'16 b4. |
+	r2 b'8 e''8 dis''8 e''8 ~ |
+	e''8 dis''8 e''8 dis''8 e''4 r8 b'8 |
+	e''8 e''8 e''8 dis''8 e''8 dis''8 e''8 e''8 ~ |
+	e''8 fis''8 dis''8 dis''8 ~ dis''16 cis''16 b'4. |
+	r2 r8 cis'8 dis'8 <b'~ e''~>8 |
+	<b' e''>8 <cis' a'>4 <cis'~ a'~>8 <cis' a'>8 <b gis'>8 <b gis'>8 <b'~ e''~>8 |
+	<b' e''>4 <cis' a'>8 <cis'~ a'~>8 <cis' a'>8 <b gis'>8 r8 <fis'~ dis''~>8 |
+	<fis' dis''>8 <gis' e''>4 <a' fis''>4 <gis' e''>4 <gis'~ e''~>8 |
+	<gis'~ e''~>1 |
+	<gis'~ e''~>2 <gis' e''>16 <fis' cis''>16 <e' b'>4. |
+	<b dis' gis'>4 <b dis' gis'>4 <b dis' gis'>4 r8 <fis'~ dis''~>8 |
+	<fis' dis''>8 <gis' e''>4 <a' fis''>4 <gis' e''>4 <gis'~ e''~>8 |
+	<gis'~ e''~>1 |
+	<gis' e''>2 <b' gis''>2 |
+	<b dis' gis'>4 <b dis' gis'>4 <b dis' gis'>8 <b dis' gis'>4. |
+	<b dis' gis'>4 <b dis' gis'>4 r8 <gis' b' dis''>4. |
+	<e' gis' b'>4 <e' gis' b'>4 <e' gis' b'>8 <e' gis' b'>4. |
+	<dis' dis''>4 <e' e''>4 <a a'>2 |
+	gis'2 r8 fis'8 gis'8 gis'8 ~ |
+	gis'8 fis'8 e'8 e'8 ~ e'8 gis'4 gis'8 ~ |
+	gis'2 ~ gis'4. a'16 gis'16 |
+	fis'2 ~ fis'8 e'4 dis'8 ~ |
+	dis'2. r4 |
+	<b dis' gis'>4 <b dis' gis'>4 <b dis' gis'>8 <b dis' gis'>4. |
+	<e' gis' b' e''>1 |
+	dis''4 e''4 a'2 |
+	<b dis' gis'>1 |
+	\endBar
+}
+{% endif %}

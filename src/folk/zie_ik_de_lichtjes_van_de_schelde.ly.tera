@@ -1,0 +1,131 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Zie Ik De Lichtjes Van De Schelde"
+style = "Folk"
+composer = "Modest Vercauteren"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "8775e8a7-ec14-52a0-acaa-e3ee31c7ac3c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Modest Vercauteren - Zie ik de lichtjes van de Schelde.mxl.
+	- source revision: http://wikifonia.org/node/6688/revisions/9243/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 15.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2 |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key f \major
+
+	c''4 f''4 g''4 |
+	a''2 f''4 |
+	c'''2 bes''4 |
+	a''2 f''4 |
+	c''4 f''4 g''4 |
+	a''2 f''4 |
+	bes''2 a''4 |
+	g''2. |
+	c''4 e''4 f''4 |
+	g''2 e''4 |
+	bes''2 a''4 |
+	g''2 e''4 |
+	c''4 e''4 f''4 |
+	g''2 c'''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) c'''4 bes''4 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) a''2. |
+	c''4 f''4 g''4 |
+	a''2 f''4 |
+	c'''2 bes''4 |
+	a''2 f''4 |
+	c''4 f''4 g''4 |
+	a''2 a''4 |
+	bes''2 c'''4 |
+	d'''2. |
+	d'''2 bes''4 |
+	a''2 g''4 |
+	c'''2 a''4 |
+	g''2 f''4 |
+	c''4 f''4 g''4 |
+	a''2 bes''4 |
+	g''2 a''4 |
+	f''2. |
+	\endBar
+}
+{% endif %}

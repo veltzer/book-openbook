@@ -1,0 +1,270 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Alejandro"
+style = "Pop"
+composer = "Lady Gaga, RedOne"
+poet = "Lady Gaga, RedOne"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a3db59ee-9c34-5369-9c60-ce02a08b71e4"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Stefani Germanotta & RedOne - Alejandro.mxl.
+	- source revision: http://wikifonia.org/node/8887/revisions/13124/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 8, 10.
+	- kept archived grace notes as LilyPond grace notes.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 |
+	\repeat volta 2 {
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	} \alternative {
+	{
+	s2 |
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	b2:m b2:m/d |
+	fis1:aug |
+	b2:m b2:m/d |
+	} \alternative {
+	{
+	fis1:m | \myEndLineVoltaNotLast
+	}
+	{
+	fis1:m | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	b2:m b2:m/d |
+	fis1:m |
+	b2:m b2:m/d |
+	fis1:m | \myEndLine
+	b2:m b2:m/d |
+	fis1:m |
+	b2:m b2:m/d |
+	fis1:m | \myEndLine
+	b4.:m b1*5/8:m/d |
+	fis1:m |
+	b4.:m b1*5/8:m/d |
+	fis1:m | \myEndLine
+	g2 d2 |
+	a2 b2:m |
+	g2 d2 |
+	a2 b2:m | \myEndLine
+	g2 d2 |
+	a2 b2:m |
+	g2 d2 |
+	a2 b2:m | \myEndLine
+	g2 d2 |
+	a1*5/8 b4.:m |
+	g2 d2 |
+	a2 b2:m | \myEndLine
+	g2 d2 |
+	a1*5/8 b4.:m |
+	g2 d2 |
+	} \alternative {
+	{
+	a2 b2:m | \myEndLine
+	b2:m b2:m/d |
+	fis1:aug |
+	b2:m b2:m/d |
+	fis1:m | \myEndLineVoltaNotLast
+	}
+	{
+	a2 b2:m | \myEndLineVoltaLast
+	}
+	}
+	b2:m b2:m/d |
+	fis1:m |
+	b2:m b2:m/d |
+	fis1:m | \myEndLine
+	g2 d2 |
+	a2 b2:m |
+	g2 d2 |
+	a2 b2:m | \myEndLine
+	g2 d2 |
+	a2 b2:m |
+	g2 d2 |
+	a2 b2:m | \myEndLine
+	g2 d2 |
+	a2 b2:m |
+	g2 d2 |
+	a2 b2:m | \myEndLine
+	\repeat volta 2 {
+	g2 d2 |
+	a1*5/8 b4.:m |
+	g2 d2 |
+	a2 b2:m | \myEndLine
+	g2 d2 |
+	a1*5/8 b4.:m |
+	g2 d2 |
+	} \alternative {
+	{
+	a2 b2:m | \myEndLineVoltaNotLast
+	}
+	{
+	a2 b2:m | \myEndLineVoltaLast
+	}
+	}
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key d \major
+
+	r8 fis'8 \grace { a'8 } g'8 fis'8 |
+	\repeat volta 2 {
+	\time 2/4 fis''4. d''8 |
+	d''8 e''8 d''8 cis''8 |
+	g''4. g'8 |
+	g'8 fis'8 ais'8 cis''8 |
+	e''8 e''8 d''8 ais'8 |
+	} \alternative {
+	{
+	cis''8 b'16 b'32 cis''32 b'16 ais'16 b'16 cis''16 |
+	\time 3/4 d''4. fis'8 \grace { a'8 } g'8 fis'8 |
+	}
+	{
+	\time 3/4 cis''8 b'16 b'32 cis''32 b'16 ais'16 b'16 cis''16 d''4 |
+	}
+	}
+	\repeat volta 2 {
+	\time 4/4 b'8 b'16 b'16 d''8 e''8 fis''8 fis''8 r8 e''8 |
+	fis''8 fis''8 r8 cis''8 r8 cis''8 r8 cis''8 |
+	b'8 b'16 b'16 d''8 e''8 fis''8 fis''8 r8 e''8 |
+	} \alternative {
+	{
+	fis''8 fis''8 r4 fis''16 a''16 fis''16 a''16 r4 |
+	}
+	{
+	fis'8 fis'8 r4 cis'4 cis'4 |
+	}
+	}
+	\repeat volta 2 {
+	cis'8. b16 ~ b4 r8. b16 b8 b16 b16 ~ |
+	b8 a8 ~ a4 r4 r16 a16 a16 a16 |
+	b8 a'8 e'8 d'16 e'16 ~ e'8 a'8 e'16 e'8 e'16 |
+	d'8 d'8 r4 cis'4 cis'4 |
+	cis'8. b16 ~ b4 r4. b16 b16 |
+	b8 a8 ~ a4 r4. b16 b16 ~ |
+	b8 a'8 e'8 d'16 e'16 ~ e'8 a'8 e'8 e'16 e'16 |
+	d'4 r4 g'16 fis'16 g'8 fis'4 |
+	fis'8 fis'8 fis'8 fis'8 fis'8 fis'8 fis'4 |
+	fis'8 fis'8 fis'8 fis'16 fis'16 ~ fis'8 fis'8 fis'4 |
+	fis'8 fis'8 fis'8 fis'8 fis'8 fis'8 fis'4 |
+	fis'8 fis'16 fis'16 fis'4 r8 g'8 g'8 fis'16 d'16 ~ |
+	d'8 g'8 g'8 fis'16 d'16 ~ d'4 r8 e'16 fis'16 |
+	e'8. cis'16 ~ cis'4 r8 g'8 g'8 fis'16 d'16 ~ |
+	d'8 g'8 g'8 fis'16 d'16 ~ d'4 r8 r16 fis'16 |
+	e'8. cis'16 ~ cis'4 r8 g'8 g'8 fis'16 d'16 |
+	d'8 g'8 g'8 fis'16 d'16 ~ d'8 g'8 g'8 fis'8 |
+	e'16 d'8 e'16 d'8 fis'8 r8 b8 b8 cis'16 d'16 ~ |
+	d'8 b8 b8 cis'16 d'16 ~ d'4 r8. fis'16 |
+	e'8. cis'16 ~ cis'4 r4. d'16 d'16 |
+	d'8. b16 ~ b8 d'16 d'16 d'8. b16 ~ b4 |
+	<a cis'>2 d'8 d'4 cis'8 |
+	d'16 cis'16 d'16 cis'16 d'8 b8 <d' fis'>16 <cis' e'>16 <d' fis'>16 <cis' e'>16 <d' fis'>8. <a~ cis'~>16 |
+	<a cis'>4 <cis' e'>4 a'16 fis'16 a'8 fis'8 d'16 d'16 |
+	d'8. b16 ~ b8 d'16 d'16 d'8. b16 ~ b4 |
+	<a cis'>2 d'8 d'4 cis'8 |
+	d'16 cis'16 d'16 cis'16 d'8 b8 <d' fis'>16 <cis' e'>16 <d' fis'>16 <cis' e'>16 <d' fis'>8. <a~ cis'~>16 |
+	} \alternative {
+	{
+	<a cis'>4 <cis' e'>4 a'16 fis'16 a'8 fis'8 b'8 |
+	b'8 b'16 b'16 d''8 e''8 fis''8 fis''8 r8 e''8 |
+	fis''8 fis''8 r8 cis''8 r8 cis''8 r8 cis''8 |
+	b'8 b'16 b'16 d''8 e''8 fis''8 fis''8 r8 e''8 |
+	fis'8 fis'8 r4 cis'4 cis'4 |
+	}
+	{
+	cis'4 r4 r8 b8 b8 cis'16 d'16 ~ |
+	}
+	}
+	d'8 b8 b8 cis'16 d'16 ~ d'4 r4 |
+	a'8. g'16 ~ g'8 fis'8 d'8 b8 b8 cis'16 d'16 ~ |
+	d'8 b8 b8 cis'16 d'16 ~ d'4 r4 |
+	a'8. g'16 ~ g'8 fis'8 d'8 b8 b8 cis'16 d'16 ~ |
+	d'8 b8 b8 cis'16 d'16 ~ d'4 r4 |
+	a'8. g'16 ~ g'8 fis'8 d'8 g'8 g'8 fis'16 d'16 ~ |
+	d'8 g'8 g'8 fis'16 d'16 ~ d'4 r8. fis'16 |
+	e'8. cis'16 ~ cis'4 r8 g'8 g'8 fis'16 d'16 ~ |
+	d'8 g'8 g'8 fis'16 d'16 ~ d'4 r8 fis'16 fis'16 |
+	e'8. cis'16 ~ cis'4 r8 g'8 g'8 fis'16 d'16 ~ |
+	d'8 g'8 g'8 fis'16 d'16 ~ d'4 r8. fis'16 |
+	e'8. cis'16 ~ cis'4 r8 g'8 g'8 fis'16 d'16 ~ |
+	d'8 g'8 g'8 fis'16 d'16 ~ d'8 g'8 g'8 fis'8 |
+	e'16 d'8 e'16 d'8 fis'8 r8 b8 b8 cis'16 d'16 ~ |
+	d'8 b8 b8 cis'16 d'16 ~ d'4 r8. fis'16 |
+	e'8. cis'16 ~ cis'4 r4. d'16 d'16 |
+	\repeat volta 2 {
+	d'8. b16 ~ b8 d'16 d'16 d'8. b16 ~ b4 |
+	<e a cis'>2 d'8 d'4 cis'8 |
+	d'16 cis'16 d'16 cis'16 d'8 b8 <d' fis'>16 <cis' e'>16 <d' fis'>16 <cis' e'>16 <d' fis'>8. <a~ cis'~>16 |
+	<a cis'>4 <cis' e'>4 a'16 fis'16 a'8 fis'8 d'16 d'16 |
+	d'8. b16 ~ b8 d'16 d'16 d'8. b16 ~ b4 |
+	<e a cis'>2 d'8 d'4 cis'8 |
+	d'16 cis'16 d'16 cis'16 d'8 b8 <d' fis'>16 <cis' e'>16 <d' fis'>16 <cis' e'>16 <d' fis'>8. <a~ cis'~>16 |
+	} \alternative {
+	{
+	<a cis'>4 r4 <fis b d'>4 r8 d'16 d'16 |
+	}
+	{
+	a4 r4 <fis b d'>4 r8 d'16 d'16 |
+	}
+	}
+	d'8. b16 ~ b4 r2 |
+	\endBar
+}
+{% endif %}

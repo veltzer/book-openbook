@@ -1,0 +1,184 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Being Good Isn't Good Enough"
+style = "Jazz"
+composer = "Jule Styne"
+poet = "Betty Comden, Adolph Green"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6cbc00fe-61a4-5543-9035-954df74fd16d"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jule Styne, Adolph Green, Betty Comden - Being Good Isn't Good Enough.mxl.
+	- source revision: http://wikifonia.org/node/17621/revisions/23374/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a1:m7 |
+	s2. d4:7 |
+	g1:maj7 |
+	e1:m6 | \myEndLine
+	a1:m7 |
+	s2. d4:7 |
+	d1:m7 |
+	s1 | \myEndLine
+	c2.:m7 f4:7.9- |
+	c2.:m7 f4:7.9- |
+	bes2.:6 d4:m |
+	g1:m7 | \myEndLine
+	e2.:9 b4:m7 |
+	s4 e2:7 e4:7.9- |
+	a2:7 a2:7.9- |
+	a2.:7 a4:7 | \myEndLine
+	s2. d4:9.5+ |
+	s2. d4:aug7 |
+	a1:m7 |
+	s2. d4:7 | \myEndLine
+	g1:maj7 |
+	e1:m6 |
+	a1:m7 |
+	s2. d4:7 | \myEndLine
+	d1:m7 |
+	s1 |
+	c2.:m7 f4:7.9- |
+	c2.:m7 f4:7.9- | \myEndLine
+	des1:maj7 |
+	f1:m6 |
+	aes1 |
+	aes2.:dim aes4 | \myEndLine
+	e1:7 |
+	s1 |
+	aes1 |
+	d2.:dim/ees aes4 | \myEndLine
+	e1:7 |
+	a1:9 |
+	a1:m7 |
+	s2. d4:7 | \myEndLine
+	g1:aug7 |
+	c1:maj7 |
+	c1:m6 |
+	d1:7.9- |
+	} \alternative {
+	{
+	g1:7 | \myEndLine
+	c1:9 |
+	c1:m |
+	d1:7 | \myEndLineVoltaNotLast
+	}
+	{
+	g4 g2:aug g4:6 |
+	a1:9 |
+	g2 e4 d4:m7 |
+	g1:maj7 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	g'4 fis'4 d'2 ~ |
+	d'2 g'4 fis'4 |
+	d'4. b8 b2 ~ |
+	b1 |
+	g'4 fis'4 d'2 ~ |
+	d'2 g'4 fis'4 |
+	f'4. c''8 c''2 ~ |
+	c''2. r4 |
+	bes'4 a'4 f'2 ~ |
+	f'4 bes'4 a'4 f'4 |
+	bes'4 a'4 f'2 |
+	r4 f'4 g'4 f'4 |
+	a'4 gis'4 e'2 ~ |
+	e'4 e'4 f'4 e'4 |
+	g'2. g'4 |
+	g'4 a'2 g'4 |
+	bes'1 ~ |
+	bes'2. r4 |
+	g'4 fis'4 d'2 ~ |
+	d'2 g'4 fis'4 |
+	d'4. b8 b2 ~ |
+	b1 |
+	g'4 fis'4 d'2 ~ |
+	d'2 g'4 fis'4 |
+	f'4. c''8 c''2 ~ |
+	c''2. r4 |
+	<bes' bes'>4 a'4 f'2 ~ |
+	f'4 bes'4 a'4 f'4 |
+	c''1 ~ |
+	c''2. r4 |
+	f'4 g'4 bes'4 as'4 |
+	d'2. es'4 |
+	e'1 ~ |
+	e'2. r4 |
+	f'4 g'4 bes'4 as'4 |
+	d'2. es'4 |
+	e'1 ~ |
+	e'2. r4 |
+	g'4 fis'4 d'2 ~ |
+	d'4 g'4 fis'4 d'4 |
+	b'4 ais'4 g'2 ~ |
+	g'4 b'4 ais'4 g'4 |
+	d''2. d''4 |
+	c''4 bes'2 a'4 |
+	} \alternative {
+	{
+	g'1 ~ |
+	g'1 ~ |
+	g'1 |
+	R1 |
+	}
+	{
+	b'1 ~ |
+	b'1 ~ |
+	b'1 ~ |
+	b'2 ~ b'4 r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

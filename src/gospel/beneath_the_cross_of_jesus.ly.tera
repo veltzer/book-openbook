@@ -1,0 +1,106 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Beneath The Cross Of Jesus"
+style = "Gospel"
+composer = "Frederick C. Maker"
+poet = "Elizabeth C. Clephane"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "11bd9be4-b74f-52d3-8452-5b1e02d467fb"
+location = "Wikifonia"
+copyright = "Public Domain"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Frederick C. Maker, Elizabeth C. Clephane - Beneath the Cross of Jesus.mxl.
+	- source revision: http://wikifonia.org/node/20835/revisions/27540/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 5, 6, 10, 11, 15, 16.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 c4 |
+	s2 fis2 |
+	c1 |
+	f2 g2 | \myEndLine
+	c2. |
+	c4/b |
+	a1:m |
+	s4 a4:7 d4 a4:m | \myEndLine
+	f2:6 f2:7 |
+	e2. |
+	s4 |
+	c1 | \myEndLine
+	s2 c2:7 |
+	f2 cis2 |
+	d2.:m |
+	s4 | \myEndLine
+	g1 |
+	c2 e4:dim f4 |
+	c2/g e4:m g4:7 |
+	c2.
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 4 g'4 |
+	g'4. g'8 fis'4 a'4 |
+	g'2 e'4 c'4 |
+	d'4. e'8 f'4 f'4 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) e'2. |
+	\set Timing.measureLength = #(ly:make-moment 1/4) e'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) c''4. c''8 c''4 b'4 |
+	a'4 g'4 f'4 e'4 |
+	d'4. d'8 dis'4 dis'4 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) e'2. |
+	\set Timing.measureLength = #(ly:make-moment 1/4) e'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) e'4. d'8 c'4 d'4 |
+	e'4 f'4 g'4 g'4 |
+	a'4. a'8 a'4 e'4 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) f'2. |
+	\set Timing.measureLength = #(ly:make-moment 1/4) f'8 f'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) b'4. a'8 g'4 f'4 |
+	e'4 e'4 g'4 \fermata f'8 f'8 |
+	e'4. c'8 e'4 d'4 |
+	c'2.
+	\endBar
+}
+{% endif %}

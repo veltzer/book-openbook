@@ -1,0 +1,169 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Anastasia"
+style = "Jazz"
+composer = "Alfred Newman"
+poet = "Paul Francis Webster"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "e50044b5-eb03-5ece-9562-9d02fb0535dd"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Alfred Newman, Paul Francis Webster - Anastasia.mxl.
+	- source revision: http://wikifonia.org/node/11080/revisions/14959/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 30, 34; the archive places successive symbols at the same offset.
+	- check the repeat ending after source measure 9: the archive omits a second-ending bracket after the backward repeat.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	cis1:m7.5- |
+	s1 |
+	fis1:7 | \myEndLine
+	s1 |
+	} \alternative {
+	{
+	b1:7 |
+	s1 |
+	e1:m6 | \myEndLine
+	s1 | \myEndLineVoltaLast
+	}
+	{
+	}
+	}
+	s1 |
+	s2 b2:7.9- |
+	e1:m |
+	s1 | \myEndLine
+	a2:m7 d2:7 |
+	s1 |
+	g1 |
+	s1 | \myEndLine
+	a2:m b2:7 |
+	s1 |
+	e1:m |
+	s1 | \myEndLine
+	d2:m6 e2:7 |
+	s1 |
+	a1:m |
+	s1 | \myEndLine
+	e1:m6 |
+	cis2:m7 fis2:7 |
+	b1:7 |
+	s1 | \myEndLine
+	cis2:m7.5- cis2:m7.5- |
+	s1 |
+	fis1:7 |
+	s1 | \myEndLine
+	b2:7 b2:7 |
+	s1 |
+	e1:m |
+	s1 | \myEndLine
+	e1:7.9- |
+	s1 |
+	a1:m |
+	s1 | \myEndLine
+	e1:m |
+	b1:7.9- |
+	e1:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r2 g'4. b'8 |
+	\repeat volta 2 {
+	cis''2 b'2 ~ |
+	b'2 b8 e'8 g'8 b'8 |
+	ais'1 ~ |
+	ais'2 fis'4. ais'8 |
+	} \alternative {
+	{
+	b'2 a'2 ~ |
+	a'2 b8 dis'8 fis'8 a'8 |
+	g'1 ~ |
+	g'2 g'4. b'8 |
+	}
+	{
+	}
+	}
+	b'2 a'2 ~ |
+	a'4 a'4 \tuplet 3/2 { a'4 g'4 fis'4 } |
+	e'1 |
+	r4 e'4 e'4 e'4 |
+	e'2 d'2 ~ |
+	d'4 c''4 \tuplet 3/2 { c''4 b'4 a'4 } |
+	g'1 ~ |
+	g'4 c'4 c'4 c'4 |
+	c'2 b2 ~ |
+	b4 a'4 \tuplet 3/2 { a'4 g'4 fis'4 } |
+	e'1 ~ |
+	e'4 e'4 dis'4 e'4 |
+	f'2 e'2 ~ |
+	e'4 d''4 \tuplet 3/2 { d''4 c''4 b'4 } |
+	a'1 ~ |
+	a'4 a'4 g'4 fis'4 |
+	e'2. e'4 |
+	\tuplet 3/2 { e'4 fis'4 e'4 } dis'4 e'4 |
+	fis'1 ~ |
+	fis'2 g'4 b'4 |
+	cis''2 b'2 ~ |
+	b'2 b8 e'8 g'8 b'8 |
+	ais'1 ~ |
+	ais'2 fis'4. ais'8 |
+	b'2 a'2 ~ |
+	a'2 b8 dis'8 fis'8 a'8 |
+	g'1 ~ |
+	g'2 \tuplet 3/2 { e'4 g'4 b'4 } |
+	d''2 c''2 ~ |
+	c''2 b'8 a'8 gis'8 b'8 |
+	a'1 ~ |
+	a'4 a'4 b'4 c''4 |
+	b'4 b4 e'4 g'4 |
+	b'4 a'4 \tuplet 3/2 { a'4 g'4 fis'4 } |
+	e'1 |
+	\endBar
+}
+{% endif %}

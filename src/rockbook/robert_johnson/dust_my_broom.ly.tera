@@ -1,0 +1,93 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Dust My Broom"
+style = "Rock"
+composer = "Robert Johnson"
+poet = "Robert Johnson"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "9e5b1251-1f88-5e06-ae15-7babf665e014"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Robert Johnson - Dust My Broom.mxl.
+	- source revision: http://wikifonia.org/node/810/revisions/1074/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- converted archived MusicXML forward elements to spacer rests.
+	- preserved irregular written bar length via Timing.measureLength at source measure 13.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	d1:7 |
+	g1:7 |
+	d1:7 | \myEndLine
+	s1 |
+	g1:7 |
+	s1 |
+	d1:7 | \myEndLine
+	s1 |
+	a1:7 |
+	g1:7 |
+	d2:7 g2:7 | \myEndLine
+	d\breve:7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 4 b'8 d''8 |
+	f''16 f''16 f''16 f''16 f''8 d''8 ~ d''4 b'8 d''8 |
+	f''8 d''4 g'8 ~ g'8 a'8 d'4 ~ |
+	d'4 r4 r2 |
+	r2 r4 b'8 d''8 |
+	f''16 f''16 f''16 f''16 f''8 d''8 ~ d''4 b'8 d''8 |
+	f''4 d''4 g'8 a'4 d'8 ~ |
+	d'4 r4 r2 |
+	r2 r8 f''8 \tuplet 3/2 { f''8 d''8 f''8 } |
+	\tuplet 3/2 { e''8 d''8 e''8 } cis''8 a'8 ~ a'8 g'4. |
+	r8 d''8 f''8 d''8 \tuplet 3/2 { g'8 a'8 d'8 ~ } d'4 ~ |
+	d'4 r4 r2 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) r1 s1 |
+	\endBar
+}
+{% endif %}

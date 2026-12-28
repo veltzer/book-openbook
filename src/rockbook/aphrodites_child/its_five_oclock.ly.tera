@@ -1,0 +1,143 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "It's Five O'Clock"
+style = "Rock"
+composer = "Vangelis"
+poet = "Richard Francis"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "f2933c22-22b8-5eb2-97b9-6b3241d9fa80"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Richard Francis, Vangelis Papathanassiou - It's Five O'Clock.mxl.
+	- source revision: http://wikifonia.org/node/8484/revisions/11762/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify editorial chord spacing in measures 15, 19, 23; the archive places successive symbols at the same offset.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	aes2 ees2 |
+	f2:m ees2 |
+	}
+	\repeat volta 2 {
+	aes2 ees2/g |
+	f2:m des4 ees4 | \myEndLine
+	aes2 ees2/g |
+	f2:m des4 ees4 |
+	aes2 ees2/g |
+	f2:m des4 ees4 | \myEndLine
+	aes2 ees2/g |
+	f2:m des4 ees4 |
+	aes1 |
+	aes1:7 | \myEndLine
+	des2 aes2/c |
+	bes2:m aes2 |
+	ees2/g aes2/f |
+	ees2 ees2:7/des | \myEndLine
+	aes2 aes2/g |
+	f2:m ees2 |
+	des4. aes4./c aes8/bes aes8 |
+	ees2:sus4 ees2 | \myEndLine
+	aes2 c2:m/g |
+	f2:m ees2 |
+	des4. aes4./c aes8/bes aes8 |
+	ees4:sus4 ees2. | \myEndLine
+	}
+	aes2 ees2/g |
+	f2:m des4 ees4 |
+	ges1:6/aes |
+	s1 | \myEndLine
+	f1:5.2 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key as \major
+
+	\repeat volta 2 {
+	es'2 bes2 |
+	es'2 bes2 |
+	}
+	\repeat volta 2 {
+	as'4 bes'8 c''16 as'16 ~ as'4 bes'8 c''16 as'16 ~ |
+	as'4 bes'8 c''8 des''8 c''8 bes'4 |
+	as'4 r8 bes'16 c''16 as'4 bes'8 c''8 |
+	as'4 bes'8 c''8 des''8 c''16 bes'16 ~ bes'16 as'8. |
+	as''4. g''8 f''16 es''8. c''8 bes'8 |
+	as'4. bes'16 c''16 des''8 c''8 bes'8 c''8 |
+	<as' as''>4 g''8 f''8 es''4 c''8 bes'8 |
+	\textMark \markup { \musicglyph "scripts.coda" } as'4 bes'8 c''8 des''8 c''8 bes'8 c''8 |
+	es'1 |
+	as''4 c'''4 des'''4 es'''4 |
+	des'''2 c'''2 |
+	bes''4 des''4 as''4 f''4 |
+	g''1 ~ |
+	g''4 g''4 as''4 bes''8 as''8 |
+	c'''4. bes''16 as''16 c'''8 bes''4 bes''16 as''16 |
+	c'''8 bes''16 as''16 ~ as''8 bes''16 as''16 c'''8. des'''16 c'''16 bes''16 as''8 |
+	des''2. ~ des''8 f''16 es''16 |
+	f''8 es''8 ~ es''4 ~ es''8 g''8 as''8 bes''8 |
+	c'''4. bes''16 as''16 c'''8 bes''4 bes''16 as''16 |
+	c'''8 bes''16 as''16 ~ as''8 bes''16 as''16 c'''8. des'''16 c'''16 bes''16 as''8 |
+	des''2. ~ des''8 f''16 es''16 |
+	f''8 es''8 ~ es''2. |
+	}
+	\textMark \markup { \musicglyph "scripts.coda" } as''4 ^ "Coda" g''8 f''8 es''4 c''8 bes'8 |
+	as'4 bes'8 c''8 des''8 c''8 bes'8 c''8 |
+	bes''1 ~ |
+	bes''1 |
+	a''1 ~ |
+	a''1 |
+	f''1 ~ |
+	f''1 ~ |
+	f''4 r4 r2 |
+	\endBar
+}
+{% endif %}

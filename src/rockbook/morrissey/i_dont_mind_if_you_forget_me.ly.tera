@@ -1,0 +1,111 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "I Don't Mind If You Forget Me"
+style = "Rock"
+composer = "Stephen Street"
+poet = "Morrissey"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "4c70dbeb-b281-53be-844e-d4b403e22e51"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Stephen Street, MORRISSEY - I DON'T MIND IF YOU FORGET ME.mxl.
+	- source revision: http://wikifonia.org/node/15630/revisions/20805/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 5, 12: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a2 e2 |
+	fis4:m d2. |
+	a2 e2 |
+	fis4:m d2. | \myEndLine
+	a2 e2:6 |
+	fis4:m d2. |
+	a2 e2 |
+	fis4:m d2. | \myEndLine
+	e1 |
+	fis1:m |
+	d1 |
+	a1 | \myEndLine
+	cis1:m |
+	fis1:m |
+	cis1:m |
+	d1 | \myEndLine
+	}
+	a2 e2 |
+	fis2:m d2 |
+	a2 e2 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\repeat volta 2 {
+	r2 e''4 cis''8 a'8 ~ |
+	a'8 fis'8 ~ fis'2. |
+	cis''8 cis''8 cis''4 d''8 cis''8 b'8 cis''8 ~ |
+	cis''16 a'8. ~ a'2 a'8 b'8 |
+	b'8 cis''8 cis''4 cis''8 b'8 ~ b'8 b'8 |
+	cis''8 d''8 cis''2 cis''8 cis''8 |
+	e''8 cis''8 cis''4 e''8 cis''8 ~ cis''8 a'8 ~ |
+	a'8 fis'8 ~ fis'2. |
+	r8 b'8 b'8 b'8 b'8 b'8 ~ b'8 a'8 |
+	cis''8 a'8 a'8 a'8 ~ a'4 a'4 |
+	d''8 cis''8 r8 d''8 r8 cis''8 ~ cis''8 cis''8 ~ |
+	cis''8 b'8 a'2 cis''4 |
+	cis''8 b'8 ~ b'8 a'8 ~ a'8 gis'8 ~ gis'8 a'8 |
+	a'8 r16 fis'16 ~ fis'2 r8 cis''8 |
+	cis''4 cis''4 cis''8 b'8 r8 b'8 |
+	a'8 a'8 ~ a'8 a'8 cis''8. cis''16 ~ <a' cis''>4 |
+	}
+	d''8 cis''8 r8 cis''8 d''8 cis''8 ~ cis''8 cis''16 cis''16 |
+	d''8 cis''8 cis''8 cis''8 d''4 cis''8 e''8 |
+	e''2 r4 r4 |
+	r4 r4 r4 d''4 |
+	\endBar
+}
+{% endif %}

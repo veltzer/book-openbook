@@ -1,0 +1,165 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Somewhere In Time"
+style = "Pop"
+composer = "John Barry"
+poet = "B. A. Robertson"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "fdc5055e-5495-5e23-be79-10b5e61028e9"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/John Barry, B. A. Robertson - Somewhere In Time.mxl.
+	- source revision: http://wikifonia.org/node/6391/revisions/8860/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept archived grace notes as LilyPond grace notes.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	c1 |
+	a1:m |
+	f1 | \myEndLine
+	d1:m |
+	d1:m |
+	g1:7 |
+	c1 | \myEndLine
+	s1 |
+	f1 |
+	d1:m |
+	a1:m | \myEndLine
+	f1 |
+	e1 |
+	b1:7 |
+	g1:7 | \myEndLine
+	s1 |
+	c1 |
+	a1:m |
+	f1 | \myEndLine
+	d1:m |
+	d1:m |
+	g1:7 |
+	c1 | \myEndLine
+	s1 |
+	f1 |
+	d1:m |
+	a1:m | \myEndLine
+	f1 |
+	e1 |
+	b1:7 |
+	g1:7 | \myEndLine
+	s1 |
+	a1:m |
+	f1 |
+	d1:m | \myEndLine
+	g1:7 |
+	a1:m |
+	d1:m |
+	e1:7 | \myEndLine
+	s1 |
+	c1 |
+	a1:m |
+	f1 | \myEndLine
+	d2:m g2:7 |
+	c1 |
+	s4 bes2.:13.5- |
+	c1:6/d | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r4 c'4 d'4 e'4 |
+	b'1 ~ |
+	b'4 c''4 b'4. g'8 |
+	d'4. e'8 e'2 ~ |
+	e'2 \tuplet 3/2 { a4 b4 c'4 } |
+	d'4. e'8 d'4. e'8 |
+	d'4. a'8 b4. b'8 |
+	g'1 ~ |
+	g'2 \tuplet 3/2 { e'4 f'4 g'4 } |
+	a'1 ~ |
+	a'4 d''4 c''4. b'8 |
+	c''2 g'2 ~ |
+	g'4 c''4 b'4. a'8 |
+	b'2. gis'4 |
+	b'4. fis'8 \tuplet 3/2 { fis'4 gis'4 a'4 } |
+	b'1 ~ |
+	b'2 \tuplet 3/2 { c'4 d'4 e'4 } |
+	b'1 ~ |
+	b'4 c''4 b'4. g'8 |
+	d'4. e'8 e'2 ~ |
+	e'2 \tuplet 3/2 { a4 b4 c'4 } |
+	d'4. e'8 d'4. e'8 |
+	d'4. a'8 b4. b'8 |
+	g'1 ~ |
+	g'2 \tuplet 3/2 { e'4 f'4 g'4 } |
+	a'1 ~ |
+	a'4 d''4 c''4. b'8 |
+	c''2 g'2 ~ |
+	g'4 c''4 b'4. a'8 |
+	b'2. gis'4 |
+	b'4. fis'8 \tuplet 3/2 { fis'4 gis'4 a'4 } |
+	b'1 ~ |
+	b'8 r8 e''4 d''4. g'8 |
+	e''1 ~ |
+	e''4 e'4 f'4. e''8 |
+	d''1 ~ |
+	d''2 e'4. d''8 |
+	c''4. a'8 c''4. a'8 |
+	c''4. d'8 \tuplet 3/2 { d''4 b'4 a'4 } |
+	b'1 ~ |
+	b'2 \tuplet 3/2 { c'4 d'4 e'4 } |
+	b'1 ~ |
+	b'4 c''4 b'4. g'8 |
+	d''2 e''8 e''4. ~ |
+	e''4 f''4 f''4. e''8 |
+	g''1 |
+	r4 g'2 ~ <e' g'>4 |
+	g'1 ~ |
+	g'4 \grace { c''8 } c'''2 r4 |
+	\endBar
+}
+{% endif %}

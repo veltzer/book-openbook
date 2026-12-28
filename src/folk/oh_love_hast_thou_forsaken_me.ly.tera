@@ -1,0 +1,138 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Oh Love, Hast Thou Forsaken Me"
+style = "Folk"
+composer = "William Bowers"
+poet = "William Bowers"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "6604bac9-8f91-51dc-a0e7-d080168b7a76"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/William Bowers - Oh Love, Hast Thou Forsaken Me.mxl.
+	- source revision: http://wikifonia.org/node/11256/revisions/15190/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat ending after source measure 9: the archive omits a second-ending bracket after the backward repeat.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	\repeat volta 2 {
+	d2:m7 g2:7 |
+	c2:maj7 c2:6 |
+	d2:m7 g2:7 | \myEndLine
+	c1:maj7 |
+	f2:6 e2:7 |
+	a2:m a2:9 |
+	d2:m7 e2:m7 |
+	} \alternative {
+	{
+	d4:m7 g2.:7 | \myEndLineVoltaLast
+	}
+	{
+	}
+	}
+	d4:m7.5- c2. |
+	d1*5/8:m7 g4.:7 |
+	c1:maj7 |
+	d2:m7 g2:11 | \myEndLine
+	c1:maj7 |
+	fis2:m7 b2:7 |
+	e2:m ees2:aug |
+	d1*5/8:11 d4.:9 | \myEndLine
+	d2..:m7 cis8:dim |
+	d2:m7 g2:7 |
+	c2:maj7 c2:6 |
+	d2:m7 g2:7 | \myEndLine
+	c4:maj7 c2.:7 |
+	f2:6 e2:7 |
+	a2:m a2:7 |
+	d2:m7 ees2:dim | \myEndLine
+	c4:maj7 a2.:7.9- |
+	d2:m7 g2:7.9- |
+	c1:maj7 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	r2 r4 r8 g'8 |
+	\repeat volta 2 {
+	\tuplet 3/2 { a'4 a'4 a'4 } a'8 g'4 f'8 |
+	g'4 g'8 g'8 g'4 ~ \tuplet 3/2 { g'8 e'8 c'8 } |
+	f'4. f'8 f'8 e'4 d'8 |
+	\tuplet 3/2 { e'8 f'8 g'8 ~ } g'2 e'8 c'8 |
+	d'4 d'8 d'8 d'4 e'8 d'8 |
+	\tuplet 3/2 { c'4 e'4 g'4 } b'4. a'8 |
+	c''4. a'8 g'4. e'8 |
+	} \alternative {
+	{
+	d'8 e'8 d'2 g'8 gis'8 |
+	}
+	{
+	}
+	}
+	c'8 d'8 c'2 r8 c'8 |
+	d'2 ~ d'8 e'8 b8 d'8 |
+	e'8 g'8 ~ g'2. |
+	e'4. c'8 \tuplet 3/2 { d'8 e'8 c'8 ~ } c'8 d'8 |
+	e'2. r8 g'8 |
+	fis'4 g'8 e'8 ~ e'4. f'8 |
+	g'4 a'4 b'4. c''8 |
+	d''2 b'8 g'4 e'8 |
+	g'2. r8 g'8 |
+	\tuplet 3/2 { a'4 a'4 a'4 } a'8 g'4 f'8 |
+	g'4 g'8 g'8 g'4 ~ \tuplet 3/2 { g'8 e'8 c'8 } |
+	f'8 f'4 f'8 f'8 e'4 d'8 |
+	\tuplet 3/2 { e'8 f'8 g'8 ~ } g'2 e'8 c'8 |
+	d'4 d'8 d'8 d'4 e'8 d'8 |
+	\tuplet 3/2 { c'4 e'4 g'4 } b'4 ~ \tuplet 3/2 { b'8 a'8 b'8 } |
+	c''4 ~ \tuplet 3/2 { c''8 a'8 b'8 } c''4 \tuplet 3/2 { c''8 a'8 c''8 } |
+	\tuplet 3/2 { e''8 e''8 e''8 ~ } e''2 r8 e'8 |
+	e'4. c'8 e'4. c'8 |
+	e'8 e'8 e'2. ~ |
+	e'2 r2 |
+	\endBar
+}
+{% endif %}

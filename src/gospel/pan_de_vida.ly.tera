@@ -1,0 +1,214 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Pan De Vida"
+style = "Gospel"
+composer = "Bob Hurd"
+poet = "Pia Moriarty, Bob Hurd"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "ddc7542f-a5e6-5ac0-9fae-bed5d980e0a4"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Bob Hurd, Pia Moriarty - Pan de Vida.mxl.
+	- source revision: http://wikifonia.org/node/20193/revisions/26663/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept multi-pass repeat endings using LilyPond volta syntax.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the repeat ending after source measure 52: the archive omits a second-ending bracket after the backward repeat.
+	- check the first ending at source measure 31: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 g2:7sus4 |
+	\repeat volta 4 {
+	c2. |
+	s2. |
+	s2. | \myEndLine
+	f2. |
+	g2. |
+	g2.:7sus4 |
+	g2.:7 | \myEndLine
+	s2. |
+	d2.:m |
+	d2.:m7+ |
+	d2.:m7 | \myEndLine
+	g2. |
+	c2. |
+	s2. |
+	c2.:7 | \myEndLine
+	s2. |
+	f2. |
+	f2./e |
+	d2.:m7 | \myEndLine
+	e2.:7 |
+	a2.:m |
+	a2.:m/g |
+	d2.:7/fis | \myEndLine
+	s2. |
+	c2. |
+	s2. |
+	d2.:m7 | \myEndLine
+	g2.:7sus4 |
+	c2. |
+	} \alternative {
+	\volta 1,2,3 {
+	s2. |
+	d2.:m7 | \myEndLine
+	g2.:7sus4 |
+	f2. |
+	bes2./f |
+	f2. | \myEndLine
+	bes2./f |
+	f2. |
+	g2.:7/f |
+	c2. | \myEndLine
+	c2./bes |
+	a2.:m |
+	a2.:m/g |
+	d2.:sus4 | \myEndLine
+	d2.:7 |
+	d2.:m |
+	e2.:m |
+	f2. | \myEndLine
+	g2. |
+	g2.:maj7 |
+	g2.:7 |
+	g2.:sus4 | \myEndLineVoltaLast
+	}
+	\volta 4 {
+	}
+	}
+	s2. |
+	s2. |
+	d2.:7 |
+	s2. | \myEndLine
+	c2. |
+	s2. |
+	d2.:m7 |
+	g2.:7 | \myEndLine
+	c2. |
+	s2. |
+	d2.:m7 |
+	g2.:7sus4 | \myEndLine
+	c2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 130
+	\time 3/4
+	\key c \major
+
+	\partial 2 c'4 d'4 |
+	\repeat volta 4 {
+	e'2. |
+	e'2. ~ |
+	e'4 d'4 e'4 |
+	f'2 e'4 |
+	d'2. ~ |
+	d'2. ~ |
+	d'2. |
+	r4 d'4 e'4 |
+	f'2. |
+	f'2. |
+	r4 e'4 f'4 |
+	g'2 f'4 |
+	e'2. ~ |
+	e'2. ~ |
+	e'2. |
+	r4 f'4 g'4 |
+	a'2. |
+	a'2. ~ |
+	a'2 a'4 |
+	gis'4 a'4 b'4 |
+	c''2. ~ |
+	c''2. |
+	r2 r8 a'8 |
+	a'4 b'4 c''4 |
+	g'2. ~ |
+	g'2. |
+	r4 e'4 e'4 |
+	f'4 e'4 d'4 |
+	c'2. ~ ^ "4. To CODA" |
+	} \alternative {
+	\volta 1,2,3 {
+	c'2. |
+	R2. |
+	r2 c'4 |
+	a'4 a'4 a'4 |
+	a'4 g'4 f'4 |
+	f'2. ~ |
+	f'2 f'4 |
+	a'4 a'8 ~ a'8 a'4 |
+	a'4 g'4 f'4 |
+	g'2. ~ |
+	g'2 r4 |
+	c''4 c''4 c''4 |
+	c''4 b'4 a'4 |
+	a'2. ~ |
+	a'4 g'4 fis'4 |
+	g'2. |
+	g'4 g'4 g'4 |
+	g'4 f'4 e'4 |
+	d'2. ~ |
+	d'2. |
+	d'2. |
+	r4 c'4 d'4 |
+	}
+	\volta 4 {
+	}
+	}
+	\textMark \markup { \musicglyph "scripts.coda" } c'2. ~ |
+	c'2. |
+	r2 r8 a'8 |
+	a'4 b'4 c''4 |
+	g'2. ~ |
+	g'2. |
+	r4 e'4 e'4 |
+	f'4 e'4 d'4 |
+	c'2. ~ |
+	c'2. |
+	R2. |
+	R2. |
+	R2. |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,117 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Pieces"
+style = "Rock"
+composer = "Deryck Whibley, Greig Nori"
+poet = "Deryck Whibley, Greig Nori"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "fbeb2eb3-bda2-5136-9211-59f963b1d324"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Deryck Whilbey, Greig Nori - Pieces.mxl.
+	- source revision: http://wikifonia.org/node/1213/revisions/1607/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 15, 18: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a1:m |
+	\repeat volta 2 {
+	f1:sus2 |
+	c1:1.5 |
+	g1/b | \myEndLine
+	a1:m |
+	f1:sus2 |
+	c1 |
+	g1/b | \myEndLine
+	a1:m |
+	f1:sus2 |
+	c1 |
+	g1/b | \myEndLine
+	f1:sus2 |
+	s1 |
+	c1 |
+	g1/b | \myEndLine
+	f1:sus2 |
+	s1 |
+	c1 |
+	g1/b | \myEndLine
+	f1:1.5 |
+	s1 |
+	a1:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \minor
+
+	<a e' a'>1 |
+	\repeat volta 2 {
+	<f c' g'>1 |
+	<g c' g'>1 |
+	<b d' g'>1 |
+	r4 r8 c'8 g'8 e'8 e'8 e'8 |
+	f'8 e'4 d'8 d'8 c'8 d'8 e'8 |
+	f'8 e'4 r8 e'8 e'8 e'8 d'8 ~ |
+	d'8 e'4 d'8 ~ d'8 d'8 e'8 c'8 |
+	c'4 r8 c'8 g'8 e'8 e'8 e'8 |
+	f'8 e'4 d'8 d'8 c'8 d'8 e'8 |
+	f'8 e'4. r8 e'8 e'8 e'8 |
+	f'4 e'8 d'8 ~ d'8 d'8 e'8 c'8 |
+	c'4 r8 g'8 a'8 b'4 b'8 |
+	c''4 <b' d''>4 <a' c''>8 <g' c''~>8 <a' c''>8 <g'~ c''>8 |
+	<g' c''>2 r8 <c' c''>8 <c' c''>8 <f' b'~>8 |
+	<g' b'>4 <f' b'>8 <e'~ b'~>8 <e' b'>8 <e' b'>8 <f' b'>8 <e'~ c''~>8 |
+	<e' c''>4 r4 a'8 b'4 b'8 |
+	c''4 <b' d''>4 <a' c''>8 <g' c''~>8 <a' c''>8 <g'~ c''>8 |
+	<g' c''>2 r8 <c' c''>8 <c' c''>8 <f' b'~>8 |
+	<g' b'>4 <f' b'>8 <e'~ b'~>8 <e' b'>8 <e' b'>8 <f' b'>8 <e'~ c''~>8 |
+	<e' c''>2 r8 c'8 c'8 e'8 |
+	f'4 e'8 d'8 ~ d'8 d'8 e'8 c'8 |
+	c'2 r2 |
+	}
+	\endBar
+}
+{% endif %}

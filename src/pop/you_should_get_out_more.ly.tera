@@ -1,0 +1,171 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "You Should Get Out More"
+style = "Pop"
+composer = "Les Kettley"
+poet = "Les Kettley"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "726ec62f-61f7-52b5-938f-760e86cd0de7"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Les Kettley - You should get out more.mxl.
+	- source revision: http://wikifonia.org/node/4486/revisions/6050/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 21, 40.
+	- kept multi-pass repeat endings using LilyPond volta syntax.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+	- check the repeat end: the archive marks no backward repeat at the end of the first ending; it was assumed at source measure 40.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 4 {
+	s2 e2:7 |
+	d1 |
+	g2 a2:7 |
+	d1 | \myEndLine
+	s1 |
+	d1 |
+	s1 |
+	g1 | \myEndLine
+	s1 |
+	a1:7 |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	d1:7 |
+	s1 |
+	g1 | \myEndLine
+	s2 e2:7 |
+	d1 |
+	s2 a2:7 |
+	d1 | \myEndLine
+	s2 g2:9 |
+	s2 g2:7 |
+	s2 a2:m7 |
+	s1 | \myEndLine
+	d2:7 g2 |
+	s1 |
+	s2 a2:m7 |
+	s1 | \myEndLine
+	d2:7 g2 |
+	g1:7 |
+	s2 c2 |
+	s2 c2:m | \myEndLine
+	s2 g2 |
+	s2 a2:7 |
+	s2 a2:m7 |
+	} \alternative {
+	\volta 1,2,3 {
+	s2 d2:7 | \myEndLine
+	s2 g2 |
+	s1 |
+	a1:7 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	\volta 4 {
+	d1:7 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	s2 g2 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 160
+	\time 4/4
+	\key d \major
+
+	\repeat volta 4 {
+	r4 d''4 cis''4 b'4 |
+	a'2 fis'2 |
+	b'8 g'8 r4 cis''8 a'8 r4 |
+	d''1 |
+	r4 cis'4 d'4 e'4 |
+	fis'1 |
+	r2 g'4 fis'4 |
+	e'1 |
+	r2 cis'4 d'4 |
+	e'1 |
+	r4 g'4 fis'4 e'4 |
+	d'1 |
+	r2 fis'4 g'4 |
+	a'2 fis'2 ~ |
+	fis'2 b'4 a'4 |
+	b'1 |
+	r4 d''4 cis''4 b'4 |
+	a'2 fis'2 ~ |
+	fis'2 cis''4 e''4 |
+	d''1 ~ |
+	\key g \major d''2 e''4 d''4 |
+	b'4 a'4 g'2 |
+	e'4 fis'4 g'8 e'8 r4 |
+	e'2. g'4 |
+	fis'4 e'4 d'2 ~ |
+	d'1 |
+	e'4 fis'4 g'8 e'8 r4 |
+	e'2 r4 fis'4 |
+	g'4 a'4 b'2 ~ |
+	b'1 |
+	d''4 c''4 b'8 g'8 r4 |
+	g'2 b'8 g'8 r4 |
+	g'2 b'8 g'8 r4 |
+	g'2 b'8 g'8 r4 |
+	g'2 b'8 g'8 r4 |
+	} \alternative {
+	\volta 1,2,3 {
+	g'2 b'4 a'4 |
+	g'4 a'4 g'2 ~ |
+	g'2 fis'4 g'4 |
+	a'1 ~ |
+	\key d \major a'1 |
+	}
+	\volta 4 {
+	\key d \major a'4 b'4 c''2 ~ |
+	}
+	}
+	c''1 |
+	fis''2 g''2 ~ |
+	g''1 |
+	\endBar
+}
+{% endif %}

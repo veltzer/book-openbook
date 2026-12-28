@@ -1,0 +1,137 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Children"
+style = "Pop"
+composer = "Robert Miles"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "3fee0fca-fd81-565f-9520-8d7c5d3168a2"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Robert Miles - Children.mxl.
+	- source revision: http://wikifonia.org/node/21636/revisions/28622/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	des1 |
+	bes1:m |
+	f1:m7 |
+	s1 | \myEndLine
+	des1:maj7 |
+	bes1:m |
+	f1:m7 |
+	s1 | \myEndLine
+	des1 |
+	bes1:m |
+	f1:m7 |
+	s1 | \myEndLine
+	des1:maj7 |
+	bes1:m |
+	f1:m7 |
+	s1 | \myEndLine
+	}
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 125
+	\time 4/4
+	\key as \major
+
+	\repeat volta 2 {
+	f'1 |
+	r2 as'4 g'8 es'8 ~ |
+	es'1 |
+	r2 as'4 g'8 c'8 ~ |
+	c'1 |
+	r2 as'4 g'8 as8 ~ |
+	as1 ~ |
+	as2. f'16 g'16 as'16 c''16 |
+	f'1 ~ |
+	f'2 as'4 g'8 es'8 ~ |
+	es'1 ~ |
+	es'2. r8 des'16 c'16 |
+	des'4 c'8 as8 ~ as2 ~ |
+	as8 g'8 ~ g'4 as'4 c''8 f'8 ~ |
+	f'1 ~ |
+	f'2. f'16 g'16 as'16 c''16 |
+	}
+	as'8 f'8 as'8 f'8 as'8 f'8 as'8 f'8 |
+	<g' bes'>8 f'8 <g' bes'>8 f'8 <g' bes'>8 f'8 <g' bes'>8 f'8 |
+	<as' c''>8 f'8 <as' c''>8 f'8 <as' c''>8 f'8 <as' c''>8 f'8 |
+	<g' bes'>8 f'8 <g' bes'>8 f'8 <g' bes'>8 f'8 <g' bes'>8 f'8 |
+	as'8 f'8 as'8 f'8 as'8 f'8 as'8 f'8 |
+	<g' bes'>8 f'8 <g' bes'>8 f'8 <g' bes'>8 f'8 <g' bes'>8 f'8 |
+	<as' c''>8 f'8 <as' c''>8 f'8 <as' c''>8 f'8 <as' c''>8 f'8 |
+	<bes' es''>8 g'8 <bes' es''>8 g'8 <bes' es''>8 g'8 f'16 g'16 as'16 c''16 |
+	\repeat volta 2 {
+	f''4 r4 r2 |
+	es''8 bes'8 r8 des''8 r8 as'8 r8 des''8 |
+	c''4 r4 r2 |
+	r2 r4 f'16 g'16 as'16 c''16 |
+	f''4 r4 r2 |
+	es''8 bes'8 r8 des''8 r8 c''8 r8 as'8 |
+	f'4 r4 r2 |
+	r2 r4 f'16 g'16 as'16 c''16 |
+	}
+	\endBar
+}
+{% endif %}

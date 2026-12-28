@@ -1,0 +1,106 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Old MacDonald Had A Farm"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b9ebb813-782b-5ca6-9605-8f74fc831c0c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/traditional nursery song - Old MacDonald Had a Farm.mxl.
+	- source revision: http://wikifonia.org/node/21739/revisions/28740/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- preserved irregular written bar length via Timing.measureLength at source measures 4, 5, 9, 10.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2 |
+	c4 g4 |
+	a4:7 d4:7 |
+	g4. | \myEndLine
+	\repeat volta 2 {
+	s8 |
+	g2 |
+	c4 g4 |
+	a4:7 d4:7 | \myEndLine
+	g4. |
+	s8 |
+	g8 c8 g4 |
+	g8 c8 g4 | \myEndLine
+	g8 c8 g4 |
+	g8 c8 g4 |
+	g2 |
+	c4 g4 | \myEndLine
+	a4:7 d4:7 |
+	g2 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key g \major
+
+	<g' g'>8 g'8 g'8 d'8 |
+	e'8 e'8 d'4 |
+	b'8 b'8 a'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/8) g'4. |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) d'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) g'8 g'8 g'8 d'8 |
+	e'8 e'8 d'4 |
+	b'8 b'8 a'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/8) g'4. |
+	\set Timing.measureLength = #(ly:make-moment 1/8) d'16 d'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) g'8 g'8 g'8 d'16 d'16 |
+	g'8 g'8 g'4 |
+	g'16 g'16 g'8 g'16 g'16 g'8 |
+	g'16 g'16 g'16 g'16 g'8 g'8 |
+	g'8 g'8 g'8 d'8 |
+	e'8 e'8 d'4 |
+	b'8 b'8 a'8 a'8 |
+	g'2 |
+	}
+	\endBar
+}
+{% endif %}

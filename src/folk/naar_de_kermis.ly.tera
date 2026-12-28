@@ -1,0 +1,160 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Naar De Kermis"
+style = "Folk"
+composer = "Johann Schrammel"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a98c0957-4a95-5716-a9a1-0257f726308b"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/J. Schramml - NAAR DE KERMIS.mxl.
+	- source revision: http://wikifonia.org/node/8755/revisions/12109/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept the written key and meter changes at source measure 20.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:7 |
+	s1 |
+	\repeat volta 2 {
+	c1 |
+	s2 g2 | \myEndLine
+	s1 |
+	s2 c2 |
+	s1 |
+	s4 c4:dim g2 | \myEndLine
+	d2:7 g2 |
+	d2:7 g2 |
+	}
+	\repeat volta 2 {
+	c1 |
+	g1:7 | \myEndLine
+	s1 |
+	c1 |
+	s2 c2:7 |
+	f2 b2:7 | \myEndLine
+	c1 |
+	} \alternative {
+	{
+	d4:m g4:7 c2 | \myEndLineVoltaNotLast
+	}
+	{
+	d4:m g4:7 c4 c4:7 | \myEndLineVoltaLast
+	}
+	}
+	f1 |
+	s1 |
+	f1 |
+	c1:7 | \myEndLine
+	s1 |
+	f1 |
+	s1 |
+	c1:7 | \myEndLine
+	s1 |
+	f1 |
+	f1 |
+	c1:7 | \myEndLine
+	s1 |
+	f1 |
+	s1 |
+	d2:7 g4:m bes4:m | \myEndLine
+	f2 c2:7 |
+	f4 c4 f2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	g8. a16 b8 c'8 d'8 e'8 f'8 g'8 |
+	a'4 b'4 c''4 r8 <e' g'>8 |
+	\repeat volta 2 {
+	<e' g'>8 <e' g'>8 r8 <e' gis'>8 <e' a'>8 <e' a'>8 r8 <e' g'>8 |
+	<e' g'>8 <e' c''>8 <e' b'>8 <e' a'>8 <f' b'>4. <f' g'>8 |
+	<f' g'>8 <f' g'>8 r8 <f' gis'>8 <f' a'>8 <f' a'>8 r8 <f' g'>8 |
+	<f' g'>8 <a' f''>8 <g' e''>8 <fis' dis''>8 <g' e''>4 r8 <e' g'>8 |
+	<e' g'>8 <e' g'>8 r8 <e' gis'>8 <e' a'>8 <e' a'>8 r8 <e' g'>8 |
+	<e' g'>8 <e' g' c''>8 <dis' b'>8 <dis' a'>8 <d' b'>4 r8 <fis' d''>8 |
+	<fis' d''>8 <e' c''>8 r8 <e' c''>8 <e' c''>8 <d' b'>8 r8 <d' b'>8 |
+	<c' a'>8 <e' c''>8 <d' b'>8 <c' a'>8 <b g'>4 r8 <b g'>8 |
+	}
+	\repeat volta 2 {
+	<c'' e''>4. <gis' b'>8 <a' c''>8 <g' c''>8 <e' g'>8 <c' e'>8 |
+	<b f'>8. <f' g'>16 <f' g'>8 <f' g'>8 <f' g'>2 |
+	<b' f''>4. <gis' b'>8 <a' c''>8 <g' b'>8 <f' a'>8 <f' g'>8 |
+	<c' e'>8. <e' g'>16 <e' g'>8 <e' g'>8 <e' g'>2 |
+	<c'' e''>4 r8 <e' g'>8 <g' bes'>8 <g' bes'>8 <g' bes'>8 <g' bes'>8 |
+	<c' f' a'>8. <f' a' d''>16 <f' a' d''>8 <f' a' d''>8 <fis' a' dis''>4. <fis' a' dis''>8 |
+	e''8. c''16 b'8 a'8 g'8 f'8 e'8 d'8 |
+	} \alternative {
+	{
+	<d' f' a'>4 <f' g' b'>4 <e' g' c''>4 r4 ^ "Fine" ^ "D.C." |
+	}
+	{
+	<d' f' a'>4 <f' g' b'>4 <e' g' c''>4 c''16 cis''16 d''16 e''16 |
+	}
+	}
+	\key f \major f''4 d''4 c''4 a'4 |
+	f'4 d'4 c'4 a4 |
+	<a' c''>4 <a' f''>8 <a' cis''>8 <a' d''>4 <a' f''>4 |
+	<bes' e''>2 <c'' bes''>2 |
+	<bes' c''>4 <bes' e''>8 <bes' cis''>8 <bes' d''>4 <bes' e''>4 |
+	<a' c''>2 <a' f''>2 |
+	<a' f''>4 <a' e''>8 <a' d''>8 <a' cis''>4 <a' d''>8 <a' f''>8 |
+	<bes' e''>4 <bes' cis''>4 <bes' d''>2 |
+	<bes' e''>4 <bes' cis''>4 <bes' d''>2 |
+	<a' d''>4 <gis' b'>4 <a' c''>2 |
+	<a' c''>4 <a' f''>8 <a' cis''>8 <a' d''>4 <a' f''>4 |
+	<bes' e''>2 <c'' bes''>2 |
+	<bes' c''>4 <bes' e''>8 <bes' cis''>8 <bes' d''>4 <bes' e''>4 |
+	<a' c''>2 <a' f''>2 |
+	<c' f' a'>4 <c' f' a'>8 <c' f' a'>8 <c' e' a'>4 <c' dis' a'>4 |
+	<d' fis' c''>4. <d' fis' ces''>8 <d' g' bes'>4 <bes des' f'>4 |
+	<c' f' a'>4. <a c' f'>8 <bes e' g'>4 <e' bes' c''>4 |
+	<a' c'' f''>4 <bes' c'' e''>4 <a' c'' f''>8 <a' c'' f''>16 <a' c'' f''>16 <a' c'' f''>4 ^ "D.C. al Fine" |
+	\endBar
+}
+{% endif %}

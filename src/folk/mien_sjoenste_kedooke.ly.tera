@@ -1,0 +1,177 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Mien Sjoenste Kedooke"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "a45b5555-eb62-570c-ae20-45cf8a87afc1"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Unknown - MIEN SJOENSTE KEDOOKE.mxl.
+	- source revision: http://wikifonia.org/node/8750/revisions/12082/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f1 |
+	s1 |
+	c1:7 |
+	s1 | \myEndLine
+	bes1 |
+	s1 |
+	f1 |
+	s1 | \myEndLine
+	\repeat volta 2 {
+	f1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	c1:7 |
+	s1 | \myEndLine
+	bes1 |
+	s1 |
+	f1 |
+	s1 | \myEndLine
+	s1 |
+	c1:7 |
+	f1 |
+	s1 | \myEndLine
+	f1 |
+	s1 |
+	c1:7 |
+	s1 | \myEndLine
+	bes1 |
+	s1 |
+	f1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	c1:7 |
+	s1 | \myEndLine
+	bes1 |
+	c1:7 |
+	} \alternative {
+	{
+	f1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	bes1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	f1 |
+	s1 |
+	bes1 | \myEndLine
+	s1 |
+	c1:7 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	<f' a'>2 <f' a'>4 <f' a'>4 |
+	<f' a'>4. <e'~ g'~>8 <e' g'>4 <d' f'>4 |
+	<c'~ e'~>1 |
+	<c' e'>1 |
+	<d' f'>2 <d' f'>4 <d' f'>4 |
+	<d' f'>4. <c'~ e'~>8 <c' e'>4 <bes d'>4 |
+	<a~ c'~>1 |
+	<a c'>2. r8 c'8 |
+	\repeat volta 2 {
+	a4 a8 a8 a4 bes4 |
+	c'4 c'8 c'8 d'4 c'4 |
+	bes4. a8 ~ a2 ~ |
+	a2. r8 c'8 |
+	a4 a8 a8 a4 bes4 |
+	c'4 c'8 c'8 d'4. c'8 |
+	e'1 ~ |
+	e'2. r8 e'8 |
+	f'4 f'8 f'8 f'4 f'4 |
+	f'4 f'8 f'8 e'4. d'8 |
+	d'4. c'8 ~ c'2 ~ |
+	c'2. r8 c'8 |
+	a4 a8 a8 g4 a4 |
+	bes4 bes8 bes8 a4 g4 |
+	f1 ~ |
+	f1 |
+	\textMark \markup { \musicglyph "scripts.segno" } a'4. a'8 ~ a'4 a'4 |
+	a'4. g'8 ~ g'4 f'4 |
+	f'4. e'8 ~ e'2 ~ |
+	e'1 |
+	f'4. f'8 ~ f'4 f'4 |
+	f'4. e'8 ~ e'4 d'4 |
+	c'1 ~ |
+	c'1 |
+	a'4. a'8 ~ a'4 a'4 |
+	a'4. g'8 ~ g'4 f'4 |
+	f'4. e'8 ~ e'2 ~ |
+	e'1 |
+	d'4. e'8 ~ e'4 f'4 |
+	e'4. f'8 ~ f'4 g'4 |
+	} \alternative {
+	{
+	f'1 ~ |
+	f'2. r8 c'8 ^ "Fine" |
+	}
+	{
+	f'4. d'8 ~ d'4 e'4 |
+	}
+	}
+	f'4. e'8 ~ e'4 d'4 |
+	d'4. c'8 ~ c'2 ~ |
+	c'1 |
+	f'4. d'8 ~ d'4 e'4 |
+	f'4. e'8 ~ e'4 f'4 |
+	g'1 ~ |
+	\textMark \markup { \musicglyph "scripts.segno" } g'1 |
+	\endBar
+}
+{% endif %}

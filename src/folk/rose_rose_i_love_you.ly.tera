@@ -1,0 +1,203 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Rose, Rose, I Love You"
+style = "Folk"
+composer = "Chen Gexin"
+poet = "Wilfred Thomas"
+piece = "Folk"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b513b766-8e16-5027-98fc-c25858c7e334"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Chinese Folk Song, English: Wilfred Thomas - Rose, Rose, I Love You.mxl.
+	- source revision: http://wikifonia.org/node/18166/revisions/24068/view.
+	- taken from the archive for the folk book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 18.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1 |
+	s2. g4:7 |
+	s1 |
+	s1 | \myEndLine
+	c1 |
+	f1 |
+	c1 |
+	g1:7 | \myEndLine
+	c2 a2:m |
+	e1:m |
+	f2:6 b2:7 |
+	e1:m | \myEndLine
+	c1 |
+	a1:m |
+	f2:6 g2:7 |
+	} \alternative {
+	{
+	c1 | \myEndLineVoltaNotLast
+	}
+	{
+	c1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	c1 |
+	f2 g2:7 |
+	s1 |
+	c2 a2:m | \myEndLine
+	g1:7 |
+	c1 |
+	s2 a2:m |
+	e1:m | \myEndLine
+	c2 e2:m |
+	f2 g2:7 |
+	s1 |
+	c2 a2:m | \myEndLine
+	g1:7 |
+	c1 |
+	s2 a2 |
+	f1:6 | \myEndLine
+	s2 g2:7 |
+	c1 |
+	s2. g4:7 |
+	s1 | \myEndLine
+	s1 |
+	c1 |
+	f1 |
+	c1 | \myEndLine
+	g1:7 |
+	c2 a2:m |
+	e1:m |
+	f2:6 b2:7 | \myEndLine
+	e1:m |
+	c1 |
+	a1:m |
+	f2:6 g2:7 |
+	} \alternative {
+	{
+	c1 | \myEndLineVoltaNotLast
+	}
+	{
+	c2 a2:m | \myEndLineVoltaLast
+	}
+	}
+	e2:m a2:m |
+	f2.:6 g4:7 |
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key c \major
+
+	\repeat volta 2 {
+	c'2 c'4. d'8 |
+	e'4 g'2 g'4 |
+	d''4. e''8 d''8 b'8 a'4 |
+	g'1 |
+	c'2 e'4 g'4 |
+	a'4 c''2. |
+	g'2 a'8 c''8 e'4 |
+	d'1 |
+	e'4 g'4 a'4 c''4 |
+	g'4 a'4 g'4 e'4 |
+	d'4 e'4 g'4 fis'4 |
+	e'1 |
+	c'4 d'4 e'4 g'4 |
+	a'4 c''2 e''4 |
+	d''2 g'2 |
+	} \alternative {
+	{
+	c''2. r4 |
+	}
+	{
+	c''2. r4 |
+	}
+	}
+	\repeat volta 2 {
+	c''2 b'2 |
+	a'2 d'2 |
+	b'2 a'2 |
+	g'2 c'2 |
+	d'4 e'4 g'4 g'4 |
+	c'4 d'4 e'2 |
+	g'2 a'4 a'4 |
+	e'1 |
+	c''2 b'2 |
+	a'2 d'2 |
+	b'2 a'2 |
+	g'2 c'2 |
+	d'4 e'4 g'4 g'4 |
+	c'4 d'4 e'2 |
+	g'2 a'2 |
+	d'1 ~ |
+	d'4 r4 r2 |
+	c'2 c'4. d'8 |
+	e'4 g'2 g'4 |
+	d''4. e''8 d''8 b'8 a'4 |
+	g'1 |
+	c'2 e'4 g'4 |
+	a'4 c''2. |
+	g'2 a'8 c''8 e'4 |
+	d'1 |
+	e'4 g'4 a'4 c''4 |
+	g'4 a'4 g'4 e'4 |
+	d'4 e'4 g'4 fis'4 |
+	e'1 |
+	c'4 d'4 e'4 g'4 |
+	a'4 c''2 e''4 |
+	d''2 g'2 |
+	} \alternative {
+	{
+	c''2. r4 |
+	}
+	{
+	c''1 |
+	}
+	}
+	R1 |
+	R1 |
+	R1 |
+	\endBar
+}
+{% endif %}

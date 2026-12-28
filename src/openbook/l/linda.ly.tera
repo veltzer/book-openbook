@@ -1,0 +1,150 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Linda"
+style = "Jazz"
+composer = "Jack Lawrence"
+poet = "Jack Lawrence"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "773cbbf3-504a-5267-86e0-f77c50a88918"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Jack Lawrence - Linda.mxl.
+	- source revision: http://wikifonia.org/node/10979/revisions/14821/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 8, 24.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	g1 |
+	g1 |
+	g2 gis2:dim | \myEndLine
+	a1:m7 |
+	d1:7 |
+	d1:7 |
+	d1*15/16:7 | \myEndLine
+	g1 |
+	c1 |
+	g1 |
+	d1:7 | \myEndLine
+	e1:m |
+	b1:7 |
+	e1:m |
+	a1:7 | \myEndLine
+	d1:7 |
+	g1 |
+	g1 |
+	g2 gis2:dim | \myEndLine
+	a1:m7 |
+	d1:7 |
+	d1:7 |
+	d1*15/16:7 | \myEndLine
+	g1 |
+	c1 |
+	g1 |
+	g2. d4:m | \myEndLine
+	e1:7 |
+	a1:m7 |
+	a2:m7 d2:7 |
+	} \alternative {
+	{
+	g2 gis2:dim | \myEndLine
+	a2.:m d4:7 | \myEndLineVoltaNotLast
+	}
+	{
+	g2 a2:dim7 | \myEndLineVoltaLast
+	}
+	}
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 8 cis'8 |
+	\repeat volta 2 {
+	d'8. g'16 a'8 b'8 ~ b'4. cis'8 |
+	d'8. g'16 a'8 b'8 ~ b'4. cis'8 |
+	d'8. g'16 a'8 b'8 ~ b'8. c''16 b'8 b'8 ~ |
+	b'8 a'4. ~ a'4. cis'8 |
+	d'8. a'16 b'8 c''8 ~ c''4. cis'8 |
+	d'8. a'16 b'8 c''8 ~ c''4. cis'8 |
+	\set Timing.measureLength = #(ly:make-moment 15/16) d'8. a'16 b'8 c''8 ~ c''8. d''16 c''8 b'16 ~ |
+	\set Timing.measureLength = #(ly:make-moment 1/1) b'8 g'4. ~ g'4 g'4 |
+	e''8 d''4 c''4 e''4. |
+	d''8 b'4. ~ b'4. d'8 |
+	d''8. d'16 c''8. d'16 b'8. d'16 a'8 g'8 ~ |
+	g'1 |
+	c''8 b'4 a'4 c''4. |
+	b'8 g'4. ~ g'2 |
+	a'8. g'16 cis'8. e'16 a'8. cis'16 e'8 a'8 ~ |
+	a'2. r8 cis'8 |
+	d'8. g'16 a'8 b'8 ~ b'4. cis'8 |
+	d'8. g'16 a'8 b'8 ~ b'4. cis'8 |
+	d'8. g'16 a'8 b'8 ~ b'8. c''16 b'8 b'8 ~ |
+	b'8 a'4. ~ a'4. cis'8 |
+	d'8. a'16 b'8 c''8 ~ c''4. cis'8 |
+	d'8. a'16 b'8 c''8 ~ c''4. cis'8 |
+	\set Timing.measureLength = #(ly:make-moment 15/16) d'8. a'16 b'8 c''8 ~ c''8. d''16 c''8 b'16 ~ |
+	\set Timing.measureLength = #(ly:make-moment 1/1) b'8 g'4. ~ g'4 g'4 |
+	e''8 d''4 c''4 e''4. |
+	d''8 b'4. ~ b'4. d'8 |
+	d''8. d'16 c''8. d'16 b'8. d'16 a'8 as'8 ~ |
+	as'2 ~ as'4. cis'8 |
+	e'8. a'16 c''8 e''8 ~ e''8. c''16 a'8 e'8 ~ |
+	e'2 fis'4. g'8 ~ |
+	} \alternative {
+	{
+	g'2 ~ g'2 ~ |
+	g'2. r8 cis'8 |
+	}
+	{
+	g'2 ~ g'2 ~ |
+	}
+	}
+	g'2. r4 |
+	\endBar
+}
+{% endif %}

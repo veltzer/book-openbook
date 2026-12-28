@@ -1,0 +1,213 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "They Won't Go When I Go"
+style = "Pop"
+composer = "Stevie Wonder"
+poet = "Yvonne Wright"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "752b5c72-22d0-58a1-91b8-324b60ef01b5"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Stevie Wonder - They Won't Go When I Go.mxl.
+	- source revision: http://wikifonia.org/node/22074/revisions/29128/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measure 29: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+	- check the repeat ending after source measure 25: the archive omits a second-ending bracket after the backward repeat.
+	- check the first ending at source measure 19: the archived bracket stops before its repeat sign and was extended to it.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	fis2:m cis4:7/gis |
+	fis2:m/a b4:m6 |
+	fis2:m/cis d4:dim |
+	a2/e cis4:7 | \myEndLine
+	fis2:m gis4:m |
+	a2 b4:m |
+	fis2:m/cis b4:m |
+	a2 gis4:m | \myEndLine
+	fis2:m cis4:7/gis |
+	fis2:m/a b4:m6 |
+	fis2:m/cis d4:dim |
+	a2/e cis4:7 | \myEndLine
+	fis2:m b4 |
+	e2 a4 |
+	d2 g4 |
+	c2 f4 | \myEndLine
+	bes2 ees4 |
+	gis2 cis4 |
+	} \alternative {
+	{
+	fis2.:m |
+	s2. | \myEndLine
+	fis2:m cis4:7/gis |
+	a2 b4:m |
+	fis2:m/cis b4:m |
+	a2/e cis4:7 | \myEndLine
+	fis2.:m | \myEndLineVoltaLast
+	}
+	{
+	}
+	}
+	fis2.:m |
+	s2. |
+	fis2.:m |
+	d2. | \myEndLine
+	fis2.:m |
+	b2.:7 |
+	fis2.:m |
+	d2. | \myEndLine
+	fis2.:m |
+	b2. |
+	e2. |
+	e2./gis | \myEndLine
+	a2. |
+	d2. |
+	cis2. |
+	c2. | \myEndLine
+	b2. |
+	s2. |
+	fis2.:m |
+	s2. | \myEndLine
+	fis2.:m |
+	a2. |
+	fis2.:m |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key a \major
+
+	\repeat volta 2 {
+	\textMark \markup { \musicglyph "scripts.segno" } fis'8 fis'8 fis'8 gis'16 fis'16 f'8 cis'8 |
+	a'8 a'8 a'8 b'16 a'16 gis'8 cis'8 |
+	cis''8 cis''8 cis''8 d''16 cis''16 b'8 cis'8 |
+	e''8 e''8 e''8 fis''8 cis''8 b'16 a'16 ~ |
+	a'4 r4 b'4 |
+	cis''2 d''4 |
+	e''2 d''4 |
+	cis''2 b'4 |
+	fis'8 fis'8 fis'8 gis'16 fis'16 f'8 cis'8 |
+	a'8 a'8 a'8 b'16 a'16 gis'8 cis'8 |
+	cis''8 cis''8 cis''8 d''16 cis''16 b'8 cis'8 ^ "To Coda" |
+	e''8 e''8 e''8 fis''8 cis''8 b'16 a'16 ~ |
+	a'4 r8 cis'8 a'4 |
+	gis'4 r8 d'8 g'4 |
+	fis'4 r4 f'4 |
+	e'4 r4 dis'4 |
+	d'4 r4 cis'4 |
+	c'4 r2 |
+	} \alternative {
+	{
+	cis'8 fis'8 fis'2 |
+	R2. |
+	a'2 b'4 |
+	cis''2 d''4 |
+	e''2 fis''4 |
+	e''2 d''4 |
+	cis''2. |
+	}
+	{
+	}
+	}
+	a'8 b'8 cis''8 e''8 fis''8 a''8 |
+	fis''2. |
+	r8 fis''16 gis''16 fis''8 gis''16 a''16 ~ a''16 fis''8 fis''16 ~ |
+	fis''16 d''16 fis''16 gis''16 fis''8 gis''16 a''16 gis''16 fis''16 fis''8 ~ |
+	fis''16 cis''16 fis''16 e''16 fis''4 ~ fis''8 fis''16 b''16 ~ |
+	b''8 gis''16 gis''16 fis''2 |
+	r8 fis''16 gis''16 fis''16 gis''16 a''16 gis''16 fis''16 fis''8. |
+	r8 fis''16 gis''16 a''16 a''8. ~ a''16 fis''16 e''16 fis''16 ~ |
+	fis''16 e''16 fis''16 e''16 fis''16 e''16 fis''16 fis''16 b''4 ~ |
+	b''16 fis''8. ~ fis''4 \tuplet 3/2 { fis''8 fis''8 fis''8 } |
+	fis''8 e''8 ~ e''8 cis''16 e''16 cis''16 e''8 gis''16 ~ |
+	gis''2 cis''16 e''16 fis''8 ~ |
+	fis''4 e''8 a'8 cis''8 b'8 |
+	a'2 cis''8 e''8 |
+	b'4 a'4 cis''8 b'8 |
+	a'2 r8 d'16 d'16 |
+	d'4 d'4 cis'4 |
+	cis'8 a'8 ~ a'4. d''8 |
+	b'16 a'16 fis'8 ~ fis'2 |
+	R2. |
+	R2. |
+	R2. |
+	R2. |
+	r2 r8 cis'8 ^ "D.S. al Coda" |
+	\textMark \markup { \musicglyph "scripts.coda" } e''8 e''8 e''8 e''8 a''4 |
+	fis''4 r8 cis'8 a'4 |
+	gis'4 r8 d'8 g'4 |
+	fis'4 r4 f'4 |
+	e'4 r4 dis'4 |
+	d'4 r4 cis'4 |
+	c'4 fis''2 ~ |
+	fis''2 a''8 fis''8 |
+	fis''2. |
+	bes'2 b'4 |
+	cis''2 d''4 |
+	e''2 fis''4 |
+	e''2 cis''8 b'8 |
+	a'8 gis'8 a'8 gis'8 f'8 cis'8 |
+	fis'2. |
+	\endBar
+}
+{% endif %}

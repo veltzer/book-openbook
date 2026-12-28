@@ -1,0 +1,126 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Wonderwall"
+style = "Rock"
+composer = "Noel Gallagher"
+poet = "Noel Gallagher"
+piece = "Rock"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "b5d9b4d6-84f3-52c1-8422-491cb9e39e3c"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Oasis - Wonderwall.mxl.
+	- source revision: http://wikifonia.org/node/92/revisions/22449/view.
+	- taken from the archive for the rock book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 12, 13.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	e2:m7 g2 |
+	d2:sus4 a2:7sus4 |
+	e2:m7 g2 |
+	d2:sus4 a2:7sus4 | \myEndLine
+	\repeat volta 2 {
+	e2:m7 g2 |
+	d2:sus4 a2:7sus4 |
+	e2:m7 g2 |
+	d2:sus4 a2:7sus4 | \myEndLine
+	e2:m7 g2 |
+	d2:sus4 a2:7sus4 |
+	c2:5.9 d2:sus4 |
+	a2..:7sus4 | \myEndLine
+	}
+	s8 |
+	c2:5.9 d2:sus4 |
+	e1:m7 |
+	c2:5.9 d2:sus4 | \myEndLine
+	e1:m7 |
+	c2:5.9 d2:sus4 |
+	g4 g4/fis e4:m7 g4 |
+	a1:7sus4 | \myEndLine
+	c2:5.9 e2:m7 |
+	g2 e2:m7 |
+	c2:5.9 e2:m7 |
+	g2 e2:m7 | \myEndLine
+	c2:5.9 e2:m7 |
+	g2 e2:m7 |
+	c2:5.9 e2:m7 |
+	g2 e2:m7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	r2 r2 |
+	r2 r2 |
+	r2 r2 |
+	r2 r2 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) r8 b'8 a'8. g'16 a'16 g'16 a'16 g'16 a'8 a'16 g'16 |
+	a'16 g'16 a'16 g'16 a'8 b'16 g'16 g'4 r4 |
+	r8 b'8 a'8. g'16 a'16 g'16 a'16 g'16 a'8 a'16 g'16 |
+	a'16 g'16 a'16 g'16 a'8 b'16 g'16 g'4 r4 |
+	b'16 d''16 b'16 d''16 d''8 d''16 e''16 e''8 d''16 b'16 b'8 g'8 |
+	a'8. a'16 a'8 b'16 g'16 g'8 r16 e'16 e'8. e'16 |
+	g'8 e'8 ~ e'4 r2 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) r2 r4. |
+	}
+	\set Timing.measureLength = #(ly:make-moment 1/8) fis'16 g'16 ~ |
+	\set Timing.measureLength = #(ly:make-moment 1/1) g'8 a'16 e'16 ~ e'8 fis'16 g'16 ~ g'8 a'16 e'16 ~ e'8 fis'16 g'16 ~ |
+	g'8 e'8 ~ e'4 r4 r8 fis'16 g'16 ~ |
+	g'8 a'16 e'16 ~ e'8 fis'16 g'16 ~ g'8 a'16 e'16 ~ e'8 fis'16 g'16 ~ |
+	g'8 e'8 ~ e'4 r2 |
+	g'8 a'16 e'16 ~ e'8 fis'16 g'16 ~ g'8 a'16 e'16 ~ e'8 d'16 b'16 |
+	b'8 b'16 a'16 ~ a'8 a'16 g'16 g'8 g'16 g'16 a'16 b'8 a'16 ~ |
+	a'8 g'16 e'16 ~ e'4 r4 r16 b'16 b'8 |
+	b'8. g'16 g'4 r2 |
+	r4 r8 e'16 g'16 g'16 e'16 g'16 e'16 g'8 g'8 |
+	b'8. g'16 g'4 r2 |
+	r4 r8 b'8 c''8 d''4 g'8 ~ |
+	g'2 r2 |
+	r4 b'8 b'8 c''8 b'4 b'8 |
+	b'16 a'16 g'8 g'4 r2 |
+	r2 r2 |
+	\endBar
+}
+{% endif %}

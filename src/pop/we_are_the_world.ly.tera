@@ -1,0 +1,134 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "We Are The World"
+style = "Pop"
+composer = "Michael Jackson, Lionel Richie"
+poet = "Michael Jackson, Lionel Richie"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "4bc835cd-ca18-5f8b-aef1-9740f2d9f1ce"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Lionel Richie, Michael Jackson - We are the world.mxl.
+	- source revision: http://wikifonia.org/node/11297/revisions/15238/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 19.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	e1 |
+	a4/e b4/e e2 |
+	a2 b2 |
+	e4 b4/e e2 | \myEndLine
+	cis1:m |
+	gis1:m7 |
+	fis1:m7 |
+	} \alternative {
+	{
+	b2:5.4 b2 | \myEndLineVoltaNotLast
+	}
+	{
+	b2:5.4 b4. e8/gis | \myEndLineVoltaLast
+	}
+	}
+	a2 b2 |
+	e4 a4/e e4 e4/gis |
+	a2 b2 |
+	e4 a2/e e4 | \myEndLine
+	cis1:m |
+	gis1:m7 |
+	fis2:m7 a2/b |
+	e1 | \myEndLine
+	e1 |
+	bes2 c2 |
+	f1 |
+	bes2 c2 | \myEndLine
+	f1 |
+	d1:m |
+	a1:m7 |
+	g2:m7 bes2/c | \myEndLine
+	f1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 76
+	\time 4/4
+	\key e \major
+
+	\repeat volta 2 {
+	fis'16 gis'16 fis'16 gis'16 ~ gis'2 r8 fis'16 gis'16 |
+	a'8 a'16 b'16 ~ b'16 b'16 gis'8 ~ gis'4 r8 gis'16 fis'16 |
+	e'4. gis'8 fis'8. e'16 fis'16 e'16 fis'8 |
+	gis'2 r4 gis'8 b'8 |
+	cis''8 gis'16 gis'16 ~ gis'8 gis'8 ~ gis'4 r8 gis'16 cis''16 |
+	b'4 ~ b'16 cis''16 b'16 a'16 gis'4. fis'8 |
+	e'4 r8. e'16 a'8 gis'16 a'16 ~ a'16 a'8 b'16 ~ |
+	} \alternative {
+	{
+	b'1 |
+	}
+	{
+	<e' fis' b'>2 r8. gis'16 fis'8 e'16 cis'16 ~ |
+	}
+	}
+	cis'2 r8. gis'16 fis'8 e'16 cis'16 ~ |
+	cis'8 b4. r8. gis'16 fis'8 e'16 cis'16 ~ |
+	cis'16 a16 cis'16 a16 cis'16 dis'16 e'16 dis'16 ~ dis'8 e'16 fis'16 ~ fis'16 dis'8 cis'16 ~ |
+	cis'8 b4. r4 gis'8 b'8 |
+	cis''8 gis'16 gis'16 ~ gis'8 gis'8 ~ gis'4 r8 cis''8 |
+	b'8 cis''16 b'16 ~ b'16 a'8 gis'16 ~ gis'4 r8 fis'16 e'16 ~ |
+	e'16 cis'16 e'16 cis'16 e'16 fis'16 gis'16 fis'16 ~ fis'8 e'16 e'16 ~ e'16 dis'8 e'16 ~ |
+	e'2 \tuplet 3/2 { <a cis' e'>4 <b dis' e'>4 <a cis' e'>4 } |
+	e'2 r8. a'16 g'8 f'16 d'16 ~ |
+	\key f \major d'2 r8. a'16 g'8 f'16 d'16 ~ |
+	d'8 c'4. r8. a'16 g'8 f'16 d'16 ~ |
+	d'16 bes16 d'16 bes16 d'16 e'16 f'16 e'16 ~ e'8 f'16 g'16 ~ g'16 e'8 d'16 ~ |
+	d'8 c'4. ~ c'4 a'8 c''8 |
+	d''8 a'16 a'16 ~ a'8 a'8 ~ a'4 r8 d''8 |
+	c''8 d''16 c''16 ~ c''16 bes'8 a'16 ~ a'4 r8 g'16 f'16 ~ |
+	f'16 d'16 f'16 d'16 f'16 g'16 a'16 g'16 ~ g'8 f'16 f'16 ~ f'16 e'8 f'16 |
+	c'2 r2 |
+	\endBar
+}
+{% endif %}

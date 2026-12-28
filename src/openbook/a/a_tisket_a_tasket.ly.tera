@@ -1,0 +1,154 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "A-Tisket, A-Tasket"
+style = "Jazz"
+composer = "Ella Fitzgerald, Van Alexander"
+poet = "Ella Fitzgerald, Van Alexander"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "49b7c4ef-3bce-5a74-b68e-9fa3c867a092"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Ella Fitzgerald, Van Alexander - A-Tisket A-Tasket.mxl.
+	- source revision: http://www.wikifonia.org/node/2026/revisions/2601/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- converted archived MusicXML forward elements to spacer rests.
+	- preserved irregular written bar length via Timing.measureLength at source measures 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 8, 16, 20: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 bes4:aug7 |
+	\repeat volta 2 {
+	ees2. aes1 |
+	ees2. bes1:7 |
+	ees2. aes1 | \myEndLine
+	ees2. e1:dim |
+	f2:m7 bes1*5/4:7 |
+	f2:m7 bes1*5/4:7 |
+	f4:m7 bes1.:7 | \myEndLine
+	ees8 e4.:dim bes8:7/f bes1*9/8:aug7 |
+	ees2. aes1 |
+	ees2. bes1:7 |
+	ees2. aes1 | \myEndLine
+	ees2. e1:dim |
+	f2:m7 bes1*5/4:7 |
+	f2:m7 bes1*5/4:7 |
+	f4:m7 bes1.:7 | \myEndLine
+	ees2 ees1*5/4:7 |
+	aes1.. |
+	aes1..:m6 |
+	ees4. ees1*11/8:maj7 | \myEndLine
+	ees2.:7 ees1:aug7 |
+	aes2 aes1*5/4:aug |
+	aes1..:m6 |
+	ees2 c1*5/4:m7 | \myEndLine
+	f8:7 f4:7.5- bes4.:7 bes4:aug7 |
+	ees2. aes4 |
+	ees2. bes4:7 |
+	ees2. aes4 | \myEndLine
+	ees2. e4:dim |
+	f2:m7 bes2:7 |
+	f2:m7 bes2:7 |
+	s1 | \myEndLine
+	ees1 |
+	}
+	aes1:6 |
+	ees1 |
+	aes1:6 | \myEndLine
+	ees1 |
+	aes1:6 |
+	ees1 |
+	aes4.:6 b2:7 bes8:7 | \myEndLine
+	s8 ees1*5/8 bes4:aug7 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key es \major
+
+	\partial 4 bes'4 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 7/4) bes'2 g'4 c''4 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) bes'4. g'4. as'4 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) bes'4 bes'4 g'4 c''4 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) bes'4. g'4. g'4 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) as'4 as'4 as'4 f'4 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) as'4 as'4 as'4 f'4 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) as'4 bes'4 g'4 f'8 g'8 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) g'8 bes'4. ~ bes'8 bes'4. s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) bes'2 g'4 c''4 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) bes'4. g'4. as'4 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) bes'4 bes'4 g'4 c''4 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) bes'4. g'4. g'4 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) as'4 as'4 as'4 f'4 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) as'4 as'4 as'4. f'8 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) as'4 bes'4 g'4 f'8 g'8 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) g'8 es'4. r4 es'8 es'8 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) as'8 as'8 as'4 c''4 c''4 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) b'4 c''8 as'8 ~ as'4. fis'8 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) g'8 bes'4 g'4 bes'4 g'8 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) g'8 es'4 f'4 es'8 f'4 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) as'4 as'4 as'8 as'4. s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) b'4 as'8 c''8 ~ c''2 s2. |
+	\set Timing.measureLength = #(ly:make-moment 7/4) g'4 bes'4 bes'4 c''4 s2. |
+	\set Timing.measureLength = #(ly:make-moment 1/1) g'8 es'4 f'4. bes'4 |
+	bes'2 g'4 c''4 |
+	bes'4. g'4. as'4 |
+	bes'4 bes'4 g'4 c''4 |
+	bes'4. g'4. g'4 |
+	as'4 as'4 as'4 f'4 |
+	as'4 as'4 as'4. f'8 |
+	bes'4 as'4 g'4 f'4 |
+	es'4 r4 r8. bes16 c'8. es'16 ~ |
+	}
+	es'4 r4 es''4 c''4 |
+	es''4. c''8 r8. bes16 c'8. es'16 ~ |
+	es'2 es''4 c''4 |
+	es''4. c''8 r8. bes16 c'8. es'16 ~ |
+	es'2 es''4 c''4 |
+	es''4. c''4 bes'4 c''8 |
+	es''8 c''4 ges'4 es'4 f'8 ~ |
+	f'8 es'8 ~ es'2 r4 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,236 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "The Anchor Holds"
+style = "Gospel"
+composer = "Lawrence Chewning, Ray Boltz"
+piece = "Gospel"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "df7bdd6b-d392-5f23-a9f4-ea394d5f50bf"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Lawrence Chewning & Ray Boltz 1994 - The Anchor Holds.mxl.
+	- source revision: http://wikifonia.org/node/20289/revisions/26798/view.
+	- taken from the archive for the gospel book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 16.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- check source measures 9, 13, 17, 24, 27, 34, 41, 45, 58, 65, 72, 74: the MusicXML ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1:5.2 |
+	c1:5.2/g |
+	g1:5.2 |
+	c1:5.2/g | \myEndLine
+	\repeat volta 2 {
+	g1:5.2 |
+	c1:5.2/g |
+	g1:5.2 |
+	c1:5.2/g | \myEndLine
+	g2:5.2 d2/fis |
+	e1:m7 |
+	d1 |
+	d1:7 | \myEndLine
+	a2.:m g4 |
+	d2/fis d2:7 |
+	g4. d1*5/8/fis |
+	e2:m | \myEndLine
+	c1 |
+	d1 |
+	g1 |
+	c1/d | \myEndLine
+	g1 |
+	g1 |
+	c2. f4/c |
+	c1 | \myEndLine
+	d1 |
+	d1 |
+	g2. c4/g |
+	g2. a4:m/g | \myEndLine
+	g2 g2:maj7 |
+	g1:7 |
+	c2 g2/b |
+	a1:m | \myEndLine
+	d2./fis e4:m |
+	d1 |
+	} \alternative {
+	{
+	g1 |
+	s2. d4/fis | \myEndLineVoltaNotLast
+	}
+	{
+	g2. c4/g | \myEndLineVoltaLast
+	}
+	}
+	g2. g4/b |
+	c2.. f8/c |
+	s1 |
+	g2. c4/g | \myEndLine
+	g2. c8/g g8 |
+	e2..:m7 d8/e |
+	e4.:m d8/e e2:m |
+	d2. g4/d | \myEndLine
+	d1:7 |
+	c2.. f8/c |
+	c1 |
+	g2 d2/fis | \myEndLine
+	e1:m |
+	c1 |
+	a2..:m a8:m/c |
+	d1 | \myEndLine
+	s2 b4:m/d d4:7 |
+	g2. c4/g |
+	g1 |
+	c2. f4/c | \myEndLine
+	c1 |
+	s2. e4:m/d |
+	d1 |
+	g2 a2:m7/g | \myEndLine
+	g2. a4:m7/g |
+	g2 g2:maj7 |
+	g1:7 |
+	c2 g2/b | \myEndLine
+	a4:m7 c2./b |
+	d2./fis c4/e |
+	d1 |
+	g1 | \myEndLine
+	s2 c2/d |
+	g4 g2.:maj7 |
+	g1:7 |
+	c2 g2/b | \myEndLine
+	a1:m7 |
+	d1/fis |
+	d1 |
+	c1 | \myEndLine
+	a4:m g4/b c4 g4 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 72
+	\time 4/4
+	\key g \major
+
+	R1 |
+	R1 |
+	R1 |
+	R1 |
+	\repeat volta 2 {
+	r2 r8 b'4 a'8 |
+	a'8 g'8 e'4 r2 |
+	r4 r8 b'16 b'16 b'4. a'8 ~ |
+	a'8 g'4. r2 |
+	r2 r4 b'8 c''8 |
+	b'4. b'16 a'16 a'8 g'4. |
+	a'1 |
+	R1 |
+	r4. d'8 c''8 b'8 ~ b'8. g'16 |
+	a'2 r2 |
+	r4 c''8 b'8 a'4 a'8 g'8 ~ |
+	\set Timing.measureLength = #(ly:make-moment 1/2) g'2 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) r2 g'8 a'8 b'8 b'8 |
+	a'2 r8. d'16 fis'8 fis'8 |
+	g'1 |
+	r4 r8 d'8 b'4 a'4 |
+	g'2 r2 |
+	r4 r8 b'16 b'16 b'4. g'8 ~ |
+	g'8 g'16 e'16 ~ e'4 r4 r4 |
+	r4 r8 c''8 c''4 b'8 c''16 b'16 |
+	a'1 |
+	r4 r8 g'16 e'16 b'2 ~ |
+	b'8 g'8 g'16 a'8. b'4 r4 |
+	r2 r4 b'8 c''8 |
+	d''8 d''8 ~ d''4 ~ d''8 e''4 d''8 |
+	d''8 g'16 a'16 b'4 r4 r8 e'16 g'16 |
+	a'2 r8 r16 g'16 a'8 g'8 |
+	e'16 d'16 e'4. r8 r16 e'16 g'8 a'8 |
+	a'2 r4 r4 |
+	r4 r8 d'8 b'4. g'16 e'16 |
+	} \alternative {
+	{
+	g'1 |
+	r8 r8 r8 r8 r8 r8 r8 r8 |
+	}
+	{
+	g'2. ~ g'4 |
+	}
+	}
+	r2 r4 r4 |
+	r2 e''8 e''8 e''8 e''8 ~ |
+	e''2. r4 |
+	r16 g'16 e''4. e''4 d''8 g'16 a'16 |
+	b'2. r8 r8 |
+	r4 r8 b'8 b'8 b'8 b'8 b'8 |
+	b'4 r8 r8 r8 b'8 b'8 b'8 |
+	b'8 a'8 ~ a'2 ~ a'4 |
+	R1 |
+	r8 r16 g'16 e''8 e''8 e''4 e''8 e''8 ~ |
+	e''2. r4 |
+	r8 e''4 d''8 e''4 ~ \tuplet 3/2 { e''8 d''8 d''8 ~ } |
+	d''8 b'16 a'16 g'2 r4 |
+	r4. g'8 g'8 g'8 g'8 g'8 |
+	r2 c''8 d''4 ~ d''8 ~ |
+	d''8. b'16 b'16 a'8. ~ a'4 r4 |
+	r4 r8 d'16 d'16 b'4 a'4 |
+	g'4 r2 r4 |
+	r4 r8 b'16 b'16 b'4. g'8 ~ |
+	g'8 g'16 e'16 ~ e'4 r4 r4 |
+	r4 r8 c''8 c''4 b'8 c''16 b'16 |
+	a'2 r4 r4 |
+	r4 r8 g'16 e'16 b'4. g'8 |
+	g'16 a'16 b'4. r2 |
+	r2 b'4 c''4 |
+	d''8 d''8 ~ d''4 ~ d''8 e''4. ~ |
+	e''8 e''16 d''16 \tuplet 3/2 { e''8 g''8 b''8 ~ } b''8 a''8 r8 g'16 g'16 |
+	b'8 a'4. r8 g'16 b'16 ~ b'8 g'16 a'16 ~ |
+	a'4 r4 r8 r16 e'16 g'8 a'8 |
+	a'2. r4 |
+	r4 r8 d'8 a'4. g'16 e'16 |
+	g'1 |
+	r2 e''4 e''4 |
+	e''8 d''8 ~ d''4 ~ d''8 e''4 d''8 ~ |
+	d''8 g'16 a'16 b'4 r4 r8 e'16 g'16 |
+	a'4 r4 r8 g'16 b'16 ~ b'8 g'8 |
+	a'8. g'16 e'4 r8 r16 e'16 g'8 a'8 |
+	a'1 |
+	r4 r8 d'8 b'4. g'16 e'16 |
+	g'1 ~ |
+	g'4 ~ g'4 r4 r4 |
+	\endBar
+}
+{% endif %}

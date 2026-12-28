@@ -1,0 +1,115 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "Sky's The Limit!"
+style = "Pop"
+composer = "R. C. O. Lomboy"
+piece = "Pop"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "4a91f651-d36d-52a4-9499-22dfe2a427c6"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/R.C.O Lomboy - Sky's The Limit!.mxl.
+	- source revision: http://wikifonia.org/node/5931/revisions/11334/view.
+	- taken from the archive for the pop book; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	- the archive file has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	<c e' d'''''>4 <f c' b''''>4 <g,,,, a' e'''''>4 <e c''' g'''''>4 |
+	<e'' a''''>4 <e d''''>4 <f' f''''>4 <e e''''>4 |
+	<e'' g''''>4 f4 <b' d''''>4 <d f''>4 |
+	<g e'' g''''>4 <a b''>4 <b a''>4 <g f''>4 |
+	<g' g''' g''''''>4 <c b' d''' g''''''>4 <f g''' g''''''>4 <d''' g''''''>4 |
+	d''4 e''4 a'4 b'4 |
+	c''4 g4 <d f'>4 e4 |
+	b4 e''4 <a' g'''>4 <f a'>4 |
+	a'4 <e b'>4 c''4 d'4 |
+	f'4 c'4 <e a''>4 f'4 |
+	e'4 c'4 g'4 r4 |
+	f''4 d'''4 <a g'''>4 a4 |
+	g'4 e'4 <a' g'' c'''>4 <e' e''>4 |
+	c'''4 <a' a'''>4 a4 <a e''>4 |
+	<e d' c''>4 <c a g'>4 <e b' g''>4 d4 |
+	f4 <g g' g'''>4 <f d'''>4 <g' f'''>4 |
+	b''4 g''4 g'4 f'4 |
+	d''4 a4 a'4 b'4 |
+	c''4 <b b''>4 c''4 <e e'''>4 |
+	<f' g'''>4 g'''4 c'4 <e d'>4 |
+	d''''4 <c e'>4 <d a'>4 <g, c'>4 |
+	<c a'>4 <f e''>4 d4 c''4 |
+	d'4 g4 <c g'>4 <d e'>4 |
+	<b b''>4 f,4 <a, c''>4 <g,,,, g,, c c' f''>4 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,131 @@
+{#
+default_version = "Wikifonia"
+
+[attributes]
+title = "No Can Do"
+style = "Jazz"
+composer = "Nat Simon"
+poet = "Charles Tobias"
+piece = "Standard"
+typesetter = "OpenBook contributors (MusicXML import)"
+completion = "3"
+uuid = "30bea7a9-44cf-56a8-a759-7f463fb5e051"
+location = "Wikifonia"
+copyright = "All Rights Reserved"
+copyrightextra = "Archived MusicXML notice retained; underlying music is not relicensed."
+
+[versions.Wikifonia]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from real_books_archive.gi/Wikifonia.tar.xz: Wikifonia/Charlie Tobias, Nat Simon - No Can Do.mxl.
+	- source revision: http://wikifonia.org/node/7533/revisions/10354/view.
+	- taken from the archive for the openbook; not looked up in the local book indexes.
+	- retained the archived MusicXML rights notice; no redistribution permission is asserted.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs, dynamics and articulations other than fermatas omitted; lyrics omitted.
+	- tempo is an editorial practice suggestion.
+	- kept segno and coda signs and D.C./D.S./Fine/coda words in written order; no other text directions were kept.
+	- title and credits written by hand, as the archive garbles or abbreviates many; verify them.
+	TODO:
+	- proofread the complete melody, harmony and form against a printed edition and check by ear.
+	- verify source attribution, copyright notice and reuse terms; only the archived MusicXML notice is retained.
+	- locate the tune in a printed edition.
+	- verify complete D.C./D.S./coda/Fine navigation and playback; printed directions are not a playback guarantee.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 1.
+	- check the repeat start: the archive marks no forward repeat; it was assumed at source measure 10.
+{% endif %}
+{% if part == "ChordsWikifonia" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g1 |
+	s1 |
+	s1 |
+	a2:m7 d2:7 | \myEndLine
+	s1 |
+	a4.:m7 d1*5/8:7 |
+	a1:m7 |
+	} \alternative {
+	{
+	d4.:7 g1*5/8 | \myEndLineVoltaNotLast
+	}
+	{
+	c2 g2 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	c2 g2 |
+	a4.:m7 d4.:7 g4 |
+	c2 g2 |
+	a4.:m7 d4.:7 g4 | \myEndLine
+	c2 g2 |
+	a4.:m7 d4.:7 g4 |
+	a1:m7 |
+	d1:7 | \myEndLine
+	}
+	s1 |
+	a1:m7 |
+	s2. d4:7 |
+	g1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceWikifonia" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	d'8 g'4 e'8 ~ e'2 |
+	b'8 fis'4 e'8 ~ e'4. d'8 |
+	b'8 b'8 b'8 b'8 b'8 b'8 b'8 b'8 |
+	c''4 g'8 fis'8 ~ fis'2 |
+	d'8 g'4 e'8 ~ e'2 |
+	c''8 g'4 fis'8 ~ fis'4. d'8 |
+	d''8 d''8 d''8 d''8 d''8 d''8 d''8 d''8 ^ "To Coda" |
+	} \alternative {
+	{
+	e''4 fis'8 g'8 ~ g'2 |
+	}
+	{
+	e''4 fis'8 g'8 ~ g'4. g'8 |
+	}
+	}
+	\repeat volta 2 {
+	e'8 e'8 g'8 g'8 d'8 d'8 g'8 g'8 |
+	e'8 fis'4 g'8 ~ g'4 r8 g'8 |
+	e'8 e'8 g'8 g'8 d'8 d'8 g'8 g'8 |
+	e'8 fis'4 g'8 ~ g'4 r8 g'8 |
+	e'8 e'8 g'8 g'8 d'8 d'8 g'8 g'8 |
+	e'8 fis'4 g'8 ~ g'4 r8 b'8 |
+	d''1 |
+	a'1 ^ "alCoda" ^ "D.C." |
+	}
+	R1 ^ "Coda" |
+	e''1 |
+	e'2. fis'4 |
+	g'1 ~ |
+	g'2. r4 |
+	\endBar
+}
+{% endif %}
