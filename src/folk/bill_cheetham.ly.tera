@@ -1,0 +1,100 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Bill Cheetham"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "60a2fc61-9977-51db-ab33-6e3e31e5d078"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsa-c.abc): Nottingham/reelsa-c.abc#X:55.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a1 |
+	s1 |
+	d1 |
+	d2 e2:7 | \myEndLine
+	a1 |
+	a1 |
+	d1 |
+	e2:7 a2 | \myEndLine
+	}
+	\repeat volta 2 {
+	a2 d2 |
+	e2 a2 |
+	a2 d2 |
+	a2 e2:7 | \myEndLine
+	a2 d2 |
+	e2 a2 |
+	a2 d2 |
+	e2 a2 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\repeat volta 2 {
+	e'4 cis''4 cis''4 a'8 b'8 |
+	cis''8 b'8 a'8 cis''8 b'8 a'8 fis'8 e'8 |
+	d'8 fis'8 a'8 cis''8 d''4 b'8 cis''8 |
+	d''8 cis''8 d''8 e''8 d''8 cis''8 b'8 a'8 |
+	e'4 cis''4 cis''4 a'8 b'8 |
+	cis''8 b'8 a'8 cis''8 b'8 a'8 fis'8 a'8 |
+	d''8 cis''8 d''8 e''8 fis''8 gis''8 a''8 fis''8 |
+	e''8 cis''8 b'8 cis''8 a'2 |
+	}
+	\repeat volta 2 {
+	e''8 cis''8 e''8 a''8 fis''8 d''8 fis''8 a''8 |
+	gis''8 a''8 b''8 gis''8 a''4 cis''8 d''8 |
+	e''8 cis''8 e''8 a''8 fis''8 d''8 fis''8 a''8 |
+	e''8 cis''8 b'8 a'8 b'4 cis''8 d''8 |
+	e''8 cis''8 e''8 a''8 fis''8 d''8 fis''8 a''8 |
+	gis''8 a''8 b''8 gis''8 a''4 fis''8 gis''8 |
+	a''8 gis''8 a''8 e''8 fis''8 a''8 e''8 d''8 |
+	cis''8 a'8 b'4 a'2 |
+	}
+	\endBar
+}
+{% endif %}

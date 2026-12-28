@@ -1,0 +1,94 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "The Boar's Head Carol"
+style = "Christmas"
+composer = "Traditional English"
+piece = "Christmas"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "68273888-7c0e-5795-a423-7b0b3d5246a1"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/xmas.abc): Nottingham/xmas.abc#X:1.
+	- source collection note: Vic.
+	- traditional public-domain tune imported for the christmas book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 5.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 4 s4 |
+	c1 |
+	g2 c2 |
+	f2 d2:m |
+	} \alternative {
+	{
+	g2 c4 | \myEndLineVoltaNotLast
+	}
+	{
+	g2 c2 | \myEndLineVoltaLast
+	}
+	}
+	c2 g2 |
+	a2:m e2:m |
+	f2 d2:m |
+	g2 c4
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) \partial 4 g'4 |
+	c''2 c''4 c''4 |
+	b'4 c''4 g'4. e'8 |
+	f'4 f'4 a'4 f'4 |
+	} \alternative {
+	{
+	\set Timing.measureLength = #(ly:make-moment 3/4) g'4 a'8 b'8 c''4 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/1) g'4 a'8 b'8 c''2 |
+	}
+	}
+	e''4 e''4 d''4 d''4 |
+	a'4 a'4 g'4. e'8 |
+	f'4 f'4 a'4 f'4 |
+	g'4 a'8 b'8 c''4
+	\endBar
+}
+{% endif %}

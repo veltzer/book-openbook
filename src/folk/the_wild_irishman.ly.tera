@@ -1,0 +1,109 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "The Wild Irishman"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "322eb425-3291-56d7-8d8f-19d9a52e5103"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsu-z.abc): Nottingham/reelsu-z.abc#X:22.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	a1 |
+	s1 |
+	a2 d2 | \myEndLine
+	a2 d2 |
+	a1 |
+	a1 |
+	a2 d2 | \myEndLine
+	a2:7 d2 |
+	d1 |
+	a1:7 |
+	d1 | \myEndLine
+	a2:7 d2 |
+	d1 |
+	a1:7 |
+	d1 |
+	} \alternative {
+	{
+	s2 d2 | \myEndLineVoltaNotLast
+	}
+	{
+	a2:7 d2 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 8 fis'8 |
+	\repeat volta 2 {
+	e''8 d''8 cis''8 b'8 a'4 cis''8 a'8 |
+	e''8 a'8 cis''8 a'8 e''4 ~ e''8 fis''8 |
+	e''8 d''8 cis''8 b'8 a'4 d''8 e''8 |
+	fis''8 a''8 g''8 e''8 d''8 cis''8 d''8 fis''8 |
+	e''8 d''8 cis''8 b'8 a'4 cis''8 a'8 |
+	e''8 a'8 cis''8 a'8 e''4 e''8 fis''8 |
+	e''8 d''8 cis''8 b'8 a'4 d''8 e''8 |
+	fis''8 a''8 g''8 e''8 d''8 a'8 fis'8 a'8 |
+	d''4 fis''8 d''8 a'8 d''8 fis''8 d''8 |
+	a'4 \tuplet 3/2 { cis''8 b'8 a'8 } e''8 a'8 cis''8 a'8 |
+	d''4 fis''8 d''8 a'8 d''8 fis''8 g''8 |
+	\tuplet 3/2 { a''8 g''8 fis''8 } g''8 e''8 d''8 a'8 fis'8 a'8 |
+	d''4 fis''8 d''8 a'8 d''8 fis''8 d''8 |
+	a'4 \tuplet 3/2 { cis''8 b'8 a'8 } e''8 a'8 cis''8 a'8 |
+	d''4 fis''8 d''8 a'8 d''8 fis''8 g''8 |
+	} \alternative {
+	{
+	\tuplet 3/2 { a''8 g''8 fis''8 } g''8 e''8 d''8 cis''8 d''8 fis''8 |
+	}
+	{
+	a''8 g''8 fis''8 e''8 d''4 r4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

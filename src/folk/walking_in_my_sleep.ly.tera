@@ -1,0 +1,101 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Walking In My Sleep"
+style = "Folk"
+composer = "Traditional American"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "c0d7a038-364f-58cf-be9a-b2f4a26e805a"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsu-z.abc): Nottingham/reelsu-z.abc#X:3.
+	- source collection note: Old Time, via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g1 |
+	g1 |
+	g1 |
+	d1:7 | \myEndLine
+	d1:7 |
+	c1 |
+	g2 d2:7 |
+	g1 | \myEndLine
+	}
+	\repeat volta 2 {
+	g1 |
+	s1 |
+	g1 |
+	d1:7 | \myEndLine
+	s1 |
+	d1:7 |
+	s1 |
+	g1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	g8 a8 b8 c'8 d'8 g'8 b'8 d''8 |
+	b'2 ~ b'8 d''8 b'8 a'8 |
+	g'2 <e'' g''>2 |
+	<d'' fis''>2. d''8 b'8 |
+	a'8 g'8 fis'8 a'8 d'8 e'8 d'8 e'8 |
+	c''4. d''8 c''4 a'4 |
+	b'8 a'8 g'8 b'8 a'8 g'8 fis'8 a'8 |
+	g'2. r4 |
+	}
+	\repeat volta 2 {
+	g''8 b''8 g''8 e''8 d''8 g''8 e''8 fis''8 |
+	g''8 fis''8 g''8 b''8 g''8 e''8 g''8 b''8 |
+	g''8 e''8 d''8 c''8 b'8 a'8 g'8 d'8 |
+	fis'4 a'2. |
+	fis''8 a''4 b''8 a''4. e''8 |
+	fis''8 e''8 d''8 fis''8 e''8 fis''8 e''8 fis''8 |
+	g''8 e''8 d''8 c''8 b'8 d''8 a'8 fis'8 |
+	<g' b'>1 |
+	}
+	\endBar
+}
+{% endif %}

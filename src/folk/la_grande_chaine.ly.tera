@@ -1,0 +1,121 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "La Grande Chaine"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "c4c596f6-bb1b-5163-864f-025ba8ae0666"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsd-g.abc): Nottingham/reelsd-g.abc#X:77.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 26.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	g1 |
+	s1 |
+	a2:m d2 | \myEndLine
+	g2 d2:7 |
+	g1 |
+	g1 |
+	a2:m d2:7 | \myEndLine
+	g2. |
+	}
+	\repeat volta 2 {
+	s4 |
+	c1 |
+	g1 | \myEndLine
+	a2:m d2 |
+	d2:7 g2 |
+	c1 |
+	g1 | \myEndLine
+	a2:m d2:7 |
+	g1 |
+	c1 |
+	g1 | \myEndLine
+	a2:m d2 |
+	g2 d2:7 |
+	g1 |
+	g1 | \myEndLine
+	a2:m d2:7 |
+	g2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 d'4 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) b'4 b'8 c''8 b'8 a'8 g'8 b'8 |
+	d''4 d''4 b'8 g'8 b'8 d''8 |
+	c''8 d''8 c''8 b'8 a'8 d'8 fis'8 a'8 |
+	d''8 e''8 d''8 c''8 b'8 d'8 g'8 a'8 |
+	b'4 b'8 c''8 b'8 a'8 g'8 b'8 |
+	d''4 d''4 b'8 g'8 b'8 d''8 |
+	c''8 d''8 c''8 b'8 a'8 d'8 fis'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) g'2 g'4 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/4) e''8 fis''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) g''4 g''8 fis''8 e''8 fis''8 g''8 e''8 |
+	d''4 d''4 b'8 g'8 b'8 d''8 |
+	c''8 d''8 c''8 b'8 a'8 d'8 fis'8 a'8 |
+	d''8 e''8 d''8 c''8 b'8 d''8 e''8 fis''8 |
+	g''4 g''8 fis''8 e''8 fis''8 g''8 e''8 |
+	d''4 d''4 b'8 g'8 b'8 d''8 |
+	c''8 d''8 c''8 b'8 a'8 d'8 fis'8 a'8 |
+	g'2 g'4 e''8 fis''8 |
+	g''4 g''8 fis''8 e''8 fis''8 g''8 e''8 |
+	d''4 d''4 b'8 g'8 b'8 d''8 |
+	c''8 d''8 c''8 b'8 a'8 d'8 fis'8 a'8 |
+	d''8 e''8 d''8 c''8 b'8 d'8 g'8 a'8 |
+	b'4 b'8 c''8 b'8 a'8 g'8 b'8 |
+	d''4 d''4 b'8 g'8 b'8 d''8 |
+	c''8 d''8 c''8 b'8 a'8 d'8 fis'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) g'2 g'4 |
+	}
+	\endBar
+}
+{% endif %}

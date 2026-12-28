@@ -1,0 +1,93 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Bonny Breast Knot (Devon)"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "fb283520-6248-5a85-907f-c22f0dedaf6d"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsa-c.abc): Nottingham/reelsa-c.abc#X:24.
+	- source collection note: Trad, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept section part letters as boxed marks in the melody.
+	- kept the written key and meter changes at source measure 5.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g2 d2 |
+	d2 d2:7 |
+	g2 d2 |
+	d1 | \myEndLine
+	}
+	\repeat volta 2 {
+	d1 |
+	a1:7 |
+	d1 |
+	a1:7 | \myEndLine
+	d1 |
+	a1:7 |
+	d2 a2:7 |
+	d1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	g'4 b'8. g'16 fis'4 a'4 |
+	d'4 e''4 d''8 c''8 b'8 a'8 |
+	g'4 b'8. g'16 fis'4 a'4 |
+	d''8 cis''8 d''8 a'8 fis'4 d'4 |
+	}
+	\repeat volta 2 {
+	\key d \major \mark \markup { \box "B" } fis''4 d''4 fis''4 a''4 |
+	e''8 d''8 cis''8 d''8 e''8 fis''8 g''4 |
+	fis''8 e''8 d''8 e''8 fis''8 g''8 a''4 |
+	a''8 g''8 fis''8 e''8 a'2 |
+	fis''4 d''4 fis''4 a''4 |
+	cis''8 d''8 e''8 fis''8 g''4 a''8 g''8 |
+	fis''4 fis''4 e''8 g''8 fis''8 e''8 |
+	d''4 fis''4 d''2 |
+	}
+	\endBar
+}
+{% endif %}

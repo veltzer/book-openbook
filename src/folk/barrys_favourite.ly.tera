@@ -1,0 +1,113 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Barry's Favourite"
+style = "Folk"
+composer = "Traditional English"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "408c3e2b-ec4f-5cba-a4fe-9dad33dc2251"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/ashover.abc): Nottingham/ashover.abc#X:2.
+	- source collection note: Mick Peat.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	d1 |
+	e2:m a2 |
+	d1 | \myEndLine
+	e2:m a2 |
+	d1 |
+	e2:m a2 |
+	d1 | \myEndLine
+	g4 a4 d2 |
+	}
+	\repeat volta 2 {
+	g2 d2 |
+	e2:m a2 |
+	g2 d2 | \myEndLine
+	e2 a2 |
+	g2 d2 |
+	e2:m a2 |
+	g2 a2 |
+	} \alternative {
+	{
+	d1 | \myEndLineVoltaNotLast
+	}
+	{
+	s2. \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/2
+	\key d \major
+
+	\partial 4 a'4 |
+	\repeat volta 2 {
+	a''8. b''16 a''8. g''16 fis''4 \tuplet 3/2 { d''8 e''8 fis''8 } |
+	g''8. a''16 g''8. fis''16 e''4 a'4 |
+	fis''8. g''16 fis''8. e''16 d''4 fis''4 |
+	b'8. cis''16 d''8. e''16 cis''4 a'4 |
+	a''8. b''16 a''8. g''16 fis''4 \tuplet 3/2 { d''8 e''8 fis''8 } |
+	g''8. a''16 g''8. fis''16 e''4 a'4 |
+	fis''8. g''16 fis''8. e''16 d''8. e''16 fis''8. a'16 |
+	b'8. d''16 d''8. cis''16 d''4 a'4 |
+	}
+	\repeat volta 2 {
+	b'8. a'16 b'8. g''16 d''4 a'4 |
+	e''8. d''16 e''8. fis''16 e''4 a''4 |
+	b''8. a''16 \tuplet 3/2 { g''8 a''8 b''8 } a''8. g''16 \tuplet 3/2 { fis''8 g''8 a''8 } |
+	fis''8. e''16 \tuplet 3/2 { d''8 e''8 fis''8 } e''4 a'4 |
+	b'8. a'16 b'8. g''16 d''4 a'4 |
+	e''8. d''16 e''8. fis''16 e''4 a''4 |
+	b''8. a''16 g''8. fis''16 a''8. g''16 fis''8. e''16 |
+	} \alternative {
+	{
+	d''4 fis''4 d''4 a'4 |
+	}
+	{
+	d''4 fis''4 d''4
+	}
+	}
+	\endBar
+}
+{% endif %}

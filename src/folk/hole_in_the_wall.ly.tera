@@ -1,0 +1,91 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Hole in the Wall"
+style = "Folk"
+composer = "Traditional English"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "24cd31bb-fa49-53d2-b37f-03066e6b039d"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/playford.abc): Nottingham/playford.abc#X:5.
+	- source collection note: Playford.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept section part letters as boxed marks in the melody.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	\repeat volta 2 {
+	bes1 f2/a |
+	g1:m d2:m/f |
+	ees1 bes2/d | \myEndLine
+	ees2 f2:7 bes2 |
+	}
+	g1:m c2:m |
+	d1 d2:7 |
+	g1:m c2:m | \myEndLine
+	g2:m/d d2:7 g2:m |
+	ees1 f2 |
+	g1:m f2/a |
+	bes1 f2/a | \myEndLine
+	g2:m f2:7 bes2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/2
+	\key bes \major
+
+	\partial 2 bes'4 c''4 |
+	\repeat volta 2 {
+	\mark \markup { \box "A" } d''4. es''8 d''8 es''8 f''4 c''4 f''4 |
+	bes'4. c''8 bes'8 c''8 d''4 a'4 d''4 |
+	g'4. a'8 g'8 a'8 bes'4 f'4 d''4 |
+	bes'2 ~ bes'4 a'4 bes'2 |
+	}
+	\mark \markup { \box "B" } bes''4. a''8 g''8 a''8 bes''4 a''4 g''4 |
+	fis''4. g''8 fis''8 g''8 a''4 d''4 a''4 |
+	bes''4. a''8 g''8 a''8 bes''4 a''4 g''4 |
+	g''2 ~ g''4 fis''4 g''2 |
+	g'4. a'8 g'8 a'8 bes'4 a'8 bes'8 c''4 |
+	bes'4. c''8 bes'8 c''8 d''4 c''8 d''8 es''4 |
+	d''4. es''8 d''8 es''8 f''4 f'4 f''4 |
+	d''2 ~ d''4 c''8 d''8 bes'2 |
+	\endBar
+}
+{% endif %}

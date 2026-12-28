@@ -1,0 +1,100 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "High Caul Cap"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "9fc2aa7b-bc7e-51c5-93b2-2f23e0a40c4c"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsh-l.abc): Nottingham/reelsh-l.abc#X:8.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d1 |
+	b1:m |
+	e1:m |
+	a1:7 | \myEndLine
+	d2 a2 |
+	b2:m fis2:m |
+	g2 a2:7 |
+	d1 | \myEndLine
+	}
+	\repeat volta 2 {
+	d1 |
+	g1 |
+	d2 b2:m |
+	e2:m a2:7 | \myEndLine
+	d2 a2 |
+	b2:m fis2:m |
+	g2 a2:7 |
+	d1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+	d''4 a'4 fis'4 a'4 |
+	d''4. d''8 d''4 fis''4 |
+	e''4 d''4 cis''4 d''4 |
+	e''8 d''8 e''8 fis''8 g''4 fis''8 g''8 |
+	a''4 fis''4 g''4 e''4 |
+	d''4 cis''4 a'4 fis'4 |
+	g'4 b'4 a'8 b'8 a'8 g'8 |
+	fis'4 d'4 d'4 r4 |
+	}
+	\repeat volta 2 {
+	fis''4. fis''8 fis''4 fis''4 |
+	r4 g''4 g''2 |
+	fis''4. fis''8 fis''4 a''4 |
+	g''4 fis''4 e''4 fis''8 g''8 |
+	a''4 fis''4 g''4 e''4 |
+	d''4 cis''4 a'4 fis'4 |
+	g'4 b'4 a'8 b'8 a'8 g'8 |
+	fis'4 d'4 d'4 r4 |
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,114 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Miss S. Campbell of Saddle"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "664fbddf-ca7c-5133-8f63-0f6620e620f8"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsr-t.abc): Nottingham/reelsr-t.abc#X:27.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 9.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 4 s4 |
+	a1 |
+	a2 e2 |
+	a1 | \myEndLine
+	a1 |
+	e1 |
+	e1 |
+	e1 |
+	} \alternative {
+	{
+	a2. | \myEndLineVoltaNotLast
+	}
+	{
+	a1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	a1 |
+	b2:m e2:7 |
+	a1 |
+	b2:m e2:7 | \myEndLine
+	a1 |
+	b2:m e2:7 |
+	a2 e2:7 |
+	a1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) \partial 4 e'4 |
+	a'4 a'4 cis''8 b'8 a'8 cis''8 |
+	e''4 e''4 e''8 d''8 cis''8 d''8 |
+	e''4 a''4 gis''4 fis''4 |
+	e''2 e''4. gis'8 |
+	e'4 e'4 gis'8 fis'8 e'8 gis'8 |
+	b'4 b'4 b'8 a'8 gis'8 a'8 |
+	b'4 d''4 b'4 gis'4 |
+	} \alternative {
+	{
+	\set Timing.measureLength = #(ly:make-moment 3/4) a'2 a'4 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/1) a'2 a'2 |
+	}
+	}
+	\repeat volta 2 {
+	e''4. cis''8 a'4 a'4 |
+	d''4. b'8 gis'4 gis'4 |
+	e''4. cis''8 a'4 a'4 |
+	b'2 b'2 |
+	e''4. cis''8 a'4 a'4 |
+	d''4. b'8 gis'4 gis'4 |
+	a'4 cis''4 b'4 gis'4 |
+	a'2 a'2 |
+	}
+	\endBar
+}
+{% endif %}

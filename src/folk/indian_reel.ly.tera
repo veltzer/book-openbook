@@ -1,0 +1,106 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Indian Reel"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "58e1fcb4-2278-5650-825d-13a914d5fb6f"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsh-l.abc): Nottingham/reelsh-l.abc#X:24.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 10.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	g1 |
+	s1 |
+	d2 d2:7 | \myEndLine
+	g1 |
+	g1 |
+	g1 |
+	d1:7 | \myEndLine
+	g2. |
+	}
+	\repeat volta 2 {
+	s4 |
+	c1 |
+	s1 | \myEndLine
+	c1 |
+	g2 g2:7 |
+	c1 |
+	s1 | \myEndLine
+	c1 |
+	g2:7 c4 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 b'8 c''8 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) d''4 g''8 d''8 b'4 d''8 b'8 |
+	g'4 b'8 g'8 d'4 b'4 |
+	a'8 gis'8 a'8 b'8 c''8 a'8 fis'8 a'8 |
+	g'8 a'8 b'8 c''8 d''4 b'8 c''8 |
+	d''4 g''8 d''8 b'4 d''8 b'8 |
+	g'4 b'8 g'8 d'4 b'4 |
+	a'8 gis'8 a'8 b'8 c''8 a'8 fis'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) g'8 fis'8 g'8 a'8 g'4 |
+	}
+	\repeat volta 2 {
+	\key c \major \set Timing.measureLength = #(ly:make-moment 1/4) g'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) c''4 g'8 c''8 e''4 c''8 e''8 |
+	g''2. c''8 d''8 |
+	e''8 c''8 e''8 g''8 f''8 e''8 d''8 c''8 |
+	b'8 g'8 a'8 b'8 c''8 b'8 a'8 g'8 |
+	c''4 g'8 c''8 e''4 c''8 e''8 |
+	g''2. c''8 d''8 |
+	e''8 c''8 e''8 g''8 f''8 e''8 d''8 c''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) b'8 g'8 a'8 b'8 c''4 |
+	}
+	\endBar
+}
+{% endif %}

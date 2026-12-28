@@ -1,0 +1,102 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Pnt ur y Bys"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "f70b269b-cac2-56a7-803f-eb6a20f7611e"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsu-z.abc): Nottingham/reelsu-z.abc#X:10.
+	- source collection note: Helen, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 10.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	g1 |
+	c1 |
+	g1 | \myEndLine
+	a2:m d2:7 |
+	g1 |
+	c1 |
+	e2:m d2:7 | \myEndLine
+	g1 |
+	}
+	\repeat volta 2 {
+	g1 |
+	c1 |
+	g1 | \myEndLine
+	a2:m d2:7 |
+	g1 |
+	c1 |
+	g2 d2:7 | \myEndLine
+	g1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 d''4 |
+	\repeat volta 2 {
+	b'4 d''4 d''4 b'4 |
+	c''4 e''4 e''4 c''4 |
+	b'4 d''4 d''4 b'4 |
+	e''8 d''8 c''8 b'8 a'2 |
+	b'4 d''4 d''4 b'4 |
+	c''4 e''4 e''4 c''4 |
+	b'4 d''4 a'4 d''8 c''8 |
+	b'4 g'4 g'2 |
+	}
+	\repeat volta 2 {
+	g'4 b'4 d''4 g''4 |
+	g''4 e''8 fis''8 g''2 |
+	g'8 b'8 d''4 d''4 b'4 |
+	c''4 a'4 a'2 |
+	g'4 b'4 d''4 g''4 |
+	g''4 e''8 fis''8 g''2 |
+	b'8 c''8 d''4 a'8 b'8 c''4 |
+	b'4 g'4 g'2 |
+	}
+	\endBar
+}
+{% endif %}

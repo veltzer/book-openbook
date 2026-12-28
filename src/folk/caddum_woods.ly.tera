@@ -1,0 +1,125 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Caddum Woods"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "06688a9a-f087-55f9-a1af-96502c4545eb"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsa-c.abc): Nottingham/reelsa-c.abc#X:50.
+	- source collection note: Kevin Briggs, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	g1 |
+	g1 |
+	g1 | \myEndLine
+	a1:m |
+	a1:m |
+	a1:m |
+	d1:7 | \myEndLine
+	g2 d2:7 |
+	g1 |
+	g1 |
+	g1 | \myEndLine
+	a1:m |
+	a1:m |
+	a1:m |
+	d1:7 | \myEndLine
+	g2 d2:7 |
+	g1 |
+	g1 |
+	g2 c2 | \myEndLine
+	a1:m |
+	a1:m |
+	a1:m |
+	d1:7 | \myEndLine
+	g2 d2:7 |
+	g1 |
+	g1 |
+	g2 c2 | \myEndLine
+	a1:m |
+	a1:m |
+	a1:m |
+	d1:7 | \myEndLine
+	g2.
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 b'8 c''8 |
+	d''8 d''8 d''8 d''8 cis''4 d''4 |
+	e''4 d''4 b'2 |
+	d'8 d'8 d'8 d'8 g'4 b'4 |
+	e''4 d''4 c''2 |
+	c''8 c''8 c''8 c''8 b'4 c''4 |
+	fis''4 e''4 c''2 |
+	fis''4 e''4 c''4 a'4 |
+	e''4 d''4 b'2 |
+	d''8 d''8 d''8 d''8 cis''4 d''4 |
+	e''4 d''4 b'2 |
+	d'8 d'8 d'8 d'8 g'4 b'4 |
+	e''4 d''4 c''2 |
+	c''8 c''8 c''8 c''8 b'4 c''4 |
+	fis''4 e''4 c''2 |
+	fis''8 e''8 d''8 c''8 b'4 a'4 |
+	g'2 g'8 a'8 b'8 c''8 |
+	d''8 d''8 d''8 d''8 b'4 b'4 |
+	d''8 d''8 d''8 d''8 b'4 b'4 |
+	d''2 e''4. d''8 |
+	d''4 des''4 c''2 |
+	c''8 d''8 c''8 b'8 a'4 a'4 |
+	c''8 d''8 c''8 b'8 a'4 a'4 |
+	fis''4. e''8 fis''4. e''8 |
+	e''4 d''4 e''4 d''4 |
+	d''4 d''4 d''8 e''8 d''8 c''8 |
+	b'4 b'4 b'2 |
+	d''2 e''4. d''8 |
+	d''4 des''4 c''2 |
+	c''4 c''4 c''8 d''8 c''8 b'8 |
+	a'4 a'4 a'2 |
+	d''8 d''8 d''8 d''8 e''4 fis''4 |
+	g''2.
+	\endBar
+}
+{% endif %}

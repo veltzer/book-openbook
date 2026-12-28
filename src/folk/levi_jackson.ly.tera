@@ -1,0 +1,125 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Levi Jackson"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "a4bc1c96-42c0-574d-8d64-0632314a7af9"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsh-l.abc): Nottingham/reelsh-l.abc#X:74.
+	- source collection note: Folk Camps, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2. s2. |
+	g1 |
+	g2 d2:7 |
+	g1 | \myEndLine
+	g1 |
+	bes1 |
+	bes1 |
+	a1:m | \myEndLine
+	d1:7 |
+	g1 |
+	g2 d2:7 |
+	g1 | \myEndLine
+	c2 c2:m |
+	g2 e2:7 |
+	a2:7 d2:7 |
+	g1 | \myEndLine
+	g1 |
+	c1 |
+	c1 |
+	a1:m | \myEndLine
+	a1:m |
+	e1 |
+	e1 |
+	cis1:m | \myEndLine
+	fis1:m |
+	e1 |
+	a1:7 |
+	d1 | \myEndLine
+	d1:7 |
+	g1 |
+	c1 |
+	d1:7 | \myEndLine
+	g4
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 2. d''4 e''4 fis''4 |
+	g''2 d''2 |
+	e''8 d''8 b'8 d''8 ~ d''8 b'8 a'4 |
+	g'1 |
+	d'1 |
+	f'2 bes'2 |
+	d''8 f''8 g''8 f''8 ~ f''8 d''8 c''4 |
+	d''1 ~ |
+	d''4 d''4 e''4 fis''4 |
+	g''2 d''2 |
+	e''8 d''8 b'8 d''8 ~ d''8 b'8 a'4 |
+	g'1 |
+	e'2 es'2 |
+	d'2 d''2 |
+	b'8 g'8 a'8 bes'8 ~ bes'8 g'8 a'4 |
+	g'1 ~ |
+	g'4 g'4 fis'4 f'4 |
+	e'8 g'8 a'8 c'8 e'8 g'8 e'8 g'8 |
+	a'8 c'8 e'8 g'8 e'8 g'8 a'8 c''8 |
+	e''4 e''8 e''8 ~ e''8 d''8 c''4 |
+	a'1 |
+	gis'8 b'8 cis''8 e'8 gis'8 b'8 gis'8 b'8 |
+	cis''8 e'8 gis'8 b'8 gis'8 b'8 cis''8 e''8 |
+	gis''4 gis''8 gis''8 ~ gis''8 fis''8 e''4 |
+	fis''1 |
+	gis''4 gis''8 gis''8 ~ gis''8 fis''8 e''4 |
+	g''4 g''8 g''8 ~ g''8 fis''8 e''4 |
+	fis''4 fis''8 fis''8 ~ fis''8 e''8 d''8 e''8 |
+	fis''8 a''8 fis''8 e''8 d''8 e''8 fis''8 a''8 |
+	b''8 a''8 fis''8 e''8 ~ e''8 d''8 b'4 |
+	e''8 d''8 b'8 a'8 ~ a'8 g'8 e'8 g'8 |
+	a'1 |
+	g'4
+	\endBar
+}
+{% endif %}

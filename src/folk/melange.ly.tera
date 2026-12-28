@@ -1,0 +1,131 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Melange"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "95a88e5c-aefe-5dd6-b554-cc8ccd723d8b"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/jigs.abc): Nottingham/jigs.abc#X:198.
+	- source collection note: Trad, arr Phil Rowe.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- preserved irregular written bar length via Timing.measureLength at source measures 17, 18, 26.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	a4. d4. |
+	a2. |
+	a4. fis4.:7 | \myEndLine
+	b2.:m |
+	e2. |
+	e2. |
+	a4. a4.:dim | \myEndLine
+	e4. e4.:7 |
+	a4. d4. |
+	a2. |
+	a4. fis4.:7 | \myEndLine
+	b2.:m |
+	e2. |
+	s2. |
+	e2.:7 | \myEndLine
+	a4. |
+	\repeat volta 2 {
+	e4.:7 |
+	a4. a4.:dim |
+	a2. | \myEndLine
+	fis2.:m |
+	b2.:m |
+	e4. e4.:dim |
+	e2. |
+	} \alternative {
+	{
+	e4. e4.:aug | \myEndLine
+	a4. | \myEndLineVoltaNotLast
+	}
+	{
+	e2.:7 |
+	a1*5/8 \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key a \major
+
+	\partial 8 b'8 |
+	cis''4. a'4 fis'8 |
+	e'8 a'8 cis''8 e''4 fis''8 |
+	e''4 cis''8 fis''4 cis''8 |
+	d''8 e''8 fis''8 b'4 cis''8 |
+	d''4. b''4 a''8 |
+	gis''4 fis''8 e''4 b'8 |
+	cis''4. ~ cis''8 d''8 dis''8 |
+	e''8 fis''8 e''8 e''8 dis''8 d''8 |
+	cis''4. a'4 fis'8 |
+	e'8 a'8 cis''8 e''4 fis''8 |
+	e''4 cis''8 fis''4 cis''8 |
+	d''8 e''8 fis''8 b'4 cis''8 |
+	d''4. b''4 a''8 |
+	gis''4 fis''8 e''4. ~ |
+	e''8 fis''8 e''8 d''8 cis''8 b'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/8) a'4. |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/8) e''4. |
+	\set Timing.measureLength = #(ly:make-moment 3/4) cis''8 d''8 e''8 dis''8 e''8 fis''8 |
+	e''4 cis''8 a'4. |
+	a''4. a''8 gis''8 fis''8 |
+	d''4. ~ d''4 cis''8 |
+	b'8 cis''8 d''8 cis''8 d''8 e''8 |
+	d''4 b''8 b''4 a''8 |
+	} \alternative {
+	{
+	gis''4 gis''8 gis''8 fis''8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/8) <a' cis''>4. |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 3/4) gis''8 b''8 gis''8 e''8 b''8 gis''8 |
+	a''4. ~ a''4
+	}
+	}
+	\endBar
+}
+{% endif %}

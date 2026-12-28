@@ -1,0 +1,102 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Ways Of The World"
+style = "Folk"
+composer = "Traditional American"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "2c23b297-fdaa-5d5c-9152-ea9aa8ea64d4"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsu-z.abc): Nottingham/reelsu-z.abc#X:6.
+	- source collection note: Old Time, via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	d1 |
+	s1 |
+	s1 | \myEndLine
+	a1:7 |
+	d1 |
+	g2 d2 |
+	d2 a2:7 | \myEndLine
+	s1 |
+	}
+	\repeat volta 2 {
+	d1 |
+	s1 |
+	d2 a2:7 | \myEndLine
+	d1 |
+	s1 |
+	s1 |
+	a1:7 | \myEndLine
+	d1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 8 cis''16 b'16 |
+	\repeat volta 2 {
+	a'8 b'8 d''8 e''8 fis''8 d''8 fis''8 d''8 |
+	e''8 d''8 b'8 d''8 a'4 a'4 ~ |
+	a'8 b'8 d''8 e''8 fis''4 a''4 |
+	e''4. fis''8 e''4 a'4 ~ |
+	a'8 b'8 d''8 e''8 fis''8 d''8 fis''8 d''8 |
+	e''8 d''8 b'8 d''8 a'4 a'8 b'8 |
+	a'4 fis'4 e'8 fis'4 e'8 |
+	d'4 <d' a'>4 d'4 a'8 b'8 |
+	}
+	\repeat volta 2 {
+	a'4 fis'4 a'4. b'8 |
+	a'4 fis'2 a'8 b'8 |
+	a'4 fis'4 e'8 fis'4 e'8 |
+	d'2. a'8 b'8 |
+	a'4 fis'4 a'4. b'8 |
+	a'4 fis'2 d'8 e'8 ~ |
+	e'8 fis'8 e'8 d'8 e'8 fis'4 e'8 |
+	d'4 <d' a'>4 d'4 r4 |
+	}
+	\endBar
+}
+{% endif %}

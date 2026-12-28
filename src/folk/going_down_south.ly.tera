@@ -1,0 +1,125 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Going Down South"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "49994319-9c59-54d1-89d1-d2c0b7980a2a"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsd-g.abc): Nottingham/reelsd-g.abc#X:57.
+	- source collection note: Trad, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	g2 c2 |
+	g1 |
+	g2 c2 | \myEndLine
+	g1 |
+	d1:7 |
+	d1:7 |
+	g2 c2 | \myEndLine
+	d1:7 |
+	g2 c2 |
+	g1 |
+	g1 | \myEndLine
+	g1 |
+	d1 |
+	a1:7 |
+	d1 | \myEndLine
+	d1:7 |
+	g2 c2 |
+	g1 |
+	g2 c2 | \myEndLine
+	g1 |
+	d1:7 |
+	d1:7 |
+	g2 c2 | \myEndLine
+	d1:7 |
+	g1 |
+	g1:7 |
+	c1 | \myEndLine
+	c1:m |
+	g2 c2 |
+	a2:7 d2:7 |
+	g1 | \myEndLine
+	g2
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 2 b'4 c''4 |
+	d''4 d''4 ~ d''4 e''4 |
+	d''1 |
+	b'4 b'4 ~ b'4 c''4 |
+	b'1 |
+	a'2 gis'2 |
+	a'2 b'2 |
+	g'4 g'4 ~ g'4 e'4 |
+	d'2 b'4 c''4 |
+	d''4 d''4 ~ d''4 e''4 |
+	d''1 |
+	b'4. ais'8 b'4 c''4 |
+	b'4 c''4 d''4 e''4 |
+	fis''2 d''2 |
+	e''2 cis''2 |
+	d''4 e''4 fis''4 e''4 |
+	d''4 c''4 b'4 c''4 |
+	d''4 d''4 ~ d''4 e''4 |
+	d''1 |
+	b'4 b'4 ~ b'4 c''4 |
+	b'1 |
+	a'2 gis'2 |
+	a'2 b'2 |
+	g'4 g'4 ~ g'4 e'4 |
+	d'2 b'4 c''4 |
+	d''4 d''2 e''4 |
+	d''2 g'2 |
+	d''4 c''4 ~ c''4 g'4 |
+	g''1 |
+	b'4 d''4 ~ d''4 e''4 |
+	b'2 a'2 |
+	g'1 ~ |
+	g'2
+	\endBar
+}
+{% endif %}

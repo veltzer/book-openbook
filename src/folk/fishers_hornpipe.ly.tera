@@ -1,0 +1,125 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Fisher's Hornpipe"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "e0967b8b-e391-5bc6-a126-8d5308896784"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsd-g.abc): Nottingham/reelsd-g.abc#X:45.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	d2 g2 |
+	d2 g2 |
+	d2 g2 | \myEndLine
+	d2 a2 |
+	d2 g2 |
+	d2 g2 |
+	d2 a2 |
+	} \alternative {
+	{
+	d1 | \myEndLineVoltaNotLast
+	}
+	{
+	d1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	a1 |
+	d1 |
+	a1 |
+	d1 | \myEndLine
+	g1 |
+	d1 |
+	g2 a2 |
+	} \alternative {
+	{
+	d1 | \myEndLineVoltaNotLast
+	}
+	{
+	d2. \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 4 b'8 cis''8 |
+	\repeat volta 2 {
+	d''8 a'8 fis'8 d'8 g'8 b'8 a'8 g'8 |
+	fis'8 e'8 d'8 fis'8 g'8 b'8 a'8 g'8 |
+	fis'8 d'8 fis'8 d'8 g'8 b'8 a'8 g'8 |
+	fis'8 g'8 a'8 fis'8 e'4 b'8 cis''8 |
+	d''8 a'8 fis'8 d'8 g'8 b'8 a'8 g'8 |
+	fis'8 e'8 d'8 fis'8 g'8 b'8 a'8 g'8 |
+	fis'8 g'8 a'8 d''8 cis''8 d''8 e''8 cis''8 |
+	} \alternative {
+	{
+	d''8 b'8 a'8 fis'8 d'4 b'8 cis''8 |
+	}
+	{
+	d''8 b'8 a'8 fis'8 d'4 cis''8 d''8 |
+	}
+	}
+	\repeat volta 2 {
+	e''8 cis''8 a'8 cis''8 e''8 g''8 fis''8 e''8 |
+	fis''8 d''8 a'8 d''8 fis''8 a''8 g''8 fis''8 |
+	e''8 cis''8 a'8 cis''8 e''8 g''8 fis''8 e''8 |
+	d''4 b'4 a'4 a'8 bes'8 |
+	b'8 g'8 d'8 g'8 b'8 d''8 cis''8 b'8 |
+	a'8 fis'8 d'8 fis'8 a'4 bes'4 |
+	b'8 g'8 b'8 d''8 cis''8 d''8 e''8 cis''8 |
+	} \alternative {
+	{
+	d''8 b'8 a'8 fis'8 d'4 cis''8 d''8 |
+	}
+	{
+	d''8 b'8 a'8 fis'8 d'4
+	}
+	}
+	\endBar
+}
+{% endif %}

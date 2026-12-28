@@ -1,0 +1,93 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Old Joe's Wife"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "dfc98f4a-dd28-5710-a6d9-16f79d67e4fd"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsm-q.abc): Nottingham/reelsm-q.abc#X:53.
+	- source collection note: Kevin Briggs, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	a1 |
+	a2 d2 |
+	a1 | \myEndLine
+	e2:7 a2 |
+	a1 |
+	a2 d2 |
+	a1 | \myEndLine
+	e2:7 a2 |
+	a1 |
+	d2 e2:7 |
+	a1 | \myEndLine
+	d2 e2:7 |
+	a1 |
+	d2 e2:7 |
+	a1 | \myEndLine
+	e2:7 a4
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\partial 4 e'4 |
+	e'4 a'8 cis''8 b'8 a'8 a''8 fis''8 |
+	e''8 cis''8 b'8 d''8 cis''8 a'8 fis'8 a'8 |
+	e'4 a'8 cis''8 b'8 a'8 a''8 fis''8 |
+	e''8 cis''8 b'8 cis''8 a'4 e'4 |
+	e'4 a'8 cis''8 b'8 a'8 a''8 fis''8 |
+	e''8 cis''8 b'8 d''8 cis''8 a'8 fis'8 a'8 |
+	e'4 a'8 cis''8 b'8 a'8 a''8 fis''8 |
+	e''8 cis''8 b'8 cis''8 a'4 e''4 |
+	a''8 gis''8 a''8 fis''8 e''8 a''8 cis''8 e''8 |
+	d''8 b'8 cis''8 a'8 b'8 a'8 fis'8 a'8 |
+	a''8 gis''8 a''8 fis''8 e''8 a''8 cis'''8 a''8 |
+	b''8 a''8 b''8 cis'''8 b''4 a''8 b''8 |
+	cis'''8 a''8 fis''8 a''8 e''8 a''8 cis''8 e''8 |
+	d''8 b'8 cis''8 a'8 b'8 a'8 fis'8 a'8 |
+	e'4 a'8 cis''8 b'8 a'8 a''8 fis''8 |
+	e''8 cis''8 b'8 cis''8 a'4
+	\endBar
+}
+{% endif %}

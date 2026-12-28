@@ -1,0 +1,87 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Sir Roger de Coverley"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "7e5465f7-d9d8-54db-9daf-a1e7d86dd889"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/slip.abc): Nottingham/slip.abc#X:9.
+	- source collection note: Trad.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept section part letters as boxed marks in the melody.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 6.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	g4. c4. g4. |
+	c4. a4.:7 d4.:7 |
+	g4. c4. d4.:7 | \myEndLine
+	g4. a4.:7 d4.:7 |
+	}
+	\repeat volta 2 {
+	g4. c4. g4. |
+	c4. a4.:7 d4.:7 |
+	g4. c4. g4. | \myEndLine
+	g4. a4.:7 d4.:7 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 9/8
+	\key g \major
+
+	\partial 8 b'16 a'16 |
+	\repeat volta 2 {
+	g'4 g'8 g'4 e''8 d''8 b'8 g'8 |
+	a'4 a'8 a'8 b'8 g'8 fis'8 e'8 d'8 |
+	g'4 g'8 g'4 e''8 d''8 e''8 fis''8 |
+	g''4 g'8 g'8 a'8 g'8 fis'8 e'8 d'8 |
+	}
+	\repeat volta 2 {
+	\mark \markup { \box "B" } d''8 b'8 d''8 e''8 c''8 e''8 d''8 b'8 g'8 |
+	a'4 a'8 a'8 b'8 g'8 fis'8 e'8 d'8 |
+	d''8 b'8 d''8 e''8 c''8 e''8 d''8 e''8 fis''8 |
+	g''4 g'8 g'8 a'8 g'8 fis'8 e'8 d'8 |
+	}
+	\endBar
+}
+{% endif %}

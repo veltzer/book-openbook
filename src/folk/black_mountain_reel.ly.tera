@@ -1,0 +1,130 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Black Mountain Reel"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "f0b4d4a2-4bba-59d5-9a25-85d72052cef2"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsa-c.abc): Nottingham/reelsa-c.abc#X:30.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept section part letters as boxed marks in the melody.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 4 s4 |
+	a1 |
+	s1 |
+	a2 d2 | \myEndLine
+	b2:m e2 |
+	a1 |
+	s1 |
+	a2 d2 | \myEndLine
+	e2 a4 |
+	}
+	s4 |
+	\repeat volta 2 {
+	a1 |
+	a1 | \myEndLine
+	s1 |
+	e2 a2 |
+	}
+	a1 |
+	a1 | \myEndLine
+	d1 |
+	s1 |
+	a1 |
+	a1 | \myEndLine
+	e1 |
+	s1 |
+	a1 |
+	a1 | \myEndLine
+	d1 |
+	s1 |
+	a1 |
+	e1 | \myEndLine
+	s1 |
+	s2.
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) \partial 4 a'8 b'8 |
+	cis''4 fis''8 fis''8 e''8 cis''8 a'8 b'8 |
+	cis''4 fis''8 fis''8 e''8 cis''8 a'8 b'8 |
+	cis''4 fis''8 fis''8 e''8 cis''8 a'8 b'8 |
+	cis''8 b'8 a'8 fis'8 e'8 fis'8 a'8 b'8 |
+	cis''4 fis''8 fis''8 e''8 cis''8 a'8 b'8 |
+	cis''4 fis''8 fis''8 e''8 cis''8 a'8 b'8 |
+	cis''4 fis''8 fis''8 e''8 cis''8 a'8 b'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) cis''8 b'8 a'8 fis'8 a'4 |
+	}
+	\set Timing.measureLength = #(ly:make-moment 1/4) \mark \markup { \box "B" } a'8 b'8 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) <cis'' e''>4 <cis'' e''>8 <cis'' e''>8 <b' e''>8 <cis'' e''>8 <cis'' e''>8 cis''8 |
+	cis''8 b'8 a'8 fis'8 e'8 fis'8 a'8 b'8 |
+	cis''4 cis''8 cis''8 cis''8 b'8 a'8 fis'8 |
+	e'8 fis'8 e'8 d'8 cis'8 b8 a4 |
+	}
+	\mark \markup { \box "C" } <cis' e'>2 <cis' e'>4 <b e'>4 |
+	<a e'>2 <cis' e'>4 <e' a'>4 |
+	<fis' a'>2 fis'8 e'8 d'8 e'8 |
+	<fis' a'>2 e'4 d'4 |
+	<cis' e'>2 <cis' e'>4 <b e'>4 |
+	<a e'>2 cis'4 e'4 |
+	gis'2 a'2 |
+	b'8 cis''8 b'8 a'8 gis'8 fis'8 e'8 d'8 |
+	<cis' e'>2 <cis' e'>4 <b e'>4 |
+	<a e'>2 <cis' e'>4 <e' a'>4 |
+	<fis' a'>2 fis'8 e'8 d'8 e'8 |
+	<fis' a'>2 gis'4 fis'4 |
+	e'2 cis'4 e'4 |
+	d'4 e'4 fis'4 gis'4 |
+	a'2 ~ a'2 |
+	a'2 ~ a'4
+	\endBar
+}
+{% endif %}

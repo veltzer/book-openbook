@@ -1,0 +1,100 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Peat Fire Flame"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "ec301bda-f70d-5889-bbb6-9946ce188beb"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsm-q.abc): Nottingham/reelsm-q.abc#X:64.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	e1:m |
+	s1 |
+	d1 |
+	s1 | \myEndLine
+	e1:m |
+	e1:m |
+	e2:m b2:m |
+	e1:m | \myEndLine
+	}
+	\repeat volta 2 {
+	g1 |
+	s1 |
+	d1 |
+	s1 | \myEndLine
+	g1 |
+	s1 |
+	e2:m b2:m |
+	e1:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key e \minor
+
+	\repeat volta 2 {
+	e'4. fis'8 g'4 fis'4 |
+	e'4 d'4 b'2 |
+	b'4 a'4 a'4 g'8 a'8 |
+	b'4 a'4 a'4 b'4 |
+	e'4. fis'8 g'4 fis'4 |
+	e'4 d'4 b'4. a'8 |
+	g'4 e'4 fis'4 d'4 |
+	e'2 e'2 |
+	}
+	\repeat volta 2 {
+	g'4. a'8 b'4 g''8 fis''8 |
+	e''4 d''4 b'2 |
+	b'4 a'4 a'4 g'8 a'8 |
+	b'4 a'4 a'4 b'4 |
+	g'4. a'8 b'4 g''8 fis''8 |
+	e''4 d''4 b'4. a'8 |
+	g'4 e'4 fis'4 d'4 |
+	e'2 e'2 |
+	}
+	\endBar
+}
+{% endif %}

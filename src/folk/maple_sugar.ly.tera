@@ -1,0 +1,132 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Maple Sugar"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "8574a82a-f6af-5b2d-aef1-8a90a2bc2817"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsm-q.abc): Nottingham/reelsm-q.abc#X:6.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 11, 12, 20.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	\repeat volta 2 {
+	d1 |
+	s1 |
+	d1 | \myEndLine
+	s1 |
+	a1 |
+	a1:7 |
+	} \alternative {
+	{
+	d1 | \myEndLine
+	a1:7 | \myEndLineVoltaNotLast
+	}
+	{
+	d2 a2:7 |
+	d2 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	e2:7 |
+	a1 |
+	s1 |
+	a1 | \myEndLine
+	s1 |
+	e1:7 |
+	e1:7 |
+	} \alternative {
+	{
+	a2 e2:7 | \myEndLine
+	a2 | \myEndLineVoltaNotLast
+	}
+	{
+	a2 e2:7 |
+	a2 \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 2 fis'4 g'4 |
+	\repeat volta 2 {
+	a'2 a'4. b'8 |
+	a'4 fis'2 a'4 |
+	fis''2 fis''4. e''8 |
+	d''4 a'4 b'4 a'4 |
+	e''2 e''4. d''8 |
+	cis''4 a'4 b'4 cis''4 |
+	} \alternative {
+	{
+	d''4. d''8 cis''4 b'4 |
+	a'4 fis'4 g'4 gis'4 |
+	}
+	{
+	d''4 a'4 b'4 cis''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d''2 |
+	}
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/2) cis''4 d''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) e''2 e''4. e''8 |
+	e''4 fis''4 e''4 d''4 |
+	d''4 cis''4 ~ cis''4 c''4 |
+	cis''2 d''4 cis''4 |
+	cis''4 b'4 ~ b'4 cis''4 |
+	d''2 cis''4 b'4 |
+	} \alternative {
+	{
+	a'4. a'8 cis''4 d''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) e''2 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/1) a'4. a'8 cis''4 b'4 |
+	a'2
+	}
+	}
+	\endBar
+}
+{% endif %}

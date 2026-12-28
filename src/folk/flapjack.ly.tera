@@ -1,0 +1,114 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Flapjack"
+style = "Folk"
+composer = "Traditional English"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "48e0f597-000c-51ba-86ad-81cb24a905b1"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/ashover.abc): Nottingham/ashover.abc#X:19.
+	- source collection note: An idea from Lady Walpole's Reel.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	c1 |
+	f1 |
+	c1 | \myEndLine
+	f1 |
+	c1 |
+	f1 |
+	c1 |
+	} \alternative {
+	{
+	f1 | \myEndLineVoltaNotLast
+	}
+	{
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	f1 |
+	s1 |
+	f1 |
+	s1 | \myEndLine
+	f1 |
+	c1 |
+	c1 |
+	c2 f2 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\partial 4 <a'' c''>4 |
+	\repeat volta 2 {
+	<g'' bes'>4. <f'' bes'>8 <e'' bes'>4 <d'' bes'>4 |
+	<c'' a'>4. <c'' a'>8 <g'' a'>4 <c'' a'>4 |
+	<c'' bes'>4. <c'' bes'>8 <g'' bes'>4 <c'' bes'>4 |
+	<c'' a'>4. <c'' a'>8 <f'' a'>4 <a'' c''>4 |
+	<g'' bes'>4. <f'' bes'>8 <e'' bes'>4 <d'' bes'>4 |
+	<c'' a'>4. <c'' a'>8 <g'' a'>4 <c'' a'>4 |
+	<c'' bes'>4. <c'' bes'>8 <d'' bes'>4 <e'' bes'>4 |
+	} \alternative {
+	{
+	<f'' a'>2 <f'' a'>4 <a'' c''>4 |
+	}
+	{
+	<f'' a'>2 <f'' a'>4 c''4 |
+	}
+	}
+	\repeat volta 2 {
+	a'8 d''8 c''8 a'8 d''8 c''8 a'4 ~ |
+	a'8 c''8 f''8 c''8 a''8 c''8 f''8 a'8 |
+	a'8 d''8 c''8 a'8 d''8 c''8 a'4 ~ |
+	a'8 c''8 f''8 c''8 a''8 c''8 f''8 a'8 |
+	a'8 d''8 c''8 a'8 d''8 c''8 a'4 |
+	b'8 c''8 e''8 c''8 g''8 c''8 bes''8 b'8 |
+	b'8 c''8 e''8 c''8 g''8 c''8 bes''8 b'8 |
+	<a'' c''>4 <g'' bes'>4 <f'' a'>2 |
+	}
+	\endBar
+}
+{% endif %}

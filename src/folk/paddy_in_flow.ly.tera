@@ -1,0 +1,126 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Paddy in Flow"
+style = "Folk"
+composer = "Traditional English"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "08421958-f353-5986-87a3-74cbfa4142da"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/ashover.abc): Nottingham/ashover.abc#X:29.
+	- source collection note: Mick Peat.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 11.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	d2. |
+	s2. |
+	d2. | \myEndLine
+	c2. |
+	d2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	a4. d4. | \myEndLineVoltaNotLast
+	}
+	{
+	a4. d4. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	a2. |
+	s2. |
+	s2. |
+	e2. | \myEndLine
+	a2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	e4. a4. | \myEndLineVoltaNotLast
+	}
+	{
+	e4. a4. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key d \major
+
+	\partial 8 a'8 |
+	\repeat volta 2 {
+	d'8 e'8 d'8 fis'8 a'8 b'8 |
+	c''8 b'8 a'8 ~ a'8 d''8 a'8 |
+	d'8 e'8 d'8 fis'8 a'8 b'8 |
+	c''8 a'8 g'8 ~ g'4 a'8 |
+	d'8 e'8 d'8 fis'8 a'8 b'8 |
+	c''8 b'8 a'8 a'8 d''8 e''8 |
+	fis''8 g''8 fis''8 e''8 d''8 c''8 |
+	} \alternative {
+	{
+	a'8 d''8 cis''8 d''8 a'8 fis'8 |
+	}
+	{
+	a'8 d''8 cis''8 d''8 e''8 fis''8 |
+	}
+	}
+	\repeat volta 2 {
+	\key a \major g''8 fis''8 e''8 ~ e''8 fis''8 e''8 |
+	e''8 a''8 gis''8 a''8 e''8 cis''8 |
+	a'8 cis''8 e''8 g''8 fis''8 e''8 ~ |
+	e''8 a''8 gis''8 b''8 gis''8 e''8 |
+	g''8 fis''8 e''8 ~ e''8 fis''8 e''8 |
+	e''8 a''8 gis''8 a''8 e''8 cis''8 |
+	a'8 cis''8 e''8 g''8 fis''8 e''8 |
+	} \alternative {
+	{
+	e''8 a''8 gis''8 a''8 e''8 fis''8 |
+	}
+	{
+	e''8 a''8 gis''8 a''4. |
+	}
+	}
+	\endBar
+}
+{% endif %}

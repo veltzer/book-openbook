@@ -1,0 +1,102 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Timour The Tartar"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "c4f8fc6f-6e0d-5cc7-bdfc-e498b01751cf"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsr-t.abc): Nottingham/reelsr-t.abc#X:78.
+	- source collection note: Kevin Briggs, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept section part letters as boxed marks in the melody.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	a1 |
+	a2 d2 |
+	a1 | \myEndLine
+	e1:7 |
+	a1 |
+	a2 d2 |
+	a1 | \myEndLine
+	e2:7 a2 |
+	}
+	\repeat volta 2 {
+	e1:7 |
+	e1:7 |
+	a1 | \myEndLine
+	a2 d2 |
+	a2 d2 |
+	a2 d2 |
+	a2 d2 | \myEndLine
+	b2:m e2:7 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\partial 4 e''4 |
+	\repeat volta 2 {
+	a'4 \tuplet 3/2 { cis''8 b'8 a'8 } e''8 a'8 \tuplet 3/2 { cis''8 b'8 a'8 } |
+	e''8 a'8 a''8 a'8 gis''8 a'8 fis''8 a'8 |
+	a'4 \tuplet 3/2 { cis''8 b'8 a'8 } e''8 a'8 \tuplet 3/2 { cis''8 b'8 a'8 } |
+	b'8 e'8 cis''8 e'8 d''8 e'8 b'8 e'8 |
+	a'4 \tuplet 3/2 { cis''8 b'8 a'8 } e''8 a'8 \tuplet 3/2 { cis''8 b'8 a'8 } |
+	e''8 a'8 a''8 a'8 gis''8 a'8 fis''8 a'8 |
+	e''8 fis''8 e''8 cis''8 e''8 a''8 e''8 cis''8 |
+	b'8 a'8 b'8 cis''8 a'2 |
+	}
+	\repeat volta 2 {
+	\mark \markup { \box "B" } e'4 \tuplet 3/2 { gis'8 fis'8 e'8 } b'8 e'8 \tuplet 3/2 { gis'8 fis'8 e'8 } |
+	b'8 e'8 cis''8 e'8 d''8 e'8 b'8 e'8 |
+	a'4 \tuplet 3/2 { cis''8 b'8 a'8 } e''8 a'8 \tuplet 3/2 { cis''8 b'8 a'8 } |
+	e''8 a'8 a''8 a'8 gis''8 a'8 fis''8 a'8 |
+	e''8 fis''8 e''8 cis''8 a''8 gis''8 a''8 fis''8 |
+	e''8 fis''8 e''8 cis''8 a''8 gis''8 a''8 fis''8 |
+	e''8 cis''8 a''8 gis''8 fis''8 e''8 d''8 cis''8 |
+	b'8 a'8 gis'8 fis'8 e'2 |
+	}
+	\endBar
+}
+{% endif %}

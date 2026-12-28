@@ -1,0 +1,93 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Ding Dong Merrily on High"
+style = "Christmas"
+composer = "Thoinot Arbeau"
+piece = "Christmas"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "cc95cae9-ce90-5751-874b-08737694fe4f"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/xmas.abc): Nottingham/xmas.abc#X:2.
+	- source collection note: Trad.
+	- traditional public-domain tune imported for the christmas book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept section part letters as boxed marks in the melody.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	bes2 ees2 |
+	f1 |
+	ees2 f2:7 |
+	bes1 | \myEndLine
+	}
+	\repeat volta 2 {
+	bes1 |
+	ees2 f2:7 |
+	bes2 g2:m |
+	c2:m f2:7 | \myEndLine
+	g2:m c2:7 |
+	f1:7 |
+	ees2 f2:7 |
+	bes1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key bes \major
+
+	\repeat volta 2 {
+	bes'4 bes'4 c''8 bes'8 a'8 g'8 |
+	f'2. f'4 |
+	g'4 bes'4 bes'4 a'4 |
+	bes'2 bes'2 |
+	}
+	\repeat volta 2 {
+	\mark \markup { \box "B" } f''4. es''8 d''8 es''8 f''8 d''8 |
+	es''4. d''8 c''8 d''8 es''8 c''8 |
+	d''4. c''8 bes'8 c''8 d''8 bes'8 |
+	c''4. bes'8 a'8 bes'8 c''8 a'8 |
+	bes'4. a'8 g'8 a'8 bes'8 g'8 |
+	a'4. g'8 f'4 f'4 |
+	g'4 bes'4 bes'4 a'4 |
+	bes'2 bes'2 |
+	}
+	\endBar
+}
+{% endif %}

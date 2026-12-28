@@ -10,8 +10,8 @@ genre books from the scanned books in `real_books_archive.gi/`. Last updated 202
   (`src/openbook/b/blue_bossa.ly.tera`, `src/openbook/7/728.ly.tera`). A song of
   another genre goes to that genre's book, a directory of its own:
   `src/country/` (263), `src/pop/` (1011, TV themes too), `src/rockbook/`
-  (393, one directory per artist), `src/folk/` (645), `src/gospel/` (301,
-  hymns too), `src/christmas/` (152), `src/israeli/` (12),
+  (393, one directory per artist), `src/folk/` (1042), `src/gospel/` (301,
+  hymns too), `src/christmas/` (155), `src/israeli/` (12),
   `src/classical/` (110). Show tunes stay in the openbook.
 - A new book needs a directory, its driver, book and index stanzas in
   `rsconstruct.toml`, a title in `BOOK_TITLES` (`scripts/drivers.py`), its
@@ -33,6 +33,10 @@ genre books from the scanned books in `real_books_archive.gi/`. Last updated 202
   in `doc/IMPORT_PROOFREADING.md`. What remains in the Wikifonia archive
   are mostly duplicates of tunes already in the repository, exercises,
   medleys, and tiny fragments; the converter is not in the repository.
+- 400 public-domain traditional tunes from the Nottingham Music Database
+  (batch 21, 397 folk and 3 Christmas, all with chord changes, added
+  serially in forty batches of 10) are also recorded in
+  `doc/IMPORT_PROOFREADING.md`.
 - None of the scan transcriptions is proofread; each file's Doc TODO lists
   the bars whose reading was uncertain.
 - Duplicate uuids fail the build (`scripts/check_all.py`, tested in

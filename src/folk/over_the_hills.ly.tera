@@ -1,0 +1,121 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Over The Hills"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "84514874-cf12-51af-b7cc-dac4505a691d"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/jigs.abc): Nottingham/jigs.abc#X:227.
+	- source collection note: Trad, arr Phil Rowe.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 26.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	e2.:m |
+	s2. |
+	d2. | \myEndLine
+	s2. |
+	e2.:m |
+	s2. |
+	e4.:m d4. | \myEndLine
+	e1*5/8:m |
+	}
+	\repeat volta 2 {
+	s8 |
+	e2.:m |
+	e4.:m a4.:7 | \myEndLine
+	d2. |
+	s2. |
+	e2.:m |
+	e4.:m a4.:7 | \myEndLine
+	d2. |
+	e2.:m |
+	e2.:m |
+	e4.:m a4.:7 | \myEndLine
+	d2. |
+	s2. |
+	e2.:m |
+	g4. d4. | \myEndLine
+	e4.:m d4. |
+	e1*5/8:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key e \minor
+
+	\partial 8 d''16 cis''16 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) b'8 g'8 e'8 e'8 d'8 e'8 |
+	b'8 a'8 b'8 d''8 cis''8 b'8 |
+	a'8 fis'8 d'8 d'8 e'8 d'8 |
+	a'8 fis'8 a'8 d''8 cis''8 d''8 |
+	b'8 g'8 e'8 e'8 d'8 e'8 |
+	b'8 a'8 b'8 d''8 cis''8 d''8 |
+	e''8 d''8 b'8 a'8 fis'8 d'8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) e'8 fis'8 e'8 e'4 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) \tuplet 3/2 { b'16 c''16 d''16 } |
+	\set Timing.measureLength = #(ly:make-moment 3/4) e''8 fis''8 e''8 e''8 d''8 b'8 |
+	e''8 d''8 e''8 g''8 fis''8 e''8 |
+	d''8 e''8 d''8 d''8 a'8 fis'8 |
+	e'8 fis'8 a'8 d''8 cis''8 d''8 |
+	e''8 fis''8 e''8 e''8 d''8 b'8 |
+	e''8 d''8 e''8 g''8 fis''8 e''8 |
+	d''8 cis''8 b'8 a'8 fis'8 d'8 |
+	e'8 fis'8 e'8 e'4 \tuplet 3/2 { b'16 c''16 d''16 } |
+	e''8 fis''8 e''8 e''8 d''8 b'8 |
+	e''8 d''8 e''8 g''8 fis''8 e''8 |
+	d''8 e''8 d''8 d''8 a'8 fis'8 |
+	e'8 fis'8 a'8 d''8 cis''8 d''8 |
+	e''8 fis''8 e''8 e''8 d''8 b'8 |
+	g''8 b''8 g''8 fis''8 a''8 fis''8 |
+	e''8 d''8 b'8 a'8 fis'8 d'8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) e'8 fis'8 e'8 e'4 |
+	}
+	\endBar
+}
+{% endif %}

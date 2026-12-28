@@ -1,0 +1,105 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "The Connaught Man's Rambles"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "81e984ba-b2a1-5586-aefa-50347a5a36fb"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/jigs.abc): Nottingham/jigs.abc#X:54.
+	- source collection note: Trad, arr Phil Rowe.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	d2. |
+	g4. a4.:7 |
+	d4. a4. | \myEndLine
+	b4.:m a4.:7 |
+	d2. |
+	g4. d4. |
+	e4.:m fis4.:7 | \myEndLine
+	b1*5/8:m |
+	}
+	\repeat volta 2 {
+	s8 |
+	d4. g4. |
+	d2. | \myEndLine
+	d4. g4. |
+	d4. a4.:7 |
+	d4. g4. |
+	d2. | \myEndLine
+	e4.:m fis4.:7 |
+	b1*5/8:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key d \major
+
+	\partial 8 a'8 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) fis'8 a'8 a'8 d''8 a'8 a'8 |
+	b'8 a'8 b'8 d''8 a'8 g'8 |
+	fis'8 a'8 a'8 a'8 fis''8 e''8 |
+	d''8 b'8 b'8 b'8 a'8 g'8 |
+	fis'8 a'8 a'8 d''8 a'8 a'8 |
+	b'8 a'8 b'8 d''8 e''8 fis''8 |
+	g''8 fis''8 e''8 d''8 fis''8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) d''8 b'8 b'8 b'4 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) g''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) fis''8 a''8 a''8 g''8 b''8 b''8 |
+	a''8 fis''8 d''8 d''8 cis''8 d''8 |
+	fis''8 a''8 a''8 g''8 b''8 b''8 |
+	a''8 fis''8 d''8 e''4 g''8 |
+	fis''8 a''8 a''8 g''8 b''8 b''8 |
+	a''8 fis''8 d''8 d''8 e''8 fis''8 |
+	g''8 fis''8 g''8 e''8 fis''8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) d''8 b'8 b'8 b'4 |
+	}
+	\endBar
+}
+{% endif %}

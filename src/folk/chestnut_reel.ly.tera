@@ -1,0 +1,127 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Chestnut Reel"
+style = "Folk"
+composer = "Traditional English"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "1d732b73-5011-55a4-a4c5-01509cf90d0a"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/ashover.abc): Nottingham/ashover.abc#X:10.
+	- source collection note: Mick Peat.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept section part letters as boxed marks in the melody.
+	- kept the written key and meter changes at source measure 11.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+	g1 |
+	c1 |
+	d1 | \myEndLine
+	g1 |
+	g1 |
+	c1 |
+	d1 |
+	} \alternative {
+	{
+	g1 | \myEndLineVoltaNotLast
+	}
+	{
+	g1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	c2:m c2:m |
+	f2:m f2:m |
+	g1 |
+	c1:m | \myEndLine
+	c2:m c2:m |
+	f2:m d2 |
+	g1 |
+	} \alternative {
+	{
+	c1:m | \myEndLineVoltaNotLast
+	}
+	{
+	c1:m | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4. gis'8 a'8 ais'8 |
+	\repeat volta 2 {
+	\mark \markup { \box "B" } b'8 g'8 b'8 d''8 g''8 d''8 b'8 g'8 |
+	a'4 a'4 a'2 |
+	a'8 fis'8 a'8 c''8 a'8 e''8 d''8 c''8 |
+	b'4 g'4 g'8 gis'8 a'8 ais'8 |
+	b'8 g'8 b'8 d''8 g''8 d''8 b'8 g'8 |
+	a'4 a'4 a'2 |
+	a'8 fis'8 a'8 c''8 a'8 fis''8 e''8 fis''8 |
+	} \alternative {
+	{
+	g''4 g'4 g'8 gis'8 a'8 ais'8 |
+	}
+	{
+	g''4 g'4 g'8 c''8 cis''8 d''8 |
+	}
+	}
+	\repeat volta 2 {
+	\key c \minor \mark \markup { \box "C" } es''8 c''8 es''8 g''8 c'''8 g''8 es''8 c''8 |
+	d''8 es''8 f''8 es''8 d''8 c''8 b'8 c''8 |
+	b'8 g'8 b'8 d''8 b'8 as''8 g''8 f''8 |
+	es''8 d''8 c''8 b'8 c''8 g'8 c''8 d''8 |
+	es''8 c''8 es''8 g''8 c'''8 g''8 es''8 c''8 |
+	d''8 es''8 f''8 es''8 d''8 c''8 b'8 c''8 |
+	b'8 g'8 b'8 d''8 b'8 as''8 g''8 f''8 |
+	} \alternative {
+	{
+	es''4 c''4 c''4 cis''8 d''8 |
+	}
+	{
+	es''4 c''4 c''2 |
+	}
+	}
+	\endBar
+}
+{% endif %}

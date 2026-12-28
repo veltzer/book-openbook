@@ -1,0 +1,102 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Grand Old Duke of York"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "1176163f-a389-5736-b619-1a7a64565c2c"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsd-g.abc): Nottingham/reelsd-g.abc#X:58.
+	- source collection note: Trad, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept section part letters as boxed marks in the melody.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	d1 |
+	d1 |
+	a1:7 | \myEndLine
+	a1:7 |
+	d1 |
+	g2 e2:7 |
+	a1:7 | \myEndLine
+	d2. |
+	}
+	s4 |
+	b1:m |
+	fis1:7 | \myEndLine
+	b1:m |
+	fis1:7 |
+	b1:m |
+	fis2:7 b2:m | \myEndLine
+	e1:7 |
+	a2.:7
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 4 fis''8 e''8 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) d''4 a'4 fis'4 a'4 |
+	d''4. d''8 d''4 d''4 |
+	cis''4 e''4 e''4 e''4 |
+	e''4. a'8 b'8 cis''8 d''8 e''8 |
+	fis''4. fis''8 fis''4 a''4 |
+	g''4 fis''4 e''4 d''4 |
+	cis''4 a'4 d''8 cis''8 b'8 cis''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''2 ~ d''4 |
+	}
+	\set Timing.measureLength = #(ly:make-moment 1/4) \mark \markup { \box "B" } d''8 cis''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) b'4 b'4 cis''4 d''4 |
+	e''4. e''8 d''4 cis''4 |
+	b'4 b'4 cis''4 d''4 |
+	e''4 fis''8 e''8 d''4 cis''4 |
+	b'4 b'4 cis''4 d''4 |
+	e''4 fis''8 e''8 d''4 e''8 d''8 |
+	cis''4 d''8 cis''8 b'4 cis''8 b'8 |
+	a'4 a'4 b'4
+	\endBar
+}
+{% endif %}

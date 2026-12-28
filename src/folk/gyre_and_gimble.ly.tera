@@ -1,0 +1,127 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Gyre And Gimble"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "fcd5319c-10d6-5fac-8be9-c8b9abb903be"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsd-g.abc): Nottingham/reelsd-g.abc#X:84.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18, 19, 27.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	d1 |
+	e2:m a2:7 |
+	d1 | \myEndLine
+	a2:7 d2 |
+	d1 |
+	e1:m |
+	a1:7 | \myEndLine
+	d2. |
+	}
+	\repeat volta 2 {
+	s4 |
+	d1 |
+	s1 | \myEndLine
+	e1:m |
+	a1:7 |
+	d1 |
+	s1 | \myEndLine
+	g2 a2:7 |
+	d2. |
+	}
+	\repeat volta 2 {
+	s4 |
+	a1 | \myEndLine
+	d1 |
+	e1:7 |
+	a1:7 |
+	d1 | \myEndLine
+	e1:m |
+	d2 a2:7 |
+	d2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 4 a'4 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) d''4 a'4 fis'4 a'4 |
+	b'4 g'4 e'4 g'4 |
+	fis'4 a'4 d''4. e''8 |
+	fis''8 g''8 fis''8 e''8 d''4 a'4 |
+	d''4 a'4 fis'4 a'4 |
+	b'4 g'4 e'4 g'4 |
+	fis'4. e'8 d'4 cis'4 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d'2. |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/4) fis'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) a'4. g'8 fis'4 g'4 |
+	a'4 d''4 fis''4 a'4 |
+	b'4 d''4 g''4 fis''4 |
+	e''8 fis''8 e''8 d''8 cis''4 fis'8 g'8 |
+	a'4. g'8 fis'4 g'4 |
+	a'4 d''4 fis''4 a'4 |
+	b'4 g''4 fis''8 e''8 d''8 cis''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''2. |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/4) cis''8 d''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) e''4. cis''8 a'4 a'4 |
+	fis''4. d''8 a'4 a'4 |
+	gis''4 e''4 fis''4 gis''4 |
+	a''4 g''4 fis''4 e''4 |
+	d''4 a'4 fis'4 a'4 |
+	b'4 g'4 e'4 g'4 |
+	fis'4 a'4 d''4. e''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''2. |
+	}
+	\endBar
+}
+{% endif %}

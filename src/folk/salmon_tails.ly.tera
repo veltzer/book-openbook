@@ -1,0 +1,112 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Salmon Tails"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "5628ed18-95a0-5f3f-a5e5-b474a877fbf8"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsr-t.abc): Nottingham/reelsr-t.abc#X:33.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g1 |
+	s1 |
+	g2 d2 |
+	c2 d2 | \myEndLine
+	g1 |
+	s1 |
+	g2 d2:7 |
+	g1 | \myEndLine
+	}
+	g1 |
+	c1 |
+	g2 d2 |
+	c2 d2 | \myEndLine
+	g1 |
+	c1 |
+	g1 |
+	d2:7 g2 | \myEndLine
+	g1 |
+	c1 |
+	g2 d2 |
+	c2 d2 | \myEndLine
+	g1 |
+	s1 |
+	g2 d2:7 |
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	g'4 e'4 d'4 e'4 |
+	g'2 g'4. a'8 |
+	b'4 d''4 a'4 b'8 a'8 |
+	g'4 e'4 d'4 e'4 |
+	g'4 e'4 d'4 e'4 |
+	g'2 g'4. a'8 |
+	b'4 d''4 a'4 b'8 a'8 |
+	g'2 g'2 |
+	}
+	b'4 d''4 d''2 |
+	c''4 e''4 e''2 |
+	d''4 b'4 a'4 b'8 a'8 |
+	g'4 e'4 d'2 |
+	b'4 d''4 d''2 |
+	c''4 e''4 e''4. fis''8 |
+	g''4 fis''4 e''4 d''4 |
+	e''4 fis''4 g''2 |
+	b'4 d''4 d''2 |
+	c''4 e''4 e''2 |
+	d''4 b'4 a'4 b'8 a'8 |
+	g'4 e'4 d'2 |
+	g'4 e'4 d'4 e'4 |
+	g'2 g'4. a'8 |
+	b'4 d''4 a'4 b'8 a'8 |
+	g'2 g'2 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,118 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Squire of Bensham"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "a629f7eb-b347-5553-9c6f-c0a1291c8c6a"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/jigs.abc): Nottingham/jigs.abc#X:19.
+	- source collection note: NPTB, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept section part letters as boxed marks in the melody.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	c4. f4. |
+	c4./e g4.:7/d |
+	c2. | \myEndLine
+	d4.:m g4.:7 |
+	c4. f4. |
+	c4. a4.:m |
+	d4.:m g4.:7 | \myEndLine
+	c1*5/8 |
+	}
+	\repeat volta 2 {
+	s8 |
+	c4 c2/e |
+	f4. g4.:7 | \myEndLine
+	c2. |
+	d4.:m g4.:7 |
+	c4 c2 |
+	f4. g4. | \myEndLine
+	a4.:m g4.:7/b |
+	} \alternative {
+	{
+	c1*5/8 | \myEndLineVoltaNotLast
+	}
+	{
+	c2. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key c \major
+
+	\partial 8 c''16 d''16 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) e''8 d''8 c''8 a'4 f'8 |
+	g'4 c''8 e'4 c''8 |
+	e''8 d''8 c''8 g''4 c''8 |
+	b'8 d''8 d''8 d''4 c''16 d''16 |
+	e''8 d''8 c''8 a'4 c''8 |
+	g'4 c''8 e'4 c''8 |
+	d''8 e''8 f''8 e''4 d''8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) e''8 d''8 c''8 c''4 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) \mark \markup { \box "B" } c''16 d''16 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) e''8 d''8 c''8 g''4 c''8 |
+	c'''4 a''8 g''4 c''8 |
+	e''8 d''8 c''8 g''4 c''8 |
+	a'8 d''8 c''8 b'8 a'8 g'8 |
+	e''8 d''8 c''8 g''4 c''8 |
+	c'''4 a''8 g''8 g''8 f''8 |
+	a''8 b''8 c'''8 b''8 d'''8 b''8 |
+	} \alternative {
+	{
+	\set Timing.measureLength = #(ly:make-moment 5/8) c'''8 g''8 e''8 c''4 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 3/4) c'''8 g''8 e''8 c''4. |
+	}
+	}
+	\endBar
+}
+{% endif %}

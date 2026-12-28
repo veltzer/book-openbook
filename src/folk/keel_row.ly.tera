@@ -1,0 +1,101 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Keel Row"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "33c5b9a4-0c14-591a-babe-748a59d79875"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsh-l.abc): Nottingham/reelsh-l.abc#X:52.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	g2 a2:m |
+	g2 d2:7 |
+	g2 d2:7 |
+	} \alternative {
+	{
+	g4 d4:7 g2 | \myEndLineVoltaNotLast
+	}
+	{
+	g4 d4:7 g2 | \myEndLineVoltaLast
+	}
+	}
+	g2 c2 |
+	g2 d2:7 |
+	g2 c2 |
+	g4 d4:7 g2 | \myEndLine
+	g2 c2 |
+	g2 d2:7 |
+	g2 c2 |
+	g4 d4:7 g4
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 d''8 c''8 |
+	\repeat volta 2 {
+	b'4 g'8 b'8 c''4 a'8 c''8 |
+	b'4 g'8 b'8 a'8 fis'8 d'8 c''8 |
+	b'4 g'8 b'8 c''4 a'8 c''8 |
+	} \alternative {
+	{
+	b'8 g'8 a'8 fis'8 g'8 e''8 d''8 c''8 |
+	}
+	{
+	b'8 g'8 a'8 fis'8 g'4 d''8 c''8 |
+	}
+	}
+	b'8 d''8 d''8 g''8 e''4 d''8 c''8 |
+	b'4 g'8 b'8 a'8 fis'8 d'8 c''8 |
+	b'8 d''8 d''8 g''8 e''4 d''8 c''8 |
+	b'8 g'8 a'8 fis'8 g'8 e''8 d''8 c''8 |
+	b'8 d''8 d''8 g''8 e''4 d''8 c''8 |
+	b'4 g'8 b'8 a'8 fis'8 d'8 c''8 |
+	b'8 d''8 d''8 g''8 fis''8 e''8 d''8 c''8 |
+	b'8 g'8 a'8 fis'8 g'4
+	\endBar
+}
+{% endif %}

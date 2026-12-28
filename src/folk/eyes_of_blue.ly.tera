@@ -1,0 +1,123 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Eyes of Blue"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "b0df3bbe-70fc-5bcd-bab3-591148179912"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsd-g.abc): Nottingham/reelsd-g.abc#X:35.
+	- source collection note: Trad, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	c1 |
+	e1:7 |
+	a1:7 |
+	a1:7 | \myEndLine
+	d1:7 |
+	g1:7 |
+	c1 |
+	g1:7 | \myEndLine
+	c1 |
+	e1:7 |
+	a1:7 |
+	a1:7 | \myEndLine
+	d1:7 |
+	g1:7 |
+	c1 |
+	c1 | \myEndLine
+	e1:7 |
+	e1:7 |
+	a1:7 |
+	a1:7 | \myEndLine
+	d1:7 |
+	d1:7 |
+	g1:7 |
+	g1:7 | \myEndLine
+	c1 |
+	e1:7 |
+	a1:7 |
+	a1:7 | \myEndLine
+	d1:7 |
+	g1:7 |
+	c1 |
+	c1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	e'4 g'4 e'2 |
+	e'4 gis'4 e'4. e'8 |
+	e'4 a'4 e'4 a'4 |
+	e'4 a'4 e'4 a'4 |
+	c''4 a'4 c''8 a'4. |
+	g'2 a'2 |
+	e'4 e'4 g'2 |
+	e'4 e'4 g'2 |
+	e'4 g'4 e'2 |
+	e'4 gis'4 e'4. e'8 |
+	e'4 a'4 e'4 a'4 |
+	e'8 a'4. e'4 a'4 |
+	c''4 a'4 c''8 a'4. |
+	g'2 a'2 |
+	c''1 ~ |
+	c''4 c''4 c''4 c''4 |
+	b'4 c''4 b'4. e'8 |
+	b'4 c''4 b'2 |
+	b'4 a'4 a'4 b'4 |
+	a'4 fis'4 f'4 e'4 |
+	a'4 b'4 a'4. d'8 |
+	a'4 b'4 a'2 |
+	b'4 d''4 b'4 g'4 |
+	f'4 e'4 d'4 dis'4 |
+	e'4 g'4 e'2 |
+	e'4 gis'4 e'4. e'8 |
+	e'4 a'4 e'4 a'4 |
+	e'8 a'4. e'4 a'4 |
+	c''4 a'4 c''8 a'4. |
+	g'2 a'2 |
+	c''4 g'8 a'4 g'8 e'4 |
+	c'1 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,105 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Rights of Man"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "28f621bd-0cd2-54f4-a9f8-7174122aa18d"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsr-t.abc): Nottingham/reelsr-t.abc#X:12.
+	- source collection note: Fiddler's Fakebook, via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	e1:m |
+	s1 |
+	e1:m | \myEndLine
+	a2:m b2 |
+	e1:m |
+	e1:m |
+	e2:m b2 | \myEndLine
+	e2.:m |
+	}
+	\repeat volta 2 {
+	s4 |
+	e1:m |
+	s1 | \myEndLine
+	d1 |
+	s1 |
+	e2:m d2 |
+	e1:m | \myEndLine
+	e2:m b2 |
+	e2.:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key e \minor
+
+	\partial 4 g'8 a'8 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) \tuplet 3/2 { b'8 c''8 b'8 } \tuplet 3/2 { a'8 b'8 a'8 } \tuplet 3/2 { g'8 a'8 g'8 } \tuplet 3/2 { fis'8 g'8 fis'8 } |
+	e'8 fis'8 g'8 a'8 b'4 e''8 fis''8 |
+	g''8 fis''8 e''8 d''8 e''8 d''8 c''8 b'8 |
+	c''8 b'8 a'8 g'8 fis'4 g'8 a'8 |
+	\tuplet 3/2 { b'8 c''8 b'8 } \tuplet 3/2 { a'8 b'8 a'8 } \tuplet 3/2 { g'8 a'8 g'8 } \tuplet 3/2 { fis'8 g'8 fis'8 } |
+	e'8 fis'8 g'8 a'8 b'4 e''8 fis''8 |
+	g''8 fis''8 e''8 d''8 b'8 g''8 \tuplet 3/2 { fis''8 g''8 fis''8 } |
+	\set Timing.measureLength = #(ly:make-moment 3/4) e''4 b'4 e'4 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/4) g''8 a''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) b''8 g''8 b''8 g''8 e''8 fis''8 g''8 a''8 |
+	b''8 a''8 g''8 fis''8 e''8 g''8 fis''8 e''8 |
+	d''8 cis''8 d''8 e''8 fis''8 e''8 fis''8 g''8 |
+	a''8 fis''8 d''8 fis''8 a''4 g''8 fis''8 |
+	e''8 b'8 e''8 g''8 fis''8 d''8 fis''8 a''8 |
+	g''8 fis''8 g''8 a''8 b''8 g''8 e''8 fis''8 |
+	g''8 fis''8 e''8 d''8 b'8 g''8 \tuplet 3/2 { fis''8 g''8 fis''8 } |
+	\set Timing.measureLength = #(ly:make-moment 3/4) e''4 b'4 e'4 |
+	}
+	\endBar
+}
+{% endif %}

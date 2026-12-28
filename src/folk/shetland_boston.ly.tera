@@ -1,0 +1,125 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Shetland Boston"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "9f92a4f1-59f3-5593-909f-1f47a927c6d4"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/jigs.abc): Nottingham/jigs.abc#X:288.
+	- source collection note: Geoff Bocking, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	d4. a4.:7/e |
+	d4./fis g4. |
+	d2. | \myEndLine
+	e4.:m a4.:7 |
+	d4. a4.:7/e |
+	d4./fis g4. |
+	d2. | \myEndLine
+	e4.:m a4.:7 |
+	d4. a4.:7/e |
+	d4./fis g4. |
+	d2. | \myEndLine
+	d4. d4.:7 |
+	g2. |
+	d4. b4.:m |
+	e4.:m a4.:7 | \myEndLine
+	d2. |
+	d2. |
+	d2./fis |
+	g2. | \myEndLine
+	a2.:7 |
+	d2. |
+	b2.:m |
+	e2.:m | \myEndLine
+	a2.:7 |
+	d2. |
+	d2./fis |
+	g2. | \myEndLine
+	d2.:7 |
+	g2. |
+	d4. b4.:m |
+	e4.:m a4.:7 | \myEndLine
+	d1*5/8
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key d \major
+
+	\partial 8 fis''16 g''16 |
+	a''8 b''8 a''8 a''4 fis''8 |
+	d''8 e''8 d''8 d''4 b'8 |
+	a'8 b'8 a'8 a'4 fis'8 |
+	a'4. a'8 fis''8 g''8 |
+	a''8 b''8 a''8 a''4 fis''8 |
+	d''8 e''8 d''8 d''4 b'8 |
+	a'8 b'8 a'8 a'8 d''8 fis''8 |
+	e''4. e''8 fis''8 g''8 |
+	a''8 b''8 a''8 a''4 fis''8 |
+	d''8 e''8 d''8 d''4 b'8 |
+	a'8 b'8 a'8 a'4 fis'8 |
+	a'4. a'4. |
+	b'8 cis''8 d''8 d''8 cis''8 b'8 |
+	a'8 d''8 fis''8 a''4 a''8 |
+	b''8 a''8 g''8 fis''4 e''8 |
+	d''4. a'4 fis'8 |
+	d'4. d'8 fis'8 a'8 |
+	d''4. d''4 cis''8 |
+	b'8 ais'8 b'8 d''4 b'8 |
+	a'8 b'8 a'8 g'8 fis'8 e'8 |
+	d'4. d'8 fis'8 a'8 |
+	d''4. d''4 cis''8 |
+	b'8 cis''8 b'8 a'4 fis'8 |
+	e'4. fis'4 e'8 |
+	d'4. d'8 fis'8 a'8 |
+	d''4. d''4 cis''8 |
+	b'8 ais'8 b'8 d''4 b'8 |
+	a'4. a'4. |
+	b'8 cis''8 d''8 d''8 cis''8 b'8 |
+	a'8 d''8 fis''8 a''4 a''8 |
+	b''8 a''8 g''8 fis''4 e''8 |
+	d''4. d''4
+	\endBar
+}
+{% endif %}

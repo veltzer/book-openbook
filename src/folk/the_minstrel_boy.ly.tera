@@ -1,0 +1,125 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "The Minstrel Boy"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "2e41088b-5d51-5b24-aae1-f00501a1f06a"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsm-q.abc): Nottingham/reelsm-q.abc#X:21.
+	- source collection note: Lesley Dolman, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	g2. d4:7 |
+	g1 |
+	g2 d2/fis | \myEndLine
+	e2:m d2 |
+	c2 g2/b |
+	g1 |
+	d1:7 | \myEndLine
+	g1 |
+	g2. d4:7 |
+	g1 |
+	g2 d2/fis | \myEndLine
+	e2:m d2 |
+	c2 g2/b |
+	g1 |
+	d1:7 | \myEndLine
+	g1 |
+	e2:m b2:7 |
+	e2:m a2:7 |
+	d2 a2:7 | \myEndLine
+	d1 |
+	e1:m |
+	b1:m |
+	e2:m d2:7 | \myEndLine
+	g1 |
+	g2. d4:7 |
+	g1 |
+	g2 d2/fis | \myEndLine
+	e2:m d2 |
+	c2 g2/b |
+	g1 |
+	d1:7 | \myEndLine
+	s2.
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 d'4 |
+	g'2. a'4 |
+	c''4 b'4 a'4 g'4 |
+	b'2 d''2 |
+	g''2 fis''4 g''4 |
+	e''2 d''2 |
+	b'4 c''4 d''4 b'4 |
+	a'1 |
+	g'2 d'2 |
+	g'2. a'4 |
+	c''4 b'4 a'4 g'4 |
+	b'2 d''2 |
+	g''2 fis''4 g''4 |
+	e''2 d''2 |
+	b'4 c''4 d''4 b'4 |
+	a'1 |
+	g'2 d''2 |
+	g''2 fis''2 |
+	e''2 fis''4 g''4 |
+	fis''2 e''2 |
+	d''2. d''4 |
+	e''2. b'4 |
+	b'2 d''2 |
+	e''2 fis''2 |
+	g''2. g''4 |
+	g'2. a'4 |
+	c''4 b'4 a'4 g'4 |
+	b'2 d''2 |
+	g''2 fis''4 g''4 |
+	e''2 d''2 |
+	b'4 c''4 d''4 b'4 |
+	a'1 |
+	g'2.
+	\endBar
+}
+{% endif %}

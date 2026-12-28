@@ -1,0 +1,100 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Jackson's Breakdown"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "842e446e-2bd2-54d4-a064-30d1101323e7"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsh-l.abc): Nottingham/reelsh-l.abc#X:29.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d1 |
+	s1 |
+	a1 |
+	d1 | \myEndLine
+	d1 |
+	d1 |
+	a1 |
+	d1 | \myEndLine
+	}
+	\repeat volta 2 {
+	a1 |
+	s1 |
+	b2:m e2 |
+	a1 | \myEndLine
+	a1 |
+	s1 |
+	b2:m e2 |
+	a1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+	a'4. d''8 fis''8 g''8 fis''8 e''8 |
+	d''4 fis'4 a'4. d''8 |
+	cis''4 e'4 g'4. b'8 |
+	a'4 d'4 fis'2 |
+	a'4. d''8 fis''8 g''8 fis''8 e''8 |
+	d''4 fis'4 a'4. d''8 |
+	cis''4 a'4 b'4 cis''4 |
+	d''2 d''2 |
+	}
+	\repeat volta 2 {
+	e''4. fis''8 e''4. fis''8 |
+	e''4 a''4 e''2 |
+	b''4 b''8 a''8 fis''4 gis''4 |
+	a''4 cis''4 e''2 |
+	e''4. fis''8 e''4. fis''8 |
+	e''4 a''4 e''2 |
+	b''4 b''8 a''8 fis''4 gis''4 |
+	a''2 a''2 |
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,98 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Green Grow the Rushes"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "0ef7bc38-7b90-5b93-ae29-662916a90e72"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/hpps.abc): Nottingham/hpps.abc#X:17.
+	- source collection note: Kevin Briggs.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept section part letters as boxed marks in the melody.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	g1 |
+	a2:m d2 |
+	c2 g2 |
+	} \alternative {
+	{
+	a2:m e2:m | \myEndLineVoltaNotLast
+	}
+	{
+	a2:m e2:m | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	g1 |
+	c2 d2 |
+	c2 g2 |
+	a2:m e2:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 d'4 |
+	\repeat volta 2 {
+	g'4 b'8 a'8 b'16 g'8. g'8 b'8 |
+	a'16 e''8. e''8 d''8 e''16 a'8. a'8 b'8 |
+	c''8 d''8 e''8 c''8 b'8 c''8 d''8 b'8 |
+	} \alternative {
+	{
+	a'8 c''8 b'8 a'8 g'16 e'8. e'4 |
+	}
+	{
+	a'8 c''8 b'8 a'8 g'16 e'8. d'4 |
+	}
+	}
+	\repeat volta 2 {
+	\mark \markup { \box "B" } g'4 g''8 fis''8 g''16 d''8. d''8 g''8 |
+	e''16 a''8. a''8 g''8 a''16 e''8. e''8 fis''8 |
+	g''8 a''8 g''8 e''8 d''8 b'8 g'8 b'8 |
+	a'8 c''8 b'8 a'8 g'16 e'8. e'4 |
+	}
+	\endBar
+}
+{% endif %}

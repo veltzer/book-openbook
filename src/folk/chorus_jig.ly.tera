@@ -1,0 +1,131 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Chorus Jig"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "0f88d3ce-9980-58b1-be41-29ace8f6bf2e"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsa-c.abc): Nottingham/reelsa-c.abc#X:64.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 10, 19, 28.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18, 19.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	d1 |
+	s1 |
+	d1 | \myEndLine
+	a1:7 |
+	d1 |
+	d1 |
+	d1 | \myEndLine
+	a2.:7 |
+	s4 |
+	g1 |
+	d1:7 | \myEndLine
+	g1 |
+	d2:7 g2 |
+	g1 |
+	c1:6 | \myEndLine
+	g1 |
+	d2:7 g4 |
+	s4 |
+	d1 | \myEndLine
+	d2 a2:7 |
+	d1 |
+	c1 |
+	d1 | \myEndLine
+	d2 a2:7 |
+	d1 |
+	c1 |
+	g1 | \myEndLine
+	d1:7 |
+	g1 |
+	d2:7 g2 |
+	g1 | \myEndLine
+	c1:6 |
+	g1 |
+	d2:7 g4
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 4 a'8 g'8 |
+	fis'4 d'8 fis'8 a'8 b'8 a'8 g'8 |
+	fis'8 a'8 d'8 fis'8 a'4 d''4 |
+	d'4. fis'8 a'8 b'8 a'8 fis'8 |
+	g'8 fis'8 e'8 fis'8 g'4 a'8 g'8 |
+	fis'4 d'8 fis'8 a'8 b'8 a'8 g'8 |
+	fis'8 a'8 d'8 fis'8 a'4 d''4 |
+	d'4. fis'8 a'8 b'8 a'8 fis'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) g'8 fis'8 e'8 fis'8 g'4 |
+	\key g \major \set Timing.measureLength = #(ly:make-moment 1/4) b'8 c''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) d''8 b'8 c''8 a'8 b'8 g'8 fis'8 g'8 |
+	a'8 d''8 cis''8 d''8 a'4 b'8 c''8 |
+	d''8 b'8 c''8 a'8 b'8 g'8 fis'8 g'8 |
+	a'8 c''8 b'8 a'8 g'4 b'8 c''8 |
+	d''8 b'8 c''8 a'8 b'8 g'8 fis'8 g'8 |
+	a'8 b'8 c''8 d''8 e''8 fis''8 g''8 e''8 |
+	d''8 b'8 c''8 a'8 b'8 g'8 fis'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) a'8 c''8 b'8 a'8 g'4 |
+	\key d \major \set Timing.measureLength = #(ly:make-moment 1/4) a''8 g''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis''8 d''8 d''8 d''8 fis''8 d''8 d''8 d''8 |
+	fis''8 d''8 fis''8 g''8 a''8 b''8 a''8 g''8 |
+	fis''8 d''8 d''8 d''8 fis''8 d''8 d''8 d''8 |
+	e''8 d''8 e''8 fis''8 g''4 a''8 g''8 |
+	fis''8 d''8 d''8 d''8 fis''8 d''8 d''8 d''8 |
+	fis''8 d''8 fis''8 g''8 a''8 b''8 a''8 g''8 |
+	fis''8 d''8 d''8 d''8 fis''8 d''8 d''8 d''8 |
+	e''8 d''8 e''8 fis''8 g''4 b'8 cis''8 |
+	\key g \major d''8 b'8 c''8 a'8 b'8 g'8 fis'8 g'8 |
+	a'8 d''8 cis''8 d''8 a'4 b'8 c''8 |
+	d''8 b'8 c''8 a'8 b'8 g'8 fis'8 g'8 |
+	a'8 c''8 b'8 a'8 g'4 b'8 c''8 |
+	d''8 b'8 c''8 a'8 b'8 g'8 fis'8 g'8 |
+	a'8 b'8 c''8 d''8 e''8 fis''8 g''8 e''8 |
+	d''8 b'8 c''8 a'8 b'8 g'8 fis'8 g'8 |
+	a'8 c''8 b'8 a'8 g'4
+	\endBar
+}
+{% endif %}

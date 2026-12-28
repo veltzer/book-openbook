@@ -1,0 +1,115 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Boil 'Em Cabbage Down"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "f7f29fce-b632-540c-a5da-0ce572dd5a3f"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsa-c.abc): Nottingham/reelsa-c.abc#X:36.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d2 |
+	g2 |
+	d2 |
+	a2:7 | \myEndLine
+	d2 |
+	g2 |
+	a2:7 |
+	} \alternative {
+	{
+	d2 | \myEndLineVoltaNotLast
+	}
+	{
+	d4. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s8 |
+	d2 |
+	s2 |
+	d2 | \myEndLine
+	a2:7 |
+	d2 |
+	g2 |
+	a2:7 | \myEndLine
+	d4. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key d \major
+
+	\repeat volta 2 {
+	a'8 a'16 a'16 a'8 a'8 |
+	b'8 b'16 b'16 b'8 b'8 |
+	a'8 a'16 a'16 a'8 fis'8 |
+	e'2 |
+	a'8 a'16 a'16 a'8 a'8 |
+	b'8 b'16 b'16 b'8 b'8 |
+	a'8 cis''16 cis''16 e''8 cis''8 |
+	} \alternative {
+	{
+	d''2 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 3/8) d''4. |
+	}
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) a'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d''8 d''16 d''16 fis''8 a'8 |
+	d''4. a'8 |
+	d''8 d''16 d''16 cis''8 b'8 |
+	a'4. a'8 |
+	d''8 d''16 d''16 d''8 d''8 |
+	b'8 b'16 b'16 b'8 b'8 |
+	a'8 cis''16 cis''16 e''8 cis''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/8) d''4. |
+	}
+	\endBar
+}
+{% endif %}

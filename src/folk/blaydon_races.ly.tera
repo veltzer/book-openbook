@@ -1,0 +1,125 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Blaydon Races"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "bcb1ee2f-24cf-5d66-9385-3b191a270dc8"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/jigs.abc): Nottingham/jigs.abc#X:26.
+	- source collection note: Kevin Briggs, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	d2. |
+	d2. |
+	a2.:7 | \myEndLine
+	d4. d4.:7 |
+	g2. |
+	d2. |
+	e2.:7 | \myEndLine
+	a2.:7 |
+	d2. |
+	d2. |
+	a2.:7 | \myEndLine
+	d4. d4.:7 |
+	g2. |
+	d2. |
+	a2.:7 | \myEndLine
+	d2. |
+	d4. a4.:7/e |
+	d4./fis g4. |
+	e4.:7/gis a4.:7 | \myEndLine
+	d4. d4.:7/c |
+	g4./b a4.:7/cis |
+	d4. d4./fis |
+	g4. e4.:7/gis | \myEndLine
+	a4. a4.:7/g |
+	d4./fis g4. |
+	d4./fis g4. |
+	e4.:7/gis a4.:7 | \myEndLine
+	d4. d4.:7/c |
+	g4./b a4.:7/cis |
+	d4. b4.:7/fis |
+	e4.:m a4.:7 | \myEndLine
+	d1*5/8
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key d \major
+
+	\partial 8 a'8 |
+	d''4 d''8 d''4 d''8 |
+	d''4 d''8 d''4 d''8 |
+	e''4 e''8 e''4 e''8 |
+	fis''4. d''4. |
+	g''8 g''8 g''8 g''4 g''8 |
+	fis''4 fis''8 fis''4 fis''8 |
+	e''4 fis''8 e''4 d''8 |
+	cis''4. a'4. |
+	d''4 d''8 d''4 d''8 |
+	d''4 d''8 d''4 d''8 |
+	e''4 e''8 e''4 e''8 |
+	fis''4. d''4. |
+	g''8 g''8 g''8 g''4 g''8 |
+	fis''4 g''8 a''4 a''8 |
+	a''4 g''8 fis''4 e''8 |
+	d''4 e''8 fis''4 g''8 |
+	a''4. a''4 fis''8 |
+	d''4. d''4 d''8 |
+	e''4 e''8 e''4 e''8 |
+	fis''4. d''4. |
+	g''4 g''8 g''4 g''8 |
+	fis''4 fis''8 fis''4 fis''8 |
+	e''4 fis''8 e''4 d''8 |
+	cis''4. a'4. |
+	d''4 d''8 d''4 d''8 |
+	d''4. d''4 d''8 |
+	e''4 e''8 e''4 e''8 |
+	fis''4. d''4. |
+	g''4 g''8 g''4 g''8 |
+	fis''4 g''8 a''4 a''8 |
+	a''4 g''8 fis''4 e''8 |
+	d''4. d''4
+	\endBar
+}
+{% endif %}

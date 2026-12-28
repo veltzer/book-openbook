@@ -1,0 +1,121 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Montecarlo or Bust"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "0954d4f3-62c7-52f5-b438-e61e9a316140"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsm-q.abc): Nottingham/reelsm-q.abc#X:29.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	s1 |
+	g1 |
+	s1 | \myEndLine
+	g1 |
+	g1:7 |
+	c1 |
+	s1 | \myEndLine
+	d1:7 |
+	s1 |
+	g1 |
+	e1:7 | \myEndLine
+	a1:7 |
+	s1 |
+	d1:7 |
+	s1 | \myEndLine
+	g1 |
+	s1 |
+	g1 |
+	s1 | \myEndLine
+	g1 |
+	g1:7 |
+	c1 |
+	s1 | \myEndLine
+	c1 |
+	cis1:dim |
+	g1 |
+	e1:7 | \myEndLine
+	a1:7 |
+	a2:7 d2:7 |
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	b4 g4 b4 d'4 ~ |
+	d'4 b2 d'4 |
+	g'4 d'4 g'4 b'4 ~ |
+	b'1 |
+	b'4 g'4 a'4 g'4 |
+	b'4 g'4 a'4 g'4 |
+	b'4 a'4 g'4 e'4 ~ |
+	e'2. eis'4 |
+	fis'2 fis'2 |
+	fis'4 a'4 ~ a'4 d'4 |
+	g'4 a'4 ais'4 b'4 ~ |
+	b'2. b'4 |
+	b'4 a'4 g'4 e'4 |
+	b'4 a'4 g'4 e'4 |
+	fis'4 g'4 gis'4 a'4 ~ |
+	a'1 |
+	b4 g4 b4 d'4 ~ |
+	d'4 b2 d'4 |
+	g'4 d'4 g'4 b'4 ~ |
+	b'1 |
+	b'4 g'4 a'4 g'4 |
+	b'4 g'4 a'4 g'4 |
+	b'4 a'4 g'4 e'4 ~ |
+	e'2. e'4 |
+	e'4 dis'4 e'4 g'4 ~ |
+	g'4 a'2 ais'4 |
+	b'4 ais'4 b'4 c''4 ~ |
+	c''4 dis'2 e'4 |
+	b'2 b'4 b'4 ~ |
+	b'4 g'4 a'2 |
+	g'1 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,126 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Queen Victoria"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "bf8870f7-12a8-58d4-8960-c362453d4953"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/jigs.abc): Nottingham/jigs.abc#X:246.
+	- source collection note: Otto Wood, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measures 10, 18, 26.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	a2. |
+	d4. a4. |
+	fis4.:m b4.:m | \myEndLine
+	e4.:7 a4. |
+	a2. |
+	d4. a4. |
+	b4.:m e4.:7 | \myEndLine
+	a2. |
+	e2. |
+	e2. |
+	b2.:7 | \myEndLine
+	e4. b4.:7 |
+	e2. |
+	e2. |
+	b2.:7 | \myEndLine
+	e2. |
+	a2. |
+	d4. a4. |
+	fis4.:m b4.:m | \myEndLine
+	e4.:7 a4. |
+	a2. |
+	d4. a4. |
+	b4.:m e4.:7 | \myEndLine
+	a2. |
+	d2. |
+	e2.:m |
+	a2.:7 | \myEndLine
+	d4. a4.:7 |
+	d2. |
+	g2. |
+	d4. a4.:7 | \myEndLine
+	d1*5/8
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key a \major
+
+	\partial 8 cis''16 d''16 |
+	e''4 d''8 cis''8 e''8 a''8 |
+	gis''4 fis''8 e''4. |
+	cis''8 fis''8 e''8 d''4. |
+	b'8 e''8 d''8 cis''4 d''8 |
+	e''4 d''8 cis''8 e''8 a''8 |
+	gis''4 fis''8 e''4. |
+	fis''8 b'8 cis''8 d''8 b'8 e''8 |
+	a'4. ~ a'8 e''8 fis''8 |
+	\key e \major gis''8 e''8 gis''8 b''4 a''8 |
+	gis''8 e''8 fis''8 gis''4 b''8 |
+	b''4 fis''8 fis''8 gis''8 a''8 |
+	gis''4 fis''8 e''8 b'8 e''8 |
+	gis''8 e''8 gis''8 b''4 a''8 |
+	gis''8 e''8 fis''8 gis''4 b''8 |
+	b''4 fis''8 fis''8 gis''8 fis''8 |
+	e''4. ~ e''8 dis''8 e''8 |
+	\key a \major e''4 d''8 cis''8 e''8 a''8 |
+	gis''4 fis''8 e''4. |
+	cis''8 fis''8 e''8 d''4. |
+	b'8 e''8 d''8 cis''4 d''8 |
+	e''4 d''8 cis''8 e''8 a''8 |
+	gis''4 fis''8 e''4. |
+	fis''8 b'8 cis''8 d''8 b'8 e''8 |
+	a'4. ~ a'8 d''8 e''8 |
+	\key d \major fis''8 a'8 d''8 fis''4 a''8 |
+	g''4 fis''8 e''4. |
+	a''8 cis''8 e''8 a''4 b''8 |
+	a''4 g''8 fis''4. |
+	fis''8 a'8 d''8 fis''4 a''8 |
+	g''8 fis''8 g''8 b''4. |
+	a''8 g''8 fis''8 e''8 b'8 cis''8 |
+	d''4. ~ d''4
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,128 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Rolling Off A Log"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "395ec223-1656-5e82-a621-4751513efef8"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/jigs.abc): Nottingham/jigs.abc#X:263.
+	- source collection note: Trad, arr Phil Rowe.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 11.
+	- preserved irregular written bar length via Timing.measureLength at source measure 9.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	c4. f4. |
+	c2. |
+	g2.:7 | \myEndLine
+	c2. |
+	c4. f4. |
+	c2. |
+	g2.:7 |
+	} \alternative {
+	{
+	c2 | \myEndLineVoltaNotLast
+	}
+	{
+	c2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	g2. |
+	s2. |
+	d2. |
+	d2. | \myEndLine
+	g2. |
+	s2. |
+	d2. |
+	} \alternative {
+	{
+	g4. d4.:7 | \myEndLineVoltaNotLast
+	}
+	{
+	g2 \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key c \major
+
+	\partial 4 c''8 e''8 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) g''4 fis''8 a''4 f''8 |
+	g''8 e''8 c''8 c''8 b'8 c''8 |
+	d''8 b'8 g'8 g'8 a'8 b'8 |
+	c''8 d''8 dis''8 e''8 f''8 fis''8 |
+	g''4 fis''8 a''4 f''8 |
+	g''8 e''8 c''8 c''8 b'8 c''8 |
+	d''8 b'8 g'8 g'8 a'8 b'8 |
+	} \alternative {
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/2) c''8 g''8 e''8 c''8 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 3/4) c''4 r8 c''4 r8 |
+	}
+	}
+	\repeat volta 2 {
+	\key g \major b'8 d''8 g''8 g''8 fis''8 g''8 |
+	b'8 d''8 g''8 g''8 fis''8 g''8 |
+	fis''8 g''8 a''8 a''8 g''8 fis''8 |
+	a''8 g''8 e''8 d''8 cis''8 c''8 |
+	b'8 d''8 g''8 g''8 fis''8 g''8 |
+	b'8 d''8 g''8 g''8 fis''8 g''8 |
+	fis''8 g''8 a''8 a''8 g''8 fis''8 |
+	} \alternative {
+	{
+	g''4 r8 e''8 d''8 c''8 |
+	}
+	{
+	g''4. g''8
+	}
+	}
+	\endBar
+}
+{% endif %}

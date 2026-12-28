@@ -1,0 +1,93 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "North Skelton 3, v 1"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "84b07161-d45e-5772-b1fd-4137f778da3d"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsm-q.abc): Nottingham/reelsm-q.abc#X:47.
+	- source collection note: Trad, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	d1 |
+	g1 |
+	d1 | \myEndLine
+	a1:7 |
+	d1 |
+	g1 |
+	d2 a2:7 | \myEndLine
+	d2 a2:7 |
+	d1 |
+	g1 |
+	d1 | \myEndLine
+	a1:7 |
+	d1 |
+	g1 |
+	d2 a2:7 | \myEndLine
+	d2.
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 4 g'4 |
+	fis'2 d'4 fis'4 |
+	g'2 e'4 g'4 |
+	fis'2 d'4 fis'4 |
+	e'4 fis'4 g'4 e'4 |
+	fis'2 d'4 fis'4 |
+	g'2 e'4 g'4 |
+	fis'4 a'4 g'4 e'4 |
+	d'2 e'2 |
+	fis'4 a'4 d''4 cis''4 |
+	b'2 a'4 g'4 |
+	fis'4 a'8 fis'8 d''4 fis'4 |
+	g'4 fis'4 e'2 |
+	d'4 fis'8 a'8 d''4 a'4 |
+	b'2 a'4 g'4 |
+	fis'4 a'4 g'4 e'4 |
+	d'2.
+	\endBar
+}
+{% endif %}

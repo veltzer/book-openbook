@@ -1,0 +1,129 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Solomon Levi"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "eac53fca-4223-52eb-8907-a12ba3cf3d07"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/jigs.abc): Nottingham/jigs.abc#X:295.
+	- source collection note: Trad, arr Phil Rowe.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 9.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+	c2. |
+	s2. |
+	f2. | \myEndLine
+	s2. |
+	g2. |
+	s2. |
+	} \alternative {
+	{
+	c2. | \myEndLine
+	s4. | \myEndLineVoltaNotLast
+	}
+	{
+	g2. |
+	c2. | \myEndLineVoltaLast
+	}
+	}
+	e2.:7 |
+	a2.:m |
+	e2.:7 |
+	a2.:m | \myEndLine
+	d2.:7 |
+	g2. |
+	d2.:7 |
+	g2.:7 | \myEndLine
+	c2. |
+	s2. |
+	f2. |
+	s2. | \myEndLine
+	g2. |
+	s2. |
+	g2. |
+	c4.
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key c \major
+
+	\partial 4. e'4 f'8 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) g'4 g'8 g'4 g'8 |
+	g'4 g'8 g'4 g'8 |
+	a'4 a'8 a'4 a'8 |
+	a'4. ~ a'4 a'8 |
+	b'4 b'8 b'4 b'8 |
+	b'4 b'8 b'4 a'8 |
+	} \alternative {
+	{
+	a'4 g'8 g'4 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/8) g'4. |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 3/4) g'4 g'8 a'4 b'8 |
+	c''4. ~ c''4. |
+	}
+	}
+	e''4. b'8 c''8 d''8 |
+	c''4. a'4. |
+	e''8 f''8 e''8 d''8 c''8 b'8 |
+	a'2. |
+	d''4. a'8 b'8 c''8 |
+	b'4. g'4. |
+	d''8 e''8 d''8 c''8 b'8 a'8 |
+	g'8 a'8 g'8 f'8 e'8 d'8 |
+	g'4 g'8 g'4 g'8 |
+	g'4 g'8 g'4 g'8 |
+	a'4 a'8 a'4 a'8 |
+	a'4. ~ a'4 a'8 |
+	b'4 b'8 b'4 b'8 |
+	b'4 b'8 b'4 a'8 |
+	g'4 g'8 a'4 b'8 |
+	c''4.
+	\endBar
+}
+{% endif %}

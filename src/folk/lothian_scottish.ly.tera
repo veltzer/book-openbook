@@ -1,0 +1,125 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Lothian Scottish"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "924f21c2-8740-5d0d-91d1-b637213c40e3"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsh-l.abc): Nottingham/reelsh-l.abc#X:92.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	f2 c2 |
+	f2 bes2 |
+	f1 | \myEndLine
+	g2:m c2:7 |
+	f2 c2 |
+	f2 bes2 |
+	f2 c2:7 |
+	} \alternative {
+	{
+	f2 c2:7 | \myEndLineVoltaNotLast
+	}
+	{
+	f2 c2:7 | \myEndLineVoltaLast
+	}
+	}
+	f2 bes2 |
+	f2 g2:m |
+	c1 |
+	g2:7 c2:7 | \myEndLine
+	f2 bes2 |
+	a2:7 d2:7 |
+	g2:7 c2:7 |
+	f1 | \myEndLine
+	f2 bes2 |
+	f2 g2:m |
+	c1 |
+	g2:7 c2:7 | \myEndLine
+	f2 bes2 |
+	a2:7 d2:7 |
+	g2:7 c2:7 |
+	f2.
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\partial 4 c'4 |
+	\repeat volta 2 {
+	f'4 e'8 f'8 g'4 f'8 g'8 |
+	a'4 g'8 a'8 bes'4 a'8 bes'8 |
+	c''4 c''4 c''8 d''8 c''8 a'8 |
+	bes'4 g'4 g'8 bes'8 a'8 g'8 |
+	f'4 e'8 f'8 g'4 f'8 g'8 |
+	a'4 g'8 a'8 bes'4 a'8 bes'8 |
+	c''4 c''4 c''8 d''8 c''8 bes'8 |
+	} \alternative {
+	{
+	a'4 f'4 f'8 c'8 d'8 e'8 |
+	}
+	{
+	a'4 f'4 f'8 a'8 bes'8 b'8 |
+	}
+	}
+	c''4 b'8 c''8 d''4 c''4 |
+	a'4 gis'8 a'8 bes'4 a'4 |
+	g'4 fis'8 g'8 a'4 g'4 |
+	e'4 dis'8 e'8 d'4 c'4 |
+	c''4 b'8 c''8 d''4 c''4 |
+	a'4 gis'8 a'8 bes'4 a'4 |
+	g'4 fis'8 g'8 c''8 bes'8 a'8 g'8 |
+	a'4 f'4 f'8 a'8 bes'8 b'8 |
+	c''4 b'8 c''8 d''8 c''8 b'8 c''8 |
+	a'4 gis'8 a'8 bes'8 a'8 gis'8 a'8 |
+	g'4 fis'8 g'8 a'8 g'8 fis'8 g'8 |
+	e'4 dis'8 e'8 d'8 e'8 d'8 c'8 |
+	c''4 b'8 c''8 d''8 c''8 b'8 c''8 |
+	a'4 gis'8 a'8 bes'8 a'8 gis'8 a'8 |
+	g'4 fis'8 g'8 c''8 bes'8 a'8 g'8 |
+	a'4 f'4 f'4
+	\endBar
+}
+{% endif %}

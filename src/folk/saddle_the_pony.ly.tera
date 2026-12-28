@@ -1,0 +1,100 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Saddle The Pony"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "48dbe3dd-2d7b-50d9-a99b-0d30046b9967"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/jigs.abc): Nottingham/jigs.abc#X:267.
+	- source collection note: Trad, arr Phil Rowe.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g2. |
+	d4.:7 g4. |
+	s2. |
+	d2.:7 | \myEndLine
+	g2. |
+	d4.:7 e4.:m |
+	c4. d4.:7 |
+	g2. | \myEndLine
+	}
+	\repeat volta 2 {
+	e2.:m |
+	d4. g4. |
+	e2.:m |
+	b2.:m | \myEndLine
+	e2.:m |
+	d4. g4. |
+	c4. d4.:7 |
+	g2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key g \major
+
+	\repeat volta 2 {
+	g'8 b'8 a'8 g'4 b'8 |
+	d''8 e''8 fis''8 g''8 d''8 b'8 |
+	g'8 b'8 a'8 g'4 b'8 |
+	a'8 fis'8 d'8 a'8 fis'8 d'8 |
+	g'8 b'8 a'8 g'4 b'8 |
+	d''8 e''8 fis''8 g''8 fis''8 g''8 |
+	e''8 g''8 e''8 d''8 b'8 a'8 |
+	b'8 g'8 g'8 g'4. |
+	}
+	\repeat volta 2 {
+	e''8 fis''8 e''8 e''8 d''8 b'8 |
+	d''8 e''8 fis''8 g''8 fis''8 g''8 |
+	e''8 fis''8 e''8 e''8 d''8 b'8 |
+	d''8 b'8 a'8 a'8 b'8 d''8 |
+	e''8 fis''8 e''8 e''8 d''8 b'8 |
+	d''8 e''8 fis''8 g''8 fis''8 g''8 |
+	e''8 g''8 e''8 d''8 b'8 a'8 |
+	b'8 g'8 g'8 g'4. |
+	}
+	\endBar
+}
+{% endif %}

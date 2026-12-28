@@ -1,0 +1,114 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Mexican Waltz"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "ed8bc2f7-522d-5cdd-8d26-e949222e4d21"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/waltzes.abc): Nottingham/waltzes.abc#X:29.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 25.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	g2. |
+	g2. |
+	d2 c4 | \myEndLine
+	d2.:7 |
+	d2.:7 |
+	d2.:7 |
+	g2 c4 | \myEndLine
+	d2.:7 |
+	g2. |
+	g2. |
+	c2. | \myEndLine
+	a2.:m |
+	d2.:7 |
+	d2.:7 |
+	g2 d4:7 | \myEndLine
+	g2.:7 |
+	c2. |
+	c2. |
+	c2. | \myEndLine
+	c2. |
+	g2. |
+	d2.:7 |
+	g2. | \myEndLine
+	g2 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \major
+
+	\partial 4 d''4 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) g'2 b'4 |
+	d''4 b'4 g'4 |
+	fis'2 e''4 |
+	d''2 d'4 |
+	fis'2 a'4 |
+	c''4 a'4 fis'4 |
+	g'2 e''4 |
+	d''2 d'4 |
+	g'2 b'4 |
+	d''4 b'4 g'4 |
+	c''2 d''4 |
+	c''2 d'4 |
+	fis'2 a'4 |
+	c''4 a'4 fis'4 |
+	b'2 a'4 |
+	g'2. |
+	e''2. |
+	e''2. |
+	e''4 fis''4 g''4 |
+	a''4 g''4 e''4 |
+	d''4. e''8 d''4 |
+	c''4 b'4 a'4 |
+	g'4 b'4 d''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) g''2 |
+	}
+	\endBar
+}
+{% endif %}

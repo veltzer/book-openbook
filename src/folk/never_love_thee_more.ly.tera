@@ -1,0 +1,91 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Never Love Thee More"
+style = "Folk"
+composer = "Traditional English"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "a8603d60-32e7-5a2c-b9a6-9165140ae2c7"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/playford.abc): Nottingham/playford.abc#X:9.
+	- source collection note: Playford.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2. |
+	g2. |
+	g2.:7 |
+	c2. | \myEndLine
+	g2. |
+	g2. |
+	g2. |
+	c2. | \myEndLine
+	g2. |
+	c2. |
+	g4. c4. |
+	a4.:m d4.:7 | \myEndLine
+	g2. |
+	g4. c4. |
+	a4.:m d4.:7 |
+	g1*5/8
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key g \major
+
+	d'8 e'8 d'8 g'4 a'8 |
+	b'8 c''8 b'8 a'4 g'8 |
+	d''8 b'4 a'4 g'8 |
+	e'4. ~ e'4. |
+	d'8 e'8 d'8 g'4 a'8 |
+	b'8 c''8 b'8 a'4 g'8 |
+	d''8 b'4 c''4 d''8 |
+	e''4. ~ e''4 e''8 |
+	d''8 b'4 a'4 g'8 |
+	c''4 d''8 e''8 d''8 c''8 |
+	d''8 b'8 c''8 a'4 g'8 |
+	e'4. g'4 e'8 |
+	d'8 e'8 d'8 g'4 a'8 |
+	b'8 c''8 d''8 e''8 d''8 c''8 |
+	d''8 b'8 c''8 a'4 g'8 |
+	g'4. ~ g'4
+	\endBar
+}
+{% endif %}

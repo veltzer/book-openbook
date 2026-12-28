@@ -1,0 +1,109 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Major O'Flacherty"
+style = "Folk"
+composer = "Traditional English"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "8d3eb8ab-1718-599c-80de-4b186b7ad090"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/ashover.abc): Nottingham/ashover.abc#X:26.
+	- source collection note: Mick Peat.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	c2. |
+	g4. d4.:m |
+	g4. d4.:m | \myEndLine
+	d4. g4. |
+	c2. |
+	g4. d4.:m |
+	g4. d4.:m |
+	} \alternative {
+	{
+	g4. c4. | \myEndLineVoltaNotLast
+	}
+	{
+	g4. c4. | \myEndLineVoltaLast
+	}
+	}
+	c2. |
+	g4. d4.:m |
+	g4. d4.:m |
+	d4. g4. | \myEndLine
+	c2. |
+	g4. d4.:m |
+	g4. d4.:m |
+	g4. c4. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key c \major
+
+	\partial 8 g'16 f'16 |
+	\repeat volta 2 {
+	e'8 g'8 c''8 c''4. |
+	d''8 b'8 g'8 f'4 e'8 |
+	d'8 f'8 a'8 d''8 f''8 e''8 |
+	d''8 e''8 c''8 b'8 a'8 b'8 |
+	e'8 g'8 c''8 c''4. |
+	d''8 b'8 g'8 f'4 e'8 |
+	d'8 f'8 a'8 d''8 f''8 d''8 |
+	} \alternative {
+	{
+	b'8 a'8 b'8 c''4. |
+	}
+	{
+	b'8 a'8 b'8 c''4 e''16 f''16 |
+	}
+	}
+	g''8 e''8 c''8 c''8 b'8 c''8 |
+	d''8 b'8 g'8 f'4 e'8 |
+	d'8 f'8 a'8 d''8 f''8 e''8 |
+	d''8 e''8 c''8 b'4 e''16 f''16 |
+	g''8 e''8 c''8 c''4. |
+	d''8 b'8 g'8 f'4 e'8 |
+	d'8 f'8 a'8 d''8 f''8 d''8 |
+	b'8 a'8 b'8 c''4. |
+	\endBar
+}
+{% endif %}

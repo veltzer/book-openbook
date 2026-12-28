@@ -1,0 +1,117 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Smash the Windows"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "1b905f99-a7c2-5b2f-bd4b-a28714a42f55"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/jigs.abc): Nottingham/jigs.abc#X:293.
+	- source collection note: EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept section part letters as boxed marks in the melody.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 8 s8 |
+	d2. |
+	d4. a4. |
+	g4. d4./fis | \myEndLine
+	e4.:m a4.:7 |
+	d2. |
+	b4.:m a4. |
+	g4. a4.:7 | \myEndLine
+	d1*5/8 |
+	}
+	s8 |
+	d2. |
+	d2. | \myEndLine
+	e2.:m |
+	a2.:7 |
+	d4. a4.:7/e |
+	d4./fis g4. | \myEndLine
+	d4./a a4.:7 |
+	d4. a4.:7 |
+	d2. |
+	d2. | \myEndLine
+	e2.:m |
+	a2.:7 |
+	d4. a4.:7/e |
+	d4./fis g4. | \myEndLine
+	d4./a a4.:7 |
+	d1*5/8
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key d \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) \partial 8 a'8 |
+	d'8 e'8 d'8 fis'4 a'8 |
+	d''4 fis''8 e''8 cis''8 a'8 |
+	g'4 b'8 fis'4 a'8 |
+	e'4 fis'8 g'8 fis'8 e'8 |
+	d'8 e'8 d'8 fis'4 a'8 |
+	d''4 fis''8 e''8 cis''8 a'8 |
+	b'8 g''8 fis''8 e''8 d''8 cis''8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) d''4. d''4 |
+	}
+	\set Timing.measureLength = #(ly:make-moment 1/8) \mark \markup { \box "B" } fis''16 g''16 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) a''4 fis''8 d''4 fis''8 |
+	a'4 a''8 a''8 g''8 fis''8 |
+	g''4 e''8 cis''4 e''8 |
+	a'4 g''8 g''8 fis''8 e''8 |
+	fis''4 d''8 g''4 e''8 |
+	a''4 fis''8 b''8 a''8 g''8 |
+	fis''8 e''8 d''8 e''8 d''8 cis''8 |
+	d''4. d''8 fis''8 g''8 |
+	a''8 g''8 fis''8 fis''8 e''8 d''8 |
+	a'8 d''8 fis''8 a''8 g''8 fis''8 |
+	g''8 fis''8 e''8 e''8 d''8 cis''8 |
+	a'8 cis''8 e''8 g''8 fis''8 e''8 |
+	fis''8 e''8 d''8 g''8 fis''8 e''8 |
+	a''8 g''8 fis''8 b''8 a''8 g''8 |
+	fis''8 e''8 d''8 e''8 d''8 cis''8 |
+	d''4. d''4
+	\endBar
+}
+{% endif %}

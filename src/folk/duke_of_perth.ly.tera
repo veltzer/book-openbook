@@ -1,0 +1,104 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Duke Of Perth"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "9d76f3e8-23f2-5d01-9d81-780d89659d6a"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsm-q.abc): Nottingham/reelsm-q.abc#X:65.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 4 s4 |
+	g1 |
+	g1 |
+	g2 e2:m | \myEndLine
+	a2:m d2:7 |
+	g1 |
+	g2 e2:7 |
+	a2:m d2:7 | \myEndLine
+	g2. |
+	}
+	\repeat volta 2 {
+	s4 |
+	e1:m |
+	a1:m | \myEndLine
+	e1:m |
+	e2:m b2:7 |
+	e1:m |
+	a1:m | \myEndLine
+	g2 d2:7 |
+	g2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) \partial 4 d''8 b'8 |
+	g'8 a'8 b'8 c''8 d''4 b'4 |
+	g''4 b'4 d''4 b'4 |
+	g''4 b'4 d''4 b'4 |
+	a''4 a'4 a'4 b'8 a'8 |
+	g'8 a'8 b'8 c''8 d''4 b'4 |
+	g''4 b'4 d''4 b'4 |
+	c''4 a'4 d''4. c''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) b'4 g'4 g'4 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/4) fis''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) g''4. a''8 g''4 e''4 |
+	a''4. b''8 a''4 fis''4 |
+	g''4. a''8 g''4 e''4 |
+	b''4 e''4 e''4 fis''4 |
+	g''4. a''8 g''4 e''4 |
+	a''4. b''8 a''4 fis''4 |
+	g''4 d''4 e''4 d''8 c''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) b'4 g'4 g'4 |
+	}
+	\endBar
+}
+{% endif %}

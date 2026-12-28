@@ -1,0 +1,104 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Djatchko Kolo"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "f25b3ccc-f39d-5550-9105-705206989473"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsd-g.abc): Nottingham/reelsd-g.abc#X:11.
+	- source collection note: Trad, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d1 |
+	d1 |
+	d2 g2 |
+	d1 | \myEndLine
+	d1 |
+	d1 |
+	d2 g2 |
+	d1 | \myEndLine
+	a1:7 |
+	d1 |
+	a1:7 |
+	d1 | \myEndLine
+	d2 a2:7 |
+	d2 a2:7 |
+	d2 a2:7 |
+	d1 | \myEndLine
+	d2 a2:7 |
+	d2 a2:7 |
+	d2 a2:7 |
+	d1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+	a'4 a'4 a'4 b'4 |
+	a'4 b'4 a'2 |
+	a'4 d''4 cis''4 b'4 |
+	a'2 fis'2 |
+	a'4 a'4 a'4 b'4 |
+	a'4 b'4 a'2 |
+	a'4 d''4 cis''4 b'4 |
+	a'2 fis'2 |
+	a'4 g'4 g'4 g'4 |
+	a'4 fis'4 fis'4 fis'4 |
+	a'4 g'4 g'4 g'4 |
+	a'4 fis'4 fis'4 fis'4 |
+	d'8 e'8 fis'4 fis'4 e'4 |
+	d'8 e'8 fis'4 fis'4 e'4 |
+	d'8 e'8 fis'4 fis'4 e'4 |
+	d'2 d'2 |
+	d'8 e'8 fis'4 fis'4 e'4 |
+	d'8 e'8 fis'4 fis'4 e'4 |
+	d'8 e'8 fis'4 fis'4 e'4 |
+	d'2 d'2 |
+	}
+	\endBar
+}
+{% endif %}

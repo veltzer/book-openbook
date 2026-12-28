@@ -1,0 +1,126 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Charlbytown Two-Step"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "cd404c1c-3f97-5d5c-9852-b4d931ce4ea0"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/jigs.abc): Nottingham/jigs.abc#X:44.
+	- source collection note: Trad, arr Phil Rowe.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	c2. |
+	c2.:7 |
+	f2. | \myEndLine
+	s2. |
+	g2.:7 |
+	s2. |
+	g2.:7 | \myEndLine
+	c4. g4.:7 |
+	c2. |
+	c2.:7 |
+	d2.:m | \myEndLine
+	s2. |
+	g2.:7 |
+	s2. |
+	g2.:7 | \myEndLine
+	c2. |
+	c2. |
+	c2.:7 |
+	f2. | \myEndLine
+	d2.:m |
+	g2.:7 |
+	c2. |
+	g4. g4.:7 | \myEndLine
+	c4. g4.:7 |
+	c2. |
+	c2.:7 |
+	f2. | \myEndLine
+	d2.:7 |
+	g2.:7 |
+	c4. c4.:dim |
+	g4. g4.:7 | \myEndLine
+	c2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key c \major
+
+	\partial 4 e''8 f''8 |
+	g''8 fis''8 g''8 a''4 g''8 |
+	e''8 d''8 c''8 g'4 e'8 |
+	f'8 e'8 f'8 a'4 g'8 |
+	f'4. ~ f'8 e'8 f'8 |
+	g'8 fis'8 g'8 b'4 a'8 |
+	g'8 fis'8 g'8 b'4 a'8 |
+	g'8 fis'8 g'8 a'4 g'8 |
+	e'4. ~ e'4 g''8 |
+	g''8 fis''8 g''8 a''4 g''8 |
+	e''8 d''8 c''8 g'4 e'8 |
+	f'8 e'8 f'8 a'4 g'8 |
+	f'4. ~ f'8 e'8 f'8 |
+	g'8 fis'8 g'8 b'4 a'8 |
+	g'8 fis'8 g'8 b'4 a'8 |
+	g'8 a'8 b'8 e''4 d''8 |
+	c''4. r8 e''8 f''8 |
+	g''4 g''8 g''8 f''8 e''8 |
+	g''4. ~ g''8 fis''8 g''8 |
+	a''8 g''8 f''8 d''8 e''8 f''8 |
+	a''4. ~ a''8 gis''8 a''8 |
+	b''4 a''8 g''4 f''8 |
+	e''4 d''8 c''8 b'8 a'8 |
+	g'8 fis'8 g'8 a'4 g'8 |
+	e''4. ~ e''8 e''8 f''8 |
+	g''4 g''8 g''8 f''8 e''8 |
+	g''4. r8 fis''8 g''8 |
+	a''8 g''8 f''8 d''8 e''8 f''8 |
+	a''4. ~ a''8 gis''8 a''8 |
+	b''4 a''8 g''4 f''8 |
+	e''4 d''8 c''8 b'8 a'8 |
+	g'8 a'8 b'8 e''4 d''8 |
+	<e'~ c''~>4. <e' c''>4. |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,129 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Joys Of Quebec"
+style = "Folk"
+composer = "Traditional French Canadian"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "5990f8ad-962d-5442-8249-c94c77ef2b69"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsm-q.abc): Nottingham/reelsm-q.abc#X:78.
+	- source collection note: French Canadian, via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	a1 |
+	s1 |
+	a1 | \myEndLine
+	e1 |
+	s1 |
+	e1 |
+	} \alternative {
+	{
+	e1 | \myEndLine
+	a2 e2 | \myEndLineVoltaNotLast
+	}
+	{
+	e2 d2 |
+	a1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	a2 d2 |
+	a1 |
+	a2 d2 |
+	a1 | \myEndLine
+	s1 |
+	e1 |
+	} \alternative {
+	{
+	e1 |
+	a2 e2 | \myEndLineVoltaNotLast
+	}
+	{
+	e1 |
+	a2. \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\partial 4 e''4 |
+	\repeat volta 2 {
+	e''8 cis''8 cis''8 cis''8 cis''4 e''4 |
+	e''8 cis''8 cis''8 cis''8 cis''4 e''4 |
+	fis''8 a'8 e''8 a'8 d''8 a'8 cis''8 a'8 |
+	d''8 b'8 b'8 b'8 b'4 d''4 |
+	d''8 b'8 b'8 b'8 b'4 d''4 |
+	d''8 b'8 b'8 b'8 b'4 d''4 |
+	} \alternative {
+	{
+	e''4 e''4 gis''8 fis''8 e''8 gis''8 |
+	fis''8 e''8 d''8 fis''8 e''4 cis''8 d''8 |
+	}
+	{
+	e''4 e''8 e''8 fis''8 e''8 fis''8 gis''8 |
+	a''2. cis''8 d''8 |
+	}
+	}
+	\repeat volta 2 {
+	e''4 r4 fis''4 r4 |
+	e''4. fis''8 e''4 a'8 b'8 |
+	cis''4 cis''8 cis''8 d''4 d''8 d''8 |
+	cis''4. d''8 cis''4 a'8 b'8 |
+	cis''8 b'8 a'4 gis'4 a'4 |
+	b'4. cis''8 b'4 b'8 cis''8 |
+	} \alternative {
+	{
+	d''4 e''4 gis''8 fis''8 e''8 gis''8 |
+	fis''8 e''8 d''8 fis''8 e''4 cis''8 d''8 |
+	}
+	{
+	d''4 e''4 fis''8 e''8 fis''8 gis''8 |
+	a''8 fis''8 e''8 cis''8 a'4
+	}
+	}
+	\endBar
+}
+{% endif %}
