@@ -1,0 +1,83 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Humours Of Whiskey"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "cc9cac33-cb1d-5266-9032-299ce8bd9b8f"
+location = "TheSession:46"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/46#setting26976, slip jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- kept source grace notes as LilyPond grace notes.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\grace { s8 } b1*9/8:m |
+	\grace { s8 } s1*5/8 fis2:m |
+	\grace { s8 } g1*9/8 |
+	a1*9/8 | \myEndLine
+	}
+	\repeat volta 2 {
+	d1*9/8 |
+	e1*9/8:m |
+	d1*9/8/fis |
+	g4. a4 a2/cis |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 9/8
+	\key b \minor
+
+	\repeat volta 2 {
+	\grace { e''8 } fis''8 \grace { g''8 } fis''8 e''8 fis''8 b'8 b'8 fis''8 b'8 b'8 |
+	\grace { e''8 } fis''8 \grace { g''8 } fis''8 e''8 fis''8 b'8 b'8 fis''8 g''8 a''8 |
+	\grace { e''8 } fis''8 \grace { g''8 } fis''8 e''8 fis''8 b'8 b'8 fis''8 b'8 b'8 |
+	a''8 g''8 fis''8 e''8 fis''8 d''8 cis''8 b'8 a'8 |
+	}
+	\repeat volta 2 {
+	d''4 e''8 fis''8 e''8 d''8 e''8 cis''8 a'8 |
+	d''4 e''8 fis''8 e''8 d''8 fis''8 g''8 a''8 |
+	d''4 e''8 fis''4. e''8 cis''8 a'8 |
+	a''8 g''8 fis''8 e''8 fis''8 d''8 cis''8 b'8 a'8 |
+	}
+	\endBar
+}
+{% endif %}

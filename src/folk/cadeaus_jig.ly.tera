@@ -1,0 +1,126 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Cadeau's Jig"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "a9e00f75-3f82-5662-859c-e4032ac30002"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/jigs.abc): Nottingham/jigs.abc#X:36.
+	- source collection note: Trad, arr Phil Rowe.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check source measures 1, 2, 3, 7, 8, 9, 10, 11, 12, 15, 16, 17, 18, 20, 25, 26, 28, 32: the source ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	bes2. |
+	s2. |
+	bes2. | \myEndLine
+	ees4. c4.:m |
+	f2.:7 |
+	f2.:7 |
+	f2.:7 | \myEndLine
+	s2. |
+	bes2. |
+	s2. |
+	bes2. | \myEndLine
+	ees4. c4.:m |
+	f2.:7 |
+	s2. |
+	f2.:7 | \myEndLine
+	bes2. |
+	bes2. |
+	s2. |
+	bes2. | \myEndLine
+	s2. |
+	f2.:7 |
+	f2.:7 |
+	s2. | \myEndLine
+	bes2. |
+	bes2. |
+	s2. |
+	bes2. | \myEndLine
+	s2. |
+	f2.:7 |
+	f2.:7 |
+	s2. | \myEndLine
+	bes2
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key bes \major
+
+	\partial 4 bes'8 c''8 |
+	d''8 bes'8 f'8 d'8 f'8 bes'8 |
+	d''8 bes'8 f'8 d'8 f'8 es'8 |
+	d'8 f'8 bes'8 d''8 c''8 bes'8 |
+	a'8 g'8 fis'8 g'4 a'8 |
+	a''8 a'8 a'8 a''8 a'8 a''8 |
+	g''4. ~ g''8 a''8 g''8 |
+	f''8 e''8 f''8 es''8 d''8 es''8 |
+	d''4. d''8 bes'8 c''8 |
+	d''8 bes'8 f'8 d'8 f'8 bes'8 |
+	d''8 bes'8 f'8 d'8 f'8 es'8 |
+	d'8 f'8 bes'8 d''8 c''8 bes'8 |
+	a'8 g'8 fis'8 g'4 a'8 |
+	a''8 a'8 a'8 a''8 a'8 a''8 |
+	g''4. ~ g''8 a'8 g'8 |
+	f'8 a'8 c''8 es''8 c''8 a'8 |
+	bes'4. bes'8 f'8 es'8 |
+	d'8 f'8 a'8 bes'8 f'8 bes'8 |
+	d''4. d''8 cis''8 c''8 |
+	bes'8 a'8 bes'8 g''8 f''8 g''8 |
+	f''4. ~ f''4 bes''8 |
+	a''4. ~ a''8 gis''8 a''8 |
+	g''4. ~ g''8 a''8 g''8 |
+	f''8 e''8 f''8 es''8 d''8 es''8 |
+	d''4. ~ d''8 f'8 es'8 |
+	d'8 f'8 a'8 bes'8 f'8 bes'8 |
+	d''4. d''8 cis''8 c''8 |
+	bes'8 a'8 bes'8 g''8 f''8 g''8 |
+	f''4. ~ f''4 bes''8 |
+	a''4. ~ a''8 gis''8 a''8 |
+	g''4. ~ g''8 a'8 g'8 |
+	f'8 a'8 c''8 es''8 c''8 a'8 |
+	bes'4. bes'8
+	\endBar
+}
+{% endif %}

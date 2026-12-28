@@ -1,0 +1,178 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Lady of Ardross"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "52410648-8788-5208-ac29-12ca5e1845ad"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsh-l.abc): Nottingham/reelsh-l.abc#X:66.
+	- source collection note: Trad arr Hamish, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 17.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- verify editorial chord spacing in measures 3, 11; the source places successive symbols at the same offset.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	c1 |
+	c2/e e2:m |
+	f1 | \myEndLine
+	g1 |
+	a1:m |
+	e1:m |
+	d1:m | \myEndLine
+	g1 |
+	c1 |
+	c2/e e2:m |
+	f1 | \myEndLine
+	e2:m g2 |
+	c2 f2 |
+	c2/g g2 |
+	} \alternative {
+	{
+	f1 | \myEndLine
+	f2. | \myEndLineVoltaNotLast
+	}
+	{
+	f1 |
+	f1 | \myEndLineVoltaLast
+	}
+	}
+	c1 |
+	d1:m |
+	f1 |
+	g1 | \myEndLine
+	c2 f2 |
+	a1:m |
+	d1:m |
+	g1 | \myEndLine
+	c1 |
+	d1:m |
+	f1 |
+	g1 | \myEndLine
+	c2 f2 |
+	c2/g g2 |
+	f1 |
+	f1 | \myEndLine
+	c1 |
+	d1:m |
+	f1 |
+	g1 | \myEndLine
+	c2 f2 |
+	a1:m |
+	d1:m |
+	g1 | \myEndLine
+	a1:m |
+	e1:m |
+	f2 e2:m |
+	d2:m g2 | \myEndLine
+	e2:m f2 |
+	c2/g g2 |
+	f2 c4 g4 |
+	c2.
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 4 \tuplet 3/2 { g'8 a'8 b'8 } |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) c''2. c''4 |
+	e''2 d''4 c''4 |
+	c''4 d''8 c''8 b'4 a'4 |
+	g'2 \tuplet 3/2 { g'4 a'4 b'4 } |
+	c''2. c''4 |
+	g''2 f''4 e''4 |
+	a'1 |
+	b'4. a'8 b'8 d''4. |
+	c''2. c''4 |
+	e''2 d''4 c''4 |
+	c''4 d''8 c''8 b'4 a'4 |
+	g'2 g'4. f'8 |
+	e'4 g'4 a'4 g'4 |
+	g'8 c''4. c''4 b'4 |
+	} \alternative {
+	{
+	c''1 ~ |
+	\set Timing.measureLength = #(ly:make-moment 3/4) c''2. |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/1) c''1 ~ |
+	c''2 g''4 f''4 |
+	}
+	}
+	e''8 c''4. c''4 e''4 |
+	f''4. e''8 c''8 g'4. |
+	c''4 c''4 ~ c''4 b'4 |
+	g'2 g''4. f''8 |
+	e''8 c''4. a''4 g''4 |
+	c'''4. a''8 g''8 e''4. |
+	g''1 ~ |
+	g''2 g''4. f''8 |
+	e''8 c''4. c''4 e''4 |
+	f''4. e''8 c''8 g'4. |
+	c''4 c''4 ~ c''4 b'4 |
+	g'2 ~ g'4 f'4 |
+	e'4 g'4 a'8 g'4. |
+	g'8 c''4. c''4 b'4 |
+	c''1 ~ |
+	c''2 g''4. f''8 |
+	e''8 c''4. c''4 e''4 |
+	f''4. e''8 c''8 g'4. |
+	c''4 c''4 ~ c''4 b'4 |
+	g'2 g''4. f''8 |
+	e''8 c''4. a''4 g''4 |
+	c'''4. a''8 g''8 e''4. |
+	d''1 ~ |
+	d''2 g'4 a'8 b'8 |
+	c''2. c''4 |
+	e''2 d''4 c''4 |
+	c''4 d''8 c''8 b'4 g'4 |
+	f'2 e'4 f'4 |
+	g'4. f'8 g'4 a'4 |
+	g'8 c''4. c''4 b'4 |
+	c''2 ~ c''4 ~ c''4 ~ |
+	c''2.
+	\endBar
+}
+{% endif %}

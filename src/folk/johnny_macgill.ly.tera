@@ -1,0 +1,115 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Johnny MacGill"
+style = "Folk"
+composer = "Traditional Scottish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "e046ee3d-ecea-55af-b92f-ba02bc1ca1af"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/jigs.abc): Nottingham/jigs.abc#X:149.
+	- source collection note: Athole p 141, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 9.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- verify editorial chord spacing in measures 16, 17; the source places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 8 s8 |
+	f2. |
+	f2. |
+	f4. c4. | \myEndLine
+	d4.:m c4.:7 |
+	f2. |
+	f2. |
+	g4.:m a4.:7 |
+	} \alternative {
+	{
+	d1*5/8:m | \myEndLineVoltaNotLast
+	}
+	{
+	d2.:m | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	d4.:m c4./e |
+	f4. f4. |
+	d4.:m c4. |
+	d4.:m c4. | \myEndLine
+	f4. c4. |
+	d4.:m c8. bes8. |
+	f4. a8.:7 c8./e |
+	d2.:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key f \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) \partial 8 d''8 |
+	c''8 a'8 a'8 a'8 g'8 f'8 |
+	c''8 a'8 a'8 a'4 d''8 |
+	c''8 a'8 a'8 a'8 g'8 a'8 |
+	f'8 d'8 d'8 d'4 d''8 |
+	c''8 a'8 a'8 a'8 g'8 f'8 |
+	c''8 a'8 a'8 a'8 g'8 f'8 |
+	g'4. a'8 g'8 a'8 |
+	} \alternative {
+	{
+	\set Timing.measureLength = #(ly:make-moment 5/8) f'8 d'8 d'8 d'4 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 3/4) f'8 d'8 d'8 d'4. |
+	}
+	}
+	\repeat volta 2 {
+	f''4. g''4. |
+	a''8 f''8 d''8 c''8 a'8 f'8 |
+	f''4. g''4. |
+	a''8 f''8 d''8 d''8 f''8 g''8 |
+	a''8 f''8 a''8 g''8 e''8 g''8 |
+	f''8 d''8 e''8 f''4 d''8 |
+	c''8 a'8 f'8 g'4 a'8 |
+	f'8 d'8 d'8 d'4. |
+	}
+	\endBar
+}
+{% endif %}

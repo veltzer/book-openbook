@@ -1,0 +1,159 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Reel Béatrice"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "f00acc18-e720-5f02-840b-390b15145b76"
+location = "TheSession:483"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/483#setting49517, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measure 18.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s2.. | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \minor
+
+	\partial 4 g8 a8 |
+	\repeat volta 2 {
+	bes4 g8 bes8 d'8 g8 bes8 d'8 |
+	g'8 d'8 d'8 bes8 d'4 g'8 a'8 |
+	bes'8 bes'8 g'8 bes'8 d''8 g'8 bes'8 d''8 |
+	g''8 d''8 \tuplet 3/2 { d''8 d''8 d''8 } g''8 d''8 g''8 a''8 |
+	bes''8 a''8 g''8 f''8 es''8 d''8 c''8 bes'8 |
+	a'8 c''8 c''8 b'8 c''2 |
+	d''8 cis''8 d''8 es''8 d''8 c''8 bes'8 a'8 |
+	} \alternative {
+	{
+	g'4. g8 g4. a8 |
+	}
+	{
+	g'4. g8 g4. g''8 |
+	}
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) g''4 es''8 g''8 a''8 es''8 \tuplet 3/2 { es''8 es''8 es''8 } |
+	es''8 d''8 cis''8 d''8 g''8 d''8 \tuplet 3/2 { d''8 d''8 d''8 } |
+	d''8 cis''8 d''8 es''8 d''8 c''8 c''8 a'8 |
+	bes'8 c''8 bes'8 a'8 g'4 g''4 |
+	g''8 g''8 es''8 g''8 a''8 es''8 \tuplet 3/2 { es''8 es''8 es''8 } |
+	es''8 d''8 cis''8 d''8 g''8 d''8 \tuplet 3/2 { d''8 d''8 d''8 } |
+	d''8 cis''8 d''8 es''8 d''8 c''8 bes'8 a'8 |
+	} \alternative {
+	{
+	\set Timing.measureLength = #(ly:make-moment 7/8) g'4 g8 g4. g''8 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/1) g'4 g'8 a'8 g'4 f'8 a'8 |
+	}
+	}
+	\repeat volta 2 {
+	bes'8 f'8 \tuplet 3/2 { f'8 f'8 f'8 } d'8 f'8 bes'8 d''8 |
+	bes'8 f'8 \tuplet 3/2 { f'8 f'8 f'8 } d'8 f'8 bes'8 d''8 |
+	c''8 a'8 \tuplet 3/2 { a'8 a'8 a'8 } f'8 a'8 c''8 a'8 |
+	bes'8 bes''8 a''8 g''8 f''8 es''8 d''8 c''8 |
+	bes'8 f'8 \tuplet 3/2 { f'8 f'8 f'8 } d'8 f'8 bes'8 d''8 |
+	bes'8 f'8 \tuplet 3/2 { f'8 f'8 f'8 } d'8 f'8 bes'8 d''8 |
+	c''8 a'8 \tuplet 3/2 { a'8 a'8 a'8 } f'8 a'8 c''8 a'8 |
+	} \alternative {
+	{
+	bes'8 a'8 bes'8 c''8 bes'4 f'8 a'8 |
+	}
+	{
+	bes'8 a'8 bes'8 c''8 bes'4 g8 a8 |
+	}
+	}
+	\endBar
+}
+{% endif %}

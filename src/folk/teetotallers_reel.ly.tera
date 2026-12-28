@@ -1,0 +1,108 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Teetotaller's Reel"
+style = "Folk"
+composer = "Traditional Scottish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "f3b97bc0-b86e-519a-9f3a-09cf4749c7f1"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsr-t.abc): Nottingham/reelsr-t.abc#X:69.
+	- source collection note: Kerrs/Eric Foxley.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept section part letters as boxed marks in the melody.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- verify editorial chord spacing in measures 15, 16, 17; the source places successive symbols at the same offset.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 10.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	g1 |
+	g1 |
+	e1:m | \myEndLine
+	e2:m d2:7 |
+	g1 |
+	g1 |
+	e1:m | \myEndLine
+	d2:7 g4 |
+	}
+	\repeat volta 2 {
+	s4 |
+	e1:m |
+	e1:m | \myEndLine
+	d1 |
+	d1 |
+	e2:m c2 |
+	e2:m c2 | \myEndLine
+	e2:m g2 |
+	d2:7 g4 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 \tuplet 3/2 { d'8 e'8 fis'8 } |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) g'4 g'8 fis'8 g'8 a'8 b'8 c''8 |
+	d''8 b'8 e''8 b'8 d''8 b'8 a'8 g'8 |
+	b'8 e'8 e'8 d'8 e'8 fis'8 g'8 a'8 |
+	b'8 g'8 a'8 fis'8 g'8 fis'8 e'8 d'8 |
+	g'4 g'8 fis'8 g'8 a'8 b'8 c''8 |
+	d''8 b'8 e''8 b'8 d''8 b'8 a'8 g'8 |
+	b'8 e'8 e'8 d'8 e'8 fis'8 g'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) b'8 g'8 a'8 fis'8 g'4 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/4) \mark \markup { \box "B" } b'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) b'8 e''8 e''8 d''8 e''4. fis''8 |
+	g''8 e''8 a''8 fis''8 g''8 fis''8 e''8 d''8 |
+	a'8 d''8 d''8 cis''8 d''4. e''8 |
+	fis''8 d''8 a''8 fis''8 g''8 fis''8 e''8 d''8 |
+	b'8 e''8 e''8 d''8 e''4. fis''8 |
+	g''8 e''8 a''8 fis''8 g''8 fis''8 e''8 d''8 |
+	b'8 a'8 g'8 fis'8 e'8 fis'8 g'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) b'8 g'8 a'8 fis'8 g'4 |
+	}
+	\endBar
+}
+{% endif %}

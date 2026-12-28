@@ -1,0 +1,107 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Bonny Laddie"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "655f337a-b83a-55d1-8cc8-bb2cef1dcee9"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsa-c.abc): Nottingham/reelsa-c.abc#X:39.
+	- source collection note: FTB, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept section part letters as boxed marks in the melody.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 10.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	g1 |
+	d2 g2 |
+	a1:m | \myEndLine
+	d1:7 |
+	g2 d2:7 |
+	g2 d2/fis |
+	e1:m | \myEndLine
+	e2.:m |
+	}
+	\repeat volta 2 {
+	s4 |
+	c2 g2 |
+	d2 g2 | \myEndLine
+	a1:m |
+	d1 |
+	c2 g2 |
+	d2 g2 | \myEndLine
+	e1:m |
+	e2.:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 d'4 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) g'4. a'8 b'4 d''4 |
+	c''8 b'8 a'8 g'8 b'4 g'8 a'8 |
+	b'4 a'4 a'4 g'8 a'8 |
+	b'4 a'4 a'4 d'4 |
+	g'4. a'8 b'4 d''4 |
+	c''8 b'8 a'8 g'8 b'8 c''8 a'8 b'8 |
+	g'4 e'4 e'4 d'8 e'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) g'4 e'4 e'4 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/4) \mark \markup { \box "B" } d''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) e''4 e''8 g''8 d''4 d''8 b'8 |
+	c''8 b'8 a'8 g'8 b'4 g'8 a'8 |
+	b'4 a'4 a'4 g'8 a'8 |
+	b'4 a'4 a'4 d''4 |
+	e''4 e''8 g''8 d''4 d''8 b'8 |
+	c''8 b'8 a'8 g'8 b'8 c''8 a'8 b'8 |
+	g'4 e'4 e'4 d'8 e'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) g'4 e'4 e'4 |
+	}
+	\endBar
+}
+{% endif %}

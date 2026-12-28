@@ -1,0 +1,104 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Kafoozalum"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "b8f91408-07da-524b-90c2-6d554e5ecdc0"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/hpps.abc): Nottingham/hpps.abc#X:26.
+	- source collection note: Kevin Briggs.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept section part letters as boxed marks in the melody.
+	- preserved irregular written bar length via Timing.measureLength at source measures 5, 6, 10.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- verify editorial chord spacing in measures 3, 5, 11; the source places successive symbols at the same offset.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 6.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	a1 |
+	e2:7 g2 |
+	a1 | \myEndLine
+	a2 e8:7 g8 |
+	}
+	\repeat volta 2 {
+	s4 |
+	a1 |
+	e1:7 | \myEndLine
+	a1 |
+	} \alternative {
+	{
+	a2 g4 | \myEndLineVoltaNotLast
+	}
+	{
+	a2 e8:7 g8 a4 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\partial 4 cis''8 d''8 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) e''4 e''8 d''8 cis''8 d''8 e''4 |
+	b'8 cis''8 d''8 cis''8 b'8 cis''8 d''4 |
+	e''4 e''8 d''8 cis''8 d''8 e''4 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) a'8 b'8 cis''8 a'8 b'4 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/4) \mark \markup { \box "B" } a'8 b'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) cis''8 a'8 e'8 a'8 cis''8 a'8 cis''4 |
+	d''8 b'8 gis'8 b'8 d''8 b'8 d''4 |
+	cis''8 a'8 e'8 a'8 cis''8 a'8 cis''4 |
+	} \alternative {
+	{
+	\set Timing.measureLength = #(ly:make-moment 3/4) a'8 b'8 cis''8 a'8 b'4 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/1) a'8 b'8 cis''8 a'8 b'4 a'4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

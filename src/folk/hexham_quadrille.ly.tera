@@ -1,0 +1,130 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Hexham Quadrille"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "f38bcf97-dd12-5a51-858d-87a4a2e4ae6f"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/jigs.abc): Nottingham/jigs.abc#X:121.
+	- source collection note: AA, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept section part letters as boxed marks in the melody.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18, 19, 27.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 10.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 19.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	g2. |
+	g4. e4.:m |
+	g2. | \myEndLine
+	g4. d4.:7 |
+	g2. |
+	g4. e4.:m |
+	g4. d4.:7 | \myEndLine
+	g1*5/8 |
+	}
+	\repeat volta 2 {
+	s8 |
+	d2.:7 |
+	g2. | \myEndLine
+	c4. d4.:7 |
+	g4. d4.:7 |
+	g2. |
+	c2. | \myEndLine
+	g4./d d4.:7 |
+	g1*5/8 |
+	}
+	\repeat volta 2 {
+	s8 |
+	g2. | \myEndLine
+	c4. a4.:7 |
+	d2.:7 |
+	g4. d4.:7 |
+	g2. | \myEndLine
+	c4. a4.:7 |
+	d2.:7 |
+	g1*5/8 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key g \major
+
+	\partial 8 d''8 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) g''8 fis''8 g''8 d''8 b'8 g'8 |
+	b'8 a'8 g'8 e'4 d'8 |
+	g'8 a'8 b'8 b'8 a'8 g'8 |
+	g'8 b'8 e''8 d''4 d''8 |
+	g''8 fis''8 g''8 d''8 b'8 g'8 |
+	b'8 a'8 g'8 e'4 d'8 |
+	g'8 b'8 d''8 d'8 fis'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) b'8 g'8 g'8 g'4 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) \mark \markup { \box "B" } b'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) c''4 a'8 fis'4 d'8 |
+	g'4 b'8 d''4 b'8 |
+	c''8 e''8 c''8 a'8 fis'8 d'8 |
+	g'8 b'8 d''8 g''8 fis''8 a''8 |
+	g''8 d''8 b'8 g'8 b'8 d''8 |
+	e''8 c''8 g'8 e'8 g'8 e''8 |
+	d''8 b'8 g'8 d'8 fis'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) b'8 g'8 g'8 g'4 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) \mark \markup { \box "C" } d''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''8 b'8 d''8 g''8 b''8 g''8 |
+	e''8 c''8 e''8 a''4 g''8 |
+	fis''8 e''8 fis''8 d''8 e''8 fis''8 |
+	g''8 b''8 a''8 g''8 fis''8 e''8 |
+	d''8 b'8 d''8 g''8 b''8 g''8 |
+	e''8 c''8 e''8 a''4 g''8 |
+	fis''8 e''8 d''8 c''8 b'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) b'8 g'8 g'8 g'4 |
+	}
+	\endBar
+}
+{% endif %}

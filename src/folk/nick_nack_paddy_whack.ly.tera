@@ -1,0 +1,81 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Nick Nack Paddy Whack"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "40a541d1-6be0-564c-8ebc-a6fd62243541"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsm-q.abc): Nottingham/reelsm-q.abc#X:45.
+	- source collection note: Kevin Briggs, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- verify editorial chord spacing in measures 6, 7; the source places successive symbols at the same offset.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g1 |
+	g1 |
+	c1 |
+	d1:7 | \myEndLine
+	g2 g2/b |
+	g4 c4 g4 a4:7/cis |
+	c4 d4 d2:7 |
+	g1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	d''4 b'4 d''2 |
+	d''4 b'4 d''2 |
+	e''4 d''4 c''4 b'4 |
+	a'4 b'4 c''4 b'8 c''8 |
+	d''4 g'4 g'4 g'4 |
+	g'8 a'8 b'8 c''8 d''2 |
+	d''4 a'4 a'4 c''4 |
+	b'4 a'4 g'4 r4 |
+	}
+	\endBar
+}
+{% endif %}

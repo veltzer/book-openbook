@@ -1,0 +1,107 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Blackthorne Stick"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "b2962934-7884-5e4c-a178-ee464828ea5f"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/jigs.abc): Nottingham/jigs.abc#X:24.
+	- source collection note: Kevin Briggs, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept section part letters as boxed marks in the melody.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 10.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	g4. c4. |
+	g4. c4. |
+	g4. d4.:7 | \myEndLine
+	g4. d4.:7 |
+	g4. c4. |
+	g4. c4. |
+	g4. d4.:7 | \myEndLine
+	g1*5/8 |
+	}
+	\repeat volta 2 {
+	s8 |
+	g2. |
+	g2. | \myEndLine
+	g4. c4. |
+	a4.:m d4.:7 |
+	g4. c4. |
+	g4. c4. | \myEndLine
+	g4. d4.:7 |
+	g1*5/8 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key g \major
+
+	\partial 8 d''8 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) g''8 fis''8 g''8 e''8 g''8 e''8 |
+	d''8 b'8 g'8 a'8 g'8 e'8 |
+	d'8 g'8 g'8 fis'8 g'8 a'8 |
+	b'8 a'8 g'8 a'4 d''8 |
+	g''8 fis''8 g''8 a''8 g''8 e''8 |
+	d''8 b'8 g'8 a'8 g'8 e'8 |
+	d'8 g'8 g'8 fis'8 g'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) b'8 g'8 g'8 g'4 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) \mark \markup { \box "B" } d''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) e''8 d''8 d''8 g''8 d''8 d''8 |
+	e''8 d''8 d''8 g''8 d''8 d''8 |
+	e''8 d''8 e''8 g''8 fis''8 e''8 |
+	d''8 c''8 b'8 a'4 d''8 |
+	g''8 fis''8 g''8 a''8 g''8 e''8 |
+	d''8 b'8 g'8 a'8 g'8 e'8 |
+	d'8 g'8 g'8 fis'8 g'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) b'8 g'8 g'8 g'4 |
+	}
+	\endBar
+}
+{% endif %}

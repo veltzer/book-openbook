@@ -1,0 +1,101 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "McElroy's Fancy"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "32822415-6d6d-56e4-b0b3-5e7e5a4033e4"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsm-q.abc): Nottingham/reelsm-q.abc#X:13.
+	- source collection note: via PR.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- verify editorial chord spacing in measures 3, 4; the source places successive symbols at the same offset.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	e2:m |
+	d2 |
+	e4:m c4 |
+	g8 b8:m c4 | \myEndLine
+	g2 |
+	d2 |
+	d4 b4:7 |
+	e2:m | \myEndLine
+	}
+	\repeat volta 2 {
+	e2:m |
+	s2 |
+	e2:m |
+	e4:m a4:7 | \myEndLine
+	d2 |
+	s2 |
+	d4 b4:7 |
+	e2:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key d \major
+
+	\repeat volta 2 {
+	b'4 b'8. a'16 |
+	fis'8 a'8 d'8 a'8 |
+	b'4 b'8. a'16 |
+	b'16 cis''16 d''8 e''8 d''8 |
+	b'4 b'8. a'16 |
+	fis'8 a'8 d'8. e'16 |
+	fis'8 d'8 a'8 fis'8 |
+	e'4 e'4 |
+	}
+	\repeat volta 2 {
+	b'8 e''8 e''8. fis''16 |
+	e''8 d''8 b'8 a'8 |
+	b'8 e''8 e''8. fis''16 |
+	e''8 d''8 b'8 cis''8 |
+	d''8 e''8 d''8 b'8 |
+	a'8 fis'8 d'8. e'16 |
+	fis'8 d'8 a'8 fis'8 |
+	e'4 e'4 |
+	}
+	\endBar
+}
+{% endif %}

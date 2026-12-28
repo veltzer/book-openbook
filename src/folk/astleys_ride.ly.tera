@@ -1,0 +1,107 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Astley's Ride"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "9ecbb9a5-3af3-5592-8eee-62ff36d25b88"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsa-c.abc): Nottingham/reelsa-c.abc#X:15.
+	- source collection note: Kevin Briggs, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- verify editorial chord spacing in measures 15, 16; the source places successive symbols at the same offset.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 10.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	d1 |
+	e2:m a2:7 |
+	d2 a2/cis | \myEndLine
+	b2:m a2:7 |
+	d2 b2:m |
+	e2:m a2 |
+	g2 a2:7 | \myEndLine
+	d2. |
+	}
+	\repeat volta 2 {
+	s4 |
+	d2 d2/fis |
+	g1 | \myEndLine
+	a1:7 |
+	d1 |
+	b2:m b4:m/a a4 |
+	e4:m/g g4 e4:m e4:7/gis | \myEndLine
+	a1:7 |
+	d2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 4 a''8 fis''8 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) d''4 d''4 d''4 cis''8 d''8 |
+	e''4 e''4 e''4 fis''8 e''8 |
+	d''8 cis''8 b'8 a'8 b'4 cis''4 |
+	d''8 e''8 fis''8 g''8 a''8 g''8 fis''8 e''8 |
+	d''4 d''4 d''4 cis''8 d''8 |
+	e''4 e''4 e''4 fis''8 e''8 |
+	d''8 cis''8 b'8 a'8 b'4 cis''4 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''2. |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/4) d''8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis''4 fis''4 fis''4 e''8 fis''8 |
+	g''4 g''4 g''4 b''8 g''8 |
+	e''4 e''4 e''4 d''8 e''8 |
+	fis''4 fis''4 fis''8 g''8 a''8 fis''8 |
+	d''4 d''4 d''4 cis''8 d''8 |
+	e''4 e''4 e''4 fis''8 e''8 |
+	d''8 cis''8 b'8 a'8 b'4 cis''4 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''2. |
+	}
+	\endBar
+}
+{% endif %}

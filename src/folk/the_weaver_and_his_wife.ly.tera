@@ -1,0 +1,128 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "The Weaver and His Wife"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "22dc34c0-a318-50ad-94a2-838b8a305603"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/jigs.abc): Nottingham/jigs.abc#X:326.
+	- source collection note: AA, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept section part letters as boxed marks in the melody.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- verify editorial chord spacing in measures 16; the source places successive symbols at the same offset.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 11.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	a2. |
+	a2. |
+	a2. | \myEndLine
+	b4.:m e4.:7 |
+	e2.:7 |
+	e2.:7 |
+	e2.:7 |
+	} \alternative {
+	{
+	a4. e4.:7 | \myEndLineVoltaNotLast
+	}
+	{
+	a2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	a2. |
+	a2. |
+	a2. |
+	b2.:m | \myEndLine
+	e2.:7 |
+	e8.:7 fis8.:m d8. b8.:m |
+	e2.:7 |
+	} \alternative {
+	{
+	a4. e4.:7 | \myEndLineVoltaNotLast
+	}
+	{
+	a1*5/8 \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key a \major
+
+	\partial 8 fis'8 |
+	\repeat volta 2 {
+	e'4 e'8 e'8 a'8 b'8 |
+	cis''4. a'4. |
+	cis''4. a'4 cis''8 |
+	e''8 d''8 cis''8 b'4. |
+	e'4 e'8 e'8 b'8 cis''8 |
+	d''4. b'4. |
+	e'4 e''8 d''8 cis''8 b'8 |
+	} \alternative {
+	{
+	a'8 b'8 a'8 a'8 gis'8 fis'8 |
+	}
+	{
+	a'4. a'4. |
+	}
+	}
+	\repeat volta 2 {
+	\mark \markup { \box "B" } e'8 a'8 cis''8 e''4. |
+	e'8 a'8 e''8 cis''4. |
+	e'8 a'8 cis''8 e''8 d''8 cis''8 |
+	d''4. ~ d''8 b'8 cis''8 |
+	d''8 e''8 d''8 b'8 d''8 b'8 |
+	gis'4. fis'4. |
+	e'4 e''8 d''8 cis''8 b'8 |
+	} \alternative {
+	{
+	a'8 b'8 a'8 a'8 gis'8 fis'8 |
+	}
+	{
+	a'4. a'4
+	}
+	}
+	\endBar
+}
+{% endif %}

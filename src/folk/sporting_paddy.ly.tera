@@ -1,0 +1,90 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Sporting Paddy"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "b3375abd-bc25-539a-9c15-8eb7f31dd12e"
+location = "TheSession:430"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/430#setting55399, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	a2:m g2 |
+	a2:m g2 |
+	a2:m g2 |
+	a2:m g2 | \myEndLine
+	a2:m g2 |
+	a2:m g2 |
+	a2:m g2 |
+	a2:m g2 | \myEndLine
+	e1:m |
+	s2 d2 |
+	e1:m |
+	s2 d2 | \myEndLine
+	e1:m |
+	s2 d2 |
+	e1:m |
+	s2 d2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	e'8 a'8 a'8 b'8 g'8 a'8 b'8 g'8 |
+	e'8 a'8 a'8 b'8 g'4 e'8 d'8 |
+	e'8 a'8 a'8 b'8 g'8 a'8 b'8 d''8 |
+	e''8 d''8 g''8 e''8 d''8 b'8 a'8 g'8 |
+	e'8 a'8 a'8 b'8 g'8 a'8 b'8 g'8 |
+	e'8 a'8 a'8 b'8 g'4 e'8 d'8 |
+	e'8 a'8 a'8 b'8 g'8 a'8 b'8 d''8 |
+	e''8 d''8 g''8 e''8 d''4 e''8 fis''8 |
+	g''8 e''8 e''8 e''8 g''8 e''8 d''8 e''8 |
+	g''8 e''8 e''8 e''8 a''4 b''8 a''8 |
+	g''8 e''8 e''8 e''8 g''8 e''8 d''4 |
+	e''8 fis''8 g''8 e''8 d''4 e''8 fis''8 |
+	g''8 g''8 fis''8 g''8 e''8 d''8 b'8 d''8 |
+	g''8 e''8 e''8 e''8 a''4 g''8 a''8 |
+	b''8 g''8 a''8 fis''8 g''8 e''8 d''4 |
+	e''8 fis''8 g''8 e''8 d''8 b'8 a'8 g'8 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,113 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Ryan's Rant"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "ff1690d3-451d-5fe3-a905-dbc79e4f38c1"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsr-t.abc): Nottingham/reelsr-t.abc#X:24.
+	- source collection note: Eric Foxley.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept section part letters as boxed marks in the melody.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 6.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 10.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 14.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	a1:m |
+	a2:m g2 |
+	a1:m | \myEndLine
+	g1 |
+	}
+	\repeat volta 2 {
+	a1:m |
+	a2:m g2 |
+	a1:m | \myEndLine
+	g1 |
+	}
+	\repeat volta 2 {
+	a1:m |
+	a2:m g2 |
+	a1:m | \myEndLine
+	g1 |
+	}
+	\repeat volta 2 {
+	a1:m |
+	a2:m g2 |
+	a1:m | \myEndLine
+	g1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \minor
+
+	\partial 4 e'4 |
+	\repeat volta 2 {
+	\mark \markup { \box "A" } a'4 e''8 a'8 a''8 a'8 e''8 a'8 |
+	a'4 e''8 a'8 d''8 b'8 g'8 b'8 |
+	a'4 e''8 a'8 a''8 a'8 e''8 fis''8 |
+	g''4 g''8 e''8 d''8 b'8 g'8 b'8 |
+	}
+	\repeat volta 2 {
+	\mark \markup { \box "B" } \tuplet 3/2 { c''8 b'8 a'8 } e''8 a'8 \tuplet 3/2 { c''8 b'8 a'8 } e''8 a'8 |
+	\tuplet 3/2 { c''8 b'8 a'8 } e''8 a'8 d''8 b'8 g'8 b'8 |
+	\tuplet 3/2 { c''8 b'8 a'8 } e''8 a'8 \tuplet 3/2 { c''8 b'8 a'8 } e''8 a'8 |
+	g''4 g''8 e''8 d''8 b'8 g'8 b'8 |
+	}
+	\repeat volta 2 {
+	\mark \markup { \box "C" } a'4 e''8 a'8 a''8 a'8 e''8 a'8 |
+	a''8 a'8 e''8 a'8 d''8 b'8 g'8 b'8 |
+	a'4 e''8 a'8 a''8 a'8 e''8 a'8 |
+	g''8 fis''8 g''8 e''8 d''8 b'8 g'8 b'8 |
+	}
+	\repeat volta 2 {
+	\mark \markup { \box "D" } c''8 e''8 a'8 e''8 c''8 e''8 a'8 e''8 |
+	c''8 e''8 a'8 e''8 d''8 b'8 g'8 b'8 |
+	c''8 e''8 a'8 e''8 c''8 e''8 a'8 e''8 |
+	g''8 fis''8 g''8 e''8 d''8 b'8 g'8 b'8 |
+	}
+	\endBar
+}
+{% endif %}

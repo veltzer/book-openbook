@@ -1,0 +1,125 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Kitty Lie Over"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "a9a595f2-6a7e-5aa1-9a71-2f18e65dece4"
+location = "TheSession:948"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/948#setting54610, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 9.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 8 s8 |
+	d2. |
+	g2. |
+	d2. | \myEndLine
+	a2. |
+	d2. |
+	g2. |
+	d4. a4. |
+	} \alternative {
+	{
+	d1*5/8 | \myEndLineVoltaNotLast
+	}
+	{
+	d2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	b2.:m |
+	b2.:m |
+	b4.:m d4. |
+	g4. a4. | \myEndLine
+	d4. b4.:m |
+	d4. g4. |
+	a2. |
+	} \alternative {
+	{
+	d2. | \myEndLineVoltaNotLast
+	}
+	{
+	d1*5/8 \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key d \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) \partial 8 b'8 |
+	a'8 fis'8 d'8 d'8 fis'8 a'8 |
+	b'8 d''8 b'8 b'8 a'8 fis'8 |
+	a'8 b'8 a'8 fis'4 d'8 |
+	fis'8 e'8 e'8 e'4 b'8 |
+	a'8 fis'8 d'8 d'8 fis'8 a'8 |
+	b'8 d''8 b'8 b'8 a'8 fis'8 |
+	a'8 b'8 a'8 fis'4 e'8 |
+	} \alternative {
+	{
+	\set Timing.measureLength = #(ly:make-moment 5/8) fis'8 d'8 d'8 d'4 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 3/4) fis'8 d'8 d'8 d'4 e''8 |
+	}
+	}
+	\repeat volta 2 {
+	fis''8 d''8 d''8 d''8 cis''8 d''8 |
+	fis''8 d''8 d''8 d''4 e''8 |
+	fis''8 e''8 fis''8 d''8 e''8 fis''8 |
+	g''8 fis''8 g''8 e''8 a''8 g''8 |
+	fis''8 e''8 d''8 b'4 d''8 |
+	a'4 d''8 fis'4 g'8 |
+	a'8 b'8 a'8 fis'4 e'8 |
+	} \alternative {
+	{
+	fis'8 d'8 d'8 d'4 e''8 |
+	}
+	{
+	fis'8 d'8 d'8 d'4
+	}
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,109 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "Jenny Lind"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "bc4f57e3-c2ac-57d6-b087-9a00886a3c0a"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/reelsh-l.abc): Nottingham/reelsh-l.abc#X:34.
+	- source collection note: Kevin Briggs, via EF.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	- kept section part letters as boxed marks in the melody.
+	- kept the written key and meter changes at source measure 10.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- verify editorial chord spacing in measures 6, 7, 11, 15; the source places successive symbols at the same offset.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 2.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 10.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	d2 a2:7/e |
+	d1/fis |
+	e2:m a2:7 | \myEndLine
+	d2 a2:7 |
+	d4 b4:m a4:7/e a4:7/cis |
+	d2/fis d2 |
+	g2 a2:7 | \myEndLine
+	d2. |
+	}
+	\repeat volta 2 {
+	s4 |
+	e4:m c4 d4:7/fis c4 |
+	g1 | \myEndLine
+	a2:m d2:7 |
+	g1 |
+	e4:m c4 d4:7/fis c4 |
+	g1 | \myEndLine
+	d1:7 |
+	g2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 4 a'8 g'8 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis'4 a'4 g'4 b'4 |
+	a'4 fis''4 fis''8 e''8 fis''4 |
+	g'4 e''4 e''8 dis''8 e''4 |
+	fis'4 d''4 d''4 a'8 g'8 |
+	fis'4 a'4 g'4 b'4 |
+	a'4 fis''4 fis''8 e''8 fis''4 |
+	g''4 fis''4 e''8 g''8 fis''8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''4 fis''4 d''4 |
+	}
+	\repeat volta 2 {
+	\key g \major \set Timing.measureLength = #(ly:make-moment 1/4) \mark \markup { \box "B" } e''8 fis''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) g''4. fis''8 e''8 g''8 fis''8 e''8 |
+	d''4 b'4 b'8 a'8 b'4 |
+	c''4 a'4 a'8 g'8 a'4 |
+	b'4 g'4 g'4 e''8 fis''8 |
+	g''4. fis''8 e''8 g''8 fis''8 e''8 |
+	d''4 b'4 b'8 a'8 b'4 |
+	c''4 a'4 a'8 c''8 b'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) g'4 b'4 g'4 |
+	}
+	\endBar
+}
+{% endif %}

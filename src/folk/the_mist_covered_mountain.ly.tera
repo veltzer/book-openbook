@@ -1,0 +1,132 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Mist Covered Mountain"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "93372a2a-c03d-53b7-b226-e03196e3886c"
+location = "TheSession:470"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/470#setting46873, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode A dorian notated using its equivalent major/minor key signature.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- verify editorial chord spacing in measures 15, 31; the source places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a2.:m |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	g2. |
+	s2. |
+	s2. |
+	g2. | \myEndLine
+	a2.:m |
+	g2. |
+	c2. |
+	g2. | \myEndLine
+	a2.:m |
+	g2. |
+	a1*11/16:m g16 |
+	a2.:m | \myEndLine
+	}
+	\repeat volta 2 {
+	a2.:m |
+	s2. |
+	g2. |
+	s2. | \myEndLine
+	e2.:m |
+	s2. |
+	a2.:m |
+	g2. | \myEndLine
+	a2.:m |
+	g2. |
+	c2. |
+	g2. | \myEndLine
+	a2.:m |
+	g2. |
+	a1*11/16:m g16 |
+	a2.:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key e \minor
+
+	\repeat volta 2 {
+	a'2. |
+	a'2. |
+	e''4. a'8 b'4 |
+	a'4. g'8 e'4 |
+	g'2. |
+	g'2. |
+	b'4. a'8 b'4 |
+	a'4. g'8 e'4 |
+	c''2. |
+	d''2. |
+	e''4. fis''8 g''4 |
+	b'4. a'8 g'4 |
+	a'4. c''8 e''4 |
+	d''8 c''4. b'4 |
+	a'2. |
+	a'2. |
+	}
+	\repeat volta 2 {
+	e''2. |
+	e''2. |
+	d''4. e''8 g''4 |
+	e''4. d''8 b'4 |
+	g'2. |
+	d''4. c''8 b'4 |
+	e''2 e''4 |
+	d''4 c''4 b'4 |
+	c''2. |
+	d''2. |
+	e''4. fis''8 g''4 |
+	b'4. a'8 g'4 |
+	a'4. c''8 e''4 |
+	d''4. c''8 b'4 |
+	a'2. |
+	a'2. |
+	}
+	\endBar
+}
+{% endif %}

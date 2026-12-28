@@ -1,0 +1,122 @@
+{#
+default_version = "Nottingham"
+
+[attributes]
+title = "The Monaghan Jig"
+style = "Folk"
+composer = "Traditional"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "f868161b-01ea-5b55-ab45-461eef14cede"
+location = "Nottingham"
+copyright = "Public Domain"
+
+[versions.Nottingham]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody and chord changes from the Nottingham Music Database (ABC_cleaned/jigs.abc): Nottingham/jigs.abc#X:203.
+	- source collection note: Trad, arr Phil Rowe.
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, chord changes, pickups, repeats and numbered endings; slurs omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- verify editorial chord spacing in measures 4, 5; the source places successive symbols at the same offset.
+{% endif %}
+{% if part == "ChordsNottingham" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	e2.:m |
+	e4.:m d4. |
+	e4.:m c4. | \myEndLine
+	d4. b4.:m7 |
+	e2.:m |
+	e4.:m d4. |
+	g2. | \myEndLine
+	d2. |
+	}
+	\repeat volta 2 {
+	e2.:m |
+	b4.:m e4.:m |
+	e4.:m g4. | \myEndLine
+	d2. |
+	e2.:m |
+	b4.:m e4.:m |
+	g2. | \myEndLine
+	d2. |
+	}
+	\repeat volta 2 {
+	e2.:m |
+	s2. |
+	e2.:m | \myEndLine
+	d2. |
+	e2.:m |
+	s2. |
+	g2. | \myEndLine
+	d2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceNottingham" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key e \minor
+
+	\partial 8 c''8 |
+	\repeat volta 2 {
+	b'8 g'8 e'8 fis'4 e'8 |
+	b'8 g'8 e'8 fis'8 g'8 a'8 |
+	b'8 g'8 e'8 fis'4 e'8 |
+	a'8 fis'8 d'8 fis'8 g'8 a'8 |
+	b'8 g'8 e'8 fis'4 e'8 |
+	b'8 g'8 e'8 fis'8 g'8 a'8 |
+	d''8 c''8 b'8 a'8 b'8 g'8 |
+	fis'8 d'8 fis'8 a'8 g'8 fis'8 |
+	}
+	\repeat volta 2 {
+	e'8 g'8 b'8 e''8 fis''8 g''8 |
+	fis''8 e''8 d''8 e''8 d''8 b'8 |
+	e'8 g'8 b'8 d''8 b'8 g'8 |
+	fis'8 d'8 fis'8 a'8 g'8 fis'8 |
+	e'8 g'8 b'8 e''8 fis''8 g''8 |
+	fis''8 e''8 d''8 e''8 d''8 b'8 |
+	d''8 c''8 b'8 a'8 b'8 g'8 |
+	fis'8 d'8 fis'8 a'8 g'8 fis'8 |
+	}
+	\repeat volta 2 {
+	g''4 e''8 e''8 fis''8 e''8 |
+	g''8 e''8 g''8 b''8 g''8 e''8 |
+	g''4 e''8 e''8 fis''8 g''8 |
+	fis''8 d''8 fis''8 a''8 g''8 fis''8 |
+	g''4 e''8 e''8 fis''8 e''8 |
+	g''8 e''8 g''8 b''8 g''8 e''8 |
+	d''8 c''8 b'8 a'8 b'8 g'8 |
+	fis'8 d'8 fis'8 a'8 g'8 fis'8 |
+	}
+	\endBar
+}
+{% endif %}
