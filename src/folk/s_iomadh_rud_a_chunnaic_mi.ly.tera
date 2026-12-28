@@ -1,0 +1,82 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "'S Iomadh Rud A Chunnaic Mi"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "7769aac7-9692-5d26-97e4-bd8c0d9c1490"
+location = "TheSession:5478"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/5478#setting55492, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d1 |
+	d2 g2 |
+	d1 |
+	g2 d2 | \myEndLine
+	}
+	\repeat volta 2 {
+	b1:m |
+	a1 |
+	g1 |
+	a2 d2 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+	e''8 fis''8 fis''8 e''8 d''8 b'8 a'8 b'8 |
+	d''8 d''8 e''8 d''8 b'4 a'4 |
+	e''8 fis''8 fis''8 e''8 d''8 b'8 a'8 b'8 |
+	d''8 b'8 a'8 b'8 d''4 d''4 |
+	}
+	\repeat volta 2 {
+	d''8 d''8 e''8 fis''8 a''8 fis''8 e''8 fis''8 |
+	a''8 fis''8 e''8 fis''8 e''8 d''8 b'8 a'8 |
+	d''8 d''8 e''8 fis''8 a''8 fis''8 e''8 fis''8 |
+	e''8 d''8 b'8 a'8 d''4 d''4 |
+	}
+	\endBar
+}
+{% endif %}

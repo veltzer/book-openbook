@@ -1,0 +1,191 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Irish"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "17a9f6c5-ec3f-5269-bc7f-3e3fe7582553"
+location = "TheSession:1276"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/1276#setting40850, mazurka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 19, 20.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	g2. |
+	s2. |
+	d2.:7 | \myEndLine
+	g2. |
+	s2. |
+	s2. |
+	d2.:7 |
+	} \alternative {
+	{
+	g2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	c2. |
+	g2. |
+	d2.:7 |
+	g2. | \myEndLine
+	c2. |
+	g2. |
+	d2.:7 |
+	} \alternative {
+	{
+	g2. | \myEndLineVoltaNotLast
+	}
+	{
+	g2 | \myEndLineVoltaLast
+	}
+	}
+	s4 |
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2 \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \major
+
+	\partial 4 d'8 g'8 |
+	\repeat volta 2 {
+	b'4. a'8 g'8 b'8 |
+	d''2 a'8 b'8 |
+	c''4. e''8 d''8 c''8 |
+	\tuplet 3/2 { b'8 c''8 d''8 } g''4 d'8 g'8 |
+	b'4. a'8 g'8 b'8 |
+	d''2 a'8 b'8 |
+	c''4. a'8 fis'8 a'8 |
+	} \alternative {
+	{
+	g'2 d'8 g'8 |
+	}
+	{
+	g'2 g''8 fis''8 |
+	}
+	}
+	\repeat volta 2 {
+	e''4 c''8 e''8 c''8 e''8 |
+	d''4 d''4 a'8 b'8 |
+	c''4. a'8 fis'8 a'8 |
+	b'2 g''8 fis''8 |
+	e''4 c''8 e''8 c''8 e''8 |
+	d''4 d''4 a'8 b'8 |
+	c''4. a'8 fis'8 a'8 |
+	} \alternative {
+	{
+	g'2 g''8 fis''8 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/2) g'2 |
+	}
+	}
+	\set Timing.measureLength = #(ly:make-moment 1/4) b'4 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) g'8 fis'8 g'8 d'8 d''8 c''8 |
+	b'8 a'8 g'8 b'8 c''8 d''8 |
+	a'8 g'8 fis'8 c''8 b'8 a'8 |
+	g'4 b'8 d'8 g'8 b'8 |
+	d''8 e''8 d''8 c''8 b'8 d''8 |
+	g''8 g'8 b'8 e''8 c''8 d''8 |
+	e''8 a'8 fis'8 d'8 a'8 c''8 |
+	} \alternative {
+	{
+	b'8 c''8 d''8 c''8 b'8 a'8 |
+	}
+	{
+	b'8 c''8 d''8 c''8 b'8 a'8 |
+	}
+	}
+	\repeat volta 2 {
+	g'8 c''8 g'8 e'8 g'8 c''8 |
+	b'8 g'8 b'8 g''8 fis''8 g''8 |
+	a''8 fis''8 d''8 c''8 a'8 fis'8 |
+	g'8 g8 b8 d'8 g'8 b'8 |
+	c''8 g'8 e'8 c'8 e'8 g'8 |
+	b'8 g8 b8 d'8 fis'8 g'8 |
+	a'8 fis'8 d'8 fis'8 a'8 c''8 |
+	} \alternative {
+	{
+	b'8 d''8 g''8 d''8 b'8 a'8 |
+	}
+	{
+	b'2
+	}
+	}
+	\endBar
+}
+{% endif %}

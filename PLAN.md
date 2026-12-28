@@ -10,7 +10,7 @@ genre books from the scanned books in `real_books_archive.gi/`. Last updated 202
   (`src/openbook/b/blue_bossa.ly.tera`, `src/openbook/7/728.ly.tera`). A song of
   another genre goes to that genre's book, a directory of its own:
   `src/country/` (263), `src/pop/` (1011, TV themes too), `src/rockbook/`
-  (393, one directory per artist), `src/folk/` (1442), `src/gospel/` (301,
+  (393, one directory per artist), `src/folk/` (1842), `src/gospel/` (301,
   hymns too), `src/christmas/` (155), `src/israeli/` (12),
   `src/classical/` (110). Show tunes stay in the openbook.
 - A new book needs a directory, its driver, book and index stanzas in
@@ -33,10 +33,11 @@ genre books from the scanned books in `real_books_archive.gi/`. Last updated 202
   in `doc/IMPORT_PROOFREADING.md`. What remains in the Wikifonia archive
   are mostly duplicates of tunes already in the repository, exercises,
   medleys, and tiny fragments; the converter is not in the repository.
-- 800 public-domain traditional ABC tunes (batch 21 with 400 tunes from
+- 1200 public-domain traditional ABC tunes (batch 21 with 400 tunes from
   the Nottingham Music Database, 397 folk and 3 Christmas, all with chord
-  changes; and batch 22 with 400 folk tunes — 162 remaining chorded
-  Nottingham tunes plus 238 top-popular traditional tunes from
+  changes; batch 22 with 400 folk tunes — 162 remaining chorded Nottingham
+  tunes plus 238 top-popular traditional tunes from TheSession.org; and
+  batch 23 with 400 more top-popular traditional folk tunes from
   TheSession.org — each added serially in forty batches of 10) are also
   recorded in `doc/IMPORT_PROOFREADING.md`.
 - None of the scan transcriptions is proofread; each file's Doc TODO lists

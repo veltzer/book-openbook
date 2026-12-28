@@ -1,0 +1,126 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Mathematician"
+style = "Folk"
+composer = "J. Scott Skinner"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "9cb69663-efda-586b-8b99-85f2d41520fc"
+location = "TheSession:1755"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/1755#setting39889, hornpipe).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 4. g'8 ~ g'8 a'16 g'16 |
+	\repeat volta 2 {
+	fis'8. g'16 gis'8. a'16 fis''16 e''16 d''8 a'8. fis'16 |
+	g'8. a'16 bes'8. b'16 g''16 e''16 b'8 ~ b'8. d''16 |
+	cis''8. b''16 a''8. g''16 fis''8. e''16 d''8. cis''16 |
+	\tuplet 3/2 { d''8 fis''8 e''8 } \tuplet 3/2 { d''8 cis''8 b'8 } \tuplet 3/2 { a'8 b'8 a'8 } \tuplet 3/2 { g'8 fis'8 e'8 } |
+	fis'8. g'16 gis'8. a'16 \tuplet 3/2 { fis''8 e''8 d''8 } \tuplet 3/2 { cis''8 b'8 a'8 } |
+	g'8. a'16 bes'8. b'16 \tuplet 3/2 { g''8 fis''8 e''8 } \tuplet 3/2 { d''8 cis''8 b'8 } |
+	\tuplet 3/2 { cis''8 b''8 a''8 } \tuplet 3/2 { g''8 fis''8 e''8 } \tuplet 3/2 { d''8 cis''8 b'8 } \tuplet 3/2 { a'8 b'8 cis''8 } |
+	} \alternative {
+	{
+	\tuplet 3/2 { d''8 a'8 fis''8 } \tuplet 3/2 { d''8 a'8 fis'8 } d'8 g'8 ~ g'8 a'16 g'16 |
+	}
+	{
+	\tuplet 3/2 { d''8 a'8 fis''8 } \tuplet 3/2 { d''8 a'8 fis'8 } d'8 a''8 ~ a''8 b''16 a''16 |
+	}
+	}
+	\repeat volta 2 {
+	d'''8. a''16 fis''8. d''16 a'8. fis'16 d'8. c'16 |
+	b8. e'16 g'8. b'16 e''16 g''8. b''8. dis'''16 |
+	e'''8. b''16 g''8. e''16 b'8. g'16 e'8. d'16 |
+	cis'8. e'16 a'8. cis''16 e''16 a''8. cis'''8. e'''16 |
+	fis'''8. d'''16 a''8. fis''16 d''8 cis''8 c''8 a'8 |
+	g'8. b'16 d''8. g''16 b''8. cis'''16 \tuplet 3/2 { e'''8 d'''8 b''8 } |
+	\tuplet 3/2 { a''8 fis'''8 e'''8 } \tuplet 3/2 { d'''8 cis'''8 b''8 } \tuplet 3/2 { a''8 b''8 a''8 } \tuplet 3/2 { g''8 fis''8 e''8 } |
+	} \alternative {
+	{
+	d''4 d''8. cis''16 d''8 a''8 ~ a''8 b''16 a''16 |
+	}
+	{
+	d''4 d''8. cis''16 d''8 g'8 ~ g'8 a'16 g'16 |
+	}
+	}
+	\endBar
+}
+{% endif %}

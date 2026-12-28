@@ -1,0 +1,99 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Sleep Soond Ida Mornin'"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "9e55bd26-ee15-5c9e-8feb-76a8a872cdd3"
+location = "TheSession:1001"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/1001#setting46122, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode A dorian notated using its equivalent major/minor key signature.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a1:m |
+	g2 e2:m |
+	a1:m |
+	} \alternative {
+	{
+	e2:m d2 | \myEndLineVoltaNotLast
+	}
+	{
+	e2:m d2 | \myEndLineVoltaLast
+	}
+	}
+	a1:m |
+	g2 e2:m |
+	a1:m |
+	e2:m d2 | \myEndLine
+	a1:m |
+	g2 e2:m |
+	f4. e1*5/8:m |
+	g2 a2:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key e \minor
+
+	\repeat volta 2 {
+	a'8 a''4 g''8 a''4 e''8 fis''8 |
+	g''8 e''8 d''8 b'8 g'8 a'8 \tuplet 3/2 { b'8 a'8 g'8 } |
+	a'8 a''4 g''8 a''4 e''8 fis''8 |
+	} \alternative {
+	{
+	g''8 e''8 d''8 b'8 a'4. g'8 |
+	}
+	{
+	g''8 e''8 d''8 b'8 a'4. b'8 |
+	}
+	}
+	c''8 a'8 e''8 a'8 c''8 a'8 e''8 a'8 |
+	b'8 c''8 d''8 b'8 g'4 a'8 b'8 |
+	c''8 a'8 e''8 a'8 c''8 a'8 e''8 a'8 |
+	b'8 a'8 g'8 b'8 a'4. b'8 |
+	c''8 a'8 e''8 a'8 c''8 a'8 e''8 a'8 |
+	b'8 c''8 d''8 b'8 g'4 a'8 b'8 |
+	a'8 b'8 c''8 d''8 e''8 fis''8 g''8 a''8 |
+	g''8 e''8 d''8 b'8 a'2 |
+	\endBar
+}
+{% endif %}

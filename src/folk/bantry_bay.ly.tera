@@ -1,0 +1,124 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Bantry Bay"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "78bcdd35-08c2-53d0-816e-b6726a3ea40e"
+location = "TheSession:1061"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/1061#setting44999, hornpipe).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	g2 c2 |
+	g4 c4 g2 |
+	c2 d2:7 | \myEndLine
+	a1:m |
+	c2 g2 |
+	d2:7 c2 |
+	g2 c2 |
+	} \alternative {
+	{
+	g4 c4 g2 | \myEndLineVoltaNotLast
+	}
+	{
+	g4 c4 g2 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	g1 |
+	e1:m |
+	c2 g2 |
+	c4 d4:7 g2 | \myEndLine
+	g2 c2 |
+	g2 c2 |
+	g2 c2 |
+	} \alternative {
+	{
+	g4 c4 g2 | \myEndLineVoltaNotLast
+	}
+	{
+	g4 c4 g2 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 g'8 a'8 |
+	\repeat volta 2 {
+	b'8 g'8 a'8 g'8 e'8 g'8 d'8 e'8 |
+	g'4 g'8 fis'8 g'8 b'8 a'8 g'8 |
+	\tuplet 3/2 { e'8 fis'8 g'8 } a'8 b'8 c''8 b'8 a'8 g'8 |
+	e'8 a'8 a'8 g'8 a'4 a'8 b'8 |
+	c''8 e''8 c''8 e''8 b'8 d''8 b'8 d''8 |
+	a'8 b'8 a'8 g'8 e'8 g'8 d'8 g'8 |
+	b'8 g'8 a'8 g'8 e'8 g'8 d'8 e'8 |
+	} \alternative {
+	{
+	g'4 g'8 fis'8 g'4 g'8 a'8 |
+	}
+	{
+	g'4 g'8 fis'8 g'4 \tuplet 3/2 { a'8 b'8 c''8 } |
+	}
+	}
+	\repeat volta 2 {
+	d''4 e''8 b'8 d''8 b'8 g'8 a'8 |
+	b'4 e''4 e''4 e''8 fis''8 |
+	g''8 fis''8 e''8 d''8 b'8 a'8 b'8 d''8 |
+	\tuplet 3/2 { g''8 fis''8 g''8 } \tuplet 3/2 { fis''8 g''8 a''8 } g''4 e''8 fis''8 |
+	g''8 b''8 g''8 fis''8 e''8 fis''8 e''8 d''8 |
+	b'8 g'8 a'8 g'8 e'8 g'8 d'8 g'8 |
+	b'8 g'8 a'8 g'8 e'8 g'8 d'8 e'8 |
+	} \alternative {
+	{
+	g'4 g'8 fis'8 g'4 \tuplet 3/2 { a'8 b'8 c''8 } |
+	}
+	{
+	g'4 g'8 fis'8 g'2 |
+	}
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,82 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "O'Connell's Trip To Parliament"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "8de562bd-7268-58be-b4b0-1b88ab24e360"
+location = "TheSession:1443"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/1443#setting46880, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d2 g2 |
+	d2 a2 |
+	d2 e2:m |
+	a2 d2 | \myEndLine
+	}
+	\repeat volta 2 {
+	d2 e2:m |
+	g2 a2:7 |
+	d2 a2 |
+	a2 d2 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+	d''8 cis''8 a'8 fis'8 g'4 fis'8 g'8 |
+	a'8 d''8 d''8 e''8 fis''8 d''8 e''8 cis''8 |
+	d''8 cis''8 a'8 fis'8 g'4 fis'8 g'8 |
+	a'8 fis'8 g'8 e'8 fis'8 d'8 d'4 |
+	}
+	\repeat volta 2 {
+	fis''4 fis''8 a''8 g''8 fis''8 e''8 d''8 |
+	cis''8 d''8 e''8 fis''8 g''4 fis''8 e''8 |
+	d''8 e''8 fis''8 g''8 a''4 g''8 e''8 |
+	a''4 g''8 e''8 fis''8 d''8 d''4 |
+	}
+	\endBar
+}
+{% endif %}

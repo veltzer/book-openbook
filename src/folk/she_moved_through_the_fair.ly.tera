@@ -1,0 +1,104 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "She Moved Through The Fair"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "91a9ad78-36c5-535d-bce8-b2f52276b8dd"
+location = "TheSession:4735"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/4735#setting23114, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	g4 f4:m g4 |
+	a2. |
+	s2. | \myEndLine
+	g2. |
+	a2. |
+	s2. |
+	a2. | \myEndLine
+	f2.:m |
+	g2. |
+	a2. |
+	s2. | \myEndLine
+	a2. |
+	f2.:m |
+	g2. |
+	a2. | \myEndLine
+	s2. |
+	g4 f4:m g4 |
+	a2. |
+	s2. | \myEndLine
+	g2. |
+	a2. |
+	s2
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key d \major
+
+	\partial 4 \tuplet 3/2 { a'8 b'8 cis''8 } |
+	d''4 cis''4 d''4 |
+	e''4 e''2 ~ |
+	e''2 d''8 b'8 |
+	g'4. a'8 a'4 |
+	a'2. ~ |
+	a'2 e''8 fis''8 |
+	g''4 a''4 gis''8 a''8 |
+	a''4 e''4. cis''8 |
+	d''4 cis''4 d''4 |
+	e''2. ~ |
+	e''2 e''8 fis''8 |
+	g''4 a''4. e''8 |
+	fis''4 e''4. cis''8 |
+	d''4 cis''4 d''4 |
+	e''4 e''2 ~ |
+	e''2 \tuplet 3/2 { a'8 b'8 cis''8 } |
+	d''4 cis''4 d''4 |
+	e''4 e''2 ~ |
+	e''2 d''8 b'8 |
+	g'4 a'4 a'4 |
+	a'2. ~ |
+	a'2
+	\endBar
+}
+{% endif %}

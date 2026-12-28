@@ -1,0 +1,126 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Shoe The Donkey"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "dd5489b0-9963-5648-aac9-0b3f16a4c594"
+location = "TheSession:2320"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/2320#setting48824, mazurka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	g2. |
+	s2. |
+	s2. | \myEndLine
+	d2. |
+	s2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	g2. | \myEndLineVoltaNotLast
+	}
+	{
+	g2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	g2. |
+	d2. |
+	s2. |
+	g2. | \myEndLine
+	s2. |
+	c2. |
+	} \alternative {
+	{
+	s2. |
+	g2. | \myEndLineVoltaNotLast
+	}
+	{
+	d2. |
+	g2 \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \major
+
+	\partial 4 d'8 g'8 |
+	\repeat volta 2 {
+	b'4 b'4 d'8 g'8 |
+	b'4 b'4 d'8 g'8 |
+	b'4 c''4. b'8 |
+	a'2 d'8 fis'8 |
+	a'4 a'4 d'8 fis'8 |
+	a'4 a'4 d'8 fis'8 |
+	a'4 b'4. a'8 |
+	} \alternative {
+	{
+	g'2 d'8 g'8 |
+	}
+	{
+	g'2 b'8 c''8 |
+	}
+	}
+	\repeat volta 2 {
+	d''4 g''4 fis''4 |
+	a'2 a'8 b'8 |
+	c''4 e''4 d''4 |
+	b'2 b'8 b'8 |
+	b'4 a'4 b'4 |
+	c''2 c''8 d''8 |
+	} \alternative {
+	{
+	e''4 d''4 c''4 |
+	b'2 b'8 c''8 |
+	}
+	{
+	e''4 d''4 fis'4 |
+	g'2
+	}
+	}
+	\endBar
+}
+{% endif %}
