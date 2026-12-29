@@ -1,4 +1,4 @@
-% Support code for books engraved in chunks (scripts/drivers_chunked.py).
+% Support code for books engraved in chunks (scripts/engrave_book.py).
 %
 % A big book cannot be engraved in one lilypond run: lilypond keeps every
 % score of a book in memory until it has broken the whole book into pages,
@@ -6,15 +6,14 @@
 % 3800+) got OOM-killed. The chunked build engraves every book as a front
 % matter file (title page + table of contents) plus a series of chunk files
 % holding consecutive runs of tunes, one lilypond process each, and merges
-% the PDFs (scripts/merge_chunks.py).
+% the PDFs (scripts/engrave_book.py).
 %
-% This file is included (by tera) into every generated chunk and front
-% driver after the common definitions. It provides:
+% This file is spliced into every temporary chunk and front-matter .ly
+% after the common definitions. It provides:
 %
-%   - chunkFirstPage: the printed number of the chunk's first page. The
-%     compile wrapper (scripts/wrapper_lilypond_chunk.py) passes it in the
-%     CHUNK_FIRST_PAGE environment variable, since it is only known once
-%     the previous chunks are engraved.
+%   - chunkFirstPage: the printed number of the chunk's first page.
+%     scripts/engrave_book.py passes it in the CHUNK_FIRST_PAGE environment
+%     variable, since it is only known once the previous chunks are engraved.
 %   - a tocItem that, instead of collecting a table of contents, puts the
 %     label tune<N> (N counting from 1 within the chunk) on the tune's first
 %     page; the page headers dump the resulting label->page table into
@@ -23,7 +22,7 @@
 %     exactly like lilypond's own \table-of-contents but from page numbers
 %     given as data (the tunes live in other lilypond runs, so lilypond's
 %     label mechanism cannot resolve them). Each line links to the URI
-%     chunkpage:<N>, which scripts/merge_chunks.py turns into an internal
+%     chunkpage:<N>, which scripts/engrave_book.py turns into an internal
 %     link to page N of the merged book.
 %
 % Keep this file free of the tera delimiters (brace-brace, brace-percent,

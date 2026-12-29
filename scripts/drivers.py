@@ -47,6 +47,8 @@ from pathlib import Path
 from typing import Any
 
 COMMON = Path("src/include/common.ly.weave")
+BOOKS_CONFIG = Path("config/books.toml")
+BOOKS_DRIVER_DIR = Path("out/drivers/out/tera/books")
 SRC = Path("src")
 DERIVED = Path("out/derived")
 COMMON_TERA = SRC / "include/common.ly.tera"
@@ -575,19 +577,30 @@ def book_gattr(book: str) -> dict[str, Any]:
 
 
 def cmd_book(args: list[str]) -> int:
-    """ explicit contract: --inputs weave+script+tomls --output-files driver """
+    """ explicit or mass_generator contract for a book's single-file driver """
     parser = argparse.ArgumentParser()
-    parser.add_argument("--inputs", nargs="+", required=True)
+    parser.add_argument("--inputs", nargs="+", required=False, default=[])
+    parser.add_argument("--derived-dir", required=False, default=None, dest="derived_dir")
     parser.add_argument("--output-files", nargs="+", required=True, dest="output_files")
+    parser.add_argument("--predict", action="store_true")
     parsed = parser.parse_args(args)
     if len(parsed.output_files) != 1:
         raise ValueError(f"expected exactly one driver output, got {parsed.output_files}")
+    if not parsed.inputs and parsed.derived_dir is None:
+        parser.error("one of --inputs or --derived-dir is required")
     tomls = [Path(p) for p in parsed.inputs if p.endswith(".ly.toml")]
+    if parsed.derived_dir is not None:
+        tomls.extend(Path(parsed.derived_dir).rglob("*.ly.toml"))
     # the canonical book order (the order the old Makefile+wrapper sorted by)
     tomls_sorted = sorted(
         tomls,
         key=lambda p: "src/" + str(toml_to_song(p).relative_to(SRC)),
     )
+    if parsed.predict:
+        sources = [str(p) for p in tomls_sorted]
+        outputs = [{"path": parsed.output_files[0], "sources": sources}]
+        sys.stdout.write(json.dumps({"version": 1, "outputs": outputs}) + "\n")
+        return 0
     metas = [song_meta_from_derived(p) for p in tomls_sorted]
     driver = Path(parsed.output_files[0])
     book = driver.name.removesuffix(".ly.tera")
@@ -595,13 +608,54 @@ def cmd_book(args: list[str]) -> int:
     return 0
 
 
+def sorted_book_tomls(book: str) -> list[Path]:
+    """ all derived tomls of one book, in canonical book order """
+    derived_book = DERIVED / book
+    if not derived_book.is_dir():
+        return []
+    return sorted(
+        derived_book.rglob("*.ly.toml"),
+        key=lambda p: "src/" + str(toml_to_song(p).relative_to(SRC)),
+    )
+
+
+def cmd_books(args: list[str]) -> int:
+    """ mass_generator contract: generate one driver per book in config/books.toml """
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--predict", action="store_true")
+    parsed = parser.parse_args(args)
+    with open(BOOKS_CONFIG, "rb") as stream:
+        books: list[str] = [entry["name"] for entry in tomllib.load(stream)["book"]]
+    book_tomls = [(book, sorted_book_tomls(book)) for book in books]
+    if parsed.predict:
+        outputs = [
+            {
+                "path": str(BOOKS_DRIVER_DIR / f"{book}.ly.tera"),
+                "sources": [str(p) for p in tomls],
+            }
+            for book, tomls in book_tomls
+            if tomls
+        ]
+        sys.stdout.write(json.dumps({"version": 1, "outputs": outputs}) + "\n")
+        return 0
+    for book, tomls in book_tomls:
+        if not tomls:
+            continue
+        metas = [song_meta_from_derived(p) for p in tomls]
+        driver = BOOKS_DRIVER_DIR / f"{book}.ly.tera"
+        write_driver(book_gattr(book), metas, BOOK_VARS, driver)
+    return 0
+
+
 def main() -> int:
     """ main entry point """
-    if len(sys.argv) < 2 or sys.argv[1] not in ("songs", "book"):
-        print(f"usage: {sys.argv[0]} songs|book ...", file=sys.stderr)
+    if len(sys.argv) < 2 or sys.argv[1] not in ("songs", "book", "books"):
+        print(f"usage: {sys.argv[0]} songs|book|books ...", file=sys.stderr)
         return 1
     if sys.argv[1] == "songs":
         return cmd_songs(sys.argv[2:])
+    if sys.argv[1] == "books":
+        return cmd_books(sys.argv[2:])
     return cmd_book(sys.argv[2:])
 
 

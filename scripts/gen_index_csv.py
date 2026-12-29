@@ -27,6 +27,7 @@ import argparse
 import csv
 import re
 import subprocess
+import sys
 from pathlib import Path
 
 from pypdf import PdfReader
@@ -150,25 +151,37 @@ def book_inputs(inputs: list[str]) -> tuple[Path, Path]:
     return pdfs[0], sources[0]
 
 
+def generate_one(pdf: Path, source: Path, out: Path) -> None:
+    """ Generate one book's forScore index.csv. """
+    # Book Name is the PDF stem, capitalised the way OpenBook presents it.
+    stem = pdf.stem
+    book_name = "OpenBook" if stem == "openbook" else stem
+    rows = build_rows(pdf, source, book_name)
+    write_csv(rows, out)
+    print(f"wrote {len(rows)} tunes to {out}")
+
+
 def main() -> None:
     """ main entry point """
+    argv = sys.argv[1:]
+    if argv and not argv[0].startswith("-"):
+        # rsconstruct generator contract: (input.pdf, output.csv) pairs,
+        # reading each book's sibling .ly source.
+        if len(argv) % 2 != 0:
+            raise SystemExit(f"usage: {sys.argv[0]} in.pdf out.csv [in2.pdf out2.csv ...]")
+        for pdf_arg, out_arg in zip(argv[::2], argv[1::2], strict=False):
+            pdf = Path(pdf_arg)
+            generate_one(pdf, pdf.with_suffix(".ly"), Path(out_arg))
+        return
+
     parser = argparse.ArgumentParser(description="Generate a forScore index.csv from a book PDF")
     parser.add_argument("--inputs", nargs="+", required=True, help="the built book PDF and its .ly source")
     parser.add_argument(
         "--output-files", nargs="+", required=True, dest="output_files", help="the index.csv to write"
     )
-    args = parser.parse_args()
-
+    args = parser.parse_args(argv)
     pdf, source = book_inputs(args.inputs)
-    out = Path(args.output_files[0])
-
-    # Book Name is the PDF stem, capitalised the way OpenBook presents it.
-    stem = pdf.stem
-    book_name = "OpenBook" if stem == "openbook" else stem
-
-    rows = build_rows(pdf, source, book_name)
-    write_csv(rows, out)
-    print(f"wrote {len(rows)} tunes to {out}")
+    generate_one(pdf, source, Path(args.output_files[0]))
 
 
 if __name__ == "__main__":
