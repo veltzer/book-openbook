@@ -1,0 +1,127 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Skibbereen"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "813be64f-6604-5ab4-bb26-b175d0872873"
+location = "TheSession:10621"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/10621#setting32177, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measure 8.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2 | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key a \minor
+
+	\partial 4 e'4 |
+	e'2 d'4 |
+	e'2 g'4 |
+	a'2 g'4 |
+	e'2 c'4 |
+	d'2 c'4 |
+	a2 a4 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) a2 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) a2 a'4 |
+	a'2 b'4 |
+	c''2 b'4 |
+	a'2 e'4 |
+	g'2 a'4 |
+	e'2 d'4 |
+	c'2 d'4 |
+	e'2. |
+	e'2 a'4 |
+	a'2 b'4 |
+	c''2 b'4 |
+	a'2 e'4 |
+	g'2 a'4 |
+	e'2 d'4 |
+	c'2 d'4 |
+	e'2. |
+	e'2 e'4 |
+	e'2 d'4 |
+	e'2 g'4 |
+	a'2 g'4 |
+	e'2 c'4 |
+	d'2 c'4 |
+	a2 g4 |
+	a2. |
+	a2
+	\endBar
+}
+{% endif %}

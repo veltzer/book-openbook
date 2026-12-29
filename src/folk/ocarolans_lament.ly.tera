@@ -1,0 +1,95 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "O'Carolan's Lament"
+style = "Folk"
+composer = "Turlough O'Carolan"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "aea3ef66-5fc8-51af-ac63-854e89d7b939"
+location = "TheSession:9904"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/9904#setting9904, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \major
+
+	\partial 4 e'8. fis'16 |
+	g'4 a'4 b'4 |
+	e''4 e''8 b'8 d''8 \grace { b'8 } g'8 |
+	a'8 \grace { b'8 } a'8 g'4 g'4 |
+	g'4 g'4 e''8 fis''8 |
+	g''4 fis''4 fis''8 \grace { g''8 } fis''8 |
+	e''8 e''4 fis''8 \grace { e''8 } d''8 \grace { b'8 } a'8 |
+	b'4 e''4 e''8 fis''8 |
+	e''4 e''4 e''8 fis''8 |
+	g''4 fis''4 fis''8 \grace { g''8 } fis''8 |
+	e''8 e''4 fis''8 \grace { e''8 } d''8 \grace { b'8 } a'8 |
+	b'4 b'8 a'8 g'4 |
+	d'4 d'4 e'8. fis'16 |
+	g'4 a'4 b'4 |
+	e''4 e''8 b'8 d''8 \grace { b'8 } g'8 |
+	a'8 \grace { b'8 } a'8 g'4 g'4 |
+	g'4 g'4
+	\endBar
+}
+{% endif %}

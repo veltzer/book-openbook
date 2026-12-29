@@ -1,0 +1,125 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Banks Of The Quay"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "c610cba5-e163-5913-88eb-33f4668c21c3"
+location = "TheSession:2455"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/2455#setting2455, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	} \alternative {
+	{
+	s2 | \myEndLineVoltaNotLast
+	}
+	{
+	s2 | \myEndLineVoltaLast
+	}
+	}
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key g \major
+
+	\repeat volta 2 {
+	d'8 g'8 b'8 \grace { c''8 } b'16 \grace { a'8 } b'16 |
+	c''8 a'8 b'4 |
+	b'8 a'16 g'16 fis'8 g'8 |
+	a'8 g'8 fis'8 e'8 |
+	d'8 g'8 b'8 \grace { c''8 } b'16 \grace { a'8 } b'16 |
+	c''8 a'8 b'4 |
+	b'8 a'16 g'16 fis'8 g'8 |
+	} \alternative {
+	{
+	a'8 g'8 g'8 fis'16 e'16 |
+	}
+	{
+	a'8 g'8 g'8 b'16 c''16 |
+	}
+	}
+	d''4 d''8. fis''16 |
+	e''8 d''8 d''8. b'16 |
+	a'8 g'8 fis'8 g'8 |
+	a'8 g'8 g'8 b'16 c''16 |
+	d''4 d''8. d''16 |
+	e''8 d''8 d''8. b'16 |
+	a'8 g'8 fis'8 g'8 |
+	a'8 g'8 g'8 b'16 c''16 |
+	d''4 d''8. fis''16 |
+	e''8 d''8 d''8. b'16 |
+	a'8 g'8 fis'8 g'8 |
+	a'8 g'8 g'8 fis'8 |
+	d'8 g'8 b'8 \grace { c''8 } b'16 \grace { a'8 } b'16 |
+	c''8 a'8 b'4 |
+	b'8 a'16 g'16 fis'8 g'8 |
+	a'8 g'8 g'4 |
+	\endBar
+}
+{% endif %}

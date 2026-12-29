@@ -1,0 +1,111 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Glentrasna"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "fe77d1b8-7c74-53b6-8fe8-05d358b4d506"
+location = "TheSession:8868"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/8868#setting19757, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check source measures 3, 15, 18, 21: the source ties a note to a different pitch (or to nothing); the tie was dropped.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g1 |
+	s2 c2 |
+	s1 |
+	a1 | \myEndLine
+	s2 b2:m |
+	s1 |
+	e2:m d2 |
+	c4 b4:m a2:m | \myEndLine
+	s1 |
+	e1:m |
+	d1 |
+	s1 | \myEndLine
+	\repeat volta 2 {
+	g1 |
+	s2 c2 |
+	s1 |
+	g1 | \myEndLine
+	s4 b2.:m |
+	s1 |
+	e2:m d2 |
+	c2 a2:m | \myEndLine
+	s1 |
+	e1:m |
+	d1 |
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	g'4. g'8 g'8 d'8 g'8 e''8 |
+	d''8 b'8 a'8 g'8 e'2 ~ |
+	e'1 |
+	g'4. g'8 g'8 d'8 g'8 b'8 |
+	d''8 e''8 g''8 fis''8 d''2 ~ |
+	d''1 ~ |
+	d''8 e''8 g''8 e''8 d''8 e''8 b'8 g'8 |
+	a'8 b'8 c''16 b'16 a'16 g'16 e'2 ~ |
+	e'1 |
+	g'4 d'8 e'8 g'8 a'8 b'8 e''8 |
+	e''8 d''8 ~ d''2. ~ |
+	d''1 |
+	\repeat volta 2 {
+	a'8 b'8 g''8 fis''8 e''4 d''8 b'8 |
+	c''8 b'8 a'8 g'8 e'2 ~ |
+	e'1 |
+	a'8 b'8 g''8 a''8 e''8 d''8 d''8 e''8 |
+	g''8 d''8 \tuplet 3/2 { e''8 d''8 b'8 } d''2 ~ |
+	d''1 |
+	g''4 fis''8 g''8 e''8 d''8 b'8 g'8 |
+	c''8 d''8 \tuplet 3/2 { b'8 a'8 g'8 } e'2 ~ |
+	e'1 |
+	g'4 d'8 e'8 g'8 a'8 b'8 e''8 |
+	d''1 ~ |
+	d''1 |
+	}
+	\endBar
+}
+{% endif %}

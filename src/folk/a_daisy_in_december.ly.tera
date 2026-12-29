@@ -1,0 +1,128 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "A Daisy In December"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "0ea2b268-f72b-5b4c-bbb2-de8839e82c47"
+location = "TheSession:7936"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/7936#setting7936, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	}
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key d \minor
+
+	\repeat volta 2 {
+	r4 r8 d''8 e''4 |
+	f''4 f''8 g''8 f''4 |
+	e''2 c''4 |
+	d''4 d''8 c''8 bes'4 |
+	a'2 g'4 |
+	f'4 g'8 r4 f'8 |
+	bes'2 c''4 |
+	a'2 a'4 |
+	r4 r8 d''8 e''4 |
+	f''4 f''8 g''8 f''4 |
+	e''2 c''4 |
+	d''4 d''8 c''8 bes'4 |
+	a'2 g'4 |
+	a'4 a'8 bes'8 a'4 |
+	des''2 e''4 |
+	d''2 d''4 |
+	}
+	d''4 e''4 f''4 |
+	g''4 g''8 a''8 g''4 |
+	f''4 f''8 g''16 f''16 e''4 |
+	f''4 a'4 des''4 |
+	d''2 f''4 |
+	g''4 g''8 a''8 g''4 |
+	f''2 e''4 |
+	d''2 d''4 |
+	d''4 e''4 f''4 |
+	g''4 g''8 a''8 g''4 |
+	f''4 f''8 g''16 f''16 e''4 |
+	a''2 e''4 |
+	d''2 d''8 a'8 |
+	bes'4 c''4 d''4 |
+	bes''2 f''4 |
+	e''2 e''4 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,147 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Squire Woods Lamentation On Refusal Of His Halfpence"
+style = "Folk"
+composer = "Turlough O'Carolan"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "9bd91992-3690-5613-b991-a89f3a02934b"
+location = "TheSession:6873"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/6873#setting31545, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 6, 14, 18, 19, 24, 40.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	d2 b2:m |
+	d2 b2:m |
+	d1 | \myEndLine
+	g2 d2 |
+	s4 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	g2 d2 |
+	b4:m a2. | \myEndLine
+	d2 b2:m |
+	a2. |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s2. |
+	s4 |
+	d2/g d2 | \myEndLine
+	s2 g2 |
+	d2 g2 |
+	e2:m a2/e |
+	s4 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	g2 d2 |
+	s2 g2 |
+	d2 b2:m |
+	g2 a2 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	g2 e2:m |
+	d2 b2:m |
+	g2/d d2 |
+	a2 d4 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s2.
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 4 d'8 e'8 |
+	fis'2 fis'4. d''8 |
+	a'4 fis'8 a'8 fis'4 e'8 d'8 |
+	fis'2 fis'4. d''8 |
+	b'4 a'8 b'8 fis'4. d''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/4) r8 r8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) d'4. e'8 fis'2 |
+	d'2 a'2 |
+	d'4. e'8 fis'8 a'8 d'8 fis'8 |
+	g'2 d''8 cis''8 d''8 fis'8 |
+	b'4 a'8 fis'8 a'4 a'8 e'8 |
+	fis'4 e'8 d'8 e'4 d'8 b8 |
+	d'4. e'8 fis'8 d'8 a'8 fis'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) e'2 d'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) g'2 fis'2 |
+	d'2 g'2 |
+	fis'4. a'8 fis'2 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) cis''2 d''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/4) a'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) b'8 cis''8 d''4 d'4 d''4 |
+	d''8 e''8 fis''16 e''16 d''8 b'4. a'8 |
+	fis'4 a'4 b'8 cis''8 d''8 cis''8 |
+	b'2 a'4. a'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/4) r4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) g'2 fis'2 |
+	b'2 g'2 |
+	d'4 cis''4 b'4 fis'4 |
+	g'2 fis'8 e'8 d'8 fis'8 |
+	b'8 cis''8 d''8 e''8 d''4 d'4 |
+	d''8 e''8 fis''16 e''16 d''8 b'4. a'8 |
+	fis'8 e'8 fis'4 a'8 fis'8 a'4 |
+	b'8 a'8 b'4 c''2 |
+	g'2 fis'2 |
+	b'2 g'2 |
+	d'4 cis''4 a'4 fis'4 |
+	g'4. b'8 a'2 |
+	d''8 b'8 d''4 b'8 a'8 b'4 |
+	a'8 fis'8 a'4 fis'8 d'8 fis'4 |
+	d''4. b'8 a'8 d''8 a'8 fis'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) e'2 d'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) g'2 e'2 |
+	g'2 r2 |
+	g'2 fis'2 |
+	e'2 fis'4
+	\endBar
+}
+{% endif %}

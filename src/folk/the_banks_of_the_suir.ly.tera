@@ -1,0 +1,114 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Banks Of The Suir"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "84c57e05-821a-5059-81a8-ca65689445f5"
+location = "TheSession:3946"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/3946#setting53836, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	g2. |
+	s2 d4 |
+	c8 d1*5/8 | \myEndLine
+	g2. |
+	d2.:sus4 |
+	e2.:m |
+	s2. | \myEndLine
+	g2.:6 |
+	g2. |
+	c8 d1*5/8 |
+	g2. | \myEndLine
+	d2:sus4 c4 |
+	g2. |
+	s2. |
+	e2.:m | \myEndLine
+	d4 c2 |
+	g2. |
+	e2:m g4 |
+	s4 c2 | \myEndLine
+	s2 d4 |
+	e2:m d4 |
+	s4 g2 |
+	s2. | \myEndLine
+	s2. |
+	c2. |
+	g2. |
+	s2
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \major
+
+	\partial 4 g'8 a'8 |
+	b'8 e''4. d''8 e''8 |
+	d''8 g'4. \tuplet 3/2 { a'16 b'16 a'16 } g'8 |
+	e'8 d'4. g'8 a'8 |
+	b'8 d''4. b'8 a'8 |
+	\tuplet 3/2 { a'8 b'8 a'8 } g'4 b'8 b'8 |
+	b'2. ~ |
+	b'2 g'8 a'8 |
+	b'8 e''4. d''8 e''8 |
+	d''8 g'4. a'8 g'8 |
+	e'8 d'4. g'8 a'8 |
+	b'8 d''4. b'8 g'8 |
+	\tuplet 3/2 { a'8 b'8 a'8 } g'4 e'8 g'8 |
+	g'2. ~ |
+	g'2 g'8 a'8 |
+	b'8 d''8 e''8 fis''8 g''4 |
+	fis''8 d''8 \tuplet 3/2 { e''8 fis''8 e''8 } d''4 ~ |
+	d''2 \tuplet 3/2 { d''8 e''8 fis''8 } |
+	g''4. e''8 d''8 g'8 |
+	b'8 d''8 e''2 ~ |
+	e''2 \tuplet 3/2 { d''8 e''8 fis''8 } |
+	g''4. g'8 fis''4 ~ |
+	fis''8 e''8 d''8 g'8 ~ g'4 ~ |
+	g'2 g'8 a'8 |
+	b'8 d''8 b'4 a'8 g'8 |
+	a'8 g'4 e'4 g'8 |
+	g'2. ~ |
+	g'2
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,102 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Magpie's Nest"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "d3bbc7ce-bd98-538b-b775-a4b811325ee6"
+location = "TheSession:5831"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/5831#setting3011, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 8 d'8 |
+	\repeat volta 2 {
+	b8 d'8 g8 d'8 e'8 d'8 b8 d'8 |
+	g'8 e'8 d'8 b8 c'8 b8 a8 g8 |
+	b8 d'8 g8 e'8 d'8 b8 a8 b8 |
+	} \alternative {
+	{
+	d'8 e'8 g'8 a'8 b'8 g'8 g'8 d'8 |
+	}
+	{
+	d'8 e'8 g'8 a'8 b'8 g'8 g'8 a'8 |
+	}
+	}
+	b'8 d''8 d''8 b'8 a'4 g'8 a'8 |
+	b'8 r8 a'8 fis'8 g'8 fis'8 e'8 d'8 |
+	b'8 d''8 d''4 e''8 d''8 b'8 g'8 |
+	d'8 e'8 g'8 a'8 b'8 g'8 g'8 a'8 |
+	b'8 d''8 d''8 b'8 a'4 g'8 a'8 |
+	b'8 r8 a'8 fis'8 g'8 fis'8 e'8 d'8 |
+	b8 a8 b8 d'8 c'8 b8 c'8 e'8 |
+	d'8 e'8 g'8 a'8 b'8 g'8 g'4 |
+	\endBar
+}
+{% endif %}
