@@ -1,0 +1,108 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Peggy's Warning"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "30fe0dd1-3d57-5417-8078-7fb3efbfa8ff"
+location = "TheSession:8520"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/8520#setting8520, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \minor
+
+	g'4. a'8 bes'4 |
+	cis''4 d''2 |
+	c''8 bes'8 a'4 bes'8 a'8 |
+	g'4 d'2 |
+	g'4. a'8 bes'4 |
+	cis''4 d''2 |
+	d''8 c''8 bes'4 a'4 |
+	g'2. |
+	d''4 c''4 bes'4 |
+	f''2 a'4 |
+	bes'4 c''4 d''4 |
+	d''2 c''4 |
+	d''4 es''8 d''8 c''8 bes'8 |
+	f''2 a'4 |
+	bes'4 bes'8 c''8 d''4 |
+	es''8 d''8 c''8 bes'8 a'4 |
+	g'4. a'8 bes'4 |
+	cis''4 d''2 |
+	c''8 bes'8 a'4 bes'8 a'8 |
+	g'4 d'2 |
+	g'4. a'8 bes'4 |
+	cis''4 d''4 g''4 |
+	d''8 c''8 bes'4 a'4 |
+	g'2. |
+	\endBar
+}
+{% endif %}

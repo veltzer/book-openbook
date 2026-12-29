@@ -1,0 +1,102 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Marching Through Batheaston"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "af458af3-2e1d-51b9-ab6f-9b10306c3775"
+location = "TheSession:5192"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/5192#setting5192, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode A dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	- kept the written key and meter changes at source measure 9.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 9.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key a \major
+
+	\repeat volta 2 {
+	cis''8 e''8 e''8 gis''8 d''8 d''8 |
+	fis''8 d''8 d''8 e''8 d''8 d''8 |
+	cis''8 e''8 e''8 gis''8 d''8 d''8 |
+	fis''8 a''8 fis''8 e''4 d''8 |
+	cis''8 e''8 e''8 gis''8 d''8 d''8 |
+	fis''8 d''8 d''8 e''8 d''8 d''8 |
+	d''8 cis''8 b'8 cis''8 b'8 a'8 |
+	b'8. cis''16 b'8 a'4. |
+	}
+	\repeat volta 2 {
+	\key e \minor \grace { fis''8 } a''4. \tuplet 3/2 { fis''8 e''8 fis''8 } d''8 |
+	b'8. a'16 b'8 d''4 a'8 |
+	b'8. a'16 b'8 d''4 e''8 |
+	fis''8 a''8 fis''8 e''4 fis''8 |
+	a''4. \tuplet 3/2 { fis''8 e''8 fis''8 } d''8 |
+	b'8. a'16 b'8 d''4 a'8 |
+	b'8. a'16 b'8 a'4. |
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,95 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Our Ship Did Sail"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "ab0c5d5a-5a66-55c5-bc63-8a8558e943e1"
+location = "TheSession:15245"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/15245#setting28355, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measure 17.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key b \minor
+
+	\partial 4 fis'4 |
+	b'4. d''8 cis''8 b'8 |
+	cis''8 d''8 e''4 e''4 |
+	fis''4. e''8 cis''8 b'8 |
+	b'2 fis'4 |
+	b'4. d''8 cis''8 b'8 |
+	cis''8 d''8 e''4 e''4 |
+	fis''4. e''8 cis''8 b'8 |
+	b'4. fis''8 a''8 fis''8 |
+	e''4. d''8 e''8 e''8 |
+	fis''2 e''4 |
+	d''4. cis''16 b'16 fis'8 fis'8 |
+	a'2 fis'4 |
+	b'4. d''8 cis''8 b'8 |
+	cis''8 d''8 e''4 e''4 |
+	fis''4. fis''8 e''16 d''16 b'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) b'2 |
+	\endBar
+}
+{% endif %}

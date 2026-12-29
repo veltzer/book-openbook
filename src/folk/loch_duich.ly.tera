@@ -1,0 +1,104 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Loch Duich"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "42dfba33-87e3-50fc-8529-65d1266ee9d9"
+location = "TheSession:15541"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/15541#setting29125, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- kept source grace notes as LilyPond grace notes.
+	- preserved irregular written bar length via Timing.measureLength at source measures 8, 16.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 9.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s1*13/16 | \myEndLine
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s1*11/16 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key a \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) \grace { d''8 } cis''4 b'8 cis''8 e''4 |
+	\grace { gis''8 } a''4 fis''8 e''16 fis''8. r8 |
+	\grace { fis''8 } e''4 cis''8 b'8 cis''4 |
+	<a' a''>4 cis''8 \grace { d''8 } cis''16 b'8. r8 |
+	\grace { d''8 } cis''4 b'8 cis''8 e''4 |
+	\grace { gis''8 } a''4 fis''8 \grace { gis''8 } e''16 fis''8. r8 |
+	a'4 a'8 e''4 cis''8 |
+	\set Timing.measureLength = #(ly:make-moment 13/16) \grace { cis''8 } cis''16 b'4. \grace { gis'8 } a'4. |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) a'4 \grace { cis''8 } a'8 \grace { gis''8 } e''4 a'8 |
+	\grace { d''8 } cis''4 a'8 \grace { gis''8 } e''4. |
+	b'4 \grace { b'8 } b'8 \grace { gis''8 } fis''4 b'8 |
+	\grace { cis''8 } d''4 \grace { e''8 } b'8 \grace { gis''8 } fis''4 e''8 |
+	a'4 \grace { a'8 } a'8 \grace { gis''8 } e''4 a'8 |
+	\grace { d''8 } cis''4 \grace { cis''8 } a'8 cis''8 e''4 |
+	\grace { gis''8 } fis''4 e''8 \grace { gis''8 } a''4 cis''8 |
+	\set Timing.measureLength = #(ly:make-moment 11/16) \grace { d''8 } cis''16 b'4. \grace { gis'8 } a'4 |
+	}
+	\endBar
+}
+{% endif %}

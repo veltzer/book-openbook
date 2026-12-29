@@ -1,0 +1,121 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Wrong Box"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "0edd48c1-63d5-5080-9f7e-a267e33b653d"
+location = "TheSession:7694"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/7694#setting7694, slide).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept the written key and meter changes at source measures 5, 12, 13, 17.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1. |
+	s1. |
+	s1. |
+	s1. | \myEndLine
+	}
+	s1*9/8 |
+	s1*9/8 |
+	s1*9/8 |
+	s1*9/8 | \myEndLine
+	s1*9/8 |
+	s1*9/8 |
+	s1*9/8 |
+	s1. | \myEndLine
+	s1*9/8 |
+	s1*9/8 |
+	s1*9/8 |
+	s1*9/8 | \myEndLine
+	\repeat volta 2 {
+	s1. |
+	s1. |
+	s1. |
+	} \alternative {
+	{
+	s1. | \myEndLineVoltaNotLast
+	}
+	{
+	s1. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 12/8
+	\key d \major
+
+	\repeat volta 2 {
+	fis''8 g''8 e''8 fis''8 d''8 b'8 fis'8 b'8 fis'8 d''8 b'8 fis'8 |
+	g'4 g'8 e''8 d''8 cis''8 a'8 b'8 a'8 a'8 g'8 fis'8 |
+	fis''8 g''8 e''8 fis''8 d''8 b'8 fis'8 b'8 fis'8 d''8 b'8 fis'8 |
+	g'4 g'8 e''8 d''8 cis''8 e''8 d''8 cis''8 b'4 a'8 |
+	}
+	\time 9/8 \set Timing.measureLength = #(ly:make-moment 9/8) a''8 fis''8 d''8 a'8 a''4 fis''4 d''8 |
+	g''8 e''8 cis''8 a'8 b'8 a'8 a'8 b'8 cis''8 |
+	a''8 fis''8 d''8 a'8 a''4 fis''4 d''8 |
+	g''8 e''8 cis''8 a'8 b'8 a'8 a'8 b'8 cis''8 |
+	a''8 fis''8 d''8 a'8 a''4 fis''4 d''8 |
+	g''8 e''8 cis''8 a'8 b'8 a'8 a'8 b'8 cis''8 |
+	a''8 fis''8 d''8 a'8 a''4 fis''4 d''8 |
+	\time 12/8 \set Timing.measureLength = #(ly:make-moment 3/2) g''8 e''8 cis''8 a'8 b'8 a'8 a'8 b'8 a'8 g'8 fis'8 e'8 |
+	\time 9/8 \set Timing.measureLength = #(ly:make-moment 9/8) a''8 fis''8 d''8 a'8 a''4 fis''4 d''8 |
+	g''8 e''8 cis''8 a'8 b'8 a'8 a'8 b'8 cis''8 |
+	a''8 fis''8 d''8 a'8 a''4 fis''4 d''8 |
+	g''8 e''8 cis''8 a'8 b'8 a'8 a'8 b'8 a'8 |
+	\repeat volta 2 {
+	\time 12/8 \set Timing.measureLength = #(ly:make-moment 3/2) cis''4 cis''4 cis''4 d''4 d''4 cis''8 e''8 |
+	fis''8 d''8 a'8 g'4 b'8 a'8 fis'8 d'8 a'8 b'8 a'8 |
+	cis''4 cis''4 cis''4 g'4 g'4 fis'4 |
+	} \alternative {
+	{
+	g'4 fis'4 e'4 a'4. a'8 b'8 a'8 |
+	}
+	{
+	g'4 fis'4 e'4 d'4 r8 r4. |
+	}
+	}
+	\endBar
+}
+{% endif %}

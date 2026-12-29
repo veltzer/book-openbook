@@ -1,0 +1,94 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Vila Vid Denna Kalla"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "7c165121-1477-589b-92b4-8f77e55b62ee"
+location = "TheSession:7138"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/7138#setting7138, hornpipe).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	g2 d2:7 |
+	g2 d2:7 |
+	g2 d2:7 |
+	g4. d8:7 g2 | \myEndLine
+	g2 d2:7 |
+	g2 d2:7 |
+	g2 d2:7 |
+	g1 | \myEndLine
+	d2 g2 |
+	d1 |
+	d2:7 g2 |
+	s2 d4 g4 | \myEndLine
+	d2 g2 |
+	d1 |
+	g2 d2:7 |
+	g2 d2:7 | \myEndLine
+	g2 d2:7 |
+	g1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	d''4 d''4 d''8. e''16 c''8. d''16 |
+	b'4 b'4 b'8. c''16 a'8. b'16 |
+	g'4 g'4 a'4 d''4 |
+	d''4. c''8 b'2 |
+	d''4 d''4 d''8. e''16 c''8. d''16 |
+	b'4 b'4 b'8. c''16 a'8. b'16 |
+	g'4 g'4 a'8. g'16 a'8. b'16 |
+	g'2 r4 g'4 |
+	fis'2 g'2 |
+	a'2. d''4 |
+	c''4 c''4 b'8. a'16 b'8. c''16 |
+	b'2 a'4 g'4 |
+	fis'2 g'2 |
+	a'1 |
+	d''4 d''4 d''8. e''16 c''8. d''16 |
+	b'4 b'4 b'8. c''16 a'8. b'16 |
+	g'4 g'4 a'8. g'16 a'8. b'16 |
+	g'1 |
+	\endBar
+}
+{% endif %}

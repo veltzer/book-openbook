@@ -1,0 +1,98 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Olaf's"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "44253a85-8655-5e13-893f-46ac9bc61e19"
+location = "TheSession:14210"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/14210#setting26182, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d2 |
+	d4 g4 |
+	d2 |
+	d4 a4 | \myEndLine
+	b2:m |
+	b4:m a4 |
+	d2 |
+	a4 d4 | \myEndLine
+	}
+	\repeat volta 2 {
+	b2:m |
+	a2 |
+	b2:m |
+	d4 a4 | \myEndLine
+	d4 a4 |
+	b2:m |
+	b2:m |
+	a4 b4:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key b \minor
+
+	\repeat volta 2 {
+	fis''8 d''8 e''8 d''8 |
+	fis''8 d''8 g''8 a''16 g''16 |
+	fis''8 d''8 e''8 g''8 |
+	fis''8 d''8 e''8 d''8 |
+	fis''8 e''16 d''16 cis''8 b'8 |
+	d''8 e''8 cis''8 b'8 |
+	fis''8 a'8 d''8 fis''8 |
+	e''8 d''8 d''4 |
+	}
+	\repeat volta 2 {
+	fis''8 b'8 d''8 fis''8 |
+	e''8 a'8 cis''8 e''8 |
+	fis''8 b'8 d''8 fis''8 |
+	a''8 g''16 fis''16 e''8 a'8 |
+	d''8 fis''8 e''8 g''8 |
+	fis''8 b'8 d''8 fis''8 |
+	b'8 d''8 fis''8 a'8 |
+	e''8 d''16 cis''16 b'4 |
+	}
+	\endBar
+}
+{% endif %}

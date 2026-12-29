@@ -1,0 +1,98 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Mrs. Delaney"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "2a44de3b-6900-530f-917d-2219d2500ead"
+location = "TheSession:20382"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/20382#setting40370, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode D mixolydian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s2. |
+	s4 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 e''8 d''8 |
+	c''8 a'8 g'8 fis'8 g'4 a'8 fis'8 |
+	d'8 g'8 b'8 g'8 d''8 g'8 b'8 d''8 |
+	c''8 a'8 g'8 fis'8 g'4 e''8 g''8 |
+	fis''8 d''8 c''8 a'8 d''8 fis''8 e''8 d''8 |
+	c''8 a'8 g'8 fis'8 g'4 a'8 fis'8 |
+	d'8 g'8 b'8 d''8 c''4 b'8 a'8 |
+	fis'8 g'8 a'8 b'8 c''8 d''8 e''8 g''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) fis''8 d''8 c''8 a'8 d''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/4) c''8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) g'8 g''8 g''8 fis''8 g''4 a''8 g''8 |
+	fis''8 d''8 e''8 g''8 fis''8 d''8 c''8 a'8 |
+	g'8 g''8 g''8 fis''8 g''4 e''8 g''8 |
+	fis''8 d''8 c''8 a'8 b'8 g'8 a'8 fis'8 |
+	g'8 g''8 g''8 fis''8 g''4 fis''8 g''8 |
+	a''8 b''8 a''8 fis''8 g''4 fis''8 g''8 |
+	a''8 fis''8 g''8 e''8 fis''8 d''8 fis''8 d''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) c''8 a'8 g'8 a'8 fis''4 |
+	\endBar
+}
+{% endif %}

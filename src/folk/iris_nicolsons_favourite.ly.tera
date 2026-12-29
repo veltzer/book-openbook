@@ -1,0 +1,135 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Iris Nicolson's Favourite"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "32a3bf50-635d-59d4-a1f5-e6aad4cd6e3e"
+location = "TheSession:13649"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/13649#setting24213, march).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 17, 18, 34.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 4 s4 |
+	d1 |
+	d1 |
+	d1 | \myEndLine
+	g1 |
+	a1:7 |
+	a1:7 |
+	a1:7 | \myEndLine
+	d1 |
+	d1 |
+	d1 |
+	d1 | \myEndLine
+	d1 |
+	e1:m |
+	g1 |
+	a1:7 | \myEndLine
+	d2. |
+	}
+	\repeat volta 2 {
+	s4 |
+	d1 |
+	d1 | \myEndLine
+	d1 |
+	g1 |
+	g1 |
+	a1:7 | \myEndLine
+	a1:7 |
+	d1 |
+	d1 |
+	d1 | \myEndLine
+	d1 |
+	g1 |
+	e1:m |
+	g1 | \myEndLine
+	a1:7 |
+	d2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) \partial 4 fis'8 e'8 |
+	d'4 d'4 d'8 e'8 fis'8 g'8 |
+	a'4 a'4 a'4 a'8 b'8 |
+	fis''4 e''4 d''4 fis'4 |
+	g'2 g'4 fis'4 |
+	e'4 e'4 e'8 fis'8 g'8 a'8 |
+	cis''4 cis''4 cis''4. b'8 |
+	a'4. b'8 a'4 g'4 |
+	fis'2 fis'4 e'4 |
+	d'4 d'4 d'8 e'8 fis'8 g'8 |
+	a'4 a'4 a'4 d''8 e''8 |
+	fis''4 fis''4 e''4 d''4 |
+	b'2. fis''4 |
+	g''4 g''4 fis''4 e''4 |
+	d''4 d''4 cis''4 b'4 |
+	a'4 cis''8 e''8 a''4 cis''4 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''2. |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/4) fis''8 g''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) a''2 gis''4 a''4 |
+	fis''4 d''4 a'2 |
+	d'4 fis'8 a'8 d''4 fis'4 |
+	g'2 e''4 fis''4 |
+	g''2 fis''4 g''4 |
+	e''4 cis''4 a'2 |
+	a'4 cis''8 e''8 a''4 e''4 |
+	fis''2 g''4 gis''4 |
+	a''2 gis''4 a''4 |
+	fis''2 d''4 a'4 |
+	d'4 fis'8 a'8 a''4 fis''4 |
+	g''2 e''4 fis''4 |
+	g''4 g''4 fis''4 e''4 |
+	d''4 d''4 cis''4 b'4 |
+	a'4 cis''8 e''8 a''4 cis''4 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''2. |
+	}
+	\endBar
+}
+{% endif %}

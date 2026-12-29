@@ -1,0 +1,99 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Largo Law"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "7bb2b543-63df-5699-9db9-8a016bb09c3e"
+location = "TheSession:7252"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/7252#setting7252, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 5.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+	fis'8 d'8 \tuplet 3/2 { d'8 d'8 d'8 } d'4 fis'8 a'8 |
+	b'8 a'8 d''8 a'8 b'8 a'8 d''8 a'8 |
+	fis'8 d'8 \tuplet 3/2 { d'8 d'8 d'8 } d'4 a'8 fis'8 |
+	cis'8 a8 e'8 a8 cis'8 a8 e'8 g'8 |
+	}
+	\repeat volta 2 {
+	fis'8 a'8 d'8 a'8 fis'8 a'8 d'8 a'8 |
+	fis'8 a'8 a'8 cis''8 d''8 cis''8 d''8 a'8 |
+	} \alternative {
+	{
+	fis'8 a'8 d'8 a'8 fis'8 a'8 d'8 a'8 |
+	g'8 fis'8 e'8 d'8 cis'8 e'8 a'8 g'8 |
+	}
+	{
+	d''8 cis''8 b'8 a'8 g'8 fis'8 e'8 d'8 |
+	e'8 a8 \tuplet 3/2 { a8 a8 a8 } e'8 g'8 a'8 g'8 |
+	}
+	}
+	\endBar
+}
+{% endif %}

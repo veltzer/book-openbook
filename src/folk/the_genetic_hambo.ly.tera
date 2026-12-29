@@ -1,0 +1,126 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Genetic Hambo"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "ab0dd547-6ed5-517b-8bf8-08b354d3164a"
+location = "TheSession:10076"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/10076#setting10076, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 11.
+	- preserved irregular written bar length via Timing.measureLength at source measure 19.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	d2. |
+	g2. |
+	a2. | \myEndLine
+	d2. |
+	s2. |
+	g2. |
+	a2. | \myEndLine
+	} \alternative {
+	{
+	d2. | \myEndLineVoltaNotLast
+	}
+	{
+	d2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	a2. |
+	e2. |
+	a2. |
+	e2. | \myEndLine
+	a2. |
+	e2. |
+	a2 e4 |
+	} \alternative {
+	{
+	a2. | \myEndLineVoltaNotLast
+	}
+	{
+	a2 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key d \major
+
+	\partial 4 a'4 |
+	\repeat volta 2 {
+	d''4 fis''4 a''4 |
+	g''8 a''8 b''4 g''4 |
+	cis''8 d''8 e''8 g''8 fis''8 e''8 |
+	d''8 cis''8 d''8 fis''8 a''4 |
+	d''4 fis''4 a''4 |
+	g''8 a''8 b''4 g''4 |
+	cis''8 d''8 e''8 g''8 fis''8 e''8 |
+	} \alternative {
+	{
+	d''4 d''2 |
+	}
+	{
+	d''4 d''4 e'8 e'8 |
+	}
+	}
+	\repeat volta 2 {
+	\key a \major \set Timing.measureLength = #(ly:make-moment 3/4) e'4 a'4 e'8 e'8 |
+	e'4 b'4 e'8 e'8 |
+	e'4 a'8 cis''8 d''8 cis''8 |
+	b'8 a'8 gis'8 fis'8 e'8 e'8 |
+	e'4 a'4 e'8 e'8 |
+	e'4 b'4 e'8 e'8 |
+	a'4 cis''8 e''8 d''8 b'8 |
+	} \alternative {
+	{
+	a'4 a4 e'8 e'8 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/2) a'4 a4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

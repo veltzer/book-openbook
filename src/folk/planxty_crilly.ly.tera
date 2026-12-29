@@ -1,0 +1,117 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Planxty Crilly"
+style = "Folk"
+composer = "Turlough O'Carolan"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "1f2d592b-66ab-5cbb-b748-585d3c304602"
+location = "TheSession:6785"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/6785#setting6785, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode C dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key g \minor
+
+	\repeat volta 2 {
+	d'8 es'8 f'8 f'8 c''8 a'8 |
+	bes'8 d''8 g'8 f'8 d'8 bes8 |
+	es'8 g'8 es'8 d'8 f'8 d'8 |
+	c'8 d'8 es'8 f'4 f'8 |
+	f'8 g'8 bes'8 bes'8 g'8 bes'8 |
+	c''8 d''8 c''8 c''8 bes'8 c''8 |
+	bes'16 c''16 d''8 g'8 f'8 d'8 f'8 |
+	} \alternative {
+	{
+	bes'8 c''8 bes'8 bes'4 bes8 |
+	}
+	{
+	bes'8 c''8 bes'8 bes'4 g'8 |
+	}
+	}
+	f'8 d'8 f'8 f'8 d'8 f'8 |
+	g'16 f'16 d'8 c'8 bes8 c'8 d'8 |
+	f'8 f'16 d'16 f'8 g'8 g'16 f'16 d'8 |
+	f'8 f'16 d'16 c'8 bes4. |
+	d''8 d''16 c''16 bes'8 c''8 c''16 bes'16 a'8 |
+	bes'8 bes'16 a'16 g'8 a'8 a'16 g'16 f'8 |
+	\tuplet 5/3 { g'8 f'8 g'8 a'8 bes'8 } c''8 d''8 bes'8 |
+	a'4. g'4. |
+	f'8 d'8 f'8 f'8 d'16 c'16 bes8 |
+	c''8 d''8 c''8 c''8 bes'8 c''8 |
+	bes'16 c''16 d''8 g'8 f'8 d'8 f'8 |
+	bes'8 c''8 bes'8 bes'4 bes8 |
+	\endBar
+}
+{% endif %}

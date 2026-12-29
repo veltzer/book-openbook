@@ -1,0 +1,101 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Flight Of The Thestrals"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "50966789-1e18-544f-85c6-f44cf9d9c2ee"
+location = "TheSession:10856"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/10856#setting10856, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 9.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key a \minor
+
+	\repeat volta 2 {
+	a'8 b'8 c''8 e''8 a'8 e''8 |
+	d''8 a'8 d''8 c''8 b'8 a'8 |
+	f'8 g'8 a'8 a'8 b'8 c''8 |
+	c''8 d''8 e''8 f''4 f''8 |
+	e''8 a''8 e''8 f''8 d''8 f''8 |
+	e''8 d''8 c''8 b'8 g'8 b'8 |
+	a'8 b'8 c''8 d''8 e''8 f''8 |
+	e''8 d''8 b'8 a'4. |
+	}
+	\repeat volta 2 {
+	a'8 b'8 c''8 d''8 e''8 f''8 |
+	e''8 a'8 e''8 d''8 c''8 b'8 |
+	a'8 c''8 a'8 d''8 a'8 d''8 |
+	e''8 f''8 e''8 d''4. |
+	a'8 e''8 a'8 d''8 a'8 c''8 |
+	a'8 d''8 a'8 c''8 a'8 b'8 |
+	a'8 c''8 a'8 b'8 a'8 g'8 |
+	e'8 f'8 g'8 a'4. |
+	}
+	\endBar
+}
+{% endif %}

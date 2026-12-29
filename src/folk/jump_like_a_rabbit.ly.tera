@@ -1,0 +1,99 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Jump Like A Rabbit"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "9b138298-2178-51f0-beac-5ad93d7adcbf"
+location = "TheSession:14734"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/14734#setting27194, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode E dorian notated using its equivalent major/minor key signature.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	e2.:m |
+	s4. d4. |
+	e2.:m |
+	a4. b4.:m | \myEndLine
+	e2.:m |
+	s4. d4. |
+	e4.:m a4. |
+	b4.:m e4.:m | \myEndLine
+	}
+	\repeat volta 2 {
+	a2. |
+	s2. |
+	g2. |
+	s2. | \myEndLine
+	a2. |
+	s2. |
+	d2. |
+	g4. a4. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key b \minor
+
+	\repeat volta 2 {
+	e''4 b'8 e''4 b'8 |
+	e''8 fis''8 g''8 fis''8 e''8 d''8 |
+	e''4 b'8 e''4 b'8 |
+	cis''4 a'8 b'8 cis''8 d''8 |
+	e''4 b'8 e''4 b'8 |
+	e''8 fis''8 g''8 fis''8 e''8 d''8 |
+	e''4 b'8 cis''4 a'8 |
+	b'8 cis''8 d''8 e''4. |
+	}
+	\repeat volta 2 {
+	cis''4 a'8 e''4 cis''8 |
+	a''4 e''8 cis''4 a'8 |
+	b'8 g'8 b'8 d''8 b'8 d''8 |
+	g''4 d''8 b'4 g'8 |
+	cis''4 a'8 e''4 cis''8 |
+	a''4 e''8 cis''4 e''8 |
+	fis''8 g''8 a''8 g''8 fis''8 e''8 |
+	d''8 cis''8 b'8 a'4. |
+	}
+	\endBar
+}
+{% endif %}

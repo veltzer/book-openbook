@@ -1,0 +1,114 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Monferrina"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "f9168b04-7af1-51a5-8400-f698c29e0f66"
+location = "TheSession:7708"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/7708#setting7708, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	}
+	\repeat volta 2 {
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	}
+	\repeat volta 2 {
+	s2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key g \major
+
+	\partial 4. g'8 b'8 d''8 |
+	\repeat volta 2 {
+	g''4 g''8 g''4 g''8 |
+	g''4. ~ g''8 fis''8 g''8 |
+	a''4 g''8 fis''4 e''8 |
+	d''4. ~ d''4 g''8 |
+	g''8 fis''8 e''8 d''8 c''8 b'8 |
+	c''8 a'8 c''8 a'4 d''8 |
+	fis''8 d''8 b'8 d''8 c''8 a'8 |
+	g'8 a'8 d''8 g'4. ~ |
+	g'4. ~ g'4. |
+	r4. g'8 b'8 d''8 |
+	}
+	\repeat volta 2 {
+	g'8 b'8 d''8 g'8 b'8 d''8 |
+	d''8 c''8 a'8 a'8 b'8 d''8 |
+	a'8 b'8 d''8 a'8 b'8 d''8 |
+	d''8 b'8 a'8 g'8 b'8 d''8 |
+	g'8 b'8 d''8 g'8 b'8 d''8 |
+	d''8 c''8 a'8 a'8 d''8 d''8 |
+	fis''8 d''8 b'8 d''8 c''8 a'8 |
+	g'8 a'8 d''8 g'4. ~ |
+	g'2. |
+	}
+	\repeat volta 2 {
+	r4. g'8 b'8 d''8 |
+	}
+	\endBar
+}
+{% endif %}

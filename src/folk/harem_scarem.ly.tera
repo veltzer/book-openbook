@@ -1,0 +1,127 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Harem Scarem"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "b9ab7123-f2bd-595c-a82f-770fc2a75664"
+location = "TheSession:13742"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/13742#setting24470, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	\repeat volta 2 {
+	s1*2 |
+	s1*2 |
+	s1*2 | \myEndLine
+	s1*2 |
+	s1*2 |
+	s1*2 |
+	s1*2 | \myEndLine
+	} \alternative {
+	{
+	s1*2 | \myEndLineVoltaNotLast
+	}
+	{
+	s1*2 | \myEndLineVoltaLast
+	}
+	}
+	s1*2 |
+	s1*2 |
+	s1*2 |
+	s1*2 | \myEndLine
+	s1*2 |
+	s1*2 |
+	s1*2 |
+	s1*2 | \myEndLine
+	s1*2 |
+	s1*2 |
+	s1*2 |
+	s1*2 | \myEndLine
+	s1*2 |
+	s1*2 |
+	s1*2 |
+	s1. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 2 d''4 b'4 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 2/1) a'2 a'4 b'4 a'4 fis'4 fis'8 fis'8 fis'4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) g'4 fis'4 g'4 b'4 a'2 d''4 e''4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) fis''2 fis''4 fis''4 g''4 fis''4 e''4 cis''4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) d''4 b'4 a'4 fis'4 g'2 fis'4 g'4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) a'2 a'4 b'4 a'4 fis'4 fis'8 fis'8 fis'4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) g'4 fis'4 g'4 b'4 a'2 d''4 e''4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) fis''4 a''4 g''4 e''4 d''4 b'4 a'4 fis'4 |
+	} \alternative {
+	{
+	\set Timing.measureLength = #(ly:make-moment 2/1) e'2 d'2 d'2 d''4 b'4 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 2/1) e'2 d'2 d'2 d''4 cis''4 |
+	}
+	}
+	\set Timing.measureLength = #(ly:make-moment 2/1) b'2 b'4 cis''4 b'4 a'4 fis'4 d'4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) a4 b4 d'4 e'4 fis'2 e'4 d'4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) e'4 fis'4 g'4 a'4 b'4 d''4 e''4 g''4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) fis''2 e''2 e''2 d''4 cis''4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) b'2 b'4 cis''4 b'4 a'4 fis'4 d'4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) a4 b4 d'4 e'4 fis'2 e'4 d'4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) e'4 fis'4 g'4 a'4 b'4 d''4 a'4 fis'4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) e'2 d'2 d'2 d''4 cis''4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) b'2 b'4 cis''4 b'4 a'4 fis'4 d'4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) a4 b4 d'4 e'4 fis'2 e'4 d'4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) e'4 fis'4 g'4 a'4 b'4 d''4 e''4 g''4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) fis''2 e''2 e''2 fis''4 e''4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) d''4 e''4 fis''4 a''2 fis''4 e''4 cis''4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) d''4 b'4 a'4 fis'4 g'2 fis'4 e'4 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) fis'4 g'4 a'4 b'4 a'4 fis'4 d''4 fis'4 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) e'2 d'2 d'2 |
+	\endBar
+}
+{% endif %}

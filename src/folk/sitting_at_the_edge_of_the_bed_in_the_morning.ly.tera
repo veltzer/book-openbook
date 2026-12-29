@@ -1,0 +1,122 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Sitting At The Edge Of The Bed (In The Morning)"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "8a99672e-528e-5417-9027-11bbfcc0af2c"
+location = "TheSession:26635"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/26635#setting57543, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	e2.:m |
+	s2. |
+	e2.:m |
+	d2. | \myEndLine
+	e2.:m |
+	s2. |
+	g4. d4. |
+	} \alternative {
+	{
+	e2.:m | \myEndLineVoltaNotLast
+	}
+	{
+	e2.:m | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	g2. |
+	s2. |
+	c4. e4.:m |
+	d2. | \myEndLine
+	g2. |
+	s2. |
+	g4. d4. |
+	} \alternative {
+	{
+	e2.:m | \myEndLineVoltaNotLast
+	}
+	{
+	e2.:m | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key e \minor
+
+	\repeat volta 2 {
+	e'4 fis'8 g'4 a'8 |
+	b'4 e''8 e''4 d''8 |
+	b'4 a'8 g'4 b'8 |
+	a'4 b'8 a'8 g'8 d'8 |
+	e'4 fis'8 g'4 a'8 |
+	b'4 e''8 e''4 d''8 |
+	b'8 a'8 g'8 a'8 g'8 d'8 |
+	} \alternative {
+	{
+	e'4. e'8 r8 d'8 |
+	}
+	{
+	e'4. e'8 d'8 fis'8 |
+	}
+	}
+	\repeat volta 2 {
+	g'8 a'8 b'8 g''4 e''8 |
+	d''8 e''8 d''8 b'4 d''8 |
+	c''8 e''8 c''8 b'8 d''8 b'8 |
+	a'4 b'8 a'8 g'8 a'8 |
+	b'8 c''8 d''8 g''8 fis''8 g''8 |
+	d''8 e''8 c''8 b'4 d''8 |
+	b'8 a'8 g'8 a'8 g'8 d'8 |
+	} \alternative {
+	{
+	e'4. e'8 d'8 fis'8 |
+	}
+	{
+	e'4. e'8 r8 d'8 |
+	}
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,102 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Sunday At Ann's"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "e4f7e6a3-4a41-5c39-bd5a-ee1173bb9f04"
+location = "TheSession:14075"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/14075#setting25545, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	b2.:m |
+	e2.:m |
+	a2. | \myEndLine
+	fis2.:m |
+	b2.:m |
+	d2. |
+	} \alternative {
+	{
+	g2 a4 | \myEndLine
+	d2. | \myEndLineVoltaNotLast
+	}
+	{
+	g2. |
+	d2. | \myEndLineVoltaLast
+	}
+	}
+	b2.:m |
+	d2. |
+	g2 a4 |
+	d2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key d \major
+
+	\partial 4 \tuplet 3/2 { d''8 cis''8 b'8 } |
+	\repeat volta 2 {
+	fis'2 \tuplet 3/2 { d''8. cis''16 b'8 } |
+	g'2 \tuplet 3/2 { d''8. cis''16 b'8 } |
+	a'4. b'16 cis''16 d''8 e''8 |
+	fis''4 ~ fis''8 e''16 fis''16 g''8 b''8 |
+	a''8 fis''8 ~ fis''8 e''16 fis''16 \tuplet 3/2 { g''8 fis''8 e''8 } |
+	fis''4 ~ fis''8 fis''8 fis''8 e''8 |
+	} \alternative {
+	{
+	d''8 b'8 ~ b'8 b'16. cis''32 b'8 a'8 |
+	d''4 ~ d''8 d'8 \tuplet 3/2 { d''8 cis''8 b'8 } |
+	}
+	{
+	d''8 b'8 ~ b'8 b'16. cis''32 b'8 a'8 |
+	d''4 ~ d''8 d''16 e''16 fis''8 b''8 |
+	}
+	}
+	a''8 fis''8 ~ \tuplet 3/2 { fis''8 e''8 fis''8 } \tuplet 3/2 { g''8 fis''8 e''8 } |
+	fis''4. fis''16. g''32 fis''8 e''8 |
+	d''8 b'8 ~ b'8 b'16. cis''32 b'8 a'8 |
+	d'4. d'8 \tuplet 3/2 { d''8 cis''8 b'8 } |
+	\endBar
+}
+{% endif %}

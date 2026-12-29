@@ -1,0 +1,103 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Robin's Bodhran"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "b78774af-b402-555f-874b-ca6c53141a35"
+location = "TheSession:12190"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/12190#setting12190, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 4 s4 |
+	e2.:m |
+	e2.:m |
+	a4.:m e4.:m | \myEndLine
+	d4. b4.:m |
+	e2.:m |
+	e2.:m |
+	a4.:m e4.:m | \myEndLine
+	d4. e8:m |
+	}
+	\repeat volta 2 {
+	s4 |
+	c2. |
+	c4. d4. | \myEndLine
+	g4. d4. |
+	e4.:m b4.:m |
+	c2. |
+	c4. d4. | \myEndLine
+	e4.:m d4. |
+	e2:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key e \minor
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) \partial 4 b8 d'8 |
+	e'4 b8 e'4 fis'8 |
+	g'8 fis'8 g'8 e'8 fis'8 g'8 |
+	a'8 b'8 c''8 b'8 g'8 e'8 |
+	fis'8 e'8 fis'8 d'8 b8 d'8 |
+	e'4 b8 e'4 fis'8 |
+	g'8 fis'8 g'8 e'8 fis'8 g'8 |
+	a'8 b'8 c''8 b'8 g'8 e'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d'8 e'8 fis'8 e'8 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/4) b'8 d''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) e''4. e''4. |
+	e''8 d''8 e''8 d''8 b'8 a'8 |
+	g'8 a'8 b'8 a'8 g'8 a'8 |
+	b'8 d''8 e''8 d''8 b'8 d''8 |
+	e''4. e''4. |
+	e''8 fis''8 g''8 fis''8 e''8 d''8 |
+	b'8 c''8 b'8 a'8 g'8 fis'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) g'8 e'8 e'8 e'8 |
+	}
+	\endBar
+}
+{% endif %}

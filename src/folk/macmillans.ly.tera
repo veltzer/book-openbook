@@ -1,0 +1,116 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "MacMillan's"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "43d1fa8f-71f3-5153-b90b-c2273bee59fc"
+location = "TheSession:11430"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/11430#setting11430, march).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept the written key and meter changes at source measure 11.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 11.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \minor
+
+	\partial 4 a4 |
+	\repeat volta 2 {
+	d'2 d'4 d'8. f'16 |
+	e'8. d'16 c'4 d'4 f'4 |
+	a'4 a'8. c''16 b'8. a'16 g'4 |
+	a'2. d'4 |
+	f'4 f'4 g'4 g'4 |
+	f'4 f'4 e'8. d'16 c'4 |
+	d'8. d''16 d''4 a'8. g'16 f'8. e'16 |
+	} \alternative {
+	{
+	d'2. a4 |
+	}
+	{
+	d'2. c'4 |
+	}
+	}
+	\repeat volta 2 {
+	\key c \major c''2 c''8. a'16 g'8. e'16 |
+	c''8. d''16 e''8. a''16 g''4 e''4 |
+	c''2 c''8. a'16 g'8. e'16 |
+	d'4 c'4 d'4 e'8. g'16 |
+	c''2 c''8. a'16 g'8. e'16 |
+	c''8. d''16 e''8. a''16 g''4 e''4 |
+	c''2 b'2 |
+	a'8. b'16 a'8. g'16 e'8. d'16 c'4 |
+	}
+	\endBar
+}
+{% endif %}

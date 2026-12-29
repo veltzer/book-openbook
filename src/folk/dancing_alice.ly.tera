@@ -1,0 +1,121 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Dancing Alice"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "bd45f4b5-04c3-5a48-b41e-dc91737aab3e"
+location = "TheSession:10607"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/10607#setting10607, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 4.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	e1:m |
+	g1 |
+	d1 |
+	e2:m a4:m b4 e1:m | \myEndLine
+	g1 |
+	d1 |
+	} \alternative {
+	{
+	d2 e2:m | \myEndLineVoltaNotLast
+	}
+	{
+	d2 e2:m | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	e2:m d2 |
+	e1:m |
+	g1 |
+	d2 b2 | \myEndLine
+	e2:m d2 |
+	e1:m |
+	g2 d2 |
+	} \alternative {
+	{
+	d2 e2:m | \myEndLineVoltaNotLast
+	}
+	{
+	d2 e2:m | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key e \minor
+
+	\repeat volta 2 {
+	e'4 e'8 fis'8 g'8 e'8 g'8 a'8 |
+	b'4 b'8 c''8 b'8 a'8 g'4 |
+	fis'8 d'8 a'8 d'8 b'8 d'8 a'8 d'8 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) es'8 e'8 b'8 e'8 c''8 e'8 b'8 d'8 e'4 e'8 fis'8 g'8 e'8 g'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) b'4 b'8 c''8 b'8 a'8 g'4 |
+	fis'8 d'8 a'8 d'8 b'8 d'8 a'8 d'8 |
+	} \alternative {
+	{
+	d''8 b'8 a'8 fis'8 g'8 e'8 e'8 b8 |
+	}
+	{
+	d''8 b'8 a'8 fis'8 e'8 fis'8 g'8 a'8 |
+	}
+	}
+	\repeat volta 2 {
+	b'8 g'8 e'8 b'8 a'8 fis'8 d'8 a'8 |
+	g'4 g'8 a'8 g'8 fis'8 e'4 |
+	b'4 b'8 c''8 d''4 c''8 b'8 |
+	a'8 fis'8 d'8 fis'8 e'8 fis'8 g'8 a'8 |
+	b'8 g'8 e'8 b'8 a'8 fis'8 d'8 a'8 |
+	g'4 g'8 a'8 g'8 fis'8 e'4 |
+	b'8 g'8 e'8 c''8 a'8 fis'8 d'8 a'8 |
+	} \alternative {
+	{
+	c''8 b'8 a'8 fis'8 g'8 e'8 e'8 g'8 |
+	}
+	{
+	c''8 b'8 a'8 fis'8 g'8 e'8 e'4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,109 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Reel Drouin"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "f0c341a1-39ee-512b-8a97-cf7cbebdd331"
+location = "TheSession:15504"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/15504#setting29049, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept the written key and meter changes at source measures 2, 4, 5, 6, 7, 9, 10, 12, 14.
+	- preserved irregular written bar length via Timing.measureLength at source measure 13.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 7.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1 |
+	s1. |
+	s1. |
+	s1 | \myEndLine
+	s1. |
+	s1 |
+	}
+	\repeat volta 2 {
+	s1. |
+	s1. | \myEndLine
+	s2 |
+	s1. |
+	} \alternative {
+	{
+	s1. |
+	s2 | \myEndLineVoltaNotLast
+	}
+	{
+	s1. |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\repeat volta 2 {
+	e''8 fis''8 e''8 d''8 cis''8 d''8 e''8 gis''8 |
+	\time 3/2 \set Timing.measureLength = #(ly:make-moment 3/2) fis''8 e''8 fis''8 gis''8 a''8 b''8 a''8 fis''8 e''8 d''8 cis''8 a'8 |
+	e'4 gis'8 b'4 b'8 gis'8 b'8 a'4. a'8 |
+	\time 4/4 \set Timing.measureLength = #(ly:make-moment 1/1) e''8 fis''8 e''8 d''8 cis''8 d''8 e''8 gis''8 |
+	\time 3/2 \set Timing.measureLength = #(ly:make-moment 3/2) fis''8 e''8 fis''8 gis''8 a''8 b''8 a''8 fis''8 e''8 d''8 cis''8 a'8 |
+	\time 4/4 \set Timing.measureLength = #(ly:make-moment 1/1) e'4 gis'8 b'8 a'4. a'8 |
+	}
+	\repeat volta 2 {
+	\time 3/2 \set Timing.measureLength = #(ly:make-moment 3/2) a4 cis'8 e'4 e'8 cis'8 e'8 d'8 b8 d'8 b8 |
+	a4 cis'8 e'4 e'8 cis'8 e'8 d'8 b8 gis8 b8 |
+	\time 2/4 \set Timing.measureLength = #(ly:make-moment 1/2) a4. b8 |
+	\time 3/2 \set Timing.measureLength = #(ly:make-moment 3/2) a4 cis'8 e'4 e'8 cis'8 e'8 d'8 b8 d'8 b8 |
+	} \alternative {
+	{
+	a4 cis'8 e'4 e'8 cis'8 e'8 d'8 b8 gis8 b8 |
+	\time 2/4 \set Timing.measureLength = #(ly:make-moment 1/2) a4. b8 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 3/2) a4. b8 cis'8 d'8 e'4. e'8 cis'8 e'8 |
+	\time 4/4 \set Timing.measureLength = #(ly:make-moment 1/1) d'8 b8 gis8 b8 a2 |
+	}
+	}
+	\endBar
+}
+{% endif %}

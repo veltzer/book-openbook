@@ -1,0 +1,103 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Dernawilt"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "5dc6ea64-c904-5898-b826-077f68e8a34e"
+location = "TheSession:10154"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/10154#setting10154, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 8, 9, 17.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 4 s4 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s1*5/4 | \myEndLine
+	}
+	\repeat volta 2 {
+	s4 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key d \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) \partial 4 cis''8 d''8 |
+	e''8 a'8 a'8 a'8 cis''8 d''8 |
+	e''8 a'8 a'8 a'8 g'8 fis'8 |
+	g'8 fis'8 g'8 e'4 fis'8 |
+	g'8 fis'8 g'8 e'4 d''8 |
+	e''8 a'8 a'8 a'8 cis''8 d''8 |
+	e''8 a'8 a'8 a'8 g'8 fis'8 |
+	\set Timing.measureLength = #(ly:make-moment 5/4) g'8 fis'8 g'8 cis''8 e''8 cis''8 d''4 d''4 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/4) r4 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) fis'4. g'4. |
+	a'8 b'8 cis''8 d''4 e''8 |
+	fis''8 d''8 a'8 a'8 g'8 fis'8 |
+	g'8 fis'8 g'8 e'4. |
+	fis'4. g'4. |
+	a'8 b'8 cis''8 d''4 e''8 |
+	e''8 cis''8 a'8 a'8 b'8 cis''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d''4 d''4 |
+	}
+	\endBar
+}
+{% endif %}

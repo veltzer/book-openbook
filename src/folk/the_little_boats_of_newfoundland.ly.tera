@@ -1,0 +1,97 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Little Boats Of Newfoundland"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "4ae37a30-767a-5e2b-bc17-d71daf8151a8"
+location = "TheSession:7206"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/7206#setting7206, barndance).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measure 18.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\partial 2 e'4. fis'8 |
+	e'8 cis'4 a2 fis'8 |
+	e'4 cis'8 a2 a'8 |
+	a'4. b'8 a'8 fis'4. |
+	d'1 |
+	e'4 b8 b2 cis'8 |
+	d'4 b2 r8 e'8 |
+	fis'4 fis'2 e'8 d'8 |
+	cis'4. r2 fis'8 |
+	e'8 cis'4. cis'4 e'8 fis'8 |
+	e'8 cis'4. cis'4 a'8 a'8 |
+	a'4 b'4 a'4. fis'8 |
+	d'2. cis'8 d'8 |
+	e'8 e'4. e'4. fis'8 |
+	e'8 d'4 b4. b4 |
+	b4 d'8 d'8 cis'4. b8 |
+	a1 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) r2 |
+	\endBar
+}
+{% endif %}

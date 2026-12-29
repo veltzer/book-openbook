@@ -1,0 +1,100 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Billy's Trip To Boston"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "35f6ae69-bcbd-50d9-8a4f-742fb84a4c51"
+location = "TheSession:17088"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/17088#setting32684, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	d4 a4 |
+	d4 g4 |
+	s4 d4 | \myEndLine
+	a2 |
+	d4 a4 |
+	d4 g4 |
+	s4 d4 | \myEndLine
+	a8 d4. |
+	}
+	\repeat volta 2 {
+	d4 a4 |
+	d4 g4 |
+	s4 d4 | \myEndLine
+	a2 |
+	d4 a4 |
+	d4 g4 |
+	s4 d4 | \myEndLine
+	a8 d4. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key d \major
+
+	\partial 8 a8 |
+	\repeat volta 2 {
+	d'8 fis'8 e'4 |
+	d'16 fis'16 a'8 b'4 |
+	b'16 cis''16 d''8 a'8 fis'8 |
+	e'8 d'8 e'4 |
+	d'8 fis'8 e'16 fis'16 e'8 |
+	d'16 fis'16 a'8 b'4 |
+	b'16 cis''16 d''8 a'8 fis'8 |
+	e'8 fis'8 d'4 |
+	}
+	\repeat volta 2 {
+	d''8 fis''8 e''4 |
+	d''8 fis''8 b'4 |
+	b'16 cis''16 d''8 a'8 fis'8 |
+	e'8 d'8 e'4 |
+	d''8 fis''8 e''16 fis''16 e''8 |
+	d''8 fis''8 b'4 |
+	b'16 cis''16 d''8 a'8 fis'8 |
+	e'8 d'8 d'4 |
+	}
+	\endBar
+}
+{% endif %}

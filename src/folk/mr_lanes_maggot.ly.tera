@@ -1,0 +1,98 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Mr Lane's Maggot"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "69f5dd5e-294d-5674-bbc5-d132ca669714"
+location = "TheSession:15397"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/15397#setting28789, hornpipe).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d2:m g2:m |
+	d2:m a2:m |
+	d2:m a2:m |
+	d2:m a2:m | \myEndLine
+	f2 g2:m |
+	d2:m a2:m |
+	d2:m g2:m |
+	d1:m | \myEndLine
+	}
+	\repeat volta 2 {
+	f1 |
+	f1 |
+	g1:m |
+	g1:m | \myEndLine
+	f1 |
+	f2 d2:m |
+	g2:m d4:m a4:m |
+	d1:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\repeat volta 2 {
+	a''2 g''2 |
+	f''4 g''8 f''8 e''4 a'4 |
+	d''8 e''8 f''8 g''8 e''4 a'4 |
+	d''8 e''8 f''8 g''8 e''4 a'4 |
+	a''4 bes''8 a''8 g''4 a''8 g''8 |
+	f''4 g''8 f''8 e''4 a'4 |
+	d''8 e''8 f''8 g''8 e''4 d''8 c''8 |
+	d''2. a'4 |
+	}
+	\repeat volta 2 {
+	f'4 a'4 f'4 a'4 |
+	f'4 a'4 a'4 g'8 f'8 |
+	g'4 bes'4 g'4 bes'4 |
+	g'4 bes'4 bes'4 a'8 g'8 |
+	f'8 g'8 a'8 g'8 f'8 g'8 a'8 g'8 |
+	f'8 g'8 a'8 g'8 d'4 a''4 |
+	g''4 f''8 e''8 f''4 e''8 c''8 |
+	d''2. a'4 |
+	}
+	\endBar
+}
+{% endif %}

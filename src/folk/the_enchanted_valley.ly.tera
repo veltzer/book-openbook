@@ -1,0 +1,112 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Enchanted Valley"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "17ca5975-e709-562b-a194-469ddd077252"
+location = "TheSession:21433"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/21433#setting42798, march).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	- preserved irregular written bar length via Timing.measureLength at source measures 12, 13, 17.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s2.. | \myEndLine
+	s8 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1*9/8 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	b'4. cis''8 d''8 e''8 fis''8 gis''8 |
+	a''2 b''4 fis''8 d''8 |
+	\grace { fis''8 } e''4. d''8 b'4 g'4 |
+	a'2 fis'4 gis'8 ais'8 |
+	b'4. cis''8 d''8 e''8 fis''8 gis''8 |
+	a''2 fis''4 a''4 |
+	b''4 cis'''4 d'''4 b''4 |
+	\grace { d'''8 } cis'''4 b''4 a''4 fis''4 |
+	fis''4 \grace { g''8 fis''8 } e''4 d''4 d''4 |
+	cis''4 b'4 \grace { cis''8 b'8 } a'4 fis'4 |
+	b'8 cis''8 d''8 e''8 fis''4 \grace { g''8 fis''8 } e''8. cis''16 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) b'4 b'4 b'4 r8 |
+	\set Timing.measureLength = #(ly:make-moment 1/8) b'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) d''4 e''4 fis''8 e''8 cis''8 d''8 |
+	b'4 b'4 b'4. b'8 |
+	d''4 fis''4 b''8 a''8 fis''8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 9/8) fis''4 b''4 b''4. b''8 cis'''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) d'''8 cis'''8 b''8 a''8 b''8 fis''8 fis''8. e''16 |
+	d''4 cis''8 b'8 a'8 fis'8 fis'4 |
+	b'8 cis''8 d''8 e''8 fis''4 fis''4 |
+	d'''8 b''8 a''8 fis''8 e''8 cis''8 a'4 |
+	b'4 cis''4 d''4 \grace { e''8 d''8 } cis''8 b'8 |
+	cis''4. b'8 a'4 fis'4 |
+	b'8 cis''8 d''8 e''8 fis''4 \grace { g''8 fis''8 } e''8. cis''16 |
+	b'4 b'4 b'4 r4 |
+	\endBar
+}
+{% endif %}

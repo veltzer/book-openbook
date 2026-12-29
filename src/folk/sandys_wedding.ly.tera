@@ -1,0 +1,165 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Sandy's Wedding"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "ba5c1677-aa39-5860-b883-eb480ef8ef14"
+location = "TheSession:15573"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/15573#setting29204, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measure 10.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s1*5/8 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	} \alternative {
+	{
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \major
+
+	\partial 8 c''8 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) b'4. g'8 c''8 b'8 |
+	a'2 b'8 a'8 |
+	g'8 e'8 c''4 b'4 |
+	b'4 a'4 c''4 |
+	b'8 c''8 d''4 fis'4 |
+	g'8 a'8 b'4 d'4 |
+	e'4 c''4 b'4 |
+	} \alternative {
+	{
+	a'2 c''4 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 5/8) a'4. g'4 |
+	}
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) d'8 g'8 g'4 fis'8 g'8 |
+	a'8 d'8 d'2 |
+	e'8 b'8 b'4. d''8 |
+	d''8 fis'8 fis'2 |
+	} \alternative {
+	{
+	e'4 c''8 b'8 a'8 g'8 |
+	b'8 g'8 d'2 |
+	e'4 c''8 b'8 a'8 g'8 |
+	g'8 a'8 a'8 g'8 g'8 fis'8 |
+	}
+	{
+	e''4 d''4 c''4 |
+	d''4 b'4. d''8 |
+	d''8 c''8 e'4. d''8 |
+	d''8 c''8 fis'2 |
+	}
+	}
+	fis'8 g'8 d''4. g'8 |
+	fis'8 g'8 fis''8 g''8 d''4 |
+	e''4 c''4 b'4 |
+	b'4. c''8 a'4 |
+	fis'8 g'8 d''4. g'8 |
+	fis'8 g'8 fis''8 g''8 d''4 |
+	e''4 g''4 g''8 e''8 |
+	g''8 a''8 a''8 g''8 g''8 fis''8 |
+	fis''8 g''8 d''4. g''8 |
+	fis''8 g''8 d''2 |
+	e''4 c''4 b'4 |
+	b'4. c''8 a'4 |
+	b'4 d''4 fis'4 |
+	g'4. a'8 b'4 |
+	e'4 c''4 b'4 |
+	a'2. |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,122 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Love Is A Tormenting Pain"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "9607c495-dc5e-51db-a715-54e502211205"
+location = "TheSession:24580"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/24580#setting51325, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 26.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 4 s4 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2 |
+	}
+	\repeat volta 2 {
+	s4 |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key f \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) \partial 4 c''4 |
+	d''4 c''8. d''16 f''4 |
+	\grace { e'8 } f'4 f'4 f'32 g'32 a'8. |
+	c''4 d''8. c''16 a'8. g'16 |
+	a'2 c''4 |
+	d''4 c''8. d''16 f''4 |
+	\grace { e'8 } f'4 f'4 g'4 |
+	\grace { f'8 g'8 } a'2 g'32 f'32 e'8. |
+	\set Timing.measureLength = #(ly:make-moment 1/2) f'2 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/4) c''4 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) c''4 c''4 d''8. e''16 |
+	f''2 a''4 |
+	f''2 e''4 |
+	d''2 c''4 |
+	c''4 d''8. c''16 a'8. c''16 |
+	d''4 c''8. d''16 e''8. d''16 |
+	e''4 c''4 c''4 |
+	c''2 \tuplet 3/2 { c''8 d''8 e''8 } |
+	f''4 e''4 d''4 |
+	c''4 bes'4 a'4 |
+	g'4 a'8. g'16 f'4 |
+	a'2 c''4 |
+	d''4 c''8. d''16 f''4 |
+	\grace { e'8 } f'4 f'4 g'4 |
+	\grace { f'8 g'8 } a'2 g'32 f'32 e'8. |
+	\set Timing.measureLength = #(ly:make-moment 1/2) f'2 |
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,100 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Lads Of The Village"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "938ee80c-2e3b-5f45-8e61-11b676a5cd5d"
+location = "TheSession:16830"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/16830#setting52807, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	}
+	\repeat volta 2 {
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key g \major
+
+	\repeat volta 2 {
+	g'4 g''8. d''16 |
+	e''8 c''8 b'8 a'8 |
+	a'8. c''16 b'8 g'8 |
+	fis'8 a'8 fis'8 d'8 |
+	g'4 g''8. d''16 |
+	e''8 c''8 b'8 g'8 |
+	a'8. c''16 b'8 g'8 |
+	d'16 g'16 fis'16 a'16 g'4 |
+	}
+	\repeat volta 2 {
+	g''8. fis''16 g''8 d''8 |
+	e''8 c''8 b'8 g'8 |
+	g''8. fis''16 g''8 e''8 |
+	a''8. g''16 fis''8 d''8 |
+	g''8. fis''16 g''8 d''8 |
+	e''8 c''8 b'8 g'8 |
+	a'8. c''16 b'8 g'8 |
+	d'16 g'16 fis'16 a'16 g'4 |
+	}
+	\endBar
+}
+{% endif %}

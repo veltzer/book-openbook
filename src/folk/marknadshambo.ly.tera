@@ -1,0 +1,123 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Marknadshambo"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "9f9819da-f5a5-5a03-8ebe-9c27d38eed68"
+location = "TheSession:9235"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/9235#setting9235, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept the written key and meter changes at source measure 10.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 16 s16 |
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \major
+
+	\partial 16 g'16 |
+	\repeat volta 2 {
+	g'8. c''16 e''4 d''4 |
+	d''8. e''16 c''4 c''8. g'16 |
+	g'8. a'16 f'4 e'8. f'16 |
+	a'8. g'16 e'8. c'16 g4 |
+	g'8. c''16 e''4 d''4 |
+	d''8. e''16 c''4 c''8. e'16 |
+	g'8. g'16 a'4 b'4 |
+	c''4 c''4 r4 |
+	}
+	\repeat volta 2 {
+	\key g \major d''4 cis''8. d''16 cis''8. d''16 |
+	e''8. c''16 a'4. g'8 |
+	fis'8. e''16 d''4. fis'8 |
+	g'8. a'16 b'8. c''16 d''4 |
+	d''4 cis''8. d''16 cis''8. d''16 |
+	e''8. c''16 a'4. g'8 |
+	fis'8. e''16 d''4. fis'8 |
+	g'4 g'4 r4 |
+	}
+	\repeat volta 2 {
+	d'8. d'16 g'4. fis'8 |
+	e'8. e'16 c'4. c'8 |
+	c'8. c'16 fis'4. e'8 |
+	d'8. d'16 b2 |
+	d''4 cis''8. d''16 cis''8. d''16 |
+	e''8. c''16 a'4. g'8 |
+	fis'8. e''16 d''4. fis'8 |
+	g'4 g'4 r4 |
+	}
+	\endBar
+}
+{% endif %}

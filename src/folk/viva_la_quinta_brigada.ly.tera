@@ -1,0 +1,103 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Viva La Quinta Brigada"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "f1842aa6-5e8a-517e-9955-11fb2d2ec649"
+location = "TheSession:15201"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/15201#setting56119, march).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 4 s4 |
+	a1:m |
+	c1 |
+	g1 | \myEndLine
+	a1:m |
+	a1:m |
+	c1 |
+	g1 | \myEndLine
+	a2.:m |
+	}
+	\repeat volta 2 {
+	s4 |
+	a1:m |
+	c1 | \myEndLine
+	g1 |
+	e1 |
+	a1:m |
+	c1 | \myEndLine
+	g1 |
+	a2.:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \minor
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) \partial 4 e'4 |
+	a'4 a'8 a'8 a'4 g'4 |
+	e'4 g'4 g'4. g'8 |
+	g'4 g'8 g'8 g'4 e'4 |
+	d'4 e'4 e'4 e'8 g'8 |
+	a'4 a'8 a'8 a'4 g'4 |
+	e'4 g'4 g'4 e'8 g'8 |
+	g'4 g'8 g'8 g'4 d'4 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) e'4 a'4 a'4 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/4) r4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) a'4 a'8 a'8 a'4 b'4 |
+	c''4 c''8 c''8 c''4 c''8 c''8 |
+	b'4 b'8 b'8 b'4 a'4 |
+	g'4 e'4 e'4 e'8 g'8 |
+	a'4 a'8 a'8 a'4 g'4 |
+	e'4 g'4 g'4 e'8 g'8 |
+	g'4 g'8 g'8 g'4 d'4 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) e'4 a'4 a'4 |
+	}
+	\endBar
+}
+{% endif %}

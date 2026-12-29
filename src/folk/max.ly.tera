@@ -1,0 +1,99 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Max"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "aad61697-0a41-5999-a1fc-3e3ca743c1f3"
+location = "TheSession:14208"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/14208#setting26058, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 9.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g1 |
+	c1 |
+	g2 d2 |
+	e1:m | \myEndLine
+	g1 |
+	g2 d2 |
+	e1:m |
+	c4 d4 g2 | \myEndLine
+	}
+	\repeat volta 2 {
+	g1 |
+	g2 c2 |
+	g1 |
+	c2 d2 | \myEndLine
+	e2:m e4:m a4:m |
+	e2:m d2 |
+	g1 |
+	c4 d4 g2 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	b'8 a'8 g'8 e'8 d'4. g'8 |
+	e'8 g'8 d'8 e'8 g'8 fis'8 g'8 a'8 |
+	b'8 d''8 d''8 b'8 a'4 g'8 a'8 |
+	e''8 d''8 b'8 a'8 b'8 a'8 g'8 e'8 |
+	d'8 g'8 g'8 fis'8 g'8 fis'8 g'8 a'8 |
+	b'8 d''8 d''8 b'8 a'4 g'8 a'8 |
+	e''8 d''8 b'8 a'8 g'8 a'8 b'8 g'8 |
+	e'8 g'8 g'8 fis'8 g'4. b'8 |
+	}
+	\repeat volta 2 {
+	d''8 g'8 g'8 g'8 d''8 g'8 e''8 g'8 |
+	d''8 b'8 a'8 g'8 e'4. d'8 |
+	g'8 fis'8 g'8 a'8 b'8 d''8 d''8 b'8 |
+	e''8 d''8 b'8 g'8 a'8 b'8 g'8 a'8 |
+	b'8 e'8 e'8 e'8 b'8 e'8 c''8 e'8 |
+	b'8 e'8 e'8 e'8 d'4 d'8 e'8 |
+	g'8 fis'8 g'8 a'8 b'8 a'8 g'8 e'8 |
+	d'8 g'8 g'8 fis'8 g'4. b'8 |
+	}
+	\endBar
+}
+{% endif %}

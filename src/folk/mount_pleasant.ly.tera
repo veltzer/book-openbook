@@ -1,0 +1,142 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Mount Pleasant"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "4d69d1b5-a9f2-5e20-89cc-ca320b7f0700"
+location = "TheSession:16138"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/16138#setting30432, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c2. |
+	g2. |
+	a2.:m |
+	g2. | \myEndLine
+	f2. |
+	c2. |
+	s2. |
+	g2. | \myEndLine
+	d2.:m |
+	s2. |
+	g2. |
+	g2.:7 | \myEndLine
+	c2. |
+	e2.:m |
+	d2.:m7 |
+	} \alternative {
+	{
+	g2. | \myEndLineVoltaNotLast
+	}
+	{
+	g2.:7 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	a2.:m |
+	g2. |
+	a2.:m |
+	e2.:7 | \myEndLine
+	a2.:m |
+	f2. |
+	g2. |
+	e2.:7 | \myEndLine
+	a2.:m |
+	s2. |
+	f2. |
+	a2.:m | \myEndLine
+	f2. |
+	a2.:m |
+	e2.:7 |
+	a2.:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key a \minor
+
+	\repeat volta 2 {
+	g4 g'4 f'8 e'8 |
+	d'4 e'4 f'4 |
+	e'4 d'4 c'4 |
+	g2. |
+	a4 c'4 a4 |
+	g4 c'4 d'4 |
+	e'2 f'8 g'8 |
+	d'2. |
+	a2 d'8 cis'8 |
+	d'4 f'4 a'4 |
+	b'4 g'4 fis'4 |
+	g'2 b'4 |
+	c''2 g'8 e'8 |
+	b'4 g'4 e'4 |
+	a'4 f'4 d'4 |
+	} \alternative {
+	{
+	g'2. |
+	}
+	{
+	g'4 fis'4 g'4 |
+	}
+	}
+	\repeat volta 2 {
+	a'2 b'8 c''8 |
+	d''4 c''4 d''4 |
+	e''4 d''8 c''8 b'8 a'8 |
+	b'4 e'4 b'4 |
+	c''2 a'8 gis'8 |
+	a'4 b'4 c''4 |
+	d''4 b'4 g'4 |
+	e''2. |
+	a''4 gis''4 a''4 |
+	e''4 f''4 g''4 |
+	f''4 e''8 d''8 c''8 d''8 |
+	e''4 a'2 |
+	c''4 b'4 c''4 |
+	a'4 e'4 e'4 |
+	d''4 c''4 b'4 |
+	a'2. |
+	}
+	\endBar
+}
+{% endif %}

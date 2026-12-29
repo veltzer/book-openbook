@@ -1,0 +1,127 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "John J. Kimmel's Buck Dance"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "ad5eda54-670d-5b98-9c2e-5c91e4720206"
+location = "TheSession:13534"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/13534#setting23940, hornpipe).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 19.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 4 s4 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) \partial 4 \tuplet 3/2 { a'8 b'8 cis''8 } |
+	d''8 cis''8 d''8 e''8 fis''8 d''8 a'8 fis'8 |
+	g'8 fis'8 g'8 a'8 b'4 a'8 g'8 |
+	fis'8 d'8 fis'8 a'8 d''4 e''8 fis''8 |
+	g''8 fis''8 e''8 d''8 cis''8 b'8 a'4 |
+	d''8 cis''8 d''8 e''8 fis''8 d''8 a'8 fis'8 |
+	g'8 fis'8 g'8 a'8 b'4 a'8 g'8 |
+	fis'8 d'8 fis'8 a'8 d''4 e''8 fis''8 |
+	} \alternative {
+	{
+	\set Timing.measureLength = #(ly:make-moment 3/4) g''8 e''8 cis''8 a'8 d''4 |
+	}
+	{
+	g''8 e''8 cis''8 a'8 d''2 |
+	}
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis'8 b'8 b'8 cis''8 d''8 cis''8 b'8 a'8 |
+	fis'8 b'8 b'8 cis''8 d''8 cis''8 b'4 |
+	e'8 a'8 a'8 b'8 cis''8 a'8 b'8 a'8 |
+	e'8 a'8 a'8 b'8 cis''8 b'8 a'4 |
+	fis'8 b'8 b'8 cis''8 d''8 cis''8 b'8 a'8 |
+	fis'8 b'8 b'8 cis''8 d''8 cis''8 b'4 |
+	fis''4. g''8 fis''4 e''4 |
+	} \alternative {
+	{
+	d''4 cis''4 b'2 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''4 cis''4 b'4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

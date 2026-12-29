@@ -1,0 +1,111 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Shannon's Favourite"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "1ca6ed93-0d9e-55cc-a050-6a0f50b651cf"
+location = "TheSession:13307"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/13307#setting23269, strathspey).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measure 11.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\partial 4 \tuplet 3/2 { a''8 gis''8 fis''8 } |
+	\repeat volta 2 {
+	e''16 cis''8. cis''4 e''16 cis''8. cis''4 |
+	b'8. a'16 b'8. cis''16 d''4 cis''8 d''8 |
+	e''16 cis''8. cis''4 e''16 cis''8. cis''4 |
+	} \alternative {
+	{
+	b'8. a'16 b'8. cis''16 a'4 cis''8. d''16 |
+	}
+	{
+	b'8. a'16 b'8. cis''16 a'4 e'8. gis'16 |
+	}
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) a'4 cis''8. e''16 a''4 a''4 |
+	fis''4 fis''4 e''4 e''4 |
+	fis''4 fis''4 e''4 e''4 |
+	} \alternative {
+	{
+	b'8. a'16 b'8. cis''16 d''4 b'8 a'8 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 3/4) b'8. a'16 b'8. cis''16 a'4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

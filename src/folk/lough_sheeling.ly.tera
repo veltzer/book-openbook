@@ -1,0 +1,98 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Lough Sheeling"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "a06d798e-0616-53b1-8a09-c9cc961ed4fa"
+location = "TheSession:21553"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/21553#setting43077, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2 |
+	s4 |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key e \minor
+
+	\partial 4 b'8. dis''16 |
+	e''4 e''8. fis''16 g''8 e''8 |
+	d''4 b'4 g'8 a'16 b'16 |
+	c''4 c''4 b'8 a'8 |
+	\grace { a'8 } b'4 r4 b'8 dis''8 |
+	e''4 e''8 fis''8 g''8 e''8 |
+	d''4 b'4 g'4 |
+	a'4. g'8 e'8 dis'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) e'4. r8 |
+	\set Timing.measureLength = #(ly:make-moment 1/4) b'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) g'4 g'8 a'8 b'8 g'8 |
+	\grace { b'8 } a'4 g'4 g'8 a'16 b'16 |
+	c''4 c''4 b'8 a'8 |
+	b'4 r4 b'8 dis''8 |
+	e''4. fis''8 g''8 e''8 |
+	d''4 b'4 g'4 |
+	a'4. g'8 e'8 dis'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) e'4 d'8 r8 |
+	\endBar
+}
+{% endif %}

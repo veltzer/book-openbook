@@ -1,0 +1,191 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Skea Brae"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "b15141fe-4de1-58c1-9202-82c8aaa7b267"
+location = "TheSession:13319"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/13319#setting23305, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measure 18.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	} \alternative {
+	{
+	s2 | \myEndLineVoltaNotLast
+	}
+	{
+	s2 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	} \alternative {
+	{
+	s4.. | \myEndLineVoltaNotLast
+	}
+	{
+	s2 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	} \alternative {
+	{
+	s2 | \myEndLineVoltaNotLast
+	}
+	{
+	s2 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	} \alternative {
+	{
+	s2 | \myEndLineVoltaNotLast
+	}
+	{
+	s2 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key a \major
+
+	\partial 4 e'4 |
+	\repeat volta 2 {
+	a'8. b'16 cis''8 e''8 |
+	d''16 cis''16 b'16 a'16 b'16 cis''16 e''8 |
+	fis''8 gis''16 a''16 e''16 a'16 a''16 e''16 |
+	cis''8 b'8 b'16 d''16 cis''16 b'16 |
+	a'8. b'16 cis''8 e''8 |
+	d''16 cis''16 b'16 a'16 b'16 cis''16 e''8 |
+	fis''8 gis''16 a''16 e''16 a'16 a''16 e''16 |
+	} \alternative {
+	{
+	cis''8 a'8 a'16 d''16 cis''16 b'16 |
+	}
+	{
+	cis''8 a'8 a'8 e''8 |
+	}
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/2) a''8. e''16 cis''16 d''16 fis''8 |
+	e''8 fis''32 gis''32 a''16 cis''8 b'16 a'16 |
+	cis''16 d''8 fis''16 e''16 cis''16 b'16 a'16 |
+	cis''8 b'8 b'8 e''8 |
+	a''8. e''16 cis''16 d''16 fis''8 |
+	e''8 fis''32 gis''32 a''16 cis''8 b'16 a'16 |
+	cis''16 d''8 fis''16 e''16 cis''16 b'16 a'16 |
+	} \alternative {
+	{
+	\set Timing.measureLength = #(ly:make-moment 7/16) cis''16 a'8 a'8 e''8 |
+	}
+	{
+	cis''8 a'8 a'16 d''16 cis''16 b'16 |
+	}
+	}
+	\repeat volta 2 {
+	a'16 gis'16 a'16 b'16 cis''16 b'16 cis''16 e''16 |
+	d''16 cis''16 b'16 a'16 b'16 cis''16 e''8 |
+	fis''8 gis''16 a''16 e''16 a'16 a''16 e''16 |
+	cis''8 b'8 b'16 d''16 cis''16 b'16 |
+	a'16 gis'16 a'16 b'16 cis''16 b'16 cis''16 e''16 |
+	d''16 cis''16 b'16 a'16 b'16 cis''16 e''8 |
+	fis''8 gis''16 a''16 e''16 a'16 a''16 e''16 |
+	} \alternative {
+	{
+	cis''8 a'8 a'16 d''16 cis''16 b'16 |
+	}
+	{
+	cis''8 a'8 a'8 e''8 |
+	}
+	}
+	\repeat volta 2 {
+	a''16 cis'''16 e''16 a''16 gis''16 b''16 e''16 gis''16 |
+	fis''32 gis''32 a''16 d''16 fis''16 cis''16 e''16 a''16 e''16 |
+	d''16 e''16 fis''16 gis''16 a''16 a'16 a''16 e''16 |
+	cis''8 b'8 b'8 e''8 |
+	a''16 cis'''16 e''16 a''16 gis''16 b''16 e''16 gis''16 |
+	fis''32 gis''32 a''16 d''16 fis''16 cis''16 e''16 a''16 e''16 |
+	d''16 e''16 fis''16 gis''16 a''16 a'16 a''16 e''16 |
+	} \alternative {
+	{
+	cis''8 a'8 a'8 e''8 |
+	}
+	{
+	cis''8 a'8 a'4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

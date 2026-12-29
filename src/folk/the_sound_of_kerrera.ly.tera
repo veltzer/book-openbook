@@ -1,0 +1,129 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Sound Of Kerrera"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "aab82cf3-5fe7-5673-ab53-3cf97c6ff339"
+location = "TheSession:12185"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/12185#setting12185, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 17, 18, 34.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2 |
+	s4 |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key a \major
+
+	\partial 4 a'8 b'8 |
+	cis''4 e''4 cis''4 |
+	a'2 b'8 cis''8 |
+	d''4 fis''4 d''4 |
+	b'2 a''4 |
+	gis''4. fis''8 e''4 |
+	e'4 fis'4 gis'4 |
+	a'4 cis''4 fis''4 |
+	e''2 e''8 d''8 |
+	cis''4 e''4 cis''4 |
+	a'2 b'8 cis''8 |
+	d''4 fis''4 d''4 |
+	b'4 cis''4 d''4 |
+	e''4. fis''8 e''4 |
+	d''4 cis''4 b'4 |
+	e'4 fis'4 gis'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) a'2 |
+	\set Timing.measureLength = #(ly:make-moment 1/4) e''8 d''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) cis''4 e''4 a''4 |
+	e''4 cis''4 e''4 |
+	d''4 fis''4 a''4 |
+	fis''4 d''4 fis''4 |
+	gis''4 b''4 gis''4 |
+	e''4 fis''4 f''4 |
+	e''4 fis''4 d''4 |
+	cis''2 e''8 d''8 |
+	cis''4 e''4 a''4 |
+	e''4 cis''4 e''4 |
+	d''4 fis''4 a''4 |
+	fis''4 d''4 fis''4 |
+	gis''4 b''4 gis''4 |
+	e''4 fis''4 f''4 |
+	e''4 fis''4 gis''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) a''2 |
+	\endBar
+}
+{% endif %}

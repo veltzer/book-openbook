@@ -1,0 +1,154 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Garry Shannon's"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "d29544d7-bc82-5f4c-b885-4d0f2e392975"
+location = "TheSession:7806"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/7806#setting7806, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	e2.:m |
+	a2.:m7 |
+	d2. |
+	s2. | \myEndLine
+	e2.:m |
+	a2.:m7 |
+	d4. b4.:m7 |
+	s2. | \myEndLine
+	}
+	\repeat volta 2 {
+	a2.:m7 |
+	s2. |
+	b2.:m7 |
+	s2. | \myEndLine
+	} \alternative {
+	{
+	a2.:m7 |
+	d2. |
+	c4.:maj7 b4.:m7 |
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	c2.:maj7 |
+	a2.:m7 |
+	c4. b4.:7 |
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	c2.:maj7 |
+	s2. |
+	b2.:m7 |
+	s2. | \myEndLine
+	} \alternative {
+	{
+	c2.:maj7 |
+	a2.:m7 |
+	b2.:m7 |
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	c2.:maj7 |
+	a2.:m7 |
+	c4.:7 b4.:7 |
+	s4. e4.:m | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key e \minor
+
+	\repeat volta 2 {
+	e'4. b'8 e'8 e''8 |
+	c''8 b'8 c''8 e''8 c''8 g''8 |
+	d''8 c''8 d''8 a'8 d''8 fis''8 |
+	g''8 e''8 a''8 g''8 e''8 d''8 |
+	e'4. b'8 e'8 e''8 |
+	c''8 b'8 c''8 e''8 c''8 g''8 |
+	d''8 c''8 d''8 a'8 d''8 fis''8 |
+	g''8 e''8 dis''8 e''4. |
+	}
+	\repeat volta 2 {
+	b''8 c'''8 b''8 e''8 b''8 e'''8 |
+	b''8 c'''8 b''8 e''8 fis''8 e''8 |
+	d''8 c''8 d''8 a'8 fis'8 a'8 |
+	a'8 d''8 e''8 fis''8 e''8 d''8 |
+	} \alternative {
+	{
+	e''8 b'8 b'8 e''8 b'8 b'8 |
+	d''8 a'8 a'8 d''8 a'8 a'8 |
+	g'8 fis'8 g'8 a'8 fis'8 d'8 |
+	fis'8 e'8 d'8 e'4. |
+	}
+	{
+	e''4. b''8 e''8 e'''8 |
+	c'''8 b''8 c'''8 e'''8 d'''8 c'''8 |
+	b''4. ais''8 e''8 a''8 |
+	g''8 e''8 dis''8 e''4. |
+	}
+	}
+	\repeat volta 2 {
+	b'4. g''8 b'8 g''8 |
+	b'4. g''8 b'8 g''8 |
+	a'4. fis''8 a'8 fis''8 |
+	a'4. fis''8 a'8 fis''8 |
+	} \alternative {
+	{
+	b'4. g''4. |
+	b''4. e'''4. |
+	a''8 fis''8 d''8 a'8 d''8 fis''8 |
+	e''8 g''8 fis''8 e''8 d''8 c''8 |
+	}
+	{
+	e''4. d''4. |
+	c''4. b'4. |
+	bes'4. a'4. |
+	g'8 e'8 d'8 e'4. |
+	}
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,130 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Kajsa"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "887a99f0-edfd-5d3c-aa3c-cbf50147d8c3"
+location = "TheSession:16391"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/16391#setting31043, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a2.:m |
+	c2. |
+	g2. |
+	a2.:m | \myEndLine
+	g2.:7 |
+	a2.:m |
+	g2. |
+	g2. | \myEndLine
+	d2.:m |
+	a2. |
+	d2.:m |
+	g2. | \myEndLine
+	c2. |
+	g2.:7 |
+	c2 g4:7 |
+	c2. | \myEndLine
+	}
+	\repeat volta 2 {
+	e2.:m |
+	e2.:m |
+	g2. |
+	g2. | \myEndLine
+	g2. |
+	g2. |
+	d2. |
+	d2. | \myEndLine
+	c2. |
+	d2. |
+	g2. |
+	c2. | \myEndLine
+	g2. |
+	d2. |
+	d2. |
+	g2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key a \minor
+
+	\repeat volta 2 {
+	e'2 a'8 b'8 |
+	c''4 e'4 c''4 |
+	b'4 g'4. d''8 |
+	e''2 a'4 |
+	b'4 c''4 d''4 |
+	g''4 c''4 a''4 |
+	g''4 f''4 e''4 |
+	d''2. |
+	f''4 e''4 d''4 |
+	cis''4 a'4 g'4 |
+	f'4 d''4. c''8 |
+	b'2 g'4 |
+	c''4 c'4 d'4 |
+	e'8 f'8 g'4 d'4 |
+	e'4 g'4 b'4 |
+	c''2. |
+	}
+	\repeat volta 2 {
+	e''4 b'4 b'4 |
+	e''4 d''4 e''8 fis''8 |
+	g''4 b''4 a''4 |
+	g''2 fis''8 e''8 |
+	d''4 g'4 a'4 |
+	b'4 c''4 d''4 |
+	a'2 d'4 |
+	fis'4 e'4 d'4 |
+	c'4 e'4 g'4 |
+	d'4 fis'8 g'8 a'4 |
+	b'4 g'4 b'4 |
+	c''2 d''4 |
+	b'4 g''4 e''4 |
+	d''4 c''4 b'4 |
+	a'4 d'4 fis'4 |
+	g'2. |
+	}
+	\endBar
+}
+{% endif %}

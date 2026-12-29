@@ -1,0 +1,106 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Scottisch A Catinaux"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "84cd9b2f-b513-5397-8cca-0ff8fdc82cd8"
+location = "TheSession:10902"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/10902#setting53908, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	c1 |
+	s1 |
+	g1:7 |
+	} \alternative {
+	{
+	s2 c2 | \myEndLineVoltaNotLast
+	}
+	{
+	s2 c2 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	c2 f2 |
+	g2:7 c2 |
+	s2 g2:7 |
+	} \alternative {
+	{
+	s2 c2 | \myEndLineVoltaNotLast
+	}
+	{
+	s2 c2 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\repeat volta 2 {
+	e''8 f''8 e''8 d''8 c''8 g'8 c''8 e''8 |
+	g''8 f''8 e''8 f''8 d''2 |
+	g'8 a'8 b'8 c''8 d''4 d''8 e''8 |
+	} \alternative {
+	{
+	f''8 e''8 d''8 f''8 e''4 c''4 |
+	}
+	{
+	e''8 d''8 c''8 b'8 c''2 |
+	}
+	}
+	\repeat volta 2 {
+	e''4 g''4 a'4 b'8 c''8 |
+	d''8 c''8 b'8 a'8 g'2 |
+	g'8 a'8 b'8 c''8 d''4 d''8 e''8 |
+	} \alternative {
+	{
+	f''8 e''8 d''8 f''8 e''4 c''4 |
+	}
+	{
+	e''8 d''8 c''8 b'8 c''2 |
+	}
+	}
+	\endBar
+}
+{% endif %}

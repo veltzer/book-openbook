@@ -1,0 +1,89 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Melancholy Martin"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "1950c2fe-ee32-52d3-9bee-bff73c63a342"
+location = "TheSession:18827"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/18827#setting36858, slip jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 5, 6, 10.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 8 s8 |
+	s1*9/8 |
+	s1*9/8 |
+	s1*9/8 | \myEndLine
+	s1 |
+	}
+	\repeat volta 2 {
+	s8 |
+	s1*9/8 |
+	s1*9/8 | \myEndLine
+	s1*9/8 |
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 9/8
+	\key a \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 9/8) \partial 8 e'8 |
+	a'4 a'8 b'8 cis''8 a'8 gis'8 fis'8 e'8 |
+	a'4 a'8 b'4 b'8 e''4 e'8 |
+	a'4 a'8 b'8 cis''8 a'8 gis'8 fis'8 e'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis'4 fis'8 gis'4 e'8 a'4 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) e'8 |
+	\set Timing.measureLength = #(ly:make-moment 9/8) a'8 gis'8 fis'8 e'8 d'8 cis'8 d'8 e'8 fis'8 |
+	a'4 e'8 gis'4 a'8 b'4 b'8 |
+	a'4 a'8 b'8 cis''8 a'8 gis'8 fis'8 e'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis'4 fis'8 gis'4 e'8 a'4 |
+	}
+	\endBar
+}
+{% endif %}

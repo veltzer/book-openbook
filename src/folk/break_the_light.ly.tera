@@ -1,0 +1,122 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Break The Light"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "59699d5c-a6d7-5049-9a63-ee0b7920cd0e"
+location = "TheSession:26457"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/26457#setting56960, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode B dorian notated using its equivalent major/minor key signature.
+	- preserved irregular written bar length via Timing.measureLength at source measure 17.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	b1:m |
+	s1 |
+	a1 |
+	fis1:m | \myEndLine
+	b1:m |
+	s1 |
+	a1 |
+	} \alternative {
+	{
+	s8 fis2..:m | \myEndLineVoltaNotLast
+	}
+	{
+	s8 fis4.:m b2:m | \myEndLineVoltaLast
+	}
+	}
+	g4 a4 b2:m |
+	a4 b2.:m |
+	a1 |
+	fis1:m | \myEndLine
+	g4 a4 b2:m |
+	a4 b2.:m |
+	a1 |
+	fis1:m g4 a4 b2:m | \myEndLine
+	a4 b2.:m |
+	a1 |
+	fis1:m |
+	g2 a2 | \myEndLine
+	b1:m |
+	a1 |
+	a2 d2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key fis \minor
+
+	\repeat volta 2 {
+	b4 fis'8 e'8 fis'8 e'8 d'8 e'8 |
+	fis'8 b'8 b'8 cis''8 b'8 a'8 fis'8 gis'8 |
+	a'8 b'8 a'8 fis'8 e'8 fis'8 a'8 b'8 |
+	cis''4 b'8 cis''8 b'8 a'8 fis'8 e'8 |
+	fis'8 b8 b8 gis'8 a'4 fis'8 e'8 |
+	fis'8 b'8 d''8 cis''8 b'8 a'8 fis'8 gis'8 |
+	a'8 b'8 a'8 fis'8 e'8 fis'8 a'8 b'8 |
+	} \alternative {
+	{
+	cis''8 b'8 a'8 cis''8 b'4 r4 |
+	}
+	{
+	cis''8 b'8 a'8 cis''8 b'4. cis''8 |
+	}
+	}
+	d''8 e''8 cis''8 d''8 b'4 d''8 e''8 |
+	cis''8 d''8 b'8 cis''8 b'8 a'8 fis'8 gis'8 |
+	a'8 e'8 \tuplet 3/2 { e'8 e'8 e'8 } a'8 b'8 cis''8 d''8 |
+	e''8 fis''8 e''8 cis''8 a'8 cis''8 e''8 cis''8 |
+	d''8 e''8 cis''8 d''8 b'4 d''8 e''8 |
+	cis''8 d''8 b'8 cis''8 b'8 a'8 fis'8 gis'8 |
+	a'8 b'8 a'8 fis'8 e'8 fis'8 a'8 b'8 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) cis''8 b'8 a'8 cis''8 b'8 a'8 b'8 cis''8 d''8 e''8 cis''8 d''8 b'4 d''8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) cis''8 d''8 b'8 cis''8 b'8 a'8 fis'8 gis'8 |
+	a'8 e'8 \tuplet 3/2 { e'8 e'8 e'8 } a'8 b'8 cis''8 d''8 |
+	e''8 fis''8 e''8 cis''8 a'8 cis''8 e''8 cis''8 |
+	d''4. e''8 cis''4. d''8 |
+	b'8 cis''8 d''8 cis''8 b'8 a'8 fis'8 gis'8 |
+	a'8 fis'8 e'8 cis'8 a8 b8 cis'8 e'8 |
+	fis'8 a'8 e'8 cis'8 b2 |
+	\endBar
+}
+{% endif %}

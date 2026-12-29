@@ -1,0 +1,111 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Bogman"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "bc873181-13eb-55c7-b302-261545cb88a7"
+location = "TheSession:9834"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/9834#setting9834, slide).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 5, 11.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 8 s8 |
+	s1. |
+	s1. |
+	s1. | \myEndLine
+	} \alternative {
+	{
+	s1*11/8 | \myEndLineVoltaNotLast
+	}
+	{
+	s1. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1. |
+	s1. |
+	s1. |
+	} \alternative {
+	{
+	s1. | \myEndLineVoltaNotLast
+	}
+	{
+	s1*11/8 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 12/8
+	\key a \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/2) \partial 8 b'8 |
+	cis''4 e''8 e''4 fis''8 e''4 cis''8 a'4 b'8 |
+	cis''4 fis''8 fis''8 e''8 cis''8 b'4. b'8 a'8 b'8 |
+	cis''4 e''8 e''4 fis''8 e''4 cis''8 a'4 b'8 |
+	} \alternative {
+	{
+	\set Timing.measureLength = #(ly:make-moment 11/8) cis''8 e''8 cis''8 b'8 cis''8 b'8 a'4. a'4 |
+	}
+	{
+	cis''8 e''8 cis''8 b'8 cis''8 b'8 a'4. b'8 cis''8 e''8 |
+	}
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/2) a''4 a''8 gis''4 fis''8 e''4 cis''8 a'4 b'8 |
+	cis''4 fis''8 fis''8 e''8 cis''8 b'4. b'8 cis''8 e''8 |
+	a''4 a''8 gis''4 fis''8 e''4 cis''8 a'4 b'8 |
+	} \alternative {
+	{
+	cis''8 e''8 cis''8 b'8 cis''8 b'8 a'4. b'8 cis''8 e''8 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 11/8) cis''8 e''8 cis''8 b'8 cis''8 b'8 a'4. a'4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

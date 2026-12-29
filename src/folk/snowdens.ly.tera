@@ -1,0 +1,89 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Snowden's"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "7176f37d-3c43-5f6b-bb9d-39fbd79df7e7"
+location = "TheSession:13688"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/13688#setting24318, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 8.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	f4 a4:m |
+	d4:m a4:m |
+	f4 a4:m |
+	d4:m a4:m | \myEndLine
+	f4 a4:m |
+	d4:m a4:m |
+	f4 a4:m |
+	d4:m a4:m a4:m c4 | \myEndLine
+	a4:m c4 |
+	a2:m |
+	a2:m |
+	a4:m c4 | \myEndLine
+	a4:m c4 |
+	a2:m |
+	a2:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key a \minor
+
+	f''4 e''4 |
+	d''8 cis''16 e''16 d''16 d''16 c''16 a'16 |
+	r16 a'16 f''8 e''4 |
+	\tuplet 3/2 { d''16 d''16 d''16 } cis''16 e''16 d''16 d''16 c''16 a'16 |
+	\tuplet 3/2 { a'16 a'16 a'16 } f''16 a'16 e''4 |
+	d''8 cis''16 e''16 d''16 d''16 c''16 a'16 |
+	r16 a'16 f''16 a'16 e''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) d''8 cis''16 e''16 d''16 d''16 c''16 a'16 a'16 c''16 e''16 fis''16 g''8 fis''16 g''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) a'16 c''16 e''16 fis''16 g''8 fis''16 g''16 |
+	a'16 c''16 e''16 gis''16 a''8 gis''16 a''16 |
+	a'16 c''16 e''16 gis''16 a''8 gis''16 a''16 |
+	a'16 c''16 e''16 fis''16 g''16 g''16 fis''16 g''16 |
+	a'16 c''16 e''16 fis''16 g''16 g''16 fis''16 g''16 |
+	a'16 c''16 e''16 gis''16 a''16 a''16 gis''16 a''16 |
+	a'16 c''16 e''16 gis''16 a''16 a''16 gis''16 a''16 |
+	\endBar
+}
+{% endif %}

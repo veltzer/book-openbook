@@ -1,0 +1,123 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Sweetest When Naked"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "2e4c981d-dec5-54af-8c1b-d643f2ed8274"
+location = "TheSession:17521"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/17521#setting33654, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a1 |
+	s1 |
+	e1:7 |
+	d1 | \myEndLine
+	a1 |
+	s2 e2 |
+	a1 |
+	} \alternative {
+	{
+	e2 a2 | \myEndLineVoltaNotLast
+	}
+	{
+	e2 a2 | \myEndLineVoltaLast
+	}
+	}
+	a1 |
+	s1 |
+	s1 |
+	e1:7 | \myEndLine
+	b1:m7 |
+	s1 |
+	s2 e2 |
+	a1 | \myEndLine
+	a1 |
+	s1 |
+	e1 |
+	d2 e2 | \myEndLine
+	a2 cis2:m |
+	d2 b2:m7 |
+	a2 e2 |
+	a1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key a \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) e'4 a'8 b'8 cis''4 a'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) cis''4 e''4 e''4 cis''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) b'4 b'8 cis''8 d''4 b'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) d''4 fis''4 fis''4 a''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) e'4 a'8 b'8 cis''4 a'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) cis''4 e''4 fis''4 gis''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) a''4 e''4 cis''4 a'4 |
+	} \alternative {
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/1) e'4 a'4 a'2 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/1) e'4 a'4 a'4 cis''8 d''8 |
+	}
+	}
+	\set Timing.measureLength = #(ly:make-moment 1/1) e''4 cis''4 e''4 fis''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) e''4 cis''4 e''4 fis''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) e''4 cis''4 e''4 fis''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) d''4 b'4 b'4 cis''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) d''4 b'4 d''4 e''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) d''4 b'4 d''4 e''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) d''4 b'4 b''4 b'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) cis''4 a'4 a'2 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) e'4 a'8 b'8 cis''4 a'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) cis''4 e''4 e''4 cis''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) b'4 b'8 cis''8 d''4 b'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) d''4 fis''4 fis''4 gis''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) a''4 e''4 cis''4 e''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis''4 d''4 b'4 d''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) e''4 cis''4 b'4 gis'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) e'4 a'4 a'2 |
+	\endBar
+}
+{% endif %}

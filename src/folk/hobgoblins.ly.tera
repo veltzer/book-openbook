@@ -1,0 +1,125 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Hobgoblin's"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "284eb3da-ea70-59e3-be16-dabe589998ef"
+location = "TheSession:14064"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/14064#setting25534, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 19.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	d4.:m a4.:m |
+	c4.:m d4.:m |
+	c4.:m g4.:m | \myEndLine
+	c4.:m d4. |
+	g4.:m c4.:m |
+	g4.:m7 a4. |
+	g4.:m d4. | \myEndLine
+	} \alternative {
+	{
+	g4.:m g4:m d8:m | \myEndLineVoltaNotLast
+	}
+	{
+	g4:m d8 g4.:m | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	bes2. |
+	f4. f4./a |
+	f2.:m/as |
+	g4.:m a4.:7 | \myEndLine
+	d4.:m g4.:m |
+	f4. f4.:m/as |
+	d4.:m cis4.:dim |
+	} \alternative {
+	{
+	a4. d4.:m | \myEndLineVoltaNotLast
+	}
+	{
+	a4. d4:m | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \minor
+
+	\partial 8 a8 |
+	\repeat volta 2 {
+	d'8 d'16. e'32 f'8 a'8 a'16. c''32 d''8 |
+	es''8 d''8 c''8 d''4 d''8 |
+	es''8 es''16. d''32 c''8 d''8 c''8 bes'8 |
+	c''8 c''16. bes'32 a'16 g'16 fis'4 d'8 |
+	g'8 g'16. a'32 bes'8 c''8 c''16. bes'32 c''8 |
+	\tuplet 3/2 { f''16 g''16 f''16 } es''8 d''8 cis''4 d''16 d''16 |
+	bes'8 bes'16. a'32 g'8 fis'8 fis'16. g'32 a'8 |
+	} \alternative {
+	{
+	d'32 g'16. g'8 fis'8 g'4 a8 |
+	}
+	{
+	d'32 g'16. g'8 fis'8 g'8 g'16. a'32 bes'16 c''16 |
+	}
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''8 d''16. c''32 bes'8 bes'8 c''8 d''8 |
+	f''8 f''16. es''32 d''8 c''4 f''16 g''16 |
+	as''8 as''16. g''32 f''8 f''8 g''8 as''8 |
+	g''8 g''16. f''32 e''16 d''16 cis''8 b'8 a'8 |
+	d''8 d''16. e''32 f''8 g''8 g''16. f''32 g''8 |
+	\tuplet 3/2 { c'''16 d'''16 c'''16 } bes''8 a''8 as''8 r8 as''8 |
+	a''8 a''16. g''32 f''8 e''8 f''8 g''8 |
+	} \alternative {
+	{
+	a''32 d''16. d''8 cis''8 d''4 bes'16 cis''16 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 5/8) a''16 d''16 cis''16 a'16 g'16 e'16 d'4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,98 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The New Brig Of Glasgow"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "7d176e9f-0d39-5161-a640-f5b30b2de606"
+location = "TheSession:11092"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/11092#setting11092, strathspey).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode G dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s2.. |
+	s8 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s2.. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \minor
+
+	\partial 8 d'8 |
+	g'8. a'16 bes'8. c''16 a'16 f'8. f'4 |
+	g'8. a'16 bes'8. c''16 d''16 g''8. g''4 |
+	f''8. d''16 c''8. bes'16 a'16 bes'16 c''16 bes'16 a'8. fis'16 |
+	g'8. a'16 bes'8. c''16 d''16 d'8. d'8 fis'8 |
+	g'8. a'16 bes'8. c''16 a'16 f'8. f'4 |
+	g'8. a'16 bes'8. c''16 d''16 g''8. g''4 |
+	f''8. d''16 c''8. bes'16 a'16 bes'16 c''16 bes'16 a'8. fis'16 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) g'8. a'16 bes'8. c''16 d''16 d'8. d'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/8) g'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) g'16 g''8. g''8. a''16 f''8. g''16 f''8. c''16 |
+	d''16 g''8. g''8. d''16 g''16 a''16 bes''16 a''16 g''8. d''16 |
+	d''16 g''8. g''8. a''16 f''8. g''16 f''8. c''16 |
+	d''8. g''16 bes''16 a''16 g''16 fis''16 g''4 g''8. g'16 |
+	g'16 g''8. g''8. a''16 f''8. g''16 f''8. c''16 |
+	d''16 g''8. g''8. d''16 g''16 a''16 bes''16 a''16 g''8. d''16 |
+	f''16 a''8. d''16 f''8. c''16 f''8. a''16 f''8. |
+	\set Timing.measureLength = #(ly:make-moment 7/8) g'8. a'16 bes'8. c''16 d''16 d'8. g'8 |
+	\endBar
+}
+{% endif %}

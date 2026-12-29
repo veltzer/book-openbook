@@ -1,0 +1,95 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Dunedin Valley"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "285a737d-7847-5dd4-9e1d-3ff9f1b2dd57"
+location = "TheSession:12637"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/12637#setting21258, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	c1 |
+	bes1 |
+	c1 | \myEndLine
+	bes2 c2 |
+	c1 |
+	bes1 |
+	c2 g2:m | \myEndLine
+	bes2 c4. |
+	s8 |
+	c1 |
+	bes1 | \myEndLine
+	c1 |
+	bes2 c2 |
+	c1 |
+	bes1 | \myEndLine
+	c2 g2:m |
+	bes2 c4. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key c \major
+
+	\partial 8 g8 |
+	c'16 c'16 c'8 c'8 d'8 e'8 f'8 g'8 a'8 |
+	bes'8 g'8 f'8 es'8 d'8 bes8 f'8 d'8 |
+	c'16 c'16 c'8 c'8 d'8 e'8 f'8 g'8 a'8 |
+	bes'8 g'8 f'8 d'8 c'16 c'16 c'8 c'8 g8 |
+	c'16 c'16 c'8 c'8 d'8 e'8 f'8 g'8 a'8 |
+	bes'8 g'8 f'8 es'8 d'8 bes8 f'8 d'8 |
+	c'8 d'8 e'8 c'8 d'8 bes8 g8 a8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) bes8 f'8 e'8 d'8 c'16 c'16 c'8 c'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/8) g'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) c''16 c''16 c''8 c''8 d''8 e''8 c''8 g'8 c''8 |
+	bes'8 f''8 d''8 f''8 bes''8 f''8 d''8 bes'8 |
+	c''16 c''16 c''8 c''8 d''8 e''8 c''8 g'8 c''8 |
+	bes'8 f''8 e''8 d''8 c''16 c''16 c''8 c''8 g'8 |
+	c''16 c''16 c''8 c''8 d''8 e''8 c''8 g'8 c''8 |
+	bes'8 g'8 f'8 es'8 d'8 bes8 f'8 d'8 |
+	c'8 d'8 e'8 c'8 d'8 bes8 g8 a8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) bes8 f'8 e'8 d'8 c'16 c'16 c'8 c'8 |
+	\endBar
+}
+{% endif %}

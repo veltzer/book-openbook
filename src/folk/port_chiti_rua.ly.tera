@@ -1,0 +1,132 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Port Chití Rua"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "da038c3d-6d50-57bb-8371-01a8c0af79e6"
+location = "TheSession:13978"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/13978#setting25274, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measure 26.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 10.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	}
+	s4. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key e \major
+
+	\repeat volta 2 {
+	b''8 fis''8 dis''8 b'4 cis''8 |
+	dis''8 b'8 cis''8 b'8 cis''8 b'8 |
+	b''8 fis''8 dis''8 b'8 cis''8 dis''8 |
+	cis''8 dis''8 e''8 fis''16 gis''16 ais''8 fis''8 |
+	b''8 fis''8 dis''8 b'4 cis''8 |
+	dis''8 b'8 cis''8 b'8 cis''8 b'8 |
+	b''8 ais''8 gis''8 ais''8 gis''8 fis''8 |
+	} \alternative {
+	{
+	gis''4. gis''4 ais''8 |
+	}
+	{
+	gis''4. gis''4 fis''8 |
+	}
+	}
+	\repeat volta 2 {
+	dis''8 b''8 b''8 dis''8 b''8 b''8 |
+	cis''8 ais''8 ais''8 cis''8 ais''8 ais''8 |
+	b'8 gis''8 gis''8 b'8 gis''8 gis''8 |
+	fis''8 gis''8 ais''8 ais''8 gis''8 fis''8 |
+	dis''8 b''8 b''8 dis''8 b''8 b''8 |
+	cis''8 ais''8 ais''8 cis''8 ais''8 ais''8 |
+	gis''8 ais''8 b''8 ais''8 gis''8 fis''8 |
+	gis''4. gis''4 fis''8 |
+	dis''8 b''8 b''8 dis''8 b''8 b''8 |
+	cis''8 ais''8 ais''8 cis''8 ais''8 ais''8 |
+	b'8 gis''8 gis''8 b'8 gis''8 gis''8 |
+	fis''8 gis''8 ais''8 ais''8 gis''8 fis''8 |
+	b''8 fis''8 dis''8 b'4 cis''8 |
+	dis''8 b'8 cis''8 b'8 cis''8 b'8 |
+	b''8 ais''8 gis''8 ais''8 gis''8 fis''8 |
+	gis''4. gis''4 ais''8 |
+	}
+	\set Timing.measureLength = #(ly:make-moment 3/8) b''4. |
+	\endBar
+}
+{% endif %}

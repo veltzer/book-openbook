@@ -1,0 +1,127 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "St Patrick's Breastplate"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "0723815f-efff-5eba-87bf-d33a6006e285"
+location = "TheSession:16511"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/16511#setting31334, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 17, 18, 34.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	d2.:m |
+	f2. |
+	bes2. | \myEndLine
+	c2. |
+	c2. |
+	a2.:m |
+	d2.:m | \myEndLine
+	c2. |
+	bes2 d4:m |
+	a2:m d4:m |
+	bes2. | \myEndLine
+	bes4 c2 |
+	f2. |
+	d2:m c4 |
+	d2.:m | \myEndLine
+	s2 |
+	s4 |
+	f2. |
+	d2.:m | \myEndLine
+	g2.:m |
+	s2. |
+	d2.:m |
+	a2.:m | \myEndLine
+	bes2. |
+	a2.:m |
+	d2.:m |
+	a2:m d4:m | \myEndLine
+	s2. |
+	g2.:m |
+	d2.:m |
+	bes2 c4 | \myEndLine
+	bes2. |
+	d2:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key d \minor
+
+	\partial 4 a'4 |
+	d''2 d''4 |
+	c''4 a'4 c''4 |
+	f''4 a''4 g''8 f''8 |
+	f''4 e''4 e''4 |
+	g''4 e''4 c''4 |
+	c''4 e''4 g''4 |
+	f''2 f''4 |
+	e''2 a'4 |
+	d''4. e''8 f''8 d''8 |
+	c''4 a'4 f'4 |
+	f''2 c''4 |
+	d''4 e''4 f''8 g''8 |
+	a''2 g''8 a''8 |
+	f''4 d''4 e''4 |
+	d''2 d''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d''2 |
+	\set Timing.measureLength = #(ly:make-moment 1/4) c''4 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) f''2 f''4 |
+	f''2 g''8 a''8 |
+	g''2 fis''4 |
+	g''2 a''4 |
+	d''2 d''4 |
+	c''4 e''4 g''4 |
+	f''2 f''4 |
+	e''2 a'4 |
+	d''2 \tuplet 3/2 { e''8 f''8 d''8 } |
+	c''4 a'4 f'4 |
+	f''2 c''4 |
+	d''4 e''4 f''8 g''8 |
+	a''2 g''8 a''8 |
+	f''4 d''4 e''4 |
+	d''2 d''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d''2 |
+	\endBar
+}
+{% endif %}

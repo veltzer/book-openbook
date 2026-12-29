@@ -1,0 +1,126 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Gone, I'm"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "2536fd31-70e9-52b8-ab82-a629778d25ba"
+location = "TheSession:14094"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/14094#setting25564, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+	d1:m |
+	a1 |
+	d2:m g2:m | \myEndLine
+	d1:m |
+	f1 |
+	a1 |
+	d1:m | \myEndLine
+	} \alternative {
+	{
+	a2 d2:m | \myEndLineVoltaNotLast
+	}
+	{
+	a2 d2:m | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	f1 |
+	g1:m |
+	f1 |
+	c1 | \myEndLine
+	f2/a g2:m |
+	d1:m |
+	} \alternative {
+	{
+	f2 a2 |
+	d1:m | \myEndLineVoltaNotLast
+	}
+	{
+	f2 a2 |
+	d1:m | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \minor
+
+	\partial 4. a'8 d''8 e''8 |
+	\repeat volta 2 {
+	f''8 e''8 f''8 f''8 ~ f''8 g''8 a''8 g''8 |
+	e''8 d''8 cis''8 g'8 a'8 g''8 f''8 e''8 |
+	d''8 e''8 f''8 d''8 g''8 a''8 bes''8 g''8 |
+	a''8. bes''16 a''8 g''8 f''8 e''8 d''8 e''8 |
+	f''8 e''8 f''8 f''8 ~ f''8 g''8 a''8 g''8 |
+	e''8 d''8 cis''8 bes'8 a'8 cis''8 e''8 g''8 |
+	f''8 a''8 e''8 g''8 f''8 d''8 e''8 c''8 |
+	} \alternative {
+	{
+	a'8 d''8 ~ d''8 cis''8 d''8 a'8 d''8 e''8 |
+	}
+	{
+	a'8 d''8 ~ d''8 cis''8 d''4 c''8 bes'8 |
+	}
+	}
+	\repeat volta 2 {
+	a'8 bes'8 c''4 c''4 \tuplet 3/2 { a'8 bes'8 c''8 } |
+	d''8 c''8 bes'8 a'8 g'4 a'8 g'8 |
+	f'8 g'8 a'8 f'8 a'4 bes'4 |
+	g'2. c''8 bes'8 |
+	a'8 bes'8 c''8 cis''8 d''8 e''8 f''8 g''8 |
+	a''8 g''8 f''8 e''8 f''4 ~ f''8 c''8 |
+	} \alternative {
+	{
+	d''8 e''8 f''4 g''4 e''4 |
+	d''2. f'8 g'8 |
+	}
+	{
+	c''8 bes'8 a'8 c''8 cis''8 d''8 e''8 cis''8 |
+	d''2 ~ d''8 cis''8 d''8 e''8 |
+	}
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,108 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Gracious Fair Lady"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "097ab993-cade-5a85-9a28-3e545bde308d"
+location = "TheSession:15599"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/15599#setting29260, barndance).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 11.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 4 s4 |
+	s2 |
+	s2. |
+	s2 | \myEndLine
+	s2. |
+	s4 |
+	s2 |
+	s2. | \myEndLine
+	s2 |
+	s4. |
+	}
+	\repeat volta 2 {
+	s2. |
+	s1*5/8 | \myEndLine
+	s2 |
+	s2 |
+	s4 |
+	s2 | \myEndLine
+	s2. |
+	s2 |
+	s4. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) \partial 4 g'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) b'8 b'8 c''8 b'16 a'16 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) b'16 d''16 e''16 fis''16 g''4 fis''8 g''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d''16 c''16 a'16 g'16 g'16 a'16 b'16 c''16 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''4. d''8 g'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/4) g'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) b'8 b'8 c''8 b'16 a'16 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) b'16 d''16 e''16 fis''16 g''4 fis''8 g''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) e''16 fis''16 d''16 e''16 b'16 d''16 a'16 b'16 |
+	\set Timing.measureLength = #(ly:make-moment 3/8) g'4 g'8 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) g''8 fis''16 g''16 a''4 d''4 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) \tuplet 3/2 { e''16 fis''16 g''16 } fis''8 a''8 g''16 fis''16 e''16 d''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) b'8 a'16 g'16 g'16 a'16 b'16 c''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d''4. d''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/4) g'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) b'8 b'8 c''8 b'16 a'16 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) b'16 d''16 e''16 fis''16 g''4 fis''8 g''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) e''16 fis''16 d''16 e''16 b'16 d''16 a'16 b'16 |
+	\set Timing.measureLength = #(ly:make-moment 3/8) g'4 g'8 |
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,93 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Girl Who Was Poorly Clad"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "574e3582-0b1a-52b7-8b48-9f638757279c"
+location = "TheSession:18316"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/18316#setting35795, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 8, 13, 16.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s1*5/8 | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s1. |
+	s2. |
+	s2. |
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key d \major
+
+	\partial 4 c''8 d''8 |
+	e''4 e''4 f''8 e''8 |
+	d''4 d''4 e''8 d''8 |
+	c''4 c''4 d''8 c''8 |
+	a'4 a'4 c''8 d''8 |
+	e''4 e''4 f''8 e''8 |
+	d''4 d''4 e''8 d''8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) c''8 a'4. b'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) c''2 e''8 g''8 |
+	a''4 a''4 a''8 g''8 |
+	e''4 e''4 e''8 d''8 |
+	c''4. d''8 c''8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) a'4 g'4 c''8 d''8 e''4 e''4 f''8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''4 d''4 e''8 d''8 |
+	c''4 a'4. b'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) c''2 |
+	\endBar
+}
+{% endif %}

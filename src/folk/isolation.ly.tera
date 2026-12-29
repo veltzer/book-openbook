@@ -1,0 +1,152 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Isolation"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "da03c404-5cde-5c6d-8827-87b47bf76479"
+location = "TheSession:19157"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/19157#setting37670, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode F dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	} \alternative {
+	{
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \minor
+
+	\repeat volta 2 {
+	g'4 \grace { es'8 } d'8 es'8 d'8 es'8 |
+	g'4 \grace { es'8 } d'8 es'8 d'8 es'8 |
+	bes'2 as'4 |
+	g'2. |
+	} \alternative {
+	{
+	c''2. |
+	bes'2 as'4 |
+	g'2. ~ |
+	g'2. |
+	}
+	{
+	c''2. |
+	d''2 es''4 |
+	c''2. ~ |
+	c''2. |
+	}
+	}
+	\repeat volta 2 {
+	g''8 es''8 d''8 c''8 d''8 es''8 |
+	g''8 es''8 d''8 c''8 d''8 es''8 |
+	f''8 d''8 c''8 bes'8 c''8 d''8 |
+	f''8 d''8 c''8 bes'8 c''8 d''8 |
+	es''8 d''8 c''8 bes'8 c''8 d''8 |
+	es''8 d''8 c''8 bes'8 c''8 d''8 |
+	d''8 c''8 bes'8 c''8 d''8 f''8 |
+	d''8 c''8 bes'8 c''8 d''8 f''8 |
+	}
+	\repeat volta 2 {
+	g''8. es''16 g''8 es''8 g''8 es''8 |
+	g''8. es''16 g''8 es''8 g''8 es''8 |
+	bes''8. g''16 bes''8 g''8 bes''8 g''8 |
+	bes''8. g''16 bes''8 g''8 bes''8 g''8 |
+	as''8. es''16 as''8 es''8 as''8 es''8 |
+	as''8. es''16 as''8 es''8 as''8 es''8 |
+	f''8. d''16 f''8 d''8 f''8 d''8 |
+	} \alternative {
+	{
+	f''8. d''16 es''8 f''8 g''8 as''8 |
+	}
+	{
+	f''8. d''16 f''8 d''8 f''8 d''8 |
+	}
+	}
+	\endBar
+}
+{% endif %}

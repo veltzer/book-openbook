@@ -1,0 +1,130 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Isle Of Aigas"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "bca41f99-d373-519b-990a-216e866049d7"
+location = "TheSession:16701"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/16701#setting31785, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode F dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 17, 18.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2 |
+	s4 |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key c \minor
+
+	\partial 4 c''8 d''8 |
+	es''4 c''4 g'4 |
+	g'2 g'8 f'8 |
+	es'4 g'4. d'8 |
+	c'2 c'8 bes8 |
+	c'4 f'4. es'8 |
+	f'2 g'8. as'16 |
+	g'2. |
+	c''2 c''8 d''8 |
+	es''4 c''4 g'4 |
+	g'2 es'8 f'8 |
+	g'4 c''4. es''8 |
+	d''2 es''8. d''16 |
+	c''4 g'4 es'4 |
+	f'2 es'8 f'16 es'16 |
+	d'2. |
+	\set Timing.measureLength = #(ly:make-moment 1/2) c'2 |
+	\set Timing.measureLength = #(ly:make-moment 1/4) g'8. g'16 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) c''4 d''4. es''8 |
+	d''2 c''4 |
+	g''4 f''4 d''4 |
+	c''2 g'8. g'16 |
+	c''4 d''4. es''8 |
+	d''2 c''4 |
+	g'2. |
+	c''4. g8 c'8 d'8 |
+	es'4 f'4 g'4 |
+	g'2 g'4 |
+	c''4 d''4. es''8 |
+	d''2 es''8. d''16 |
+	c''4 g'4. es'8 |
+	f'2 es'4 |
+	d'2. |
+	c'2. |
+	\endBar
+}
+{% endif %}

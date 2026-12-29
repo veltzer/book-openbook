@@ -1,0 +1,96 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Cranbury"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "53a192e7-9592-55e4-84d5-1f9b04d5c370"
+location = "TheSession:9453"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/9453#setting9453, hornpipe).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	- preserved irregular written bar length via Timing.measureLength at source measure 17.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\partial 4 \tuplet 3/2 { e'8 fis'8 gis'8 } |
+	a'8. gis'16 a'8. cis''16 e''8. cis''16 a'8. cis''16 |
+	b'8. a'16 gis'8. fis'16 e'4 \tuplet 3/2 { e'8 fis'8 gis'8 } |
+	a'8. gis'16 a'8. cis''16 e''8. cis''16 a'8. cis''16 |
+	b'8. a'16 gis'8. a'16 b'4 \tuplet 3/2 { e'8 fis'8 gis'8 } |
+	a'8. gis'16 a'8. b'16 cis''8. cis''16 b'8. a'16 |
+	d''8. cis''16 d''8. e''16 fis''8. a''16 gis''8. fis''16 |
+	e''8. cis''16 a'8. cis''16 d''8. b'16 gis'8. b'16 |
+	a'8. gis'16 a'8. b'16 a'4 \tuplet 3/2 { a'8 b'8 cis''8 } |
+	d''8. cis''16 d''8. cis''16 b'4 \tuplet 3/2 { b'8 cis''8 d''8 } |
+	e''8. d''16 e''8. d''16 cis''4 \tuplet 3/2 { cis''8 d''8 e''8 } |
+	fis''8. gis''16 a''8. gis''16 fis''8. e''16 cis''8. a'16 |
+	\grace { cis''8 } b'8. a'16 gis'8. a'16 b'4 \tuplet 3/2 { e'8 fis'8 gis'8 } |
+	a'8. gis'16 a'8. b'16 cis''8. cis''16 b'8. a'16 |
+	d''8. cis''16 d''8. e''16 fis''4 fis''8. gis''16 |
+	a''8. b''16 a''8. e''16 fis''8. e''16 cis''8. a'16 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) \grace { cis''8 } b'8. a'16 a'8. b'16 a'4 |
+	\endBar
+}
+{% endif %}

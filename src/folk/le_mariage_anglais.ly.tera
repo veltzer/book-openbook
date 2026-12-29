@@ -1,0 +1,98 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Le Mariage Anglais"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "f8f85226-7dea-5644-a993-e3405408c964"
+location = "TheSession:16789"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/16789#setting31988, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key d \minor
+
+	d'4 f'8 e'8 |
+	d'4 c'4 |
+	f'4 g'4 |
+	a'2 |
+	a'8. g'16 a'8 bes'8 |
+	a'4. d'8 |
+	e'4 g'4 |
+	e'2 |
+	a'8. g'16 a'8 bes'8 |
+	a'4 d'4 |
+	e'4 g'4 |
+	f'4 e'4 |
+	f'4 a'4 |
+	e'2 |
+	a'8. g'16 a'8 bes'8 |
+	a'4 d'4 |
+	e'4 g'4 |
+	f'8 d'8 f'8 e'8 |
+	d'2 |
+	\endBar
+}
+{% endif %}

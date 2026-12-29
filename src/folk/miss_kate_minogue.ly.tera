@@ -1,0 +1,94 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Miss Kate Minogue"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "5b09b41f-21bb-579d-b28f-a53f1d0908e6"
+location = "TheSession:6337"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/6337#setting6337, slip jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	b1*9/8:m |
+	s2. a4. |
+	b1*9/8:m |
+	g4. d4. a4. | \myEndLine
+	}
+	\repeat volta 2 {
+	d2. a4. |
+	d2. g4. |
+	d2. g4. |
+	a1*9/8 | \myEndLine
+	}
+	\repeat volta 2 {
+	b1*9/8:m |
+	g4. e4.:m/g a4. |
+	b1*9/8:m |
+	a4. b4.:m a4./cis |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 9/8
+	\key b \minor
+
+	\repeat volta 2 {
+	b'4 fis''8 fis''8 g''8 e''8 fis''4 e''8 |
+	b'4 fis''8 fis''8 e''8 d''8 cis''4. |
+	b'4 fis''8 fis''8 g''8 e''8 fis''4 e''8 |
+	d''8 b'8 d''8 d''8 e''8 fis''8 e''4 d''8 |
+	}
+	\repeat volta 2 {
+	a''4 d''8 d''8 cis''8 d''8 e''8 fis''8 g''8 |
+	a''4 d''8 d''8 cis''8 d''8 b'4 a'8 |
+	a''4 d''8 d''8 cis''8 d''8 b'8 cis''8 d''8 |
+	cis''8 d''8 e''8 e''8 d''8 cis''8 b'4 a'8 |
+	}
+	\repeat volta 2 {
+	d''8 cis''8 b'8 b'8 cis''8 a'8 b'4 a'8 |
+	d''8 cis''8 b'8 b'8 cis''8 d''8 e''4. |
+	d''8 cis''8 b'8 b'8 cis''8 a'8 b'8 cis''8 d''8 |
+	e''8 a''8 e''8 d''8 cis''8 b'8 a'8 b'8 cis''8 |
+	}
+	\endBar
+}
+{% endif %}

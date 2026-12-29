@@ -1,0 +1,98 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Coinnle An Linbh Íosa"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "f006aa58-bbca-583d-93de-4872be63089c"
+location = "TheSession:15585"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/15585#setting29229, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	- preserved irregular written bar length via Timing.measureLength at source measures 2, 3, 4, 7, 11, 13, 14, 15, 16.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 8.. s8.. |
+	s1*23/32 |
+	s1*11/16 |
+	s1*11/16 | \myEndLine
+	s2. |
+	s2. |
+	s1*11/16 |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s1*11/16 |
+	s2. | \myEndLine
+	s1*47/32 |
+	s1*11/16 |
+	s1*11/16 |
+	s2 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key d \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) \partial 8.. fis'8. a'32 |
+	\set Timing.measureLength = #(ly:make-moment 23/32) d''4 cis''4 b'8. fis'32 |
+	\set Timing.measureLength = #(ly:make-moment 11/16) a'4 d'4. fis'16 |
+	\set Timing.measureLength = #(ly:make-moment 11/16) e'4 d'4. d'16 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d'2. |
+	\grace { e'8 fis'8 } e'4 a'4 a'4 |
+	\set Timing.measureLength = #(ly:make-moment 11/16) cis''4 a'4. cis''16 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''4 d''4 \tuplet 3/2 { e''8 d''8 cis''8 } |
+	d''2. |
+	\grace { d'8 } e'4 a'4 a'4 |
+	\set Timing.measureLength = #(ly:make-moment 11/16) cis''4 a'4. cis''16 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''4 d''4 e''16 fis''8. |
+	\set Timing.measureLength = #(ly:make-moment 47/32) g''2 e''16 cis''8. d''4 cis''4 b'8. fis'32 |
+	\set Timing.measureLength = #(ly:make-moment 11/16) a'4 d'4. fis'16 |
+	\set Timing.measureLength = #(ly:make-moment 11/16) e'4 d'4. d'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d'2 |
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,93 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Gathering"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "e7dae2bb-1003-5347-9f1e-b5798a7fa41e"
+location = "TheSession:12730"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/12730#setting21528, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode A dorian notated using its equivalent major/minor key signature.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a2.:m |
+	s2. |
+	a2.:m/g |
+	a2.:m/d | \myEndLine
+	a2.:m |
+	s2. |
+	} \alternative {
+	{
+	a2.:m/g |
+	a2.:m/d | \myEndLineVoltaNotLast
+	}
+	{
+	a2.:m/g |
+	a2.:m | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key e \minor
+
+	\repeat volta 2 {
+	a8 e'8 a'8 c''8 b'16 c''16 b'8 |
+	a'8 g'8 e'8 d'8 e'8 fis'8 |
+	g'8 b8 fis'8 a8 e'8 a8 |
+	e'16 fis'16 e'8 d'8 c'8 d'8 e'8 |
+	a8 e'8 a'8 c''8 b'16 c''16 b'8 |
+	a'8 g'8 e'8 g'8 a'8 b'8 |
+	} \alternative {
+	{
+	d''8 e'8 d''8 c''8 b'8 a'8 |
+	b'16 c''16 b'8 g'8 a'4 r8 |
+	}
+	{
+	d''8 e'8 e''8 d''8 c''8 b'8 |
+	c''16 d''16 c''8 b'8 a'4 r8 |
+	}
+	}
+	\endBar
+}
+{% endif %}

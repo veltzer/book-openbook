@@ -1,0 +1,116 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Master Francis Sitwell"
+style = "Folk"
+composer = "Nathaniel Gow"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "d9b544b2-ea0e-5e95-b197-183225741575"
+location = "TheSession:18146"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/18146#setting35320, strathspey).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode C dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measure 13.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 4 s4 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1 |
+	} \alternative {
+	{
+	s1 |
+	s1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 |
+	s1 |
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \minor
+
+	\repeat volta 2 {
+	\partial 4 d'8 es'8 |
+	f'8. bes'16 d'8. bes'16 g'4 es'8. g'16 |
+	f'8. f''16 es''16 d''16 c''16 bes'16 a'16 c''8. c''8 d''16 es''16 |
+	d''8. bes'16 f'8. d'16 es'4 es'8. g'16 |
+	} \alternative {
+	{
+	f'8. bes'16 a'8 bes'16 c''16 bes'4 d'8. es'16 |
+	}
+	{
+	f'8. bes'16 a'8 bes'16 c''16 bes'4 d''8. es''16 |
+	}
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) f''8. d''16 g''8. d''16 f''4 d''8. g''16 |
+	} \alternative {
+	{
+	f''8. d''16 es''16 d''16 c''16 bes'16 a'16 c''8. c''8 d''16 es''16 |
+	f''8. d''16 g''8. d''16 f''8. d''16 bes''8. d''16 |
+	es''16 d''16 c''16 bes'16 f'8. c''16 bes'4 bes'8 d''16 es''16 |
+	}
+	{
+	g''8 d''8 d''8. bes'16 a'16 c''8. c''8 d''16 es''16 |
+	f''8 d''8 bes'8 f'8 g'4 es'8. g'16 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) f'8. bes'16 a'8 bes'16 c''16 bes'4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

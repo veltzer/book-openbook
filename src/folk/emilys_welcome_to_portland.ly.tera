@@ -1,0 +1,105 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Emily's Welcome To Portland"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "f2d846c8-a087-5dbd-8fdd-19d9b3496f3f"
+location = "TheSession:15479"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/15479#setting37001, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1*5/8 |
+	}
+	s4. |
+	\repeat volta 2 {
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1*5/8 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key f \major
+
+	\partial 4. bes'8 g'8 e'8 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) f'4 f'8 c'8 a'8 c'8 f'8 g'8 |
+	a'8 f'8 c'8 a'8 bes'4 g'8 a'8 |
+	bes'8 g'8 e'8 c'8 c''4 bes'8 d''8 |
+	c''8 bes'8 a'8 g'8 f'8 e'8 g'8 e'8 |
+	f'4 f'8 c'8 a'8 c'8 f'8 g'8 |
+	a'8 f'8 c'8 a'8 bes'4 g'8 a'8 |
+	bes'8 g'8 c''4 d''8 bes'8 g'8 f'8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) e'8 c'8 g'8 e'8 f'8 |
+	}
+	\set Timing.measureLength = #(ly:make-moment 3/8) c''8 d''8 e''8 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) f''8 c''8 c''8 f''8 g''8 c''8 c''8 g''8 |
+	f''8 c''8 f''8 g''8 a''8 f''8 c''8 a'8 |
+	f''8 bes'8 bes'8 f''8 g''8 bes'8 f''8 g''8 |
+	a''8 c''8 f''8 a''8 g''4 a''8 g''8 |
+	f''8 a'8 a'8 f''8 g''8 a'8 a'8 g''8 |
+	f''8 a'8 f''8 g''8 a''8 f''8 c''8 a'8 |
+	g'4 b'8 d''8 g''8 f''8 e''8 d''8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) c''4 bes'8 c''8 a'8 |
+	}
+	\endBar
+}
+{% endif %}

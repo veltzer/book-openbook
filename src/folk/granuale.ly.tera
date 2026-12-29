@@ -1,0 +1,159 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Granuale"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "b9fcf1a1-5261-5dfd-91ad-1729146a4d70"
+location = "TheSession:13110"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/13110#setting22563, barndance).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 10, 16.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 |
+	s1*9/8 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 |
+	s1*9/8 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 d''8 c''8 |
+	\repeat volta 2 {
+	\tuplet 3/2 { b'8 c''8 d''8 } b'8 g'8 c''8 e''8 c''8 a'8 |
+	\tuplet 3/2 { b'8 c''8 b'8 } g'8 b'8 a'8 g'8 fis'8 e'8 |
+	d'8 e'8 fis'8 g'8 a'8 b'8 c''8 a'8 |
+	} \alternative {
+	{
+	b'8 a'8 g'8 b'8 a'4. d'8 |
+	}
+	{
+	b'8 g'8 a'8 fis'8 g'4 \tuplet 3/2 { d''8 e''8 fis''8 } |
+	}
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) g''8 fis''8 g''8 b''8 a''8 fis''8 d''4 |
+	e''8 c''8 a'8 e''8 d''8 b'8 g'4 |
+	} \alternative {
+	{
+	d''8 g''8 g''8 fis''8 g''8 a''8 b''4 |
+	\set Timing.measureLength = #(ly:make-moment 9/8) b''8 a''8 g''8 b''8 a''4. \tuplet 3/2 { d''8 e''8 fis''8 } |
+	}
+	{
+	\tuplet 3/2 { e''8 fis''8 g''8 } fis''8 e''8 d''8 c''8 b'8 a'8 |
+	g'4 b'4 g'4 b'8 c''8 |
+	}
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) \tuplet 3/2 { d''8 d''8 d''8 } \tuplet 3/2 { g''8 g''8 g''8 } b''8 g''8 d''8 g''8 |
+	fis''8 e''8 e''8 dis''8 e''4 fis''8 e''8 |
+	} \alternative {
+	{
+	d''8 cis''8 c''8 a'8 fis'8 d'8 b'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 9/8) \tuplet 3/2 { g'8 g'8 g'8 } \tuplet 3/2 { b'8 b'8 b'8 } d''4. b'8 c''8 |
+	}
+	{
+	d''8 cis''8 c''8 a'8 fis'8 d'8 b'8 a'8 |
+	g'4 b'4 g'4 g''8 a''8 |
+	}
+	}
+	\repeat volta 2 {
+	b''8 a''8 g''8 b''8 a''8 g''8 fis''8 a''8 |
+	g''8 e''8 e''8 dis''8 e''4 fis''8 g''8 |
+	a''8 g''8 fis''8 a''8 g''8 fis''8 e''8 g''8 |
+	fis''8 d''8 d''8 cis''8 d''4 d''8 c''8 |
+	b'8 g'8 b'8 c''8 d''8 e''8 fis''4 |
+	fis''8 e''8 e''8 dis''8 e''4 fis''8 e''8 |
+	d''8 cis''8 c''8 a'8 fis'8 d'8 b'8 a'8 |
+	g'4 b'4 g'4 g''8 a''8 |
+	}
+	\endBar
+}
+{% endif %}

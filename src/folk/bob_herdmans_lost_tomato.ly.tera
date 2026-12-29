@@ -1,0 +1,129 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Bob Herdman's Lost Tomato"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "39e94c00-d485-5503-aab3-31c55b3008b1"
+location = "TheSession:15691"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/15691#setting29462, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode G dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	- preserved irregular written bar length via Timing.measureLength at source measure 26.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \minor
+
+	\repeat volta 2 {
+	g8 a8 bes8 d'8 g'8 bes'8 a'8 g'8 |
+	e'8 f'8 a'8 f'8 c'8 f'8 a'8 f'8 |
+	g8 a8 bes8 d'8 g'8 a'8 bes'8 g'8 |
+	a'8 f'8 g'8 a'8 bes'8 g'8 d'8 bes8 |
+	g8 a8 bes8 d'8 g'8 bes'8 a'8 g'8 |
+	f'4 a'8 f'8 c''8 f'8 a'8 c''8 |
+	bes'4. g'8 a'8 g'8 f'8 g'8 |
+	} \alternative {
+	{
+	a'8 d''8 c''8 a'8 bes'8 g'8 d'8 bes8 |
+	}
+	{
+	a'8 d''8 c''8 a'8 bes'8 g'8 g'8 a'8 |
+	}
+	}
+	bes'4 d''8 bes'8 f'8 bes'8 d''8 bes'8 |
+	bes'4 d''8 bes'8 c''8 a'8 f'8 a'8 |
+	bes'4 d''8 bes'8 f'8 bes'8 d''8 bes'8 |
+	f'8 g'8 a'8 c''8 bes'8 g'8 g'8 a'8 |
+	bes'4 d''8 bes'8 f'8 bes'8 d''8 bes'8 |
+	bes'4 d''8 bes'8 c''8 a'8 f'8 a'8 |
+	bes'4. g'8 a'8 g'8 f'8 g'8 |
+	a'8 d''8 c''8 a'8 bes'8 g'8 g'8 a'8 |
+	bes'4 f'8 bes'8 d''8 bes'8 f'8 bes'8 |
+	bes'4 f'8 bes'8 a'8 bes'8 c''8 a'8 |
+	bes'4 f'8 bes'8 d''8 bes'8 f'8 bes'8 |
+	a'8 bes'8 c''8 a'8 bes'8 g'8 g'8 a'8 |
+	bes'4 d''8 bes'8 f''8 bes'8 d''8 bes'8 |
+	a'8 c''8 \grace { d''8 } c''8 a'8 d''8 c''8 a'8 c''8 |
+	bes'4. g'8 a'8 g'8 f'8 g'8 |
+	a'8 d''8 c''8 a'8 bes'8 g'8 d'8 bes8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) g2 |
+	\endBar
+}
+{% endif %}

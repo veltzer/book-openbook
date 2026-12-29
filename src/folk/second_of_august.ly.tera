@@ -1,0 +1,193 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Second Of August"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "e4ffe683-614d-5ad2-ab16-fab16c2017e6"
+location = "TheSession:14395"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/14395#setting26419, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode D dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. |
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. |
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key a \minor
+
+	\partial 8 g8 |
+	\repeat volta 2 {
+	a8 c'8 d'8 f'8 d'8 g'8 |
+	g'8 f'8 d'8 d'8 d'8 g8 |
+	a8 c'8 d'8 f'8 d'8 g'8 |
+	g'8 f'8 g'8 a'4 a8 |
+	a8 c'8 d'8 f'8 d'8 g'8 |
+	g'8 f'8 a'8 g'8 a'8 c''8 |
+	c''8 a'8 g'8 a'8 f'8 g'8 |
+	} \alternative {
+	{
+	g'8 f'8 d'8 d'8 d'8 a8 |
+	}
+	{
+	g'8 f'8 d'8 d'8 d'8 c''8 |
+	}
+	}
+	\repeat volta 2 {
+	c''8 a'8 g'8 \tuplet 3/2 { a'8 b'8 c''8 } a'8 |
+	c''8 \tuplet 3/2 { a'8 b'8 c''8 } d''8 d''8 d''8 |
+	c''8 a'8 g'8 a'8 c''8 a'8 |
+	g'8 f'8 d'8 d'8 d'8 c''8 |
+	c''8 a'8 g'8 \tuplet 3/2 { a'8 b'8 c''8 } a'8 |
+	c''8 \tuplet 3/2 { a'8 b'8 c''8 } d''8 d''8 d''8 |
+	c''8 a'8 g'8 a'8 c''8 a'8 |
+	} \alternative {
+	{
+	g'8 f'8 d'8 d'8 d'8 c''8 |
+	}
+	{
+	g'8 a'8 c''8 a'8 c''8 d''8 |
+	}
+	}
+	\repeat volta 2 {
+	f''8 d''8 c''8 d''8 f''8 d''8 |
+	g''8 g''8 g''8 a''8 a''8 a''8 |
+	g''8 a''8 f''8 g''8 f''8 d''8 |
+	f''8 d''8 c''8 a'8 c''8 d''8 |
+	f''8 d''8 c''8 d''8 f''8 d''8 |
+	g''8 g''8 g''8 a''8 a''8 a''8 |
+	} \alternative {
+	{
+	c'''8 a''8 g''8 f''8 a''8 g''8 |
+	f''8 d''8 c''8 a'8 c''8 d''8 |
+	}
+	{
+	c'''8 a''8 g''8 a''4 gis''8 |
+	g''8 f''8 d''8 d''8 c''8 a'8 |
+	}
+	}
+	\repeat volta 2 {
+	g'4 g'8 g'8 a'8 f'8 |
+	g'8 a'8 c''8 d''4 d''8 |
+	g'8 a'8 f'8 g'8 a'8 f'8 |
+	g'8 f'8 d'8 d'8 d'8 f'8 |
+	g'8 a'8 f'8 g'8 g'8 g'8 |
+	g'8 a'8 c''8 d''8 d''8 d''8 |
+	c''8 a'8 g'8 a'8 g'8 f'8 |
+	} \alternative {
+	{
+	g'8 f'8 d'8 d'8 d'8 f'8 |
+	}
+	{
+	g'8 f'8 d'8 d'4. |
+	}
+	}
+	\endBar
+}
+{% endif %}

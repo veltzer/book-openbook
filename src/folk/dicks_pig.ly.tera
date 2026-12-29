@@ -1,0 +1,126 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Dick's Pig"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "03007a43-3b70-59a6-8ac2-6bddb334f8eb"
+location = "TheSession:10765"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/10765#setting10765, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \minor
+
+	\partial 4 gis'4 |
+	\repeat volta 2 {
+	a'4 d'4 d'8. e'16 f'8. g'16 |
+	a'4 d'4 d'4 e'4 |
+	f'4 f'16 g'16 f'8 e'4 f'4 |
+	g'4 g'16 a'16 g'8 f'4 g'4 |
+	a'4 d'4 d'8. e'16 f'8. g'16 |
+	a'4 d'4 d'4 e'4 |
+	f'4 f'16 g'16 f'8 e'8. d'16 c'4 |
+	} \alternative {
+	{
+	d'2. gis'4 |
+	}
+	{
+	d'2. e'4 |
+	}
+	}
+	\repeat volta 2 {
+	f'2 g'8. f'16 e'4 |
+	f'2 g'8. f'16 e'4 |
+	c''8. g'16 e'8. g'16 c''4 es'4 |
+	d'4 bes'4 a'4 cis''4 |
+	d''4 a'4 f'4 e'16 f'16 e'8 |
+	d'4 d'8. e'16 f'4 a'4 |
+	bes'8. a'16 g'8. f'16 e'8. d'16 c'4 |
+	} \alternative {
+	{
+	d'2. e'4 |
+	}
+	{
+	d'1 |
+	}
+	}
+	\endBar
+}
+{% endif %}

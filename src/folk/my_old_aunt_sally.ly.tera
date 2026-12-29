@@ -1,0 +1,101 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "My Old Aunt Sally"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "1fa06cd6-a723-5a89-9d9c-e867cecf354e"
+location = "TheSession:10012"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/10012#setting10012, barndance).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 21.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	g2 d2:7 |
+	d2:7 g2 |
+	d1:7 | \myEndLine
+	d2:7 g2 |
+	g2 d2:7 |
+	d2:7 g2 |
+	d1:7 | \myEndLine
+	d2:7 g2 |
+	c4 g2.:7 |
+	c4 g2.:7 |
+	f1 | \myEndLine
+	c2 g2 |
+	c4 g2. |
+	c2 g2 |
+	f1 | \myEndLine
+	c2 g2 |
+	c4 f2. |
+	c4 f2. |
+	g4 d4:7 g2 | \myEndLine
+	d2:7 g4. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 8 d'8 |
+	d'8 g'8 g'8 b'8 a'8 d''8 d''8 e''8 |
+	d''8 d''8 c''8 a'8 d''8 d''8 r8 d''8 |
+	d'8 g'8 g'8 b'8 a'8 d''8 d''8 e''8 |
+	d''8 d''8 c''8 a'8 g'4 r8 d'8 |
+	d'8 g'8 g'8 b'8 a'8 d''8 d''8 e''8 |
+	d''8 d''8 c''8 a'8 d''8 d''8 r8 d''8 |
+	d'8 g'8 g'8 b'8 a'8 d''8 d''8 e''8 |
+	d''8 d''8 c''8 a'8 g'4 r8 g''8 |
+	g'8 g''8 d''8 e''8 f''8 e''8 f''8 d''8 |
+	g'8 g''8 d''8 e''8 f''4 e''8 b'8 |
+	a'8 c''8 f''8 e''8 f''4 d''8 f''8 |
+	e''8 d''8 c''8 e''8 d''4 b'8 g'8 |
+	g'8 g''8 g''8 fis''8 g''4 d''8 g''8 |
+	e''8 d''8 c''8 e''8 d''4 b'8 g'8 |
+	f'8 a'8 fis''8 e''8 fis''4 d''8 fis''8 |
+	e''8 d''8 c''8 e''8 d''4 b'8 g'8 |
+	g'8 g''8 f''8 d''8 c''4 a'8 fis'8 |
+	g'8 g''8 f''8 d''8 c''4 a'8 fis'8 |
+	g'8 b'8 a'8 c''8 b'8 d''8 d''4 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) d''8 d''8 c''8 a'8 g'4 r8 |
+	\endBar
+}
+{% endif %}

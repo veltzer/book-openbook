@@ -1,0 +1,123 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Mike And Wendy's"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "d9098b8f-9343-5871-b02a-f6daf8df5a3f"
+location = "TheSession:16671"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/16671#setting31722, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 9.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 17.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key a \major
+
+	\repeat volta 2 {
+	a'8 b'8 cis''8 e''8 cis''8 a'8 |
+	b'4. a'8 fis'8 d'8 |
+	d'8 fis'8 a'8 e'8 gis'8 b'8 |
+	fis''4. e''8 d''8 cis''8 |
+	b'4 b'8 \grace { d''8 } cis''8 b'8 a'8 |
+	fis'8 gis'8 a'8 e'4. |
+	e'8 a'8 fis'8 gis'8 a'8 b'8 |
+	\grace { d''8 } cis''8 a'8 a'8 a'4. |
+	}
+	\repeat volta 2 {
+	fis''4. e''8 d''8 cis''8 |
+	fis''8 \tuplet 3/2 { d''8 e''8 fis''8 } e''8 d''8 cis''8 |
+	b'8 e'8 b'8 cis''4 b'8 |
+	a'8 cis''8 e''8 a''4 e''8 |
+	fis''4. gis''4. |
+	a''8 gis''8 fis''8 e''4 cis''8 |
+	e'8 a'8 fis'8 gis'8 a'8 b'8 |
+	\grace { d''8 } cis''8 a'8 a'8 a'4. |
+	}
+	\repeat volta 2 {
+	b'8 e'8 b'8 b'8 cis''8 d''8 |
+	e''8 d''8 cis''8 b'8 e'8 b'8 |
+	cis''8 b'4 e'8 gis'8 b'8 |
+	a'8 cis''8 b'8 cis''8 d''8 e''8 |
+	\grace { a''8 } fis''8 e''8 d''8 \grace { a''8 } fis''8 e''8 d''8 |
+	\grace { a''8 } gis''8 fis''8 e''8 \grace { a''8 } gis''8 fis''8 e''8 |
+	a''8 e''8 cis''8 b'4. |
+	\grace { d''8 } cis''8 a'8 a'8 a'4. |
+	}
+	\endBar
+}
+{% endif %}

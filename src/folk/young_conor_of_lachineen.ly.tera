@@ -1,0 +1,144 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Young Conor Of Lachineen"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "939502b0-7ab2-543f-8003-2fc5ca1d338c"
+location = "TheSession:17365"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/17365#setting33301, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode F dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 9.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 17.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 25.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key c \minor
+
+	\repeat volta 2 {
+	d'8 es'8 c'8 d'8 es'8 f'8 |
+	g'8 c''8 as'8 b'8 g'8 f'8 |
+	d'8 es'8 c'8 d'8 es'8 f'8 |
+	g'8 es'8 c'8 d'8 bes8 as8 |
+	g8 c'8 es'8 bes8 d'8 f'8 |
+	as8 es'8 g'8 g'8 f'8 d'8 |
+	bes8 d'8 f'8 bes'8 f'8 d'8 |
+	g8 c'8 bes8 c'4. |
+	}
+	\repeat volta 2 {
+	es'8 bes8 bes8 g'8 bes8 bes8 |
+	es'8 bes8 bes8 g'8 f'8 es'8 |
+	f'4 f'8 g'8 fis'8 es'8 |
+	d'8 es'8 f'8 bes8 c'8 d'8 |
+	es'8 c'8 d'8 es'4 f'8 |
+	g'8 c''8 g'8 g'8 f'8 d'8 |
+	bes8 d'8 f'8 bes'8 f'8 d'8 |
+	g8 c'8 bes8 c'4. |
+	}
+	\repeat volta 2 {
+	c''8 g'8 g'8 es''8 d''8 c''8 |
+	bes'8 f'8 f'8 bes'8 c''8 d''8 |
+	c''8 g'8 g'8 d''8 c''8 bes'8 |
+	bes'8 c''8 d''8 c''4 d''8 |
+	es''8 d''8 c''8 d''8 c''8 bes'8 |
+	c''8 bes'8 g'8 g'8 f'8 d'8 |
+	bes8 d'8 f'8 bes'8 f'8 d'8 |
+	g8 c'8 bes8 c'4. |
+	}
+	\repeat volta 2 {
+	g8 c'8 c'8 es'8 c'8 c'8 |
+	g'8 c'8 c'8 es'8 c'8 c'8 |
+	g'8 bes8 bes8 d'8 bes8 bes8 |
+	f'8 bes8 bes8 d'8 bes8 g8 |
+	g8 as8 as8 es'8 as8 as8 |
+	f'8 as8 as8 es8 as8 as8 |
+	bes8 d'8 es'8 d'8 bes8 g8 |
+	bes8 d'8 es'8 g'8 bes8 d'8 |
+	}
+	\endBar
+}
+{% endif %}

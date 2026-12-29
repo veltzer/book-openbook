@@ -1,0 +1,155 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Adelaide's"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "4d7632b7-30bc-5b36-a377-6db855ba8695"
+location = "TheSession:24454"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/24454#setting50918, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 16, 31.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s1*9/8 | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s1*9/8 |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key e \major
+
+	e'8 gis'8 b'8 e''8 r8 dis''8 |
+	r8 b'8 b'8 b'8 cis''8 gis'8 |
+	b'4. ~ b'8 cis''8 gis'8 |
+	a'8 b'8 b'8 b'8 gis'8 fis'8 |
+	e'8 gis'8 b'8 e''8 r8 dis''8 |
+	r8 b'8 b'8 cis''8 gis'8 b'8 |
+	b'8 cis''8 gis'8 b'4 cis''8 |
+	a'8 gis'8 fis'8 e'8 gis'8 b'8 |
+	b'4. e''8 r8 dis''8 |
+	r8 b'8 b'8 b'8 cis''8 gis'8 |
+	b'4. r8 cis''8 gis'8 |
+	a'8 b'8 b'8 b'8 gis'8 fis'8 |
+	e'8 gis'8 b'8 e''8 r8 dis''8 |
+	r8 b'8 b'8 cis''8 gis'8 b'8 |
+	b'8 cis''8 gis'8 b'4 cis''8 |
+	\set Timing.measureLength = #(ly:make-moment 9/8) a'8 gis'8 fis'8 e'8 gis'8 b'8 e'8 gis'8 b'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) cis''4. cis''8 b'8 b'8 |
+	b'8 gis'8 fis'8 e'8 gis'8 b'8 |
+	e''8 r8 dis''8 r8 b'8 b'8 |
+	cis''8 gis'8 fis'8 e'8 gis'8 b'8 |
+	cis''4. cis''8 b'8 cis''8 |
+	cis''8 gis'8 b'8 cis''8 gis'8 b'8 |
+	cis''8 gis'8 b'8 b'8 gis'8 a'8 |
+	a'8 gis'8 fis'8 e'8 gis'8 b'8 |
+	cis''4. cis''8 b'8 b'8 |
+	b'8 gis'8 fis'8 e'8 gis'8 b'8 |
+	e''8 r8 dis''8 r8 b'8 b'8 |
+	cis''8 gis'8 fis'8 e'8 gis'8 b'8 |
+	cis''4. cis''8 b'8 cis''8 |
+	cis''8 gis'8 b'8 cis''8 gis'8 b'8 |
+	\set Timing.measureLength = #(ly:make-moment 9/8) cis''8 gis'8 b'8 b'8 gis'8 b'8 e''8 fis''8 gis''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) a''4 b''8 gis''8 fis''8 e''8 |
+	cis''8 a''8 gis''8 fis''8 e''8 cis''8 |
+	b'4 cis''8 b'8 gis'8 fis'8 |
+	e'8 gis'8 b'8 e''8 fis''8 gis''8 |
+	a''8 a''8 a''8 gis''8 fis''8 e''8 |
+	cis''8 a''8 gis''8 fis''8 e''8 cis''8 |
+	b'8 gis'8 b'8 e''8 r8 dis''8 |
+	r8 b'8 b'8 e''8 fis''8 gis''8 |
+	a''4 b''8 gis''8 fis''8 e''8 |
+	cis''8 a''8 gis''8 fis''8 e''8 cis''8 |
+	b'4 cis''8 b'8 gis'8 fis'8 |
+	e'8 gis'8 b'8 e''8 fis''8 gis''8 |
+	a''8 gis''8 fis''8 gis''8 fis''8 e''8 |
+	fis''8 e''8 cis''8 a''8 gis''8 fis''8 |
+	gis''8 fis''8 e''8 fis''8 e''8 cis''8 |
+	b''8 gis''8 fis''8 e''8 cis''8 b'8 |
+	\endBar
+}
+{% endif %}

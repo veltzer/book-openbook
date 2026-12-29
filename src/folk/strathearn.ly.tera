@@ -1,0 +1,91 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Strathearn"
+style = "Folk"
+composer = "Niel Gow"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "bede1306-85db-5478-945e-2efabb28ae75"
+location = "TheSession:21335"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/21335#setting42583, strathspey).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	}
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \minor
+
+	\partial 8 d''8 |
+	\repeat volta 2 {
+	g'16 g'8. d''8. c''16 d''16 g''8. g''4 |
+	f''8. c''16 d''16 f''8. c''8. bes'16 a'16 f'8. |
+	g'16 g'8. d''8. c''16 \grace { c''8 } a'8. c''16 d''8. g''16 |
+	f''8. g''16 a''8. a'16 g'4 g'8. a'16 |
+	}
+	g'16 g''8. g''8. f''16 g''16 a''8. g''4 |
+	f''8. g''16 a''8. g''16 f''8. d''16 f''16 c''8. |
+	d''16 g''8. g''8. f''16 d''8. f''16 g''8. a''16 |
+	f''8. g''16 a''8. a'16 g'4 g'8. a'16 |
+	g'16 g''8. g''8. f''16 g''16 a''8. g''4 |
+	f''8. g''16 a''8. g''16 f''8. d''16 f''16 c''8. |
+	d''16 c''8. d''16 f''8. g''8. f''16 g''16 a''8. |
+	f''8. g''16 a''8. a'16 g'4 g'8. a'16 |
+	\endBar
+}
+{% endif %}

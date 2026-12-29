@@ -1,0 +1,116 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Hal An Tow"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "886c01e8-85e3-5914-8f0c-128cb1dc6e4c"
+location = "TheSession:11473"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/11473#setting11473, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key f \major
+
+	a'4 a'8 a'4 f'8 |
+	g'4 g'8 d'4 a'8 |
+	bes'4 c''8 d''4 c''8 |
+	bes'4 a'8 g'4 bes'8 |
+	a'4 a'8 a'8 a'8 f'8 |
+	g'8 g'8 g'8 d'4 a'8 |
+	bes'4 c''8 d''4 c''8 |
+	bes'4 a'8 g'4 bes'8 |
+	a'4. a'8 g'8 f'8 |
+	g'4. d'4 bes'8 |
+	a'4 g'8 f'4 e'8 |
+	f'2. |
+	a'4. g'4. |
+	f'2. |
+	a'4 a'8 g'4 f'8 |
+	g'2. |
+	a'4. a'8 g'8 f'8 |
+	g'4. g'4 a'8 |
+	bes'4 c''8 d''4 c''8 |
+	bes'4 a'8 g'4 bes'8 |
+	a'4 a'8 a'4 f'8 |
+	g'4 g'8 d'4 a'8 |
+	bes'4 c''8 d''4 c''8 |
+	bes'4 a'8 g'4 bes'8 |
+	a'4 a'8 a'8 g'8 f'8 |
+	g'4. d'4 bes'8 |
+	a'4 g'8 f'4 e'8 |
+	f'4. f'4. |
+	\endBar
+}
+{% endif %}

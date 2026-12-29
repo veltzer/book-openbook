@@ -1,0 +1,126 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Kadril Van Mechelen"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "6aed474a-4b7b-5c83-97ff-1967afe13aa4"
+location = "TheSession:19279"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/19279#setting38892, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 18.
+	- preserved irregular written bar length via Timing.measureLength at source measure 26.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	a2.:m |
+	s2. |
+	d2.:m | \myEndLine
+	e2. |
+	a2.:m |
+	s2. |
+	d4.:m e4. | \myEndLine
+	a2.:m |
+	g2. |
+	c2. |
+	f2. | \myEndLine
+	g2. |
+	g2. |
+	c2. |
+	d4.:m e4. | \myEndLine
+	a2.:m |
+	\repeat volta 2 {
+	a2. |
+	fis2.:m |
+	d2. | \myEndLine
+	e2. |
+	a2. |
+	fis2.:m |
+	d4. e4. | \myEndLine
+	} \alternative {
+	{
+	a2. | \myEndLineVoltaNotLast
+	}
+	{
+	a4 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key a \minor
+
+	\partial 2 a''8 gis''4 a''8 |
+	e''4 d''8 c''4 d''8 |
+	e''4 a'8 b'4 c''8 |
+	d''4 c''8 b'8 c''8 a'8 |
+	e''4 a''8 gis''4 a''8 |
+	e''4 d''8 c''4 d''8 |
+	e''4 a'8 b'4 c''8 |
+	d''8 f''8 e''8 d''8 c''8 b'8 |
+	a'4 c''8 c''8 b'8 c''8 |
+	d''4 g''8 g''8 fis''8 g''8 |
+	e''4 c''8 c''8 b'8 c''8 |
+	a''8 g''8 f''8 e''8 d''8 c''8 |
+	b'4 c''8 c''8 b'8 c''8 |
+	d''4 g''8 g''8 fis''8 g''8 |
+	e''4 g''8 c''4 e''8 |
+	d''8 f''8 e''8 d''8 c''8 b'8 |
+	a'4 e'8 a'4 b'8 |
+	\repeat volta 2 {
+	\key a \major \set Timing.measureLength = #(ly:make-moment 3/4) cis''4. b'8 cis''8 b'8 |
+	a'4 a'8 b'4 cis''8 |
+	d''4 cis''8 b'4 a'8 |
+	gis'4 e'8 a'4 b'8 |
+	cis''4. b'8 cis''8 b'8 |
+	a'4 a'8 b'4 cis''8 |
+	d''8 fis''8 e''8 d''8 cis''8 b'8 |
+	} \alternative {
+	{
+	a'4 e'8 a'4 b'8 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/4) a'4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

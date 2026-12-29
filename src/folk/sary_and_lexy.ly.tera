@@ -1,0 +1,130 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Sary And Lexy"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "e9281de7-b9db-53a3-8567-b75d4e494fde"
+location = "TheSession:6704"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/6704#setting6704, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode D dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. |
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. |
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. |
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. |
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key a \minor
+
+	\repeat volta 2 {
+	a4. f'8 e'8 d'8 |
+	c'8 a8 g8 a4. |
+	g4. f'8 d'8 c'8 |
+	d'8 e'8 f'8 g'8 a'8 c''8 |
+	a'4. d''8 c''8 a'8 |
+	\grace { c''8 } d''4 c''8 a'8 g'8 f'8 |
+	} \alternative {
+	{
+	e'8 c'8 c'8 g'8 c'8 c'8 |
+	f'8 e'8 d'8 c'8 a8 g8 |
+	}
+	{
+	e'8 c'8 c'8 g'8 c'8 c'8 |
+	f'8 e'8 d'8 d'4 c'8 |
+	}
+	}
+	\repeat volta 2 {
+	bes4. f'8 e'8 d'8 |
+	g'8 f'8 e'8 d'8 c'8 bes8 |
+	a4. f'8 e'8 d'8 |
+	c'8 d'8 e'8 f'8 g'8 a'8 |
+	g'4. d''8 g'8 g'8 |
+	c''8 g'8 g'8 a'8 g'8 f'8 |
+	} \alternative {
+	{
+	e'4. a'8 g'8 e'8 |
+	f'8 e'8 d'8 e'8 d'8 c'8 |
+	}
+	{
+	e'4. a'8 g'8 e'8 |
+	f'8 e'8 d'8 d'4 r8 |
+	}
+	}
+	\endBar
+}
+{% endif %}

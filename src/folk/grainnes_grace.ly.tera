@@ -1,0 +1,171 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Grainne's Grace"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "2c47dd77-c28c-5e10-9b68-390d9a58e113"
+location = "TheSession:11164"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/11164#setting11164, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measure 17.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 4 s4 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2 | \myEndLineVoltaNotLast
+	}
+	{
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. |
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. |
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key d \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) \partial 4 fis'8 g'8 |
+	a'2 fis'8 a'8 |
+	d''4 cis''4. a'8 |
+	g'2. |
+	g'2 e'8 fis'8 |
+	g'2 a'8 b'8 |
+	cis''4 a'4. g'8 |
+	fis'2. |
+	fis'2 d'8 e'8 |
+	fis'2. |
+	b2 cis'8 d'8 |
+	} \alternative {
+	{
+	e'2. |
+	e'2 b8 a8 |
+	g2 g8 a8 |
+	b8 cis'8 d'4. fis'8 |
+	e'4 b4. d'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) cis'2 |
+	}
+	{
+	e'2. |
+	b2 cis'8 d'8 |
+	d'2. |
+	cis'2. |
+	d'2. |
+	d'4. d''8 d''8 cis''8 |
+	}
+	}
+	\repeat volta 2 {
+	a'2 d''8 cis''8 |
+	fis'2 cis''8 b'8 |
+	e'2. |
+	e'2 g'8 fis'8 |
+	e'4 e''4. fis''8 |
+	e''4 b'4. d''8 |
+	d''2. |
+	cis''2 d''8 cis''8 |
+	b'2 b4 |
+	b2 cis'8 d'8 |
+	e'2. |
+	g2 a8 b8 |
+	b8 cis'8 d'2 |
+	d'2 cis'4 |
+	} \alternative {
+	{
+	d'2. |
+	d'4. d''8 d''8 cis''8 |
+	}
+	{
+	d'2. |
+	d'2 fis'8 g'8 |
+	}
+	}
+	\endBar
+}
+{% endif %}

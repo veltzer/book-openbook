@@ -1,0 +1,127 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Boys Of The Old Brigade"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "65f1842d-51a3-5fa0-b408-a8b849539c8c"
+location = "TheSession:17498"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/17498#setting57160, barndance).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 17, 18, 34.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2 s2 |
+	d1 |
+	s1 |
+	g1 | \myEndLine
+	s1 |
+	d1 |
+	s1 |
+	a1 | \myEndLine
+	s1 |
+	d1 |
+	s1 |
+	g1 | \myEndLine
+	s1 |
+	d1 |
+	a1 |
+	d1 | \myEndLine
+	s2 |
+	s2 |
+	a1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	d1 |
+	g1 | \myEndLine
+	a1 |
+	s1 |
+	d1 |
+	s1 | \myEndLine
+	g1 |
+	s1 |
+	d1 |
+	a1 | \myEndLine
+	d1 |
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 2 a'2 |
+	fis''2. g''4 |
+	a''2. fis''4 |
+	g''4 fis''4 e''4 d''4 |
+	b'2. g''4 |
+	fis''2. fis''4 |
+	g''4 fis''4 e''4 d''4 |
+	e''1 ~ |
+	e''2 a'2 |
+	fis''2. g''4 |
+	a''2. fis''4 |
+	g''4 fis''4 e''4 d''4 |
+	b'2. g''4 |
+	fis''2. fis''4 |
+	g''4 e''4 d''4 cis''4 |
+	d''1 ~ |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d''2 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d''2 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) cis''2. d''4 |
+	e''2. fis''4 |
+	g''2 a''2 |
+	a''2. g''4 |
+	fis''2. a''4 |
+	g''2 fis''2 |
+	e''1 ~ |
+	e''2 a'2 |
+	a'2. b'4 |
+	cis''2. d''4 |
+	e''2 fis''2 |
+	g''2. g''4 |
+	fis''2 e''4 d''4 |
+	fis''2. e''4 |
+	d''1 ~ |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d''2 |
+	\endBar
+}
+{% endif %}

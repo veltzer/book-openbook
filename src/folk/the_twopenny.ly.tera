@@ -1,0 +1,119 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Twopenny"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "9ed63574-2c40-5c72-9e44-adacf27fbd35"
+location = "TheSession:5380"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/5380#setting5380, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode G dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	} \alternative {
+	{
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key d \minor
+
+	\repeat volta 2 {
+	g'8 f'8 d'8 bes'4 c''8 |
+	d''8 bes'8 g'8 g'8 f'8 d'8 |
+	g'4 a'8 bes'4 c''8 |
+	d''8 bes'8 g'8 g'4 bes'8 |
+	g'8 f'8 d'8 bes'4 c''8 |
+	d''8 bes'8 g'8 a'8 g'8 a'8 |
+	f'8 a'8 c''8 f''8 e''8 d''8 |
+	c''8 a'8 f'8 f'8 g'8 a'8 |
+	}
+	\repeat volta 2 {
+	d''8 f''8 d''8 c''8 e''8 c''8 |
+	bes'8 d''8 bes'8 a'8 g'8 f'8 |
+	g'4 a'8 bes'4 c''8 |
+	d''8 bes'8 g'8 g'4 c''8 |
+	} \alternative {
+	{
+	d''8 f''8 d''8 c''8 e''8 c''8 |
+	bes'8 d''8 bes'8 a'8 g'8 a'8 |
+	f'8 a'8 c''8 f''8 e''8 d''8 |
+	c''8 a'8 f'8 f'8 a'8 c''8 |
+	}
+	{
+	d''8 bes'8 d''8 c''8 e''8 c''8 |
+	c''8 d''8 bes'8 a'8 g'8 a'8 |
+	f'8 a'8 c''8 f''8 e''8 d''8 |
+	c''8 a'8 f'8 f'8 a'8 c''8 |
+	}
+	}
+	\endBar
+}
+{% endif %}

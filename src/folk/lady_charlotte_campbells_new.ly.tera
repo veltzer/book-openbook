@@ -1,0 +1,104 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Lady Charlotte Campbell's New"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "eef77ba1-274c-59e1-afb7-a0ca7719b0c9"
+location = "TheSession:18437"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/18437#setting36011, strathspey).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode C dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measure 14.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s2.. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \minor
+
+	\partial 8 f'16 es'16 |
+	\repeat volta 2 {
+	d'16 f'8. f'8. bes'16 es'16 g'8. g'8 c''16 bes'16 |
+	a'16 c''8. f''8. es''16 d''16 bes''8. bes'8. f''16 |
+	d'16 f'8. f'8. bes'16 es'16 g'8. g'8 c''16 bes'16 |
+	} \alternative {
+	{
+	a'16 bes'16 c''8 f'8. es'16 d'16 bes'8. bes'8 f'16 es'16 |
+	}
+	{
+	a'16 bes'16 c''8 f'8. es'16 d'16 bes'8. bes'8. a''16 |
+	}
+	}
+	bes''8. bes'16 f''8 a''8 g''8 bes'8 f'8 f''8 |
+	es''8. c''16 es''16 d''16 c''16 bes'16 a'16 c''8. c''8. a''16 |
+	bes''8. bes'16 a''8. a'16 g''8. g'16 f''8. f'16 |
+	a'16 bes'16 c''8 f'8. es'16 d'16 bes'8. bes'8. a''16 |
+	bes''8. bes'16 f''8 a''8 g''8 bes'8 f'8 f''8 |
+	es''8. c''16 es''16 d''16 c''16 bes'16 a'16 c''8. c''8 bes'16 a'16 |
+	g'8. bes'16 f'8. bes'16 es'8. bes'16 d'8. bes'16 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) es'16 f'16 g'8 f'8. es'16 d'16 bes8. bes8 |
+	\endBar
+}
+{% endif %}

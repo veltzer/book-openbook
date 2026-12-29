@@ -1,0 +1,98 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "One To Follow It With"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "aa88c6fb-39cc-5ada-bcb4-13de1815e43d"
+location = "TheSession:10103"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/10103#setting10103, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a2. |
+	d4. e4. |
+	a2. |
+	e2. | \myEndLine
+	a2. |
+	d4. e4. |
+	a2. |
+	e2.:7 | \myEndLine
+	}
+	\repeat volta 2 {
+	a2. |
+	s4. e4.:7 |
+	a2. |
+	e2. | \myEndLine
+	a2. |
+	s4. e4.:7 |
+	a2. |
+	e2.:7 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key a \major
+
+	\repeat volta 2 {
+	cis''8 a'8 e''8 cis''8 a'8 e''8 |
+	fis''8 d''8 b'8 gis'8 a'8 b'8 |
+	cis''8 a'8 e''8 cis''8 a'8 e''8 |
+	e'8 gis'8 b'8 d''8 cis''8 b'8 |
+	cis''8 a'8 e''8 cis''8 a'8 e''8 |
+	fis''8 d''8 b'8 b'8 cis''8 b'8 |
+	a'8 cis''16 d''16 e''8 a''8 e''8 cis''8 |
+	d''8 b'8 gis'8 d''8 cis''8 b'8 |
+	}
+	\repeat volta 2 {
+	a'8 a''8 a'8 gis''8 a'8 fis''8 |
+	e''8 cis''8 a'8 d''8 b'8 gis'8 |
+	a'8 a''8 a'8 gis''8 a'8 fis''8 |
+	e'8 gis'8 b'8 d''8 cis''8 b'8 |
+	a'8 a''8 a'8 gis''8 a'8 fis''8 |
+	e''8 cis''8 a'8 d''8 b'8 gis'8 |
+	a'8 cis''16 d''16 e''8 a''8 e''8 cis''8 |
+	d''8 b'8 gis'8 d''8 cis''8 b'8 |
+	}
+	\endBar
+}
+{% endif %}

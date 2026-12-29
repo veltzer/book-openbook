@@ -1,0 +1,102 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Polska Efter Jöns Persson"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "57375049-33f8-5af8-80b3-31d493a6f052"
+location = "TheSession:20721"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/20721#setting41137, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	- preserved irregular written bar length via Timing.measureLength at source measures 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1. |
+	s1. |
+	s1. |
+	s1. | \myEndLine
+	s1. |
+	s1. |
+	s1. |
+	s1. | \myEndLine
+	}
+	\repeat volta 2 {
+	s1. |
+	s1. |
+	s1. |
+	s1. | \myEndLine
+	s1. |
+	s1. |
+	s1. |
+	s1. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key d \minor
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/2) a'4 d''4 d''4 e''8 d''8 c''8 d''8 c''8 bes'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) a'4 d''4 d''4 cis''8 d''8 e''2 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) a'4 f''4 f''4 e''8 d''8 f''4 e''4 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) d''4 cis''8 d''8 e''8 f''8 e''8 d''8 cis''4 a'4 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) a'4 d''4 d''4 e''8 d''8 c''8 d''8 c''8 bes'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) a'4 d''4 d''4 cis''8 d''8 e''2 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) a'4 f''4 f''4 e''8 d''8 f''4 a''8 f''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) e''8 g''8 e''8 cis''8 d''1 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/2) d'4 a''4 a''4 b''8 a''8 g''8 b''8 g''8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) f''8 e''8 f''8 g''8 a''8 gis''8 a''8 cis''8 d''4 e''4 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) e''4 f''4 f''4 e''8 d''8 f''4 e''4 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) d''4 cis''8 d''8 e''8 f''8 e''8 d''8 cis''4 a'4 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) a'4 a''4 a''4 b''8 a''8 g''8 b''8 g''8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) f''8 e''8 f''8 g''8 a''8 gis''8 a''8 cis''8 d''4 e''4 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) e''4 f''4 f''4 e''8 d''8 f''4 a''8 f''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) e''8 g''8 e''8 cis''8 <d' d''>1 |
+	}
+	\endBar
+}
+{% endif %}

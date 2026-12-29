@@ -1,0 +1,127 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Cease Not To Row, Brave Boys"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "fc792cb4-f5ad-5fd2-9091-6467e94e226a"
+location = "TheSession:17680"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/17680#setting34152, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key a \minor
+
+	\partial 8 e'8 |
+	\repeat volta 2 {
+	c'8 e'8 e'8 \grace { f'8 e'8 d'8 } e'4 g'8 |
+	e'8 g'8 f'8 e'8 d'8 c'8 |
+	c'8 e'8 e'8 \grace { f'8 e'8 d'8 } e'4 c''8 |
+	\grace { b'8 c''8 } b'8. a'16 gis'8 a'4 c''8 |
+	c'8 e'8 e'8 \grace { f'8 e'8 d'8 } e'4 g'8 |
+	e'8 g'8 f'8 e'8 d'8 c'8 |
+	c'8 e'8 e'8 e'8 c''8 e''8 |
+	} \alternative {
+	{
+	\grace { e''8 } d''8 c''8 b'8 a'4 c''8 |
+	}
+	{
+	\grace { e''8 } d''8 c''8 b'8 a'4 e''8 |
+	}
+	}
+	c''8 e''8 g''8 c''8 e''8 g''8 |
+	c''16 b'16 c''16 d''16 e''16 f''16 g''8 e''8 c''8 |
+	c''8 e''8 c'''8 a''16 g''16 f''16 e''16 d''16 c''16 |
+	d''8 e''8 g''8 \grace { b''8 a''8 gis''8 } a''4 e''8 |
+	c''8 e''8 g''8 c''8 e''8 g''8 |
+	c''16 b'16 c''16 d''16 e''16 f''16 g''8 e''8 c''8 |
+	f''16 e''16 d''16 c''16 b'16 a'16 g'16 f'16 e'16 d'16 c'8 |
+	d'8 e'8 g'8 a'4 e''8 |
+	c''8 e''8 g''8 c''8 e''8 g''8 |
+	c''16 b'16 c''16 d''16 e''16 f''16 g''8 e''8 c''8 |
+	c''8 e''8 c'''8 a''16 g''16 f''16 e''16 d''16 c''16 |
+	d''8 e''8 g''8 \grace { b''8 a''8 gis''8 } a''4 e''8 |
+	c''8 e''8 g''8 e''8 c''8 e''8 |
+	d''8 b'8 d''8 c''8 d''8 e''8 |
+	c'8 e'8 e'8 e'8 a'8 c''8 |
+	\grace { b'8 c''8 } b'8. a'16 gis'8 a'4 c''8 |
+	\endBar
+}
+{% endif %}

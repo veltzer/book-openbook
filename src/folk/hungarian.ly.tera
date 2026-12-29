@@ -1,0 +1,225 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Hungarian"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "893ecf2d-f74c-5496-9f0e-509a78c60e1a"
+location = "TheSession:23336"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/23336#setting47987, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 39.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g1:6 |
+	a2 b2:m |
+	g1:6 |
+	a2:7 b2:m6 | \myEndLine
+	}
+	\repeat volta 2 {
+	g1:6 |
+	a1:6 |
+	g1:6 |
+	a2:7 b2:m6 | \myEndLine
+	}
+	\repeat volta 2 {
+	g1:6 |
+	a2 b2:m |
+	g1:6 |
+	a2:6 b2:m6 | \myEndLine
+	}
+	\repeat volta 2 {
+	g1:6 |
+	a1:6 |
+	g1:6 |
+	a2:7 b2:m6 | \myEndLine
+	}
+	\repeat volta 2 {
+	g1:6 |
+	a1:6 |
+	fis1:7 |
+	} \alternative {
+	{
+	b1:m7 | \myEndLineVoltaNotLast
+	}
+	{
+	b1:m6 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	g1:6 |
+	a1:6 |
+	g1:6 |
+	a2:7 b2:m6 | \myEndLine
+	}
+	\repeat volta 2 {
+	g2:6 g2:6 |
+	g2:maj7 g2:6 |
+	a2:6 a2:6 |
+	a2:7 a2:6 | \myEndLine
+	fis2:7 fis2:7 |
+	fis2 fis2:7 |
+	} \alternative {
+	{
+	b2:m7 b2:m7 |
+	b2:7sus4 b2:m | \myEndLineVoltaNotLast
+	}
+	{
+	b1:m6 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	g1:6 |
+	a1:6 |
+	fis1:7 |
+	} \alternative {
+	{
+	b1:m7 | \myEndLineVoltaNotLast
+	}
+	{
+	b2:m6 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	g2:6 a2:6 |
+	fis1:7 |
+	g2:6 a2:6 |
+	} \alternative {
+	{
+	fis2:7 b2:m7 | \myEndLineVoltaNotLast
+	}
+	{
+	fis2 b4:m fis4:7 | \myEndLineVoltaLast
+	}
+	}
+	b1:m6 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key b \minor
+
+	\repeat volta 2 {
+	fis''4 e''8 fis''8 \tuplet 3/2 { d''16 e''16 d''16 } cis''8 b'4 |
+	e''8 e''8 d''8 cis''8 d''8 cis''8 b'4 |
+	fis''4 e''8 fis''8 \tuplet 3/2 { d''16 e''16 d''16 } cis''8 b'4 |
+	cis''8 e''8 d''8 cis''8 d''8 cis''8 b'4 |
+	}
+	\repeat volta 2 {
+	a'4 b'8 cis''8 d''8 e''8 fis''4 |
+	e''8 fis''8 \tuplet 3/2 { d''16 e''16 d''16 } cis''8 \tuplet 3/2 { d''16 fis''16 d''16 } cis''8 b'4 |
+	a'4 b'8 cis''8 cis''8 d''8 e''4 |
+	e''8 fis''8 d''8 cis''8 b'2 |
+	}
+	\repeat volta 2 {
+	fis''4 e''8 fis''8 \tuplet 3/2 { d''16 e''16 d''16 } cis''8 b'4 |
+	e''8 e''8 d''8 cis''8 d''8 cis''8 b'4 |
+	fis''4 e''8 fis''8 \tuplet 3/2 { d''16 e''16 d''16 } cis''8 b'4 |
+	cis''8 e''8 d''8 cis''8 d''8 cis''8 b'4 |
+	}
+	\repeat volta 2 {
+	a'4 d''8 dis''8 e''8 f''8 fis''4 |
+	e''8 fis''8 \tuplet 3/2 { d''16 e''16 d''16 } cis''8 \tuplet 3/2 { d''16 fis''16 d''16 } cis''8 b'4 |
+	a'4 b'8 a'8 cis''8 d''8 e''4 |
+	e''8 fis''8 d''8 cis''8 b'2 |
+	}
+	\repeat volta 2 {
+	fis''4 e''4 fis''4 e''4 |
+	e''4 d''4 e''4 d''4 |
+	d''4 cis''4 d''4 cis''4 |
+	} \alternative {
+	{
+	b'4 cis''4 d''4 e''4 |
+	}
+	{
+	b'1 |
+	}
+	}
+	\repeat volta 2 {
+	a'4 b'8 cis''8 d''8 dis''8 e''4 |
+	e''8 fis''8 \tuplet 3/2 { d''16 e''16 d''16 } cis''8 \tuplet 3/2 { d''16 fis''16 d''16 } cis''8 b'4 |
+	a'4 b'8 a'8 cis''8 d''8 e''4 |
+	e''8 fis''8 d''8 cis''8 b'2 |
+	}
+	\repeat volta 2 {
+	fis''2 e''2 |
+	fis''2 e''2 |
+	e''2 d''2 |
+	e''2 d''2 |
+	d''2 cis''2 |
+	d''2 cis''2 |
+	} \alternative {
+	{
+	b'2 cis''2 |
+	d''2 e''2 |
+	}
+	{
+	b'1 |
+	}
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis''4 e''4 fis''4 e''4 |
+	e''4 d''4 e''4 d''4 |
+	d''4 cis''4 d''4 cis''4 |
+	} \alternative {
+	{
+	b'4 cis''4 d''4 e''4 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/2) b'8 cis''8 d''8 e''8 |
+	}
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis''8 e''8 fis''8 e''8 e''8 d''8 e''8 d''8 |
+	d''8 cis''8 d''8 cis''8 b'8 cis''8 d''8 e''8 |
+	fis''8 e''8 fis''8 e''8 e''8 d''8 e''8 d''8 |
+	} \alternative {
+	{
+	d''8 cis''8 d''8 cis''8 b'8 cis''8 d''8 e''8 |
+	}
+	{
+	d''8 cis''8 d''8 cis''8 b'4 fis'4 |
+	}
+	}
+	b'1 |
+	\endBar
+}
+{% endif %}

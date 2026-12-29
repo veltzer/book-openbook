@@ -1,0 +1,129 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Icy"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "82b428d0-005e-584c-a5b0-c7ce1e7b9787"
+location = "TheSession:10808"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/10808#setting20502, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 11, 12, 28.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 4. e4.:7 |
+	a2.:m |
+	s2. |
+	d2.:m | \myEndLine
+	s2. |
+	e2. |
+	e2.:7 |
+	} \alternative {
+	{
+	a4.:m g4. | \myEndLine
+	f4. | \myEndLineVoltaNotLast
+	}
+	{
+	a4.:m d4.:m |
+	a4.:m | \myEndLineVoltaLast
+	}
+	}
+	a4.:7 |
+	d2.:m |
+	g2. |
+	c2. | \myEndLine
+	s2. |
+	b2. |
+	s2. |
+	e2. | \myEndLine
+	e4.:7 a4.:7 |
+	d2.:m |
+	g2. |
+	c2. | \myEndLine
+	a2.:m |
+	d2.:m |
+	e2.:7 |
+	a4.:m d4.:m | \myEndLine
+	a4.:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key a \minor
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) \partial 4. e''4. |
+	a''4. e''4 d''8 |
+	c''8 b'8 c''8 a'8 b'8 c''8 |
+	d''4. a'4 g'8 |
+	f'8 e'8 f'8 d'8 e'8 f'8 |
+	e'4. gis'4 b'8 |
+	e''8 f''8 e''8 d''8 c''8 b'8 |
+	} \alternative {
+	{
+	a'4. ~ a'4. ~ |
+	\set Timing.measureLength = #(ly:make-moment 3/8) a'4. |
+	}
+	{
+	a'4. ~ a'4. ~ |
+	\set Timing.measureLength = #(ly:make-moment 3/8) a'4. |
+	}
+	}
+	\set Timing.measureLength = #(ly:make-moment 3/8) a''4. |
+	\set Timing.measureLength = #(ly:make-moment 3/4) f''8 e''8 f''8 a''8 gis''8 a''8 |
+	d''8 cis''8 d''8 f''8 e''8 f''8 |
+	g''8 fis''8 g''8 a''8 g''8 e''8 |
+	c''4. e''4. |
+	dis''8 b'8 dis''8 fis''8 dis''8 fis''8 |
+	b''4 b''8 a''8 g''8 fis''8 |
+	e''2. ~ |
+	e''4. a''4. |
+	f''8 e''8 f''8 a''8 gis''8 a''8 |
+	d''8 cis''8 d''8 f''8 e''8 f''8 |
+	g''4 dis''8 e''8 g''8 e''8 |
+	c''4. d''4 e''8 |
+	f''4. a''4 f''8 |
+	e''8 f''8 e''8 d''8 c''8 b'8 |
+	a'4. ~ a'4. ~ |
+	\set Timing.measureLength = #(ly:make-moment 3/8) a'4. |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,146 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Marchioness Of Tullibardine"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "6b7bda7b-224d-5f05-a234-5a879394b715"
+location = "TheSession:12695"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/12695#setting21441, march).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode A mixolydian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 5, 6, 10, 12, 13, 17, 18, 22, 24.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 8 s8 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s2.. |
+	}
+	\repeat volta 2 {
+	s8 |
+	s1 |
+	s1 | \myEndLine
+	} \alternative {
+	{
+	s1 |
+	s2.. | \myEndLineVoltaNotLast
+	}
+	{
+	s1 |
+	s2.. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s8 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s2.. |
+	}
+	\repeat volta 2 {
+	s8 |
+	s1 |
+	s1 | \myEndLine
+	} \alternative {
+	{
+	s1 |
+	s2.. | \myEndLineVoltaNotLast
+	}
+	{
+	s1 |
+	s2.. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) \partial 8 e''16 d''16 |
+	cis''8 b'16 a'16 a'32 a'16. cis''32 a'16. cis''32 e''16. a'32 fis''16. e''32 a'16. cis''32 a'16. |
+	g''8 d''16 e''16 d''32 g'16. b'32 g'16. b'32 d''16. g'32 b'16. g''8 b'16 g'16 |
+	cis''8 b'16 a'16 a'32 a'16. cis''32 a'16. cis''32 e''16. a'32 fis''16. e''32 a'16. cis''32 a'16. |
+	\set Timing.measureLength = #(ly:make-moment 7/8) b'32 d''16. g'32 b'16. g''8 d''16 b'16 cis''8 a'16. a'32 a'8 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) g''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) a''8 g''16. fis''32 e''32 a'16. cis''32 a'16. cis''32 e''16. a'32 fis''16. e''32 a'16. cis''32 a'16. |
+	g''8 fis''16 e''16 d''32 g'16. b'32 g'16. b'32 d''16. g'32 b'16. g''8 b'16 g'16 |
+	} \alternative {
+	{
+	a'32 a''16. g''32 a''16. e''32 a'16. cis''32 a'16. cis''32 e''16. a'32 fis''16. e''32 a'16. cis''32 a'16. |
+	\set Timing.measureLength = #(ly:make-moment 7/8) b'32 d''16. g'32 b'16. g''8 d''16 b'16 cis''8 a'16. a'32 a'8 |
+	}
+	{
+	cis''8 b'16 cis''16 d''8 cis''16 d''16 e''8 d''16 fis''16 e''32 a'16. cis''32 a'16. |
+	\set Timing.measureLength = #(ly:make-moment 7/8) b'32 d''16. g'32 b'16. g''8 d''16 b'16 cis''8 a'16. a'32 a'8 |
+	}
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) a''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) a'32 a'16. cis''32 a'16. e''32 a'16. cis''32 a'16. cis''32 e''16. a'32 fis''16. e''32 a'16. cis''32 a'16. |
+	cis''32 e''16. a'32 e''16. b'32 g'16. d''32 g'16. b'32 d''16. g'32 b'16. g''8 b'16 g'16 |
+	a'32 a'16. cis''32 a'16. e''32 a'16. cis''32 a'16. cis''32 e''16. a'32 fis''16. e''32 a'16. cis''32 a'16. |
+	\set Timing.measureLength = #(ly:make-moment 7/8) b'32 d''16. g'32 b'16. g''8 d''16 b'16 cis''8 a'16. a'32 a'8 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) g''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) a''16. e''32 cis''32 e''16. a'16. e''32 cis''32 a'16. cis''32 e''16. a'16. fis''32 e''32 a'16. cis''32 a'16. |
+	g''16. d''32 b'32 d''16. g'16. d''32 b'32 g'16. b'32 d''16. g'32 b'16. g''8 b'16 g'16 |
+	} \alternative {
+	{
+	a''16. e''32 cis''32 e''16. a'16. e''32 cis''32 a'16. cis''32 e''16. a'16. fis''32 e''32 a'16. cis''32 a'16. |
+	\set Timing.measureLength = #(ly:make-moment 7/8) b'32 d''16. g'32 b'16. g''8 d''16 b'16 cis''8 a'16. a'32 a'8 |
+	}
+	{
+	cis''8 b'16 d''16 cis''32 a'16. e''32 a'16. cis''32 e''16. a'16. fis''32 e''32 a'16. cis''32 a'16. |
+	\set Timing.measureLength = #(ly:make-moment 7/8) b'32 d''16. g'32 b'16. g''8 d''16 b'16 cis''8 a'16. a'32 a'8 |
+	}
+	}
+	\endBar
+}
+{% endif %}

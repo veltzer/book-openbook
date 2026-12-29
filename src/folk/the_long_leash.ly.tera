@@ -1,0 +1,98 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Long Leash"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "a0c693d7-ebee-5950-9278-83f1b4e63f79"
+location = "TheSession:2436"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/2436#setting2436, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d1 |
+	s1 |
+	g1 |
+	a1 | \myEndLine
+	d1 |
+	b1:m |
+	g1 |
+	e4:m a4 d2 | \myEndLine
+	}
+	\repeat volta 2 {
+	d1 |
+	b1:m |
+	g1 |
+	s2 a2 | \myEndLine
+	d1 |
+	b1:m |
+	g2 d2 |
+	g4 a4 d2 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+	d''4 a''4 g''4 e''4 |
+	d''4 b'4 a'2 |
+	b'4 g'4 b'4 d''4 |
+	a'4 b'4 cis''2 |
+	d''4 a''4 g''4 a''4 |
+	fis''4 g''4 a''4 a'4 |
+	b'4 cis''4 d''4 fis''4 |
+	b'4 a'4 d''2 |
+	}
+	\repeat volta 2 {
+	d''4 fis''8 g''8 a''4 b'4 |
+	b'4 d''8 e''8 fis''4 a'4 |
+	b'4 d''4 fis''4 g'4 |
+	b'4 d''8 cis''8 b'4 a'4 |
+	d''4 fis''8 g''8 a''4 d''4 |
+	b'4 d''8 e''8 fis''4 a''4 |
+	b'4 d''4 fis''4 d''4 |
+	b'4 cis''4 d''2 |
+	}
+	\endBar
+}
+{% endif %}

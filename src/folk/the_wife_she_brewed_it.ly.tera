@@ -1,0 +1,97 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Wife She Brewed It"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "0f9d77a7-c283-5f40-9510-dd48cb45c6d1"
+location = "TheSession:9436"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/9436#setting9436, strathspey).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s2.. |
+	s8 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s2.. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\partial 8 e'8 |
+	a'4 gis'8. a'16 fis'8. a'16 e'4 |
+	a'4 cis''8. e''16 a''4 gis''8. a''16 |
+	a'4 gis'8. a'16 fis'8. a'16 e'4 |
+	b'16 b'8. cis''8. a'16 b'4 e''4 |
+	a'4 gis'8. a'16 fis'8. a'16 e'4 |
+	a'16 a'8. cis''8. e''16 a''4 e''4 |
+	fis''8. e''16 fis''8. gis''16 a''8. e''16 cis''8. a'16 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) b'8. a'16 b'8. cis''16 a'4. |
+	\set Timing.measureLength = #(ly:make-moment 1/8) e''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) cis''8. d''16 e''8. cis''16 a'8. b'16 cis''8. a'16 |
+	fis'16 b'8. b'8. gis'16 a'8. gis'16 fis'8. e'16 |
+	a'8. b'16 cis''8. d''16 cis''8. d''16 e''8. fis''16 |
+	e''16 cis''8. b'8. a'16 b'4 e''8. d''16 |
+	cis''8. d''16 e''8. cis''16 a'8. b'16 cis''8. a'16 |
+	fis'16 b'8. b'8. gis'16 a'8. gis'16 fis'8. e'16 |
+	a'8. b'16 cis''8. d''16 e''8. fis''16 gis''8. a''16 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) e''16 cis''8. b'8. cis''16 a'4. |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,95 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Banna Strand"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "ea98930d-6630-54bc-a445-2584092057c7"
+location = "TheSession:24737"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/24737#setting51656, march).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 4, 6, 10, 14, 18.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	g2 d2 |
+	fis1:m |
+	s2. | \myEndLine
+	g1 |
+	d2. |
+	c1 |
+	d1 | \myEndLine
+	g2 c2 |
+	d2. |
+	c1 |
+	d1 | \myEndLine
+	g2 c2 |
+	d2. |
+	g2 d2 |
+	fis1:m | \myEndLine
+	g1 |
+	d2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\partial 4 a'4 |
+	g'4 fis'4 d'4 e'4 |
+	fis'4 g'4 a'2 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) a'2 fis'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) g'4 fis'4 d'4 d'4 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d'2 b'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) c''4 b'4 c''4 a'4 |
+	d''4 c''4 a'4. fis'8 |
+	g'4 g'4 c''4. b'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) a'2 b'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) c''4 b'4 c''4 a'4 |
+	d''4 c''4 a'4. fis'8 |
+	g'4 g'4 c''4. b'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) a'2 fis'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) g'4 fis'4 d'4 e'4 |
+	fis'4 g'4 a'4 fis'4 |
+	g'4 fis'4 d'4 d'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) d'2 |
+	\endBar
+}
+{% endif %}

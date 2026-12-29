@@ -1,0 +1,126 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Alborada De Veiga"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "15da230d-6c55-5a70-8e3e-0dcb67b2fb8b"
+location = "TheSession:16992"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/16992#setting32436, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 2.. s2.. |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+	\partial 2.. r2 r8 a'4 |
+	d''2 cis''8 d''8 b'8 cis''8 |
+	a'2 fis'4 a'4 |
+	d''2 cis''8 d''8 b'8 cis''8 |
+	a'2. fis'4 |
+	g'8 a'8 b'8 a'8 g'8 fis'8 e'8 g'8 |
+	fis'4. g'8 a'4 fis'4 |
+	g'8 a'8 b'8 a'8 g'8 fis'8 e'8 g'8 |
+	fis'2. a'4 |
+	d''2 cis''8 d''8 b'8 cis''8 |
+	a'2 fis'4 a'4 |
+	d''2 cis''8 d''8 b'8 cis''8 |
+	a'2. fis'4 |
+	g'8 a'8 b'8 a'8 g'8 fis'8 e'8 g'8 |
+	fis'4. g'8 a'4 fis'4 |
+	e'8 fis'8 g'8 fis'8 e'8 d'8 cis'8 e'8 |
+	d'2. a'4 |
+	g'8 a'8 g'8 fis'8 e'4 a'4 |
+	fis'4. g'8 a'4 d''4 |
+	e''4. d''8 cis''8 d''8 e''8 cis''8 |
+	d''2. a'4 |
+	g'8 a'8 g'8 fis'8 e'4 a'4 |
+	fis'8 e'8 fis'8 g'8 a'4 d'4 |
+	e'8 fis'8 e'8 d'8 cis'8 d'8 e'8 cis'8 |
+	} \alternative {
+	{
+	d'2. a'4 |
+	}
+	{
+	d'2 fis'4 e'4 |
+	}
+	}
+	\endBar
+}
+{% endif %}

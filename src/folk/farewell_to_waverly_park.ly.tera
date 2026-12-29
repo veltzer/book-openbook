@@ -1,0 +1,123 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Farewell To Waverly Park"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "f091f8e8-6ff4-5475-a993-238b812c03fa"
+location = "TheSession:19413"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/19413#setting38241, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode A dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key e \minor
+
+	\partial 4 c''8 d''8 |
+	\repeat volta 2 {
+	e''4 c''8 e''8 a'8 e''8 e''8 es''8 |
+	d''4 b'8 d''8 g'8 d''8 b'8 d''8 |
+	d''4 a'8 d''8 fis'8 d''8 a'8 d''8 |
+	c''4 a'8 c''8 f'8 c''8 a'8 c''8 |
+	e''4 c''8 e''8 a'8 e''8 e''8 es''8 |
+	d''4 b'8 d''8 g'8 d''8 b'8 d''8 |
+	d''4 bes'8 d''8 g'8 d''8 bes'8 d''8 |
+	c''8 a'8 f'8 g'8 a'8 g'8 g'4 |
+	}
+	\repeat volta 2 {
+	d''4 bes'8 d''8 g'8 d''8 bes'8 d''8 |
+	d''4 a'8 d''8 f'8 d''8 a'8 d''8 |
+	c''4 a'8 c''8 f'8 c''8 a'8 c''8 |
+	e''8 g''8 c''8 e''8 d''8 g'8 c''8 d''8 |
+	e''4 c''8 e''8 a'8 e''8 e''8 es''8 |
+	d''4 b'8 d''8 g'8 d''8 b'8 d''8 |
+	d''4 bes'8 d''8 g'8 d''8 bes'8 d''8 |
+	c''8 a'8 f'8 g'8 a'8 g'8 g'4 |
+	}
+	\repeat volta 2 {
+	es''4 bes'8 es''8 g'8 es''8 bes'8 es''8 |
+	es''4 c''8 es''8 as'8 es''8 c''8 es''8 |
+	d''4 bes'8 d''8 g'8 d''8 bes'8 d''8 |
+	d''4 a'8 d''8 fis'8 d''8 a'8 d''8 |
+	e''4 c''8 e''8 a'8 e''8 e''8 es''8 |
+	d''4 b'8 d''8 g'8 d''8 b'8 d''8 |
+	d''4 a'8 d''8 fis'8 d''8 a'8 d''8 |
+	c''8 a'8 fis'8 g'8 a'8 g'8 g'4 |
+	}
+	\endBar
+}
+{% endif %}

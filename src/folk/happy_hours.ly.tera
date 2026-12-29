@@ -1,0 +1,144 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Happy Hours"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "7fe01a65-d274-55ce-ba29-94ce6517341c"
+location = "TheSession:13917"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/13917#setting25069, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 16.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1*17/16 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key g \major
+
+	\partial 4 b'16 c''16 cis''16 d''16 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) e''8 d''8 c''8 b'8 d''8 a'8 a'16 b'16 c''16 d''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis''8. e''16 e''8 cis''8 e''8 b'8 b'16 cis''16 cis''16 d''16 |
+	\set Timing.measureLength = #(ly:make-moment 17/16) g''8. fis''16 a''8. g''16 g''8 a'8. a'16 b'16 c''16 d''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis''8 fis''8 fis''8. e''16 e''8 d''8 b'16 c''16 cis''16 d''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) e''8 d''8 c''8 b'8 d''8 a'8 a'16 b'16 c''16 d''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis''8. e''16 e''8 cis''8 e''8 b'8 b'16 cis''16 cis''16 d''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) g''4 fis''8 g''8 a''8 a''8 a''16 g''16 fis''16 e''16 |
+	} \alternative {
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/1) d''16 cis''16 d''16 e''16 d''16 cis''16 b'16 a'16 g'4 b'16 cis''16 cis''16 d''16 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/1) d''16 cis''16 d''16 e''16 d''16 cis''16 b'16 a'16 g'4 d''8. e''16 |
+	}
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) d''16 b'16 g'16 b'16 d''16 b'16 e''16 b'16 d''16 b'16 g'16 b'16 d''16 b'16 e''16 b'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) c''16 a'16 fis'16 a'16 c''16 a'16 d''16 c''16 b'16 a'16 g'16 fis'16 g'16 a'16 b'16 c''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) d''16 b'16 g'16 b'16 d''16 b'16 e''16 d''16 d''16 b'16 g'16 b'16 d''8 cis''16 d''16 |
+	} \alternative {
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis''16 e''16 d''16 c''16 b'16 d''16 c''16 a'16 g'4 d''8. e''16 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis''16 e''16 d''16 c''16 b'16 d''16 c''16 a'16 g'4 fis'8 g'8 |
+	}
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) a'8 fis'16 a'16 fis''16 e''16 d''16 c''16 b'8 g'16 b'16 g''16 fis''16 e''16 d''16 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) c''16 d''16 c''16 b'16 a'16 g'16 fis'16 e'16 d'8 fis'16 b'16 a'8 fis'16 g'16 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) a'8 fis'16 a'16 fis''16 e''16 d''16 c''16 b'8 g'16 b'16 g''16 fis''16 e''16 d''16 |
+	} \alternative {
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/1) c''16 d''16 c''16 b'16 a'16 g'16 fis'16 e'16 d'8 fis'16 a'16 d''8 fis'16 g'16 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/1) c''16 d''16 c''16 b'16 a'16 g'16 fis'16 e'16 d'8 fis'16 a'16 d''8 d''8 |
+	}
+	}
+	\endBar
+}
+{% endif %}

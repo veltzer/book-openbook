@@ -1,0 +1,102 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Bill Sullivan's"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "ce6f781c-ceb8-5215-b8ee-8bf4d7d21944"
+location = "TheSession:26758"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/26758#setting57906, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key a \major
+
+	\partial 4 gis''8 fis''16 e''16 |
+	\repeat volta 2 {
+	e''8 a'8 a'8 cis''8 b'8 a'8 |
+	e''8 a'8 a'8 cis''8 b'8 a'8 |
+	fis''8 a''8 fis''8 e''8 cis''8 a'8 |
+	b'8 a'8 b'8 cis''4 d''8 |
+	e''8 a'8 a'8 cis''8 b'8 a'8 |
+	e''8 a'8 a'8 cis''8 b'8 a'8 |
+	fis''8 a''8 fis''8 e''8 cis''8 b'8 |
+	cis''8 a'8 a'8 a'4 b'8 |
+	}
+	\repeat volta 2 {
+	cis''4 e''8 e''8 cis''8 e''8 |
+	fis''8 a''8 a''8 a''4 fis''8 |
+	e''8 fis''8 e''8 e''8 cis''8 a'8 |
+	b'8 a'8 b'8 cis''4 d''8 |
+	e''8 fis''8 e''8 e''8 cis''8 e''8 |
+	fis''8 a''8 a''8 a''4 fis''8 |
+	e''8 cis''8 a'8 b'8 a'8 b'8 |
+	cis''8 a'8 a'8 a'4. |
+	}
+	\endBar
+}
+{% endif %}

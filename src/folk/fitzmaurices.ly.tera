@@ -1,0 +1,179 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Fitzmaurice's"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "3ca4edfc-8777-5f7d-b656-f2bb4e2f2ea9"
+location = "TheSession:5406"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/5406#setting5406, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept the written key and meter changes at source measures 11, 36.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	} \alternative {
+	{
+	s2 | \myEndLineVoltaNotLast
+	}
+	{
+	s2 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	}
+	\repeat volta 2 {
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	} \alternative {
+	{
+	s2 | \myEndLineVoltaNotLast
+	}
+	{
+	s2 | \myEndLineVoltaLast
+	}
+	}
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key g \major
+
+	\partial 8 d'8 |
+	\repeat volta 2 {
+	g'8 g'8 fis'16 g'16 a'16 fis'16 |
+	g'8 g''8 e''16 fis''16 g''16 e''16 |
+	d''16 e''16 d''16 b'16 g'16 a'16 b'16 g'16 |
+	a'16 b'16 a'16 fis'16 d'16 e'16 \tuplet 3/2 { fis'16 e'16 d'16 } |
+	g'8 g'16 g'16 fis'16 g'16 a'16 fis'16 |
+	g'8 g''8 e''16 fis''16 g''16 e''16 |
+	d''16 e''16 d''16 b'16 g'16 a'16 b'16 g'16 |
+	} \alternative {
+	{
+	a'16 fis'16 d'16 fis'16 g'16 d'16 d'16 d'16 |
+	}
+	{
+	a'16 fis'16 d'16 fis'16 g'8. g'16 |
+	}
+	}
+	\repeat volta 2 {
+	\key d \major a'8 fis'16 g'16 a'16 b'16 cis''16 d''16 |
+	d''8 cis''8 cis''8 r8 |
+	g'16 g'16 g'16 g'16 b'16 b'16 b'16 b'16 |
+	fis'8 fis'16 fis'16 fis'8. a'16 |
+	a'8 fis'16 g'16 a'16 b'16 cis''16 d''16 |
+	b'8 g'16 a'16 a'16 b'16 cis''16 d''16 |
+	g''16 fis''16 g''16 e''16 cis''16 a'16 b'16 cis''16 |
+	d''16 b'16 a'16 fis'16 d'8. a'16 |
+	}
+	\repeat volta 2 {
+	fis''4 fis''16 e''16 d''16 b'16 |
+	a'8 a'8 a'8. a'16 |
+	b'8 b'8 b'16 cis''16 d''16 b'16 |
+	a'8 d''8 fis''8 d''8 |
+	cis''4. b'16 cis''16 |
+	d''4. cis''8 |
+	b'4 ~ b'16 cis''16 d''16 b'16 |
+	e''8 cis''8 b'8 a'8 |
+	fis''8 fis''8 fis''16 e''16 d''16 b'16 |
+	a'8 a'8 a'8. a'16 |
+	b'8 b'8 b'16 cis''16 d''16 e''16 |
+	fis''4 fis''8 fis''8 |
+	g''8 g''8 g''8 fis''16 e''16 |
+	a''8 a''8 a''8 fis''16 d''16 |
+	b'8 r8 cis''8 r8 |
+	} \alternative {
+	{
+	d''8 a'8 b'8 a'8 |
+	}
+	{
+	d''8 d'16 d'16 e'8 d'8 |
+	}
+	}
+	\key g \major g'8 g'8 fis'16 g'16 a'16 fis'16 |
+	g'8 g''8 e''16 fis''16 g''16 e''16 |
+	d''16 e''16 d''16 b'16 g'16 a'16 b'16 g'16 |
+	a'16 b'16 a'16 fis'16 d'16 e'16 \tuplet 3/2 { fis'16 e'16 d'16 } |
+	g'8 g'16 g'16 fis'16 g'16 a'16 fis'16 |
+	g'8 g''8 e''16 fis''16 g''16 e''16 |
+	d''16 e''16 d''16 b'16 g'16 a'16 b'16 g'16 |
+	a'16 fis'16 d'16 fis'16 g'8. r16 |
+	\endBar
+}
+{% endif %}

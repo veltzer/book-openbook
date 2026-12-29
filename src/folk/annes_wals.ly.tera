@@ -1,0 +1,102 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Anne's Wals"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "56227435-1722-5e7a-8e4e-7667b86f8e32"
+location = "TheSession:12790"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/12790#setting21725, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept the written key and meter changes at source measures 1, 9.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 1.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	}
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key d \major
+
+	\repeat volta 2 {
+	\time 8/8 \set Timing.measureLength = #(ly:make-moment 1/1) fis'8 e'8 d'8 a'4 g'8 fis'8 e'8 |
+	d'8 cis'8 d'8 a'4 cis'8 cis'8 d'8 |
+	b8 fis'8 b8 g'4 b'8 fis'8 e'8 |
+	fis'8 e'8 fis'8 g'8 a'8 b'8 a'8 g'8 |
+	}
+	\repeat volta 2 {
+	d''8 cis''8 d''8 a'4 g'8 fis'8 e'8 |
+	d'8 cis'8 d'8 fis'4 e'8 d'8 cis'8 |
+	b8 fis'8 b8 g'4 b'8 fis'8 e'8 |
+	fis'8 e'8 fis'8 g'4 fis'8 e'4 |
+	}
+	\key f \major f'8. bes'16 f''8 e''8. f''16 e''8 d''8 c''8 |
+	bes'8. c''16 bes'8 \tuplet 2/3 { a'8 f'8 } d'8 f'8 |
+	bes'8 d''8 f''8 e''8. f''16 e''8 d''8 c''8 |
+	bes'8. c''16 bes'8 bes'4. bes'4 |
+	bes'8 d''8 f''8 e''8. f''16 e''8 d''8 c''8 |
+	bes'8. c''16 bes'8 \tuplet 2/3 { a'8 f'8 } d'8 f'8 |
+	a'8 c''8 d''8 f''8 e''8 d''8 c''8 a'8 |
+	f'8 c''8 g'8 fis'4. fis'4 |
+	\endBar
+}
+{% endif %}

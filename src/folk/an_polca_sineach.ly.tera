@@ -1,0 +1,129 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "An Pólca Síneach"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "fee85456-4c55-5694-bd51-c014edabd813"
+location = "TheSession:16719"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/16719#setting31843, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept the written key and meter changes at source measure 17.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	}
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key d \major
+
+	\repeat volta 2 {
+	r8 a'8 a'8 fis'8 |
+	d'4 d'8 d'8 |
+	b8 d'8 fis'8 b8 |
+	d'4 d'8 d'8 |
+	b8 d'8 fis'8 b8 |
+	d'4 d'8 d'8 |
+	fis'8 a'8 a'8 fis'8 |
+	e'2 |
+	r8 a'8 a'8 fis'8 |
+	d'4 d'8 d'8 |
+	b8 d'8 fis'8 b8 |
+	d'4 d'8 d'8 |
+	fis'8 d'8 a'8 d'8 |
+	b'8 fis'8 a'8 d'8 |
+	fis'8 d'8 e'8 cis'8 |
+	d'2 |
+	}
+	\key a \major e'4 cis'8 e'8 |
+	a'8 e'8 e'8 e'8 |
+	b'8 e'8 e'8 e'8 |
+	cis''8 e'8 e'8 e'8 |
+	d''8 e'8 e'8 e'8 |
+	e'8 d''8 d''8 d''8 |
+	cis''8 b'8 gis'8 b'8 |
+	a'2 |
+	e'8 e'8 e'8 e'8 |
+	e'8 a'8 a'8 a'8 |
+	b'8 b'8 a'8 b'8 |
+	cis''4 a'4 |
+	e'8 e'8 e'8 e'8 |
+	e'8 d''8 d''8 d''8 |
+	cis''8 b'8 gis'8 b'8 |
+	a'2 |
+	\endBar
+}
+{% endif %}

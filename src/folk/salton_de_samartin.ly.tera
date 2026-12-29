@@ -1,0 +1,139 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Saltón De Samartín"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "20c00c6d-1d86-5c92-b13b-9043943d68e6"
+location = "TheSession:19872"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/19872#setting39913, three-two).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept the written key and meter changes at source measures 1, 10.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	s1 |
+	s1 |
+	\repeat volta 2 {
+	s1 | \myEndLine
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/2
+	\key b \minor
+
+	\repeat volta 2 {
+	\time 3/4 \set Timing.measureLength = #(ly:make-moment 3/4) b'4 b'4 b'8 cis''8 |
+	d''8 b'8 cis''2 |
+	d''4 d''4 d''8 e''8 |
+	fis''8 d''8 e''2 |
+	a''4 a''4 a''4 |
+	g''8 fis''8 e''2 |
+	fis''4 fis''4 fis''4 |
+	} \alternative {
+	{
+	e''8 d''8 cis''2 |
+	}
+	{
+	e''8 d''8 cis''4. a'8 |
+	}
+	}
+	\repeat volta 2 {
+	\time 4/4 \set Timing.measureLength = #(ly:make-moment 1/1) d''8 cis''8 d''8 e''8 fis''8 g''8 fis''8 d''8 |
+	} \alternative {
+	{
+	e''8 d''8 cis''8 e''8 d''4. a'8 |
+	}
+	{
+	e''8 d''8 cis''8 e''8 d''4. e''8 |
+	}
+	}
+	fis''8 g''4 g''8 g''4 b'8 e''8 |
+	fis''8 g''4 g''8 g''4 a''8 g''8 |
+	fis''8 a''8 e''8 g''8 fis''4. fis''8 |
+	\repeat volta 2 {
+	g''8 fis''8 e''8 g''8 fis''8 e''8 d''8 fis''8 |
+	} \alternative {
+	{
+	e''8 d''8 cis''8 e''8 d''4. fis''8 |
+	}
+	{
+	e''8 d''8 cis''8 e''8 d''2 |
+	}
+	}
+	\endBar
+}
+{% endif %}

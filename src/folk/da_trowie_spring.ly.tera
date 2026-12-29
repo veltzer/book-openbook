@@ -1,0 +1,115 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Da Trowie Spring"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "e4c00b9d-bea5-52bf-9259-d606fb3254bd"
+location = "TheSession:15653"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/15653#setting29369, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode D mixolydian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	d'4 d'8 d'8 b'4 g'8 a'8 |
+	b'8 d''8 b'8 g'8 a'8 g'8 e'4 |
+	} \alternative {
+	{
+	d'4 d'8 d'8 b'4. a'8 |
+	g'8 e'8 d'8 b8 g4. e'8 |
+	}
+	{
+	d'8 e'8 g'8 a'8 b'4 d''8 b'8 |
+	a'8 g'8 a'8 b'8 d''4 b'8 d''8 |
+	}
+	}
+	\repeat volta 2 {
+	e''8 d''8 b'8 d''8 g'4 b'8 d''8 |
+	e''8 d''8 b'8 g'8 a'8 g'8 e'4 |
+	} \alternative {
+	{
+	e''8 d''8 b'8 d''8 g'4 a'8 b'8 |
+	a'4. b'8 d''4 b'8 d''8 |
+	}
+	{
+	d'8 e'8 g'8 a'8 b'4 d''8 b'8 |
+	a'8 g'8 e'8 d'8 b4 a4 |
+	}
+	}
+	g4 g8 g8 g2 |
+	\endBar
+}
+{% endif %}

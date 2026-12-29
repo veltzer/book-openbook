@@ -1,0 +1,103 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Over Across The Mountains"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "1cb87774-bfd1-5a4c-92a2-15f8bc11f541"
+location = "TheSession:6082"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/6082#setting6082, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 8 s8 |
+	d2. |
+	g2. |
+	e4.:m a4. | \myEndLine
+	d4. a4. |
+	d4. a4. |
+	b4.:m g4. |
+	d4. b4.:m | \myEndLine
+	a4.:7 d4 |
+	}
+	\repeat volta 2 {
+	s8 |
+	d4. b4.:m |
+	a4. d4. | \myEndLine
+	g2. |
+	d4. a4. |
+	d4. b4.:m |
+	g4. d4. | \myEndLine
+	a4. d4. |
+	a4.:7 d4 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key d \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) \partial 8 d'8 |
+	d'8 fis'8 a'8 d''8 e''8 fis''8 |
+	d''8 a'8 g'8 g'8 fis'8 d'8 |
+	g'4 cis'8 cis'8 d'8 e'8 |
+	fis'8 g'8 a'8 fis'8 e'8 e'8 |
+	d'8 fis'8 a'8 cis''8 d''8 e''8 |
+	g''8 fis''8 d''8 d''8 cis''8 a'8 |
+	a'4 d'8 d'8 e'8 fis'8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) g'8 e'8 cis'8 d'4 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) a'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''8 cis''8 a'8 d''8 cis''8 a'8 |
+	g'8 a'8 cis''8 d''8 a'8 fis'8 |
+	g'4 g'8 g'8 fis'8 g'8 |
+	a'8 fis'8 d'8 e'4 a'8 |
+	d''8 cis''8 a'8 d''8 cis''8 a'8 |
+	g'8 a'8 cis''8 d''8 a''8 fis''8 |
+	g''8 e''8 cis''8 d''8 a'8 fis'8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) g'8 a'8 e'8 d'4 |
+	}
+	\endBar
+}
+{% endif %}

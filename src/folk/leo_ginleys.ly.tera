@@ -1,0 +1,127 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Leo Ginley's"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "08dc5dba-b15a-5618-977e-cae7e5b26bbe"
+location = "TheSession:4861"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/4861#setting4861, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 19.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 8 s8 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	} \alternative {
+	{
+	s2.. | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s2.. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) \partial 8 b'8 |
+	d''8 b'8 \tuplet 3/2 { b'8 c''8 b'8 } g'8 b'8 d''8 b'8 |
+	c''4 d''8 c''8 b'8 g''8 fis''8 e''8 |
+	d''8 b'8 \tuplet 3/2 { b'8 c''8 b'8 } g'8 b'8 d''8 b'8 |
+	\tuplet 3/2 { a'8 b'8 a'8 } g'8 a'8 b'8 g'8 g'8 b'8 |
+	d''8 b'8 \tuplet 3/2 { b'8 c''8 b'8 } g'8 b'8 d''8 b'8 |
+	c''4 d''8 c''8 b'8 g''8 fis''8 e''8 |
+	d''8 b'8 \tuplet 3/2 { b'8 c''8 b'8 } g'8 b'8 d''8 b'8 |
+	} \alternative {
+	{
+	\set Timing.measureLength = #(ly:make-moment 7/8) \tuplet 3/2 { a'8 b'8 a'8 } g'8 a'8 b'8 g'8 g'8 |
+	}
+	{
+	\tuplet 3/2 { a'8 b'8 a'8 } g'8 a'8 b'8 g'8 g'4 |
+	}
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) g''8 fis''8 g''8 d''8 b'8 g'8 b'8 d''8 |
+	g''4 d''8 g''8 fis''8 a''8 a''8 fis''8 |
+	g''8 fis''8 g''8 d''8 \tuplet 3/2 { b'8 c''8 d''8 } b'8 d''8 |
+	c''8 a'8 fis'8 a'8 b'8 g'8 g'8 b'8 |
+	g''8 fis''8 g''8 d''8 b'8 g'8 b'8 d''8 |
+	g''4 fis''8 g''8 fis''8 a''8 a''8 fis''8 |
+	g''8 fis''8 g''8 d''8 b'8 c''8 d''8 b'8 |
+	} \alternative {
+	{
+	\tuplet 3/2 { a'8 b'8 a'8 } g'8 a'8 b'8 g'8 g'8 r8 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 7/8) \tuplet 3/2 { a'8 b'8 a'8 } g'8 a'8 b'8 g'8 g'8 |
+	}
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,115 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Boyne Bridge"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "6f3946fb-887a-5282-9065-9c2d4d535533"
+location = "TheSession:13344"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/13344#setting23360, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 5, 6, 8, 9, 13, 14, 18, 22, 23, 27.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s2.. |
+	s2.. |
+	s1 |
+	s2.. | \myEndLine
+	s4 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s2. |
+	s4 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s2.. |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s2. |
+	s4 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \minor
+
+	e'8 a'8 a'8 a'8 cis''8 e''8 e''4 |
+	d''4 e''8 d''8 cis''8 a'8 a'8 g'8 |
+	e'8 d'8 d'8 d'8 g'8 e'8 e'8 e'8 |
+	d'8 e'8 e'8 d'8 cis''8 a'8 a'4 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) e'8 a'8 a'8 a'8 cis''8 e''8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) d''8 g''8 e''8 d''8 cis''8 a'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) d''8 e''8 a''8 g''8 e''8 d''8 cis''8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) b'8 cis''8 a'8 g'8 e'8 d'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/4) e'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis'8 d'8 d'8 d'8 g'8 a'8 a'8 g'8 |
+	fis'8 d'8 d'8 fis'8 e'8 cis''8 a'4 |
+	fis'8 d'8 d'8 d'8 g'8 a'8 a'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) fis'8 d'8 e'8 cis'8 d'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/4) e'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis'8 d'8 d'8 d'8 g'8 a'8 a'8 g'8 |
+	fis'8 d'8 d'8 fis'8 e'8 cis''8 a'4 |
+	fis'8 a'8 g'8 b'8 a'8 b'8 cis''8 d''8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) e''8 d''8 cis''8 a'8 g'4. |
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis''8 d''8 d''8 fis''8 e''8 cis''8 a'8 g'8 |
+	e'8 fis'8 fis'8 d'8 e'8 a'8 a'4 |
+	fis''8 d''8 d''8 fis''8 e''8 cis''8 a'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) e'8 a'8 g'8 e'8 d'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/4) e''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis''8 d''8 d''8 fis''8 e''8 cis''8 a'8 g'8 |
+	e'8 fis'8 fis'8 d'8 e'8 a'8 a'4 |
+	fis'8 d'8 d'8 d'8 g'8 a'8 a'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) e'8 a'8 g'8 e'8 d'4 |
+	\endBar
+}
+{% endif %}

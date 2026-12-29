@@ -1,0 +1,124 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Marmalade"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "e5241d93-a831-5fe4-824c-25207104ece6"
+location = "TheSession:14282"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/14282#setting33671, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	g2 |
+	s2 |
+	c2 | \myEndLine
+	g2 |
+	g2 |
+	s2 |
+	c4 d4 | \myEndLine
+	} \alternative {
+	{
+	g2 | \myEndLineVoltaNotLast
+	}
+	{
+	g2 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	g2 |
+	d2 |
+	s2 |
+	g2 | \myEndLine
+	g2 |
+	c2 |
+	d2 |
+	} \alternative {
+	{
+	g2 | \myEndLineVoltaNotLast
+	}
+	{
+	g2 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key g \major
+
+	\partial 8 d'8 |
+	\repeat volta 2 {
+	g'8 g'8 g'16 a'16 b'16 c''16 |
+	d''8 d''8 d''8 e''16 d''16 |
+	c''8 c''8 c''8 d''16 c''16 |
+	b'8 b'8 b'8. a'16 |
+	g'8 g'8 g'16 a'16 b'16 c''16 |
+	d''8 d''8 d''8 e''16 d''16 |
+	c''8 a'8 a'8 fis'8 |
+	} \alternative {
+	{
+	a'8 g'8 g'8 d'8 |
+	}
+	{
+	a'8 g'8 g'8 d''8 |
+	}
+	}
+	\repeat volta 2 {
+	e''8 d''8 b'8 g'8 |
+	g'8 fis'8 fis'8 d''8 |
+	e''8 d''8 c''8 a'8 |
+	a'8 g'8 g'8 b'16 d''16 |
+	g''8 g''8 g''8 a''16 g''16 |
+	fis''8 e''8 e''8. e''16 |
+	d''8 b'16 d''16 c''16 a'16 fis'16 g'16 |
+	} \alternative {
+	{
+	a'8 g'8 g'8 d''8 |
+	}
+	{
+	a'8 g'8 g'8 d'8 |
+	}
+	}
+	\endBar
+}
+{% endif %}

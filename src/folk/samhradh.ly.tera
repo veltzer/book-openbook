@@ -1,0 +1,137 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Samhradh"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "6b2d7b38-fd88-58a7-8e3d-c5debffea188"
+location = "TheSession:22029"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/22029#setting44320, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode E dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	} \alternative {
+	{
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	} \alternative {
+	{
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key b \minor
+
+	\repeat volta 2 {
+	b'4 e'4 e'2 |
+	g'4 b'4 d''4 b'4 |
+	cis''2 a'4 b'4 |
+	cis''4 a'4 b'4 cis''4 |
+	} \alternative {
+	{
+	b'4 e'4 g'4 b'4 |
+	d''4 g'4 b'4 d''4 |
+	cis''8 b'8 a'4 b'4 cis''4 |
+	b'4 a'4 fis'4 a'4 |
+	}
+	{
+	b'4 g'4 a'4 fis'4 |
+	g'4 e'4 fis'4 d'4 |
+	b4 cis'4 d'4 e'4 |
+	fis'4 e'4 e'2 |
+	}
+	}
+	\repeat volta 2 {
+	g'4 a'4 b'4 cis''4 |
+	d''4 b'4 a'4 c''4 |
+	b'4 e''4 e''4 d''4 |
+	e''2 e''4 fis''4 |
+	} \alternative {
+	{
+	g''8 fis''8 e''4 fis''4 d''4 |
+	e''4 cis''4 d''4 b'4 |
+	cis''4 a'4 b'4 g'4 |
+	fis'1 |
+	}
+	{
+	b''4 g''4 g''2 |
+	a''4 fis''4 fis''2 |
+	e''8 fis''8 g''4 fis''4 d''4 |
+	e''1 |
+	}
+	}
+	\endBar
+}
+{% endif %}

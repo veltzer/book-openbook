@@ -1,0 +1,162 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Waltz For Tich"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "63ab458e-8253-530b-bcaf-527dc564dff5"
+location = "TheSession:16747"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/16747#setting31895, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. |
+	s2. | \myEndLine
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. |
+	s2. |
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key d \major
+
+	\partial 4. a'8 d''8 e''8 |
+	\repeat volta 2 {
+	fis''4. a''8 \tuplet 3/2 { g''8 fis''8 e''8 } |
+	d''4. a'8 d''8 cis''8 |
+	b'4. a'8 \tuplet 3/2 { g'8 a'8 b'8 } |
+	a'4. b'8 a'8 g'8 |
+	fis'4 a'4 d''4 |
+	fis'4 a'4 d''4 |
+	fis'4. e'8 d'4 |
+	e'4. a'8 d''8 e''8 |
+	fis''4. a''8 \tuplet 3/2 { g''8 fis''8 e''8 } |
+	d''4. a'8 d''8 cis''8 |
+	b'4. a'8 \tuplet 3/2 { g'8 a'8 b'8 } |
+	a'4. b'8 a'8 g'8 |
+	fis'4 a'4 d''4 |
+	} \alternative {
+	{
+	e''4. fis''8 e''4 |
+	d''2 d''4 |
+	d''4. a'8 d''8 e''8 |
+	}
+	{
+	e'4. d'8 cis'4 |
+	d'2 d'4 |
+	d'2 a'8 g'8 |
+	}
+	}
+	\repeat volta 2 {
+	fis'4. a'8 \tuplet 3/2 { g'8 fis'8 e'8 } |
+	d'4 fis'8 a'8 d''8 cis''8 |
+	b'4. a'8 \tuplet 3/2 { g'8 a'8 b'8 } |
+	a'4. b'8 a'8 g'8 |
+	fis'4 a'4 d''4 |
+	fis'4. e'8 d'4 |
+	e'2 es'4 |
+	e'2 a'8 g'8 |
+	fis'4. a'8 \tuplet 3/2 { g'8 fis'8 e'8 } |
+	d'4 fis'8 a'8 d''8 cis''8 |
+	b'4. a'8 \tuplet 3/2 { g'8 a'8 b'8 } |
+	a'4. b'8 a'8 g'8 |
+	fis'4 a'4 d''4 |
+	e''4. fis''8 e''4 |
+	d''2. |
+	} \alternative {
+	{
+	d''2 a'8 g'8 |
+	}
+	{
+	d''2. |
+	}
+	}
+	\endBar
+}
+{% endif %}

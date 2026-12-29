@@ -1,0 +1,127 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Mike Coogan's"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "c6b53094-8a32-5ba1-a697-4f10f53104c0"
+location = "TheSession:5789"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/5789#setting5789, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept the written key and meter changes at source measure 11.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	} \alternative {
+	{
+	s2 | \myEndLineVoltaNotLast
+	}
+	{
+	s2 | \myEndLineVoltaLast
+	}
+	}
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key e \minor
+
+	\partial 4 e''8. d''16 |
+	\repeat volta 2 {
+	b'8 e'8 fis'8 d'8 |
+	e'8 d'8 b8 a8 |
+	b8 e'8 e'8 fis'16 e'16 |
+	d'4 e''8. d''16 |
+	b'8 e'8 \tuplet 3/2 { fis'8 e'8 d'8 } |
+	e'8 d'8 b8 a8 |
+	b8 e'8 e'8 fis'8 |
+	} \alternative {
+	{
+	e'4 e''8. d''16 |
+	}
+	{
+	e'4 d'8 e'16 fis'16 |
+	}
+	}
+	\key g \major g'8. fis'16 g'8. b'16 |
+	d''8. e''16 d''8 b'8 |
+	g'8. fis'16 g'8 b'16 d''16 |
+	e''8 fis''16 e''16 d''8 b'16 a'16 |
+	g'8. fis'16 g'8. b'16 |
+	d''8 e''8 d''8 b'16 a'16 |
+	g'8 e'8 fis'16 e'16 d'8 |
+	e'4 d'8 e'16 fis'16 |
+	g'8. fis'16 g'8. b'16 |
+	d''8. e''16 d''8 b'16 a'16 |
+	g'8. fis'16 g'8 b'16 d''16 |
+	e''8 fis''16 e''16 d''8 b'16 d''16 |
+	e''8 d''8 b'8 g'8 |
+	a'16 b'16 g'8 a'8 b'8 |
+	e''8 e'8 fis'16 e'16 d'8 |
+	e'4 e''8. d''16 |
+	\endBar
+}
+{% endif %}

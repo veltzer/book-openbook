@@ -1,0 +1,129 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Lonely Maid"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "c3d3e55d-f9ab-55bc-bca8-a5268b35f2ed"
+location = "TheSession:15291"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/15291#setting28485, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode D mixolydian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept the written key and meter changes at source measure 11.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 11.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 |
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 |
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	d'8 fis'8 a'8 c''8 b'4 a'8 fis'8 |
+	d'8 fis'8 a'8 c''8 b'4 a'8 c''8 |
+	b'8 e'8 e'4 b'8 a'8 fis'8 a'8 |
+	b'8 d''8 c''8 e''8 d''8 b'8 a'8 fis'8 |
+	d'8 fis'8 a'8 c''8 b'4 a'8 fis'8 |
+	d'8 fis'8 a'8 c''8 b'4 a'8 fis'8 |
+	} \alternative {
+	{
+	g'8 a'8 b'8 c''8 d''8 e''8 d''8 c''8 |
+	b'8 a'8 g'8 e'8 fis'8 d'8 d'8 e'8 |
+	}
+	{
+	g'8 a'8 b'8 c''8 d''8 c''8 d''8 b'8 |
+	c''8 a'8 g'8 e'8 fis'8 d'8 d'8 g''8 |
+	}
+	}
+	\repeat volta 2 {
+	\key d \major fis''8 d''8 d''4 fis''8 d''8 a''8 d''8 |
+	fis''8 d''8 d''4 a''8 d''8 fis''8 d''8 |
+	a'4 \tuplet 3/2 { cis''8 b'8 a'8 } e''8 a'8 \tuplet 3/2 { cis''8 b'8 a'8 } |
+	cis''8 d''8 e''8 fis''8 g''8 fis''8 e''8 g''8 |
+	fis''8 d''8 d''4 fis''8 d''8 a''8 d''8 |
+	fis''8 d''8 d''4 a''8 d''8 fis''8 d''8 |
+	\tuplet 3/2 { b'8 cis''8 d''8 } e''8 fis''8 g''8 e''8 cis''8 a'8 |
+	} \alternative {
+	{
+	d''8 fis''8 e''8 cis''8 d''4 d''8 e''8 |
+	}
+	{
+	d''8 fis''8 e''8 cis''8 d''4 a'8 fis'8 |
+	}
+	}
+	\endBar
+}
+{% endif %}

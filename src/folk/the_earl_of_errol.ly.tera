@@ -1,0 +1,94 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Earl Of Errol"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "95366e3c-1ddb-5b4f-bc9e-798dd7cf6dee"
+location = "TheSession:23258"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/23258#setting47447, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 16 s16 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key d \major
+
+	\partial 16 a'16 |
+	a'8 fis''8 fis''16 fis''16 e''16 fis''16 |
+	a''8 fis''8 fis''8. fis''16 |
+	a'8 fis''8 e''8 fis''8 ~ |
+	fis''8 a''8 a''8. a'16 |
+	a'16 fis''8. fis''8 e''16 fis''16 |
+	a''8 fis''8 fis''8. e''16 |
+	d''8 b'8 d''16 e''8. |
+	fis''4. fis''16 e''16 |
+	d''8 b'8 b'8. b'16 |
+	d''16 a'8. a'8 fis''16 e''16 |
+	d''8 b'8 a'8 b'8 |
+	d''4. fis''16 e''16 |
+	d''8 b'8 b'8 d''8 |
+	d''16 a'8. a'8 fis''16 e''16 |
+	d''16 b'8. a'8 b'8 |
+	d''2 |
+	\endBar
+}
+{% endif %}

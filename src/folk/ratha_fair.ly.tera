@@ -1,0 +1,90 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Ratha Fair"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "f629d01e-f95c-50be-9caa-47d30be097b9"
+location = "TheSession:14376"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/14376#setting26350, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode D dorian notated using its equivalent major/minor key signature.
+	- preserved irregular written bar length via Timing.measureLength at source measures 8, 9, 13.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	d2:m c2 |
+	d1:m |
+	d2:m c2 |
+	d4:m a4:m d2:m | \myEndLine
+	d2:m c2 |
+	d1:m |
+	c4 d4:m a2:m |
+	d4:m a4:m d4.:m | \myEndLine
+	\repeat volta 2 {
+	s8 |
+	a2:m c2/g |
+	a1:m |
+	f2 c2/g | \myEndLine
+	a2:m d4.:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \minor
+
+	a''8 d''8 a''8 f''8 e''8 c''8 g''8 e''8 |
+	a''8 d''8 a''8 g''8 a''8 d''8 a''8 g''8 |
+	a''8 d''8 a''8 f''8 e''8 c''8 g''8 e''8 |
+	a''8 f''8 g''8 e''8 d''4 d''8 f''8 |
+	a''8 d''8 a''8 f''8 e''8 c''8 g''8 e''8 |
+	a''8 d''8 a''8 g''8 a''8 d''8 f''8 a''8 |
+	g''8 b''8 f''8 a''8 g''8 c''8 e''8 g''8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) a''8 f''8 g''8 e''8 d''4. |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) e''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) c''8 a'8 a'8 c''8 g'8 a'8 c''8 g'8 |
+	c''8 a'8 a'8 b'8 c''8 d''8 e''8 d''8 |
+	c''8 a'8 a'8 c''8 g'8 a'8 c''8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) a'8 c''8 e'8 c''8 d'4. |
+	}
+	\endBar
+}
+{% endif %}

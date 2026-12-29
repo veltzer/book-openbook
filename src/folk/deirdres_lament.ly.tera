@@ -1,0 +1,88 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Deirdre's Lament"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "68fb0f30-441e-5888-8e44-05a3375c857b"
+location = "TheSession:16602"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/16602#setting31557, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	- preserved irregular written bar length via Timing.measureLength at source measure 13.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \major
+
+	\partial 4 g'8 a'8 |
+	b'4. a'8 g'8 e'8 |
+	d'8 e'8 g'4. a'16 b'16 |
+	c''4. c''8 b'8 g'8 |
+	c''4. c''8 b'8 g'8 |
+	a'8 g'8 e'8 d'8 e'8 g'8 |
+	a'2 b'8 c''8 |
+	d''4 g''8. e''16 d''8 b'8 |
+	a'16 g'16 e'8 d'4. d'16 e'16 |
+	g'8 \grace { b'8 } a'8 g'8 e'8 d'8 e'8 |
+	g'8 a'8 b'8 g'8 d'8 e'8 |
+	g'8 a'8 b'8 g'8 a'4 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) g'2 |
+	\endBar
+}
+{% endif %}

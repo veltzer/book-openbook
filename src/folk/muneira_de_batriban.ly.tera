@@ -1,0 +1,163 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Muñeira De Batribán"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "4c54548d-2c47-51d8-acb6-8d6011caef21"
+location = "TheSession:16851"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/16851#setting32101, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 4, 30.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s1. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	s4 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key c \major
+
+	\partial 4. c'8 e'8 e'8 |
+	\repeat volta 2 {
+	c'4 e'8 c'8 d'8 e'8 |
+	f'4 d'8 b8 d'8 d'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) b4 d'8 b8 d'8 d'8 a'4 g'8 c'8 e'8 e'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) c'4 e'8 c'8 d'8 e'8 |
+	f'8 e'8 d'8 c'8 b8 d'8 |
+	a'4 g'8 f'8 e'8 f'8 |
+	a'4 g'8 c''8 b'8 a'8 |
+	g'8 a'8 g'8 f'8 e'8 d'8 |
+	} \alternative {
+	{
+	c'4. c'8 e'8 e'8 |
+	}
+	{
+	c'4. c''8 d''8 c''8 |
+	}
+	}
+	\repeat volta 2 {
+	b'8 a'8 g'8 a'8 b'8 a'8 |
+	g'8 f'8 e'8 g'4 g'8 |
+	g'8 a'8 g'8 f'8 e'8 f'8 |
+	a'4 g'8 c''8 d''8 c''8 |
+	b'8 a'8 g'8 a'8 b'8 a'8 |
+	g'8 f'8 e'8 g'4 g'8 |
+	g'8 a'8 g'8 f'8 e'8 d'8 |
+	} \alternative {
+	{
+	c'4. c''8 d''8 c''8 |
+	}
+	{
+	c'4. c'8 d'8 e'8 |
+	}
+	}
+	\repeat volta 2 {
+	f'8 g'8 f'8 f'8 g'8 f'8 |
+	e'8 d'8 c'8 c'8 e'8 f'8 |
+	e'8 d'8 c'8 b8 c'8 d'8 |
+	a'4 g'8 c'8 d'8 e'8 |
+	f'8 g'8 f'8 f'8 g'8 f'8 |
+	e'8 d'8 c'8 c'8 e'8 f'8 |
+	e'8 d'8 c'8 b8 c'8 d'8 |
+	} \alternative {
+	{
+	c'4. c'8 d'8 e'8 |
+	}
+	{
+	c'2. ~ |
+	}
+	}
+	\set Timing.measureLength = #(ly:make-moment 1/4) c'4 |
+	\endBar
+}
+{% endif %}

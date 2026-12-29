@@ -1,0 +1,124 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Straw Man"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "eb7475b0-08d7-5b04-ba7a-bba716bcedac"
+location = "TheSession:13192"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/13192#setting22813, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- kept source grace notes as LilyPond grace notes.
+	- preserved irregular written bar length via Timing.measureLength at source measures 5, 6, 14, 15, 19, 20, 28.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 8 s8 |
+	a1 |
+	s2 b2:m |
+	a2 e2 | \myEndLine
+	d2 a4. |
+	}
+	s8 |
+	a1 |
+	s2 e2:7 | \myEndLine
+	a1 |
+	s4 e4:7 a2 |
+	a1 |
+	s2 e2 | \myEndLine
+	a2 fis2:m |
+	d2 e4 a8 |
+	\repeat volta 2 {
+	s8 |
+	a1 | \myEndLine
+	s2 b2:m |
+	a2 e2 |
+	d2 a4. |
+	}
+	s8 | \myEndLine
+	a1 |
+	s2 e2:7 |
+	a1 |
+	s4 e4:7 a2 | \myEndLine
+	a1 |
+	s2 e2 |
+	a2 fis2:m |
+	d2 e4 a8 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) \partial 8 d''8 |
+	\grace { cis''8 d''8 } cis''4 b'8 a'8 cis''8 a'8 a'8 d''8 |
+	\grace { cis''8 d''8 } cis''4 b'8 a'8 b'8 fis'8 fis'8 d''8 |
+	cis''16 e''8. a'8 cis''8 \grace { b'8 cis''8 } b'4 a'8 gis'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) \grace { fis'8 gis'8 } fis'4 e'8 cis'8 e'8 a8 a8 |
+	}
+	\set Timing.measureLength = #(ly:make-moment 1/8) d''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) cis''8 d''8 e''8 fis''8 e''8 cis''8 a''8 e''8 |
+	cis''8 e''8 fis''8 b''8 e''8 cis''8 b'8 d''8 |
+	cis''8 d''8 e''8 fis''8 e''8 cis''8 a''8 fis''8 |
+	e''8 cis''8 d''8 b'8 \grace { a'8 b'8 } a'4 a'8 d''8 |
+	cis''8 d''8 e''8 fis''8 e''8 cis''8 a''8 e''8 |
+	cis''8 e''8 fis''8 b''8 e''8 cis''8 b'8 e''8 |
+	a''8 e''8 e''16 e''16 e''8 \grace { gis''8 } fis''8 e''8 cis''8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) fis''8 b''8 e''8 cis''8 \grace { b'8 cis''8 } b'4 a'8 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) d''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) \grace { cis''8 d''8 } cis''4 b'8 a'8 cis''8 a'8 a'8 d''8 |
+	\grace { cis''8 d''8 } cis''4 b'8 a'8 b'8 fis'8 fis'8 d''8 |
+	cis''16 e''8. a'8 cis''8 \grace { b'8 cis''8 } b'4 a'8 gis'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) \grace { fis'8 gis'8 } fis'4 e'8 cis'8 e'8 a8 a8 |
+	}
+	\set Timing.measureLength = #(ly:make-moment 1/8) d'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) cis'8 d'8 e'8 fis'8 e'8 cis'8 a'8 e'8 |
+	cis'8 e'8 fis'8 a'8 e'8 cis'8 b8 d'8 |
+	cis'8 d'8 e'8 fis'8 e'8 cis'8 a'8 fis'8 |
+	e'8 cis'8 d'8 b8 a4 a8 d''8 |
+	cis''8 d''8 e''8 fis''8 e''8 cis''8 a''8 e''8 |
+	cis''8 e''8 fis''8 b''8 e''8 cis''8 b'8 e''8 |
+	a''8 e''8 e''16 e''16 e''8 \grace { gis''8 } fis''8 e''8 cis''8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) fis''8 b''8 e''8 cis''8 \grace { b'8 cis''8 } b'4 a'8 |
+	\endBar
+}
+{% endif %}

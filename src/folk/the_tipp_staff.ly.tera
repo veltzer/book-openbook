@@ -1,0 +1,93 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Tipp Staff"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "cecf6e9c-8e54-5970-a218-545d47b3487a"
+location = "TheSession:13465"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/13465#setting23772, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 17.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	g1 |
+	a2:m d2 |
+	g2 a2:m | \myEndLine
+	d4 a4:m d2 |
+	g1 |
+	a2:m d2 |
+	g2 b2:m7 | \myEndLine
+	d4 a4 d2 |
+	f2 g2 |
+	a2:m d2:m |
+	a2:m d2 | \myEndLine
+	g2.. d8 |
+	g2 d2 |
+	g2 a2:m |
+	d2 g4 a4:m | \myEndLine
+	d2 g4. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 8 d''16 c''16 |
+	b'8 g'8 g''8 g'8 g8 g'8 g'8 a'16 b'16 |
+	c''8 a'8 a''8 a'8 a8 a'8 a'8 b'16 c''16 |
+	d''8 b'8 b'8 d''8 e''8 c''8 c''8 e''8 |
+	d''8 c''8 c''8 b'8 b'8 a'8 a'8 c''8 |
+	b'8 g'8 g''8 g'8 g8 g'8 g'8 a'16 b'16 |
+	c''8 a'8 a''8 a'8 a8 a'8 a'8 b'16 c''16 |
+	b'8 d''8 g''8 e''8 fis''8 g''8 a''8 g''8 |
+	fis''8 d''8 e''8 cis''8 d''4. d'8 |
+	d''8 f''8 f''8 e''8 e''8 d''8 d''8 c''8 |
+	b'8 a'8 a'8 gis'8 a'8 a8 a8 b'8 |
+	c''8 e''8 e''8 d''8 d''8 c''8 c''8 b'8 |
+	g''8 d''8 c''8 b'8 b'4. a'8 |
+	g8 g'8 g'8 b'8 a8 a'8 a'8 c''8 |
+	b8 b'8 b'8 d''8 c'8 c''8 c''8 e''8 |
+	d''8 e''8 e''8 fis''8 g''8 d''8 c''8 b'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) a'8 g'8 a'8 b'8 g'4. |
+	\endBar
+}
+{% endif %}

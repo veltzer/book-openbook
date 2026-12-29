@@ -1,0 +1,124 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Duet Mat Oc'h"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "9cab82bb-8c23-56b5-9f5b-4dd41dca12c5"
+location = "TheSession:16969"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/16969#setting32388, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+	b2.:m |
+	s2. |
+	a2. | \myEndLine
+	s2. |
+	e2.:m |
+	s2. |
+	g4. a4. | \myEndLine
+	} \alternative {
+	{
+	b4.:m fis4.:m | \myEndLineVoltaNotLast
+	}
+	{
+	b2.:m | \myEndLineVoltaLast
+	}
+	}
+	d2. |
+	a2. |
+	b2.:m |
+	fis2.:m | \myEndLine
+	g2. |
+	a2. |
+	e4.:m fis4.:m |
+	b2.:m | \myEndLine
+	d2. |
+	a2. |
+	b2.:m |
+	fis2.:m | \myEndLine
+	e2.:m |
+	a2. |
+	fis4.:m a4. |
+	b4.:m fis4.:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key b \minor
+
+	\partial 4. e'8 fis'8 a'8 |
+	\repeat volta 2 {
+	b'4. fis''4. |
+	e''8 fis''8 d''8 cis''4 b'8 |
+	cis''4 d''8 b'8 cis''8 d''8 |
+	e''8 fis''8 g''8 fis''4 fis''8 |
+	a''4 g''8 fis''4 fis''8 |
+	e''8 fis''8 d''8 cis''8 d''8 e''8 |
+	fis''4 b'8 a'8 fis'8 a'8 |
+	} \alternative {
+	{
+	b'4. b'8 d''8 cis''8 |
+	}
+	{
+	b'4. b'8 fis''8 g''8 |
+	}
+	}
+	a''4. fis''4. |
+	e''8 fis''8 d''8 cis''8 d''8 e''8 |
+	fis''4 a''8 fis''8 e''8 d''8 |
+	cis''4. cis''8 a'8 fis''8 |
+	e''8 fis''8 a''8 fis''4. |
+	e''8 fis''8 d''8 cis''8 d''8 e''8 |
+	fis''4 b'8 a'8 fis'8 a'8 |
+	b'4. b'8 fis''8 g''8 |
+	a''4. fis''4. |
+	e''8 fis''8 d''8 cis''8 d''8 e''8 |
+	fis''4 a''8 fis''8 e''8 d''8 |
+	cis''4. cis''8 d''8 cis''8 |
+	b'4. fis''4. |
+	e''8 fis''8 d''8 cis''8 d''8 e''8 |
+	fis''4 b'8 a'8 fis'8 a'8 |
+	b'4. b'8 d''8 cis''8 |
+	\endBar
+}
+{% endif %}

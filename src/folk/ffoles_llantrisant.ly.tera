@@ -1,0 +1,98 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Ffoles Llantrisant"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "27be0c01-180f-5b9f-a86c-071a96b65660"
+location = "TheSession:14517"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/14517#setting26750, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d2. |
+	s2. |
+	d2. |
+	s2. | \myEndLine
+	g2. |
+	d2. |
+	g2. |
+	d2. | \myEndLine
+	}
+	\repeat volta 2 {
+	a2. |
+	s2. |
+	a2. |
+	s2. | \myEndLine
+	d2. |
+	s2. |
+	g2. |
+	d2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key d \major
+
+	\repeat volta 2 {
+	fis'4 g'4 a'4 |
+	a'2. |
+	fis'4 g'4 a'4 |
+	a'2. |
+	b'4 a'4 g'4 |
+	fis'2 e'4 |
+	d'4 e'4 d'4 |
+	fis'4 d'4 d'4 |
+	}
+	\repeat volta 2 {
+	e'4 fis'4 g'4 |
+	e'4 fis'4 g'4 |
+	e'4 fis'4 g'4 |
+	e'4 fis'4 g'4 |
+	a'4 g'4 fis'4 |
+	e'2 d'4 |
+	d'4 e'4 d'4 |
+	fis'4 d'4 d'4 |
+	}
+	\endBar
+}
+{% endif %}

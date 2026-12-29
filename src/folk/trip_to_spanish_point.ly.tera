@@ -1,0 +1,93 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Trip To Spanish Point"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "a4c5485d-2a70-56b1-bef5-3cfe2930c210"
+location = "TheSession:8702"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/8702#setting21691, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode A dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key e \minor
+
+	\repeat volta 2 {
+	e'8 a'8 a'8 e'8 a'8 b'8 c''8 a'8 |
+	f'8 f'8 f'8 f'8 f'8 f'8 f'8 f'8 |
+	g'8 d'8 g'16 b'16 d''8 g''8 d''8 b'8 d''8 |
+	e''8 e''8 e''8 d''8 d''8 d''8 c''4 |
+	}
+	\repeat volta 2 {
+	a'8 b'8 c''8 b'8 a'8 b'8 c''4 |
+	b'8 c''8 d''8 c''8 b'8 c''8 d''4 |
+	a'8 b'8 c''8 b'8 a'8 b'8 c''8 a'8 |
+	gis'8 a'8 b'8 gis'8 e'8 fis'8 gis'8 b'8 |
+	a'8 b'8 c''8 d''8 a'8 b'8 c''8 a'8 |
+	b'8 c''8 d''8 c''8 b'8 c''8 d''8 b'8 |
+	c''8 b'8 a'8 c''8 b'8 a'8 gis'8 b'8 |
+	a'8 e'8 e'8 e'8 a'4. r8 |
+	}
+	\endBar
+}
+{% endif %}

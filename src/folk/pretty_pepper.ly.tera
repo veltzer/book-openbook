@@ -1,0 +1,107 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Pretty Pepper"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "87c36048-2018-5d66-89ef-2cd6631db9b8"
+location = "TheSession:3589"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/3589#setting3589, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode G dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 18.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 10.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 8 s8 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s2.. |
+	}
+	\repeat volta 2 {
+	s8 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s2.. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \minor
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) \partial 8 g''8 |
+	d''8 c''8 a'8 c''8 d''4 f''8 d''8 |
+	c''8 a'8 g'8 a'8 c''8 f'8 f'8 g''8 |
+	d''8 c''8 a'8 c''8 d''4 f''8 d''8 |
+	c''8 f'8 a'8 c''8 d''8 g'8 g'8 g''8 |
+	d''8 c''8 a'8 c''8 d''4 f''8 d''8 |
+	c''8 a'8 g'8 a'8 c''8 f'8 f'8 f''8 |
+	d''8 c''8 a'8 c''8 d''8 e''8 f''8 d''8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) c''8 f'8 a'8 c''8 d''8 g'8 g'8 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) a''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) bes''8 a''8 g''8 f''8 g''4 d''8 g''8 |
+	f''8 d''8 c''8 f''8 a'8 f'8 c''8 a'8 |
+	bes''8 a''8 g''8 f''8 g''4 d''8 g''8 |
+	f''8 d''8 c''8 a'8 bes'8 g'8 g'8 a''8 |
+	bes''8 a''8 g''8 f''8 g''4 d''8 g''8 |
+	f''8 d''8 c''8 bes'8 a'8 f'8 c''8 a'8 |
+	bes''8 g''8 a''8 f''8 g''8 e''8 f''8 d''8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) c''8 f'8 a'8 c''8 d''8 g'8 g'8 |
+	}
+	\endBar
+}
+{% endif %}

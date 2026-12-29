@@ -1,0 +1,92 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Mrs Forbes Leith"
+style = "Folk"
+composer = "J. Scott Skinner"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "813961d3-c292-5df8-adfa-75defc3df632"
+location = "TheSession:17960"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/17960#setting34819, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \minor
+
+	bes8 a8 bes8 d'8 f'8 bes'8 d''8 c''8 |
+	bes'8 a'8 bes'8 g'8 f'8 d'8 bes8 d'8 |
+	c'8 b8 c'8 es'8 bes'8 c''8 es''8 d''8 |
+	c''8 bes'8 a'8 g'8 f'8 es'8 d'8 c'8 |
+	bes8 a8 bes8 d'8 f'8 bes'8 d''8 c''8 |
+	bes'8 a'8 bes'8 g'8 f'8 d'8 bes8 d'8 |
+	es'8 g'8 c''8 d''8 es''8 c''8 g''8 f''8 |
+	f''8 e''8 es''8 c''8 a'8 g''8 es''8 c''8 |
+	bes'4 a'8 bes'8 d''8 bes'8 a'8 bes'8 |
+	f''8 bes'8 g''8 bes'8 f''8 bes'8 d''8 bes'8 |
+	f'4 e'8 f'8 a'8 f'8 e'8 f'8 |
+	c''8 f'8 es''8 f'8 d''8 f'8 c''8 f'8 |
+	bes'4 a'8 bes'8 d''8 bes'8 a'8 bes'8 |
+	f''8 bes'8 g''8 bes'8 f''8 bes'8 d''8 bes'8 |
+	es'8 g'8 c''8 es''8 d'8 f'8 bes'8 d''8 |
+	d''8 c''8 bes'8 a'8 bes'2 |
+	\endBar
+}
+{% endif %}

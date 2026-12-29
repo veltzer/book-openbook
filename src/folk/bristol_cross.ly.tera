@@ -1,0 +1,110 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Bristol Cross"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "f4cf9b8e-936a-51a4-ac36-0d01481f5778"
+location = "TheSession:12420"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/12420#setting20708, barndance).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 5, 6, 10, 11, 19.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 6.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 4 s4 |
+	d2:m a2 |
+	d2:m f2 |
+	d2:m a2 | \myEndLine
+	d2.:m |
+	}
+	\repeat volta 2 {
+	s4 |
+	c1 |
+	d2:m bes2 | \myEndLine
+	d2:m a2 |
+	d2.:m |
+	}
+	\repeat volta 2 {
+	s4 |
+	f1 | \myEndLine
+	g1:m |
+	d1:m |
+	a1 |
+	d2:m g2:m | \myEndLine
+	c2 a2 |
+	d2:m a2 |
+	d2.:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \minor
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) \partial 4 f'8 e'8 |
+	d'4 d''4 cis''4 a'4 |
+	d''8 e''8 f''8 g''8 c''4 a'4 |
+	f'4 d''4 e'4 cis''4 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''4 d'2 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/4) a''8 bes''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) c'''4 g''4 e''4 c''4 |
+	a''4 f''4 d''4 bes'4 |
+	a'4 f''4 g'4 e''4 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''4 f'2 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/4) c''8 bes'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) a'4 f'4 a'8 bes'8 c''8 a'8 |
+	bes'4 g'2 cis''4 |
+	d''4 e''8 f''8 g''8 f''8 e''8 d''8 |
+	cis''4 a'2 a''8 g''8 |
+	f''4 d''4 bes'4 g'4 |
+	g''8 f''8 e''8 d''8 c''8 bes'8 a'8 g'8 |
+	f'4 d'4 a4 cis''4 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''4 d'2 |
+	}
+	\endBar
+}
+{% endif %}

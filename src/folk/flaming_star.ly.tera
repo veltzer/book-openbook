@@ -1,0 +1,122 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Flaming Star"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "be7cfbd7-9d23-5b60-92a1-37082ffe0a62"
+location = "TheSession:9213"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/9213#setting9213, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a1:m |
+	b1:dim |
+	a1:m |
+	e1 | \myEndLine
+	a1:m |
+	b1:dim |
+	a2:m e2 |
+	} \alternative {
+	{
+	a1:m | \myEndLineVoltaNotLast
+	}
+	{
+	a1:m | \myEndLineVoltaLast
+	}
+	}
+	e1 |
+	e1:7 |
+	a1:m |
+	a1:m | \myEndLine
+	b1:dim |
+	b1:dim |
+	d1:m |
+	e1 | \myEndLine
+	a1:m |
+	b1:dim |
+	a1:m |
+	e1 | \myEndLine
+	a1:m |
+	b1:dim |
+	a2:m e2 |
+	a1:m |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \minor
+
+	\repeat volta 2 {
+	a8 c'8 e'8 f'8 e'8 c'8 a8 c'8 |
+	b8 d'8 f'8 g'8 f'8 d'8 b8 g8 |
+	a8 c'8 e'8 f'8 e'8 c'8 a8 c'8 |
+	gis8 b8 d'8 e'8 d'8 b8 gis8 b8 |
+	a8 c'8 e'8 f'8 e'8 c'8 a8 c'8 |
+	b8 d'8 f'8 g'8 f'8 d'8 b4 |
+	a'4 gis'8 a'8 c''4 gis'4 |
+	} \alternative {
+	{
+	a'2 a'4 g4 |
+	}
+	{
+	a'2 a'2 |
+	}
+	}
+	gis'4 g'8 gis'8 b'4 gis'8 b'8 |
+	d''2 d''2 |
+	a'4 gis'8 a'8 c''4 a'8 c''8 |
+	e''2 e''4 a'4 |
+	b'4 ais'8 b'8 d''4 b'8 d''8 |
+	f''2 f''4 e''4 |
+	f''4. f''8 f''4 dis''4 |
+	e''2 e''2 |
+	a'8 c''8 e''8 f''8 e''8 c''8 a'8 c''8 |
+	b'8 d''8 f''8 g''8 f''8 d''8 b'8 d''8 |
+	a'8 c''8 e''8 f''8 e''8 c''8 a'8 c''8 |
+	gis'8 b'8 d''8 e''8 d''8 b'8 gis'8 b'8 |
+	a'8 c''8 e''8 f''8 e''8 c''8 a'8 c''8 |
+	b'8 d''8 f''8 g''8 f''8 d''8 b'4 |
+	a''4 gis''8 a''8 c'''4 gis''4 |
+	a''2 a''2 |
+	\endBar
+}
+{% endif %}

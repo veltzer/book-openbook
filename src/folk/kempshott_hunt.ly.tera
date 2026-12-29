@@ -1,0 +1,119 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Kempshott Hunt"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "fa1149a1-ad86-5ead-9a10-aabddb105933"
+location = "TheSession:10310"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/10310#setting10310, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- kept source grace notes as LilyPond grace notes.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d2 |
+	s2 |
+	s2 |
+	c4 a4 | \myEndLine
+	s2 |
+	d2 |
+	s4 g4 |
+	a4 d4 | \myEndLine
+	}
+	\repeat volta 2 {
+	d2 |
+	g4 a4 |
+	d2 |
+	c2 | \myEndLine
+	d2 |
+	g4 a4 |
+	d4 g4 |
+	a4 d4 | \myEndLine
+	}
+	\repeat volta 2 {
+	d2 |
+	s2 |
+	s4 a4 |
+	c2 | \myEndLine
+	d2 |
+	s2 |
+	s4 g4 |
+	a4 d4 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key d \major
+
+	\repeat volta 2 {
+	a'4 fis'16 e'16 d'8 |
+	fis'16 e'16 d'8 fis'8 a'8 |
+	fis'16 e'16 d'8 fis'8 a'8 |
+	g'8 e'8 e'4 |
+	fis'8 a'8 fis'16 e'16 d'8 |
+	fis'8 a'8 a'4 |
+	fis'8 a'8 g'8 b'8 |
+	a'8 d'8 d'4 |
+	}
+	\repeat volta 2 {
+	d'16 e'16 d'8 a'8 fis'8 |
+	b'8 g'8 a'8 fis'8 |
+	d'16 e'16 d'8 a'8 fis'8 |
+	g'8 e'8 e'4 |
+	d'16 e'16 d'8 a'8 fis'8 |
+	b'8 g'8 a'8 fis'8 |
+	fis'8 a'8 g'8 b'8 |
+	a'8 d'8 d'4 |
+	}
+	\repeat volta 2 {
+	\grace { cis''8 } d''4 a'8 fis'8 |
+	\grace { cis''8 } d''4 a'8 fis'8 |
+	\grace { cis''8 } d''4 a'8 fis'8 |
+	g'8 e'8 e'4 |
+	\grace { cis''8 } d''4 a'8 fis'8 |
+	\grace { cis''8 } d''4 a'8 fis'8 |
+	fis'8 a'8 g'8 b'8 |
+	a'8 d'8 d'4 |
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,219 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "James And The Giant Peach"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "8d6604ea-45f5-5826-b867-e2ca4f6226eb"
+location = "TheSession:4605"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/4605#setting17162, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode A dorian notated using its equivalent major/minor key signature.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 26, 27, 35, 36, 44, 45, 61, 62, 70.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 27.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 36.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 62.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 8 s8 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s1*5/8 |
+	}
+	s8 |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s1*5/8 |
+	\repeat volta 2 {
+	s8 |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s1*5/8 |
+	}
+	\repeat volta 2 {
+	s8 | \myEndLine
+	a4.:m a4.:m |
+	e4.:m g4. |
+	a4.:m a4.:m |
+	e4.:m g4. | \myEndLine
+	a4.:m a4.:m |
+	e4.:m g4. |
+	a4.:m g4. |
+	a4.:m a4:m | \myEndLine
+	}
+	s8 |
+	a4.:m a4.:m |
+	e4.:m e4.:m |
+	a4.:m a4.:m | \myEndLine
+	e4.:m g4. |
+	a4.:m a4.:m |
+	e4.:m e4.:m |
+	a4.:m g4. | \myEndLine
+	a4.:m a4.:m |
+	a4.:m a4.:m |
+	e4.:m e4.:m |
+	a4.:m a4.:m | \myEndLine
+	e4.:m g4. |
+	a4.:m a4.:m |
+	e4.:m g4. |
+	a4.:m g4. | \myEndLine
+	a4.:m d4 |
+	\repeat volta 2 {
+	s8 |
+	a4.:m d4. |
+	a4.:m a4.:m | \myEndLine
+	d4. e4.:m |
+	a4.:m d4. |
+	a4.:m d4. |
+	a4.:m a4.:m | \myEndLine
+	g4. e4.:m |
+	a4.:m d4 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key e \minor
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) \partial 8 g'8 |
+	a'8 c''8 a'8 e'4 c''8 |
+	b'8 g'8 b'8 d''8 b'8 g'8 |
+	a'8 c''8 a'8 e'4 c''8 |
+	b'8 g'8 e'8 d'8 b'8 g'8 |
+	a'8 c''8 a'8 e'4 c''8 |
+	b'8 g'8 b'8 d''8 e''8 g''8 |
+	a''8 g''8 e''8 d''8 b'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) e'8 a'8 a'8 a'4 |
+	}
+	\set Timing.measureLength = #(ly:make-moment 1/8) a''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) a''8 g''8 e''8 a''8 b''8 a''8 |
+	g''8 e''8 fis''8 g''8 e''8 d''8 |
+	c''8 a'8 g'8 e'4 c''8 |
+	b'8 g'8 b'8 d''8 e''8 g''8 |
+	a''8 g''8 e''8 a''8 b''8 a''8 |
+	g''8 e''8 fis''8 g''4. |
+	a''8 g''8 e''8 d''8 b'8 g'8 |
+	e'8 a'8 a'8 a'4 a''8 |
+	a''8 g''8 e''8 a''8 b''8 a''8 |
+	g''8 e''8 fis''8 g''8 e''8 d''8 |
+	c''8 a'8 g'8 e'4 c''8 |
+	b'8 g'8 e'8 d'8 b'8 g'8 |
+	a'8 c''8 a'8 e'4 c''8 |
+	b'8 g'8 b'8 d''8 e''8 g''8 |
+	a''8 g''8 e''8 d''8 b'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) e'8 a'8 a'8 a'4 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) d'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) e'8 a'8 a'8 d'8 a'8 a'8 |
+	e'8 a'8 d'8 e'8 a'8 c''8 |
+	d''8 d'8 c''8 b'8 a'8 g'8 |
+	a'8 g'8 e'8 d'8 fis'8 g'8 |
+	e'8 a'8 a'8 d'8 a'8 a'8 |
+	e'8 a'8 d'8 e'8 a'8 c''8 |
+	d''8 g''8 d''8 b'8 a'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) e'8 a'8 a'8 a'4 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) g'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) a'8 c''8 a'8 e'4 c''8 |
+	b'8 g'8 b'8 d''8 b'8 g'8 |
+	a'8 c''8 a'8 e'4 c''8 |
+	b'8 g'8 e'8 d'8 b'8 g'8 |
+	a'8 c''8 a'8 e'4 c''8 |
+	b'8 g'8 b'8 d''8 e''8 g''8 |
+	a''8 g''8 e''8 d''8 b'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) e'8 a'8 a'8 a'4 |
+	}
+	\set Timing.measureLength = #(ly:make-moment 1/8) a''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) a''8 g''8 e''8 a''8 b''8 a''8 |
+	g''8 e''8 fis''8 g''8 e''8 d''8 |
+	c''8 a'8 g'8 e'4 c''8 |
+	b'8 g'8 b'8 d''8 e''8 g''8 |
+	a''8 g''8 e''8 a''8 b''8 a''8 |
+	g''8 e''8 fis''8 g''4. |
+	a''8 g''8 e''8 d''8 b'8 g'8 |
+	e'8 a'8 a'8 a'4 a''8 |
+	a''8 g''8 e''8 a''8 b''8 a''8 |
+	g''8 e''8 fis''8 g''8 e''8 d''8 |
+	c''8 a'8 g'8 e'4 c''8 |
+	b'8 g'8 e'8 d'8 b'8 g'8 |
+	a'8 c''8 a'8 e'4 c''8 |
+	b'8 g'8 b'8 d''8 e''8 g''8 |
+	a''8 g''8 e''8 d''8 b'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) e'8 a'8 a'8 a'4 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/8) d'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) e'8 a'8 a'8 d'8 a'8 a'8 |
+	e'8 a'8 d'8 e'8 a'8 c''8 |
+	d''8 d'8 c''8 b'8 a'8 g'8 |
+	a'8 g'8 e'8 d'8 fis'8 g'8 |
+	e'8 a'8 a'8 d'8 a'8 a'8 |
+	e'8 a'8 d'8 e'8 a'8 c''8 |
+	d''8 g''8 d''8 b'8 a'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) e'8 a'8 a'8 a'4 |
+	}
+	\endBar
+}
+{% endif %}

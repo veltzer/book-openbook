@@ -1,0 +1,85 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Broken Whistle"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "37e0e3fb-2b8a-58fb-b43b-ada23a177fb2"
+location = "TheSession:12342"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/12342#setting20572, strathspey).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode E dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key b \minor
+
+	\repeat volta 2 {
+	b'8 e'8 e'16 e'16 r16 b'16 b'8 cis''16 d''16 e''8 fis'16 d'16 |
+	e'8 b'8 b'16 e'16 r16 b'16 a'8 fis'16 d'16 a'8 fis'16 d'16 |
+	b'8 e'8 e'16 e'16 r16 b'16 b'8 cis''16 d''16 e''8 d''16 b'16 |
+	e''8 e'8 e'16 e'16 r16 b'16 a'8 fis'16 d'16 e'8 fis'16 a'16 |
+	}
+	\repeat volta 2 {
+	b'8 e''8 e''16 e''16 r16 e''16 e''8 fis''16 g''16 a''8 d''16 b'16 |
+	b'8 e''8 e''16 e'16 r16 b'16 a'8 fis'16 d'16 a'8 fis'16 d'16 |
+	b'8 e''8 e''16 e''16 r16 e''16 e''8 fis''16 g''16 a''16 a''16 g''16 e''16 |
+	e''8 e'8 e'16 e'16 r16 b'16 a'8 fis'16 d'16 e'8 fis'16 a'16 |
+	}
+	\endBar
+}
+{% endif %}

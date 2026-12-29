@@ -1,0 +1,92 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Patterson's Air"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "9597100a-9f93-53f5-a6cf-3eddc6fb1b46"
+location = "TheSession:13942"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/13942#setting25146, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	g2. |
+	s2. |
+	d2. | \myEndLine
+	g2. |
+	g2. |
+	s2. |
+	d2. | \myEndLine
+	s2. |
+	c2. |
+	a2.:m |
+	d2.:7 | \myEndLine
+	g2. |
+	d2. |
+	c2. |
+	d2.:7 | \myEndLine
+	g2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key g \major
+
+	\partial 4 d'4 |
+	g'4. fis'8 a'8 g'8 |
+	b'2 b'8 c''8 |
+	a'4. g'8 a'8 b'8 |
+	g'2 d'4 |
+	g'4. fis'8 a'8 g'8 |
+	b'2 b'8 b'8 |
+	a'4. a'8 b'8 cis''8 |
+	d''2 d''4 |
+	e''4. d''8 c''8 b'8 |
+	c''2 c''4 |
+	d''4. c''8 b'8 a'8 |
+	b'2 c''4 |
+	d''4. c''8 b'8 a'8 |
+	g'8 fis'8 e'2 |
+	a'4. b'8 c''8 b'8 |
+	g'2 r4 |
+	\endBar
+}
+{% endif %}

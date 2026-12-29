@@ -1,0 +1,117 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Roving Pedlar"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "2da32845-2f67-51a6-8769-c71a3010fe9e"
+location = "TheSession:19712"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/19712#setting38933, hornpipe).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 9, 10, 24.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 4 s4 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s2. |
+	}
+	\repeat volta 2 {
+	s4 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s2. |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) \partial 4 \tuplet 3/2 { d'8 e'8 fis'8 } |
+	g'8 b'8 d''8 g'8 fis'8 d'8 b'8 a'8 |
+	g'8 b'8 c''8 e''8 d''4 e''8 fis''8 |
+	g''8 fis''8 a''8 g''8 fis''8 d''8 c''8 a'8 |
+	d''8 e''8 fis''8 d''8 c''8 a'8 e'8 fis'8 |
+	g'8 a'8 b'8 d''8 fis'8 a'8 c''8 a'8 |
+	b'8 g'8 a'8 fis'8 g'8 b'8 d''8 e''8 |
+	fis''8 d''8 cis''8 d''8 c''8 d''8 e'8 fis'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) g'4 g'8 fis'8 g'4 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/4) d''8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis''8 e''8 fis''8 d''8 c''8 a'8 e'8 fis'8 |
+	g'8 b'8 \tuplet 3/2 { d''8 e''8 fis''8 } g''8 d''8 b'8 d''8 |
+	g''8 b''8 a''8 g''8 fis''8 e''8 d''8 cis''8 |
+	d''8 e''8 fis''8 d''8 c''8 a'8 fis'8 a'8 |
+	g'8 b'8 d''8 g'8 fis'8 a'8 d''8 b'8 |
+	g'8 b'8 c''8 e''8 \tuplet 3/2 { d''8 e''8 fis''8 } g''8 a''8 |
+	b''8 g''8 fis''8 g''8 fis''8 d''8 e''8 cis''8 |
+	d''8 cis''8 d''8 e''8 d''8 b'8 c''8 a'8 |
+	b'8 g'8 d'8 g'8 b'8 g'8 \tuplet 3/2 { d'8 g'8 b'8 } |
+	c''8 a'8 e'8 a'8 c''8 a'8 \tuplet 3/2 { e'8 a'8 c''8 } |
+	b'8 d''8 g''8 a''8 fis''8 d''8 c''8 a'8 |
+	g'8 a'8 b'8 d''8 fis'8 a'8 c''8 d''8 |
+	fis''8 d''8 cis''8 d''8 c''8 d''8 e'8 fis'8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) g'4 g'8 fis'8 g'4 |
+	}
+	\endBar
+}
+{% endif %}

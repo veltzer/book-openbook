@@ -1,0 +1,126 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Friar's Green"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "83128079-2f61-5c8c-be83-70c7b3b75fc6"
+location = "TheSession:16226"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/16226#setting30675, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key g \major
+
+	\partial 8 d'8 |
+	\repeat volta 2 {
+	g'8 g'8 g'8 g'8 a'8 b'8 |
+	d''8 g''8 fis''8 g''8 d''8 b'8 |
+	g'8 g'8 g'8 g'8 a'8 b'8 |
+	d''8 b'8 e''8 d''8 b'8 a'8 |
+	g'8 g'8 g'8 g'8 a'8 b'8 |
+	d''8 g''8 fis''8 g''4. |
+	d''8 b'8 a'8 b'4. |
+	} \alternative {
+	{
+	a'8 g'8 fis'8 g'4 d'8 |
+	}
+	{
+	a'8 g'8 fis'8 g'8 a'8 b'8 |
+	}
+	}
+	\repeat volta 2 {
+	d''4 g''8 fis''4 g''8 |
+	a''8 g''8 e''8 d''8 b'8 a'8 |
+	d''4 g''8 fis''4 g''8 |
+	a''8 b''8 a''8 g''4. |
+	e''8 d''8 b'8 d''4. |
+	b'4. g'4. |
+	d''8 b'8 a'8 b'4. |
+	} \alternative {
+	{
+	a'8 g'8 fis'8 g'8 a'8 b'8 |
+	}
+	{
+	a'8 g'8 fis'8 g'4. |
+	}
+	}
+	\endBar
+}
+{% endif %}

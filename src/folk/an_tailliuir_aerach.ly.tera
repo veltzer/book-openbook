@@ -1,0 +1,93 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "An Táilliúir Aerach"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "025e6264-5aca-5497-a877-3638a29c5f12"
+location = "TheSession:8482"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/8482#setting8482, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \minor
+
+	bes'4 f'4 g'8 es'8 es'4 |
+	f'4 \grace { f'8 f'8 } f'4 a'4 bes'4 |
+	bes'4 f'4 g'8 es'8 f'8 d'8 |
+	es'4 \grace { es'8 es'8 } d'4 es'4 es'4 |
+	bes'4 f'4 g'8 es'8 es'4 |
+	f'4 \grace { f'8 f'8 } f'4 a'4 bes'4 |
+	\grace { bes'8 bes'8 } bes'8 \grace { bes'8 } bes'8 f'4 g'8 es'8 f'8 d'8 |
+	es'4 d'4 es'4 es'4 |
+	f'4 f'4 g'4 f'8 es'8 |
+	f'4 f'4 d''4 c''8 d''8 |
+	es''4 d''4 c''4 bes'8 a'8 |
+	f'4 f'4 a'4 bes'4 |
+	\grace { bes'8 bes'8 } f'4 f'4 g'4 f'8 es'8 |
+	f'4 f'4 d''4 c''8 d''8 |
+	es''4 d''4 \grace { d''8 d''8 } c''4 bes'8 a'8 |
+	f'4 f'4 a'4 bes'8 c''8 |
+	\endBar
+}
+{% endif %}

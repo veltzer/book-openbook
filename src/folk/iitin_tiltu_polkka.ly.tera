@@ -1,0 +1,118 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Iitin Tiltu Polkka"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "6b150511-50e5-5d5c-b514-22b7cf47e705"
+location = "TheSession:17584"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/17584#setting33833, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	a2:m |
+	d2:m |
+	e2 |
+	a2:m | \myEndLine
+	a2:m |
+	d2:m |
+	e2 |
+	a2:m | \myEndLine
+	}
+	\repeat volta 2 {
+	a2:m |
+	d2:m |
+	e2 |
+	a2:m | \myEndLine
+	a2:m |
+	d2:m |
+	e2 |
+	a2:m | \myEndLine
+	}
+	\repeat volta 2 {
+	a2:m |
+	e2 |
+	s2 |
+	a2:m | \myEndLine
+	a2:m |
+	e2 |
+	s2 |
+	a2:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key a \minor
+
+	\repeat volta 2 {
+	e''8 a''8 a''16 g''16 f''16 e''16 |
+	f''8 d''8 d''16 cis''16 d''16 f''16 |
+	e''8 e''16 f''16 e''16 d''16 c''16 b'16 |
+	c''8 a'8 a'16 b'16 c''16 d''16 |
+	e''8 a''8 a''16 g''16 f''16 e''16 |
+	f''8 d''8 d''16 cis''16 d''16 f''16 |
+	e''8 e''16 f''16 e''16 d''16 c''16 b'16 |
+	c''8 a'8 a'4 |
+	}
+	\repeat volta 2 {
+	c''8 c''16 c''16 c''8 b'16 c''16 |
+	d''8 d''16 d''16 d''8 c''16 d''16 |
+	e''8 e''16 f''16 e''16 d''16 c''16 b'16 |
+	c''8 a'8 a'4 |
+	c''8 c''16 c''16 c''8 b'16 c''16 |
+	d''8 d''16 d''16 d''8 c''16 d''16 |
+	e''8 e''16 f''16 e''16 d''16 c''16 b'16 |
+	c''8 a'8 a'4 |
+	}
+	\repeat volta 2 {
+	c''8 a'16 c''16 e''8 c''8 |
+	b'8 e'16 e'16 e'16 e'16 e'16 e'16 |
+	e'8 gis'8 b'8 d''8 |
+	c''16 b'16 a'8 a'4 |
+	c''8 a'16 c''16 e''8 c''8 |
+	b'8 e'16 e'16 e'16 e'16 e'16 e'16 |
+	e'8 gis'8 b'8 d''8 |
+	c''16 b'16 a'8 a'4 |
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,88 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Hand Me Down My Petticoat"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "9d9e0c23-91f3-525b-86bc-2f2229724059"
+location = "TheSession:23124"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/23124#setting47057, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	s2 |
+	s2 |
+	s2 |
+	s2 | \myEndLine
+	\repeat volta 2 {
+	s2 |
+	s2 |
+	s2 |
+	s2 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key g \major
+
+	g''8 g''16 g''16 a''8 b''8 |
+	d''8 d''8 c''8 b'8 |
+	g''8 g''16 g''16 a''8 b''8 |
+	e''8 fis''8 g''8. d''16 |
+	g''8. g''16 a''8 b''8 |
+	d''16 e''16 d''16 d''16 c''8 b'8 |
+	d''8 d''16 d''16 c''8 b'8 |
+	g'4 g'16 a'16 b'16 c''16 |
+	\repeat volta 2 {
+	d'8 d'16 d'16 b'8 d'8 |
+	g'16 a'16 b'16 g'16 a'16 g'16 fis'16 e'16 |
+	d'16 e'16 d'16 d'16 b'8 c''8 |
+	d''8 fis''8 g''4 |
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,80 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Dooinney Seyr V'Ayns Exeter"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "014b7bb3-6ed5-56e5-a065-be1e8b317b17"
+location = "TheSession:15022"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/15022#setting27766, three-two).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	- preserved irregular written bar length via Timing.measureLength at source measures 2, 4, 9.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s1*5/4 |
+	s1. |
+	s1*5/4 | \myEndLine
+	s1. |
+	s1. |
+	s1. |
+	s1. | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/2
+	\key b \minor
+
+	\partial 4 b'4 |
+	\set Timing.measureLength = #(ly:make-moment 5/4) e''4 e''8. d''16 e''2 b'8 d''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) cis''8 b'8 a'4 b'2. b'4 |
+	\set Timing.measureLength = #(ly:make-moment 5/4) g''4 g''8. e''16 fis''2 e''8 cis''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/2) d''4 e''4 fis''2. g''8 a''8 |
+	b''4 a''4 g''4. fis''8 e''4 d''4 |
+	e''8 fis''8 g''4 b'2. b'8 a'8 |
+	g'4 a'4 b'2 g''4 fis''4 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis''8 \grace { g''8 } fis''8 e''2. |
+	\endBar
+}
+{% endif %}

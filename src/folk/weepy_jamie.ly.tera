@@ -1,0 +1,99 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Weepy Jamie"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "a0f06712-ebf2-56f0-9264-c01b9007bdad"
+location = "TheSession:12431"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/12431#setting20742, hornpipe).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode E dorian notated using its equivalent major/minor key signature.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	e1:m |
+	g2 e2:m |
+	d1 |
+	d1 | \myEndLine
+	e1:m |
+	g2 e2:m |
+	c2 d2 |
+	e1:m | \myEndLine
+	}
+	\repeat volta 2 {
+	e1:m |
+	e1:m |
+	d1 |
+	d1 | \myEndLine
+	e1:m |
+	g2 e2:m |
+	c2 b2:7 |
+	e1:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key b \minor
+
+	\repeat volta 2 {
+	e'4 e'4 e'8. fis'16 g'8. a'16 |
+	b'8. a'16 b'8. d''16 e''4 e''8. fis''16 |
+	d''4 d''8. d''16 a'4 fis'4 |
+	d''4 d''8. d''16 a'4 fis'4 |
+	e'4 e'4 e'8. fis'16 g'8. a'16 |
+	b'8. a'16 b'8. d''16 e''4 e''8. fis''16 |
+	g''8. a''16 g''8. e''16 d''8. b'16 a'8. g'16 |
+	b'4 e'4 e'2 |
+	}
+	\repeat volta 2 {
+	e''4 e''4 e''8. d''16 b'8. d''16 |
+	e''8. d''16 e''8. fis''16 e''8. d''16 b'8. cis''16 |
+	d''4 d''8. d''16 a'4 fis'4 |
+	d''4 d''8. d''16 a'4 fis'4 |
+	e'4 e'4 e'8. fis'16 g'8. a'16 |
+	b'8. a'16 b'8. d''16 e''4 e''8. fis''16 |
+	g''8. a''16 g''8. fis''16 e''8. d''16 \tuplet 3/2 { b'8 d''8 fis''8 } |
+	e''4 e'4 e'2 |
+	}
+	\endBar
+}
+{% endif %}

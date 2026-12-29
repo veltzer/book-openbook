@@ -1,0 +1,110 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Barnsley Abacus"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "575b2216-03a5-5656-b7d4-4815e1b383be"
+location = "TheSession:13142"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/13142#setting22645, three-two).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	- preserved irregular written bar length via Timing.measureLength at source measures 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 2.. s2.. |
+	s2.. |
+	s2.. |
+	s2.. | \myEndLine
+	s2.. |
+	s2.. |
+	s2.. |
+	s2.. | \myEndLine
+	s2.. |
+	s2.. |
+	s2.. |
+	s2.. | \myEndLine
+	s2.. |
+	s2.. |
+	s2.. |
+	s2.. | \myEndLine
+	s2.. |
+	s2.. |
+	s2.. |
+	s2.. | \myEndLine
+	s2.. |
+	s2.. |
+	s2.. |
+	s2.. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/2
+	\key e \minor
+
+	\partial 2.. e'8 g'8 a'8 c''8 a'8 b'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) e''8 d''8 b'8 a'8 b'8 g'8 fis'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) e'8 g'8 a'8 c''8 a'8 b'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) fis'8 a'8 d'8 fis'8 g'8 \grace { a'8 } g'8 fis'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) e'8 g'8 a'8 c''8 a'8 b'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) e''8 d''8 b'8 a'8 b'8 g'8 fis'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) e'8 g'8 a'8 c''8 a'8 b'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) fis'8 a'8 d'8 fis'8 g'8 a'8 b'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) e''4. e''8 d''8 d''8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) b'8 g'8 e'8 fis'8 g'8 g'8 fis'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) g'8 fis'8 g'8 e'8 g'8 b'8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) d''8 b'8 a'8 fis'8 g'8 b'8 d''8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) e''4. e''8 d''8 d''8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) b'8 g'8 e'8 fis'8 g'8 g'8 fis'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) g'8 fis'8 g'8 e'8 g'8 b'8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) d''8 b'8 a'8 fis'8 g'8 e'4 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) b'8 g'8 g'8 c''8 g'8 b'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) fis'8 a'8 d'8 fis'8 g'8 \grace { a'8 } g'8 fis'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) g'8 fis'8 g'8 e'8 g'8 b'8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) d''8 b'8 a'8 fis'8 g'8 g'8 a'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) b'8 g'8 g'8 c''8 g'8 b'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) fis'8 a'8 d'8 fis'8 g'8 g'8 fis'8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) g'8 fis'8 g'8 e'8 g'8 b'8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 7/8) d''8 b'8 a'8 fis'8 g'8 \grace { a'8 } g'8 fis'8 |
+	\endBar
+}
+{% endif %}

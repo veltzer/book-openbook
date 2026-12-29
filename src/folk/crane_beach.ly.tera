@@ -1,0 +1,145 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Crane Beach"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "ce65dbbb-4a4b-5d83-a9a1-507ba73dc724"
+location = "TheSession:7378"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/7378#setting7378, hornpipe).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 27.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	g2 e2:m |
+	c2 g2 |
+	c4 g4 a2:m | \myEndLine
+	d1 |
+	g2 e2:m |
+	c2 g2 |
+	a2:m d2 | \myEndLine
+	} \alternative {
+	{
+	g1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	b2:m e2:m |
+	a1:m |
+	e2:m c2 |
+	d2 d2/c | \myEndLine
+	b2:m e2:m |
+	a2:m d2 |
+	g2 c2 |
+	d1 | \myEndLine
+	}
+	\repeat volta 2 {
+	g1 |
+	a1:m |
+	g1 |
+	a2:m/g d2 | \myEndLine
+	g1 |
+	a1:m |
+	c2 g2 |
+	} \alternative {
+	{
+	a4:m7 d4 g2 | \myEndLineVoltaNotLast
+	}
+	{
+	a4:m7 d4 g4. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\partial 4 \tuplet 3/2 { d'8 e'8 fis'8 } |
+	\repeat volta 2 {
+	g'8 fis'8 g'8 a'8 b'4. d''8 |
+	g''8 d''8 e''8 d''8 b'8 a'8 g'8 b'8 |
+	c''4 b'4 a'8 b'8 a'8 g'8 |
+	fis'8 a'8 \tuplet 3/2 { g'8 fis'8 e'8 } d'4 \tuplet 3/2 { d'8 e'8 fis'8 } |
+	g'8 fis'8 g'8 a'8 b'4. d''8 |
+	g''8 d''8 e''8 d''8 b'8 a'8 g'8 b'8 |
+	c''8 e''8 c''8 b'8 a'8 g'8 \tuplet 3/2 { fis'8 g'8 a'8 } |
+	} \alternative {
+	{
+	g'4 g'8 fis'8 g'4 \tuplet 3/2 { d'8 e'8 fis'8 } |
+	}
+	{
+	g'4 g'8 fis'8 g'4 b'8 c''8 |
+	}
+	}
+	\repeat volta 2 {
+	d''4 b'8 a'8 g'4 a'8 b'8 |
+	c''4. d''8 c''8 b'8 a'4 |
+	g'4 e'4 e'4 fis'8 g'8 |
+	\tuplet 3/2 { a'8 b'8 a'8 } \tuplet 3/2 { g'8 fis'8 e'8 } d'8 a'8 b'8 c''8 |
+	d''4 b'8 a'8 g'4 e''4 |
+	c''8 d''8 c''8 b'8 a'4 \tuplet 3/2 { c''8 b'8 a'8 } |
+	g'8 d'8 \tuplet 3/2 { b8 c'8 d'8 } e'8 fis'8 g'8 b'8 |
+	a'4. g'8 a'4 b'8 c''8 |
+	}
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) \tuplet 3/2 { d''8 d''8 d''8 } b'8 d''8 g''4. b''8 |
+	a''8 e''8 \tuplet 3/2 { e''8 e''8 e''8 } a''8 c'''8 b''8 a''8 |
+	g''8 d''8 b'8 a'8 g'8 a'8 b'8 g'8 |
+	c''8 b'8 a'8 g'8 fis'8 a'8 b'8 c''8 |
+	\tuplet 3/2 { d''8 d''8 d''8 } b'8 d''8 g''4. b''8 |
+	a''8 e''8 \tuplet 3/2 { e''8 e''8 e''8 } a''8 c'''8 b''8 a''8 |
+	g''8 d''8 e''8 d''8 b'8 a'8 g'8 b'8 |
+	} \alternative {
+	{
+	\tuplet 3/2 { a'8 b'8 a'8 } g'8 fis'8 g'8 a'8 b'8 c''8 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 7/8) \tuplet 3/2 { a'8 b'8 a'8 } g'8 fis'8 g'4. |
+	}
+	}
+	\endBar
+}
+{% endif %}

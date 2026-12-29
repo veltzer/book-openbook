@@ -1,0 +1,93 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Dying Rebel"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "a8b1dea7-4206-5312-98ae-fb614002e07e"
+location = "TheSession:12016"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/12016#setting12016, polka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measures 3, 17.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s8 d4:7 |
+	g2 |
+	s4. a4:m |
+	g2 | \myEndLine
+	s2 |
+	c2 |
+	s4 g4 |
+	e2:m | \myEndLine
+	s4 c4 |
+	g2 |
+	s4 a4:m |
+	g2 | \myEndLine
+	s2 |
+	b2:m |
+	s4 d4:7 |
+	g2 | \myEndLine
+	s8 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 2/4
+	\key g \major
+
+	\partial 4. d'8 g'8 a'8 |
+	b'2 |
+	\set Timing.measureLength = #(ly:make-moment 5/8) b'4 a'16 b'16 a'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) e'8 d'4. |
+	d'8 d''8 d''8 d''8 |
+	e''2 |
+	e''8 d''8 b'8 d''8 |
+	b'2 |
+	b'8 d''8 e''8 d''8 |
+	b'2 |
+	b'8 a'8 a'8 g'8 |
+	e'8 d'4. |
+	d'8 d'8 g'8 a'8 |
+	d''2 |
+	d''8 a'16 b'16 c''8 b'8 |
+	g'2 |
+	\set Timing.measureLength = #(ly:make-moment 1/8) g'8 |
+	\endBar
+}
+{% endif %}

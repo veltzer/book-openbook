@@ -1,0 +1,98 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Low Tide At Merryman's"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "b51c94b7-ed37-5c12-b5ee-5e916932ccbf"
+location = "TheSession:15147"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/15147#setting28080, slip jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	f1*9/8:sus4 |
+	s1*9/8 |
+	s1*9/8 |
+	dis1*9/8 | \myEndLine
+	}
+	\repeat volta 2 {
+	f1*9/8:sus4 |
+	s1*9/8 |
+	dis1*9/8 |
+	ais1*9/8 | \myEndLine
+	}
+	f1*9/8:sus4 |
+	s1*9/8 |
+	s1*9/8 |
+	ais1*9/8 | \myEndLine
+	dis1*9/8 |
+	s1*9/8 |
+	f1*9/8:sus4 |
+	dis1*9/8 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 9/8
+	\key g \minor
+
+	\repeat volta 2 {
+	f'4. f'4 d'8 \tuplet 4/4 { d'32 es'32 d'32 c'32 } r8 bes8 |
+	f'4. f'4 d'8 d'8 es'8 bes8 |
+	f'4. f'4 d'8 d'8 es'8 bes'8 |
+	a'8 bes'8 c''8 bes'8 a'8 bes'8 g'8 a'8 g'8 |
+	}
+	\repeat volta 2 {
+	f'4 a'8 f'4 a'8 \tuplet 4/4 { a'32 bes'32 a'32 f'32 } r8 es'8 |
+	f'8 a'4 f'8 a'4 bes'8 a'8 g'8 |
+	f'4 a'8 f'4 a'8 es'8 a'8 bes'8 |
+	a'8 g'8 f'8 g'8 f'8 es'8 f'8 a'8 es'8 |
+	}
+	c'4. c'4 es'8 \tuplet 4/4 { d'32 es'32 d'32 c'32 } r8 bes8 |
+	c'4. c'4 bes8 c'8 es'8 d'8 |
+	c'4. c'4 es'8 c'8 d'8 f'8 |
+	g'8 f'4 d'8 bes8 r8 c'8 d'8 bes8 |
+	c'4. c'4 es'8 \tuplet 4/4 { d'32 es'32 d'32 c'32 } r8 bes8 |
+	c'4. c'4 bes8 es'8 d'8 bes8 |
+	c'4. c'4 es'8 c'8 d'8 f'8 |
+	g'8 f'8 bes'8 f'8 g'8 es'8 g'8 d'8 d'16 es'16 |
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,114 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Lord Huntley's Cave"
+style = "Folk"
+composer = "J. Scott Skinner"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "ceca5249-f835-5a17-90af-ae9aa4b06561"
+location = "TheSession:21605"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/21605#setting43192, march).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- kept the written key and meter changes at source measure 1.
+	- preserved irregular written bar length via Timing.measureLength at source measures 5, 8, 9, 25.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	\partial 4 s4 |
+	d1 |
+	s1 |
+	a1:7 | \myEndLine
+	d2 a2:7 d1 |
+	s1 |
+	a1:7 |
+	d2. | \myEndLine
+	}
+	s4 |
+	d1 |
+	s1 |
+	a1:7 | \myEndLine
+	d2 a2:7 |
+	d1 |
+	s1 |
+	a1:7 | \myEndLine
+	d1 |
+	d1 |
+	s1 |
+	a1:7 | \myEndLine
+	d2 a2:7 |
+	d1 |
+	s1 |
+	a1:7 | \myEndLine
+	d2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 1/1) \time 2/2 \partial 4 d''8 e''8 |
+	fis''4 a'4 g''8 fis''8 e''8 d''8 |
+	fis''4 a'4 d''4 cis''8 d''8 |
+	e''4 a'4 a''8 g''8 fis''8 e''8 |
+	\set Timing.measureLength = #(ly:make-moment 2/1) d''8 cis''8 d''8 fis''8 e''8 a'8 d''8 e''8 fis''4 a'4 g''8 fis''8 e''8 d''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) fis''4 a'4 d''4 cis''8 d''8 |
+	e''8 a''8 cis''8 a''8 a'8 a''8 cis''8 a''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''2 ~ d''4 |
+	}
+	\set Timing.measureLength = #(ly:make-moment 1/4) fis''8 g''8 |
+	\set Timing.measureLength = #(ly:make-moment 1/1) a''4. fis''8 d''4 a''4 |
+	fis''8 a'8 a''4 d''4 cis''8 d''8 |
+	e''4 a'4 a''8 g''8 fis''8 e''8 |
+	d''8 cis''8 d''8 fis''8 e''8 a'8 fis''8 g''8 |
+	a''4. fis''8 d''4 a''4 |
+	fis''8 a'8 a''4 d''4 cis''8 d''8 |
+	e''8 a''8 cis''8 a''8 a'8 a''8 cis''8 a''8 |
+	d''2. fis''8 g''8 |
+	a''4. fis''8 d''4 a''4 |
+	fis''8 a'8 a''4 d''4 cis''8 d''8 |
+	e''4 a'4 a''8 g''8 fis''8 e''8 |
+	d''8 cis''8 d''8 fis''8 e''8 a'8 d''8 e''8 |
+	fis''4 a'4 g''8 fis''8 e''8 d''8 |
+	fis''4 a'4 d''4 cis''8 d''8 |
+	e''8 a''8 cis''8 a''8 a'8 a''8 cis''8 a''8 |
+	\set Timing.measureLength = #(ly:make-moment 3/4) d''2 ~ d''4 |
+	\endBar
+}
+{% endif %}

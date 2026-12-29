@@ -1,0 +1,84 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Wat Ye Wha I Met The Streen"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "6d0d5174-f109-5a19-9b3d-2fe59ec4f543"
+location = "TheSession:16655"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/16655#setting31686, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode B dorian notated using its equivalent major/minor key signature.
+	- kept source grace notes as LilyPond grace notes.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	b1:m |
+	a1 |
+	fis1:m |
+	e2:1.5 b2:1.5 | \myEndLine
+	}
+	\repeat volta 2 {
+	b1:m |
+	a2. a4/cis |
+	d4 a4/cis fis2:1.5 |
+	e2 b2:1.5 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key fis \minor
+
+	\repeat volta 2 {
+	\grace { a'8 } b'4 cis''8 b'8 cis''8 e''8 \grace { e''8 } fis''4 |
+	\tuplet 3/1 { e''8 fis''8 e''8 } cis''8 a''8 cis''8 cis''8. b'16 a'8 fis'8 |
+	a'8. b'16 cis''8. b'16 a'8 b'8 cis''16 e''8. |
+	\grace { fis'8 } e'8. e'16 fis'8 a'8 \grace { b'8 } cis''8 b'8 b'4 |
+	}
+	\repeat volta 2 {
+	b''8. cis'''16 b''8 a''8 b''16 cis'''16 d'''16 cis'''16 b''4 |
+	a''8. b''16 a''16 b''16 cis'''16 a''16 cis'''16 b''16 a''16 fis''16 e''8 a''8 |
+	\grace { e''8 } fis''4 \tuplet 3/1 { e''8 fis''8 e''8 } cis''8 fis''16 e''16 fis''16 gis''16 a''16 fis'8. |
+	\grace { fis'8 } e'8. e'16 fis'8 a'8 \grace { b'8 } cis''8 b'8 b'4 |
+	}
+	\endBar
+}
+{% endif %}

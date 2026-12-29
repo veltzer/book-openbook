@@ -1,0 +1,128 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Mighty Pickle"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "e1bd6a72-fa8d-5601-a380-8f491a6be2ad"
+location = "TheSession:15346"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/15346#setting28617, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode Eb mixolydian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept the written key and meter changes at source measures 1, 9, 17.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1. |
+	s1. |
+	s1. |
+	s1. | \myEndLine
+	s1. |
+	s1. |
+	s1. |
+	s1. | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\time 2/2 a'8 b'8 fis'8 a'8 g'8 e'8 d''8 a'8 ~ |
+	a'8 b'8 fis'8 a'8 g'8 fis'8 e'8 d'8 |
+	a'8 d'8 fis'8 g'8 e'8 b'8 e'8 g'8 |
+	a'8 d'8 fis'8 g'8 e'8 a'8 b'8 d''8 |
+	a'8 b'8 fis'8 a'8 g'8 e'8 d''8 a'8 ~ |
+	a'8 b'8 fis'8 a'8 g'8 fis'8 e'8 d'8 |
+	a'8 d'8 fis'8 g'8 e'8 b'8 e'8 a'8 ~ |
+	a'4 b'8 cis''8 d''8 e''8 ~ e''4 |
+	\time 3/2 \set Timing.measureLength = #(ly:make-moment 3/2) a''4 fis''16 e''16 d''8 b''8 e''8 fis''8 a''8 ~ a''8 fis''8 a''8 fis''8 |
+	g''8 a''8 e''8 d''8 cis''8 d''8 a'8 e''8 g''8 e''8 cis''8 d''8 |
+	d'8 a'8 cis''8 d''8 ~ d''8 cis''8 a'8 g'8 cis''8 d''8 e''4 |
+	cis''8 d''8 a'8 fis'8 ~ fis'8 e'8 fis'8 a'8 g'8 b'8 d''16 fis''16 g''8 |
+	a''4 fis''16 e''16 d''8 b''8 e''8 fis''8 a''8 ~ a''8 fis''8 a''8 fis''8 |
+	g''8 a''8 e''8 d''8 cis''8 d''8 a'8 e''8 g''8 e''8 g''8 e''8 |
+	fis''4. g''8 \tuplet 3/2 { a''4 b''4 cis'''4 } a''2 |
+	a''4 g''8 fis''8 g''8 a''8 fis''8 g''8 ~ g''4. a''8 |
+	\time 2/2 \key as \major \set Timing.measureLength = #(ly:make-moment 1/1) bes''4 as''8 g''8 des''4. g''8 |
+	as''8 g''8 g''8 es''8 f''8 bes'8 des''8 es''8 |
+	bes''4 as''8 g''8 es''8 des''8 bes'8 as'8 ~ |
+	as'8 des''8 bes'8 as'8 ~ as'4 g''8 as''8 |
+	bes''4 as''8 g''8 des''4. g''8 |
+	as''8 g''8 g''8 es''8 f''8 bes'8 des''8 es''8 |
+	bes''8 es''8 ges''8 f''8 ~ f''8 des''8 as'4 |
+	fes''8 bes'8 des''8 es''8 ~ es''8 as''8 g''8 es''8 |
+	des''4 bes'8 as'8 as'8 es'8 ges'8 g'8 |
+	des''4 g'8 as'8 bes'8 des''8 ~ des''8 g'8 ~ |
+	g'8 as'8 g'8 es'8 g'8 as'8 bes'4 |
+	g'8 es'8 ~ es'8 des''8 ~ des''4 bes'8 as'8 |
+	as'4 g'4 des''4 g'8 as'8 |
+	bes'8 des''8 ~ des''8 g'8 ~ g'8 as'8 g'8 es'8 |
+	g'8 as'8 bes'4 g'8 es'8 ~ es'8 des''8 ~ |
+	des''4 g'8 as'8 bes'8 des''8 ~ des''4 |
+	e'4 fis'8 a'8 cis''2 |
+	\endBar
+}
+{% endif %}

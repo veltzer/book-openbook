@@ -1,0 +1,80 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Lovely On The Water"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "4aaa9768-dde6-5292-91e2-06691ecb33c1"
+location = "TheSession:18882"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/18882#setting37012, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept source grace notes as LilyPond grace notes.
+	- preserved irregular written bar length via Timing.measureLength at source measure 9.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2 |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key e \minor
+
+	\partial 4 e'8 fis'8 |
+	g'8 e'8 a'4 g'8 e'8 |
+	g'4 e'4 e'8 fis'8 |
+	g'8 a'8 b'4 g''4 |
+	e''4 \grace { fis''8 e''8 } d''4 g''4 |
+	e''4 d''4 b'8. g'16 |
+	a'8 b'8 d'4 e'8. fis'16 |
+	g'8 a'8 b'4 a'8 g'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) e'2 |
+	\endBar
+}
+{% endif %}
