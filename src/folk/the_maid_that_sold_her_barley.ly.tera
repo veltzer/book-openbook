@@ -1,0 +1,95 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Maid That Sold Her Barley"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "9f107c1c-70d6-53c6-906b-b8247db31e40"
+location = "TheSession:11143"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/11143#setting11143, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode C dorian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key g \minor
+
+	\partial 8 f'8 |
+	g'4 g'8 f'4 g'8 |
+	es'4 c'8 bes4 bes8 |
+	c'4 c'8 bes8 g8 bes8 |
+	c'4 c'4. f'8 |
+	g'4 g'8 f'4 g'8 |
+	es'4 c'8 bes4 bes8 |
+	c'4 c'8 bes8 g8 bes8 |
+	c'4 c'4. g8 |
+	c'4 c'8 es'4 f'8 |
+	g'4 f'8 es'4 f'8 |
+	g'4 c''8 c''4 bes'8 |
+	c''4 g'4. bes'8 |
+	c''4 g'8 f'4 g'8 |
+	es'4 c'8 bes8 c'8 d'8 |
+	es'4 c'8 d'8 c'8 bes8 |
+	c'4 c'2 |
+	\endBar
+}
+{% endif %}

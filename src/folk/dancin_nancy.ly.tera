@@ -1,0 +1,133 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Dancin' Nancy"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "1f504a0a-1ad2-59ef-aab1-aabb830a4024"
+location = "TheSession:4503"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/4503#setting29488, mazurka).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- preserved irregular written bar length via Timing.measureLength at source measures 11, 12, 20.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. | \myEndLine
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. |
+	s2 | \myEndLineVoltaLast
+	}
+	}
+	s4 |
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	} \alternative {
+	{
+	s2. | \myEndLine
+	s2 | \myEndLineVoltaNotLast
+	}
+	{
+	s2. |
+	s1*5/8 \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key b \minor
+
+	\partial 8 fis'8 |
+	\repeat volta 2 {
+	b'4 b'8 cis''8 d''16 cis''16 b'8 |
+	cis''4 cis''8 d''8 e''8 cis''8 |
+	b'8 ais'8 b'8 cis''8 d''8 e''8 |
+	fis''4 b''4 fis''4 |
+	g''8 e''8 g''8 e''8 g''8 b''8 |
+	b''8 g''8 fis''8 d''8 cis''8 b'8 |
+	} \alternative {
+	{
+	cis''8 fis'8 ais'8 cis''8 fis''8 eis''8 |
+	fis''8 eis''8 fis''8 g''8 fis''8 d''8 |
+	}
+	{
+	cis''8 fis'8 ais'8 cis''8 fis''8 ais'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) b'4 b'4 |
+	}
+	}
+	\set Timing.measureLength = #(ly:make-moment 1/4) b''8 a''8 |
+	\repeat volta 2 {
+	\set Timing.measureLength = #(ly:make-moment 3/4) g''4 g''8 e''8 g''8 b''8 |
+	b''8 g''8 fis''8 d''8 cis''8 b'8 |
+	cis''8 fis'8 ais'8 cis''8 fis''8 eis''8 |
+	fis''8 eis''8 fis''8 g''8 fis''8 d''8 |
+	g''4 g''8 e''8 g''8 b''8 |
+	b''8 g''8 fis''8 d''8 cis''8 b'8 |
+	} \alternative {
+	{
+	cis''8 fis'8 ais'8 cis''8 fis''8 ais'8 |
+	\set Timing.measureLength = #(ly:make-moment 1/2) b'4 b'4 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 3/4) cis''8 fis'8 ais'8 cis''8 fis''8 eis''8 |
+	fis''8 eis''8 fis''8 g''8 fis''8
+	}
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,94 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Avenging And Bright"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "b2ccb833-e234-52ab-a7c2-821d1734b69e"
+location = "TheSession:8225"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/8225#setting8225, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key b \minor
+
+	\partial 4 fis'4 |
+	b'4 b'8 cis''8 d''8 b'8 |
+	cis''4 fis''4. e''8 |
+	d''8 cis''8 b'4. cis''8 |
+	a'4 fis'4 fis'4 |
+	b'4 b'8 cis''8 d''8 b'8 |
+	cis''4 fis''4. e''8 |
+	d''8 cis''8 b'4 cis''4 |
+	b'2 cis''4 |
+	d''4 d''8 e''8 fis''8 d''8 |
+	cis''4 a'4 fis'4 |
+	g'4 g'8 b'8 a'8 g'8 |
+	fis'4 d'4 a'4 |
+	d''4 d''8 e''8 fis''8 d''8 |
+	cis''8 b'8 a'4 fis'4 |
+	g'8 fis'8 e'8 d''8 cis''8 b'8 |
+	b'2. |
+	\endBar
+}
+{% endif %}

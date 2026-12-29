@@ -1,0 +1,100 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Fairly Shot Of Her"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "4e005a19-670b-5a31-92d3-02ff5baed05a"
+location = "TheSession:10841"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/10841#setting20509, jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 8 s8 |
+	\repeat volta 2 {
+	a2.:m |
+	s2. |
+	s2. | \myEndLine
+	s4 g2 |
+	a2.:m |
+	s2. |
+	s4 a4.:m g8 | \myEndLine
+	d2. |
+	}
+	\repeat volta 2 {
+	g2. |
+	d2. |
+	g2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s4 c4. g8 | \myEndLine
+	a2.:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 6/8
+	\key g \major
+
+	\partial 8 b'8 |
+	\repeat volta 2 {
+	c''4 a'8 c''4 a'8 |
+	c''4 e''8 e''8 c''8 a'8 |
+	c''4 a'8 c''4 a'8 |
+	g'8 b'8 d''8 d''8 b'8 g'8 |
+	c''4 a'8 c''4 a'8 |
+	c''4 e''8 e''8 c''8 e''8 |
+	c''8 e''8 g''8 d''8 b'8 g'8 |
+	a'4 b'8 c''8 b'8 a'8 |
+	}
+	\repeat volta 2 {
+	g'4 g''8 g''8 fis''8 g''8 |
+	b'4 d''8 d''8 cis''8 d''8 |
+	g'4 g''8 g''8 fis''8 g''8 |
+	g'8 b'8 d''8 d''8 b'8 a'8 |
+	g'4 g''8 g''8 fis''8 g''8 |
+	g''8 fis''8 g''8 d''4 b'8 |
+	c''8 d''8 e''8 d''8 b'8 g'8 |
+	a'4 b'8 c''8 b'8 a'8 |
+	}
+	\endBar
+}
+{% endif %}

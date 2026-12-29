@@ -1,0 +1,98 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Old Mother Flanagan"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "f53860c7-066f-5276-9848-a645f7174365"
+location = "TheSession:2046"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/2046#setting48789, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	g1 |
+	s1 |
+	c1 |
+	g1 | \myEndLine
+	g1 |
+	s1 |
+	c1 |
+	g1 | \myEndLine
+	}
+	\repeat volta 2 {
+	c1 |
+	g1 |
+	c1 |
+	g1 | \myEndLine
+	c1 |
+	g1 |
+	c1 |
+	g1 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key g \major
+
+	\repeat volta 2 {
+	g''4 g''8 g''8 e''8 d''8 b'8 a'8 |
+	b'4 b'8 b'8 a'8 g'8 e'8 d'8 |
+	g'8 a'8 g'8 e'8 d'8 e'8 g'8 a'8 |
+	b'8 a'8 b'8 c''8 d''2 |
+	g''4 g''8 g''8 e''8 d''8 b'8 a'8 |
+	b'4 b'8 b'8 a'8 g'8 e'8 d'8 |
+	g'8 a'8 g'8 e'8 d'8 e'8 g'8 a'8 |
+	b'8 g'8 a'8 fis'8 g'2 |
+	}
+	\repeat volta 2 {
+	g'8 a'8 g'8 e'8 d'8 e'8 g'8 a'8 |
+	b'4 b'4 a'8 g'8 e'8 d'8 |
+	g'8 a'8 g'8 e'8 d'8 e'8 g'8 a'8 |
+	b'8 a'8 b'8 c''8 d''2 |
+	c''4 e''8 d''8 b'4 d''8 d''8 |
+	b'4 b'8 b'8 a'8 g'8 e'8 d'8 |
+	g'8 a'8 g'8 e'8 d'8 e'8 g'8 a'8 |
+	b'8 g'8 a'8 fis'8 g'2 |
+	}
+	\endBar
+}
+{% endif %}

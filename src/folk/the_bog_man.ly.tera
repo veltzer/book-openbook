@@ -1,0 +1,100 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Bog Man"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "33c29aab-65aa-5da9-b61d-fb2587a8b4e4"
+location = "TheSession:8512"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/8512#setting8031, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- kept source grace notes as LilyPond grace notes.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	e2:m g2 |
+	b2:m e2:m |
+	e1:m |
+	g2 e2:m | \myEndLine
+	e1:m |
+	d4 b4:m e2:m |
+	e1:m |
+	b2:m e2:m | \myEndLine
+	}
+	\repeat volta 2 {
+	e1:m |
+	b2:m a2 |
+	d2 g2 |
+	d2 g2 | \myEndLine
+	e1:m |
+	b2:m a2 |
+	e2:m b2:m |
+	s2 e2:m |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key b \minor
+
+	\repeat volta 2 {
+	g''4 e''8 fis''8 g''8 b''8 a''8 g''8 |
+	fis''4 d''8 fis''8 e''8 d''8 b'8 a'8 |
+	g'4 e'8 fis'8 g'8 a'8 \tuplet 3/2 { b'8 c''8 c''8 } |
+	d''8 b'8 \tuplet 3/2 { b'8 b'8 b'8 } d''8 b'8 a'8 b'8 |
+	<g'' b'>4. fis''8 g''8 b''8 a''8 g''8 |
+	<fis'' a'>4 d''8 fis''8 e''8 d''8 b'8 a'8 |
+	g'4 e'8 fis'8 g'8 a'8 b'8 cis''8 |
+	d''8 b'8 a'8 fis'8 fis'8 e'8 e'8 b'8 |
+	}
+	\repeat volta 2 {
+	b'8 e''8 \tuplet 3/2 { e''8 e''8 e''8 } cis''8 e''8 b'8 e''8 |
+	fis''8 b''8 b''8 a''8 fis''8 e''8 cis''8 e''8 |
+	fis''8 d''8 d''8 d''8 b'8 d''8 a'8 b'8 |
+	a'8 d''8 \grace { e''8 } d''8 cis''8 d''8 b'8 a'8 d''8 |
+	b'8 e''8 \tuplet 3/2 { e''8 e''8 e''8 } cis''8 e''8 b'8 e''8 |
+	fis''8 b''8 b''8 a''8 fis''8 e''8 cis''8 e''8 |
+	b''4. a''8 fis''8 e''8 d''8 cis''8 |
+	d''8 b'8 a'8 fis'8 fis'8 e'8 e'4 |
+	}
+	\endBar
+}
+{% endif %}
