@@ -1,0 +1,84 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Skin The Peelers"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "4952a202-2aa9-5c75-a2a6-84dee2db3a8f"
+location = "TheSession:2482"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/2482#setting15788, slip jig).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1*9/8 |
+	s1*9/8 |
+	s1*9/8 |
+	s1*9/8 | \myEndLine
+	}
+	\repeat volta 2 {
+	s1*9/8 |
+	s1*9/8 |
+	s1*9/8 |
+	s1*9/8 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 9/8
+	\key g \major
+
+	\repeat volta 2 {
+	b'4 b'8 b'8 a'8 b'8 g'4 a'8 |
+	b'4 b'8 b'8 a'8 b'8 d''8 b'8 a'8 |
+	b'4 b'8 b'8 a'8 b'8 g'4 a'8 |
+	b'4 e''8 e''4 b'8 d''8 b'8 a'8 |
+	}
+	\repeat volta 2 {
+	b'4 e''8 e''4 fis''8 g''4 a'8 |
+	b'4 e''8 e''4 b'8 d''8 b'8 a'8 |
+	b'4 e''8 e''4 fis''8 g''4 a''8 |
+	b''4 a''8 g''4 e''8 d''8 b'8 a'8 |
+	}
+	\endBar
+}
+{% endif %}

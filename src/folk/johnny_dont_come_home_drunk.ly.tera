@@ -1,0 +1,98 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Johnny Don't Come Home Drunk"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "e5bcb455-48c4-5a0e-b1cf-ec0509030bae"
+location = "TheSession:14476"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/14476#setting26631, reel).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	d2 a2:7 |
+	d1 |
+	g2 b2:m |
+	a1 | \myEndLine
+	d2 a2:7 |
+	d1 |
+	g2 a2 |
+	d4 a4 d2 | \myEndLine
+	}
+	\repeat volta 2 {
+	d1 |
+	d1 |
+	d2 g2 |
+	a1 | \myEndLine
+	d1 |
+	a2 d2 |
+	g2 a2 |
+	d4 a4 d2 |
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key d \major
+
+	\repeat volta 2 {
+	fis''8 a''4 fis''8 a''4 g''4 |
+	fis''4 e''4 d''2 |
+	b'8 a'8 b'8 cis''8 d''8 b'8 a'8 g'8 |
+	fis'4 e'4 e'2 |
+	fis''8 a''4 fis''8 a''4 g''4 |
+	fis''4 e''4 d''2 |
+	b'8 a'8 b'8 cis''8 d''8 b'8 a'8 g'8 |
+	fis'8 d'8 e'4 d'2 |
+	}
+	\repeat volta 2 {
+	fis'8 a'8 a'8 b'8 a'4 a'4 |
+	fis'8 a'8 a'8 b'8 a'2 |
+	fis'8 a'8 a'8 b'8 d''8 b'8 a'8 g'8 |
+	fis'4 e'4 e'2 |
+	fis'8 a'8 a'8 b'8 a'4 a'4 |
+	b'8 a'8 b'8 cis''8 d''2 |
+	b'8 a'8 b'8 cis''8 d''8 b'8 a'8 g'8 |
+	fis'8 d'8 e'4 d'2 |
+	}
+	\endBar
+}
+{% endif %}

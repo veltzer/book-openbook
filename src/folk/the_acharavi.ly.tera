@@ -1,0 +1,137 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Acharavi"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "cacf37f8-e993-51a7-a432-a08d53652439"
+location = "TheSession:10383"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/10383#setting10383, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- source mode A mixolydian notated using its equivalent major/minor key signature.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	}
+	\repeat volta 2 {
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. |
+	} \alternative {
+	{
+	s2. |
+	s2. |
+	s2. | \myEndLine
+	s2. | \myEndLineVoltaNotLast
+	}
+	{
+	s2. |
+	s2. |
+	s2. |
+	s4. \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key d \major
+
+	\partial 4. a'8 \tuplet 3/2 { b'8 b'8 a'8 } |
+	\repeat volta 2 {
+	cis''4. b'8 \tuplet 3/2 { b'8 b'8 a'8 } |
+	e''4. a'8 \tuplet 3/2 { a'8 b'8 a'8 } |
+	g'8. a'16 d''8. a'16 e''4 |
+	e''4. a'8 \tuplet 3/2 { a'8 b'8 a'8 } |
+	cis''4. b'8 \tuplet 3/2 { b'8 b'8 a'8 } |
+	e''4. a'8 \tuplet 3/2 { a'8 b'8 a'8 } |
+	\tuplet 3/2 { g'8 g'8 a'8 } \tuplet 3/2 { a'8 b'8 a'8 } \tuplet 3/2 { b'8 b'8 a'8 } |
+	\tuplet 3/2 { fis'8 fis'8 a'8 } \tuplet 3/2 { r8 b'8 a'8 } \tuplet 3/2 { b'8 b'8 a'8 } |
+	cis''4. b'8 \tuplet 3/2 { b'8 b'8 a'8 } |
+	e''4. a'8 \tuplet 3/2 { a'8 b'8 a'8 } |
+	g''4. a''8 \tuplet 3/2 { fis''8 fis''8 d''8 } |
+	e''4. e'8 \tuplet 3/2 { a'8 r8 b'8 } |
+	cis''4. b'8 \tuplet 3/2 { b'8 b'8 a'8 } |
+	g'4. a'8 \tuplet 3/2 { e'8 e'8 d'8 } |
+	fis'8. a'16 r8 e'8 \tuplet 3/2 { e'8 e'8 d'8 } |
+	e'4 a'8 r8 \tuplet 3/2 { b'8 b'8 a'8 } |
+	}
+	\repeat volta 2 {
+	fis'8. a'16 r8 e'8 \tuplet 3/2 { e'8 e'8 d'8 } |
+	fis'8. a'16 r8 e'8 \tuplet 3/2 { e'8 e'8 d'8 } |
+	\tuplet 3/2 { e'8 fis'8 c''8 } c''8. d'16 \tuplet 3/2 { e'8 e'8 d'8 } |
+	\tuplet 3/2 { e'8 fis'8 c''8 } c''8. d'16 \tuplet 3/2 { e'8 e'8 d'8 } |
+	} \alternative {
+	{
+	d''8. d'16 cis''8. d'16 a'8. d'16 |
+	g'4. a'8 \tuplet 3/2 { e'8 e'8 d'8 } |
+	fis'8. a'16 r8 e'8 \tuplet 3/2 { e'8 e'8 d'8 } |
+	e'8. fis'16 g'4. fis'8 |
+	}
+	{
+	d''4. e''8 cis''8. g'16 |
+	a'4 a'8. d'16 e'8. g'16 |
+	a'4 a'8. d'16 e'8. g'16 |
+	b'4.
+	}
+	}
+	\endBar
+}
+{% endif %}

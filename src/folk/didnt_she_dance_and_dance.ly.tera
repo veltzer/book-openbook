@@ -1,0 +1,113 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Didn't She Dance And Dance"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "b2ff1724-4e74-5848-9db4-7f8309c4b1bd"
+location = "TheSession:14051"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/14051#setting28638, slide).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+	- check the repeat start: the source marks no forward repeat; it was assumed at source measure 7.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+	s1. |
+	s1. |
+	s1. |
+	} \alternative {
+	{
+	s1. | \myEndLineVoltaNotLast
+	}
+	{
+	s1. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1. |
+	s1. |
+	} \alternative {
+	{
+	s1. |
+	s1. | \myEndLineVoltaNotLast
+	}
+	{
+	s1. |
+	s1. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 12/8
+	\key g \major
+
+	\partial 4. g''4 fis''8 |
+	\repeat volta 2 {
+	e''4 d''8 b'8 a'8 fis'8 g'4. g'4 a'8 |
+	b'4 d''8 d''4 b'8 d''4 e''8 g''4 fis''8 |
+	e''4 d''8 fis'8 a'8 b'8 g'4 g'8 a'8 b'8 d''8 |
+	} \alternative {
+	{
+	e''8 fis''8 g''8 fis''8 e''8 d''8 e''4 fis''8 g''4 fis''8 |
+	}
+	{
+	e''8 fis''8 g''8 fis''8 e''8 d''8 e''4. e''4 d''8 |
+	}
+	}
+	\repeat volta 2 {
+	b'4 d''8 e''4 fis''8 g''4 fis''8 g''4 d''8 |
+	b'8 a'8 b'8 d''4 b'8 d''4. b'4 a'8 |
+	} \alternative {
+	{
+	b'4 d''8 e''4 fis''8 g''4 fis''8 g''4 a''8 |
+	b''8 a''8 g''8 a''8 g''8 fis''8 e''4. e''8 d''8 c''8 |
+	}
+	{
+	b''8 a''8 g''8 a''8 g''8 fis''8 g''8 fis''8 e''8 fis''8 e''8 d''8 |
+	e''8 fis''8 g''8 fis''8 e''8 d''8 e''4 fis''8 g''4 fis''8 |
+	}
+	}
+	\endBar
+}
+{% endif %}

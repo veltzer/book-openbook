@@ -1,0 +1,133 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Cathkin Braes"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "1f04c419-804f-528a-be1f-0716c00068d3"
+location = "TheSession:6426"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/6426#setting6426, strathspey).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept the written key and meter changes at source measure 17.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	}
+	\repeat volta 2 {
+	s1 |
+	s1 |
+	s1 |
+	s1 | \myEndLine
+	s1 |
+	s1 |
+	s1 |
+	} \alternative {
+	{
+	s1 | \myEndLineVoltaNotLast
+	}
+	{
+	s1 | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key a \major
+
+	\repeat volta 2 {
+	e'16 a'8. a'4 cis''16 a'8. a'4 |
+	e'8. fis'16 e'8. d'16 cis'16 a8. a4 |
+	fis'16 b'8. b'4 d''16 b'8. b'4 |
+	fis'8. gis'16 fis'8. e'16 d'16 b8. b4 |
+	e'16 a'8. a'4 cis''16 a'8. a'4 |
+	e'8. fis'16 e'8. d'16 cis'16 a8. a8. cis'16 |
+	d'8. e'16 fis'8. gis'16 a'8. b'16 cis''8. d''16 |
+	e''8. fis''16 e''8. d''16 cis''16 a'8. a'4 |
+	}
+	\repeat volta 2 {
+	cis''16 e''8. e''4 a''16 e''8. e''4 |
+	cis''8. d''16 e''8. d''16 cis''16 a'8. a'4 |
+	d''16 fis''8. fis''4 b''16 fis''8. fis''4 |
+	d''8. e''16 fis''8. e''16 d''16 b'8. b'4 |
+	cis''16 e''8. e''4 a''16 e''8. e''4 |
+	cis''8. d''16 e''8. d''16 cis''16 a'8. a'8. cis''16 |
+	d''8. e''16 fis''8. gis''16 a''8. e''16 cis''8. d''16 |
+	e''8. fis''16 e''8. d''16 cis''16 a'8. a'4 |
+	}
+	\repeat volta 2 {
+	\key d \major fis'4 e'8. d'16 fis'4 e'8. d'16 |
+	fis'16 a'8. a'8. b'16 a'8. b'16 d''8. e''16 |
+	fis''4 e''8. d''16 fis''4 e''8. d''16 |
+	b'16 d''8. a'8. fis'16 e'4 a'8. g'16 |
+	fis'4 e'8. d'16 fis'4 e'8. d'16 |
+	fis'16 a'8. a'8. b'16 a'8. b'16 d''8. e''16 |
+	fis''8. e''16 d''8. a'16 b'16 d''8. a'16 d''8. |
+	} \alternative {
+	{
+	fis'4 e'8. d'16 d'4 a'8. g'16 |
+	}
+	{
+	fis'4 e'8. d'16 d'2 |
+	}
+	}
+	\endBar
+}
+{% endif %}

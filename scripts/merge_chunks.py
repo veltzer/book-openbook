@@ -3,7 +3,7 @@
 """
 Join the engraved pieces of a chunked book into the book's PDF and PS.
 
-See scripts/drivers_chunked.py for why big books are engraved in chunks.
+See scripts/drivers_chunked.py for why books are engraved in chunks.
 Invoked per the rsconstruct explicit-processor contract:
 
     python -m scripts.merge_chunks \\

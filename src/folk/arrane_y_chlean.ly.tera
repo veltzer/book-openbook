@@ -1,0 +1,125 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "Arrane Y Chlean"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "346928be-f358-570b-9049-5e91282144b4"
+location = "TheSession:12852"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/12852#setting34845, waltz).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- preserved irregular written bar length via Timing.measureLength at source measure 10.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	\repeat volta 2 {
+	d2. |
+	g2. |
+	d2. | \myEndLine
+	a2.:m |
+	d2. |
+	g2. |
+	c2. |
+	} \alternative {
+	{
+	d2. | \myEndLineVoltaNotLast
+	}
+	{
+	d1 | \myEndLineVoltaLast
+	}
+	}
+	a2.:m |
+	g2. |
+	d2. |
+	s2. | \myEndLine
+	a2.:m |
+	g2. |
+	d2. |
+	s2. | \myEndLine
+	a2.:m |
+	g2. |
+	d2. |
+	s2. | \myEndLine
+	d2. |
+	g2. |
+	c2. |
+	d2
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 3/4
+	\key d \major
+
+	\partial 4 d'8 e'8 |
+	\repeat volta 2 {
+	fis'4 fis'4 d'4 |
+	e'4 fis'4 g'4 |
+	fis'4 fis'4 d'4 |
+	c'4 a4 d'8 e'8 |
+	fis'4 fis'4 d'4 |
+	e'4 fis'4 g'4 |
+	e'4 d'4 c'4 |
+	} \alternative {
+	{
+	d'2 d'8 e'8 |
+	}
+	{
+	\set Timing.measureLength = #(ly:make-moment 1/1) d'2 a'4 b'4 |
+	}
+	}
+	\set Timing.measureLength = #(ly:make-moment 3/4) c''2 b'8 a'8 |
+	b'2 a'8 g'8 |
+	a'4 a'4 g'4 |
+	fis'4 d'4 a'8 b'8 |
+	c''2 b'8 a'8 |
+	b'2 a'8 g'8 |
+	a'4 d''4 cis''4 |
+	d''2 a'8 b'8 |
+	c''2 b'8 a'8 |
+	b'2 a'8 g'8 |
+	a'4 a'4 g'4 |
+	fis'4 d'4 d'8 e'8 |
+	fis'4 fis'4 d'4 |
+	e'4 fis'4 g'4 |
+	e'4 d'4 c'4 |
+	d'2
+	\endBar
+}
+{% endif %}

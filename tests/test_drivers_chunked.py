@@ -68,7 +68,7 @@ def test_chunks_concatenate_to_the_whole_book() -> None:
     """ the chunks' tune sections are exactly the single-run book's """
     songs = [parse_song_meta(DEMO_SONG)] * 3
     whole = DriverEmitter(GATTR_BOOK, songs).run(WEAVE.read_text(encoding="utf-8"))
-    parts = [chunk_driver(chunk) for chunk in split_chunks(songs, 2)]
+    parts = [chunk_driver("openbook", chunk) for chunk in split_chunks(songs, 2)]
     assert all(CHUNKED_INCLUDE in part for part in parts)
     assert all("book header" not in part for part in parts)
     joined = [block for part in parts for block in tune_blocks(part)]
@@ -79,13 +79,22 @@ def test_chunks_concatenate_to_the_whole_book() -> None:
 def test_front_driver_lists_every_tune_with_its_page() -> None:
     """ the front matter has the title page and a static TOC """
     songs = [parse_song_meta(DEMO_SONG)] * 2
-    front = front_driver(songs, ["3", "5"])
+    front = front_driver("openbook", songs, ["3", "5"])
     assert "book header" in front
     assert "Number of tunes: 2" in front
     assert "{% raw %}\\markuplist \\static-table-of-contents" in front
     assert front.count('" "3")') == 1
     assert front.count('" "5")') == 1
     assert "{% set meta" not in front
+
+
+def test_drivers_carry_their_own_books_title_page() -> None:
+    """ a chunked book has its own title, not the jazz book's """
+    songs = [parse_song_meta(DEMO_SONG)]
+    front = front_driver("folk", songs, ["3"])
+    assert "Folk book" in front
+    assert "OpenBook" not in front
+    assert "OpenBook" in front_driver("openbook", songs, ["3"])
 
 
 def test_scheme_string_keeps_lilypond_escapes() -> None:

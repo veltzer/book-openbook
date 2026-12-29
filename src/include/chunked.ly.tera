@@ -1,9 +1,9 @@
 % Support code for books engraved in chunks (scripts/drivers_chunked.py).
 %
-% A big book (the openbook: 1600+ tunes) cannot be engraved in one lilypond
-% run: lilypond keeps every score of a book in memory until it has broken
-% the whole book into pages, about 10MB per tune, so the openbook peaked at
-% 16GB and got OOM-killed. The chunked build engraves the book as a front
+% A big book cannot be engraved in one lilypond run: lilypond keeps every
+% score of a book in memory until it has broken the whole book into pages,
+% 5 to 10MB per tune, so the openbook (at 1600+ tunes) and the folk book (at
+% 3800+) got OOM-killed. The chunked build engraves every book as a front
 % matter file (title page + table of contents) plus a series of chunk files
 % holding consecutive runs of tunes, one lilypond process each, and merges
 % the PDFs (scripts/merge_chunks.py).

@@ -1,0 +1,111 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "The Day The Ass Ran Away"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "6f54cd9b-70e7-529e-b251-8b6024aca3c1"
+location = "TheSession:4205"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = false
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/4205#setting4205, slide).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	- the source setting has no chord symbols, so doChords is false.
+	- kept simultaneous melody chord notes using LilyPond <...> chord notation.
+	TODO:
+	- add chords.
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4. s4. |
+	\repeat volta 2 {
+	s1. |
+	s1. |
+	s1. |
+	} \alternative {
+	{
+	s1. | \myEndLineVoltaNotLast
+	}
+	{
+	s1. | \myEndLineVoltaLast
+	}
+	}
+	\repeat volta 2 {
+	s1. |
+	s1. |
+	s1. |
+	} \alternative {
+	{
+	s1. | \myEndLineVoltaNotLast
+	}
+	{
+	s1. | \myEndLineVoltaLast
+	}
+	}
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4. = 112
+	\time 12/8
+	\key d \major
+
+	\partial 4. a'4. |
+	\repeat volta 2 {
+	d''8 cis''8 d''8 a'4 d'8 fis'4 g'8 a'4 b'8 |
+	c''8 b'8 c''8 a'4 d'8 fis'8 g'8 a'8 d'4 a'8 |
+	d''8 cis''8 d''8 a'4 d'8 fis'4 g'8 a'8 d''8 fis''8 |
+	} \alternative {
+	{
+	e''8 cis''8 a'8 a'8 b'8 cis''8 <d'' d'>4. d''8 fis''8 e''8 |
+	}
+	{
+	e''8 cis''8 a'8 a'8 b'8 cis''8 <d'' d'>4. d''4 e''8 |
+	}
+	}
+	\repeat volta 2 {
+	fis''4 d''8 d''8 e''8 fis''8 g''8 a''16 g''16 e''8 e''8 fis''8 g''8 |
+	a''8 fis''8 d''8 b'8 cis''8 d''8 e''8 cis''8 a'8 a'8 a''8 e''8 |
+	fis''4 d''8 d''8 e''8 fis''8 g''8 a''16 g''16 e''8 e''8 fis''8 g''8 |
+	} \alternative {
+	{
+	a''8 fis''8 d''8 e''8 cis''8 a'8 <d'' d'>4. d''4 e''8 |
+	}
+	{
+	a''8 fis''8 d''8 e''8 cis''8 a'8 <d'' d'>4. fis''4 e''8 |
+	}
+	}
+	\endBar
+}
+{% endif %}

@@ -1,0 +1,92 @@
+{#
+default_version = "TheSession"
+
+[attributes]
+title = "John Barleycorn"
+style = "Folk"
+composer = "Traditional Irish"
+piece = "Folk"
+typesetter = "OpenBook contributors (ABC import)"
+completion = "3"
+uuid = "961d14fd-9913-5d05-bbd1-a34bd4e56c01"
+location = "TheSession:15929"
+copyright = "Public Domain"
+
+[versions.TheSession]
+doChords = true
+doVoice = true
+doLyrics = false
+doLyricsmore = false
+doLyricsmoremore = false
+doChordBars = false
+doGuitar = false
+doExtra = false
+doPrep = false
+doOwn = false
+#}
+{% if part == "Vars" %}
+{% endif %}
+{% if part == "Doc" %}
+	DONE:
+	- imported melody from The Session (thesession.org/tunes/15929#setting53559, march).
+	- traditional public-domain tune imported for the folk book.
+	- retained written melody, pickups, repeats, numbered endings, grace notes and tuplets; slurs and roll ornaments omitted.
+	- tempo is an editorial practice suggestion.
+	TODO:
+	- proofread the complete melody, harmony and form against an authoritative edition and check by ear.
+{% endif %}
+{% if part == "ChordsTheSession" %}\chordmode {
+	\startChords
+	\startSong
+
+	\myMark "A"
+	\startPart
+	\partial 4 s4 |
+	a2:m e2:m |
+	c4 d4 e2:m |
+	a2:m c4. d8 | \myEndLine
+	e1:m |
+	a2:m e2:m |
+	c4 d4 e2:m |
+	a2 c4. d8 | \myEndLine
+	e1:m |
+	g1 |
+	e1:m |
+	g2 a2 | \myEndLine
+	b1 |
+	a2:m e2:m |
+	c4 d4 e2:m |
+	a2:m c4. d8 | \myEndLine
+	e2.:m
+	\endBar
+	\endPart
+
+	\endSong
+	\endChords
+}
+{% endif %}
+{% if part == "VoiceTheSession" %}\absolute {
+	\tempo "Moderato" 4 = 120
+	\time 4/4
+	\key e \minor
+
+	\partial 4 b'4 |
+	a'4 a'8 g'8 e'4 e'8 fis'8 |
+	g'4 g'8 a'8 b'4. g'8 |
+	a'4 a'8 g'8 e'4. d'8 |
+	e'2. b'8 g'8 |
+	a'4 a'8 g'8 e'4 e'8 fis'8 |
+	g'4 g'8 a'8 b'4 a'8 g'8 |
+	a'4 a'8 g'8 e'4. d'8 |
+	e'2. e'8 fis'8 |
+	g'4 g'8 a'8 b'8 c''8 d''4 |
+	e''4 e''4 e''4 b'8 c''8 |
+	d''4. d''8 e''8 d''8 cis''4 |
+	b'2. b'4 |
+	a'4 a'8 g'8 e'4 e'8 fis'8 |
+	g'4 g'8 a'8 b'4 a'8 g'8 |
+	a'4 a'8 g'8 e'4. d'8 |
+	e'2.
+	\endBar
+}
+{% endif %}

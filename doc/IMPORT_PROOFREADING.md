@@ -11,8 +11,8 @@ most of them for the genre books, a 300-tune twelfth batch of
 public-domain tunes, and on 2026-12-28 a 100-tune thirteenth batch (in ten
 serial batches of ten), 200-tune fourteenth, fifteenth and sixteenth
 batches (each in twenty serial batches of ten), and 400-tune
-seventeenth, eighteenth, nineteenth and twentieth batches (each in forty serial batches of ten), plus 400-tune twenty-first through twenty-seventh batches of public-domain traditional tunes from the Nottingham Music Database and TheSession.org (ABC notation, each in forty serial batches of ten).
-Scope: the **7702 archive imports** (4902 Wikifonia MusicXML imports and 2800 Nottingham/TheSession ABC imports) in `src/openbook` and the genre books
+seventeenth, eighteenth, nineteenth and twentieth batches (each in forty serial batches of ten), plus 400-tune twenty-first through twenty-eighth batches of public-domain traditional tunes from the Nottingham Music Database and TheSession.org (ABC notation, each in forty serial batches of ten).
+Scope: the **8102 archive imports** (4902 Wikifonia MusicXML imports and 3200 Nottingham/TheSession ABC imports) in `src/openbook` and the genre books
 (`src/country`, `src/pop`, `src/folk`, `src/gospel`, `src/christmas`,
 `src/classical` and `src/rockbook`), not the rest of the books. On 2026-12-22, 13 imports were
 removed from `src/openbook` because the tune was already there under another
@@ -29,12 +29,12 @@ musical review is complete.
 
 | Code | Check performed | Limits |
 | --- | --- | --- |
-| M | Compared the LilyPond melody's written-order pitched-note sequence with that tune's archived MusicXML: note count, note names, octaves, alterations, and metered durations as exact fractions. All 7715 tunes matched, totaling 1,024,244 pitched-note events (36,961 initial, 26,006 in batch 1, 25,441 in batch 2, 12,617 in batch 3, 11,857 in batch 4, 12,541 in batch 5, 24,928 in batch 6, 21,571 in batch 7, 5,362 in batch 8, 23,765 in batch 9, 69,302 in batch 10, 31,159 in batch 11, 32,292 in batch 12, 19,077 in batch 13, 34,911 in batch 14, 34,868 in batch 15, 34,002 in batch 16, 61,897 in batch 17, 54,001 in batch 18, 76,548 in batch 19, 64,736 in batch 20, 41,344 in batch 21, 44,322 in batch 22, 47,375 in batch 23, 44,598 in batch 24, 44,152 in batch 25, 44,471 in batch 26, and 44,140 in batch 27). | Grace-note pitches were included, but their unmetered performance durations were not compared. This did not compare rests, ties, articulation, note onset positions, or the unfolded performance order. Agreement with an import source does not prove that source is musically correct. |
+| M | Compared the LilyPond melody's written-order pitched-note sequence with that tune's archived MusicXML: note count, note names, octaves, alterations, and metered durations as exact fractions. All 8115 tunes matched, totaling 1,066,659 pitched-note events (36,961 initial, 26,006 in batch 1, 25,441 in batch 2, 12,617 in batch 3, 11,857 in batch 4, 12,541 in batch 5, 24,928 in batch 6, 21,571 in batch 7, 5,362 in batch 8, 23,765 in batch 9, 69,302 in batch 10, 31,159 in batch 11, 32,292 in batch 12, 19,077 in batch 13, 34,911 in batch 14, 34,868 in batch 15, 34,002 in batch 16, 61,897 in batch 17, 54,001 in batch 18, 76,548 in batch 19, 64,736 in batch 20, 41,344 in batch 21, 44,322 in batch 22, 47,375 in batch 23, 44,598 in batch 24, 44,152 in batch 25, 44,471 in batch 26, 44,140 in batch 27, and 42,415 in batch 28). | Grace-note pitches were included, but their unmetered performance durations were not compared. This did not compare rests, ties, articulation, note onset positions, or the unfolded performance order. Agreement with an import source does not prove that source is musically correct. |
 | S | Ran `uv run python -m scripts.check_all --inputs src/openbook/*.ly.tera`. | Source conventions and UUID consistency, not musical correctness. |
 | B | Regenerated the integrated book PDF, its index, and embedded bookmarks. | Successful engraving, not a manual inspection of every page or a playback review. |
 | A | Checked the corrected altered-dominant chords against the archived `7alt` symbols, verified their actual LilyPond pitch-class sets, and confirmed altered-chord labels in rendered output. | Only the four corrected chords detailed below; other harmonies remain unreviewed. |
 | V | Restored the specified repeat endings from the archived MusicXML and checked the unfolded lengths of both melody and chord streams. | Only the corrected volta structures, not D.C./D.S./coda/Fine playback routing. |
-| E | Compiled the individual tune's PDF with `scripts.wrapper_lilypond_song`, directly or through rsconstruct. | The five initially corrected tunes and all 7387 subsequent imports; compilation is not full visual proofreading. |
+| E | Compiled the individual tune's PDF with `scripts.wrapper_lilypond_song`, directly or through rsconstruct. | The five initially corrected tunes and all 7787 subsequent imports; compilation is not full visual proofreading. |
 | P | Visually inspected the corrected ending brackets in the individual PDF; also inspected the integrated book page for September in the Rain. | Only the affected ending notation, not every symbol on the page. |
 | I | Matched Bouncin' with Bud's source-page reference and printed copyright notice to the scanned page. | Transcription of the notice, not permission to redistribute or a legal determination. |
 
@@ -74,7 +74,7 @@ measure positions, including any pickup**, not unfolded performance bar numbers.
       applicable reuse terms. I verifies one printed notice, not reuse rights.
 
 These pending checks apply to **every inventory row**, including the five
-initially corrected tunes and all twenty-seven additional batches. A, V, P, and I
+initially corrected tunes and all twenty-eight additional batches. A, V, P, and I
 record narrowly scoped work; they do not close a whole-tune review item.
 
 ## Additional archive batches
@@ -108,8 +108,9 @@ record narrowly scoped work; they do not close a whole-tune review item.
 | Batch 25 (400) | 400 | 44,152 | M, S, B, E |
 | Batch 26 (400) | 400 | 44,471 | M, S, B, E |
 | Batch 27 (400) | 400 | 44,140 | M, S, B, E |
+| Batch 28 (400) | 400 | 42,415 | M, S, B, E |
 
-Batches 1 to 20 use notation from the local Wikifonia archive; batches 21 to 27 use public-domain ABC notation from the Nottingham Music Database and TheSession.org. Batches 1
+Batches 1 to 20 use notation from the local Wikifonia archive; batches 21 to 28 use public-domain ABC notation from the Nottingham Music Database and TheSession.org. Batches 1
 to 5 and 7 take their references from the local real/fake-book PDF indexes;
 batches 6 and 8 to 20 have none, but for two batch 9 tunes (see below). Batch 2 additionally uses the
 searchable contents of `Hal Leonard Real Jazz Book.pdf` and an OCR reading
@@ -117,7 +118,7 @@ of the contents of `The Ultimate Broadway Fakebook.pdf`; its Jazz Fakebook
 index mapping was checked against a scanned tune page. These index checks
 identify repertoire, not a complete comparison of the music or its editions.
 Batches 1 to 11 and 13 to 20 are not restricted to public-domain
-compositions; batches 12 and 21 to 27 are (see below). Source rights
+compositions; batches 12 and 21 to 28 are (see below). Source rights
 notices are retained, lyrics are omitted, and no redistribution permission
 is asserted. Book-index page numbers are not claimed to be verified PDF
 page numbers. Full musical proofreading remains open for all entries.
@@ -508,6 +509,17 @@ interval sequence; each batch of ten passed the ABC-to-LilyPond note audit
 (44,140 pitched-note events), `scripts.check_all`, and individual
 LilyPond engraving with no tune-specific warnings.
 
+Batch 28 adds 400 more public-domain traditional folk tunes in `src/folk/`
+from TheSession.org (`adactio/TheSession-data`, popularity range 35 down
+to 28 tunebooks across 12 traditional forms: reels, jigs, waltzes, polkas, barndances, hornpipes, slip jigs, strathspeys, marches, slides, mazurkas, and three-twos), processed
+serially in forty batches of ten. Settings with chord symbols were preferred
+when cleanly convertible, giving 39 tunes with chords (`doChords = true`)
+and 361 melody-only (`doChords = false`). Every candidate was checked against
+the corpus by title, alternate title, loose spelling variants, and melody
+interval sequence; each batch of ten passed the ABC-to-LilyPond note audit
+(42,415 pitched-note events), `scripts.check_all`, and individual
+LilyPond engraving with no tune-specific warnings.
+
 ## Tune inventory
 
 Every tune below has completed M, S, and B. Extra codes identify additional
@@ -541,7 +553,7 @@ Additional pending-review labels:
   tunes and 198 batch 9 tunes have this flag. The batch 10 to 20
   tunes have it too, though they were not looked up in the indexes.
 - **No chords**: the archive file has no chord symbols; the tune has a
-  melody only and needs chords (batches 12, 18, 19, 20, and 22 to 27).
+  melody only and needs chords (batches 12, 18, 19, 20, and 22 to 28).
 
 <!-- tune-inventory -->
 
@@ -552,6 +564,7 @@ Additional pending-review labels:
 | ['Neath Fijian Skies](../src/pop/neath_fijian_skies.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | ['S Iomadh Rud A Chunnaic Mi](../src/folk/s_iomadh_rud_a_chunnaic_mi.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | ['s Nachts Na Tweeën](../src/folk/s_nachts_na_tweeen.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Route: segno at 5, coda at 31, segno at 32, coda at 33 |
+| ['s Toigh Leam Fhìn Buntàta 's Ìm](../src/folk/s_toigh_leam_fhin_buntata_s_im.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 5; No chords |
 | ['S Wonderful](../src/openbook/s/s_wonderful.ly.tera) | Initial 328 | M, S, B | Spacing: 7, 20, 28 |
 | ['Tis Irish I Am](../src/folk/tis_irish_i_am.ly.tera) | Batch 20 (400) | M, S, B, E | Spacing: 5, 7, 11, 12, 13, 14, 17, 18; Notice; Index |
 | ['Tis Midnight, And On Olive's Brow](../src/gospel/tis_midnight_and_on_olives_brow.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
@@ -665,10 +678,12 @@ Additional pending-review labels:
 | [A Million Dreams Ago](../src/openbook/a/a_million_dreams_ago.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [A Million To One](../src/pop/a_million_to_one.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
 | [A Month Of Sundays](../src/openbook/a/a_month_of_sundays.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
+| [A Morning In Summer](../src/folk/a_morning_in_summer.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [A Mother As Lovely As You](../src/pop/a_mother_as_lovely_as_you.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [A Natural Woman](../src/pop/a_natural_woman.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 8, 40, 91; Notice; Index; Route: segno at 24, "To Coda" at 32, "D.S. al Coda" at 55, coda at 56 |
 | [A Nice Cup of Tea](../src/openbook/a/a_nice_cup_of_tea.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: malformed repeat/ending markup flattened |
 | [A Night At The Fair](../src/folk/a_night_at_the_fair.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [A Night In Garden Of Eden](../src/folk/a_night_in_garden_of_eden.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 35; No chords |
 | [A Night Like This](../src/pop/a_night_like_this.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
 | [A Night On The Gin](../src/folk/a_night_on_the_gin.ly.tera) | Batch 26 (400) | M, S, B, E | Endings: forward repeat assumed at 9, forward repeat assumed at 17 |
 | [A Night To Remember](../src/pop/a_night_to_remember.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
@@ -684,6 +699,7 @@ Additional pending-review labels:
 | [A Pub With No Beer](../src/country/a_pub_with_no_beer.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [A Quiet Girl](../src/openbook/a/a_quiet_girl.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
 | [A quoi ca sert l'amour?](../src/pop/a_quoi_ca_sert_lamour.ly.tera) | Batch 20 (400) | M, S, B, E | Spacing: 17; Notice; Index; Endings: malformed repeat/ending markup flattened |
+| [A Reel In The Style Of Redican](../src/folk/a_reel_in_the_style_of_redican.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [A Salute To Angus Chisholm](../src/folk/a_salute_to_angus_chisholm.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [A Scottish Soldier](../src/folk/a_scottish_soldier.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [A Second Chance](../src/openbook/a/a_second_chance.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
@@ -707,7 +723,9 @@ Additional pending-review labels:
 | [A Time For Us](../src/pop/a_time_for_us.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [A Tree In The Meadow](../src/openbook/a/a_tree_in_the_meadow.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Endings: 8 |
 | [A Trip To The Cottage](../src/folk/a_trip_to_the_cottage.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
+| [A Trip To The Lakes](../src/folk/a_trip_to_the_lakes.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [A Tune For Paddy: A Pint Of Guiness And One For The Goat](../src/folk/a_tune_for_paddy_a_pint_of_guiness_and_one_for_the_goat.ly.tera) | Batch 27 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
+| [A Tune For The Clan](../src/folk/a_tune_for_the_clan.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [A Very Precious Love](../src/openbook/a/a_very_precious_love.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 11, 32, 33; Notice; Index |
 | [A Vessel Of Honor For God](../src/gospel/a_vessel_of_honor_for_god.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Ties: 4, 8, 11 |
 | [A Villa Negra Románca](../src/folk/a_villa_negra_romanca.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
@@ -724,6 +742,7 @@ Additional pending-review labels:
 | [A Wonderful Guy](../src/openbook/a/a_wonderful_guy.ly.tera) | Batch 8 (34) | M, S, B, E | Notice; Index |
 | [A World Of Our Own](../src/pop/a_world_of_our_own.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [A World Without Love](../src/rockbook/beatles/a_world_without_love.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1, 11 |
+| [A Yowe Came To Wir Door, Yarmin](../src/folk/a_yowe_came_to_wir_door_yarmin.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [A' Dèanadh Ìm](../src/folk/a_deanadh_im.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [A' Mhisg A Chuir An Nollaig Oirnn](../src/folk/a_mhisg_a_chuir_an_nollaig_oirnn.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [A-Razz-A-Ma-Tazz](../src/openbook/a/a_razz_a_ma_tazz.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Endings: 32 |
@@ -744,12 +763,14 @@ Additional pending-review labels:
 | [About a Quarter to Nine](../src/openbook/a/about_a_quarter_to_nine.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Abram Circle](../src/folk/abram_circle.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Acaba Logo Com Esse Choro](../src/openbook/a/acaba_logo_com_esse_choro.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Ties: 32, 36, 51, 53; Route: segno at 12, coda at 22, "D.S. al Coda" at 43, coda at 45 |
+| [Acadien](../src/folk/acadien.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Acapulco 1922](../src/pop/acapulco_1922.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Route: segno at 2, "Fine" at 15, "D.S. al Fine" at 23; Endings: forward repeat assumed at 1, 12 |
 | [Accentuate The Positive](../src/openbook/a/accentuate_the_positive.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Ach Vaderlief](../src/pop/ach_vaderlief.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Ties: 93; Route: segno at 4, coda at 27, segno at 64, coda at 65; Endings: repeat end assumed at 94 |
 | [Ach, Du Lieber Augustin](../src/folk/ach_du_lieber_augustin.ly.tera) | Initial 328 | M, S, B | - |
 | [Achy Breaky Heart](../src/country/achy_breaky_heart.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page; Route: segno at 17, "to Coda" at 23, "D.S. al Coda" at 26, coda at 27 |
 | [Acqua Dalla Luna](../src/pop/acqua_dalla_luna.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Ties: 56 |
+| [Across The Bridge To Connaught](../src/folk/across_the_bridge_to_connaught.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Act Naturally](../src/country/act_naturally.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "Coda" at 34; Ties: 34 |
 | [Action Is My Middle Name](../src/rockbook/morrissey/action_is_my_middle_name.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
 | [Adagio (Secret Garden)](../src/pop/adagio_secret_garden.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Route: "To Coda" at 4, "D.C." at 12; Endings: empty final ending after 5, empty final ending after 10, empty final ending after 17; No chords |
@@ -778,6 +799,7 @@ Additional pending-review labels:
 | [Agnus Dei](../src/gospel/agnus_dei.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Ah Surely](../src/folk/ah_surely.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [Ah! Sweet Mystery of Life](../src/openbook/a/ah_sweet_mystery_of_life.ly.tera) | Initial 328 | M, S, B | - |
+| [Ahint Da Daeks O' Voe](../src/folk/ahint_da_daeks_o_voe.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Ai Se Eu Te Pego](../src/pop/ai_se_eu_te_pego.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Aiken Drum](../src/folk/aiken_drum.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Aimer A Perdre La Raison](../src/pop/aimer_a_perdre_la_raison.ly.tera) | Batch 16 (200) | M, S, B, E | Spacing: 8; Notice; Index; Route: segno at 5, "To Coda" at 15, "D.S. al Coda" at 25, coda at 26 |
@@ -794,6 +816,7 @@ Additional pending-review labels:
 | [Airaidh Nam Badan](../src/folk/airaidh_nam_badan.ly.tera) | Batch 27 (400) | M, S, B, E | Endings: forward repeat assumed at 10; No chords |
 | [Aires De Pontevedra](../src/folk/aires_de_pontevedra.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [Aisling Gheal](../src/folk/aisling_gheal.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [Aith Rant](../src/folk/aith_rant.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Aki Dudas Akar Lenni](../src/folk/aki_dudas_akar_lenni.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; No chords |
 | [Akkor Szep Az Erdo](../src/folk/akkor_szep_az_erdo.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [AL DI LA](../src/openbook/a/al_di_la.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 32; Notice; Page |
@@ -811,6 +834,7 @@ Additional pending-review labels:
 | [Alguien Le Dice Al Tango](../src/openbook/a/alguien_le_dice_al_tango.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Alibaba](../src/pop/alibaba.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; No chords |
 | [Alice Blue Gown](../src/openbook/a/alice_blue_gown.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
+| [Alice's](../src/folk/alices.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 11; No chords |
 | [Alig Várom Este Legyen](../src/folk/alig_varom_este_legyen.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; No chords |
 | [Aline](../src/pop/aline.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
 | [Alison](../src/rockbook/elvis_costello/alison.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Ties: 5, 8, 17, 21, 26, 28 |
@@ -886,6 +910,7 @@ Additional pending-review labels:
 | [Als Ik Met Jou Op De Wolken Zweef](../src/pop/als_ik_met_jou_op_de_wolken_zweef.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: malformed repeat/ending markup flattened |
 | [Als Sterren Aan De Hemel Staan](../src/pop/als_sterren_aan_de_hemel_staan.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Route: segno at 5 |
 | [Als Sterren Flonk'rend Aan De Hemel Staan](../src/folk/als_sterren_flonkrend_aan_de_hemel_staan.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
+| [Alston Flower Show](../src/folk/alston_flower_show.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Alumíniumedény](../src/folk/aluminiumedeny.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Route: "Fine" at 6, "D.C. al Fine" at 10; Endings: forward repeat assumed at 1; No chords |
 | [Always And Forever](../src/openbook/a/always_and_forever.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page; Route: segno at 9, to coda at 16, D.S. at 27, coda at 28 |
 | [Always in my Heart](../src/openbook/a/always_in_my_heart.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
@@ -917,6 +942,8 @@ Additional pending-review labels:
 | [An Buachaillín Buí](../src/folk/an_buachaillin_bui.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [An Buinnean Bui](../src/folk/an_buinnean_bui.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [An Caitin Ban](../src/folk/an_caitin_ban.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [An Cat Is A Máthair](../src/folk/an_cat_is_a_mathair.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [An Chearc Ar Fad Is An Anairthe](../src/folk/an_chearc_ar_fad_is_an_anairthe.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [An Chúilfhionn March](../src/folk/an_chuilfhionn_march.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [An Coileach Ag Fógairt An Lae](../src/folk/an_coileach_ag_fogairt_an_lae.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [An Culyek Hos](../src/folk/an_culyek_hos.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
@@ -927,6 +954,7 @@ Additional pending-review labels:
 | [An Dro Des Petits Bateaux](../src/folk/an_dro_des_petits_bateaux.ly.tera) | Batch 26 (400) | M, S, B, E | Endings: forward repeat assumed at 18; No chords |
 | [An Dro Marc D' Ailleurs](../src/folk/an_dro_marc_d_ailleurs.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [An Dro Moyland](../src/folk/an_dro_moyland.ly.tera) | Batch 27 (400) | M, S, B, E | - |
+| [An Dro Nevez](../src/folk/an_dro_nevez.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [An Dro Pharao](../src/folk/an_dro_pharao.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [An Drochaid Chliùiteach](../src/folk/an_drochaid_chliuiteach.ly.tera) | Batch 24 (400) | M, S, B, E | Endings: forward repeat assumed at 5; No chords |
 | [An Emigrant's Daughter](../src/folk/an_emigrants_daughter.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
@@ -934,8 +962,10 @@ Additional pending-review labels:
 | [An Gabhrán](../src/folk/an_gabhran.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [An Gallope](../src/folk/an_gallope.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [An Irish Lullaby](../src/folk/an_irish_lullaby.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [An Léimras](../src/folk/an_leimras.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [An Mhaighdean Mhara](../src/folk/an_mhaighdean_mhara.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [An Ocean Of Feeling](../src/openbook/a/an_ocean_of_feeling.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
+| [An Peata Sa Chistineach](../src/folk/an_peata_sa_chistineach.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [An Páistín Fionn](../src/folk/an_paistin_fionn.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [An Raibh Tú Ag An gCarraig?](../src/folk/an_raibh_tu_ag_an_gcarraig.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [An Ribhinn Donn](../src/folk/an_ribhinn_donn.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
@@ -1023,10 +1053,12 @@ Additional pending-review labels:
 | [Around The World](../src/openbook/a/around_the_world.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Around The World For Sport](../src/folk/around_the_world_for_sport.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [Arrane Ghelby](../src/folk/arrane_ghelby.ly.tera) | Batch 25 (400) | M, S, B, E | - |
+| [Arrane Y Chlean](../src/folk/arrane_y_chlean.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Arrivederci,  Roma (Goodbye To Rome)](../src/openbook/a/arrivederci_roma_goodbye_to_rome.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Art O'Keeffe's](../src/folk/art_okeeffes.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Art Wooten's Quadrille](../src/folk/art_wootens_quadrille.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Arthur McBride](../src/folk/arthur_mcbride.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [Arthur's Seat](../src/folk/arthurs_seat.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Artillerie Lourde](../src/openbook/a/artillerie_lourde.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Artistry In Rhythm](../src/openbook/a/artistry_in_rhythm.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Arvalanyhaj Lengedez A Hegyteton](../src/folk/arvalanyhaj_lengedez_a_hegyteton.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
@@ -1040,6 +1072,7 @@ Additional pending-review labels:
 | [As Tears Go By](../src/rockbook/rolling_stones/as_tears_go_by.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 23, coda at 29, "To Coda" at 29, "D.S. al Coda" at 38, coda at 39, "Coda" at 39; Endings: forward repeat assumed at 1 |
 | [As The Deer](../src/gospel/as_the_deer.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 10, 19, 27, 35, 43, 52 |
 | [As The Sun Was Setting](../src/folk/as_the_sun_was_setting.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [Ashley MacIsaac's](../src/folk/ashley_macisaacs.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Ashokan Farewell](../src/folk/ashokan_farewell.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
 | [Ask Me Now](../src/openbook/a/ask_me_now.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Ask My Father](../src/folk/ask_my_father.ly.tera) | Batch 24 (400) | M, S, B, E | Endings: forward repeat assumed at 11; No chords |
@@ -1051,6 +1084,7 @@ Additional pending-review labels:
 | [At Long Last Love](../src/openbook/a/at_long_last_love.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 4, 16; Notice; Page |
 | [At Sundown](../src/openbook/a/at_sundown.ly.tera) | Initial 328 | M, S, B | Spacing: 9, 25 |
 | [At The Balalaika](../src/openbook/a/at_the_balalaika.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Endings: 44 |
+| [At The Bend In The Road](../src/folk/at_the_bend_in_the_road.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [At The Cross](../src/gospel/at_the_cross.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [At The End Of A Rainbow](../src/pop/at_the_end_of_a_rainbow.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [At The End Of The Day](../src/pop/at_the_end_of_the_day.ly.tera) | Batch 17 (400) | M, S, B, E | Spacing: 28, 35, 36; Notice; Index; Route: segno at 2, "To Coda" at 15, "D.S. al Coda" at 33, "D.S. al Coda" at 34, "CODA" at 35 |
@@ -1077,6 +1111,7 @@ Additional pending-review labels:
 | [Avalon](../src/openbook/a/avalon.ly.tera) | Initial 328 | M, S, B | - |
 | [Ave Maria No Morro](../src/gospel/ave_maria_no_morro.ly.tera) | Batch 19 (400) | M, S, B, E | Spacing: 2, 3, 4, 5, 11, 14, 20, 23, 25, 26, 27; Notice; Index; Endings: forward repeat assumed at 1 |
 | [Ave Verum Corpus](../src/classical/ave_verum_corpus.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Aveh, Ancient Dance](../src/folk/aveh_ancient_dance.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Avenging And Bright](../src/folk/avenging_and_bright.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Avenue Q Theme](../src/openbook/a/avenue_q_theme.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Ties: 6, 8 |
 | [Avocet](../src/openbook/a/avocet.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
@@ -1146,6 +1181,7 @@ Additional pending-review labels:
 | [Banks of the Ohio](../src/folk/banks_of_the_ohio.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: malformed repeat/ending markup flattened |
 | [Bantry Bay](../src/folk/bantry_bay.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [Bar Room Polka](../src/country/bar_room_polka.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
+| [Barbados Bells](../src/folk/barbados_bells.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 9, forward repeat assumed at 17, forward repeat assumed at 25; No chords |
 | [Barbara Allen](../src/folk/barbara_allen.ly.tera) | Batch 25 (400) | M, S, B, E | - |
 | [Barbara Needham's](../src/folk/barbara_needhams.ly.tera) | Batch 26 (400) | M, S, B, E | - |
 | [Barbara Polka](../src/folk/barbara_polka.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
@@ -1222,10 +1258,14 @@ Additional pending-review labels:
 | [Bell Bottom Trousers](../src/openbook/b/bell_bottom_trousers.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Bella ciao](../src/folk/bella_ciao.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Bella Notte](../src/openbook/b/bella_notte.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
+| [Belladrum House](../src/folk/belladrum_house.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [Belle Of Newcastle](../src/folk/belle_of_newcastle.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Belle Of The Ball](../src/openbook/b/belle_of_the_ball.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Belleville](../src/openbook/b/belleville.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
+| [Bellingham Boat](../src/folk/bellingham_boat.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Bemsha Swing](../src/openbook/b/bemsha_swing.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Ben](../src/pop/ben.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
+| [Ben Hill](../src/folk/ben_hill.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 10; No chords |
 | [Bendemeer's Stream](../src/folk/bendemeers_stream.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Beneath The Cross Of Jesus](../src/gospel/beneath_the_cross_of_jesus.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
 | [Bennachie Sunrise](../src/folk/bennachie_sunrise.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
@@ -1261,6 +1301,7 @@ Additional pending-review labels:
 | [Big Spender](../src/openbook/b/big_spender.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: coda at 18, "Coda" at 18, "D.S.al Coda" at 32, coda at 33, "Coda" at 33 |
 | [Bij Ons Staat Op De Keukendeur](../src/folk/bij_ons_staat_op_de_keukendeur.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Route: segno at 3, coda at 33, segno at 59, coda at 60 |
 | [Bill](../src/openbook/b/bill.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
+| [Bill Charlton's Fancy](../src/folk/bill_charltons_fancy.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 35; No chords |
 | [Bill Cheetham](../src/folk/bill_cheetham.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 1 |
 | [Bill Harte's](../src/folk/bill_hartes.ly.tera) | Batch 23 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [Bill Malley's](../src/folk/bill_malleys.ly.tera) | Batch 23 (400) | M, S, B, E | - |
@@ -1356,6 +1397,7 @@ Additional pending-review labels:
 | [Boatie Rows](../src/folk/boatie_rows.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [Bob-omb Battlefield](../src/pop/bob_omb_battlefield.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; No chords |
 | [Bobbin Mill Reel](../src/folk/bobbin_mill_reel.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 10 |
+| [Bobby Shaftoe](../src/folk/bobby_shaftoe.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Bobby's Girl](../src/pop/bobbys_girl.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Boedo](../src/openbook/b/boedo.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index |
 | [Boeren Polka](../src/folk/boeren_polka.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Route: segno at 6, coda at 21, segno at 40, coda at 41 |
@@ -1375,7 +1417,9 @@ Additional pending-review labels:
 | [Bone Vamp](../src/openbook/b/bone_vamp.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Ties: 29, 2, 4, 22, 24; Endings: 6 |
 | [Bongo Dancing](../src/pop/bongo_dancing.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; No chords |
 | [Bonnets So Blue](../src/folk/bonnets_so_blue.ly.tera) | Batch 21 (400) | M, S, B, E | - |
+| [Bonnie Banchory](../src/folk/bonnie_banchory.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Bonnie Dundee](../src/folk/bonnie_dundee.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [Bonnie Galloway](../src/folk/bonnie_galloway.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Bonnie Kate](../src/folk/bonnie_kate.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Bonnie Mary of Argyle](../src/folk/bonnie_mary_of_argyle.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Ties: 7 |
 | [Bonny Anne](../src/folk/bonny_anne.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
@@ -1392,6 +1436,7 @@ Additional pending-review labels:
 | [Boogie Woogie Santa Claus](../src/christmas/boogie_woogie_santa_claus.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Ties: 10 |
 | [Boolavogue](../src/folk/boolavogue.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [Boom Boom Bailando](../src/pop/boom_boom_bailando.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Route: segno at 4, coda at 32, segno at 70, coda at 71 |
+| [Booth Shot Lincoln](../src/folk/booth_shot_lincoln.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Born Again](../src/gospel/born_again.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [Born Free](../src/openbook/b/born_free.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Born To Be My Baby](../src/rockbook/bon_jovi/born_to_be_my_baby.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; No chords |
@@ -1403,6 +1448,7 @@ Additional pending-review labels:
 | [Both Sides, Now](../src/rockbook/joni_mitchell/both_sides_now.ly.tera) | Batch 20 (400) | M, S, B, E | Spacing: 24, 26, 27, 28, 29, 30, 31; Notice; Index; Endings: malformed repeat/ending markup flattened |
 | [Bottom of the Punch Bowl](../src/folk/bottom_of_the_punch_bowl.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [Bouchard's Quadrille](../src/folk/bouchards_quadrille.ly.tera) | Batch 27 (400) | M, S, B, E | - |
+| [Bouchard's Waltz Quadrille](../src/folk/bouchards_waltz_quadrille.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Boulevard of Broken Dreams](../src/openbook/b/boulevard_of_broken_dreams.ly.tera) | Batch 20 (400) | M, S, B, E | Spacing: 26, 27, 28; Notice; Index; Route: segno at 1, "To Coda" at 7, "D.S. al Coda" at 9, coda at 10; Endings: malformed repeat/ending markup flattened |
 | [Boum](../src/openbook/b/boum.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 10, 12, 15, 27, 29, 33; Notice; Page; Route: segno at 1, segno at 33 |
 | [Bouncin' with Bud](../src/openbook/b/bouncin_with_bud.ly.tera) | Initial 328 | M, S, B, A, E, I | - |
@@ -1416,6 +1462,7 @@ Additional pending-review labels:
 | [Boxers](../src/rockbook/morrissey/boxers.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index; Ties: 9, 13 |
 | [Boy On A Dolphin](../src/openbook/b/boy_on_a_dolphin.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Brabant](../src/pop/brabant.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
+| [Bracken's](../src/folk/brackens.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Braigh Loch Iall](../src/folk/braigh_loch_iall.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Brandend Zand](../src/folk/brandend_zand.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Route: segno at 51, coda at 52 |
 | [Branle des pierres](../src/folk/branle_des_pierres.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: 8, 18; No chords |
@@ -1429,12 +1476,14 @@ Additional pending-review labels:
 | [Breton](../src/folk/breton.ly.tera) | Batch 26 (400) | M, S, B, E | Endings: forward repeat assumed at 7; No chords |
 | [Brian Boru's March](../src/folk/brian_borus_march.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [Brian O'Lynn](../src/folk/brian_olynn.ly.tera) | Batch 23 (400) | M, S, B, E | Endings: forward repeat assumed at 11; No chords |
+| [Brian's](../src/folk/brians.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Bridal Chorus (From Lohengrin)](../src/classical/bridal_chorus_from_lohengrin.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Route: segno at 1, "Fine" at 17, "D.S. al Fine" at 25; Endings: forward repeat assumed at 1, backward repeat assumed at 16 |
 | [Bridal Jig](../src/folk/bridal_jig.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Bridal March From Unst](../src/folk/bridal_march_from_unst.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Bridge Of Glllass](../src/folk/bridge_of_glllass.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Bridge Over Troubled Water](../src/pop/bridge_over_troubled_water.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: 22 |
 | [Bridget Cruise](../src/folk/bridget_cruise.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [Bridie's Joy](../src/folk/bridies_joy.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Bright Brown](../src/openbook/b/bright_brown.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
 | [Bright Eyes](../src/pop/bright_eyes.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: 10, forward repeat assumed at 1 |
 | [Brighton Camp](../src/folk/brighton_camp.ly.tera) | Batch 21 (400) | M, S, B, E | - |
@@ -1453,6 +1502,7 @@ Additional pending-review labels:
 | [Brothers in Arms](../src/rockbook/mark_knopfler/brothers_in_arms.ly.tera) | Batch 20 (400) | M, S, B, E | Spacing: 5, 6, 7, 9, 10, 11, 15, 17, 18, 19, 23, 27, 29, 30, 31, 35, 42, 43, 44, 46, 47; Notice; Index; Endings: malformed repeat/ending markup flattened |
 | [Brown Eyed Girl](../src/rockbook/van_morisson/brown_eyed_girl.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Ties: 41; Route: segno at 9, "D.S. al Fine" at 51 |
 | [Brown Girl In The Ring](../src/pop/brown_girl_in_the_ring.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Ties: 8 |
+| [Brown Haired Maiden](../src/folk/brown_haired_maiden.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Bruach Na Carraige Baine](../src/folk/bruach_na_carraige_baine.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [Brush Those Tears From Your Eyes](../src/country/brush_those_tears_from_your_eyes.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [Bríd Óg Ní Mháille](../src/folk/brid_og_ni_mhaille.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
@@ -1463,6 +1513,7 @@ Additional pending-review labels:
 | [Budakeszin Tűz Ütött Ki](../src/folk/budakeszin_tuz_utott_ki.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Budapesten Hagytam Én A Szívem](../src/folk/budapesten_hagytam_en_a_szivem.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
 | [Buddy Bolden Blues](../src/openbook/b/buddy_bolden_blues.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
+| [Buddy MacMaster's](../src/folk/buddy_macmasters.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Buffalo Gals](../src/folk/buffalo_gals.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Buggy Ride Jig](../src/folk/buggy_ride_jig.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Build My Mansion](../src/gospel/build_my_mansion.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
@@ -1515,6 +1566,7 @@ Additional pending-review labels:
 | [Cal Callaghan's](../src/folk/cal_callaghans.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Calcutta](../src/pop/calcutta.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Caledonia](../src/folk/caledonia.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; No chords |
+| [Caledonia's Wail For Niel Gow](../src/folk/caledonias_wail_for_niel_gow.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [California Blues](../src/country/california_blues.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [California Dreamin'](../src/rockbook/mamas_and_the_papas/california_dreamin.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 8, 24; Notice; Index; Route: segno at 2, "To Coda" at 14, "D.S. al Coda" at 33, coda at 34 |
 | [California Here I Come](../src/openbook/c/california_here_i_come.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 4, 20, 24, 32; Notice; Page |
@@ -1530,6 +1582,7 @@ Additional pending-review labels:
 | [Calypso Carol](../src/christmas/calypso_carol.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Cam Ye O'er Frae France](../src/folk/cam_ye_oer_frae_france.ly.tera) | Batch 25 (400) | M, S, B, E | - |
 | [Cambalache](../src/openbook/c/cambalache.ly.tera) | Batch 19 (400) | M, S, B, E | Spacing: 7, 10, 14, 16; Notice; Index |
+| [Cambuslang](../src/folk/cambuslang.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Cameron's Got His Wife Again](../src/folk/camerons_got_his_wife_again.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Caminito](../src/openbook/c/caminito.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Campbell's](../src/folk/campbells.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
@@ -1538,6 +1591,7 @@ Additional pending-review labels:
 | [Camptown Races](../src/folk/camptown_races.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Can I Forget You, Or Will My Heart Remind Me?](../src/openbook/c/can_i_forget_you_or_will_my_heart_remind_me.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Can I Trust You](../src/pop/can_i_trust_you.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
+| [Can You Dance A Tobacco Hill](../src/folk/can_you_dance_a_tobacco_hill.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Can You Feel The Love Tonight](../src/pop/can_you_feel_the_love_tonight.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Can You Read My Mind](../src/pop/can_you_read_my_mind.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Can't Buy Me Love](../src/rockbook/beatles/cant_buy_me_love.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 2, 3, 4, 5, 6, 7, 8, 19, 24, 32, 33, 34, 35, 36, 37, 38, 39; Notice; Index; Route: segno at 9, "To Coda" at 31, "D.S." at 31, coda at 32 |
@@ -1557,6 +1611,7 @@ Additional pending-review labels:
 | [Candy Kisses](../src/country/candy_kisses.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Canon In D](../src/classical/canon_in_d.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Cantina Band](../src/pop/cantina_band.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
+| [Caoineadh Eoghain Rua](../src/folk/caoineadh_eoghain_rua.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Cape Breton](../src/folk/cape_breton.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Cape Breton's Own](../src/folk/cape_bretons_own.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Cape Clear](../src/folk/cape_clear.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
@@ -1569,9 +1624,13 @@ Additional pending-review labels:
 | [Captain Lanoe's Quick March](../src/folk/captain_lanoes_quick_march.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Captain Maguire](../src/folk/captain_maguire.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [Captain O'Kane](../src/folk/captain_okane.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
+| [Captain Peacock's Favourite](../src/folk/captain_peacocks_favourite.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [Captain Sudley](../src/folk/captain_sudley.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Captain White](../src/folk/captain_white.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
+| [Car Huw Bach](../src/folk/car_huw_bach.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Cara Mia](../src/pop/cara_mia.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Cara Sucia](../src/openbook/c/cara_sucia.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Route: "Fine" at 17, "D.C. al Fine" at 33 |
+| [Caracena](../src/folk/caracena.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Careless](../src/openbook/c/careless.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Careless Love](../src/openbook/c/careless_love.ly.tera) | Initial 328 | M, S, B | - |
 | [Careless Whisper](../src/pop/careless_whisper.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 9, "To Coda" at 16, "D.S. al Coda" at 28, coda at 29; Endings: forward repeat assumed at 1 |
@@ -1599,14 +1658,18 @@ Additional pending-review labels:
 | [Caruso](../src/pop/caruso.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Route: coda at 28, "To Coda" at 28, segno at 34, coda at 34, "D.S. al Coda" at 34 |
 | [Caseron de Tejas](../src/openbook/c/caseron_de_tejas.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Ties: 64 |
 | [Casey's Pig](../src/folk/caseys_pig.ly.tera) | Batch 26 (400) | M, S, B, E | Endings: forward repeat assumed at 1; No chords |
+| [Cashman's Favourite](../src/folk/cashmans_favourite.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Cast Your Fate To The Wind](../src/openbook/c/cast_your_fate_to_the_wind.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page; Route: segno at 39 |
 | [Castle Kelly](../src/folk/castle_kelly.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [Castle On A Cloud](../src/openbook/c/castle_on_a_cloud.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Castles in the Air](../src/folk/castles_in_the_air.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [Catch A Falling Star](../src/pop/catch_a_falling_star.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: 24 |
+| [Catch And Kiss The Romp](../src/folk/catch_and_kiss_the_romp.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Catch My Breath](../src/pop/catch_my_breath.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
+| [Catching Rabbits](../src/folk/catching_rabbits.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 20; No chords |
 | [Caterina](../src/pop/caterina.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
 | [Catherine McEvoy's](../src/folk/catherine_mcevoys.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [Cathkin Braes](../src/folk/cathkin_braes.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Cathleen Hehir's](../src/folk/cathleen_hehirs.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Cathy's Clown](../src/pop/cathys_clown.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 17, 29; Notice; Index; Route: "To Coda" at 24, "D.S. al Coda" at 41, coda at 42 |
 | [Cavan Buck](../src/folk/cavan_buck.ly.tera) | Batch 22 (400) | M, S, B, E | Spacing: 5, 6; Endings: forward repeat assumed at 1 |
@@ -1621,8 +1684,10 @@ Additional pending-review labels:
 | [Cemetry Gates](../src/rockbook/smiths/cemetry_gates.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Ties: 35 |
 | [Centerpiece](../src/openbook/c/centerpiece.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Ceo Sa Cnoc](../src/folk/ceo_sa_cnoc.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [Cepta Byrne's](../src/folk/cepta_byrnes.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 5; No chords |
 | [Cette annee-la](../src/pop/cette_annee_la.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index |
 | [Chain Of Fools](../src/openbook/c/chain_of_fools.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
+| [Chalk Sunday](../src/folk/chalk_sunday.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Chameleon](../src/openbook/c/chameleon.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Champion Jig](../src/folk/champion_jig.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Champion Of Love](../src/gospel/champion_of_love.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
@@ -1634,6 +1699,7 @@ Additional pending-review labels:
 | [Chanson D'Amour](../src/pop/chanson_damour.ly.tera) | Batch 7 (149) | M, S, B, E | Spacing: 17; Notice; Page |
 | [Chanter's Tune](../src/folk/chanters_tune.ly.tera) | Batch 23 (400) | M, S, B, E | Endings: forward repeat assumed at 10; No chords |
 | [Chantilly Lace](../src/rockbook/big_bopper/chantilly_lace.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page; Endings: 32 |
+| [Chao](../src/folk/chao.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 11; No chords |
 | [Charade](../src/openbook/c/charade.ly.tera) | Initial 328 | M, S, B | - |
 | [Chariots Of Fire](../src/pop/chariots_of_fire.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: 27 |
 | [Charlbytown Two-Step](../src/folk/charlbytown_two_step.ly.tera) | Batch 21 (400) | M, S, B, E | - |
@@ -1660,6 +1726,7 @@ Additional pending-review labels:
 | [Cheryl Moana Marie](../src/pop/cheryl_moana_marie.ly.tera) | Batch 17 (400) | M, S, B, E | Spacing: 17; Notice; Index |
 | [Chestnut Reel](../src/folk/chestnut_reel.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Cheviners Jig](../src/folk/cheviners_jig.ly.tera) | Batch 21 (400) | M, S, B, E | - |
+| [Cheviot Blast](../src/folk/cheviot_blast.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Chez Seychelles](../src/folk/chez_seychelles.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Chi Mai](../src/pop/chi_mai.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 10, "D.S. al Fine" at 27, "Fine" at 36 |
 | [Chi-baba chi-baba](../src/openbook/c/chi_baba_chi_baba.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
@@ -1753,6 +1820,7 @@ Additional pending-review labels:
 | [Cockles and Mussels](../src/folk/cockles_and_mussels.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Coffey's](../src/folk/coffeys.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [Coilsfield House](../src/folk/coilsfield_house.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [Coinleach Ghlas An Fhomhair](../src/folk/coinleach_ghlas_an_fhomhair.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Cold Duck Time](../src/openbook/c/cold_duck_time.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Cold Frosty Morning](../src/folk/cold_frosty_morning.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [Cold, Cold Heart](../src/country/cold_cold_heart.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Endings: 32 |
@@ -1809,6 +1877,7 @@ Additional pending-review labels:
 | [Con Carthy's Favourite](../src/folk/con_carthys_favourite.ly.tera) | Batch 26 (400) | M, S, B, E | - |
 | [Con Cassidy's](../src/folk/con_cassidys.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [Con Cassidy's Highland](../src/folk/con_cassidys_highland.ly.tera) | Batch 25 (400) | M, S, B, E | - |
+| [Con McGinley's](../src/folk/con_mcginleys.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Con McGinley's Highland](../src/folk/con_mcginleys_highland.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Con Te Partiro](../src/pop/con_te_partiro.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Concerto Pour Une Voix](../src/classical/concerto_pour_une_voix.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Route: coda at 7, "Fine" at 11, "D.C. al Coda" at 23, coda at 25, "D.C. al Fine" at 33; Endings: forward repeat assumed at 1, forward repeat assumed at 12; No chords |
@@ -1826,6 +1895,7 @@ Additional pending-review labels:
 | [Cool Ray](../src/openbook/c/cool_ray.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Route: segno at 5, coda at 10, "D.S. al Coda" at 26, coda at 31 |
 | [Cool Water](../src/country/cool_water.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Endings: empty final ending after 30 |
 | [Cooley's](../src/folk/cooleys.ly.tera) | Batch 22 (400) | M, S, B, E | - |
+| [Coolinarne](../src/folk/coolinarne.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Copacabana (At The Copa)](../src/openbook/c/copacabana_at_the_copa.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Coquette](../src/openbook/c/coquette.ly.tera) | Initial 328 | M, S, B | - |
 | [Core 'Ngrato](../src/folk/core_ngrato.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
@@ -1838,6 +1908,7 @@ Additional pending-review labels:
 | [Corney Is Coming](../src/folk/corney_is_coming.ly.tera) | Batch 23 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [Cornish Quickstep](../src/folk/cornish_quickstep.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Cornish Rhapsody](../src/classical/cornish_rhapsody.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
+| [Corrievreckan](../src/folk/corrievreckan.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Cotton Fields](../src/openbook/c/cotton_fields.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Cotton-eyed Joe](../src/folk/cotton_eyed_joe.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Coucou](../src/openbook/c/coucou.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index |
@@ -1854,11 +1925,14 @@ Additional pending-review labels:
 | [Crabs In The Skillet](../src/folk/crabs_in_the_skillet.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [Cracklin' Rosie](../src/pop/cracklin_rosie.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1, forward repeat assumed at 11 |
 | [Cradle Song](../src/folk/cradle_song.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [Craig's](../src/folk/craigs.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Crazy](../src/country/crazy.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 7, 8, 15, 16, 20, 23, 24; Notice; Index |
 | [Crazy He Calls Me](../src/openbook/c/crazy_he_calls_me.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Crazy Little Thing Called Love](../src/rockbook/queen/crazy_little_thing_called_love.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Creeping Docken](../src/folk/creeping_docken.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Crepuscolo Sul Mare](../src/openbook/c/crepuscolo_sul_mare.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
+| [Cripple Creek](../src/folk/cripple_creek.ly.tera) | Batch 28 (400) | M, S, B, E | - |
+| [Cristina's](../src/folk/cristinas.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [Cristo Redentor](../src/openbook/c/cristo_redentor.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Route: "Fine" at 13 |
 | [Crocodile Rock](../src/rockbook/elton_john/crocodile_rock.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 25, 26; Notice; Index; Ties: 17, 21 |
 | [Croen y Ddeted Felan](../src/folk/croen_y_ddeted_felan.ly.tera) | Batch 21 (400) | M, S, B, E | - |
@@ -1908,10 +1982,12 @@ Additional pending-review labels:
 | [Célèbre Mazurka Variata](../src/classical/celebre_mazurka_variata.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
 | [Còta Mòr Ealasaid](../src/folk/cota_mor_ealasaid.ly.tera) | Batch 25 (400) | M, S, B, E | - |
 | [Da Aald Hill Grinnd](../src/folk/da_aald_hill_grinnd.ly.tera) | Batch 21 (400) | M, S, B, E | - |
+| [Da Boannie Polka](../src/folk/da_boannie_polka.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Da Caald Nights O' Winter](../src/folk/da_caald_nights_o_winter.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Da Day Dawn](../src/folk/da_day_dawn.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Da Fashion O' Da Delting Lasses](../src/folk/da_fashion_o_da_delting_lasses.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Da Ferry](../src/folk/da_ferry.ly.tera) | Batch 25 (400) | M, S, B, E | Endings: forward repeat assumed at 10 |
+| [Da Fields O' Foula](../src/folk/da_fields_o_foula.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Da Forefit O' Da Ship](../src/folk/da_forefit_o_da_ship.ly.tera) | Batch 25 (400) | M, S, B, E | - |
 | [Da Foula Reel](../src/folk/da_foula_reel.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Da Full Rigged Ship](../src/folk/da_full_rigged_ship.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 9, forward repeat assumed at 17; No chords |
@@ -1936,7 +2012,9 @@ Additional pending-review labels:
 | [Dan Powrie's Farewell](../src/folk/dan_powries_farewell.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Dan Sullivan's Shamrock Swing Band](../src/folk/dan_sullivans_shamrock_swing_band.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Danbury Hill](../src/folk/danbury_hill.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
+| [Dance Boatman Dance](../src/folk/dance_boatman_dance.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Dance Of The Riverwoman](../src/folk/dance_of_the_riverwoman.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [Dance Of The Welsh Vicar](../src/folk/dance_of_the_welsh_vicar.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Dance On](../src/pop/dance_on.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Endings: 13 |
 | [Dance Ti' Thy Daddy](../src/folk/dance_ti_thy_daddy.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Dance With A Dolly](../src/openbook/d/dance_with_a_dolly.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
@@ -1945,6 +2023,7 @@ Additional pending-review labels:
 | [Dancin' Nancy](../src/folk/dancin_nancy.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Dancin' On A Saturday Night](../src/pop/dancin_on_a_saturday_night.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index; Route: segno at 17, "To Coda" at 32, coda at 33, "D.S. al Coda" at 33, "Coda" at 34 |
 | [Dancing](../src/pop/dancing.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: repeat end assumed at 20 |
+| [Dancing At Lughnasa](../src/folk/dancing_at_lughnasa.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Dancing In The Dark](../src/openbook/d/dancing_in_the_dark.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 31; Notice; Page |
 | [Dancing Queen](../src/pop/dancing_queen.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: malformed repeat/ending markup flattened |
 | [Dancing The Baby](../src/folk/dancing_the_baby.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
@@ -1975,6 +2054,7 @@ Additional pending-review labels:
 | [Dashing White Sergeant](../src/folk/dashing_white_sergeant.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Dat Dere](../src/openbook/d/dat_dere.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: malformed repeat/ending markup flattened; No chords |
 | [Dave Collins'](../src/folk/dave_collins.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [David Adams](../src/folk/david_adams.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Davie's Brae](../src/folk/davies_brae.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Davy Maguire's](../src/folk/davy_maguires.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Davy-Davy Knick-Knack](../src/folk/davy_davy_knick_knack.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
@@ -2001,6 +2081,7 @@ Additional pending-review labels:
 | [De Vlieger](../src/pop/de_vlieger.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Route: coda at 32, segno at 33, coda at 34, coda at 34 |
 | [De Vogeltjesdans](../src/pop/de_vogeltjesdans.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index; Route: segno at 7, "Fine" at 37, segno at 39 |
 | [De Zak Van Sinterklaas](../src/christmas/de_zak_van_sinterklaas.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
+| [De'il Stick Da Minister](../src/folk/deil_stick_da_minister.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Dear God](../src/country/dear_god.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [Dear Heart](../src/openbook/d/dear_heart.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Dear Hearts And Gentle People](../src/openbook/d/dear_hearts_and_gentle_people.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
@@ -2018,14 +2099,18 @@ Additional pending-review labels:
 | [Defying Gravity](../src/openbook/d/defying_gravity.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; No chords |
 | [Deixa](../src/openbook/d/deixa.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Delaney's](../src/folk/delaneys.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [Delia Crowley's](../src/folk/delia_crowleys.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 5; No chords |
+| [Delia Keane's](../src/folk/delia_keanes.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Delilah](../src/pop/delilah.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Delta Dawn](../src/country/delta_dawn.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
+| [Delting Bridal March](../src/folk/delting_bridal_march.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Denis Doody's](../src/folk/denis_doodys.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Dennis Murphy's](../src/folk/dennis_murphys.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Denny Mescall's](../src/folk/denny_mescalls.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Der Holle Rache (Queen of the Night Aria)](../src/classical/der_holle_rache_queen_of_the_night_aria.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Route: segno at 25, coda at 33, "D.S. al Coda" at 37, "D.S. al Coda" at 51; No chords |
 | [Der Letzte Tag](../src/pop/der_letzte_tag.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; No chords |
 | [Dermot Grogan's](../src/folk/dermot_grogans.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [Dermot McLoughlin's](../src/folk/dermot_mcloughlins.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Dernier Quartier](../src/pop/dernier_quartier.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Endings: 8; No chords |
 | [Derwentwater's Farewell](../src/folk/derwentwaters_farewell.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Desperado](../src/rockbook/eagles/desperado.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: 17 |
@@ -2051,6 +2136,7 @@ Additional pending-review labels:
 | [Did I Remember?](../src/openbook/d/did_i_remember.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 7, 8, 24; Notice; Index |
 | [Did You Ever See A Dream Walking?](../src/openbook/d/did_you_ever_see_a_dream_walking.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 13; Notice; Page; Endings: 32 |
 | [Did You Wash Your Father's Shirt](../src/folk/did_you_wash_your_fathers_shirt.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [Didn't She Dance And Dance](../src/folk/didnt_she_dance_and_dance.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 7; No chords |
 | [Didn't We](../src/openbook/d/didnt_we.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Die Kleine Tur Zum Paradies](../src/folk/die_kleine_tur_zum_paradies.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Route: segno at 2, coda at 16, "D.S. al Fine" at 34, coda at 35, "Fine" at 39 |
 | [Die Young](../src/pop/die_young.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
@@ -2062,6 +2148,7 @@ Additional pending-review labels:
 | [Din Tarrant's](../src/folk/din_tarrants.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Ding Dong Merrily on High](../src/christmas/ding_dong_merrily_on_high.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 1 |
 | [Dinny Delaney's](../src/folk/dinny_delaneys.ly.tera) | Batch 23 (400) | M, S, B, E | - |
+| [Dinny O'Brien's](../src/folk/dinny_obriens.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Dinny O'Keefe's](../src/folk/dinny_okeefes.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 1 |
 | [Dionne](../src/folk/dionne.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Dippermouth Blues](../src/openbook/d/dippermouth_blues.ly.tera) | Initial 328 | M, S, B | - |
@@ -2132,9 +2219,11 @@ Additional pending-review labels:
 | [Don't You Love Her Madly?](../src/rockbook/doors/dont_you_love_her_madly.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Ties: 27 |
 | [Don't You Worry 'Bout A Thing](../src/pop/dont_you_worry_bout_a_thing.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Route: segno at 2, "To Coda" at 16, "D.S. al Coda" at 54, coda at 55; Endings: forward repeat assumed at 20, 17 |
 | [Dona Nobis Pacem](../src/gospel/dona_nobis_pacem.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
+| [Donal A' Phumpa](../src/folk/donal_a_phumpa.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Donal O'Connor's](../src/folk/donal_oconnors.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Donald Blue](../src/folk/donald_blue.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [Donald Ian Rankine](../src/folk/donald_ian_rankine.ly.tera) | Batch 21 (400) | M, S, B, E | - |
+| [Donegal Castle](../src/folk/donegal_castle.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Donna](../src/rockbook/ritchie_valens/donna.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Donnybrook Fair](../src/folk/donnybrook_fair.ly.tera) | Batch 22 (400) | M, S, B, E | - |
 | [Doodle-Doo-Doo](../src/openbook/d/doodle_doo_doo.ly.tera) | Initial 328 | M, S, B | - |
@@ -2155,6 +2244,7 @@ Additional pending-review labels:
 | [Down In The Depths](../src/openbook/d/down_in_the_depths.ly.tera) | Batch 8 (34) | M, S, B, E | Notice; Index; Endings: 54; Ties: 15, 23, 24 |
 | [Down In The Glen](../src/folk/down_in_the_glen.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
 | [Down in the Mines](../src/folk/down_in_the_mines.ly.tera) | Batch 21 (400) | M, S, B, E | - |
+| [Down In The Willow Garden](../src/folk/down_in_the_willow_garden.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Down On The Corner](../src/rockbook/creedence_clearwater_revival/down_on_the_corner.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 17, "D.S." at 25 |
 | [Down The Back Lane](../src/folk/down_the_back_lane.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [Down The Broom](../src/folk/down_the_broom.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
@@ -2166,6 +2256,7 @@ Additional pending-review labels:
 | [Down Yonder](../src/openbook/d/down_yonder.ly.tera) | Batch 5 (100) | M, S, B, E | Notice; Page; Endings: 63; Ties: 41, 43 |
 | [Downton Abbey Theme](../src/pop/downton_abbey_theme.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Downtown](../src/pop/downtown.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 29 |
+| [Doyle's](../src/folk/doyles.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Dr Jazz](../src/openbook/d/dr_jazz.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Dr. Gilbert's](../src/folk/dr_gilberts.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [Drag Her Round The Road](../src/folk/drag_her_round_the_road.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
@@ -2193,6 +2284,7 @@ Additional pending-review labels:
 | [Drunken Sailor](../src/folk/drunken_sailor.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Du kom med alt det der var dig](../src/folk/du_kom_med_alt_det_der_var_dig.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index |
 | [Du schreibst Geschichte](../src/rockbook/madsen/du_schreibst_geschichte.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index |
+| [Du's Bun Lang Awa An A'm Tocht Lang Ta See Dee](../src/folk/dus_bun_lang_awa_an_am_tocht_lang_ta_see_dee.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Du, Du Liegst Mir Im Herzen](../src/folk/du_du_liegst_mir_im_herzen.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; No chords |
 | [Dublin Airport](../src/folk/dublin_airport.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Dublin Streets](../src/folk/dublin_streets.ly.tera) | Batch 21 (400) | M, S, B, E | - |
@@ -2208,6 +2300,7 @@ Additional pending-review labels:
 | [Duncan's Waltz](../src/folk/duncans_waltz.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Dungaree Doll](../src/pop/dungaree_doll.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [Dunphy's](../src/folk/dunphys.ly.tera) | Batch 23 (400) | M, S, B, E | - |
+| [Dunse Dings A'](../src/folk/dunse_dings_a.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Durang's](../src/folk/durangs.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Durham Rangers](../src/folk/durham_rangers.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [Durham Town](../src/folk/durham_town.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
@@ -2235,12 +2328,14 @@ Additional pending-review labels:
 | [East Tennessee Blues](../src/folk/east_tennessee_blues.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Easter Parade](../src/openbook/e/easter_parade.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 8, 16, 32; Notice; Page |
 | [Easter Snow](../src/folk/easter_snow.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [Easter Thursday](../src/folk/easter_thursday.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Easy Street](../src/openbook/e/easy_street.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Ebb Tide](../src/openbook/e/ebb_tide.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Echoes Of Killarney](../src/folk/echoes_of_killarney.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Ed Reavy's](../src/folk/ed_reavys.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Eddie Duffy's Favourite](../src/folk/eddie_duffys_favourite.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Eddie Kelly's](../src/folk/eddie_kellys.ly.tera) | Batch 23 (400) | M, S, B, E | - |
+| [Eddie Moloney's](../src/folk/eddie_moloneys.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 6; No chords |
 | [Edelweiss](../src/openbook/e/edelweiss.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Een Beetje Verliefd](../src/pop/een_beetje_verliefd.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Route: segno at 5, coda at 37, segno at 46, coda at 47 |
 | [Een Bloemetjesgordijn](../src/folk/een_bloemetjesgordijn.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Route: segno at 4, coda at 34, segno at 62, coda at 63 |
@@ -2260,6 +2355,7 @@ Additional pending-review labels:
 | [Eileen O'Callaghan's](../src/folk/eileen_ocallaghans.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Eileen O'Grady](../src/folk/eileen_ogrady.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; No chords |
 | [Eileen O'Riordan's](../src/folk/eileen_oriordans.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
+| [Eily Buckley's Fancy](../src/folk/eily_buckleys_fancy.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Ein Bett Im Kornfeld](../src/pop/ein_bett_im_kornfeld.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; No chords |
 | [Ein Bißchen Frieden](../src/pop/ein_bi_chen_frieden.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Route: segno at 10, coda at 27, segno at 30, coda at 31; Endings: empty final ending after 28 |
 | [Eine Insel Für Zwei](../src/folk/eine_insel_fur_zwei.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Ties: 21, 22, 25, 26, 27, 29, 30, 33, 34; Route: "Fine" at 21; Endings: empty final ending after 36, 20 |
@@ -2404,6 +2500,7 @@ Additional pending-review labels:
 | [Farewell Marian](../src/folk/farewell_marian.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Farewell To Ballinahulla](../src/folk/farewell_to_ballinahulla.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Farewell To Connaught](../src/folk/farewell_to_connaught.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
+| [Farewell To Edinburgh](../src/folk/farewell_to_edinburgh.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Farewell To Erin](../src/folk/farewell_to_erin.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [Farewell To Fiunary](../src/folk/farewell_to_fiunary.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Farewell To Gurteen](../src/folk/farewell_to_gurteen.ly.tera) | Batch 26 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
@@ -2422,8 +2519,10 @@ Additional pending-review labels:
 | [Fashions For Spring](../src/pop/fashions_for_spring.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Ties: 19 |
 | [Fasten The Leg In Her](../src/folk/fasten_the_leg_in_her.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [Fatback](../src/openbook/f/fatback.ly.tera) | Batch 20 (400) | M, S, B, E | Spacing: 2, 3, 10, 14, 15, 22; Notice; Index; Route: "Coda" at 40; Endings: forward repeat assumed at 2 |
+| [Fath Mo Bhuartha](../src/folk/fath_mo_bhuartha.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Father And Son](../src/rockbook/cat_stevens/father_and_son.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Route: coda at 10, coda at 19 |
 | [Father Dollard's](../src/folk/father_dollards.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [Father Dollard's Favourite](../src/folk/father_dollards_favourite.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Father Fielding's Favourite](../src/folk/father_fieldings_favourite.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Father Kelly's Jig](../src/folk/father_kellys_jig.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Fawn Eyes](../src/openbook/f/fawn_eyes.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Ties: 43; Route: coda at 23, coda at 43; Endings: 58 |
@@ -2482,12 +2581,14 @@ Additional pending-review labels:
 | [Flashdance... What a Feeling](../src/pop/flashdance_what_a_feeling.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "D.S. al Coda" at 48, coda at 49; Ties: 68 |
 | [Flight Of The Bumblebee](../src/classical/flight_of_the_bumblebee.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Flim](../src/pop/flim.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index |
+| [Flippen](../src/folk/flippen.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Flirt](../src/openbook/f/flirt.ly.tera) | Batch 17 (400) | M, S, B, E | Spacing: 40; Notice; Index |
 | [Flitter Dance](../src/folk/flitter_dance.ly.tera) | Batch 27 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [Flop-eared Mule](../src/folk/flop_eared_mule.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Flora Macdonald](../src/folk/flora_macdonald.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Flow Gently Sweet Afton](../src/folk/flow_gently_sweet_afton.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Flower Duet](../src/classical/flower_duet.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21, 22, 23, 24 |
+| [Flower O' The Quern](../src/folk/flower_o_the_quern.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Flower of Scotland](../src/folk/flower_of_scotland.ly.tera) | Batch 20 (400) | M, S, B, E | Spacing: 11, 18; Notice; Index |
 | [Flowers of Edinburgh](../src/folk/flowers_of_edinburgh.ly.tera) | Batch 22 (400) | M, S, B, E | Spacing: 5, 6; Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [Flutes](../src/pop/flutes.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; No chords |
@@ -2523,10 +2624,12 @@ Additional pending-review labels:
 | [Forget Domani](../src/openbook/f/forget_domani.ly.tera) | Batch 16 (200) | M, S, B, E | Spacing: 25, 41; Notice; Index |
 | [Forty Second Street](../src/openbook/f/forty_second_street.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 4, 11, 28; Notice; Page |
 | [Forty Shades Of Green](../src/country/forty_shades_of_green.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 2 |
+| [Fosgail An Dorus](../src/folk/fosgail_an_dorus.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [Foul Weather Call](../src/folk/foul_weather_call.ly.tera) | Batch 26 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [Four In The Morning](../src/country/four_in_the_morning.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Four on Six](../src/openbook/f/four_on_six.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Four Strong Winds](../src/folk/four_strong_winds.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "Fine" at 17 |
+| [Four Up](../src/folk/four_up.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Four Walls](../src/country/four_walls.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Foxie Foxtrot](../src/pop/foxie_foxtrot.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Route: coda at 47, coda at 50 |
 | [Fr. McKenzie's](../src/folk/fr_mckenzies.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
@@ -2538,7 +2641,9 @@ Additional pending-review labels:
 | [Frances John McGovern](../src/folk/frances_john_mcgovern.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Francis Aucoin](../src/folk/francis_aucoin.ly.tera) | Batch 26 (400) | M, S, B, E | Endings: forward repeat assumed at 10; No chords |
 | [Frank & Julie Leahy's](../src/folk/frank_julie_leahys.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [Frank Keane's](../src/folk/frank_keanes.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Frankie](../src/pop/frankie.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
+| [Frankie Kennedy's](../src/folk/frankie_kennedys.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Fraulein](../src/country/fraulein.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 32; Notice; Index; Endings: 32 |
 | [Fred Finn's](../src/folk/fred_finns.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [Fred Roden's Reel](../src/folk/fred_rodens_reel.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
@@ -2574,6 +2679,7 @@ Additional pending-review labels:
 | [Funny girl](../src/openbook/f/funny_girl.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Funny How Time Slips Away](../src/country/funny_how_time_slips_away.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 11, 15, 16, 32, 43, 47, 48; Notice; Index |
 | [Fur Elise](../src/classical/fur_elise.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Furnill's Frolic](../src/folk/furnills_frolic.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Fáinne Geal An Lae](../src/folk/fainne_geal_an_lae.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [Föl, Föl, Vitézek](../src/folk/fol_fol_vitezek.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; No chords |
 | [Fölém Hajló Jóságodra](../src/gospel/folem_hajlo_josagodra.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
@@ -2604,6 +2710,7 @@ Additional pending-review labels:
 | [Gentle On My Mind](../src/country/gentle_on_my_mind.ly.tera) | Batch 7 (149) | M, S, B, E | Spacing: 4; Notice; Page; Endings: 34 |
 | [Gentle Shepherd](../src/gospel/gentle_shepherd.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Geordie Hinnie](../src/folk/geordie_hinnie.ly.tera) | Batch 21 (400) | M, S, B, E | - |
+| [George Brabazon First Air](../src/folk/george_brabazon_first_air.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [George White's Favourite](../src/folk/george_whites_favourite.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [Georgy Girl](../src/pop/georgy_girl.ly.tera) | Batch 7 (149) | M, S, B, E | Spacing: 36; Notice; Page; Ties: 26 |
 | [Ger The Rigger](../src/folk/ger_the_rigger.ly.tera) | Batch 23 (400) | M, S, B, E | - |
@@ -2625,6 +2732,7 @@ Additional pending-review labels:
 | [Gigi](../src/openbook/g/gigi.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Gigi L'Amoroso](../src/pop/gigi_lamoroso.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index; Route: segno at 46, segno at 74 |
 | [Gigue De Joliette](../src/folk/gigue_de_joliette.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [Gigue Des Touristes](../src/folk/gigue_des_touristes.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Gilderoy](../src/folk/gilderoy.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Gillie Callum](../src/folk/gillie_callum.ly.tera) | Batch 26 (400) | M, S, B, E | Endings: forward repeat assumed at 5; No chords |
 | [Gilly Gilly Ossenfeffer Katzenellen Bogen by the Sea](../src/pop/gilly_gilly_ossenfeffer_katzenellen_bogen_by_the_sea.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: malformed repeat/ending markup flattened |
@@ -2662,6 +2770,7 @@ Additional pending-review labels:
 | [Gloomy Winter](../src/folk/gloomy_winter.ly.tera) | Batch 25 (400) | M, S, B, E | - |
 | [Gloria, Gloria, Aleluya](../src/gospel/gloria_gloria_aleluya.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; No chords |
 | [Glory](../src/folk/glory.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [Glory In The Meeting House](../src/folk/glory_in_the_meeting_house.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Glória](../src/gospel/gloria.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Ties: 32, 33, 40, 45, 49, 57; No chords |
 | [Glücklich](../src/pop/glucklich.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; No chords |
 | [Gneevgullia](../src/folk/gneevgullia.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
@@ -2692,6 +2801,7 @@ Additional pending-review labels:
 | [Gonna Build A Mountain](../src/openbook/g/gonna_build_a_mountain.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Gonna Fly Now](../src/pop/gonna_fly_now.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Good Christian Men, Rejoice](../src/christmas/good_christian_men_rejoice.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
+| [Good For The Tongue](../src/folk/good_for_the_tongue.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Good Golly, Miss Molly](../src/rockbook/little_richard/good_golly_miss_molly.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Ties: 30 |
 | [Good King Wenceslas](../src/christmas/good_king_wenceslas.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Good Luck Charm](../src/rockbook/elvis_presley/good_luck_charm.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
@@ -2724,6 +2834,7 @@ Additional pending-review labels:
 | [Grandfather's Pet](../src/folk/grandfathers_pet.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Grandma Got Run Over By A Reindeer](../src/christmas/grandma_got_run_over_by_a_reindeer.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Grandpa's](../src/folk/grandpas.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
+| [Grania's Welcome Home](../src/folk/granias_welcome_home.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Granny In The Corner](../src/folk/granny_in_the_corner.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [Grant Lamb's](../src/folk/grant_lambs.ly.tera) | Batch 26 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [Grant's](../src/folk/grants.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
@@ -2745,6 +2856,7 @@ Additional pending-review labels:
 | [Greenback Dollar](../src/folk/greenback_dollar.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Greenholm](../src/folk/greenholm.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Gregory is Here](../src/openbook/g/gregory_is_here.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page; Ties: 23 |
+| [Griffenfeld](../src/folk/griffenfeld.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Grimstock](../src/folk/grimstock.ly.tera) | Batch 27 (400) | M, S, B, E | - |
 | [Grind Hans Jässpôdspolska](../src/folk/grind_hans_jasspodspolska.ly.tera) | Batch 26 (400) | M, S, B, E | - |
 | [Groove Merchant](../src/openbook/g/groove_merchant.ly.tera) | Initial 328 | M, S, B | Notice |
@@ -2757,8 +2869,10 @@ Additional pending-review labels:
 | [Gus Jordan's](../src/folk/gus_jordans.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Guter Mond, Du Gehst So Stille](../src/folk/guter_mond_du_gehst_so_stille.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Guys And Dolls](../src/openbook/g/guys_and_dolls.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 8, 24, 34; Notice; Page |
+| [Guzzle Together](../src/folk/guzzle_together.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Gyertek, Fiúk, Menjünk A Kocsmába](../src/folk/gyertek_fiuk_menjunk_a_kocsmaba.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
 | [Gyertyaláng](../src/gospel/gyertyalang.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
+| [Gyn Ennym!](../src/folk/gyn_ennym.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Gypsy In My Soul](../src/openbook/g/gypsy_in_my_soul.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Gypsy Love Song](../src/openbook/g/gypsy_love_song.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Gypsy Princess](../src/folk/gypsy_princess.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
@@ -2791,9 +2905,11 @@ Additional pending-review labels:
 | [Hands Across The Table](../src/openbook/h/hands_across_the_table.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Handsome Sally](../src/folk/handsome_sally.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Handy Man](../src/pop/handy_man.ly.tera) | Batch 19 (400) | M, S, B, E | Spacing: 61, 63, 65, 67, 69; Notice; Index |
+| [Handy With The Stick](../src/folk/handy_with_the_stick.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Hangman's](../src/folk/hangmans.ly.tera) | Batch 25 (400) | M, S, B, E | - |
 | [Hanschen Klein](../src/folk/hanschen_klein.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; No chords |
 | [Hanter Dro](../src/folk/hanter_dro.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [Hanter Dro De Storvan](../src/folk/hanter_dro_de_storvan.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Happiness Is A Thing Called Joe](../src/openbook/h/happiness_is_a_thing_called_joe.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 17; Notice; Page |
 | [Happy Birthday To You](../src/folk/happy_birthday_to_you.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Happy Christmas, Little Friend](../src/christmas/happy_christmas_little_friend.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: 37 |
@@ -2811,6 +2927,7 @@ Additional pending-review labels:
 | [Hard Candy Christmas](../src/christmas/hard_candy_christmas.ly.tera) | Batch 11 (200) | M, S, B, E | Spacing: 71; Notice; Index |
 | [Hard Times Come Again No More](../src/folk/hard_times_come_again_no_more.ly.tera) | Initial 328 | M, S, B | - |
 | [Hardiman The Fiddler](../src/folk/hardiman_the_fiddler.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
+| [Hareshaw Burn](../src/folk/hareshaw_burn.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [Hark the Herald Angels Sing](../src/christmas/hark_the_herald_angels_sing.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Harmonica](../src/folk/harmonica.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Harmonica Tijd](../src/folk/harmonica_tijd.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Route: segno at 5, segno at 38, "D.S. al Fine" at 58 |
@@ -2858,6 +2975,7 @@ Additional pending-review labels:
 | [Heartaches](../src/openbook/h/heartaches.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Heartaches By The Number](../src/country/heartaches_by_the_number.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Heartbeats](../src/pop/heartbeats.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
+| [Heartbreak Hill](../src/folk/heartbreak_hill.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Heartbreak Hotel](../src/rockbook/elvis_presley/heartbreak_hotel.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Heat Wave](../src/openbook/h/heat_wave.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Heatwave](../src/pop/heatwave.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: malformed repeat/ending markup flattened |
@@ -2891,6 +3009,7 @@ Additional pending-review labels:
 | [Henry McDermott Roe](../src/folk/henry_mcdermott_roe.ly.tera) | Batch 26 (400) | M, S, B, E | Endings: forward repeat assumed at 18; No chords |
 | [Her Golden Hair Was Curling Down](../src/folk/her_golden_hair_was_curling_down.ly.tera) | Batch 26 (400) | M, S, B, E | Ties: 18; No chords |
 | [Her Mantle So Green](../src/folk/her_mantle_so_green.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [Herb Reid's](../src/folk/herb_reids.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Here Comes Santa Claus](../src/christmas/here_comes_santa_claus.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Here Comes The Sun](../src/rockbook/beatles/here_comes_the_sun.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
 | [Here I Am, Lord](../src/gospel/here_i_am_lord.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Route: "Fine" at 37; Endings: malformed repeat/ending markup flattened |
@@ -2904,6 +3023,7 @@ Additional pending-review labels:
 | [Here You Come Again](../src/pop/here_you_come_again.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "D.C. al Coda" at 27, coda at 28 |
 | [Hernando's Hideaway](../src/openbook/h/hernandos_hideaway.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Hero](../src/pop/hero.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 12, coda at 19, "To Coda" at 19, segno at 31, coda at 31, "D.s." at 31, "al Coda" at 31, coda at 32 |
+| [Herr Roloff's Farewell](../src/folk/herr_roloffs_farewell.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Het Dondert En Het Bliksemt](../src/pop/het_dondert_en_het_bliksemt.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [Het Kleine Café Aan De Haven](../src/pop/het_kleine_cafe_aan_de_haven.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
 | [Het Kleine Paradijs](../src/folk/het_kleine_paradijs.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Route: segno at 19, segno at 41 |
@@ -2961,6 +3081,7 @@ Additional pending-review labels:
 | [Hold The Reins](../src/folk/hold_the_reins.ly.tera) | Batch 25 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [Hole in the Wall](../src/folk/hole_in_the_wall.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Holiday For Strings](../src/pop/holiday_for_strings.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
+| [Holmes' Fancy](../src/folk/holmes_fancy.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Holy Day](../src/pop/holy_day.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index; Route: "Fine" at 7, segno at 27, "To Coda" at 39, "D.S. al Coda" at 45, coda at 46, "D.C. al Fine" at 48 |
 | [Holy God, We Praise Thy Name](../src/gospel/holy_god_we_praise_thy_name.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Holy Ground](../src/gospel/holy_ground.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Ties: 1, 7, 15, 17, 21, 24, 25, 29, 31, 34, 38, 48, 50, 54, 57, 58, 62, 64, 66, 68; No chords |
@@ -2985,6 +3106,7 @@ Additional pending-review labels:
 | [Honky Tonk](../src/openbook/h/honky_tonk.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
 | [Honvéd Banda](../src/folk/honved_banda.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Hoor De Wind Waait Door De Bomen](../src/christmas/hoor_de_wind_waait_door_de_bomen.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
+| [Hopkinson's Favourite](../src/folk/hopkinsons_favourite.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Hopwas Hornpipe](../src/folk/hopwas_hornpipe.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Horse's Bransle](../src/folk/horses_bransle.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [Hosanna, Loud Hosanna](../src/gospel/hosanna_loud_hosanna.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
@@ -3041,6 +3163,7 @@ Additional pending-review labels:
 | [Hungarian Rhapsody No. 2](../src/classical/hungarian_rhapsody_no_2.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Endings: 80, 98 |
 | [Hungry Heart](../src/rockbook/bruce_springsteen/hungry_heart.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1; No chords |
 | [Hunt The Squirrel](../src/folk/hunt_the_squirrel.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
+| [Hunters Hill](../src/folk/hunters_hill.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Hunting The Hare](../src/folk/hunting_the_hare.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Huntsman's Chorus](../src/folk/huntsmans_chorus.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [Hurricane Season](../src/openbook/h/hurricane_season.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Route: segno at 5, coda at 7, "D.S. al Coda" at 14, coda at 15; No chords |
@@ -3050,6 +3173,7 @@ Additional pending-review labels:
 | [Hurt So Bad](../src/pop/hurt_so_bad.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Huszárgyerek, huszárgyerek](../src/folk/huszargyerek_huszargyerek.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1; No chords |
 | [Huszárnak Soroznak](../src/folk/huszarnak_soroznak.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; No chords |
+| [Hyd Y Frwynen](../src/folk/hyd_y_frwynen.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Hymn To Freedom](../src/openbook/h/hymn_to_freedom.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32; Notice; Index |
 | [Hármat tojott a fekete kánya](../src/folk/harmat_tojott_a_fekete_kanya.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; No chords |
 | [Házunk előtt, kedves édesanyám](../src/folk/hazunk_elott_kedves_edesanyam.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Route: "Fine" at 7, "D.C. al Fine" at 13; Endings: forward repeat assumed at 1; No chords |
@@ -3285,6 +3409,7 @@ Additional pending-review labels:
 | [I'll Walk Beside You](../src/openbook/i/ill_walk_beside_you.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
 | [I'm A Fool To Want You](../src/openbook/i/im_a_fool_to_want_you.ly.tera) | Initial 328 | M, S, B | Spacing: 16; Notice |
 | [I'm A Lonely Little Petunia In An Onion Patch](../src/pop/im_a_lonely_little_petunia_in_an_onion_patch.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
+| [I'm A Man You Don't Meet Every Day](../src/folk/im_a_man_you_dont_meet_every_day.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [I'm All Smiles](../src/openbook/i/im_all_smiles.ly.tera) | Initial 328 | M, S, B | - |
 | [I'm Alone Because I Love You](../src/openbook/i/im_alone_because_i_love_you.ly.tera) | Batch 12 (300) | M, S, B, E | Spacing: 32; Notice; Index |
 | [I'm Always Chasing Rainbows](../src/openbook/i/im_always_chasing_rainbows.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 20, 27; Notice; Page |
@@ -3414,6 +3539,7 @@ Additional pending-review labels:
 | [Il Mondo](../src/pop/il_mondo.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Il Pleut, Il Pleut, Bergere](../src/folk/il_pleut_il_pleut_bergere.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Il Silenzio](../src/pop/il_silenzio.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; No chords |
+| [Ille Bhig](../src/folk/ille_bhig.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Image Of A Girl](../src/pop/image_of_a_girl.ly.tera) | Batch 16 (200) | M, S, B, E | Spacing: 8, 16, 32; Notice; Index |
 | [Imagine](../src/rockbook/john_lennon/imagine.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Impossible](../src/pop/impossible.ly.tera) | Batch 16 (200) | M, S, B, E | Spacing: 40; Notice; Index |
@@ -3425,6 +3551,7 @@ Additional pending-review labels:
 | [In Apple Blossom Time](../src/openbook/i/in_apple_blossom_time.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [In Cerca Di Te](../src/openbook/i/in_cerca_di_te.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [In De Stille Kempen](../src/folk/in_de_stille_kempen.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
+| [In Dispraise Of Whisky](../src/folk/in_dispraise_of_whisky.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 5; No chords |
 | [In Dreams](../src/openbook/i/in_dreams.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Route: "Fine" at 77; Endings: 74 |
 | [In Heaven There Is No Beer](../src/folk/in_heaven_there_is_no_beer.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 11, "D.S." at 27 |
 | [In His Time](../src/gospel/in_his_time.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -3462,6 +3589,7 @@ Additional pending-review labels:
 | [Irgalmazz, Uram, Irgalmazz](../src/gospel/irgalmazz_uram_irgalmazz.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
 | [Irgendwie, irgendwo, irgendwann](../src/pop/irgendwie_irgendwo_irgendwann.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: malformed repeat/ending markup flattened |
 | [Irish Blood, English Heart](../src/rockbook/morrissey/irish_blood_english_heart.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
+| [Irish Fiddle Song](../src/folk/irish_fiddle_song.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Irish Whiskey](../src/folk/irish_whiskey.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Ironic](../src/pop/ironic.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Route: segno at 5, coda at 11, "To Coda" at 12, coda at 32, "D.S. al Coda" at 32 |
 | [Ironlegs](../src/folk/ironlegs.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
@@ -3553,16 +3681,20 @@ Additional pending-review labels:
 | [J.B. Milne](../src/folk/j_b_milne.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Ja, Ja, So Blau Blüht Der Enzian](../src/folk/ja_ja_so_blau_bluht_der_enzian.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [Ja-Da](../src/openbook/j/ja_da.ly.tera) | Initial 328 | M, S, B | Spacing: 4, 8, 16 |
+| [Jack In The Green](../src/folk/jack_in_the_green.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Jack Is Yet Alive](../src/folk/jack_is_yet_alive.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Jack Of All Trades](../src/folk/jack_of_all_trades.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Jack Robinson](../src/folk/jack_robinson.ly.tera) | Batch 26 (400) | M, S, B, E | Endings: forward repeat assumed at 19, forward repeat assumed at 27; No chords |
 | [Jack Rowe](../src/folk/jack_rowe.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Jack Ryan's](../src/folk/jack_ryans.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Jack The Ripper](../src/rockbook/morrissey/jack_the_ripper.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 7, 11 |
+| [Jack's Maggot](../src/folk/jacks_maggot.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Jackie Coleman's](../src/folk/jackie_colemans.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
+| [Jackie Donnan's](../src/folk/jackie_donnans.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Jackie Small's](../src/folk/jackie_smalls.ly.tera) | Batch 24 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [Jackson](../src/country/jackson.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: 36; Ties: 20 |
 | [Jackson's Breakdown](../src/folk/jacksons_breakdown.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 1 |
+| [Jackson's Fancy](../src/folk/jacksons_fancy.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Jackson's Morning Breeze](../src/folk/jacksons_morning_breeze.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [Jackson's Rolling](../src/folk/jacksons_rolling.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Jacob (or Enrico)](../src/folk/jacob_or_enrico.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
@@ -3576,10 +3708,12 @@ Additional pending-review labels:
 | [James Bond Theme](../src/pop/james_bond_theme.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 12, 16, 20, 28, 32, 36, 40, 56; Notice; Index |
 | [James Byrne's](../src/folk/james_byrnes.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [James Kelly's](../src/folk/james_kellys.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [Jamesy Gannon's](../src/folk/jamesy_gannons.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Jan Mijne Man](../src/folk/jan_mijne_man.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [January Snows](../src/folk/january_snows.ly.tera) | Batch 25 (400) | M, S, B, E | - |
 | [Jar Of Hearts](../src/pop/jar_of_hearts.ly.tera) | Batch 14 (200) | M, S, B, E | Spacing: 50; Notice; Index |
 | [Jardin d'Hiver](../src/openbook/j/jardin_dhiver.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
+| [Jarlath's](../src/folk/jarlaths.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Jaszkunsagi Gyerek Vagyok](../src/folk/jaszkunsagi_gyerek_vagyok.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Java Jive](../src/openbook/j/java_jive.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page; Ties: 22, 23 |
 | [Jaybird](../src/folk/jaybird.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
@@ -3589,6 +3723,7 @@ Additional pending-review labels:
 | [Je cherche fortune](../src/folk/je_cherche_fortune.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; No chords |
 | [Je Crois Entendre Encore](../src/classical/je_crois_entendre_encore.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Je Hebt Me Duizendmaal Bedrogen](../src/folk/je_hebt_me_duizendmaal_bedrogen.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Ties: 29, 69; Route: segno at 23, segno at 54 |
+| [Je N'avais Pas Dix Ans](../src/folk/je_navais_pas_dix_ans.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Je Veux](../src/pop/je_veux.ly.tera) | Batch 19 (400) | M, S, B, E | Spacing: 2, 4, 6, 8, 34, 35, 48, 50, 52, 54, 56, 58; Notice; Index; Route: segno at 9, "To Coda" at 33, "D.S. al Coda" at 34, coda at 35 |
 | [Jealous](../src/openbook/j/jealous.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index; Endings: 8 |
 | [Jealous Heart](../src/country/jealous_heart.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -3600,6 +3735,8 @@ Additional pending-review labels:
 | [Jeepers Creepers](../src/openbook/j/jeepers_creepers.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Jeg Ser Deg Sote Lam](../src/folk/jeg_ser_deg_sote_lam.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Jelly Roll](../src/openbook/j/jelly_roll.ly.tera) | Initial 328 | M, S, B | Notice |
+| [Jennie Rocking The Cradle](../src/folk/jennie_rocking_the_cradle.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [Jenny Cameron](../src/folk/jenny_cameron.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Jenny Dang The Weaver](../src/folk/jenny_dang_the_weaver.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Jenny Lind](../src/folk/jenny_lind.ly.tera) | Batch 22 (400) | M, S, B, E | Spacing: 6, 7, 11, 15; Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [Jenny Nettles](../src/folk/jenny_nettles.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
@@ -3611,6 +3748,7 @@ Additional pending-review labels:
 | [Jenny's Welcome To Charlie](../src/folk/jennys_welcome_to_charlie.ly.tera) | Batch 22 (400) | M, S, B, E | - |
 | [Jer O'Connell's](../src/folk/jer_oconnells.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Jerry Daly's](../src/folk/jerry_dalys.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [Jerry McMahon's](../src/folk/jerry_mcmahons.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 6; No chords |
 | [Jerry O'Sullivan's](../src/folk/jerry_osullivans.ly.tera) | Batch 24 (400) | M, S, B, E | Endings: forward repeat assumed at 6; No chords |
 | [Jerry's Beaver Hat](../src/folk/jerrys_beaver_hat.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 10; No chords |
 | [Jerusalem](../src/gospel/jerusalem.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Endings: 17; Ties: 17 |
@@ -3636,6 +3774,8 @@ Additional pending-review labels:
 | [Jimmy Doyle's](../src/folk/jimmy_doyles.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Jimmy Duffy's](../src/folk/jimmy_duffys.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Jimmy Giblin's](../src/folk/jimmy_giblins.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [Jimmy Kelly's](../src/folk/jimmy_kellys.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [Jimmy Kennedy's](../src/folk/jimmy_kennedys.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Jimmy Lyon's](../src/folk/jimmy_lyons.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Jimmy Mo Mhíle Stór](../src/folk/jimmy_mo_mhile_stor.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Jimmy's Favourite](../src/folk/jimmys_favourite.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
@@ -3648,11 +3788,17 @@ Additional pending-review labels:
 | [Jock O'Hazeldean](../src/folk/jock_ohazeldean.ly.tera) | Batch 26 (400) | M, S, B, E | - |
 | [Jodel Polka](../src/folk/jodel_polka.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Ties: 47; Route: segno at 4, "Fine" at 24, segno at 78; Endings: malformed repeat/ending markup flattened |
 | [Joe Bane's](../src/folk/joe_banes.ly.tera) | Batch 24 (400) | M, S, B, E | - |
+| [Joe Bane's Schottische](../src/folk/joe_banes_schottische.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 6; No chords |
+| [Joe Cant's](../src/folk/joe_cants.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Joe Ryan's](../src/folk/joe_ryans.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [John Barleycorn](../src/folk/john_barleycorn.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [John Brennan's](../src/folk/john_brennans.ly.tera) | Batch 23 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [John Brennan's Dream](../src/folk/john_brennans_dream.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [John Brosnan's](../src/folk/john_brosnans.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
+| [John Brown's](../src/folk/john_browns.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [John Cheap The Chapman](../src/folk/john_cheap_the_chapman.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [John Clifford's](../src/folk/john_cliffords.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [John D. Burgess](../src/folk/john_d_burgess.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 9, forward repeat assumed at 18; No chords |
 | [John Doherty's](../src/folk/john_dohertys.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [John J Kimmel's Favourite](../src/folk/john_j_kimmels_favourite.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [John Joe Casey's](../src/folk/john_joe_caseys.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
@@ -3661,15 +3807,21 @@ Additional pending-review labels:
 | [John Keane's](../src/folk/john_keanes.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [John Kelly's](../src/folk/john_kellys.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [John Kelly's College Groves](../src/folk/john_kellys_college_groves.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [John Lardiner's](../src/folk/john_lardiners.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [John Leary's](../src/folk/john_learys.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [John MacDonald's Exercise](../src/folk/john_macdonalds_exercise.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [John McFadden's Favourite](../src/folk/john_mcfaddens_favourite.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [John McKenna's](../src/folk/john_mckennas.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [John Naughton's](../src/folk/john_naughtons.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [John Naughton's Green Mountain](../src/folk/john_naughtons_green_mountain.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [John O'Cullenane's Dog](../src/folk/john_ocullenanes_dog.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [John O'Dwyer Of The Glen](../src/folk/john_odwyer_of_the_glen.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [John O'Groat's House](../src/folk/john_ogroats_house.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [John Peel](../src/folk/john_peel.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [John Rankin's](../src/folk/john_rankins.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [John Ryan's](../src/folk/john_ryans.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
+| [John Smeaton](../src/folk/john_smeaton.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
+| [John Spence Of Uyeasound](../src/folk/john_spence_of_uyeasound.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [John Stenson's](../src/folk/john_stensons.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [John Watt Henry's](../src/folk/john_watt_henrys.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Johnny Allen's](../src/folk/johnny_allens.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
@@ -3678,6 +3830,7 @@ Additional pending-review labels:
 | [Johnny Come Lately](../src/openbook/j/johnny_come_lately.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Johnny Cope](../src/folk/johnny_cope.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [Johnny Cronin's](../src/folk/johnny_cronins.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [Johnny Don't Come Home Drunk](../src/folk/johnny_dont_come_home_drunk.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Johnny From Gandsey](../src/folk/johnny_from_gandsey.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Johnny Going To Ceili](../src/folk/johnny_going_to_ceili.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Johnny Gorman's](../src/folk/johnny_gormans.ly.tera) | Batch 27 (400) | M, S, B, E | Endings: forward repeat assumed at 6; No chords |
@@ -3700,6 +3853,7 @@ Additional pending-review labels:
 | [Jolly Old Saint Nicholas](../src/christmas/jolly_old_saint_nicholas.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Joshua Fit The Battle Of Jericho](../src/gospel/joshua_fit_the_battle_of_jericho.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Route: segno at 9, "D.S. al Fine" at 24, "Fine" at 25; Endings: forward repeat assumed at 17, backward repeat assumed at 24 |
 | [Josie](../src/rockbook/steely_dan/josie.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Endings: empty final ending after 39, 36 |
+| [Joy Go With My Love](../src/folk/joy_go_with_my_love.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Joy Spring](../src/openbook/j/joy_spring.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Joy To The World](../src/openbook/j/joy_to_the_world.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Joys Of Quebec](../src/folk/joys_of_quebec.ly.tera) | Batch 21 (400) | M, S, B, E | - |
@@ -3766,6 +3920,7 @@ Additional pending-review labels:
 | [Kegyelmed, Úr Jézus](../src/gospel/kegyelmed_ur_jezus.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Ties: 12 |
 | [Kell Még Egy Szó](../src/folk/kell_meg_egy_szo.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Ties: 1, 2, 5, 8, 17, 18, 21, 27, 38, 39, 42, 44, 46; Route: segno at 17, "D.S. al Fine" at 42 |
 | [Kelly the Boy from Killane](../src/folk/kelly_the_boy_from_killane.ly.tera) | Batch 21 (400) | M, S, B, E | - |
+| [Kelly The Rake](../src/folk/kelly_the_rake.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Kelsterne Gardens](../src/folk/kelsterne_gardens.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [Kelvingrove](../src/folk/kelvingrove.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Kemp's Jig](../src/folk/kemps_jig.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
@@ -3788,6 +3943,7 @@ Additional pending-review labels:
 | [Kilnamona](../src/folk/kilnamona.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [Kilty Lads](../src/folk/kilty_lads.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Kimmel's](../src/folk/kimmels.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [King Billy's March](../src/folk/king_billys_march.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 10; No chords |
 | [King George](../src/folk/king_george.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [King Of The Clans](../src/folk/king_of_the_clans.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [King Of The Pipers](../src/folk/king_of_the_pipers.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
@@ -3828,6 +3984,7 @@ Additional pending-review labels:
 | [Kitty Of Oulart](../src/folk/kitty_of_oulart.ly.tera) | Batch 26 (400) | M, S, B, E | - |
 | [Kitty Sean Cunningham's](../src/folk/kitty_sean_cunninghams.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Kitty The Hare](../src/folk/kitty_the_hare.ly.tera) | Batch 26 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
+| [Kitty Tyrell](../src/folk/kitty_tyrell.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Kitty's Rambles](../src/folk/kittys_rambles.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [Klein Bietjie Wyn](../src/folk/klein_bietjie_wyn.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Route: coda at 7, "To coda" at 7, "D.S. al Coda" at 25 |
 | [Klein, Klein Kleutertje](../src/folk/klein_klein_kleutertje.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
@@ -3874,6 +4031,7 @@ Additional pending-review labels:
 | [La Grondeuse](../src/folk/la_grondeuse.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [La Javanaise](../src/openbook/l/la_javanaise.ly.tera) | Batch 5 (100) | M, S, B, E | Notice; Page; Endings: 22 |
 | [La Marseillaise](../src/folk/la_marseillaise.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [La Muneira Do Areal](../src/folk/la_muneira_do_areal.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [La Paloma](../src/openbook/l/la_paloma.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [La Più Bella Del Mondo](../src/pop/la_piu_bella_del_mondo.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
 | [La Poule](../src/folk/la_poule.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
@@ -3881,6 +4039,7 @@ Additional pending-review labels:
 | [La Russe](../src/folk/la_russe.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [La Valse Vénézuélienne](../src/openbook/l/la_valse_venezuelienne.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Route: "D.S. al fine" at 44; No chords |
 | [La vie en rose](../src/openbook/l/la_vie_en_rose.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 14, 26, 27; Notice; Page |
+| [La Volta](../src/folk/la_volta.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Lace Covered Window](../src/folk/lace_covered_window.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [Lad O'Beirne's](../src/folk/lad_obeirnes.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Lad O'Beirne's Favourite](../src/folk/lad_obeirnes_favourite.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
@@ -3889,15 +4048,19 @@ Additional pending-review labels:
 | [Lady](../src/pop/lady.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page; Route: segno at 3, "To Coda" at 16, "D.S. al Coda" at 24, coda at 26 |
 | [Lady Anne Montgomery](../src/folk/lady_anne_montgomery.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [Lady Athenry](../src/folk/lady_athenry.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [Lady Carmichael](../src/folk/lady_carmichael.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [Lady Dillon](../src/folk/lady_dillon.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Lady Gethin](../src/folk/lady_gethin.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Lady Harriet Hope](../src/folk/lady_harriet_hope.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Lady In Black](../src/rockbook/uriah_heep/lady_in_black.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Ties: 3, 6, 7 |
 | [Lady in the Boat](../src/folk/lady_in_the_boat.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [Lady Louisa Gordon's](../src/folk/lady_louisa_gordons.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Lady Love](../src/pop/lady_love.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Route: "D.C." at 34; Endings: forward repeat assumed at 1 |
+| [Lady Madelina Sinclair](../src/folk/lady_madelina_sinclair.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Lady Madonna](../src/rockbook/beatles/lady_madonna.ly.tera) | Batch 14 (200) | M, S, B, E | Spacing: 27; Notice; Index |
 | [Lady Margaret Stewart](../src/folk/lady_margaret_stewart.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Lady Mary Douglas](../src/folk/lady_mary_douglas.ly.tera) | Batch 21 (400) | M, S, B, E | - |
+| [Lady Mary Haye's Scotch Measure](../src/folk/lady_mary_hayes_scotch_measure.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Lady of Ardross](../src/folk/lady_of_ardross.ly.tera) | Batch 22 (400) | M, S, B, E | Spacing: 3, 11; Endings: forward repeat assumed at 2 |
 | [Lady Of Spain](../src/openbook/l/lady_of_spain.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Lady Of The Lake](../src/folk/lady_of_the_lake.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
@@ -3911,6 +4074,8 @@ Additional pending-review labels:
 | [Lamb Skinnet](../src/folk/lamb_skinnet.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Lambada (Chorando Se Foi)](../src/pop/lambada_chorando_se_foi.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
 | [Lambeth Walk](../src/openbook/l/lambeth_walk.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page; Ties: 19, 25, 43 |
+| [Lament For Ian Dickson](../src/folk/lament_for_ian_dickson.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [Lament For Terrence MacDonough](../src/folk/lament_for_terrence_macdonough.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Lamplighter's Hornpipe](../src/folk/lamplighters_hornpipe.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Land Der Berge](../src/folk/land_der_berge.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; No chords |
 | [Langstrom's Pony](../src/folk/langstroms_pony.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
@@ -3920,6 +4085,7 @@ Additional pending-review labels:
 | [Laputa Main Theme](../src/pop/laputa_main_theme.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Ties: 53; No chords |
 | [Largo](../src/classical/largo.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Largo (Going Home)](../src/classical/largo_going_home.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Larry McDonagh's](../src/folk/larry_mcdonaghs.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Larry O'Gaff's](../src/folk/larry_ogaffs.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [Larry Redican's Bow](../src/folk/larry_redicans_bow.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Larry The Beer Drinker](../src/folk/larry_the_beer_drinker.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
@@ -3947,6 +4113,7 @@ Additional pending-review labels:
 | [Layla](../src/rockbook/derek_and_the_dominos/layla.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Ties: 2 |
 | [Lazy Countryside](../src/country/lazy_countryside.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [Lazy River](../src/openbook/l/lazy_river.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
+| [Lazy Sunday Morning](../src/folk/lazy_sunday_morning.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [Lazybones](../src/openbook/l/lazybones.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Le Chien](../src/pop/le_chien.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; No chords |
 | [Le mille bolle blu](../src/pop/le_mille_bolle_blu.ly.tera) | Batch 20 (400) | M, S, B, E | Spacing: 25; Notice; Index |
@@ -3967,6 +4134,7 @@ Additional pending-review labels:
 | [Leaving Lismore](../src/folk/leaving_lismore.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [Leaving on a Jet Plane](../src/country/leaving_on_a_jet_plane.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Lelkem Az Urat Dicsérd](../src/gospel/lelkem_az_urat_dicserd.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
+| [Lemmy Brazil's](../src/folk/lemmy_brazils.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Lemon Tree](../src/folk/lemon_tree.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Lenn a délibábos Hortobágyon](../src/folk/lenn_a_delibabos_hortobagyon.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Route: "Fine" at 2, "D.C. al Fine" at 6 |
 | [Leo](../src/folk/leo.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Route: segno at 5, "Fine" at 20, "D.S. al Fine" at 36 |
@@ -4015,6 +4183,7 @@ Additional pending-review labels:
 | [Lewis Proudlock's](../src/folk/lewis_proudlocks.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Li'l Red Riding Hood](../src/pop/lil_red_riding_hood.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index; Route: "D.C." at 17 |
 | [Liberty](../src/folk/liberty.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 1, forward repeat assumed at 9 |
+| [Liberty For The Sailors](../src/folk/liberty_for_the_sailors.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Licorice](../src/rockbook/colbert/licorice.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Ties: 43 |
 | [Liebe Ohne Leiden](../src/pop/liebe_ohne_leiden.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
 | [Liebestraum](../src/classical/liebestraum.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
@@ -4060,6 +4229,7 @@ Additional pending-review labels:
 | [Little Grey Home In The West](../src/openbook/l/little_grey_home_in_the_west.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Endings: 31 |
 | [Little is Much When God is In It](../src/gospel/little_is_much_when_god_is_in_it.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Little Johnnie's Hame](../src/folk/little_johnnies_hame.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [Little Katie Kearney](../src/folk/little_katie_kearney.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Little Ole Wine Drinker Me](../src/country/little_ole_wine_drinker_me.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 45, 49, 53, 57, 65 |
 | [Little Red Waggon](../src/folk/little_red_waggon.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Little Rootie Tootie](../src/openbook/l/little_rootie_tootie.ly.tera) | Initial 328 | M, S, B | Notice |
@@ -4078,6 +4248,7 @@ Additional pending-review labels:
 | [Living for the City](../src/pop/living_for_the_city.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: malformed repeat/ending markup flattened; No chords |
 | [Living Next Door To Alice](../src/pop/living_next_door_to_alice.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "To Coda" at 29, "D.S. al Coda" at 46, coda at 47 |
 | [Liza (All the Clouds'll Roll Away)](../src/openbook/l/liza_all_the_cloudsll_roll_away.ly.tera) | Initial 328 | M, S, B | Spacing: 15, 16, 18, 22, 26, 30, 34, 35, 38, 39, 46, 50 |
+| [Llancesau Trefaldwyn](../src/folk/llancesau_trefaldwyn.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Llanover Reel](../src/folk/llanover_reel.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 1, forward repeat assumed at 9 |
 | [Lloyd of Binghampton](../src/folk/lloyd_of_binghampton.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Lo, How A Rose E'er Blooming](../src/christmas/lo_how_a_rose_eer_blooming.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 3, 8, 9, 14, 16; Notice; Index |
@@ -4116,12 +4287,14 @@ Additional pending-review labels:
 | [Looking For A City](../src/gospel/looking_for_a_city.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [Looking For Space](../src/country/looking_for_space.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Looking Through Your Eyes](../src/pop/looking_through_your_eyes.ly.tera) | Batch 17 (400) | M, S, B, E | Spacing: 16, 28, 54; Notice; Index; Endings: 25, 27 |
+| [Lord Frog](../src/folk/lord_frog.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Lord Gordon's](../src/folk/lord_gordons.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [Lord Inchiquin](../src/folk/lord_inchiquin.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [Lord Lovat's Lament](../src/folk/lord_lovats_lament.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Lord Mayo](../src/folk/lord_mayo.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [Lord McDonald's](../src/folk/lord_mcdonalds.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [Lord Moira](../src/folk/lord_moira.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
+| [Lord Randall's Bride](../src/folk/lord_randalls_bride.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Lord Seaforth](../src/folk/lord_seaforth.ly.tera) | Batch 25 (400) | M, S, B, E | - |
 | [Lord Wellington](../src/folk/lord_wellington.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 1 |
 | [Lord, I Lift Your Name on High](../src/gospel/lord_i_lift_your_name_on_high.ly.tera) | Batch 20 (400) | M, S, B, E | Spacing: 3, 5, 7, 15; Notice; Index |
@@ -4182,10 +4355,12 @@ Additional pending-review labels:
 | [Love's Old Sweet Song](../src/folk/loves_old_sweet_song.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 13; Notice; Index |
 | [Love's Theme](../src/pop/loves_theme.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Love, Here Is My Heart](../src/openbook/l/love_here_is_my_heart.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Love, Lie Beside Me](../src/folk/love_lie_beside_me.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Love, You Didn't Do Right By Me](../src/openbook/l/love_you_didnt_do_right_by_me.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 15, 29; Notice; Index |
 | [Lovely Hula Hands](../src/openbook/l/lovely_hula_hands.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Lovely Lady](../src/openbook/l/lovely_lady.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Lovely Leitrim](../src/folk/lovely_leitrim.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [Lovely Nancy](../src/folk/lovely_nancy.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Lovely To Look At](../src/openbook/l/lovely_to_look_at.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 15; Notice; Page |
 | [Lover](../src/openbook/l/lover.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Lover, Come Back To Me](../src/openbook/l/lover_come_back_to_me.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
@@ -4201,10 +4376,12 @@ Additional pending-review labels:
 | [Lucy Campbell](../src/folk/lucy_campbell.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [Lucy Farr's](../src/folk/lucy_farrs.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [Lucy's Fling](../src/folk/lucys_fling.ly.tera) | Batch 24 (400) | M, S, B, E | Endings: forward repeat assumed at 5; No chords |
+| [Lukey's Boat](../src/folk/lukeys_boat.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Lullaby (Wiegenlied)](../src/classical/lullaby_wiegenlied.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Lullaby In Ragtime](../src/openbook/l/lullaby_in_ragtime.ly.tera) | Batch 19 (400) | M, S, B, E | Spacing: 17; Notice; Index |
 | [Lullabye (Goodnight, My Angel)](../src/rockbook/billy_joel/lullabye_goodnight_my_angel.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Ties: 38, 46 |
 | [Lulu's Back in Town](../src/openbook/l/lulus_back_in_town.ly.tera) | Initial 328 | M, S, B | Spacing: 17; Notice |
+| [Lynch's](../src/folk/lynchs.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Látod-E Babám](../src/folk/latod_e_babam.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Route: "Fine" at 8, "D.C. al Fine" at 16; Endings: forward repeat assumed at 1 |
 | [Láttál-E Már Valaha](../src/folk/lattal_e_mar_valaha.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
 | [M-O-T-H-E-R](../src/openbook/m/m_o_t_h_e_r.ly.tera) | Batch 12 (300) | M, S, B, E | Spacing: 11, 15, 23, 27; Notice; Index; Endings: 31 |
@@ -4230,8 +4407,10 @@ Additional pending-review labels:
 | [Mad World](../src/pop/mad_world.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Madame Maxwell](../src/folk/madame_maxwell.ly.tera) | Batch 24 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [Madame Neruda](../src/folk/madame_neruda.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [Madame Vanoni](../src/folk/madame_vanoni.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Mademoiselle De Paris](../src/openbook/m/mademoiselle_de_paris.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [Mademoiselle From Armentieres](../src/folk/mademoiselle_from_armentieres.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Maenpaan Heikin Valssi](../src/folk/maenpaan_heikin_valssi.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [Maggie Cameron](../src/folk/maggie_cameron.ly.tera) | Batch 25 (400) | M, S, B, E | - |
 | [Maggie In The Woods](../src/folk/maggie_in_the_woods.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [Maggie O' Ham](../src/folk/maggie_o_ham.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
@@ -4241,6 +4420,7 @@ Additional pending-review labels:
 | [Magic Moments](../src/pop/magic_moments.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: malformed repeat/ending markup flattened |
 | [Mai](../src/classical/mai.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Endings: 33 |
 | [Maid of GlenConnel](../src/folk/maid_of_glenconnel.ly.tera) | Batch 21 (400) | M, S, B, E | - |
+| [Maiden Lane](../src/folk/maiden_lane.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Maidhc Dainín Ó Sé](../src/folk/maidhc_dainin_o_se.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Maighdeanan Na H-Àiridh](../src/folk/maighdeanan_na_h_airidh.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Mairi Bhan Og](../src/folk/mairi_bhan_og.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
@@ -4259,6 +4439,7 @@ Additional pending-review labels:
 | [Makin' Whoopee](../src/openbook/m/makin_whoopee.ly.tera) | Initial 328 | M, S, B | Spacing: 19; Route: segno at 2 |
 | [Mala Femmena](../src/openbook/m/mala_femmena.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 15; Notice; Page |
 | [Malcolm Finlay](../src/folk/malcolm_finlay.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [Malcolm Johnston](../src/folk/malcolm_johnston.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Maloney's Wife](../src/folk/maloneys_wife.ly.tera) | Batch 25 (400) | M, S, B, E | Endings: forward repeat assumed at 10, forward repeat assumed at 20; No chords |
 | [Mam'selle](../src/openbook/m/mamselle.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Mama From The Train](../src/country/mama_from_the_train.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
@@ -4306,6 +4487,7 @@ Additional pending-review labels:
 | [Marta](../src/openbook/m/marta.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Martha Polka](../src/folk/martha_polka.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Martin Ansboro's](../src/folk/martin_ansboros.ly.tera) | Batch 25 (400) | M, S, B, E | Endings: forward repeat assumed at 5; No chords |
+| [Martin Hayes'](../src/folk/martin_hayes.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Martin O'Connor's](../src/folk/martin_oconnors.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Martin Riley's](../src/folk/martin_rileys.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Martin Rochford's](../src/folk/martin_rochfords.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
@@ -4315,6 +4497,7 @@ Additional pending-review labels:
 | [Mary Grace](../src/folk/mary_grace.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Mary in the Morning](../src/pop/mary_in_the_morning.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Route: "D.C. al Fine" at 34; Endings: malformed repeat/ending markup flattened |
 | [Mary Lou](../src/openbook/m/mary_lou.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
+| [Mary MacDonald's](../src/folk/mary_macdonalds.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Mary McMahon](../src/folk/mary_mcmahon.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [Mary Morison](../src/folk/mary_morison.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Mary O' The Wisp](../src/folk/mary_o_the_wisp.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
@@ -4351,6 +4534,7 @@ Additional pending-review labels:
 | [Maybe This Time](../src/openbook/m/maybe_this_time.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 32, 36, 49; Notice; Index |
 | [Maybe You'll Be There](../src/openbook/m/maybe_youll_be_there.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 9, 11, 13, 15, 17, 19, 21, 23, 35, 37, 39, 41, 42; Notice; Index |
 | [Maybellene](../src/rockbook/chuck_berry/maybellene.ly.tera) | Batch 20 (400) | M, S, B, E | Spacing: 27; Notice; Index; Route: segno at 2, "Fine" at 15, "D.S. al Fine" at 27; Endings: malformed repeat/ending markup flattened |
+| [Mazurca De Comptoir](../src/folk/mazurca_de_comptoir.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [Mazurka La Pleau](../src/folk/mazurka_la_pleau.ly.tera) | Batch 26 (400) | M, S, B, E | - |
 | [McDonagh's](../src/folk/mcdonaghs.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [McElroy's Fancy](../src/folk/mcelroys_fancy.ly.tera) | Batch 22 (400) | M, S, B, E | Spacing: 3, 4; Endings: forward repeat assumed at 1 |
@@ -4360,6 +4544,8 @@ Additional pending-review labels:
 | [McGoldrick's](../src/folk/mcgoldricks.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [McGovern's Favourite](../src/folk/mcgoverns_favourite.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [McHugh's](../src/folk/mchughs.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [McKenna's](../src/folk/mckennas.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [McKeown's](../src/folk/mckeowns.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [McMahon's Fancy](../src/folk/mcmahons_fancy.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [McNamara's](../src/folk/mcnamaras.ly.tera) | Batch 26 (400) | M, S, B, E | - |
 | [Me And Bobby McGee](../src/rockbook/janis_joplin/me_and_bobby_mcgee.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
@@ -4398,6 +4584,7 @@ Additional pending-review labels:
 | [Memphis Blues](../src/openbook/m/memphis_blues.ly.tera) | Initial 328 | M, S, B | - |
 | [Menjetek Be Kapuin](../src/gospel/menjetek_be_kapuin.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Mennybol Az Angyal](../src/christmas/mennybol_az_angyal.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Merch Megan](../src/folk/merch_megan.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Merrily Kiss The Quaker](../src/folk/merrily_kiss_the_quaker.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [Merry Blacksmith](../src/folk/merry_blacksmith.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Merry Christmas Darling](../src/christmas/merry_christmas_darling.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 16, 42; Notice; Index; Route: segno at 25, "To Coda" at 38, "D.S. al Coda" at 40, coda at 41 |
@@ -4422,15 +4609,19 @@ Additional pending-review labels:
 | [Mi Mi Mi Mi Mi Mi Mi](../src/folk/mi_mi_mi_mi_mi_mi_mi.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Route: "Fine" at 5, "D.C. al Fine" at 13 |
 | [Mi Piso](../src/openbook/m/mi_piso.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index |
 | [Michael](../src/pop/michael.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
+| [Michael Burke's](../src/folk/michael_burkes.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Michael Gorman's](../src/folk/michael_gormans.ly.tera) | Batch 24 (400) | M, S, B, E | - |
+| [Michael O'Brien's](../src/folk/michael_obriens.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Michael Queally's](../src/folk/michael_queallys.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Michael Russell's](../src/folk/michael_russells.ly.tera) | Batch 23 (400) | M, S, B, E | Endings: forward repeat assumed at 6 |
 | [Michael Turner's](../src/folk/michael_turners.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [Michael's Theme](../src/pop/michaels_theme.ly.tera) | Batch 20 (400) | M, S, B, E | Spacing: 4, 8, 12, 20, 24, 28, 32, 36; Notice; Index |
 | [Michelle](../src/openbook/m/michelle.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 38; Notice; Page; Route: segno at 13, to coda at 22, coda at 28 |
 | [Micimackó](../src/folk/micimacko.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
+| [Mick Carr's](../src/folk/mick_carrs.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Mick Duggan's](../src/folk/mick_duggans.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Mick Finn's](../src/folk/mick_finns.ly.tera) | Batch 23 (400) | M, S, B, E | - |
+| [Mick Hoy's Recipe For Boiled Cabbage](../src/folk/mick_hoys_recipe_for_boiled_cabbage.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Mickey](../src/openbook/m/mickey.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Mickey Callaghan's Fancy](../src/folk/mickey_callaghans_fancy.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [Mickey Doherty's](../src/folk/mickey_dohertys.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
@@ -4454,15 +4645,19 @@ Additional pending-review labels:
 | [Mint Szarvas Hűs](../src/gospel/mint_szarvas_hus.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; No chords |
 | [Minuano (Six Eight)](../src/openbook/m/minuano_six_eight.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page; Route: "To Coda" at 25, coda at 27 |
 | [Minute 5](../src/folk/minute_5.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [Miser's Purse](../src/folk/misers_purse.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Misirlou](../src/openbook/m/misirlou.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Miss Admiral Gordon's](../src/folk/miss_admiral_gordons.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Miss Annabelle Lee](../src/openbook/m/miss_annabelle_lee.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: malformed repeat/ending markup flattened |
+| [Miss Crawford](../src/folk/miss_crawford.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Miss Drummond Of Perth's Favourite Scotch Measure](../src/folk/miss_drummond_of_perths_favourite_scotch_measure.ly.tera) | Batch 27 (400) | M, S, B, E | Endings: forward repeat assumed at 9, forward repeat assumed at 17, forward repeat assumed at 25; No chords |
 | [Miss E MacLeod](../src/folk/miss_e_macleod.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [Miss Elspeth Campbell](../src/folk/miss_elspeth_campbell.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 11; No chords |
 | [Miss Forbes' Farewell to Banff](../src/folk/miss_forbes_farewell_to_banff.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Miss Galvin's](../src/folk/miss_galvins.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [Miss Gayton's](../src/folk/miss_gaytons.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Miss Girdle](../src/folk/miss_girdle.ly.tera) | Batch 25 (400) | M, S, B, E | - |
+| [Miss Gordon Of Fochabers](../src/folk/miss_gordon_of_fochabers.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Miss Gordon Of Park](../src/folk/miss_gordon_of_park.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Miss Hutton's](../src/folk/miss_huttons.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Miss Johnson](../src/folk/miss_johnson.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
@@ -4498,6 +4693,7 @@ Additional pending-review labels:
 | [Mo Ghile Mear](../src/folk/mo_ghile_mear.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [Mo' Better Blues](../src/openbook/m/mo_better_blues.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 6, 14; Notice; Index |
 | [Mockingbird Hill](../src/country/mockingbird_hill.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
+| [Moll In The Wad](../src/folk/moll_in_the_wad.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Moll Roe](../src/folk/moll_roe.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [Molly Bán](../src/folk/molly_ban.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [Molly From Longford](../src/folk/molly_from_longford.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
@@ -4509,6 +4705,7 @@ Additional pending-review labels:
 | [Moments To Remember](../src/openbook/m/moments_to_remember.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Mon Amant De Saint-Jean](../src/folk/mon_amant_de_saint_jean.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [Mona Lisa](../src/openbook/m/mona_lisa.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 5; Notice; Page |
+| [Mona's Delight](../src/folk/monas_delight.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 9 |
 | [Monday](../src/pop/monday.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
 | [Monday, Tuesday, Wednesday](../src/openbook/m/monday_tuesday_wednesday.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
 | [Money In Both Pockets](../src/folk/money_in_both_pockets.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
@@ -4535,6 +4732,7 @@ Additional pending-review labels:
 | [Moonlight Shadow](../src/pop/moonlight_shadow.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Moonlight Swim](../src/pop/moonlight_swim.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index; Endings: 38 |
 | [Moonraker](../src/openbook/m/moonraker.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
+| [Mopsi Dôn](../src/folk/mopsi_don.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Moran's Return](../src/folk/morans_return.ly.tera) | Batch 25 (400) | M, S, B, E | Endings: forward repeat assumed at 11; No chords |
 | [More Of You](../src/gospel/more_of_you.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [More Than A Woman](../src/pop/more_than_a_woman.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -4578,11 +4776,15 @@ Additional pending-review labels:
 | [Mrs Casey](../src/folk/mrs_casey.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Mrs Crehan's](../src/folk/mrs_crehans.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Mrs Crotty's](../src/folk/mrs_crottys.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [Mrs McRory](../src/folk/mrs_mcrory.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 10; No chords |
 | [Mrs Ryan's](../src/folk/mrs_ryans.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Mrs Willis](../src/folk/mrs_willis.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [Mrs. Crotty's Christening](../src/folk/mrs_crottys_christening.ly.tera) | Batch 25 (400) | M, S, B, E | - |
 | [Mrs. Crowley's](../src/folk/mrs_crowleys.ly.tera) | Batch 25 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
+| [Mrs. Ferguson Of Raith](../src/folk/mrs_ferguson_of_raith.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [Mrs. Hamilton Of Pencaitland](../src/folk/mrs_hamilton_of_pencaitland.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Mrs. Kinney's](../src/folk/mrs_kinneys.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [Mrs. Robertson Grishornish](../src/folk/mrs_robertson_grishornish.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Mucking of Geordie's Byre](../src/folk/mucking_of_geordies_byre.ly.tera) | Batch 22 (400) | M, S, B, E | Spacing: 9, 13, 18; Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [Mueva Los Huesos](../src/openbook/m/mueva_los_huesos.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; No chords |
 | [Muile Nam Mòr-Bheann](../src/folk/muile_nam_mor_bheann.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
@@ -4594,15 +4796,18 @@ Additional pending-review labels:
 | [Mujer Celosa](../src/openbook/m/mujer_celosa.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Route: segno at 70, coda at 81, "D.S. al Coda" at 111, coda at 112; Endings: malformed repeat/ending markup flattened |
 | [Muliñeira De Santalla D'Ozcos](../src/folk/mulineira_de_santalla_dozcos.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Mull of Kintyre](../src/rockbook/paul_mccartney/mull_of_kintyre.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "To Coda" at 12, "D.C. al Coda" at 29, coda at 30 |
+| [Mull Of The Woods](../src/folk/mull_of_the_woods.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Mulqueeney's](../src/folk/mulqueeneys.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [Mulvihill's](../src/folk/mulvihills.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Munlochy Bridge](../src/folk/munlochy_bridge.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Munster Bacon](../src/folk/munster_bacon.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Munster Buttermilk](../src/folk/munster_buttermilk.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
+| [Murdo Took The Stoup](../src/folk/murdo_took_the_stoup.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Murphy's](../src/folk/murphys.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [Murphy's Hound](../src/folk/murphys_hound.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Music](../src/pop/music.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Music Box Dancer](../src/pop/music_box_dancer.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
+| [Music For A Lost Euphonium](../src/folk/music_for_a_lost_euphonium.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Music In The Glen](../src/folk/music_in_the_glen.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [Music Makers](../src/openbook/m/music_makers.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Music To Watch Girls By](../src/pop/music_to_watch_girls_by.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
@@ -4612,6 +4817,7 @@ Additional pending-review labels:
 | [Mussels In The Corner](../src/folk/mussels_in_the_corner.ly.tera) | Batch 26 (400) | M, S, B, E | - |
 | [Mustármag](../src/gospel/mustarmag.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Mutt](../src/rockbook/blink_182/mutt.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; No chords |
+| [Muñeira D'Antón](../src/folk/muneira_danton.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Muñeira De Casu](../src/folk/muneira_de_casu.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [My Baby Just Cares For Me](../src/openbook/m/my_baby_just_cares_for_me.ly.tera) | Initial 328 | M, S, B | Spacing: 7, 23, 28, 31 |
 | [My Blue Heaven](../src/openbook/m/my_blue_heaven.ly.tera) | Initial 328 | M, S, B | - |
@@ -4680,6 +4886,7 @@ Additional pending-review labels:
 | [My Old Man](../src/folk/my_old_man.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [My One And Only Highland Fling](../src/openbook/m/my_one_and_only_highland_fling.ly.tera) | Batch 19 (400) | M, S, B, E | Spacing: 50; Notice; Index; Endings: backward repeat assumed at 49 |
 | [My Own True Love](../src/openbook/m/my_own_true_love.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 2, 4, 6, 8, 10, 12, 14, 16, 26, 28, 30, 32, 33; Notice; Page |
+| [My Pretty Fair Maid](../src/folk/my_pretty_fair_maid.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [My Ramblin' Boy](../src/folk/my_ramblin_boy.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [My Reverie](../src/openbook/m/my_reverie.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 36; Notice; Index; Endings: 35 |
 | [My Rifle, My Pony, And Me](../src/openbook/m/my_rifle_my_pony_and_me.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
@@ -4692,12 +4899,14 @@ Additional pending-review labels:
 | [My Special Angel](../src/pop/my_special_angel.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "Fine" at 17, "D.C.alfine" at 32 |
 | [My Sweet Lady](../src/country/my_sweet_lady.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: "ToCoda" at 21, "D.C.alCoda" at 31, "Coda" at 35; Endings: forward repeat assumed at 1 |
 | [My Sweetheart Jane](../src/folk/my_sweetheart_jane.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [My Tocher's The Jewel](../src/folk/my_tochers_the_jewel.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [My Town, My Guy And Me](../src/pop/my_town_my_guy_and_me.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
 | [My Tribute](../src/gospel/my_tribute.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 19, 35, 44, 59 |
 | [My Truly, Truly Fair](../src/pop/my_truly_truly_fair.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: malformed repeat/ending markup flattened |
 | [My Way](../src/openbook/m/my_way.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [My Wife's A Drunkard](../src/folk/my_wifes_a_drunkard.ly.tera) | Batch 26 (400) | M, S, B, E | Endings: forward repeat assumed at 5; No chords |
 | [My Wife's a Wanton Wee Thing](../src/folk/my_wifes_a_wanton_wee_thing.ly.tera) | Batch 21 (400) | M, S, B, E | - |
+| [My Wife's My Own](../src/folk/my_wifes_my_own.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 5; No chords |
 | [My Wild Irish Rose](../src/openbook/m/my_wild_irish_rose.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Mynydd Yr Heliwr](../src/folk/mynydd_yr_heliwr.ly.tera) | Batch 27 (400) | M, S, B, E | Endings: forward repeat assumed at 11; No chords |
 | [Myxamatosis](../src/folk/myxamatosis.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
@@ -4725,6 +4934,7 @@ Additional pending-review labels:
 | [Napule Ve Salute](../src/folk/napule_ve_salute.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [Narcissus](../src/classical/narcissus.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: segno at 2, "Fine" at 17, "D.S. al Fine" at 32 |
 | [Nata De Coco](../src/openbook/n/nata_de_coco.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Endings: 7 |
+| [Nathaniel Gow's Quickstep](../src/folk/nathaniel_gows_quickstep.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [National Front Disco](../src/rockbook/morrissey/national_front_disco.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Ties: 8, 9, 10, 13; Endings: forward repeat assumed at 19 |
 | [Naughton's](../src/folk/naughtons.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Navvie on the Line](../src/folk/navvie_on_the_line.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
@@ -4764,6 +4974,7 @@ Additional pending-review labels:
 | [Never Smile At A Crocodile](../src/openbook/n/never_smile_at_a_crocodile.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Route: segno at 1, "Fine" at 16, "D.S. al Fine" at 24 |
 | [Never Turn Your Back On Mother Earth](../src/rockbook/sparks/never_turn_your_back_on_mother_earth.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index; Ties: 5, 6, 7, 9, 10, 14, 17, 18, 32, 33, 37, 38, 40, 41 |
 | [Never, Never, Never](../src/pop/never_never_never.ly.tera) | Batch 11 (200) | M, S, B, E | Spacing: 4, 23; Notice; Index |
+| [New Five Cents](../src/folk/new_five_cents.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [New Friends](../src/openbook/n/new_friends.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [New High Level](../src/folk/new_high_level.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [New Irish](../src/folk/new_irish.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
@@ -4777,7 +4988,9 @@ Additional pending-review labels:
 | [Newmarket](../src/folk/newmarket.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Nice 'N' Easy](../src/openbook/n/nice_n_easy.ly.tera) | Initial 328 | M, S, B | Spacing: 8, 15, 16, 24, 31, 35, 36, 37; Notice |
 | [Nicholas And Alexandra](../src/pop/nicholas_and_alexandra.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
+| [Nicholas McAuliffe's](../src/folk/nicholas_mcauliffes.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Nick Nack Paddy Whack](../src/folk/nick_nack_paddy_whack.ly.tera) | Batch 22 (400) | M, S, B, E | Spacing: 6, 7; Endings: forward repeat assumed at 1 |
+| [Nicky's Archive](../src/folk/nickys_archive.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Niel Gow's Lament For His Second Wife](../src/folk/niel_gows_lament_for_his_second_wife.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [Nighean Donn A Chuiailein Riomhaich](../src/folk/nighean_donn_a_chuiailein_riomhaich.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Night Life](../src/country/night_life.ly.tera) | Batch 14 (200) | M, S, B, E | Spacing: 44; Notice; Index |
@@ -4829,11 +5042,13 @@ Additional pending-review labels:
 | [Non, Je Ne Regrette Rien](../src/pop/non_je_ne_regrette_rien.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Route: coda at 15, "D.C. al Coda" at 24, coda at 25 |
 | [Nonesuch](../src/folk/nonesuch.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Norman](../src/pop/norman.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
+| [North Highland Dance](../src/folk/north_highland_dance.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [North Skelton 1, v 1](../src/folk/north_skelton_1_v_1.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [North Skelton 2, v 1](../src/folk/north_skelton_2_v_1.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [North Skelton 3, v 1](../src/folk/north_skelton_3_v_1.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [North To Alaska](../src/country/north_to_alaska.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Northern Frisk](../src/folk/northern_frisk.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [Northside](../src/folk/northside.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Norwegian Wood](../src/openbook/n/norwegian_wood.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Nostalgia in Times Square](../src/openbook/n/nostalgia_in_times_square.ly.tera) | Initial 328 | M, S, B | Notice; Endings: 13 |
 | [Nothing Else Matters](../src/rockbook/metallica/nothing_else_matters.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Route: "Al Coda" at 40, "D.S. al Coda" at 50 |
@@ -4877,6 +5092,7 @@ Additional pending-review labels:
 | [O'Connor's](../src/folk/oconnors.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [O'Donnell Abu](../src/folk/odonnell_abu.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [O'Donnell's](../src/folk/odonnells.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [O'Kane's](../src/folk/okanes.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [O'Keeffe's](../src/folk/okeeffes.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [O'Mahony's](../src/folk/omahonys.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [O'Neill's](../src/folk/oneills.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
@@ -4889,6 +5105,7 @@ Additional pending-review labels:
 | [Och Is Duine Truagh Mi](../src/folk/och_is_duine_truagh_mi.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Ochi Chornye](../src/folk/ochi_chornye.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Ode To Joy](../src/classical/ode_to_joy.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; No chords |
+| [Ode To Whiskey](../src/folk/ode_to_whiskey.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Off She Goes](../src/folk/off_she_goes.ly.tera) | Batch 22 (400) | M, S, B, E | Spacing: 8, 17; Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [Oh As I Was Kissed Yestreen](../src/folk/oh_as_i_was_kissed_yestreen.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Oh Dear, What Can The Matter Be](../src/folk/oh_dear_what_can_the_matter_be.ly.tera) | Batch 21 (400) | M, S, B, E | - |
@@ -4928,6 +5145,7 @@ Additional pending-review labels:
 | [Old Joe's](../src/folk/old_joes.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [Old Joe's Wife](../src/folk/old_joes_wife.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Old John's](../src/folk/old_johns.ly.tera) | Batch 23 (400) | M, S, B, E | - |
+| [Old King's](../src/folk/old_kings.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Old MacDonald Had A Farm](../src/folk/old_macdonald_had_a_farm.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
 | [Old Man And The Old Woman](../src/folk/old_man_and_the_old_woman.ly.tera) | Batch 25 (400) | M, S, B, E | - |
 | [Old Man Dillon](../src/folk/old_man_dillon.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
@@ -4946,6 +5164,7 @@ Additional pending-review labels:
 | [Old Woman Of The Milldust](../src/folk/old_woman_of_the_milldust.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Old-Time Religion](../src/gospel/old_time_religion.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Ties: 8 |
 | [Ole Buttermilk Sky](../src/openbook/o/ole_buttermilk_sky.ly.tera) | Batch 8 (34) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1; Ties: 12 |
+| [Oliver Jack](../src/folk/oliver_jack.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 6; No chords |
 | [Olsen-Banden](../src/pop/olsen_banden.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: 15, 28; No chords |
 | [On A Misty Night](../src/openbook/o/on_a_misty_night.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 7, 15, 30, 31; Notice; Page; Route: segno at 1, to coda at 28, D.S. at 32, coda at 33 |
 | [On A Snowy Christmas Night](../src/christmas/on_a_snowy_christmas_night.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -5057,6 +5276,7 @@ Additional pending-review labels:
 | [Ownie Davis'](../src/folk/ownie_davis.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Oye!](../src/openbook/o/oye.ly.tera) | Batch 20 (400) | M, S, B, E | Spacing: 32, 33; Notice; Index; Route: segno at 23, "D.S." at 95, "Fine" at 95; Endings: forward repeat assumed at 1, forward repeat assumed at 13, forward repeat assumed at 35, forward repeat assumed at 45, 75, 90 |
 | [Oyster Girl](../src/folk/oyster_girl.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
+| [Oíche Nollag](../src/folk/oiche_nollag.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [P Stands For Paddy, I Suppose](../src/folk/p_stands_for_paddy_i_suppose.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [P. S. I Love You](../src/openbook/p/p_s_i_love_you.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 28; Notice; Page |
 | [P.O. Box 117](../src/pop/p_o_box_117.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Ties: 36, 40, 44, 48, 72 |
@@ -5105,6 +5325,7 @@ Additional pending-review labels:
 | [Panis Angelicus](../src/classical/panis_angelicus.ly.tera) | Batch 12 (300) | M, S, B, E | Spacing: 20; Notice; Index |
 | [Pannonica](../src/openbook/p/pannonica.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Papa Loves Mambo](../src/openbook/p/papa_loves_mambo.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
+| [Papa's Pet](../src/folk/papas_pet.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Paper Roses](../src/pop/paper_roses.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page; Route: coda at 38 |
 | [Paperback Writer](../src/rockbook/beatles/paperback_writer.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Parade Of The Tin Soldiers](../src/classical/parade_of_the_tin_soldiers.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Route: "D.S.alCoda" at 73, "Coda" at 75 |
@@ -5132,6 +5353,7 @@ Additional pending-review labels:
 | [Patricia](../src/openbook/p/patricia.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [Patrick Conneely's](../src/folk/patrick_conneelys.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Patrick Kelly's](../src/folk/patrick_kellys.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [Patrick Maloney's Favourite](../src/folk/patrick_maloneys_favourite.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Patrick O'Connor's](../src/folk/patrick_oconnors.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Patsy](../src/folk/patsy.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Route: segno at 1, segno at 32, "Fine" at 32 |
 | [Patsy Geary's](../src/folk/patsy_gearys.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
@@ -5151,6 +5373,7 @@ Additional pending-review labels:
 | [Peeler Creek](../src/folk/peeler_creek.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Peerie Hoose Ahint Da Burn](../src/folk/peerie_hoose_ahint_da_burn.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Peg O' My Heart](../src/openbook/p/peg_o_my_heart.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
+| [Peggy Gordon](../src/folk/peggy_gordon.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Peggy Lettermore](../src/folk/peggy_lettermore.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Peggy O'Neil](../src/openbook/p/peggy_oneil.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Peggy On The Settle](../src/folk/peggy_on_the_settle.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
@@ -5197,6 +5420,7 @@ Additional pending-review labels:
 | [Pine Tree, Pine Over Me](../src/country/pine_tree_pine_over_me.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [Pingvin](../src/folk/pingvin.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Pint Of Reference](../src/folk/pint_of_reference.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [Pirate's Dream](../src/folk/pirates_dream.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Piros Alma, Ha Leesik A Sarba](../src/folk/piros_alma_ha_leesik_a_sarba.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Pirrie Wirrie](../src/folk/pirrie_wirrie.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Pistol Packin' Mama](../src/country/pistol_packin_mama.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Route: segno at 6, "D.S." at 22; Endings: forward repeat assumed at 1, backward repeat assumed at 22 |
@@ -5212,6 +5436,7 @@ Additional pending-review labels:
 | [Planxty Hugh O'Donnell](../src/folk/planxty_hugh_odonnell.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Planxty Irwin](../src/folk/planxty_irwin.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [Planxty Johnston](../src/folk/planxty_johnston.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [Planxty Robert Jordan](../src/folk/planxty_robert_jordan.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Planxty Sweeney](../src/folk/planxty_sweeney.ly.tera) | Batch 27 (400) | M, S, B, E | - |
 | [Play A Simple Melody](../src/openbook/p/play_a_simple_melody.ly.tera) | Initial 328 | M, S, B | - |
 | [Play Me](../src/pop/play_me.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 17, "To Coda" at 36, "D.S. al Coda" at 56, coda at 57 |
@@ -5253,6 +5478,7 @@ Additional pending-review labels:
 | [Pomp and Circumstance March No. 1](../src/classical/pomp_and_circumstance_march_no_1.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index |
 | [Poor Little Angeline](../src/openbook/p/poor_little_angeline.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [Poor Little Fool](../src/rockbook/ricky_nelson/poor_little_fool.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
+| [Poor Liza Jane](../src/folk/poor_liza_jane.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Pop Goes the Weasel](../src/folk/pop_goes_the_weasel.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Pop Waltz](../src/pop/pop_waltz.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 11 |
 | [Poppa Piccolino](../src/pop/poppa_piccolino.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
@@ -5261,6 +5487,8 @@ Additional pending-review labels:
 | [Portland Fancy](../src/folk/portland_fancy.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Portree Bay](../src/folk/portree_bay.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Portsmouth](../src/folk/portsmouth.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [Pota Mór Fataí](../src/folk/pota_mor_fatai.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [Pound Hill](../src/folk/pound_hill.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 10; No chords |
 | [Pourquoi Pas](../src/pop/pourquoi_pas.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; No chords |
 | [Powder Your Face With Sunshine](../src/openbook/p/powder_your_face_with_sunshine.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Endings: 47 |
 | [Praise The Lord And Pass The Ammunition](../src/openbook/p/praise_the_lord_and_pass_the_ammunition.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
@@ -5271,6 +5499,7 @@ Additional pending-review labels:
 | [Precious Memories](../src/gospel/precious_memories.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [President Garfield's](../src/folk/president_garfields.ly.tera) | Batch 23 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [Press On](../src/gospel/press_on.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Ties: 5, 6, 7, 9, 11, 35, 36, 60, 61, 62 |
+| [Preston's](../src/folk/prestons.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Pretend](../src/openbook/p/pretend.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Pretend You Don't See Her](../src/openbook/p/pretend_you_dont_see_her.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index; Ties: 7, 39 |
 | [Pretty Baby](../src/openbook/p/pretty_baby.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
@@ -5296,6 +5525,7 @@ Additional pending-review labels:
 | [Providence](../src/folk/providence.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Puanani](../src/folk/puanani.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [Puff, The Magic Dragon](../src/folk/puff_the_magic_dragon.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
+| [Pull Down The Blinds](../src/folk/pull_down_the_blinds.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Pull The Knife And Stick It Again](../src/folk/pull_the_knife_and_stick_it_again.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [Puppet On A String](../src/pop/puppet_on_a_string.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Puppy Love](../src/pop/puppy_love.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -5311,6 +5541,7 @@ Additional pending-review labels:
 | [Puttin' on the Ritz](../src/openbook/p/puttin_on_the_ritz.ly.tera) | Initial 328 | M, S, B | Spacing: 16, 23, 31, 48, 49 |
 | [Páidín Ó Raifeartaigh](../src/folk/paidin_o_raifeartaigh.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Pál, Kata, Péter, jó reggelt](../src/folk/pal_kata_peter_jo_reggelt.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; No chords |
+| [Quadrille Montcalm](../src/folk/quadrille_montcalm.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Quando me'n vo' (Musetta's Waltz)](../src/classical/quando_men_vo_musettas_waltz.ly.tera) | Batch 20 (400) | M, S, B, E | Spacing: 7, 23, 27, 39, 46; Notice; Index |
 | [Quando, Quando, Quando (Tell Me When)](../src/openbook/q/quando_quando_quando_tell_me_when.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Quartermaster's Store](../src/openbook/q/quartermasters_store.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
@@ -5327,6 +5558,7 @@ Additional pending-review labels:
 | [Quizas, Quizas, Quizas](../src/openbook/q/quizas_quizas_quizas.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 1, 3, 6, 8, 9, 10, 11, 12, 14, 16, 17, 18, 19, 20, 21, 24, 25, 28, 30, 32, 33, 34, 35, 37; Notice; Index |
 | [Rabbit Stew](../src/folk/rabbit_stew.ly.tera) | Batch 27 (400) | M, S, B, E | - |
 | [Racoon Reel](../src/folk/racoon_reel.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 1 |
+| [Radstock](../src/folk/radstock.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Raggety Anne](../src/folk/raggety_anne.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Rags To Riches](../src/openbook/r/rags_to_riches.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 4, 8, 12, 16, 28; Notice; Index |
 | [Ragtime Annie](../src/folk/ragtime_annie.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
@@ -5372,9 +5604,11 @@ Additional pending-review labels:
 | [Reel Béatrice](../src/folk/reel_beatrice.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [Reel D'Issoudun](../src/folk/reel_dissoudun.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Reel De Chicoutimi](../src/folk/reel_de_chicoutimi.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [Reel De L'aveugle](../src/folk/reel_de_laveugle.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [Reel de Mattawa](../src/folk/reel_de_mattawa.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Reel De Montreal](../src/folk/reel_de_montreal.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Reel Des Voyageurs](../src/folk/reel_des_voyageurs.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [Reel Du Brae](../src/folk/reel_du_brae.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Reel Du Pendu](../src/folk/reel_du_pendu.ly.tera) | Batch 25 (400) | M, S, B, E | - |
 | [Reel Eboulement](../src/folk/reel_eboulement.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Reel Eugène](../src/folk/reel_eugene.ly.tera) | Batch 25 (400) | M, S, B, E | - |
@@ -5465,6 +5699,7 @@ Additional pending-review labels:
 | [Rory O'More](../src/folk/rory_omore.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 1 |
 | [Rosalie](../src/openbook/r/rosalie.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 34, 36, 38; Notice; Page; Endings: 31 |
 | [Rosc Catha Na Mumhan](../src/folk/rosc_catha_na_mumhan.ly.tera) | Batch 25 (400) | M, S, B, E | - |
+| [Roscoe](../src/folk/roscoe.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Rose Of England](../src/openbook/r/rose_of_england.ly.tera) | Batch 16 (200) | M, S, B, E | Spacing: 16, 28; Notice; Index |
 | [Rose of Washington Square](../src/openbook/r/rose_of_washington_square.ly.tera) | Initial 328 | M, S, B | - |
 | [Rose Tree](../src/folk/rose_tree.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
@@ -5478,6 +5713,7 @@ Additional pending-review labels:
 | [Ross's Reel](../src/folk/rosss_reel.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Rothbury Hills](../src/folk/rothbury_hills.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Rothiemurchus Rant](../src/folk/rothiemurchus_rant.ly.tera) | Batch 26 (400) | M, S, B, E | - |
+| [Roumen Sirakov's Daichevo](../src/folk/roumen_sirakovs_daichevo.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Round And Round](../src/pop/round_and_round.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Round Her Neck She Wears A Yeller Ribbon](../src/openbook/r/round_her_neck_she_wears_a_yeller_ribbon.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Round The Horn](../src/folk/round_the_horn.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
@@ -5527,20 +5763,25 @@ Additional pending-review labels:
 | [Sailor](../src/pop/sailor.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
 | [Sailor's Wife](../src/folk/sailors_wife.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [Saint Anne's](../src/folk/saint_annes.ly.tera) | Batch 22 (400) | M, S, B, E | - |
+| [Saint Catherine](../src/folk/saint_catherine.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Saint Joseph's](../src/folk/saint_josephs.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [Saint Lawrence](../src/folk/saint_lawrence.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Saint Patrick's Day in the Morning](../src/folk/saint_patricks_day_in_the_morning.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index |
 | [Saint Vincent Branle Des Vignerons](../src/folk/saint_vincent_branle_des_vignerons.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Endings: 8, 18; No chords |
 | [Saints Will Rise](../src/gospel/saints_will_rise.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [Sal's Got Mud Between Her Toes](../src/folk/sals_got_mud_between_her_toes.ly.tera) | Batch 27 (400) | M, S, B, E | - |
 | [Sally](../src/openbook/s/sally.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
+| [Sally Ann's](../src/folk/sally_anns.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Sally Gardens](../src/folk/sally_gardens.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 11 |
 | [Sally Hunter](../src/folk/sally_hunter.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Sally In The Garden](../src/folk/sally_in_the_garden.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Sally Picker](../src/folk/sally_picker.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [Sally Sloane's](../src/folk/sally_sloanes.ly.tera) | Batch 27 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
+| [Sally Sloane's Barn Dance](../src/folk/sally_sloanes_barn_dance.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Sallylun Jig](../src/folk/sallylun_jig.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 1 |
 | [Salmon Tails](../src/folk/salmon_tails.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 1 |
 | [Salto Mortale](../src/pop/salto_mortale.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
+| [Saltón D'Uviéu](../src/folk/salton_duvieu.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Salut D'Amour](../src/classical/salut_damour.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Samba De Janeiro (Celebration Suite)](../src/openbook/s/samba_de_janeiro_celebration_suite.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [Samba for Carmen](../src/openbook/s/samba_for_carmen.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Route: coda at 46, coda at 49; Endings: malformed repeat/ending markup flattened |
@@ -5556,6 +5797,7 @@ Additional pending-review labels:
 | [Sand In My Shoes](../src/openbook/s/sand_in_my_shoes.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 1, 2, 4, 11, 26, 37, 38; Notice; Index |
 | [Sandu](../src/openbook/s/sandu.ly.tera) | Initial 328 | M, S, B | Notice; Route: to coda at 10, coda at 28 |
 | [Sandy Cameron](../src/folk/sandy_cameron.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [Sandy Grant](../src/folk/sandy_grant.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Sandy River Belle](../src/folk/sandy_river_belle.ly.tera) | Batch 26 (400) | M, S, B, E | - |
 | [Santa Baby](../src/christmas/santa_baby.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 11, 19, 35, 37, 38; Notice; Index |
 | [Santa Claus Is Coming To Town](../src/openbook/s/santa_claus_is_coming_to_town.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
@@ -5602,7 +5844,9 @@ Additional pending-review labels:
 | [Sea Of Love](../src/pop/sea_of_love.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Route: "To Coda" at 7, "D.C. al Coda" at 15, coda at 16; Endings: forward repeat assumed at 1 |
 | [Sealed With a Kiss](../src/pop/sealed_with_a_kiss.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Seamus Cooley's](../src/folk/seamus_cooleys.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
+| [Seamus Egan's](../src/folk/seamus_egans.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Seamus Ennis'](../src/folk/seamus_ennis.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [Seamus McManus](../src/folk/seamus_mcmanus.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Seamus O'Brien](../src/folk/seamus_obrien.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Sean Coughlan's Kesh](../src/folk/sean_coughlans_kesh.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Sean Hayes'](../src/folk/sean_hayes.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
@@ -5664,6 +5908,7 @@ Additional pending-review labels:
 | [Shady Grove](../src/folk/shady_grove.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Shake Me, I Rattle](../src/pop/shake_me_i_rattle.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
 | [Shall we Dance](../src/openbook/s/shall_we_dance.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
+| [Shanahan's](../src/folk/shanahans.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Shandon Bells](../src/folk/shandon_bells.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [Shane O'Neill's March](../src/folk/shane_oneills_march.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Shane's Fancy](../src/folk/shanes_fancy.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
@@ -5691,6 +5936,7 @@ Additional pending-review labels:
 | [She's Like the Wind](../src/pop/shes_like_the_wind.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Ties: 39 |
 | [She's Not You](../src/rockbook/elvis_presley/shes_not_you.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Sheards of Foula](../src/folk/sheards_of_foula.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
+| [Sheep Island](../src/folk/sheep_island.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Sheepskins And Beeswax](../src/folk/sheepskins_and_beeswax.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [Sheffield Hornpipe](../src/folk/sheffield_hornpipe.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [Sheila](../src/pop/sheila.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
@@ -5711,9 +5957,11 @@ Additional pending-review labels:
 | [Shoe Shine Boy](../src/openbook/s/shoe_shine_boy.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Shoe The Donkey](../src/folk/shoe_the_donkey.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [Shoes With Wings On](../src/openbook/s/shoes_with_wings_on.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
+| [Shoot When The Ducks Are Flying](../src/folk/shoot_when_the_ducks_are_flying.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Should I](../src/openbook/s/should_i.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Shove The Pig's Foot A Little Closer To The Fire](../src/folk/shove_the_pigs_foot_a_little_closer_to_the_fire.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [Show Me The Way To Go Home](../src/openbook/s/show_me_the_way_to_go_home.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Shrewsbury Lasses](../src/folk/shrewsbury_lasses.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Si tu savais](../src/openbook/s/si_tu_savais.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Si-Bhean Locha Lein](../src/folk/si_bhean_locha_lein.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Siboney](../src/openbook/s/siboney.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
@@ -5722,6 +5970,7 @@ Additional pending-review labels:
 | [Silent Night](../src/christmas/silent_night.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Silhouettes](../src/pop/silhouettes.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Silly Love Songs](../src/rockbook/paul_mccartney/silly_love_songs.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
+| [Silver And Gold Two-Step](../src/folk/silver_and_gold_two_step.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Silver Bells](../src/openbook/s/silver_bells.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page; Ties: 36 |
 | [Silver Dollar](../src/openbook/s/silver_dollar.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Silver Threads Among The Gold](../src/folk/silver_threads_among_the_gold.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
@@ -5735,6 +5984,7 @@ Additional pending-review labels:
 | [Since I Met You Baby](../src/pop/since_i_met_you_baby.ly.tera) | Batch 5 (100) | M, S, B, E | Notice; Page |
 | [Sincerely](../src/pop/sincerely.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 8, 16, 32, 34, 35; Notice; Index; Endings: 32 |
 | [Sine Bhan](../src/folk/sine_bhan.ly.tera) | Batch 27 (400) | M, S, B, E | - |
+| [Siney Crotty's](../src/folk/siney_crottys.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Sing](../src/openbook/s/sing.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Sing As We Go](../src/folk/sing_as_we_go.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [Sing Me A Song Of The Islands](../src/folk/sing_me_a_song_of_the_islands.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
@@ -5754,6 +6004,7 @@ Additional pending-review labels:
 | [Siobhán Ní Dhuibhir](../src/folk/siobhan_ni_dhuibhir.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Sioux City Sue](../src/country/sioux_city_sue.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Route: "Fine" at 37 |
 | [Sir Duke](../src/pop/sir_duke.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: "To Coda" at 12, "D.C. al Coda" at 28, coda at 33 |
+| [Sir George MacKenzie](../src/folk/sir_george_mackenzie.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Sir Phillip McHugh](../src/folk/sir_phillip_mchugh.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Sir Roger de Coverley](../src/folk/sir_roger_de_coverley.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 6 |
 | [Sir Sidney Smith](../src/folk/sir_sidney_smith.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
@@ -5763,9 +6014,11 @@ Additional pending-review labels:
 | [Sixteen Candles](../src/pop/sixteen_candles.ly.tera) | Batch 19 (400) | M, S, B, E | Spacing: 5, 6, 12, 13, 19, 29, 43, 45, 46; Notice; Index; Ties: 52 |
 | [Sixteen Going On Seventeen](../src/openbook/s/sixteen_going_on_seventeen.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 4, 18; Notice; Page |
 | [Sixteen Tons](../src/country/sixteen_tons.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: malformed repeat/ending markup flattened |
+| [Siúil A Ghrá](../src/folk/siuil_a_ghra.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Skelton's](../src/folk/skeltons.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Skibbereen](../src/folk/skibbereen.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [Skid Row (Downtown)](../src/pop/skid_row_downtown.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Ties: 77; Endings: malformed repeat/ending markup flattened |
+| [Skin The Peelers](../src/folk/skin_the_peelers.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Skip To My Lou](../src/folk/skip_to_my_lou.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Endings: 33 |
 | [Skokiaan](../src/openbook/s/skokiaan.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Sky's The Limit!](../src/pop/skys_the_limit.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; No chords |
@@ -5804,6 +6057,7 @@ Additional pending-review labels:
 | [Smooth Operator](../src/pop/smooth_operator.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Route: segno at 33 |
 | [Smooth Talk](../src/openbook/s/smooth_talk.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Ties: 18, 26; No chords |
 | [Snake River](../src/folk/snake_river.ly.tera) | Batch 26 (400) | M, S, B, E | - |
+| [Snow Leopard](../src/folk/snow_leopard.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Snowbird](../src/country/snowbird.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: 18 |
 | [Snowflake](../src/country/snowflake.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index |
 | [Snug In The Blanket](../src/folk/snug_in_the_blanket.ly.tera) | Batch 23 (400) | M, S, B, E | Endings: forward repeat assumed at 9, forward repeat assumed at 17; No chords |
@@ -5906,9 +6160,11 @@ Additional pending-review labels:
 | [Soon](../src/openbook/s/soon.ly.tera) | Initial 328 | M, S, B | - |
 | [Soon It's Gonna Rain](../src/openbook/s/soon_its_gonna_rain.ly.tera) | Batch 2 (200) | M, S, B, E | Spacing: 24; Notice; Page |
 | [Soprik A Papai Utcat](../src/folk/soprik_a_papai_utcat.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Route: "Fine" at 4, "D.C. al Fine" at 14 |
+| [Sorry I Am For What I Have Done](../src/folk/sorry_i_am_for_what_i_have_done.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Sorry Seems to Be the Hardest Word](../src/rockbook/elton_john/sorry_seems_to_be_the_hardest_word.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Route: "Al Coda" at 28, "D.S. al Coda" at 36 |
 | [Soul and Inspiration](../src/pop/soul_and_inspiration.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 36, 38; Notice; Index |
 | [Souvenir De Paris](../src/openbook/s/souvenir_de_paris.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1, 6 |
+| [Space Available](../src/folk/space_available.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Spailpin Fanach](../src/folk/spailpin_fanach.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [Spanish Dance](../src/folk/spanish_dance.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Spanish Eyes](../src/openbook/s/spanish_eyes.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
@@ -5944,6 +6200,7 @@ Additional pending-review labels:
 | [St. Kilda Wedding](../src/folk/st_kilda_wedding.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [St. Lawrence Jig](../src/folk/st_lawrence_jig.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [St. Louis Blues](../src/openbook/s/st_louis_blues.ly.tera) | Initial 328 | M, S, B | Spacing: 52, 53, 56, 57 |
+| [St. Patrick Was A Gentleman](../src/folk/st_patrick_was_a_gentleman.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [St. Patrick's An Dro](../src/folk/st_patricks_an_dro.ly.tera) | Batch 23 (400) | M, S, B, E | Endings: forward repeat assumed at 6 |
 | [Staines Morris](../src/folk/staines_morris.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 5, forward repeat assumed at 7 |
 | [Stairway To The Stars](../src/openbook/s/stairway_to_the_stars.ly.tera) | Initial 328 | M, S, B | Spacing: 7, 8, 16, 20, 24 |
@@ -6050,6 +6307,8 @@ Additional pending-review labels:
 | [Swanee](../src/openbook/s/swanee.ly.tera) | Initial 328 | M, S, B | - |
 | [Swansea](../src/folk/swansea.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Sway](../src/openbook/s/sway.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
+| [Swedish](../src/folk/swedish.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [Swedish Lullaby](../src/folk/swedish_lullaby.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Swedish Masquerade](../src/folk/swedish_masquerade.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Sweeney's](../src/folk/sweeneys.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [Sweeney's Dream](../src/folk/sweeneys_dream.ly.tera) | Batch 23 (400) | M, S, B, E | - |
@@ -6073,12 +6332,15 @@ Additional pending-review labels:
 | [Sweethearts In The Spring](../src/folk/sweethearts_in_the_spring.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [Sweets of May](../src/folk/sweets_of_may.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Swimming In The Gutter](../src/folk/swimming_in_the_gutter.ly.tera) | Batch 21 (400) | M, S, B, E | - |
+| [Swindon](../src/folk/swindon.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Swine Jig](../src/folk/swine_jig.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Swing 39](../src/openbook/s/swing_39.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Swing Low Sweet Chariot](../src/gospel/swing_low_sweet_chariot.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Swingin' Down The Lane](../src/openbook/s/swingin_down_the_lane.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 8, 24; Notice; Index; Endings: 32 |
 | [Swingin' On Nothin'](../src/openbook/s/swingin_on_nothin.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 3, 4, 5, 6, 17, 18, 19, 20, 21, 22, 23, 24; Notice; Index; Endings: forward repeat assumed at 1 |
 | [Swinging On A Star](../src/openbook/s/swinging_on_a_star.ly.tera) | Batch 7 (149) | M, S, B, E | Spacing: 9, 19, 27, 29, 30, 32; Notice; Page |
+| [Sylvain Barou's](../src/folk/sylvain_barous.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [Sylvia's Serenade](../src/folk/sylvias_serenade.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Sympathy](../src/openbook/s/sympathy.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Endings: 39 |
 | [Symphony](../src/openbook/s/symphony.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index; Endings: 7 |
 | [Syncope](../src/openbook/s/syncope.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; No chords |
@@ -6113,11 +6375,13 @@ Additional pending-review labels:
 | [Take Me Out to the Ball Game](../src/openbook/t/take_me_out_to_the_ball_game.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index; Endings: 31, forward repeat assumed at 1 |
 | [Take Me With U](../src/pop/take_me_with_u.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
 | [Take My Breath Away](../src/pop/take_my_breath_away.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page; Route: segno at 6, "To Coda" at 23, "D.S. al Coda" at 51, "Coda" at 52 |
+| [Take No Prisoners](../src/folk/take_no_prisoners.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Take On Me](../src/pop/take_on_me.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [Take These Chains](../src/country/take_these_chains.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: 32 |
 | [Takes Two To Tango](../src/openbook/t/takes_two_to_tango.ly.tera) | Batch 5 (100) | M, S, B, E | Notice; Page; Route: segno at 2, "Fine" at 9, "repeat 4 times, thenD.S. al fine" at 17 |
 | [Takin' Care Of Business](../src/rockbook/bachman_turner_overdrive/takin_care_of_business.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
 | [Taking A Chance On Love](../src/openbook/t/taking_a_chance_on_love.ly.tera) | Initial 328 | M, S, B | Spacing: 8 |
+| [Taladh Chriosda](../src/folk/taladh_chriosda.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Tales From The Vienna Woods](../src/openbook/t/tales_from_the_vienna_woods.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Tam's Hunting Horn](../src/folk/tams_hunting_horn.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Tame Her When Da Snaw Comes](../src/folk/tame_her_when_da_snaw_comes.ly.tera) | Batch 25 (400) | M, S, B, E | Endings: forward repeat assumed at 5, forward repeat assumed at 13; No chords |
@@ -6169,6 +6433,7 @@ Additional pending-review labels:
 | [Teremts Bennem](../src/gospel/teremts_bennem.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Ties: 2, 3; Endings: forward repeat assumed at 1 |
 | [Teresa Halpin's](../src/folk/teresa_halpins.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Terry 'Cuz' Teahan's](../src/folk/terry_cuz_teahans.ly.tera) | Batch 25 (400) | M, S, B, E | - |
+| [Terry Bingham's](../src/folk/terry_binghams.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Terry Teehan's](../src/folk/terry_teehans.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 1 |
 | [Teviot Bridge](../src/folk/teviot_bridge.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Thadelo's](../src/folk/thadelos.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
@@ -6209,6 +6474,7 @@ Additional pending-review labels:
 | [The Abbey](../src/folk/the_abbey.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Absent-minded Woman](../src/folk/the_absent_minded_woman.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Ace And Deuce Of Pipering](../src/folk/the_ace_and_deuce_of_pipering.ly.tera) | Batch 23 (400) | M, S, B, E | - |
+| [The Acharavi](../src/folk/the_acharavi.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Achonry Lasses](../src/folk/the_achonry_lasses.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Acrobat](../src/folk/the_acrobat.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Addams Family Theme](../src/pop/the_addams_family_theme.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
@@ -6222,7 +6488,9 @@ Additional pending-review labels:
 | [The Angry Peeler](../src/folk/the_angry_peeler.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Anniversary Song](../src/openbook/t/the_anniversary_song.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 48; Notice; Page; Route: Fine at 33, D.C. at 50 |
 | [The Anniversary Waltz](../src/openbook/t/the_anniversary_waltz.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
+| [The Antigonish Polka](../src/folk/the_antigonish_polka.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Ardgroom](../src/folk/the_ardgroom.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [The Argosy](../src/folk/the_argosy.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Army, The Navy And The Air Force](../src/openbook/t/the_army_the_navy_and_the_air_force.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
 | [The Arran Boat Song](../src/folk/the_arran_boat_song.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Ash Grove](../src/folk/the_ash_grove.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -6237,6 +6505,7 @@ Additional pending-review labels:
 | [The Balkan Hills](../src/folk/the_balkan_hills.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Ballad Of The Cross](../src/gospel/the_ballad_of_the_cross.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [The Ballad Of The Green Berets](../src/pop/the_ballad_of_the_green_berets.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
+| [The Ballinafad Fancy](../src/folk/the_ballinafad_fancy.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Ballinamore](../src/folk/the_ballinamore.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Ballintore Fancy](../src/folk/the_ballintore_fancy.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [The Ballroom Favourite](../src/folk/the_ballroom_favourite.ly.tera) | Batch 26 (400) | M, S, B, E | Ties: 18; No chords |
@@ -6255,13 +6524,16 @@ Additional pending-review labels:
 | [The Banks Of Lough Gowna](../src/folk/the_banks_of_lough_gowna.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Banks Of Newfoundland](../src/folk/the_banks_of_newfoundland.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Banks Of Spey](../src/folk/the_banks_of_spey.ly.tera) | Batch 25 (400) | M, S, B, E | - |
+| [The Banks Of The Deveron](../src/folk/the_banks_of_the_deveron.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Banks Of The Ilen](../src/folk/the_banks_of_the_ilen.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Banks Of The Quay](../src/folk/the_banks_of_the_quay.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Banks Of The Suir](../src/folk/the_banks_of_the_suir.ly.tera) | Batch 26 (400) | M, S, B, E | - |
+| [The Banshee's Cry](../src/folk/the_banshees_cry.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Bantry Lasses](../src/folk/the_bantry_lasses.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Bare Necessities](../src/openbook/t/the_bare_necessities.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [The Barley Mow](../src/folk/the_barley_mow.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 1 |
 | [The Barnacle](../src/folk/the_barnacle.ly.tera) | Batch 25 (400) | M, S, B, E | - |
+| [The Barnes Mor](../src/folk/the_barnes_mor.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Barony](../src/folk/the_barony.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Barrow Boy Song](../src/openbook/t/the_barrow_boy_song.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
 | [The Battering Ram](../src/folk/the_battering_ram.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
@@ -6271,9 +6543,11 @@ Additional pending-review labels:
 | [The Battle Of Yellow Ford](../src/folk/the_battle_of_yellow_ford.ly.tera) | Batch 26 (400) | M, S, B, E | - |
 | [The Bay Of Biscay](../src/folk/the_bay_of_biscay.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [The Bear Dance](../src/folk/the_bear_dance.ly.tera) | Batch 23 (400) | M, S, B, E | - |
+| [The Beauties Of Ireland](../src/folk/the_beauties_of_ireland.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Beauty Spot](../src/folk/the_beauty_spot.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Bed Breaker](../src/folk/the_bed_breaker.ly.tera) | Batch 27 (400) | M, S, B, E | Endings: forward repeat assumed at 9 |
 | [The Beehive](../src/folk/the_beehive.ly.tera) | Batch 24 (400) | M, S, B, E | - |
+| [The Beggarman](../src/folk/the_beggarman.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Belfast](../src/folk/the_belfast.ly.tera) | Batch 26 (400) | M, S, B, E | Endings: forward repeat assumed at 9 |
 | [The Belharbour](../src/folk/the_belharbour.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Belles Of Liscarroll](../src/folk/the_belles_of_liscarroll.ly.tera) | Batch 25 (400) | M, S, B, E | Endings: forward repeat assumed at 19; No chords |
@@ -6294,6 +6568,7 @@ Additional pending-review labels:
 | [The Birds And The Bees](../src/pop/the_birds_and_the_bees.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [The Birth of the Blues](../src/openbook/t/the_birth_of_the_blues.ly.tera) | Initial 328 | M, S, B | Spacing: 20, 34 |
 | [The Birthday of a King](../src/christmas/the_birthday_of_a_king.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
+| [The Black Bear](../src/folk/the_black_bear.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [The Black Nag](../src/folk/the_black_nag.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [The Black Rogue](../src/folk/the_black_rogue.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Black Velvet Band](../src/folk/the_black_velvet_band.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -6305,6 +6580,7 @@ Additional pending-review labels:
 | [The Blackhaired Lass](../src/folk/the_blackhaired_lass.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [The Blacksmith](../src/folk/the_blacksmith.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Blacksmith's Daughter](../src/folk/the_blacksmiths_daughter.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
+| [The Blacksmith's Schottische](../src/folk/the_blacksmiths_schottische.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [The Blackwater](../src/folk/the_blackwater.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Blarney Pilgrim](../src/folk/the_blarney_pilgrim.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 9, forward repeat assumed at 17; No chords |
 | [The Blood That Stained The Old Rugged Cross](../src/gospel/the_blood_that_stained_the_old_rugged_cross.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
@@ -6321,7 +6597,9 @@ Additional pending-review labels:
 | [The Blue-Eyed Rascal](../src/folk/the_blue_eyed_rascal.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Bluebell Polka](../src/folk/the_bluebell_polka.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index; Route: "D.S. al Fine" at 49 |
 | [The Bluebird's Schottische](../src/folk/the_bluebirds_schottische.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [The Boar's Head](../src/folk/the_boars_head.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Boar's Head Carol](../src/christmas/the_boars_head_carol.ly.tera) | Batch 21 (400) | M, S, B, E | - |
+| [The Bob Of Fettercairn](../src/folk/the_bob_of_fettercairn.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Bobers Of Brechin](../src/folk/the_bobers_of_brechin.ly.tera) | Batch 27 (400) | M, S, B, E | - |
 | [The Bog Carrot](../src/folk/the_bog_carrot.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Bog Man](../src/folk/the_bog_man.ly.tera) | Batch 27 (400) | M, S, B, E | - |
@@ -6358,25 +6636,32 @@ Additional pending-review labels:
 | [The Braes Of Locheil](../src/folk/the_braes_of_locheil.ly.tera) | Batch 27 (400) | M, S, B, E | - |
 | [The Braes Of Mellinish](../src/folk/the_braes_of_mellinish.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Braes Of Tulliemet](../src/folk/the_braes_of_tulliemet.ly.tera) | Batch 24 (400) | M, S, B, E | - |
+| [The Branch Line](../src/folk/the_branch_line.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Branle](../src/folk/the_branle.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Breton Wedding](../src/folk/the_breton_wedding.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Bride's](../src/folk/the_brides.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [The Bride's A Bonny Wee Thing](../src/folk/the_brides_a_bonny_wee_thing.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [The Bridge Of Athlone](../src/folk/the_bridge_of_athlone.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Bridge Of Bamore](../src/folk/the_bridge_of_bamore.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Bright Hollow Fog](../src/folk/the_bright_hollow_fog.ly.tera) | Batch 26 (400) | M, S, B, E | - |
 | [The Britches Full Of Stitches](../src/folk/the_britches_full_of_stitches.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
+| [The Broad Walk](../src/folk/the_broad_walk.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Broken Lantern](../src/folk/the_broken_lantern.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Broken Pledge](../src/folk/the_broken_pledge.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Broken String](../src/folk/the_broken_string.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [The Brosna](../src/folk/the_brosna.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Brown-Sailed Boat](../src/folk/the_brown_sailed_boat.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Bruckless Drowning](../src/folk/the_bruckless_drowning.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [The Bucks Of Dublin](../src/folk/the_bucks_of_dublin.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Bucks Of Oranmore](../src/folk/the_bucks_of_oranmore.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Bulgarian](../src/folk/the_bulgarian.ly.tera) | Batch 27 (400) | M, S, B, E | - |
 | [The Bunch Of Keys](../src/folk/the_bunch_of_keys.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Bunch Of Roses](../src/folk/the_bunch_of_roses.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [The Bungalow](../src/folk/the_bungalow.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Burdett](../src/folk/the_burdett.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [The Burgundy Street Blues](../src/openbook/b/burgundystreet_blues.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; the imported melody is a different tune, see the Doc part |
 | [The Burning Of The Piper's Hut](../src/folk/the_burning_of_the_pipers_hut.ly.tera) | Batch 23 (400) | M, S, B, E | Endings: forward repeat assumed at 9, forward repeat assumed at 17, forward repeat assumed at 25; No chords |
+| [The Burnt Leg](../src/folk/the_burnt_leg.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Burren](../src/folk/the_burren.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Bush In Bloom](../src/folk/the_bush_in_bloom.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Butcher's Fancy](../src/folk/the_butchers_fancy.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
@@ -6407,6 +6692,7 @@ Additional pending-review labels:
 | [The Chaco Waltz](../src/folk/the_chaco_waltz.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 1 |
 | [The Chaffpool Post](../src/folk/the_chaffpool_post.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Chancellor](../src/folk/the_chancellor.ly.tera) | Batch 27 (400) | M, S, B, E | Endings: forward repeat assumed at 10; No chords |
+| [The Charms Of Whisky](../src/folk/the_charms_of_whisky.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Chattering Magpie](../src/folk/the_chattering_magpie.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Cheating Bastard](../src/folk/the_cheating_bastard.ly.tera) | Batch 26 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [The Cheshire](../src/folk/the_cheshire.ly.tera) | Batch 27 (400) | M, S, B, E | - |
@@ -6415,8 +6701,10 @@ Additional pending-review labels:
 | [The Chipmunk Song](../src/christmas/the_chipmunk_song.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 16; Notice; Index; Endings: 31 |
 | [The Christmas Waltz](../src/openbook/t/the_christmas_waltz.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 40; Notice; Page |
 | [The Circle Game](../src/rockbook/joni_mitchell/the_circle_game.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: malformed repeat/ending markup flattened; No chords |
+| [The Clapton](../src/folk/the_clapton.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Clare](../src/folk/the_clare.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Clergy's Lamentation](../src/folk/the_clergys_lamentation.ly.tera) | Batch 25 (400) | M, S, B, E | - |
+| [The Clicking Chickens](../src/folk/the_clicking_chickens.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Cliffs Of Dooneen](../src/folk/the_cliffs_of_dooneen.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Cliffs Of Moher](../src/folk/the_cliffs_of_moher.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Climb](../src/pop/the_climb.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
@@ -6434,6 +6722,7 @@ Additional pending-review labels:
 | [The Concertina](../src/folk/the_concertina.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Connaught Heifers](../src/folk/the_connaught_heifers.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Connaught Man's Rambles](../src/folk/the_connaught_mans_rambles.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
+| [The Connemara](../src/folk/the_connemara.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Connemara Stockings](../src/folk/the_connemara_stockings.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Constitution](../src/folk/the_constitution.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [The Continental](../src/openbook/t/the_continental.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
@@ -6446,6 +6735,7 @@ Additional pending-review labels:
 | [The Creel Of Turf](../src/folk/the_creel_of_turf.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Crib Of Perches](../src/folk/the_crib_of_perches.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Cricket's March Over The Salt Box](../src/folk/the_crickets_march_over_the_salt_box.ly.tera) | Batch 24 (400) | M, S, B, E | - |
+| [The Cross](../src/folk/the_cross.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Crosses Of Annagh](../src/folk/the_crosses_of_annagh.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Crucaharan Cross](../src/folk/the_crucaharan_cross.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Cruel War](../src/folk/the_cruel_war.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -6455,15 +6745,18 @@ Additional pending-review labels:
 | [The Cuil Aodha](../src/folk/the_cuil_aodha.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Cup Of Tea](../src/folk/the_cup_of_tea.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Curlew Hills](../src/folk/the_curlew_hills.ly.tera) | Batch 23 (400) | M, S, B, E | - |
+| [The Curlews](../src/folk/the_curlews.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Curly Headed Ploughboy](../src/folk/the_curly_headed_ploughboy.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [The Curragh Races](../src/folk/the_curragh_races.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Dairy Maid](../src/folk/the_dairy_maid.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Daisy Field](../src/folk/the_daisy_field.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Dance of the Polygon](../src/folk/the_dance_of_the_polygon.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 1 |
+| [The Dark Horse](../src/folk/the_dark_horse.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Dark Island](../src/folk/the_dark_island.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: malformed repeat/ending markup flattened |
 | [The Dawn](../src/folk/the_dawn.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Day Before Christmas](../src/folk/the_day_before_christmas.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Day Brings](../src/rockbook/brad/the_day_brings.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index; Ties: 10 |
+| [The Day The Ass Ran Away](../src/folk/the_day_the_ass_ran_away.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Dear Irish Boy](../src/folk/the_dear_irish_boy.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The December Wedding](../src/folk/the_december_wedding.ly.tera) | Batch 27 (400) | M, S, B, E | Endings: forward repeat assumed at 10; No chords |
 | [The Deer's](../src/folk/the_deers.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
@@ -6487,7 +6780,9 @@ Additional pending-review labels:
 | [The Donkey Serenade](../src/openbook/t/the_donkey_serenade.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [The Doon](../src/folk/the_doon.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Doonagore](../src/folk/the_doonagore.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
+| [The Dorrington Lads](../src/folk/the_dorrington_lads.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Doughnut Song](../src/pop/the_doughnut_song.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
+| [The Drake's Neck](../src/folk/the_drakes_neck.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Dream Of Olwen](../src/classical/the_dream_of_olwen.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [The Dregs Of Birch](../src/folk/the_dregs_of_birch.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Dreidel Song](../src/folk/the_dreidel_song.ly.tera) | Batch 19 (400) | M, S, B, E | Spacing: 6, 11, 15; Notice; Index |
@@ -6495,17 +6790,20 @@ Additional pending-review labels:
 | [The Drummond Lasses](../src/folk/the_drummond_lasses.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Drunken Gauger](../src/folk/the_drunken_gauger.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Drunken Landlady](../src/folk/the_drunken_landlady.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
+| [The Drunken Parson](../src/folk/the_drunken_parson.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Drunken Tinker](../src/folk/the_drunken_tinker.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Dublin](../src/folk/the_dublin.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Dublin Lads](../src/folk/the_dublin_lads.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Dublin Porter](../src/folk/the_dublin_porter.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Duke Of Fife's Welcome To Deeside](../src/folk/the_duke_of_fifes_welcome_to_deeside.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [The Duke Of Gordon's Favourite](../src/folk/the_duke_of_gordons_favourite.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Duke Of Leinster](../src/folk/the_duke_of_leinster.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [The Dunmore Lasses](../src/folk/the_dunmore_lasses.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Dusty Miller](../src/folk/the_dusty_miller.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The E Flat](../src/folk/the_e_flat.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Eagle's Whistle](../src/folk/the_eagles_whistle.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Earl Of Hyndford](../src/folk/the_earl_of_hyndford.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [The Earl Of Jura](../src/folk/the_earl_of_jura.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Earl Of Mansfield's](../src/folk/the_earl_of_mansfields.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [The Earl's Chair](../src/folk/the_earls_chair.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The East Clare](../src/folk/the_east_clare.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
@@ -6543,6 +6841,7 @@ Additional pending-review labels:
 | [The Fields of Athenry](../src/folk/the_fields_of_athenry.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [The Fife Hunt](../src/folk/the_fife_hunt.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Finnish](../src/folk/the_finnish.ly.tera) | Batch 25 (400) | M, S, B, E | - |
+| [The Firefly](../src/folk/the_firefly.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [The First House In Connaught](../src/folk/the_first_house_in_connaught.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The First Month Of Spring](../src/folk/the_first_month_of_spring.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The First Month Of Summer](../src/folk/the_first_month_of_summer.ly.tera) | Batch 24 (400) | M, S, B, E | Endings: forward repeat assumed at 21; No chords |
@@ -6579,12 +6878,15 @@ Additional pending-review labels:
 | [The Four Posts Of The Bed](../src/folk/the_four_posts_of_the_bed.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Four Provinces Fling](../src/folk/the_four_provinces_fling.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Four Shoves](../src/folk/the_four_shoves.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [The Fowler On The Moor](../src/folk/the_fowler_on_the_moor.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Foxhunters](../src/folk/the_foxhunters.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Frantocini](../src/folk/the_frantocini.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 1, forward repeat assumed at 9 |
 | [The French Song](../src/pop/the_french_song.ly.tera) | Batch 17 (400) | M, S, B, E | Spacing: 2; Notice; Index |
 | [The Friendly Visit](../src/folk/the_friendly_visit.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [The Frieze Breeches](../src/folk/the_frieze_breeches.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Frost Is All Over](../src/folk/the_frost_is_all_over.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
+| [The Funky Reel](../src/folk/the_funky_reel.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [The Funny Tailor](../src/folk/the_funny_tailor.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Further, The Deeper](../src/folk/the_further_the_deeper.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Gaelic Club](../src/folk/the_gaelic_club.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [The Gallant Tipperary Boys](../src/folk/the_gallant_tipperary_boys.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
@@ -6613,7 +6915,9 @@ Additional pending-review labels:
 | [The Girl Who Broke My Heart](../src/folk/the_girl_who_broke_my_heart.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Girl With the Blue Dress on](../src/folk/the_girl_with_the_blue_dress_on.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [The Girls Of Banbridge](../src/folk/the_girls_of_banbridge.ly.tera) | Batch 24 (400) | M, S, B, E | - |
+| [The Girls Of Belfast](../src/folk/the_girls_of_belfast.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [The Girls Of Farranfore](../src/folk/the_girls_of_farranfore.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [The Girls Of Knocknagow](../src/folk/the_girls_of_knocknagow.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [The Gladstone](../src/folk/the_gladstone.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Glasgow](../src/folk/the_glasgow.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [The Glasgow Highlanders](../src/folk/the_glasgow_highlanders.ly.tera) | Batch 26 (400) | M, S, B, E | - |
@@ -6626,6 +6930,7 @@ Additional pending-review labels:
 | [The Glens Of Mayo](../src/folk/the_glens_of_mayo.ly.tera) | Batch 27 (400) | M, S, B, E | Endings: forward repeat assumed at 10; No chords |
 | [The Glenside](../src/folk/the_glenside.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Glentaun](../src/folk/the_glentaun.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [The Glorious 13th](../src/folk/the_glorious_13th.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Gloucester](../src/folk/the_gloucester.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Goat's](../src/folk/the_goats.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Gobby O](../src/folk/the_gobby_o.ly.tera) | Batch 22 (400) | M, S, B, E | Spacing: 8, 17; Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
@@ -6657,10 +6962,14 @@ Additional pending-review labels:
 | [The Green Leaves Of Summer](../src/openbook/t/the_green_leaves_of_summer.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [The Green Linnet](../src/folk/the_green_linnet.ly.tera) | Batch 25 (400) | M, S, B, E | - |
 | [The Green Mountain](../src/folk/the_green_mountain.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
+| [The Green Pigeon](../src/folk/the_green_pigeon.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [The Green Shades Of Gask](../src/folk/the_green_shades_of_gask.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [The Green Ship](../src/folk/the_green_ship.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [The Greencastle](../src/folk/the_greencastle.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [The Greenland Man's Tune](../src/folk/the_greenland_mans_tune.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Greenwood Tree](../src/folk/the_greenwood_tree.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [The Grey Old Lady Of Raasay](../src/folk/the_grey_old_lady_of_raasay.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [The Grinders](../src/folk/the_grinders.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Groves](../src/folk/the_groves.ly.tera) | Batch 24 (400) | M, S, B, E | Endings: forward repeat assumed at 9, forward repeat assumed at 17, forward repeat assumed at 25, forward repeat assumed at 33; No chords |
 | [The Grumbling Old Man And Woman](../src/folk/the_grumbling_old_man_and_woman.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Grumpy Old Fart](../src/folk/the_grumpy_old_fart.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
@@ -6669,7 +6978,9 @@ Additional pending-review labels:
 | [The Gypsy Rover](../src/folk/the_gypsy_rover.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [The Hag At The Churn](../src/folk/the_hag_at_the_churn.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Hag With The Money](../src/folk/the_hag_with_the_money.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
+| [The Hag's Dream](../src/folk/the_hags_dream.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Hag's Purse](../src/folk/the_hags_purse.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
+| [The Hairpin Bend](../src/folk/the_hairpin_bend.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Halting](../src/folk/the_halting.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [The Happiest Girl In The Whole U.S.A.](../src/country/the_happiest_girl_in_the_whole_u_s_a.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Endings: 10, 12, 15 |
 | [The Happy](../src/folk/the_happy.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
@@ -6684,6 +6995,8 @@ Additional pending-review labels:
 | [The Haughs Of Cromdale](../src/folk/the_haughs_of_cromdale.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Hawaiian Love Call](../src/folk/the_hawaiian_love_call.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Endings: 32 |
 | [The Hawaiian Wedding Song](../src/openbook/t/the_hawaiian_wedding_song.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
+| [The Hawthorn](../src/folk/the_hawthorn.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 5; No chords |
+| [The Hay-Makers](../src/folk/the_hay_makers.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Hearty Boys Of Ballymote](../src/folk/the_hearty_boys_of_ballymote.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Heather Breeze](../src/folk/the_heather_breeze.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Heather on the Hill](../src/openbook/t/the_heather_on_the_hill.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 2, 4, 10, 12, 24, 26, 28, 32; Notice; Page |
@@ -6693,6 +7006,7 @@ Additional pending-review labels:
 | [The Hermit From Killarney](../src/folk/the_hermit_from_killarney.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The High](../src/folk/the_high.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The High And The Mighty](../src/openbook/t/the_high_and_the_mighty.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: 35 |
+| [The High Hills Of Tara](../src/folk/the_high_hills_of_tara.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The High Part Of The Road](../src/folk/the_high_part_of_the_road.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The High Road To Galway](../src/folk/the_high_road_to_galway.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The High Road To Linton](../src/folk/the_high_road_to_linton.ly.tera) | Batch 22 (400) | M, S, B, E | - |
@@ -6701,6 +7015,7 @@ Additional pending-review labels:
 | [The Highlandman](../src/folk/the_highlandman.ly.tera) | Batch 27 (400) | M, S, B, E | - |
 | [The Highlands Of Banffshire](../src/folk/the_highlands_of_banffshire.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [The Highway To Limerick](../src/folk/the_highway_to_limerick.ly.tera) | Batch 12 (300) | M, S, B, E | Index; Endings: forward repeat assumed at 1 |
+| [The Hill Road](../src/folk/the_hill_road.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Hills Of Connemara](../src/folk/the_hills_of_connemara.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Hills Of Glenorchy](../src/folk/the_hills_of_glenorchy.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Hills Of Ireland](../src/folk/the_hills_of_ireland.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
@@ -6736,6 +7051,7 @@ Additional pending-review labels:
 | [The Humours Of Ballymanus](../src/folk/the_humours_of_ballymanus.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Humours Of Bandon](../src/folk/the_humours_of_bandon.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Humours Of Carrigaholt](../src/folk/the_humours_of_carrigaholt.ly.tera) | Batch 24 (400) | M, S, B, E | - |
+| [The Humours Of Castle Bernard](../src/folk/the_humours_of_castle_bernard.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 11; No chords |
 | [The Humours Of Castlecomer](../src/folk/the_humours_of_castlecomer.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Humours Of Castlefin](../src/folk/the_humours_of_castlefin.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Humours Of Clare](../src/folk/the_humours_of_clare.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
@@ -6747,8 +7063,11 @@ Additional pending-review labels:
 | [The Humours Of Kiltyclogher](../src/folk/the_humours_of_kiltyclogher.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Humours Of Lisheen](../src/folk/the_humours_of_lisheen.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Humours Of Lissadell](../src/folk/the_humours_of_lissadell.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
+| [The Humours Of Quarry Cross](../src/folk/the_humours_of_quarry_cross.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Humours Of Scarriff](../src/folk/the_humours_of_scarriff.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
+| [The Humours Of Schull](../src/folk/the_humours_of_schull.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Humours Of Swanlinbar](../src/folk/the_humours_of_swanlinbar.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [The Humours Of Tralibane](../src/folk/the_humours_of_tralibane.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Humours Of Tuamgraney](../src/folk/the_humours_of_tuamgraney.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [The Humours Of Tulla](../src/folk/the_humours_of_tulla.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Humours Of Tullycrine](../src/folk/the_humours_of_tullycrine.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
@@ -6758,6 +7077,7 @@ Additional pending-review labels:
 | [The Humours Of Whiskey](../src/folk/the_humours_of_whiskey.ly.tera) | Batch 22 (400) | M, S, B, E | - |
 | [The Humours Of Winter](../src/folk/the_humours_of_winter.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [The Hunter's Purse](../src/folk/the_hunters_purse.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
+| [The Huntsman](../src/folk/the_huntsman.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Hurricane](../src/folk/the_hurricane.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [The Hut In The Bog](../src/folk/the_hut_in_the_bog.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Idle Road](../src/folk/the_idle_road.ly.tera) | Batch 25 (400) | M, S, B, E | Endings: forward repeat assumed at 10; No chords |
@@ -6767,12 +7087,18 @@ Additional pending-review labels:
 | [The Independence](../src/folk/the_independence.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Indian Queen](../src/folk/the_indian_queen.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [The Inis Bearachain](../src/folk/the_inis_bearachain.ly.tera) | Batch 27 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
+| [The International Schottische](../src/folk/the_international_schottische.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [The Inverness Fiddler](../src/folk/the_inverness_fiddler.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Inverness Gathering](../src/folk/the_inverness_gathering.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Irish](../src/folk/the_irish.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [The Irish American](../src/folk/the_irish_american.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [The Irish Girl](../src/folk/the_irish_girl.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [The Irish Washerwoman](../src/openbook/t/the_irish_washerwoman.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [The Irish Waterman](../src/folk/the_irish_waterman.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [The Iron Bridge](../src/folk/the_iron_bridge.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Iron Man](../src/folk/the_iron_man.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
+| [The Island Lake](../src/folk/the_island_lake.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [The Ivory Bowl](../src/folk/the_ivory_bowl.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Ivy Leaf](../src/folk/the_ivy_leaf.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [The Jackets Green](../src/folk/the_jackets_green.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Japanese Sandman](../src/openbook/t/the_japanese_sandman.ly.tera) | Initial 328 | M, S, B | - |
@@ -6783,6 +7109,8 @@ Additional pending-review labels:
 | [The Jolly Tinker](../src/folk/the_jolly_tinker.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Joys Of Wedlock](../src/folk/the_joys_of_wedlock.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Jug Of Punch](../src/folk/the_jug_of_punch.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
+| [The Kail Pot](../src/folk/the_kail_pot.ly.tera) | Batch 28 (400) | M, S, B, E | - |
+| [The Keelman Ower The Land](../src/folk/the_keelman_ower_the_land.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Kerry Cow](../src/folk/the_kerry_cow.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Kerry Dance](../src/folk/the_kerry_dance.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [The Kerry Jig](../src/folk/the_kerry_jig.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
@@ -6793,7 +7121,9 @@ Additional pending-review labels:
 | [The Kildare Fancy](../src/folk/the_kildare_fancy.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Kilfenora](../src/folk/the_kilfenora.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Kilfenora Lass](../src/folk/the_kilfenora_lass.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [The Kilfrush](../src/folk/the_kilfrush.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Killarney Boys Of Pleasure](../src/folk/the_killarney_boys_of_pleasure.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
+| [The Killarney Wonder Schottise](../src/folk/the_killarney_wonder_schottise.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 1; No chords |
 | [The Killashandra Lasses](../src/folk/the_killashandra_lasses.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Killavil](../src/folk/the_killavil.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Killavil Fancy](../src/folk/the_killavil_fancy.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
@@ -6818,6 +7148,7 @@ Additional pending-review labels:
 | [The Lads Of Alnwick](../src/folk/the_lads_of_alnwick.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Lads Of Dunse](../src/folk/the_lads_of_dunse.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Lads Of Laois](../src/folk/the_lads_of_laois.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
+| [The Lads Of Mull](../src/folk/the_lads_of_mull.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Lady In Red](../src/pop/the_lady_in_red.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [The Lady Of The House](../src/folk/the_lady_of_the_house.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Lady On The Island](../src/folk/the_lady_on_the_island.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
@@ -6863,14 +7194,18 @@ Additional pending-review labels:
 | [The Leitrim Thrush](../src/folk/the_leitrim_thrush.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Liffey Banks](../src/folk/the_liffey_banks.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Lilies In The Field](../src/folk/the_lilies_in_the_field.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
+| [The Lilly](../src/folk/the_lilly.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Lilting Banshee](../src/folk/the_lilting_banshee.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Lilting Fisherman](../src/folk/the_lilting_fisherman.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Limerick Lasses](../src/folk/the_limerick_lasses.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Limerick Rake](../src/folk/the_limerick_rake.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [The Limerick Redowa](../src/folk/the_limerick_redowa.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [The Limerick Tinker](../src/folk/the_limerick_tinker.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Limestone Rock](../src/folk/the_limestone_rock.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Lion Sleeps Tonight](../src/pop/the_lion_sleeps_tonight.ly.tera) | Batch 13 (100) | M, S, B, E | Notice; Index |
 | [The Lisdoonvarna](../src/folk/the_lisdoonvarna.ly.tera) | Batch 26 (400) | M, S, B, E | Endings: forward repeat assumed at 6; No chords |
 | [The Lisheen](../src/folk/the_lisheen.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [The Listowel](../src/folk/the_listowel.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Little Boy That Santa Claus Forgot](../src/christmas/the_little_boy_that_santa_claus_forgot.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [The Little Diamond](../src/folk/the_little_diamond.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Little Drummer Boy](../src/openbook/t/the_little_drummer_boy.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
@@ -6904,6 +7239,7 @@ Additional pending-review labels:
 | [The Low Country Dance](../src/folk/the_low_country_dance.ly.tera) | Batch 26 (400) | M, S, B, E | - |
 | [The Low Highland](../src/folk/the_low_highland.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Luck Penny](../src/folk/the_luck_penny.ly.tera) | Batch 23 (400) | M, S, B, E | - |
+| [The Lucky Trapper](../src/folk/the_lucky_trapper.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Lullaby Of Broadway](../src/openbook/t/the_lullaby_of_broadway.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 29, 30, 37, 38; Notice; Page |
 | [The Lurgan](../src/folk/the_lurgan.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [The Macroom Lasses](../src/folk/the_macroom_lasses.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
@@ -6944,6 +7280,7 @@ Additional pending-review labels:
 | [The Matelot](../src/folk/the_matelot.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [The Mathematician](../src/folk/the_mathematician.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The May Morning Dew](../src/folk/the_may_morning_dew.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
+| [The Mayo Lasses](../src/folk/the_mayo_lasses.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Meeting Of The Waters](../src/folk/the_meeting_of_the_waters.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; No chords |
 | [The Mermaid Of Mullaghmore](../src/folk/the_mermaid_of_mullaghmore.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Merry Boys Of Greenland](../src/folk/the_merry_boys_of_greenland.ly.tera) | Batch 25 (400) | M, S, B, E | Endings: forward repeat assumed at 5; No chords |
@@ -6957,6 +7294,7 @@ Additional pending-review labels:
 | [The Midnight Special](../src/rockbook/creedence_clearwater_revival/the_midnight_special.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Route: segno at 19, coda at 32, "To Coda" at 32, "D.S. al Coda" at 52, coda at 53, "Coda" at 53; Endings: backward repeat assumed at 51 |
 | [The Midnight Sun Will Never Set](../src/openbook/t/the_midnight_sun_will_never_set.ly.tera) | Initial 328 | M, S, B | Spacing: 2, 4, 19, 21; Notice |
 | [The Mill Stream](../src/folk/the_mill_stream.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [The Miller O' Hirn](../src/folk/the_miller_o_hirn.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Miller Of Droghan](../src/folk/the_miller_of_droghan.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Miller's Maggot](../src/folk/the_millers_maggot.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Milliner's Daughter](../src/folk/the_milliners_daughter.ly.tera) | Batch 23 (400) | M, S, B, E | - |
@@ -6966,8 +7304,10 @@ Additional pending-review labels:
 | [The Minstrel Boy](../src/folk/the_minstrel_boy.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [The Minstrel's Fancy](../src/folk/the_minstrels_fancy.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [The Minutemen](../src/folk/the_minutemen.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [The Missing](../src/folk/the_missing.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Mist Covered Mountain](../src/folk/the_mist_covered_mountain.ly.tera) | Batch 22 (400) | M, S, B, E | Spacing: 15, 31 |
 | [The Mistletoe Kiss](../src/christmas/the_mistletoe_kiss.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
+| [The Mohill](../src/folk/the_mohill.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Monaghan Jig](../src/folk/the_monaghan_jig.ly.tera) | Batch 22 (400) | M, S, B, E | Spacing: 4, 5 |
 | [The Monsignor's Blessing](../src/folk/the_monsignors_blessing.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Moon Of Manakoora](../src/openbook/t/the_moon_of_manakoora.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
@@ -6997,6 +7337,7 @@ Additional pending-review labels:
 | [The Murroe](../src/folk/the_murroe.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Muses](../src/folk/the_muses.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [The Music Goes Round and Round](../src/openbook/t/the_music_goes_round_and_round.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
+| [The Music O' Spey](../src/folk/the_music_o_spey.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Music Played](../src/pop/the_music_played.ly.tera) | Batch 17 (400) | M, S, B, E | Spacing: 19; Notice; Index; Endings: 8 |
 | [The Musical Priest](../src/folk/the_musical_priest.ly.tera) | Batch 22 (400) | M, S, B, E | - |
 | [The Mystery](../src/folk/the_mystery.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
@@ -7006,6 +7347,7 @@ Additional pending-review labels:
 | [The New Copperplate](../src/folk/the_new_copperplate.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The New Day](../src/folk/the_new_day.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The New Found Out](../src/folk/the_new_found_out.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [The New Jigs](../src/folk/the_new_jigs.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The New May Moon](../src/folk/the_new_may_moon.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [The New Mown Meadows](../src/folk/the_new_mown_meadows.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The New Road](../src/folk/the_new_road.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
@@ -7019,6 +7361,7 @@ Additional pending-review labels:
 | [The Night We Had The Goats](../src/folk/the_night_we_had_the_goats.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Nine Points Of Roguery](../src/folk/the_nine_points_of_roguery.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [The Noisy Curlew](../src/folk/the_noisy_curlew.ly.tera) | Batch 23 (400) | M, S, B, E | - |
+| [The North Brig O' Edinburgh](../src/folk/the_north_brig_o_edinburgh.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The North Clare](../src/folk/the_north_clare.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The North Wind](../src/folk/the_north_wind.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Northern Lights Of Old Aberdeen](../src/folk/the_northern_lights_of_old_aberdeen.ly.tera) | Batch 26 (400) | M, S, B, E | - |
@@ -7029,12 +7372,14 @@ Additional pending-review labels:
 | [The Oak Tree](../src/folk/the_oak_tree.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [The Odd Couple](../src/openbook/t/the_odd_couple.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [The Old](../src/folk/the_old.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [The Old Black Guard](../src/folk/the_old_black_guard.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Old Blackthorn](../src/folk/the_old_blackthorn.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Old Bush](../src/folk/the_old_bush.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Old Claddagh Ring](../src/folk/the_old_claddagh_ring.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Old Copperplate](../src/folk/the_old_copperplate.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [The Old Crossroads](../src/folk/the_old_crossroads.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Old Dudeen](../src/folk/the_old_dudeen.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [The Old Dun Cow Caught Fire](../src/folk/the_old_dun_cow_caught_fire.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Old Favourite](../src/folk/the_old_favourite.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Old Grey Goose](../src/folk/the_old_grey_goose.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [The Old Grey Mare](../src/folk/the_old_grey_mare.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -7062,12 +7407,16 @@ Additional pending-review labels:
 | [The One Rose](../src/openbook/t/the_one_rose.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
 | [The Only One](../src/pop/the_only_one.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
 | [The Orange Rogue](../src/folk/the_orange_rogue.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [The Orange Tree](../src/folk/the_orange_tree.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [The Ornery Upright](../src/folk/the_ornery_upright.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Orphan](../src/folk/the_orphan.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
+| [The Other Clog](../src/folk/the_other_clog.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [The Other High](../src/folk/the_other_high.ly.tera) | Batch 24 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [The Otters'](../src/folk/the_otters.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [The Parting](../src/folk/the_parting.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [The Parting Glass](../src/folk/the_parting_glass.ly.tera) | Batch 22 (400) | M, S, B, E | - |
 | [The Peacock's Feathers](../src/folk/the_peacocks_feathers.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
+| [The Pear Tree](../src/folk/the_pear_tree.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Pearl Wedding](../src/folk/the_pearl_wedding.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [The Peeler's Away With My Daughter](../src/folk/the_peelers_away_with_my_daughter.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [The Peeler's Jacket](../src/folk/the_peelers_jacket.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
@@ -7108,6 +7457,7 @@ Additional pending-review labels:
 | [The Prisoner's Song](../src/folk/the_prisoners_song.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [The Prodigal Son](../src/folk/the_prodigal_son.ly.tera) | Batch 26 (400) | M, S, B, E | Endings: forward repeat assumed at 10; No chords |
 | [The Pullet](../src/folk/the_pullet.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [The Quaker](../src/folk/the_quaker.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Quaker's Wife](../src/folk/the_quakers_wife.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [The Quarrelsome Piper](../src/folk/the_quarrelsome_piper.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Queen Of May](../src/folk/the_queen_of_may.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
@@ -7121,17 +7471,21 @@ Additional pending-review labels:
 | [The Railway](../src/folk/the_railway.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [The Rainy Day](../src/folk/the_rainy_day.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Rake](../src/folk/the_rake.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [The Rakes Of Cashel](../src/folk/the_rakes_of_cashel.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Rakes Of Clonmel](../src/folk/the_rakes_of_clonmel.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [The Rambler](../src/folk/the_rambler.ly.tera) | Batch 23 (400) | M, S, B, E | Endings: forward repeat assumed at 10; No chords |
 | [The Rambling Pitchfork](../src/folk/the_rambling_pitchfork.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Rambling Rake](../src/folk/the_rambling_rake.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [The Rambling Sailor](../src/folk/the_rambling_sailor.ly.tera) | Batch 25 (400) | M, S, B, E | - |
+| [The Rambling Thatcher](../src/folk/the_rambling_thatcher.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Ranger's Waltz](../src/country/the_rangers_waltz.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Route: "Fine" at 17, "D.S.alfine" at 34 |
 | [The Rattlin' Bog](../src/folk/the_rattlin_bog.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 4, 8, 9, 12, 13, 14, 15, 16; Notice; Index |
 | [The Ravelled Hank Of Yarn](../src/folk/the_ravelled_hank_of_yarn.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Reconciliation](../src/folk/the_reconciliation.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
+| [The Recruiting Officer](../src/folk/the_recruiting_officer.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Red Baron](../src/openbook/t/the_red_baron.ly.tera) | Batch 20 (400) | M, S, B, E | Spacing: 1, 2, 7, 8, 9, 11, 12, 13, 14, 16; Notice; Index |
 | [The Red Haired Girl Of Tulloch](../src/folk/the_red_haired_girl_of_tulloch.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [The Red Haired Man's Wife](../src/folk/the_red_haired_mans_wife.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Red-Haired Lass](../src/folk/the_red_haired_lass.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Reel Of Bogie](../src/folk/the_reel_of_bogie.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Reel Of Mullinavat](../src/folk/the_reel_of_mullinavat.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
@@ -7142,8 +7496,10 @@ Additional pending-review labels:
 | [The Return To Miltown](../src/folk/the_return_to_miltown.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Riff Song](../src/openbook/t/the_riff_song.ly.tera) | Batch 12 (300) | M, S, B, E | Spacing: 1, 3, 9, 11; Notice; Index |
 | [The Ring](../src/openbook/t/the_ring.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
+| [The Rising Sun](../src/folk/the_rising_sun.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The River Seine](../src/openbook/t/the_river_seine.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [The Road North](../src/folk/the_road_north.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [The Road To Athlone](../src/folk/the_road_to_athlone.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Road To Reel](../src/folk/the_road_to_reel.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Road To Spencer](../src/folk/the_road_to_spencer.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [The Road To Taynuilt](../src/folk/the_road_to_taynuilt.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
@@ -7155,16 +7511,19 @@ Additional pending-review labels:
 | [The Rogue's March](../src/folk/the_rogues_march.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 1 |
 | [The Rollicking Boys Of Tandragee](../src/folk/the_rollicking_boys_of_tandragee.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Rollicking Irishman](../src/folk/the_rollicking_irishman.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
+| [The Rollicking Skipper](../src/folk/the_rollicking_skipper.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Rolling Waves](../src/folk/the_rolling_waves.ly.tera) | Batch 22 (400) | M, S, B, E | - |
 | [The Roman Wall](../src/folk/the_roman_wall.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Rooms Of Dooagh](../src/folk/the_rooms_of_dooagh.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Rooskey](../src/folk/the_rooskey.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Roscommon](../src/folk/the_roscommon.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Rose](../src/pop/the_rose.ly.tera) | Batch 20 (400) | M, S, B, E | Spacing: 21; Notice; Index |
+| [The Rose Garden](../src/folk/the_rose_garden.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Rose In The Gap](../src/folk/the_rose_in_the_gap.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [The Rose In The Heather](../src/folk/the_rose_in_the_heather.ly.tera) | Batch 22 (400) | M, S, B, E | - |
 | [The Rose of Allendale](../src/folk/the_rose_of_allendale.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: malformed repeat/ending markup flattened |
 | [The Rose Of Aranmore](../src/folk/the_rose_of_aranmore.ly.tera) | Batch 25 (400) | M, S, B, E | - |
+| [The Rose Of Drishane](../src/folk/the_rose_of_drishane.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Rose Of Glamorgan](../src/folk/the_rose_of_glamorgan.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [The Rose Of No Man's Land](../src/openbook/t/the_rose_of_no_mans_land.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [The Rose Of Tralee](../src/folk/the_rose_of_tralee.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
@@ -7178,7 +7537,9 @@ Additional pending-review labels:
 | [The Sailor On The Rock](../src/folk/the_sailor_on_the_rock.ly.tera) | Batch 23 (400) | M, S, B, E | - |
 | [The Sailor's Bonnet](../src/folk/the_sailors_bonnet.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Sailor's Cravat](../src/folk/the_sailors_cravat.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [The Sailor's Jacket](../src/folk/the_sailors_jacket.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Salamanca](../src/folk/the_salamanca.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
+| [The Sandwich Maker](../src/folk/the_sandwich_maker.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [The Sandymount](../src/folk/the_sandymount.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Savior Is Waiting](../src/gospel/the_savior_is_waiting.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [The Scartaglen](../src/folk/the_scartaglen.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
@@ -7190,8 +7551,10 @@ Additional pending-review labels:
 | [The Second Time Around](../src/openbook/t/the_second_time_around.ly.tera) | Initial 328 | M, S, B | - |
 | [The Secret Of Christmas](../src/christmas/the_secret_of_christmas.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 12, 16; Notice; Index |
 | [The Self](../src/folk/the_self.ly.tera) | Batch 21 (400) | M, S, B, E | - |
+| [The Selkie](../src/folk/the_selkie.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Setting Sun](../src/folk/the_setting_sun.ly.tera) | Batch 24 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [The Seventh Dawn](../src/openbook/t/the_seventh_dawn.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 16, 24, 32, 34; Notice; Index; Endings: 32 |
+| [The Shan Van Vocht](../src/folk/the_shan_van_vocht.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Shaskeen](../src/folk/the_shaskeen.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Sheep Under The Snow](../src/folk/the_sheep_under_the_snow.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Shepherd And Shepherdess](../src/folk/the_shepherd_and_shepherdess.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
@@ -7218,6 +7581,8 @@ Additional pending-review labels:
 | [The Sliabh Luachra](../src/folk/the_sliabh_luachra.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Sligo Maid](../src/folk/the_sligo_maid.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Sloe](../src/folk/the_sloe.ly.tera) | Batch 24 (400) | M, S, B, E | - |
+| [The Slopes Of Sliabh Luachra](../src/folk/the_slopes_of_sliabh_luachra.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [The Slopes Of Slieve Gullion](../src/folk/the_slopes_of_slieve_gullion.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Sluggard Tapper](../src/folk/the_sluggard_tapper.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 1 |
 | [The Smell Of The Bog](../src/folk/the_smell_of_the_bog.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Smith's A Gallant Fireman](../src/folk/the_smiths_a_gallant_fireman.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
@@ -7262,14 +7627,17 @@ Additional pending-review labels:
 | [The Steampacket](../src/folk/the_steampacket.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Stolen Purse](../src/folk/the_stolen_purse.ly.tera) | Batch 24 (400) | M, S, B, E | Endings: forward repeat assumed at 10; No chords |
 | [The Stone In The Field](../src/folk/the_stone_in_the_field.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
+| [The Stonewaller](../src/folk/the_stonewaller.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Stoney Steps](../src/folk/the_stoney_steps.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Story](../src/pop/the_story.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Ties: 18, 22, 24 |
 | [The Story Of My Life](../src/openbook/t/the_story_of_my_life.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [The Story Of Tina](../src/pop/the_story_of_tina.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [The Stranger](../src/folk/the_stranger.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [The Streamstown](../src/folk/the_streamstown.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Stripper](../src/openbook/t/the_stripper.ly.tera) | Batch 7 (149) | M, S, B, E | Spacing: 30; Notice; Page; Endings: 29 |
 | [The Stroll](../src/pop/the_stroll.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [The Summer Knows](../src/openbook/t/the_summer_knows.ly.tera) | Initial 328 | M, S, B | - |
+| [The Sunderland Lasses](../src/folk/the_sunderland_lasses.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Sunny Banks](../src/folk/the_sunny_banks.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Sunshine](../src/folk/the_sunshine.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Sunshine Of Your Smile](../src/openbook/t/the_sunshine_of_your_smile.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
@@ -7277,6 +7645,7 @@ Additional pending-review labels:
 | [The Sussex Waltz](../src/folk/the_sussex_waltz.ly.tera) | Batch 26 (400) | M, S, B, E | - |
 | [The Swaggering Jig](../src/folk/the_swaggering_jig.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Swallow's Tail](../src/folk/the_swallows_tail.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
+| [The Swedish Rhapsody](../src/folk/the_swedish_rhapsody.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Sweep's](../src/folk/the_sweeps.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Sweet Flowers Of Milltown](../src/folk/the_sweet_flowers_of_milltown.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [The Sweetest Sounds](../src/openbook/t/the_sweetest_sounds.ly.tera) | Initial 328 | M, S, B | Spacing: 16; Notice |
@@ -7317,13 +7686,18 @@ Additional pending-review labels:
 | [The Top Of The Maol](../src/folk/the_top_of_the_maol.ly.tera) | Batch 24 (400) | M, S, B, E | - |
 | [The Tosa](../src/folk/the_tosa.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [The Town I Loved So Well](../src/folk/the_town_i_loved_so_well.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
+| [The Town Of Cootehill](../src/folk/the_town_of_cootehill.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [The Townie](../src/folk/the_townie.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Traveller](../src/folk/the_traveller.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Trees Of The Field](../src/gospel/the_trees_of_the_field.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Route: "Fine" at 25 |
+| [The Trip Home](../src/folk/the_trip_home.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Trip To Athlone](../src/folk/the_trip_to_athlone.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
 | [The Trip To Brittany](../src/folk/the_trip_to_brittany.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Trip To Galway](../src/folk/the_trip_to_galway.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Trip To Killarney](../src/folk/the_trip_to_killarney.ly.tera) | Batch 24 (400) | M, S, B, E | Endings: forward repeat assumed at 9, forward repeat assumed at 17, forward repeat assumed at 25; No chords |
+| [The Trip To Lerwick](../src/folk/the_trip_to_lerwick.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Trip To Sligo](../src/folk/the_trip_to_sligo.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
+| [The Trip To Yorkshire](../src/folk/the_trip_to_yorkshire.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [The Trip We Took Over The Mountain](../src/folk/the_trip_we_took_over_the_mountain.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Trolley Song](../src/openbook/t/the_trolley_song.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [The Trouble With Hello Is Goodbye](../src/openbook/t/the_trouble_with_hello_is_goodbye.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 7, 8; Notice; Index |
@@ -7339,6 +7713,7 @@ Additional pending-review labels:
 | [The Ugly Duckling](../src/openbook/t/the_ugly_duckling.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [The Union](../src/folk/the_union.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Upperchurch](../src/folk/the_upperchurch.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
+| [The Upstairs](../src/folk/the_upstairs.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 9; No chords |
 | [The Valley Of Knockanure](../src/folk/the_valley_of_knockanure.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Very Thought Of You](../src/openbook/t/the_very_thought_of_you.ly.tera) | Initial 328 | M, S, B | Spacing: 13; Notice |
 | [The Victory](../src/folk/the_victory.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
@@ -7356,13 +7731,16 @@ Additional pending-review labels:
 | [The Way He Makes Me Feel](../src/openbook/t/the_way_he_makes_me_feel.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [The Way It Used To Be](../src/pop/the_way_it_used_to_be.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [The Way That He Loves](../src/gospel/the_way_that_he_loves.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
+| [The Way To Judique](../src/folk/the_way_to_judique.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Way We Were](../src/openbook/t/the_way_we_were.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 39, 41; Notice; Page |
 | [The Way You Do The Things You Do](../src/pop/the_way_you_do_the_things_you_do.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 8, 10, 12, 14, 16, 23; Notice; Index |
 | [The Wayfaring Stranger](../src/folk/the_wayfaring_stranger.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Ties: 6; No chords |
 | [The Wayward Wind](../src/country/the_wayward_wind.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [The Weaver and His Wife](../src/folk/the_weaver_and_his_wife.ly.tera) | Batch 22 (400) | M, S, B, E | Spacing: 16; Endings: forward repeat assumed at 11 |
 | [The Weaver's Delight](../src/folk/the_weavers_delight.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [The Weavers'](../src/folk/the_weavers.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Wedding](../src/pop/the_wedding.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
+| [The Wedding Day](../src/folk/the_wedding_day.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Wedding Of The Painted Doll](../src/openbook/t/the_wedding_of_the_painted_doll.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Route: segno at 5, "Fine" at 35, "D.S. al Fine" at 68 |
 | [The Wedding Song](../src/pop/the_wedding_song.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Route: "fine" at 45; Endings: malformed repeat/ending markup flattened |
 | [The West Cork](../src/folk/the_west_cork.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
@@ -7375,6 +7753,7 @@ Additional pending-review labels:
 | [The Wheels Of The World](../src/folk/the_wheels_of_the_world.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Whiffenpoof Song](../src/openbook/t/the_whiffenpoof_song.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [The Whinny Hills Of Leitrim](../src/folk/the_whinny_hills_of_leitrim.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
+| [The Whiskey](../src/folk/the_whiskey.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Whistling Postman](../src/folk/the_whistling_postman.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The Whistling Waltz](../src/openbook/t/the_whistling_waltz.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [The White Cliffs of Dover](../src/openbook/t/the_white_cliffs_of_dover.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
@@ -7387,6 +7766,7 @@ Additional pending-review labels:
 | [The Widow Magee](../src/folk/the_widow_magee.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [The Wild Colonial Boy](../src/folk/the_wild_colonial_boy.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [The Wild Geese](../src/folk/the_wild_geese.ly.tera) | Batch 26 (400) | M, S, B, E | - |
+| [The Wild Hills Of Wannie](../src/folk/the_wild_hills_of_wannie.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Wild Irishman](../src/folk/the_wild_irishman.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [The Wild One](../src/folk/the_wild_one.ly.tera) | Batch 25 (400) | M, S, B, E | No chords |
 | [The Wild Rover](../src/folk/the_wild_rover.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
@@ -7400,6 +7780,7 @@ Additional pending-review labels:
 | [The Windsor Waltz](../src/openbook/t/the_windsor_waltz.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
 | [The Winner Takes It All](../src/pop/the_winner_takes_it_all.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index |
 | [The Wise Maid](../src/folk/the_wise_maid.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
+| [The Witch Of The Waves](../src/folk/the_witch_of_the_waves.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Wizard's Waltz](../src/folk/the_wizards_waltz.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
 | [The Wonder Of It All](../src/gospel/the_wonder_of_it_all.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index; Ties: 12, 17, 28, 29, 36, 44, 49, 60, 61, 68, 76, 81, 92, 93, 100 |
 | [The Wonder Of You](../src/pop/the_wonder_of_you.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -7408,6 +7789,7 @@ Additional pending-review labels:
 | [The Woods Of Old Limerick](../src/folk/the_woods_of_old_limerick.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [The World I Used To Know](../src/country/the_world_i_used_to_know.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
 | [The Wren](../src/folk/the_wren.ly.tera) | Batch 23 (400) | M, S, B, E | - |
+| [The Wren's Death](../src/folk/the_wrens_death.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [The Yellow Rose Of Texas](../src/folk/the_yellow_rose_of_texas.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
 | [The Yellow Tinker](../src/folk/the_yellow_tinker.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [The Yellow Wattle](../src/folk/the_yellow_wattle.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
@@ -7470,6 +7852,7 @@ Additional pending-review labels:
 | [This I Swear](../src/pop/this_i_swear.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [This Is A Great Country](../src/openbook/t/this_is_a_great_country.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [This Is All I Ask](../src/openbook/t/this_is_all_i_ask.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
+| [This Is How The Ladies Dance](../src/folk/this_is_how_the_ladies_dance.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [This Is Me](../src/pop/this_is_me.ly.tera) | Batch 16 (200) | M, S, B, E | Spacing: 24; Notice; Index |
 | [This Is My Father's World](../src/gospel/this_is_my_fathers_world.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [This Is My Love, Do You Like Her?](../src/folk/this_is_my_love_do_you_like_her.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
@@ -7500,6 +7883,7 @@ Additional pending-review labels:
 | [Thou Swell](../src/openbook/t/thou_swell.ly.tera) | Initial 328 | M, S, B | - |
 | [Three Coins In The Fountain](../src/openbook/t/three_coins_in_the_fountain.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 8, 20, 31, 32, 33, 34; Notice; Page |
 | [Three Days Gone](../src/pop/three_days_gone.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Ties: 1, 5, 6, 15, 31, 47 |
+| [Three Guid Fellows Doon In Yon Glen](../src/folk/three_guid_fellows_doon_in_yon_glen.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Three Little Birds](../src/rockbook/bob_marley/three_little_birds.ly.tera) | Batch 20 (400) | M, S, B, E | Spacing: 11; Notice; Index; Endings: malformed repeat/ending markup flattened |
 | [Three Little Sisters](../src/openbook/t/three_little_sisters.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index; Route: segno at 2, "Fine" at 18, "D.S. al Fine" at 25, "D.S. al Fine" at 25 |
 | [Three Little Words](../src/openbook/t/three_little_words.ly.tera) | Initial 328 | M, S, B | - |
@@ -7604,6 +7988,7 @@ Additional pending-review labels:
 | [Top Hat, White Tie And Tails](../src/openbook/t/top_hat_white_tie_and_tails.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Endings: repeat end assumed at 50 |
 | [Top It Off](../src/folk/top_it_off.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Top of the World](../src/pop/top_of_the_world.ly.tera) | Batch 20 (400) | M, S, B, E | Spacing: 16; Notice; Index; Route: segno at 33, "D.S." at 54; Endings: malformed repeat/ending markup flattened |
+| [Top The Candle](../src/folk/top_the_candle.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Topsy](../src/openbook/t/topsy.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 4, 8, 28; Notice; Page |
 | [Torn](../src/pop/torn.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Route: coda at 52, "D.S. al Coda" at 53, coda at 54; Endings: malformed repeat/ending markup flattened |
 | [Toss The Feathers](../src/folk/toss_the_feathers.ly.tera) | Batch 22 (400) | M, S, B, E | No chords |
@@ -7622,6 +8007,7 @@ Additional pending-review labels:
 | [Travelin' Man](../src/pop/travelin_man.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Traveller's Joy](../src/folk/travellers_joy.ly.tera) | Batch 27 (400) | M, S, B, E | Endings: forward repeat assumed at 9 |
 | [Trees](../src/openbook/t/trees.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Tribute To Peadar O'Donnell](../src/folk/tribute_to_peadar_odonnell.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Tricotism](../src/openbook/t/tricotism.ly.tera) | Initial 328 | M, S, B | Notice |
 | [Trim The Velvet](../src/folk/trim_the_velvet.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [Trip To Margate](../src/folk/trip_to_margate.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 1 |
@@ -7663,7 +8049,9 @@ Additional pending-review labels:
 | [Twee ogen zo blauw](../src/folk/twee_ogen_zo_blauw.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 2, 48; No chords |
 | [Tweedlee Dee](../src/pop/tweedlee_dee.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index |
 | [Twenty-Four Hours From Tulsa](../src/pop/twenty_four_hours_from_tulsa.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index; Route: segno at 28, "To Coda" at 38, coda at 39, "D.S. al Coda" at 50, coda at 52, "Coda" at 52, "Fine" at 62 |
+| [Twenty-One Highland](../src/folk/twenty_one_highland.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Twilight Time](../src/openbook/t/twilight_time.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 5, 8, 10; Notice; Page; Route: segno at 1, "To Coda" at 6, "D.S. al Coda" at 18, coda at 19; Endings: 7 |
+| [Twin Sisters](../src/folk/twin_sisters.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Twinkle, Twinkle, Little Star](../src/folk/twinkle_twinkle_little_star.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Route: "Fine" at 4, "D.C. al Fine" at 8 |
 | [Two Different Worlds](../src/openbook/t/two_different_worlds.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Two for the Road](../src/openbook/t/two_for_the_road.ly.tera) | Initial 328 | M, S, B | - |
@@ -7682,6 +8070,7 @@ Additional pending-review labels:
 | [Udvaromon Aranyvalyu, Aranykut](../src/folk/udvaromon_aranyvalyu_aranykut.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; No chords |
 | [Ugly Beauty](../src/openbook/u/ugly_beauty.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
 | [Ugye Gondolsz Néha Rám](../src/folk/ugye_gondolsz_neha_ram.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
+| [Uirchill A' Chreagain](../src/folk/uirchill_a_chreagain.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Uist](../src/folk/uist.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Ukulele Lady](../src/openbook/u/ukulele_lady.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Una furtiva lagrima](../src/classical/una_furtiva_lagrima.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index |
@@ -7697,6 +8086,7 @@ Additional pending-review labels:
 | [Under The Bridges Of Paris](../src/openbook/u/under_the_bridges_of_paris.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Under The Double Eagle](../src/classical/under_the_double_eagle.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Under The Sea](../src/openbook/u/under_the_sea.ly.tera) | Batch 11 (200) | M, S, B, E | Notice; Index |
+| [Under The Willows She Is Sleeping](../src/folk/under_the_willows_she_is_sleeping.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Undercover](../src/openbook/u/undercover.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Route: segno at 9, "To Coda" at 20, "To Coda" at 21, "To Coda" at 21, "D.S. al Coda" at 24, coda at 25 |
 | [Underneath The Arches](../src/openbook/u/underneath_the_arches.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [Underneath The Spreading Chestnut Tree](../src/folk/underneath_the_spreading_chestnut_tree.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
@@ -7728,12 +8118,17 @@ Additional pending-review labels:
 | [Va, Pensiero](../src/classical/va_pensiero.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Route: "Fine" at 9, "D.S." at 29 |
 | [Valencia](../src/openbook/v/valencia.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Endings: 11, 57 |
 | [Valentine](../src/folk/valentine.ly.tera) | Batch 21 (400) | M, S, B, E | - |
+| [Vals Aette Thorvald Tronsgard](../src/folk/vals_aette_thorvald_tronsgard.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [Vals Efter Lasse I Lyby](../src/folk/vals_efter_lasse_i_lyby.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Valse A Jessie](../src/folk/valse_a_jessie.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Valse Astrid](../src/folk/valse_astrid.ly.tera) | Batch 27 (400) | M, S, B, E | - |
 | [Valse Des Bas De Laine](../src/folk/valse_des_bas_de_laine.ly.tera) | Batch 27 (400) | M, S, B, E | - |
 | [Valse Frontenac](../src/folk/valse_frontenac.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
+| [Valse-Clog De Joseph Guilmette](../src/folk/valse_clog_de_joseph_guilmette.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Variable](../src/pop/variable.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1; No chords |
+| [Varsovienne](../src/folk/varsovienne.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Vaya Con Dios](../src/openbook/v/vaya_con_dios.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 19 |
+| [Velvet In The Wind](../src/folk/velvet_in_the_wind.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Vem Tar Hand Om Hösten?](../src/pop/vem_tar_hand_om_hosten.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [Veni Jesu](../src/classical/veni_jesu.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Veni, Creator Spiritus](../src/gospel/veni_creator_spiritus.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
@@ -7743,6 +8138,7 @@ Additional pending-review labels:
 | [Verdi's Waltz](../src/folk/verdis_waltz.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 1 |
 | [Via Gellia](../src/folk/via_gellia.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Viaggio Nella Vita](../src/gospel/viaggio_nella_vita.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
+| [Victoria](../src/folk/victoria.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Vies Klein Varkentje](../src/folk/vies_klein_varkentje.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
 | [Vilia](../src/openbook/v/vilia.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; Ties: 31 |
 | [Vincent](../src/pop/vincent.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 2, "To Coda" at 23, "D.S. al Coda" at 41, coda at 42 |
@@ -7793,6 +8189,7 @@ Additional pending-review labels:
 | [Waltz Of Love](../src/pop/waltz_of_love.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
 | [Waltz Of My Heart](../src/openbook/w/waltz_of_my_heart.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Route: "Fine" at 33, "D.C. al Fine" at 66 |
 | [Waltz Of The Flowers](../src/classical/waltz_of_the_flowers.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
+| [Waltz Quadrille](../src/folk/waltz_quadrille.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Waltzing Maria](../src/pop/waltzing_maria.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: malformed repeat/ending markup flattened |
 | [Waltzing Matilda](../src/openbook/w/waltzing_matilda.ly.tera) | Batch 1 (200) | M, S, B, E | Notice; Page |
 | [Wandering The King's Highway](../src/folk/wandering_the_kings_highway.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index; Endings: 51 |
@@ -7839,11 +8236,13 @@ Additional pending-review labels:
 | [We're Going To Ibiza!](../src/pop/were_going_to_ibiza.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
 | [We're Gonna Hang Out The Washing On The Siegfried Line](../src/folk/were_gonna_hang_out_the_washing_on_the_siegfried_line.ly.tera) | Batch 15 (200) | M, S, B, E | Notice; Index |
 | [We're In The Money](../src/openbook/w/were_in_the_money.ly.tera) | Batch 6 (200) | M, S, B, E | Notice; Index |
+| [We're No' Awa Tae Bide Awa'](../src/folk/were_no_awa_tae_bide_awa.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [We've Got Tonight](../src/rockbook/bob_seger/weve_got_tonight.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 41; Notice; Index |
 | [We've Only Just Begun](../src/openbook/w/weve_only_just_begun.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 13, 17, 19, 20, 21, 22, 23, 24, 25, 36, 37, 38, 39, 40, 41, 42, 43, 44; Notice; Page |
 | [Wearing Of The Green](../src/openbook/w/wearing_of_the_green.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Wedding Bells](../src/openbook/w/wedding_bells.ly.tera) | Batch 2 (200) | M, S, B, E | Notice; Page |
 | [Wedding March](../src/openbook/w/wedding_march.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page; Route: segno at 1, "Fine" at 8, "D.S. al Fine" at 16 |
+| [Wee Highland Laddie](../src/folk/wee_highland_laddie.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Wee Tod](../src/folk/wee_tod.ly.tera) | Batch 27 (400) | M, S, B, E | - |
 | [Weekend In New England](../src/openbook/w/weekend_in_new_england.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page; Route: segno at 10, "Fine" at 20, "D.C. al Fine" at 39 |
 | [Weep No More](../src/openbook/w/weep_no_more.ly.tera) | Batch 8 (34) | M, S, B, E | Spacing: 25; Notice; Index; Ties: 14 |
@@ -7863,6 +8262,7 @@ Additional pending-review labels:
 | [West's](../src/folk/wests.ly.tera) | Batch 21 (400) | M, S, B, E | Endings: forward repeat assumed at 2 |
 | [Westering Home](../src/folk/westering_home.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Western Country](../src/folk/western_country.ly.tera) | Batch 21 (400) | M, S, B, E | - |
+| [Wet Field Day](../src/folk/wet_field_day.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Wexford Carol](../src/christmas/wexford_carol.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [What A Day For A Daydream](../src/rockbook/lovin_spoonful/what_a_day_for_a_daydream.ly.tera) | Batch 17 (400) | M, S, B, E | Notice; Index |
 | [What A Friend We Have In Jesus](../src/gospel/what_a_friend_we_have_in_jesus.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
@@ -7979,6 +8379,7 @@ Additional pending-review labels:
 | [Whistling Rufus](../src/openbook/w/whistling_rufus.ly.tera) | Batch 12 (300) | M, S, B, E | Spacing: 23; Notice; Index; Route: "Fine" at 16, "D.C. al Fine" at 53 |
 | [White Christmas](../src/christmas/white_christmas.ly.tera) | Batch 5 (100) | M, S, B, E | Spacing: 31, 33; Notice; Page |
 | [White Heather Jig](../src/folk/white_heather_jig.ly.tera) | Batch 21 (400) | M, S, B, E | - |
+| [White Joak](../src/folk/white_joak.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [White Rose Of Athens](../src/pop/white_rose_of_athens.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
 | [White Silver Sands](../src/pop/white_silver_sands.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
 | [White Wedding](../src/rockbook/billy_idol/white_wedding.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index |
@@ -8006,17 +8407,20 @@ Additional pending-review labels:
 | [Wichita Lineman](../src/country/wichita_lineman.ly.tera) | Batch 7 (149) | M, S, B, E | Notice; Page |
 | [Wideford Hill](../src/folk/wideford_hill.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Wien Bleibt Wien](../src/folk/wien_bleibt_wien.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Route: "Fine" at 38, "D.S. al Fine" at 72; Endings: repeat end assumed at 72 |
+| [Wiggen](../src/folk/wiggen.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 20; No chords |
 | [Wild Is The Wind](../src/openbook/w/wild_is_the_wind.ly.tera) | Batch 6 (200) | M, S, B, E | Spacing: 8, 16, 20, 28; Notice; Index |
 | [Wild Mountain Thyme](../src/folk/wild_mountain_thyme.ly.tera) | Batch 19 (400) | M, S, B, E | Spacing: 2, 6, 8, 11, 15, 17, 18, 19; Notice; Index |
 | [Wild Rose Of The Mountain](../src/folk/wild_rose_of_the_mountain.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Wild World](../src/pop/wild_world.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 11, segno at 19 |
 | [Wilhelmus Van Nassouwe](../src/folk/wilhelmus_van_nassouwe.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index; No chords |
+| [Will The Barber](../src/folk/will_the_barber.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Will You Come Home With Me?](../src/folk/will_you_come_home_with_me.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [Will You Remember (Sweetheart)](../src/openbook/w/will_you_remember_sweetheart.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Will You Still Love Me Tomorrow](../src/pop/will_you_still_love_me_tomorrow.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Willaford](../src/folk/willaford.ly.tera) | Batch 22 (400) | M, S, B, E | Endings: forward repeat assumed at 2, forward repeat assumed at 10 |
 | [William and Nancy](../src/folk/william_and_nancy.ly.tera) | Batch 22 (400) | M, S, B, E | Spacing: 10, 11, 22; Endings: forward repeat assumed at 2, forward repeat assumed at 6, forward repeat assumed at 15 |
 | [William Tell Overture](../src/classical/william_tell_overture.ly.tera) | Batch 18 (400) | M, S, B, E | Spacing: 13, 14, 15, 19, 20, 21; Notice; Index; Route: segno at 65, "To Coda" at 95, coda at 97, "D.S. al Coda" at 112, coda at 113; Endings: forward repeat assumed at 1 |
+| [William's Return](../src/folk/williams_return.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Willie Clancy's](../src/folk/willie_clancys.ly.tera) | Batch 24 (400) | M, S, B, E | No chords |
 | [Willie Davie](../src/folk/willie_davie.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
 | [Willie Murray's](../src/folk/willie_murrays.ly.tera) | Batch 27 (400) | M, S, B, E | No chords |
@@ -8094,7 +8498,9 @@ Additional pending-review labels:
 | [Yankee Doodle](../src/folk/yankee_doodle.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Ye Banks and Braes](../src/folk/ye_banks_and_braes.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index |
 | [Ye Jacobites](../src/folk/ye_jacobites.ly.tera) | Batch 26 (400) | M, S, B, E | Ties: 5, 6, 7, 8; No chords |
+| [Year Of Jubilo](../src/folk/year_of_jubilo.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Yellow](../src/rockbook/coldplay/yellow.ly.tera) | Batch 14 (200) | M, S, B, E | Spacing: 85; Notice; Index |
+| [Yellow Barber](../src/folk/yellow_barber.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [Yellow Bird](../src/openbook/y/yellow_bird.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Yellow Days](../src/openbook/y/yellow_days.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Yellow Submarine](../src/rockbook/beatles/yellow_submarine.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Endings: 30 |
@@ -8108,6 +8514,8 @@ Additional pending-review labels:
 | [Yesterday When I Was Young](../src/pop/yesterday_when_i_was_young.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 2, coda at 16, "D.S. al Coda" at 33, coda at 34 |
 | [Yesterday's Roses](../src/country/yesterdays_roses.ly.tera) | Batch 14 (200) | M, S, B, E | Notice; Index; Endings: 32 |
 | [Yesterday's Songs](../src/pop/yesterdays_songs.ly.tera) | Batch 14 (200) | M, S, B, E | Spacing: 5; Notice; Index; Endings: forward repeat assumed at 1 |
+| [Yetts O' Muckhart](../src/folk/yetts_o_muckhart.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
+| [Ymdaith Yr Hen Gymry](../src/folk/ymdaith_yr_hen_gymry.ly.tera) | Batch 28 (400) | M, S, B, E | No chords |
 | [You](../src/openbook/y/you.ly.tera) | Batch 1 (200) | M, S, B, E | Spacing: 7, 15, 16, 41; Notice; Page |
 | [You Always Hurt The One You Love](../src/openbook/y/you_always_hurt_the_one_you_love.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index |
 | [You And I (We Can Conquer The World)](../src/pop/you_and_i_we_can_conquer_the_world.ly.tera) | Batch 15 (200) | M, S, B, E | Spacing: 8, 9, 17; Notice; Index |
@@ -8203,12 +8611,14 @@ Additional pending-review labels:
 | [You've Lost That Lovin' Feeling](../src/pop/youve_lost_that_lovin_feeling.ly.tera) | Batch 10 (504) | M, S, B, E | Spacing: 44, 45, 49; Notice; Index |
 | [You, My Love](../src/openbook/y/you_my_love.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 30, 31; Notice; Index; Endings: 31 |
 | [Youghal Harbour](../src/folk/youghal_harbour.ly.tera) | Batch 26 (400) | M, S, B, E | No chords |
+| [Young Collins](../src/folk/young_collins.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Young Girl](../src/pop/young_girl.ly.tera) | Batch 20 (400) | M, S, B, E | Spacing: 26; Notice; Index; Endings: malformed repeat/ending markup flattened |
 | [Young Jane](../src/folk/young_jane.ly.tera) | Batch 21 (400) | M, S, B, E | - |
 | [Young Tom Ennis](../src/folk/young_tom_ennis.ly.tera) | Batch 23 (400) | M, S, B, E | No chords |
 | [Your Cheatin' Heart](../src/openbook/y/your_cheatin_heart.ly.tera) | Batch 4 (100) | M, S, B, E | Notice; Page |
 | [Your Eyes Have Told Me So](../src/openbook/y/your_eyes_have_told_me_so.ly.tera) | Batch 12 (300) | M, S, B, E | Notice; Index |
 | [Your Song](../src/rockbook/elton_john/your_song.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Route: segno at 3, coda at 17, "Last time to Coda" at 17, "D.S. al Coda with repeat" at 22, "Coda" at 23 |
+| [Your Welcome Home](../src/folk/your_welcome_home.ly.tera) | Batch 28 (400) | M, S, B, E | Endings: forward repeat assumed at 6; No chords |
 | [Yours](../src/openbook/y/yours.ly.tera) | Batch 3 (100) | M, S, B, E | Notice; Page |
 | [Yours Is My Heart Alone](../src/openbook/y/yours_is_my_heart_alone.ly.tera) | Initial 328 | M, S, B | Spacing: 7; Notice |
 | [Yue Liang Dai Biao Wo De Xin](../src/folk/yue_liang_dai_biao_wo_de_xin.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index |
@@ -8220,6 +8630,7 @@ Additional pending-review labels:
 | [Zie Ik De Lichtjes Van De Schelde](../src/folk/zie_ik_de_lichtjes_van_de_schelde.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; No chords |
 | [Zing! Went The Strings Of My Heart](../src/openbook/z/zing_went_the_strings_of_my_heart.ly.tera) | Batch 9 (200) | M, S, B, E | Spacing: 7, 8, 15, 16, 18; Notice; Index; Route: "Fine" at 19, "D.C. al Fine" at 27 |
 | [Zip-A-Dee-Doo-Dah](../src/openbook/z/zip_a_dee_doo_dah.ly.tera) | Batch 9 (200) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
+| [Zoe's](../src/folk/zoes.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Zombie](../src/rockbook/cranberries/zombie.ly.tera) | Batch 10 (504) | M, S, B, E | Notice; Index; Route: segno at 5, "D.S. al coda" at 28, coda at 29, coda at 37; Endings: forward repeat assumed at 1 |
 | [Zsebkendőm Négy Sarka](../src/folk/zsebkendom_negy_sarka.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Route: "Fine" at 4, "D.C. al Fine" at 12 |
 | [Zwei Kleine Italiener](../src/pop/zwei_kleine_italiener.ly.tera) | Batch 16 (200) | M, S, B, E | Notice; Index; Route: "To Coda" at 47, coda at 53 |
@@ -8245,6 +8656,7 @@ Additional pending-review labels:
 | [Ó, Jöjjetek, Örvendjünk](../src/gospel/o_jojjetek_orvendjunk.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1 |
 | [Ó, mely sok hal terem az nagy Balatonba](../src/folk/o_mely_sok_hal_terem_az_nagy_balatonba.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; Endings: forward repeat assumed at 1; No chords |
 | [Ó, Nagyasszony, Nemzetünk Reménye](../src/folk/o_nagyasszony_nemzetunk_remenye.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index |
+| [Ølland](../src/folk/lland.ly.tera) | Batch 28 (400) | M, S, B, E | - |
 | [Úgy tetszik, hogy jó helyen vagyunk itt](../src/folk/ugy_tetszik_hogy_jo_helyen_vagyunk_itt.ly.tera) | Batch 20 (400) | M, S, B, E | Notice; Index; No chords |
 | [Útkarelek, Elmegyek](../src/folk/utkarelek_elmegyek.ly.tera) | Batch 18 (400) | M, S, B, E | Notice; Index; Route: "Fine" at 8, "D.C. al Fine" at 16 |
 | [Ő Az Út, Az Élet](../src/gospel/o_az_ut_az_elet.ly.tera) | Batch 19 (400) | M, S, B, E | Notice; Index; Ties: 10, 12, 14, 15; No chords |
